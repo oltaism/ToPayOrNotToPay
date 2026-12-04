@@ -1,0 +1,2728 @@
+{
+ "document": {
+  "id": "doc-bd43507fe7e7",
+  "file": "doc-bd43507fe7e7.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0013/2025",
+  "issue_date": "2025-02-06",
+  "due_date": null,
+  "order_date": "2025-01-12",
+  "delivery_date": "2025-02-03",
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Custodia Ceresio Sagl",
+  "address": {
+   "street": "Via Generale Guisan 66",
+   "postal_code": "6815",
+   "city": "Melide",
+   "country": "CH"
+  },
+  "phone": "+41 (0)74 362 75 90",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-201.942.489",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "8.03",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "7338.50",
+  "total_including_tax": "7338.50",
+  "amount_paid": null,
+  "amount_due": "7932.92"
+ },
+ "payment": {
+  "terms": "Condizioni di pagamento: 30 giorni netto",
+  "iban": "CH6831210602512634371",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Custodia Ceresio Sagl",
+  "reference": "726176809883477565212492268",
+  "additional_information": "Fattura 0013/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH6831210602512634371",
+   "creditor": {
+    "name": "Custodia Ceresio Sagl",
+    "street": "Via Generale Guisan",
+    "house_number": "66",
+    "postal_code": "6815",
+    "city": "Melide",
+    "country": "CH"
+   },
+   "amount": "7932.92",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "726176809883477565212492268",
+   "message": "Fattura 0013/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "29205-8",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "22216-5",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "50820-3",
+   "date": null
+  },
+  {
+   "type": "customer_reference",
+   "number": "56428/27",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T+41 (0)74 362 75 90",
+   "page": 1,
+   "bbox": [
+    1593,
+    155,
+    1871,
+    195
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Vi fatturiamo le seguenti prestazioni:",
+   "page": 1,
+   "bbox": [
+    156,
+    1175,
+    661,
+    1218
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Smaltimento rifiuti industriali assimilabili",
+   "page": 1,
+   "bbox": [
+    284,
+    1331,
+    843,
+    1369
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Servizio di sicurezza ronda notturna",
+   "page": 1,
+   "bbox": [
+    287,
+    1774,
+    775,
+    1812
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pulizia a fondo capannone di produzione",
+   "page": 1,
+   "bbox": [
+    287,
+    1869,
+    844,
+    1911
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Servizio invernale sgombero neve",
+   "page": 1,
+   "bbox": [
+    287,
+    1972,
+    747,
+    2014
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Foro competente: Melide",
+   "page": 1,
+   "bbox": [
+    1629,
+    2614,
+    1935,
+    2650
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Via Generale Guisan 66",
+   "page": 1,
+   "bbox": [
+    164,
+    2659,
+    440,
+    2688
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Noleggio cassone 10 m'",
+   "page": 2,
+   "bbox": [
+    255,
+    225,
+    592,
+    267
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Condizioni di pagamento: 30 giorni netto",
+   "page": 2,
+   "bbox": [
+    131,
+    931,
+    686,
+    970
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ringraziando per la fiducia; porgiamo distinti saluti.",
+   "page": 2,
+   "bbox": [
+    131,
+    1066,
+    827,
+    1110
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Foro competente: Melide.",
+   "page": 2,
+   "bbox": [
+    1602,
+    1701,
+    1908,
+    1739
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 8.03 + tax 7338.50 = 7346.53, the invoice shows 7338.50",
+    "candidates": [
+     "7338.50",
+     "7346.53"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1077,
+    476,
+    1382,
+    514
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.979,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1080,
+    521,
+    1265,
+    554
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.989,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1078,
+    562,
+    1237,
+    595
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1078,
+    562,
+    1237,
+    595
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    152,
+    842,
+    587,
+    907
+   ],
+   "raw_text": "Fattura 0013/2025",
+   "normalized_value": "0013/2025",
+   "confidence": 0.699,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    154,
+    952,
+    586,
+    992
+   ],
+   "raw_text": "DATA EMISSIONE 06.02.25",
+   "normalized_value": "2025-02-06",
+   "confidence": 0.706,
+   "extraction_method": "label_value:date_dmy ('data emissione')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    154,
+    1003,
+    584,
+    1040
+   ],
+   "raw_text": "DATA ORDINE 12.01.25",
+   "normalized_value": "2025-01-12",
+   "confidence": 0.549,
+   "extraction_method": "label_value:date_dmy ('data ordine')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    714,
+    998,
+    1170,
+    1038
+   ],
+   "raw_text": "DATA CONSEGNA 03.02.25",
+   "normalized_value": "2025-02-03",
+   "confidence": 0.785,
+   "extraction_method": "label_value:date_dmy ('data consegna')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 16 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    176,
+    1421,
+    470,
+    1450
+   ],
+   "raw_text": "29205-8",
+   "normalized_value": "29205-8",
+   "confidence": 0.593,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    176,
+    1567,
+    472,
+    1596
+   ],
+   "raw_text": "22216-5",
+   "normalized_value": "22216-5",
+   "confidence": 0.873,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    176,
+    1715,
+    472,
+    1744
+   ],
+   "raw_text": "50820-3",
+   "normalized_value": "50820-3",
+   "confidence": 0.516,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    714,
+    949,
+    1168,
+    987
+   ],
+   "raw_text": "56428/27",
+   "normalized_value": "56428/27",
+   "confidence": 0.749,
+   "extraction_method": "label_value ('vs. riferimento')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    414,
+    178,
+    792,
+    232
+   ],
+   "raw_text": "Custodia Ceresio Sagl",
+   "normalized_value": "Custodia Ceresio Sagl",
+   "confidence": 0.793,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    418,
+    231,
+    707,
+    264
+   ],
+   "raw_text": "Via Generale Guisan 66",
+   "normalized_value": "Via Generale Guisan 66",
+   "confidence": 0.987,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    418,
+    269,
+    575,
+    301
+   ],
+   "raw_text": "6815 Melide",
+   "normalized_value": "6815",
+   "confidence": 0.987,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    418,
+    269,
+    575,
+    301
+   ],
+   "raw_text": "6815 Melide",
+   "normalized_value": "Melide",
+   "confidence": 0.987,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1593,
+    155,
+    1871,
+    195
+   ],
+   "raw_text": "T+41 (0)74 362 75 90",
+   "normalized_value": "+41 (0)74 362 75 90",
+   "confidence": 0.788,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1108,
+    2618,
+    1470,
+    2649
+   ],
+   "raw_text": "CHE 201.942.489",
+   "normalized_value": "CHE-201.942.489",
+   "confidence": 0.479,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    130,
+    982,
+    1424,
+    1034
+   ],
+   "raw_text": "CH68 3121 0602 5126 3437 1",
+   "normalized_value": "CH6831210602512634371",
+   "confidence": 0.795,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1148,
+    2210,
+    1615,
+    2248
+   ],
+   "raw_text": "72 61768 09883 47756 52124 92268",
+   "normalized_value": "726176809883477565212492268",
+   "confidence": 0.989,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    131,
+    931,
+    686,
+    970
+   ],
+   "raw_text": "Condizioni di pagamento: 30 giorni netto",
+   "normalized_value": "Condizioni di pagamento: 30 giorni netto",
+   "confidence": 0.933,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1145,
+    2045,
+    1433,
+    2081
+   ],
+   "raw_text": "Custodia Ceresio Sagl",
+   "normalized_value": "Custodia Ceresio Sagl",
+   "confidence": 0.744,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1149,
+    2312,
+    1386,
+    2345
+   ],
+   "raw_text": "Fattura 0013/2025",
+   "normalized_value": "Fattura 0013/2025",
+   "confidence": 0.799,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    39,
+    2641,
+    886,
+    2677
+   ],
+   "raw_text": "CHF 7 932.92 CHF 7 932.92",
+   "normalized_value": "7932.92",
+   "confidence": 0.553,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    649,
+    2064,
+    1105,
+    2519
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH6831210602512634371",
+    "amount": "7932.92",
+    "currency": "CHF",
+    "reference": "726176809883477565212492268"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    130,
+    931,
+    1424,
+    1034
+   ],
+   "raw_text": "Condizioni di pagamento: 30 giorni netto Vi preghiamo di versare CHF 7'932.92 entro il 08.03.25 sul conto CH68 3121 0602 5126 3437 1.",
+   "normalized_value": "8.03",
+   "confidence": 0.795,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    714,
+    686,
+    1414,
+    727
+   ],
+   "raw_text": "TOTALE ESCL IVA 7'338.50",
+   "normalized_value": "7338.50",
+   "confidence": 0.707,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    714,
+    686,
+    1414,
+    727
+   ],
+   "raw_text": "TOTALE ESCL IVA 7'338.50",
+   "normalized_value": "7338.50",
+   "confidence": 0.707,
+   "extraction_method": "label_value ('totale')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    714,
+    812,
+    1414,
+    852
+   ],
+   "raw_text": "TOTALE DA PAGARE CHF 7'932.92",
+   "normalized_value": "7932.92",
+   "confidence": 0.602,
+   "extraction_method": "label_value ('totale da pagare')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-bd43507fe7e7.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 43
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 40
+   }
+  ],
+  "unassigned_segments": 125
+ },
+ "raw_ocr": {
+  "id": "doc-bd43507fe7e7",
+  "file": "doc-bd43507fe7e7.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "T+41 (0)74 362 75 90",
+     "CC Custodia Ceresio Sagl Eufficio@custodia-ceresio ch",
+     "Via Generale Guisan 66 WWW custodia-ceresio ch",
+     "6815 Melide",
+     "Svizzera",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "Fattura 0013/2025",
+     "DATA EMISSIONE 06.02.25 VS. RIFERIMENTO 56428/27",
+     "DATA ORDINE 12.01.25 DATA CONSEGNA 03.02.25",
+     "Spettabile Ditta,",
+     "Vi fatturiamo le seguenti prestazioni:",
+     "N. ARTICOLO Q.TÀ PREZZO UNITARIO IMPORTO",
+     "Smaltimento rifiuti industriali assimilabili 1.2t 275.00 CHF 330.00",
+     "CUS-703",
+     "02.02.25 Bolla n 29205-8",
+     "2 Smaltimento rifiuti industriali assimilabili 18 t 275.00 CHF 4'950.00",
+     "CUS-703",
+     "23.01.25 Bolla n 22216-5",
+     "3 Smaltimento rifiuti industriali assimilabili 0.85 t 275.00 CHF 233.75",
+     "CUS-703",
+     "03.02 25 Bolla n 50820-3",
+     "Servizio di sicurezza ronda notturna 0.25h 77.00 CHF 19.25",
+     "CUS 402",
+     "5 Pulizia a fondo capannone di produzione 8.5 mq 3.00 CHF 25.50",
+     "CUS-823",
+     "Servizio invernale sgombero neve 1a corpo 295.00 CHF 295.00",
+     "CUS 226",
+     "23.01.25 Bolla n 58325-0",
+     "7 Servizio invernale sgombero neve 1a corpo 295.00 CHF 295.00",
+     "CUS 226",
+     "03.02 25 Bolla n 65222 3",
+     "Servizio invernale sgombero neve 1a corpo 295.00 CHF 295.00",
+     "CUS 226",
+     "30.01.25 Bolla n 86380-2",
+     "Servizio invernale sgombero neve 1a corpo 295.00 CHF 295.00",
+     "CUS-226",
+     "31.01.25 Bolla n 60218-2",
+     "Custodia Ceresio Sagl T+41 (0)74 362 75 90 IDMIVA: CHE 201.942.489 IVA Foro competente: Melide",
+     "Via Generale Guisan 66 Eufficio@custodia-ceresio ch",
+     "6815 Melide Www custodia-ceresio ch"
+    ],
+    "words": [
+     {
+      "text": "T+41 (0)74 362 75 90",
+      "conf": 0.788,
+      "box": [
+       1593,
+       155,
+       1871,
+       195
+      ]
+     },
+     {
+      "text": "Custodia Ceresio Sagl",
+      "conf": 0.793,
+      "box": [
+       414,
+       178,
+       792,
+       232
+      ]
+     },
+     {
+      "text": "Eufficio@custodia-ceresio ch",
+      "conf": 0.863,
+      "box": [
+       1502,
+       195,
+       1871,
+       233
+      ]
+     },
+     {
+      "text": "CC",
+      "conf": 0.954,
+      "box": [
+       239,
+       200,
+       349,
+       290
+      ]
+     },
+     {
+      "text": "Via Generale Guisan 66",
+      "conf": 0.987,
+      "box": [
+       418,
+       231,
+       707,
+       264
+      ]
+     },
+     {
+      "text": "WWW custodia-ceresio ch",
+      "conf": 0.536,
+      "box": [
+       1560,
+       232,
+       1870,
+       265
+      ]
+     },
+     {
+      "text": "6815 Melide",
+      "conf": 0.987,
+      "box": [
+       418,
+       269,
+       575,
+       301
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       417,
+       306,
+       525,
+       338
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.979,
+      "box": [
+       1077,
+       476,
+       1382,
+       514
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.989,
+      "box": [
+       1080,
+       521,
+       1265,
+       554
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1078,
+       562,
+       1237,
+       595
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.91,
+      "box": [
+       1078,
+       603,
+       1196,
+       634
+      ]
+     },
+     {
+      "text": "Fattura 0013/2025",
+      "conf": 0.699,
+      "box": [
+       152,
+       842,
+       587,
+       907
+      ]
+     },
+     {
+      "text": "DATA EMISSIONE",
+      "conf": 0.706,
+      "box": [
+       154,
+       952,
+       428,
+       992
+      ]
+     },
+     {
+      "text": "06.02.25",
+      "conf": 0.994,
+      "box": [
+       459,
+       955,
+       586,
+       988
+      ]
+     },
+     {
+      "text": "VS. RIFERIMENTO",
+      "conf": 0.749,
+      "box": [
+       714,
+       951,
+       994,
+       987
+      ]
+     },
+     {
+      "text": "56428/27",
+      "conf": 0.905,
+      "box": [
+       1027,
+       949,
+       1168,
+       987
+      ]
+     },
+     {
+      "text": "DATA ORDINE",
+      "conf": 0.938,
+      "box": [
+       154,
+       1004,
+       373,
+       1040
+      ]
+     },
+     {
+      "text": "12.01.25",
+      "conf": 0.549,
+      "box": [
+       459,
+       1003,
+       584,
+       1034
+      ]
+     },
+     {
+      "text": "DATA CONSEGNA",
+      "conf": 0.785,
+      "box": [
+       714,
+       998,
+       987,
+       1038
+      ]
+     },
+     {
+      "text": "03.02.25",
+      "conf": 0.98,
+      "box": [
+       1038,
+       999,
+       1170,
+       1035
+      ]
+     },
+     {
+      "text": "Spettabile Ditta,",
+      "conf": 0.686,
+      "box": [
+       156,
+       1108,
+       378,
+       1149
+      ]
+     },
+     {
+      "text": "Vi fatturiamo le seguenti prestazioni:",
+      "conf": 0.96,
+      "box": [
+       156,
+       1175,
+       661,
+       1218
+      ]
+     },
+     {
+      "text": "N.",
+      "conf": 0.744,
+      "box": [
+       176,
+       1268,
+       207,
+       1301
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.998,
+      "box": [
+       284,
+       1264,
+       437,
+       1302
+      ]
+     },
+     {
+      "text": "Q.TÀ",
+      "conf": 0.869,
+      "box": [
+       1182,
+       1257,
+       1257,
+       1295
+      ]
+     },
+     {
+      "text": "PREZZO UNITARIO",
+      "conf": 0.998,
+      "box": [
+       1365,
+       1257,
+       1636,
+       1295
+      ]
+     },
+     {
+      "text": "IMPORTO",
+      "conf": 1.0,
+      "box": [
+       1767,
+       1257,
+       1910,
+       1293
+      ]
+     },
+     {
+      "text": "Smaltimento rifiuti industriali assimilabili",
+      "conf": 0.986,
+      "box": [
+       284,
+       1331,
+       843,
+       1369
+      ]
+     },
+     {
+      "text": "1.2t",
+      "conf": 0.998,
+      "box": [
+       1190,
+       1329,
+       1258,
+       1361
+      ]
+     },
+     {
+      "text": "275.00",
+      "conf": 0.998,
+      "box": [
+       1532,
+       1326,
+       1636,
+       1362
+      ]
+     },
+     {
+      "text": "CHF 330.00",
+      "conf": 0.738,
+      "box": [
+       1743,
+       1325,
+       1911,
+       1358
+      ]
+     },
+     {
+      "text": "CUS-703",
+      "conf": 0.851,
+      "box": [
+       285,
+       1373,
+       392,
+       1402
+      ]
+     },
+     {
+      "text": "02.02.25",
+      "conf": 0.686,
+      "box": [
+       176,
+       1421,
+       278,
+       1450
+      ]
+     },
+     {
+      "text": "Bolla n 29205-8",
+      "conf": 0.593,
+      "box": [
+       290,
+       1421,
+       470,
+       1450
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       176,
+       1485,
+       200,
+       1514
+      ]
+     },
+     {
+      "text": "Smaltimento rifiuti industriali assimilabili",
+      "conf": 0.771,
+      "box": [
+       284,
+       1477,
+       845,
+       1515
+      ]
+     },
+     {
+      "text": "18 t",
+      "conf": 0.963,
+      "box": [
+       1201,
+       1478,
+       1260,
+       1507
+      ]
+     },
+     {
+      "text": "275.00",
+      "conf": 0.998,
+      "box": [
+       1532,
+       1474,
+       1636,
+       1510
+      ]
+     },
+     {
+      "text": "CHF 4'950.00",
+      "conf": 0.759,
+      "box": [
+       1719,
+       1472,
+       1912,
+       1508
+      ]
+     },
+     {
+      "text": "CUS-703",
+      "conf": 0.96,
+      "box": [
+       285,
+       1521,
+       394,
+       1553
+      ]
+     },
+     {
+      "text": "23.01.25",
+      "conf": 0.873,
+      "box": [
+       176,
+       1569,
+       280,
+       1596
+      ]
+     },
+     {
+      "text": "Bolla n 22216-5",
+      "conf": 0.89,
+      "box": [
+       290,
+       1567,
+       472,
+       1596
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       181,
+       1632,
+       199,
+       1659
+      ]
+     },
+     {
+      "text": "Smaltimento rifiuti industriali assimilabili",
+      "conf": 0.953,
+      "box": [
+       284,
+       1623,
+       845,
+       1663
+      ]
+     },
+     {
+      "text": "0.85 t",
+      "conf": 0.743,
+      "box": [
+       1172,
+       1619,
+       1265,
+       1661
+      ]
+     },
+     {
+      "text": "275.00",
+      "conf": 0.953,
+      "box": [
+       1535,
+       1622,
+       1635,
+       1655
+      ]
+     },
+     {
+      "text": "CHF 233.75",
+      "conf": 0.882,
+      "box": [
+       1744,
+       1616,
+       1915,
+       1654
+      ]
+     },
+     {
+      "text": "CUS-703",
+      "conf": 0.694,
+      "box": [
+       285,
+       1667,
+       392,
+       1697
+      ]
+     },
+     {
+      "text": "03.02 25",
+      "conf": 0.602,
+      "box": [
+       176,
+       1715,
+       280,
+       1744
+      ]
+     },
+     {
+      "text": "Bolla n 50820-3",
+      "conf": 0.516,
+      "box": [
+       290,
+       1715,
+       472,
+       1744
+      ]
+     },
+     {
+      "text": "Servizio di sicurezza ronda notturna",
+      "conf": 0.812,
+      "box": [
+       287,
+       1774,
+       775,
+       1812
+      ]
+     },
+     {
+      "text": "0.25h",
+      "conf": 0.999,
+      "box": [
+       1168,
+       1769,
+       1263,
+       1805
+      ]
+     },
+     {
+      "text": "77.00",
+      "conf": 0.677,
+      "box": [
+       1553,
+       1768,
+       1635,
+       1799
+      ]
+     },
+     {
+      "text": "CHF 19.25",
+      "conf": 0.617,
+      "box": [
+       1761,
+       1764,
+       1915,
+       1804
+      ]
+     },
+     {
+      "text": "CUS 402",
+      "conf": 0.867,
+      "box": [
+       288,
+       1814,
+       394,
+       1845
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       181,
+       1879,
+       202,
+       1906
+      ]
+     },
+     {
+      "text": "Pulizia a fondo capannone di produzione",
+      "conf": 0.977,
+      "box": [
+       287,
+       1869,
+       844,
+       1911
+      ]
+     },
+     {
+      "text": "8.5 mq",
+      "conf": 0.791,
+      "box": [
+       1160,
+       1871,
+       1260,
+       1904
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.663,
+      "box": [
+       1569,
+       1868,
+       1635,
+       1900
+      ]
+     },
+     {
+      "text": "CHF 25.50",
+      "conf": 0.916,
+      "box": [
+       1762,
+       1865,
+       1915,
+       1901
+      ]
+     },
+     {
+      "text": "CUS-823",
+      "conf": 0.887,
+      "box": [
+       288,
+       1914,
+       394,
+       1946
+      ]
+     },
+     {
+      "text": "Servizio invernale sgombero neve",
+      "conf": 0.811,
+      "box": [
+       287,
+       1972,
+       747,
+       2014
+      ]
+     },
+     {
+      "text": "1a corpo",
+      "conf": 0.998,
+      "box": [
+       1125,
+       1971,
+       1261,
+       2008
+      ]
+     },
+     {
+      "text": "295.00",
+      "conf": 0.962,
+      "box": [
+       1536,
+       1968,
+       1640,
+       2004
+      ]
+     },
+     {
+      "text": "CHF 295.00",
+      "conf": 0.965,
+      "box": [
+       1746,
+       1968,
+       1917,
+       2004
+      ]
+     },
+     {
+      "text": "CUS 226",
+      "conf": 0.726,
+      "box": [
+       288,
+       2015,
+       394,
+       2046
+      ]
+     },
+     {
+      "text": "23.01.25",
+      "conf": 0.685,
+      "box": [
+       178,
+       2065,
+       282,
+       2092
+      ]
+     },
+     {
+      "text": "Bolla n 58325-0",
+      "conf": 0.766,
+      "box": [
+       292,
+       2060,
+       475,
+       2092
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       184,
+       2130,
+       202,
+       2152
+      ]
+     },
+     {
+      "text": "Servizio invernale sgombero neve",
+      "conf": 0.946,
+      "box": [
+       288,
+       2116,
+       750,
+       2164
+      ]
+     },
+     {
+      "text": "1a corpo",
+      "conf": 0.705,
+      "box": [
+       1127,
+       2121,
+       1263,
+       2157
+      ]
+     },
+     {
+      "text": "295.00",
+      "conf": 0.998,
+      "box": [
+       1536,
+       2116,
+       1640,
+       2152
+      ]
+     },
+     {
+      "text": "CHF 295.00",
+      "conf": 0.773,
+      "box": [
+       1746,
+       2114,
+       1917,
+       2150
+      ]
+     },
+     {
+      "text": "CUS 226",
+      "conf": 0.909,
+      "box": [
+       290,
+       2163,
+       397,
+       2192
+      ]
+     },
+     {
+      "text": "03.02 25",
+      "conf": 0.748,
+      "box": [
+       180,
+       2211,
+       282,
+       2240
+      ]
+     },
+     {
+      "text": "Bolla n 65222 3",
+      "conf": 0.569,
+      "box": [
+       294,
+       2211,
+       474,
+       2238
+      ]
+     },
+     {
+      "text": "Servizio invernale sgombero neve",
+      "conf": 0.999,
+      "box": [
+       288,
+       2262,
+       750,
+       2310
+      ]
+     },
+     {
+      "text": "1a corpo",
+      "conf": 0.999,
+      "box": [
+       1130,
+       2267,
+       1263,
+       2303
+      ]
+     },
+     {
+      "text": "295.00",
+      "conf": 0.997,
+      "box": [
+       1537,
+       2264,
+       1639,
+       2297
+      ]
+     },
+     {
+      "text": "CHF 295.00",
+      "conf": 0.67,
+      "box": [
+       1746,
+       2260,
+       1917,
+       2296
+      ]
+     },
+     {
+      "text": "CUS 226",
+      "conf": 0.828,
+      "box": [
+       290,
+       2309,
+       397,
+       2341
+      ]
+     },
+     {
+      "text": "30.01.25",
+      "conf": 0.81,
+      "box": [
+       180,
+       2360,
+       285,
+       2386
+      ]
+     },
+     {
+      "text": "Bolla n 86380-2",
+      "conf": 0.789,
+      "box": [
+       294,
+       2357,
+       474,
+       2386
+      ]
+     },
+     {
+      "text": "Servizio invernale sgombero neve",
+      "conf": 0.838,
+      "box": [
+       289,
+       2413,
+       749,
+       2455
+      ]
+     },
+     {
+      "text": "corpo",
+      "conf": 0.999,
+      "box": [
+       1179,
+       2419,
+       1262,
+       2448
+      ]
+     },
+     {
+      "text": "295.00",
+      "conf": 0.997,
+      "box": [
+       1539,
+       2410,
+       1642,
+       2443
+      ]
+     },
+     {
+      "text": "CHF 295.00",
+      "conf": 0.997,
+      "box": [
+       1749,
+       2407,
+       1919,
+       2444
+      ]
+     },
+     {
+      "text": "CUS-226",
+      "conf": 0.877,
+      "box": [
+       289,
+       2454,
+       400,
+       2490
+      ]
+     },
+     {
+      "text": "31.01.25",
+      "conf": 0.602,
+      "box": [
+       180,
+       2506,
+       285,
+       2533
+      ]
+     },
+     {
+      "text": "Bolla n 60218-2",
+      "conf": 0.572,
+      "box": [
+       294,
+       2503,
+       477,
+       2533
+      ]
+     },
+     {
+      "text": "Custodia Ceresio Sagl",
+      "conf": 0.942,
+      "box": [
+       164,
+       2624,
+       428,
+       2657
+      ]
+     },
+     {
+      "text": "T+41 (0)74 362 75 90",
+      "conf": 0.982,
+      "box": [
+       597,
+       2621,
+       864,
+       2657
+      ]
+     },
+     {
+      "text": "IDMIVA: CHE 201.942.489 IVA",
+      "conf": 0.479,
+      "box": [
+       1108,
+       2618,
+       1470,
+       2649
+      ]
+     },
+     {
+      "text": "Foro competente: Melide",
+      "conf": 0.733,
+      "box": [
+       1629,
+       2614,
+       1935,
+       2650
+      ]
+     },
+     {
+      "text": "Via Generale Guisan 66",
+      "conf": 0.797,
+      "box": [
+       164,
+       2659,
+       440,
+       2688
+      ]
+     },
+     {
+      "text": "Eufficio@custodia-ceresio ch",
+      "conf": 0.994,
+      "box": [
+       601,
+       2656,
+       950,
+       2688
+      ]
+     },
+     {
+      "text": "6815 Melide",
+      "conf": 0.992,
+      "box": [
+       167,
+       2693,
+       314,
+       2724
+      ]
+     },
+     {
+      "text": "Www custodia-ceresio ch",
+      "conf": 0.398,
+      "box": [
+       601,
+       2691,
+       897,
+       2720
+      ]
+     },
+     {
+      "text": "1a",
+      "conf": 0.988,
+      "box": [
+       1127,
+       2412,
+       1182,
+       2448
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "N ARTICOLO Q.TÀ PREZZO UNITARIO IMPORTO",
+     "10 Noleggio cassone 10 m' 1 mese 120.00 CHF 120.00",
+     "CUS-579",
+     "24.01.25 Bolla n 29899-3",
+     "11 Noleggio cassone 10 m' 3 mese 120.00 CHF 360.00",
+     "CUS-579",
+     "02.02.25 Bolla n 66771-0",
+     "12 Noleggio cassone 10 m' 1 mese 120.00 CHF 120.00",
+     "CUS-579",
+     "31.01.25 . Bolla n. 19343-9",
+     "TOTALE ESCL IVA 7'338.50 RIEPILOGO IVA",
+     "IVA IMPONIBILE IVA",
+     "IVA 594.42",
+     "8.109 7338.50 594,42",
+     "TOTALE DA PAGARE CHF 7'932.92",
+     "Condizioni di pagamento: 30 giorni netto",
+     "Vi preghiamo di versare CHF 7'932.92 entro il 08.03.25 sul conto CH68 3121 0602 5126 3437 1.",
+     "Ringraziando per la fiducia; porgiamo distinti saluti.",
+     "Custodia Ceresio Sagl T+41 (0)74 362 75 90 IDMIVA: CHE-201-942.489 IVA Foro competente: Melide.",
+     "Via Generale Guisan 66 Eufficio@custodia-ceresio ch",
+     "6815 Melide WWW custodia-ceresio ch",
+     "Ricevuta Sezione pagamento Conto / Pagabile a",
+     "CH68 3121 0602 5126 3437 1",
+     "Conto / Pagabile a Custodia Ceresio Sagl",
+     "CH68 3121 0602 5126 3437 1 Via Generale Guisan 66",
+     "Custodia Ceresio Sagl CH-6815 Melide",
+     "Via Generale Guisan 66",
+     "CH-6815 Melide Riferimento",
+     "Riferimento 72 61768 09883 47756 52124 92268",
+     "72 61768 09883 47756 52124 92268",
+     "'@ Informazioni supplementari",
+     "Pagabile da Fattura 0013/2025",
+     "Elsinore Research AG",
+     "Austrasse 39 Pagabile da",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Valuta Importo Valuta Importo",
+     "CHF 7 932.92 CHF 7 932.92",
+     "Punto di accettazione"
+    ],
+    "words": [
+     {
+      "text": "N",
+      "conf": 0.916,
+      "box": [
+       144,
+       160,
+       177,
+       193
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.898,
+      "box": [
+       255,
+       156,
+       407,
+       192
+      ]
+     },
+     {
+      "text": "Q.TÀ",
+      "conf": 0.98,
+      "box": [
+       1150,
+       147,
+       1227,
+       188
+      ]
+     },
+     {
+      "text": "PREZZO UNITARIO",
+      "conf": 0.857,
+      "box": [
+       1336,
+       151,
+       1603,
+       184
+      ]
+     },
+     {
+      "text": "IMPORTO",
+      "conf": 0.999,
+      "box": [
+       1735,
+       147,
+       1880,
+       183
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.998,
+      "box": [
+       146,
+       228,
+       187,
+       260
+      ]
+     },
+     {
+      "text": "Noleggio cassone 10 m'",
+      "conf": 0.835,
+      "box": [
+       255,
+       225,
+       592,
+       267
+      ]
+     },
+     {
+      "text": "1 mese",
+      "conf": 0.849,
+      "box": [
+       1124,
+       226,
+       1226,
+       253
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.964,
+      "box": [
+       1502,
+       218,
+       1606,
+       254
+      ]
+     },
+     {
+      "text": "CHF 120.00",
+      "conf": 0.967,
+      "box": [
+       1713,
+       217,
+       1879,
+       250
+      ]
+     },
+     {
+      "text": "CUS-579",
+      "conf": 0.933,
+      "box": [
+       253,
+       265,
+       360,
+       298
+      ]
+     },
+     {
+      "text": "24.01.25",
+      "conf": 0.447,
+      "box": [
+       144,
+       313,
+       248,
+       342
+      ]
+     },
+     {
+      "text": "Bolla n 29899-3",
+      "conf": 0.865,
+      "box": [
+       258,
+       313,
+       440,
+       342
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.998,
+      "box": [
+       146,
+       374,
+       182,
+       404
+      ]
+     },
+     {
+      "text": "Noleggio cassone 10 m'",
+      "conf": 0.942,
+      "box": [
+       255,
+       371,
+       594,
+       414
+      ]
+     },
+     {
+      "text": "3 mese",
+      "conf": 0.731,
+      "box": [
+       1121,
+       368,
+       1228,
+       399
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.996,
+      "box": [
+       1502,
+       364,
+       1606,
+       400
+      ]
+     },
+     {
+      "text": "CHF 360.00",
+      "conf": 0.988,
+      "box": [
+       1712,
+       362,
+       1883,
+       398
+      ]
+     },
+     {
+      "text": "CUS-579",
+      "conf": 0.867,
+      "box": [
+       253,
+       413,
+       362,
+       442
+      ]
+     },
+     {
+      "text": "02.02.25",
+      "conf": 0.759,
+      "box": [
+       146,
+       461,
+       248,
+       490
+      ]
+     },
+     {
+      "text": "Bolla n 66771-0",
+      "conf": 0.971,
+      "box": [
+       260,
+       461,
+       442,
+       488
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       148,
+       521,
+       189,
+       554
+      ]
+     },
+     {
+      "text": "Noleggio cassone 10 m'",
+      "conf": 0.95,
+      "box": [
+       257,
+       517,
+       594,
+       562
+      ]
+     },
+     {
+      "text": "1 mese",
+      "conf": 0.983,
+      "box": [
+       1124,
+       521,
+       1228,
+       547
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.998,
+      "box": [
+       1505,
+       514,
+       1607,
+       547
+      ]
+     },
+     {
+      "text": "CHF 120.00",
+      "conf": 0.754,
+      "box": [
+       1714,
+       510,
+       1883,
+       546
+      ]
+     },
+     {
+      "text": "CUS-579",
+      "conf": 0.834,
+      "box": [
+       256,
+       559,
+       365,
+       591
+      ]
+     },
+     {
+      "text": "31.01.25 . Bolla n. 19343-9",
+      "conf": 0.347,
+      "box": [
+       146,
+       607,
+       442,
+       639
+      ]
+     },
+     {
+      "text": "RIEPILOGO IVA",
+      "conf": 0.875,
+      "box": [
+       1482,
+       676,
+       1681,
+       705
+      ]
+     },
+     {
+      "text": "TOTALE ESCL IVA",
+      "conf": 0.707,
+      "box": [
+       714,
+       689,
+       973,
+       727
+      ]
+     },
+     {
+      "text": "7'338.50",
+      "conf": 0.953,
+      "box": [
+       1287,
+       686,
+       1414,
+       722
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.998,
+      "box": [
+       1530,
+       729,
+       1578,
+       755
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 0.954,
+      "box": [
+       1610,
+       726,
+       1760,
+       755
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.993,
+      "box": [
+       1830,
+       724,
+       1879,
+       753
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 1.0,
+      "box": [
+       714,
+       748,
+       770,
+       784
+      ]
+     },
+     {
+      "text": "594.42",
+      "conf": 0.759,
+      "box": [
+       1310,
+       743,
+       1414,
+       781
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.486,
+      "box": [
+       1503,
+       774,
+       1578,
+       803
+      ]
+     },
+     {
+      "text": "7338.50",
+      "conf": 0.833,
+      "box": [
+       1656,
+       772,
+       1763,
+       803
+      ]
+     },
+     {
+      "text": "594,42",
+      "conf": 0.571,
+      "box": [
+       1793,
+       772,
+       1882,
+       803
+      ]
+     },
+     {
+      "text": "TOTALE DA PAGARE",
+      "conf": 0.898,
+      "box": [
+       714,
+       814,
+       1040,
+       852
+      ]
+     },
+     {
+      "text": "CHF 7'932.92",
+      "conf": 0.602,
+      "box": [
+       1198,
+       812,
+       1414,
+       850
+      ]
+     },
+     {
+      "text": "Condizioni di pagamento: 30 giorni netto",
+      "conf": 0.933,
+      "box": [
+       131,
+       931,
+       686,
+       970
+      ]
+     },
+     {
+      "text": "Vi preghiamo di versare CHF 7'932.92 entro il 08.03.25 sul conto CH68 3121 0602 5126 3437 1.",
+      "conf": 0.795,
+      "box": [
+       130,
+       982,
+       1424,
+       1034
+      ]
+     },
+     {
+      "text": "Ringraziando per la fiducia; porgiamo distinti saluti.",
+      "conf": 0.687,
+      "box": [
+       131,
+       1066,
+       827,
+       1110
+      ]
+     },
+     {
+      "text": "Custodia Ceresio Sagl",
+      "conf": 0.411,
+      "box": [
+       137,
+       1713,
+       399,
+       1744
+      ]
+     },
+     {
+      "text": "T+41 (0)74 362 75 90",
+      "conf": 0.941,
+      "box": [
+       570,
+       1707,
+       839,
+       1745
+      ]
+     },
+     {
+      "text": "IDMIVA: CHE-201-942.489 IVA",
+      "conf": 0.367,
+      "box": [
+       1080,
+       1706,
+       1443,
+       1735
+      ]
+     },
+     {
+      "text": "Foro competente: Melide.",
+      "conf": 0.785,
+      "box": [
+       1602,
+       1701,
+       1908,
+       1739
+      ]
+     },
+     {
+      "text": "Via Generale Guisan 66",
+      "conf": 0.849,
+      "box": [
+       137,
+       1745,
+       415,
+       1776
+      ]
+     },
+     {
+      "text": "Eufficio@custodia-ceresio ch",
+      "conf": 0.792,
+      "box": [
+       571,
+       1743,
+       922,
+       1776
+      ]
+     },
+     {
+      "text": "6815 Melide",
+      "conf": 0.767,
+      "box": [
+       137,
+       1779,
+       287,
+       1811
+      ]
+     },
+     {
+      "text": "WWW custodia-ceresio ch",
+      "conf": 0.85,
+      "box": [
+       573,
+       1777,
+       870,
+       1806
+      ]
+     },
+     {
+      "text": "Ricevuta",
+      "conf": 1.0,
+      "box": [
+       32,
+       1981,
+       184,
+       2022
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.998,
+      "box": [
+       645,
+       1976,
+       967,
+       2021
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.692,
+      "box": [
+       1146,
+       1980,
+       1372,
+       2012
+      ]
+     },
+     {
+      "text": "CH68 3121 0602 5126 3437 1",
+      "conf": 0.775,
+      "box": [
+       1146,
+       2009,
+       1526,
+       2045
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.767,
+      "box": [
+       34,
+       2037,
+       235,
+       2067
+      ]
+     },
+     {
+      "text": "Custodia Ceresio Sagl",
+      "conf": 0.744,
+      "box": [
+       1145,
+       2045,
+       1433,
+       2081
+      ]
+     },
+     {
+      "text": "CH68 3121 0602 5126 3437 1",
+      "conf": 0.88,
+      "box": [
+       33,
+       2066,
+       414,
+       2102
+      ]
+     },
+     {
+      "text": "Via Generale Guisan 66",
+      "conf": 0.998,
+      "box": [
+       1149,
+       2081,
+       1454,
+       2112
+      ]
+     },
+     {
+      "text": "Custodia Ceresio Sagl",
+      "conf": 0.986,
+      "box": [
+       36,
+       2104,
+       321,
+       2137
+      ]
+     },
+     {
+      "text": "CH-6815 Melide",
+      "conf": 1.0,
+      "box": [
+       1148,
+       2114,
+       1357,
+       2150
+      ]
+     },
+     {
+      "text": "Via Generale Guisan 66",
+      "conf": 0.644,
+      "box": [
+       36,
+       2136,
+       342,
+       2169
+      ]
+     },
+     {
+      "text": "CH-6815 Melide",
+      "conf": 0.995,
+      "box": [
+       35,
+       2169,
+       245,
+       2205
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.913,
+      "box": [
+       1149,
+       2181,
+       1294,
+       2210
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.976,
+      "box": [
+       36,
+       2220,
+       166,
+       2247
+      ]
+     },
+     {
+      "text": "72 61768 09883 47756 52124 92268",
+      "conf": 0.989,
+      "box": [
+       1148,
+       2210,
+       1615,
+       2248
+      ]
+     },
+     {
+      "text": "72 61768 09883 47756 52124 92268",
+      "conf": 0.698,
+      "box": [
+       35,
+       2247,
+       503,
+       2285
+      ]
+     },
+     {
+      "text": "'@",
+      "conf": 0.14,
+      "box": [
+       663,
+       2268,
+       721,
+       2322
+      ]
+     },
+     {
+      "text": "Informazioni supplementari",
+      "conf": 0.926,
+      "box": [
+       1148,
+       2274,
+       1486,
+       2314
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.892,
+      "box": [
+       36,
+       2300,
+       168,
+       2329
+      ]
+     },
+     {
+      "text": "Fattura 0013/2025",
+      "conf": 0.799,
+      "box": [
+       1149,
+       2312,
+       1386,
+       2345
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       38,
+       2326,
+       320,
+       2362
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.982,
+      "box": [
+       38,
+       2364,
+       209,
+       2397
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.996,
+      "box": [
+       1147,
+       2375,
+       1298,
+       2414
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.997,
+      "box": [
+       38,
+       2397,
+       236,
+       2433
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.846,
+      "box": [
+       1151,
+       2409,
+       1432,
+       2442
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.992,
+      "box": [
+       1151,
+       2446,
+       1322,
+       2478
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.975,
+      "box": [
+       1150,
+       2477,
+       1348,
+       2513
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       39,
+       2599,
+       113,
+       2626
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       154,
+       2599,
+       246,
+       2630
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       649,
+       2593,
+       730,
+       2622
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.999,
+      "box": [
+       763,
+       2591,
+       869,
+       2627
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       39,
+       2645,
+       104,
+       2677
+      ]
+     },
+     {
+      "text": "7 932.92",
+      "conf": 0.553,
+      "box": [
+       157,
+       2642,
+       273,
+       2675
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.984,
+      "box": [
+       649,
+       2641,
+       714,
+       2670
+      ]
+     },
+     {
+      "text": "7 932.92",
+      "conf": 0.99,
+      "box": [
+       767,
+       2641,
+       886,
+       2672
+      ]
+     },
+     {
+      "text": "Punto di accettazione",
+      "conf": 0.993,
+      "box": [
+       322,
+       2734,
+       559,
+       2761
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

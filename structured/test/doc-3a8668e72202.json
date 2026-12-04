@@ -1,0 +1,2138 @@
+{
+ "document": {
+  "id": "doc-3a8668e72202",
+  "file": "doc-3a8668e72202.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2397,
+     "height": 3197,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2314,
+     "height": 3086,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0017",
+  "issue_date": null,
+  "due_date": "2025-06-13",
+  "order_date": "2025-04-13",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "654269",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Personaldienstleistungen Schnyder AG",
+  "address": {
+   "street": "Luzernerstrasse 108",
+   "postal_code": "8902",
+   "city": "Urdorf",
+   "country": "CH"
+  },
+  "phone": "+41 (0129 577 92 96",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "PER-808",
+   "description": "Vermittlungshonorar Festanstellung 1PA",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "15500.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "15500.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "PER-529",
+   "description": "Temporärmitarbeiter Elektroniker",
+   "quantity": "1",
+   "unit": "h",
+   "unit_price": "81.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "81.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "PER-529",
+   "description": "Temporärmitarbeiter Elektroniker",
+   "quantity": "0.25",
+   "unit": "h",
+   "unit_price": "81.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "20.38",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "PER-529",
+   "description": "Temporärmitarbeiter Elektroniker",
+   "quantity": "80",
+   "unit": "h",
+   "unit_price": "81.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "6520.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "5",
+   "product_code": "PER-529",
+   "description": "Temporärmitarbeiter Elektroniker",
+   "quantity": "8",
+   "unit": "h",
+   "unit_price": "81.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "652.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "22773.88",
+  "total_including_tax": "22773.88",
+  "amount_paid": null,
+  "amount_due": "24618.56"
+ },
+ "payment": {
+  "terms": "Zahlbar innert 45 Tagen netto.",
+  "iban": "CH9329500363451255252",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Personaldienstleistungen Schnyder AG",
+  "reference": null,
+  "additional_information": "Rechnung 2025-0017",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9329500363451255252",
+   "creditor": {
+    "name": "Personaldienstleistungen Schnyder AG",
+    "street": "Luzernerstrasse",
+    "house_number": "108",
+    "postal_code": "8902",
+    "city": "Urdorf",
+    "country": "CH"
+   },
+   "amount": "24618.56",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Rechnung 2025-0017",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Seite 1 von 2",
+   "page": 1,
+   "bbox": [
+    1851,
+    282,
+    2008,
+    311
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T+41 (0129 577 92 96",
+   "page": 1,
+   "bbox": [
+    1653,
+    644,
+    1961,
+    685
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+   "page": 1,
+   "bbox": [
+    403,
+    1557,
+    1366,
+    1606
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mng: Ansatz CHF Gesamtpreis CHF",
+   "page": 1,
+   "bbox": [
+    1417,
+    1635,
+    1996,
+    1682
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 45 Tagen netto.",
+   "page": 1,
+   "bbox": [
+    406,
+    2365,
+    837,
+    2410
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Personaldienstleistungen Schnyder AG T+41 (0129 577 92 96",
+   "page": 1,
+   "bbox": [
+    406,
+    2648,
+    1141,
+    2688
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist",
+   "page": 1,
+   "bbox": [
+    1761,
+    2661,
+    1963,
+    2690
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Konto / Zahlbar an",
+   "page": 2,
+   "bbox": [
+    1296,
+    2011,
+    1519,
+    2052
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1188,
+    881,
+    1517,
+    921
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.956,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1188,
+    921,
+    1387,
+    959
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1188,
+    961,
+    1362,
+    999
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.637,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1188,
+    961,
+    1362,
+    999
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.637,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1189,
+    1002,
+    1313,
+    1033
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1186,
+    1043,
+    1567,
+    1079
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.561,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    399,
+    1328,
+    930,
+    1401
+   ],
+   "raw_text": "Rechnung 2025-0017",
+   "normalized_value": "2025-0017",
+   "confidence": 0.998,
+   "extraction_method": "label_value ('rechnung')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    771,
+    1433,
+    957,
+    1504
+   ],
+   "raw_text": "Fallig am 2025-06-13",
+   "normalized_value": "2025-06-13",
+   "confidence": 0.869,
+   "extraction_method": "label_value:date_dmy ('fallig am')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    401,
+    941,
+    840,
+    982
+   ],
+   "raw_text": "Bestelldatum: 2025-04-13",
+   "normalized_value": "2025-04-13",
+   "confidence": 0.762,
+   "extraction_method": "label_value:date_dmy ('bestelldatum')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    402,
+    988,
+    777,
+    1027
+   ],
+   "raw_text": "Kunden-Nr : 654269",
+   "normalized_value": "654269",
+   "confidence": 0.573,
+   "extraction_method": "label_value ('kunden-nr')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    567,
+    477,
+    1301,
+    537
+   ],
+   "raw_text": "Personaldienstleistungen Schnyder AG",
+   "normalized_value": "Personaldienstleistungen Schnyder AG",
+   "confidence": 0.818,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    566,
+    534,
+    834,
+    572
+   ],
+   "raw_text": "Luzernerstrasse 108",
+   "normalized_value": "Luzernerstrasse 108",
+   "confidence": 0.959,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    566,
+    571,
+    735,
+    610
+   ],
+   "raw_text": "8902 Urdorf",
+   "normalized_value": "8902",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    566,
+    571,
+    735,
+    610
+   ],
+   "raw_text": "8902 Urdorf",
+   "normalized_value": "Urdorf",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    567,
+    607,
+    681,
+    639
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1653,
+    644,
+    1961,
+    685
+   ],
+   "raw_text": "T+41 (0129 577 92 96",
+   "normalized_value": "+41 (0129 577 92 96",
+   "confidence": 0.419,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    423,
+    1693,
+    1996,
+    1739
+   ],
+   "raw_text": "1 PER-808 Vermittlungshonorar Festanstellung 1PA 15'500.00 15500.00",
+   "normalized_value": "15500.00",
+   "confidence": 0.805,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    423,
+    1693,
+    1996,
+    1739
+   ],
+   "raw_text": "1 PER-808 Vermittlungshonorar Festanstellung 1PA 15'500.00 15500.00",
+   "normalized_value": "15500.00",
+   "confidence": 0.805,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    423,
+    1693,
+    1996,
+    1739
+   ],
+   "raw_text": "1 PER-808 Vermittlungshonorar Festanstellung 1PA 15'500.00 15500.00",
+   "normalized_value": "Vermittlungshonorar Festanstellung 1PA",
+   "confidence": 0.805,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    420,
+    1743,
+    1996,
+    1788
+   ],
+   "raw_text": "2 PER-529 Temporärmitarbeiter Elektroniker 1h 81.50 81.50",
+   "normalized_value": "1",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    420,
+    1743,
+    1996,
+    1788
+   ],
+   "raw_text": "2 PER-529 Temporärmitarbeiter Elektroniker 1h 81.50 81.50",
+   "normalized_value": "81.50",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    420,
+    1743,
+    1996,
+    1788
+   ],
+   "raw_text": "2 PER-529 Temporärmitarbeiter Elektroniker 1h 81.50 81.50",
+   "normalized_value": "81.50",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    420,
+    1743,
+    1996,
+    1788
+   ],
+   "raw_text": "2 PER-529 Temporärmitarbeiter Elektroniker 1h 81.50 81.50",
+   "normalized_value": "Temporärmitarbeiter Elektroniker",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    420,
+    1835,
+    1999,
+    1879
+   ],
+   "raw_text": "3 PER-529 Temporärmitarbeiter Elektroniker 0.25h 81.50 20.38",
+   "normalized_value": "0.25",
+   "confidence": 0.656,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    420,
+    1835,
+    1999,
+    1879
+   ],
+   "raw_text": "3 PER-529 Temporärmitarbeiter Elektroniker 0.25h 81.50 20.38",
+   "normalized_value": "81.50",
+   "confidence": 0.656,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    420,
+    1835,
+    1999,
+    1879
+   ],
+   "raw_text": "3 PER-529 Temporärmitarbeiter Elektroniker 0.25h 81.50 20.38",
+   "normalized_value": "20.38",
+   "confidence": 0.656,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    420,
+    1835,
+    1999,
+    1879
+   ],
+   "raw_text": "3 PER-529 Temporärmitarbeiter Elektroniker 0.25h 81.50 20.38",
+   "normalized_value": "Temporärmitarbeiter Elektroniker",
+   "confidence": 0.656,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    521,
+    1928,
+    1995,
+    1969
+   ],
+   "raw_text": "PER-529 Temporärmitarbeiter Elektroniker 80 h 81.50 6520.00",
+   "normalized_value": "80",
+   "confidence": 0.581,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    521,
+    1928,
+    1995,
+    1969
+   ],
+   "raw_text": "PER-529 Temporärmitarbeiter Elektroniker 80 h 81.50 6520.00",
+   "normalized_value": "81.50",
+   "confidence": 0.581,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    521,
+    1928,
+    1995,
+    1969
+   ],
+   "raw_text": "PER-529 Temporärmitarbeiter Elektroniker 80 h 81.50 6520.00",
+   "normalized_value": "6520.00",
+   "confidence": 0.581,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    521,
+    1928,
+    1995,
+    1969
+   ],
+   "raw_text": "PER-529 Temporärmitarbeiter Elektroniker 80 h 81.50 6520.00",
+   "normalized_value": "Temporärmitarbeiter Elektroniker",
+   "confidence": 0.581,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    422,
+    2018,
+    1996,
+    2061
+   ],
+   "raw_text": "5 PER-529 Temporärmitarbeiter Elektroniker 8h 81.50 652.00",
+   "normalized_value": "8",
+   "confidence": 0.831,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    422,
+    2018,
+    1996,
+    2061
+   ],
+   "raw_text": "5 PER-529 Temporärmitarbeiter Elektroniker 8h 81.50 652.00",
+   "normalized_value": "81.50",
+   "confidence": 0.831,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    422,
+    2018,
+    1996,
+    2061
+   ],
+   "raw_text": "5 PER-529 Temporärmitarbeiter Elektroniker 8h 81.50 652.00",
+   "normalized_value": "652.00",
+   "confidence": 0.831,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    422,
+    2018,
+    1996,
+    2061
+   ],
+   "raw_text": "5 PER-529 Temporärmitarbeiter Elektroniker 8h 81.50 652.00",
+   "normalized_value": "Temporärmitarbeiter Elektroniker",
+   "confidence": 0.831,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1297,
+    2033,
+    1672,
+    2086
+   ],
+   "raw_text": "CH93 2950 0363 4512 5525 2",
+   "normalized_value": "CH9329500363451255252",
+   "confidence": 0.838,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    406,
+    2365,
+    837,
+    2410
+   ],
+   "raw_text": "Zahlbar innert 45 Tagen netto.",
+   "normalized_value": "Zahlbar innert 45 Tagen netto.",
+   "confidence": 0.691,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    232,
+    2165,
+    706,
+    2225
+   ],
+   "raw_text": "Personaldienstleistungen Schnyder AG",
+   "normalized_value": "Personaldienstleistungen Schnyder AG",
+   "confidence": 0.97,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1308,
+    2237,
+    1577,
+    2279
+   ],
+   "raw_text": "Rechnung 2025-0017",
+   "normalized_value": "Rechnung 2025-0017",
+   "confidence": 0.833,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    253,
+    2665,
+    1084,
+    2717
+   ],
+   "raw_text": "Wahrung Betrag CHF 24 618.56",
+   "normalized_value": "24618.56",
+   "confidence": 0.666,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    820,
+    2107,
+    1281,
+    2568
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9329500363451255252",
+    "amount": "24618.56",
+    "currency": "CHF",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1241,
+    2140,
+    2009,
+    2179
+   ],
+   "raw_text": "Total exkl MWST 22'773.88",
+   "normalized_value": "22773.88",
+   "confidence": 0.54,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1241,
+    2140,
+    2009,
+    2179
+   ],
+   "raw_text": "Total exkl MWST 22'773.88",
+   "normalized_value": "22773.88",
+   "confidence": 0.54,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "24618.56",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-3a8668e72202.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 38
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 16
+   }
+  ],
+  "unassigned_segments": 33
+ },
+ "raw_ocr": {
+  "id": "doc-3a8668e72202",
+  "file": "doc-3a8668e72202.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1 von 2",
+     "Personaldienstleistungen Schnyder AG",
+     "Luzernerstrasse 108",
+     "8902 Urdorf",
+     "Schweiz",
+     "T+41 (0129 577 92 96",
+     "Mail verkauf@personaldienstleistungen-schnyder ch",
+     "Wwww personaldienstleistungen-schnyder ch",
+     "Periode: 2025-03-01 = 2025-03-31 Elsinore Research AG",
+     "Austrasse 39",
+     "Bestelldatum: 2025-04-13 4052 Basel",
+     "Kunden-Nr : 654269 Schweiz",
+     "Ihre UID: CHE-030.006.295",
+     "Urdorf; 2025-04-29",
+     "Rechnung 2025-0017",
+     "Rechnungsnummer Fallig am",
+     "2025-0017 2025-06-13",
+     "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+     "Pos Art-Nr. Leistung Mng: Ansatz CHF Gesamtpreis CHF",
+     "1 PER-808 Vermittlungshonorar Festanstellung 1PA 15'500.00 15500.00",
+     "2 PER-529 Temporärmitarbeiter Elektroniker 1h 81.50 81.50",
+     "2025-04-08 . Lieforung Nr. 4737742",
+     "3 PER-529 Temporärmitarbeiter Elektroniker 0.25h 81.50 20.38",
+     "2025-04-08 . Lieferung Nr.3880584",
+     "PER-529 Temporärmitarbeiter Elektroniker 80 h 81.50 6520.00",
+     "2025-04-16 - Lieterung Nr. 8942824",
+     "5 PER-529 Temporärmitarbeiter Elektroniker 8h 81.50 652.00",
+     "2025-04-16 - Lieferung Nr. 7162782",
+     "Total exkl MWST 22'773.88",
+     "MWST 8.109 auf 22'773.88 1'844.68",
+     "Totalbetrag CHF 24'618.56",
+     "Zahlbar innert 45 Tagen netto.",
+     "Mit freundlichen Grüssen",
+     "Personaldienstleistungen Schnyder AG T+41 (0129 577 92 96 Gerichtsstand ist",
+     "Luzernerstrasse 108 Mail verkauf@personaldienstleistungen Urdort",
+     "8902 Urdort schnyder ch",
+     "Wwww personaldienstleistungen",
+     "schnyderch"
+    ],
+    "words": [
+     {
+      "text": "Seite 1 von 2",
+      "conf": 0.792,
+      "box": [
+       1851,
+       282,
+       2008,
+       311
+      ]
+     },
+     {
+      "text": "Personaldienstleistungen Schnyder AG",
+      "conf": 0.818,
+      "box": [
+       567,
+       477,
+       1301,
+       537
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.959,
+      "box": [
+       566,
+       534,
+       834,
+       572
+      ]
+     },
+     {
+      "text": "8902 Urdorf",
+      "conf": 0.998,
+      "box": [
+       566,
+       571,
+       735,
+       610
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       567,
+       607,
+       681,
+       639
+      ]
+     },
+     {
+      "text": "T+41 (0129 577 92 96",
+      "conf": 0.419,
+      "box": [
+       1653,
+       644,
+       1961,
+       685
+      ]
+     },
+     {
+      "text": "Mail verkauf@personaldienstleistungen-schnyder ch",
+      "conf": 0.995,
+      "box": [
+       1275,
+       680,
+       1962,
+       728
+      ]
+     },
+     {
+      "text": "Wwww personaldienstleistungen-schnyder ch",
+      "conf": 0.837,
+      "box": [
+       1343,
+       714,
+       1961,
+       758
+      ]
+     },
+     {
+      "text": "Periode:",
+      "conf": 0.992,
+      "box": [
+       402,
+       904,
+       534,
+       936
+      ]
+     },
+     {
+      "text": "2025-03-01 = 2025-03-31",
+      "conf": 0.613,
+      "box": [
+       654,
+       893,
+       1047,
+       932
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.956,
+      "box": [
+       1188,
+       881,
+       1517,
+       921
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1188,
+       921,
+       1387,
+       959
+      ]
+     },
+     {
+      "text": "Bestelldatum:",
+      "conf": 0.762,
+      "box": [
+       401,
+       946,
+       625,
+       982
+      ]
+     },
+     {
+      "text": "2025-04-13",
+      "conf": 0.932,
+      "box": [
+       653,
+       941,
+       840,
+       980
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.637,
+      "box": [
+       1188,
+       961,
+       1362,
+       999
+      ]
+     },
+     {
+      "text": "Kunden-Nr :",
+      "conf": 0.573,
+      "box": [
+       402,
+       994,
+       594,
+       1026
+      ]
+     },
+     {
+      "text": "654269",
+      "conf": 1.0,
+      "box": [
+       654,
+       988,
+       777,
+       1027
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.999,
+      "box": [
+       1189,
+       1002,
+       1313,
+       1033
+      ]
+     },
+     {
+      "text": "Ihre UID: CHE-030.006.295",
+      "conf": 0.561,
+      "box": [
+       1186,
+       1043,
+       1567,
+       1079
+      ]
+     },
+     {
+      "text": "Urdorf; 2025-04-29",
+      "conf": 0.7,
+      "box": [
+       1710,
+       1215,
+       2009,
+       1257
+      ]
+     },
+     {
+      "text": "Rechnung 2025-0017",
+      "conf": 0.998,
+      "box": [
+       399,
+       1328,
+       930,
+       1401
+      ]
+     },
+     {
+      "text": "Rechnungsnummer",
+      "conf": 1.0,
+      "box": [
+       403,
+       1435,
+       707,
+       1476
+      ]
+     },
+     {
+      "text": "Fallig am",
+      "conf": 0.98,
+      "box": [
+       771,
+       1433,
+       922,
+       1474
+      ]
+     },
+     {
+      "text": "2025-0017",
+      "conf": 0.62,
+      "box": [
+       404,
+       1471,
+       572,
+       1509
+      ]
+     },
+     {
+      "text": "2025-06-13",
+      "conf": 0.869,
+      "box": [
+       771,
+       1468,
+       957,
+       1504
+      ]
+     },
+     {
+      "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+      "conf": 0.681,
+      "box": [
+       403,
+       1557,
+       1366,
+       1606
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 0.979,
+      "box": [
+       420,
+       1646,
+       484,
+       1678
+      ]
+     },
+     {
+      "text": "Art-Nr.",
+      "conf": 0.659,
+      "box": [
+       520,
+       1644,
+       632,
+       1681
+      ]
+     },
+     {
+      "text": "Leistung",
+      "conf": 1.0,
+      "box": [
+       677,
+       1642,
+       808,
+       1682
+      ]
+     },
+     {
+      "text": "Ansatz CHF",
+      "conf": 0.884,
+      "box": [
+       1526,
+       1638,
+       1706,
+       1674
+      ]
+     },
+     {
+      "text": "Gesamtpreis CHF",
+      "conf": 0.936,
+      "box": [
+       1733,
+       1635,
+       1996,
+       1671
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.999,
+      "box": [
+       423,
+       1710,
+       440,
+       1732
+      ]
+     },
+     {
+      "text": "PER-808",
+      "conf": 0.883,
+      "box": [
+       519,
+       1700,
+       660,
+       1736
+      ]
+     },
+     {
+      "text": "Vermittlungshonorar Festanstellung",
+      "conf": 0.805,
+      "box": [
+       681,
+       1696,
+       1197,
+       1739
+      ]
+     },
+     {
+      "text": "1PA",
+      "conf": 0.826,
+      "box": [
+       1422,
+       1699,
+       1496,
+       1730
+      ]
+     },
+     {
+      "text": "15'500.00",
+      "conf": 0.941,
+      "box": [
+       1546,
+       1695,
+       1704,
+       1731
+      ]
+     },
+     {
+      "text": "15500.00",
+      "conf": 0.994,
+      "box": [
+       1838,
+       1693,
+       1996,
+       1729
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.997,
+      "box": [
+       420,
+       1751,
+       444,
+       1783
+      ]
+     },
+     {
+      "text": "PER-529",
+      "conf": 0.999,
+      "box": [
+       521,
+       1750,
+       657,
+       1786
+      ]
+     },
+     {
+      "text": "Temporärmitarbeiter Elektroniker",
+      "conf": 0.926,
+      "box": [
+       681,
+       1746,
+       1154,
+       1788
+      ]
+     },
+     {
+      "text": "1h",
+      "conf": 0.53,
+      "box": [
+       1447,
+       1749,
+       1496,
+       1778
+      ]
+     },
+     {
+      "text": "81.50",
+      "conf": 0.473,
+      "box": [
+       1610,
+       1745,
+       1706,
+       1781
+      ]
+     },
+     {
+      "text": "81.50",
+      "conf": 0.654,
+      "box": [
+       1900,
+       1743,
+       1996,
+       1779
+      ]
+     },
+     {
+      "text": "2025-04-08 . Lieforung Nr. 4737742",
+      "conf": 0.387,
+      "box": [
+       419,
+       1795,
+       842,
+       1832
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       420,
+       1841,
+       444,
+       1873
+      ]
+     },
+     {
+      "text": "PER-529",
+      "conf": 0.999,
+      "box": [
+       521,
+       1840,
+       657,
+       1876
+      ]
+     },
+     {
+      "text": "Temporärmitarbeiter Elektroniker",
+      "conf": 0.998,
+      "box": [
+       681,
+       1838,
+       1154,
+       1879
+      ]
+     },
+     {
+      "text": "0.25h",
+      "conf": 0.829,
+      "box": [
+       1398,
+       1835,
+       1499,
+       1871
+      ]
+     },
+     {
+      "text": "81.50",
+      "conf": 0.681,
+      "box": [
+       1610,
+       1835,
+       1706,
+       1874
+      ]
+     },
+     {
+      "text": "20.38",
+      "conf": 0.656,
+      "box": [
+       1903,
+       1835,
+       1999,
+       1871
+      ]
+     },
+     {
+      "text": "2025-04-08 . Lieferung Nr.3880584",
+      "conf": 0.662,
+      "box": [
+       419,
+       1885,
+       842,
+       1922
+      ]
+     },
+     {
+      "text": "PER-529",
+      "conf": 0.993,
+      "box": [
+       521,
+       1930,
+       660,
+       1966
+      ]
+     },
+     {
+      "text": "Temporärmitarbeiter Elektroniker",
+      "conf": 0.907,
+      "box": [
+       681,
+       1930,
+       1154,
+       1969
+      ]
+     },
+     {
+      "text": "80 h",
+      "conf": 0.802,
+      "box": [
+       1426,
+       1928,
+       1499,
+       1966
+      ]
+     },
+     {
+      "text": "81.50",
+      "conf": 0.581,
+      "box": [
+       1610,
+       1928,
+       1706,
+       1964
+      ]
+     },
+     {
+      "text": "6520.00",
+      "conf": 0.986,
+      "box": [
+       1856,
+       1929,
+       1995,
+       1960
+      ]
+     },
+     {
+      "text": "2025-04-16 - Lieterung Nr. 8942824",
+      "conf": 0.348,
+      "box": [
+       419,
+       1973,
+       843,
+       2012
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       422,
+       2024,
+       446,
+       2053
+      ]
+     },
+     {
+      "text": "PER-529",
+      "conf": 0.831,
+      "box": [
+       521,
+       2020,
+       660,
+       2059
+      ]
+     },
+     {
+      "text": "Temporärmitarbeiter Elektroniker",
+      "conf": 0.863,
+      "box": [
+       681,
+       2020,
+       1154,
+       2061
+      ]
+     },
+     {
+      "text": "8h",
+      "conf": 0.888,
+      "box": [
+       1444,
+       2021,
+       1498,
+       2053
+      ]
+     },
+     {
+      "text": "81.50",
+      "conf": 0.998,
+      "box": [
+       1610,
+       2020,
+       1706,
+       2056
+      ]
+     },
+     {
+      "text": "652.00",
+      "conf": 0.976,
+      "box": [
+       1883,
+       2018,
+       1996,
+       2056
+      ]
+     },
+     {
+      "text": "2025-04-16 - Lieferung Nr. 7162782",
+      "conf": 0.361,
+      "box": [
+       419,
+       2067,
+       842,
+       2103
+      ]
+     },
+     {
+      "text": "Total exkl MWST",
+      "conf": 0.899,
+      "box": [
+       1241,
+       2140,
+       1507,
+       2179
+      ]
+     },
+     {
+      "text": "22'773.88",
+      "conf": 0.54,
+      "box": [
+       1850,
+       2140,
+       2009,
+       2176
+      ]
+     },
+     {
+      "text": "MWST 8.109 auf 22'773.88",
+      "conf": 0.674,
+      "box": [
+       1243,
+       2193,
+       1664,
+       2231
+      ]
+     },
+     {
+      "text": "1'844.68",
+      "conf": 0.697,
+      "box": [
+       1869,
+       2192,
+       2011,
+       2235
+      ]
+     },
+     {
+      "text": "Totalbetrag",
+      "conf": 0.998,
+      "box": [
+       1259,
+       2254,
+       1466,
+       2305
+      ]
+     },
+     {
+      "text": "CHF 24'618.56",
+      "conf": 0.412,
+      "box": [
+       1729,
+       2255,
+       1997,
+       2304
+      ]
+     },
+     {
+      "text": "Zahlbar innert 45 Tagen netto.",
+      "conf": 0.691,
+      "box": [
+       406,
+       2365,
+       837,
+       2410
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüssen",
+      "conf": 0.869,
+      "box": [
+       409,
+       2441,
+       765,
+       2479
+      ]
+     },
+     {
+      "text": "Personaldienstleistungen Schnyder AG",
+      "conf": 0.968,
+      "box": [
+       406,
+       2648,
+       847,
+       2688
+      ]
+     },
+     {
+      "text": "T+41 (0129 577 92 96",
+      "conf": 0.545,
+      "box": [
+       874,
+       2653,
+       1141,
+       2685
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist",
+      "conf": 0.566,
+      "box": [
+       1761,
+       2661,
+       1963,
+       2690
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.846,
+      "box": [
+       407,
+       2683,
+       639,
+       2716
+      ]
+     },
+     {
+      "text": "Mail verkauf@personaldienstleistungen",
+      "conf": 0.95,
+      "box": [
+       873,
+       2685,
+       1327,
+       2724
+      ]
+     },
+     {
+      "text": "Urdort",
+      "conf": 0.857,
+      "box": [
+       1761,
+       2693,
+       1848,
+       2722
+      ]
+     },
+     {
+      "text": "8902 Urdort",
+      "conf": 0.971,
+      "box": [
+       407,
+       2716,
+       554,
+       2745
+      ]
+     },
+     {
+      "text": "schnyder ch",
+      "conf": 0.631,
+      "box": [
+       874,
+       2721,
+       1013,
+       2750
+      ]
+     },
+     {
+      "text": "Wwww personaldienstleistungen",
+      "conf": 0.954,
+      "box": [
+       876,
+       2751,
+       1270,
+       2789
+      ]
+     },
+     {
+      "text": "schnyderch",
+      "conf": 0.723,
+      "box": [
+       874,
+       2786,
+       1013,
+       2815
+      ]
+     },
+     {
+      "text": "Mng:",
+      "conf": 0.448,
+      "box": [
+       1417,
+       1637,
+       1499,
+       1682
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Konto / Zahlbar an",
+     "Empfangsschein Zahlteil CH93 2950 0363 4512 5525 2 Personaldienstleistungen Schnyder AG",
+     "Konto / Zahlbar an Luzernerstrasse 108",
+     "CH93 2950 0363 4512 5525 2 Personaldienstleistungen Schnyder AG CH-8902 Urdort",
+     "Luzernerstrasse 108 Zusätzliche Informationen",
+     "CH-8902 Urdort Rechnung 2025-0017",
+     "Zahlbar durch Zahlbar durch",
+     "Elsinore Research AG Elsinore Research AG",
+     "Austrasse 39 Austrasse 39",
+     "CH-4052 Basel CH-4052 Basel",
+     "Wahrung Betrag",
+     "Wahrung Betrag CHF 24 618.56",
+     "CHF 24 618.56",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.863,
+      "box": [
+       1296,
+       2011,
+       1519,
+       2052
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       813,
+       2037,
+       939,
+       2081
+      ]
+     },
+     {
+      "text": "CH93 2950 0363 4512 5525 2",
+      "conf": 0.838,
+      "box": [
+       1297,
+       2033,
+       1672,
+       2086
+      ]
+     },
+     {
+      "text": "Empfangsschein",
+      "conf": 0.999,
+      "box": [
+       227,
+       2057,
+       498,
+       2120
+      ]
+     },
+     {
+      "text": "Personaldienstleistungen Schnyder AG",
+      "conf": 0.892,
+      "box": [
+       1298,
+       2061,
+       1782,
+       2121
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.555,
+      "box": [
+       231,
+       2125,
+       426,
+       2155
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 1.0,
+      "box": [
+       1301,
+       2109,
+       1558,
+       2154
+      ]
+     },
+     {
+      "text": "CH93 2950 0363 4512 5525 2",
+      "conf": 0.929,
+      "box": [
+       231,
+       2140,
+       599,
+       2194
+      ]
+     },
+     {
+      "text": "CH-8902 Urdort",
+      "conf": 0.965,
+      "box": [
+       1304,
+       2145,
+       1505,
+       2186
+      ]
+     },
+     {
+      "text": "Personaldienstleistungen Schnyder AG",
+      "conf": 0.97,
+      "box": [
+       232,
+       2165,
+       706,
+       2225
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.995,
+      "box": [
+       234,
+       2213,
+       487,
+       2257
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.827,
+      "box": [
+       1304,
+       2200,
+       1620,
+       2249
+      ]
+     },
+     {
+      "text": "CH-8902 Urdort",
+      "conf": 0.998,
+      "box": [
+       238,
+       2249,
+       434,
+       2289
+      ]
+     },
+     {
+      "text": "Rechnung 2025-0017",
+      "conf": 0.833,
+      "box": [
+       1308,
+       2237,
+       1577,
+       2279
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.99,
+      "box": [
+       237,
+       2296,
+       392,
+       2333
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.998,
+      "box": [
+       1311,
+       2305,
+       1483,
+       2342
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.995,
+      "box": [
+       240,
+       2319,
+       511,
+       2364
+      ]
+     },
+     {
+      "text": "Research AG",
+      "conf": 1.0,
+      "box": [
+       1416,
+       2331,
+       1589,
+       2373
+      ]
+     },
+     {
+      "text": "Elsinore",
+      "conf": 0.997,
+      "box": [
+       1314,
+       2344,
+       1420,
+       2376
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       242,
+       2360,
+       405,
+       2399
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.996,
+      "box": [
+       1313,
+       2370,
+       1481,
+       2411
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.843,
+      "box": [
+       242,
+       2394,
+       434,
+       2431
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.995,
+      "box": [
+       1315,
+       2403,
+       1511,
+       2445
+      ]
+     },
+     {
+      "text": "Wahrung Betrag",
+      "conf": 0.977,
+      "box": [
+       839,
+       2634,
+       1039,
+       2666
+      ]
+     },
+     {
+      "text": "Wahrung",
+      "conf": 0.978,
+      "box": [
+       253,
+       2670,
+       356,
+       2698
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 0.725,
+      "box": [
+       366,
+       2665,
+       443,
+       2693
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.936,
+      "box": [
+       839,
+       2680,
+       906,
+       2717
+      ]
+     },
+     {
+      "text": "24 618.56",
+      "conf": 0.666,
+      "box": [
+       955,
+       2675,
+       1084,
+       2707
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.845,
+      "box": [
+       256,
+       2709,
+       322,
+       2746
+      ]
+     },
+     {
+      "text": "24 618.56",
+      "conf": 0.797,
+      "box": [
+       369,
+       2703,
+       496,
+       2736
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 0.999,
+      "box": [
+       598,
+       2778,
+       761,
+       2816
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1900 @@
+{
+ "document": {
+  "id": "doc-32367166d7c3",
+  "file": "doc-32367166d7c3.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "000O1",
+  "issue_date": "2025-02-15",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "97.107",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Polonius Treuhand AG",
+  "address": {
+   "street": "Kirchgasse 128",
+   "postal_code": "3014",
+   "city": "Bern",
+   "country": "CH"
+  },
+  "phone": "+41 61 821 59 26",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-840.361.253",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "POL-428",
+   "description": "Buchführung und Abschluss",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "2.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "115.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN403671",
+     "date": "2025-01-24"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "POL-364",
+   "description": "Spesen und Auslagen A = MWST 8.1%",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "1.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "110.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN871280",
+     "date": "2025-01-26"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "7.03",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "340.00",
+  "total_including_tax": "367.54",
+  "amount_paid": null,
+  "amount_due": "367.54"
+ },
+ "payment": {
+  "terms": "Zahlungskonditionen: 20 Tage netto",
+  "iban": "CH5026006005910994948",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Polonius Treuhand AG",
+  "reference": "RF91141170578034",
+  "additional_information": "Rechnung 00001",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH5026006005910994948",
+   "creditor": {
+    "name": "Polonius Treuhand AG",
+    "street": "Kirchgasse",
+    "house_number": "128",
+    "postal_code": "3014",
+    "city": "Bern",
+    "country": "CH"
+   },
+   "amount": "367.54",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF91141170578034",
+   "message": "Rechnung 00001",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "4574113235",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "POL-364",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefon +41 61 821 59 26",
+   "page": 1,
+   "bbox": [
+    1484,
+    232,
+    1844,
+    270
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+   "page": 1,
+   "bbox": [
+    187,
+    983,
+    1222,
+    1038
+   ]
+  },
+  {
+   "category": "other",
+   "text": "zuzüglich MWST 8.1% auf 340.-",
+   "page": 1,
+   "bbox": [
+    1110,
+    1572,
+    1600,
+    1621
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Zahlungskonditionen: 20 Tage netto",
+   "page": 1,
+   "bbox": [
+    199,
+    1771,
+    746,
+    1823
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag.",
+   "page": 1,
+   "bbox": [
+    201,
+    1918,
+    681,
+    1967
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Polonius Treuhand AG Kirchgasse 128 3014 Bern Telefon +41 61 821 59 26 E finanzen@polonius-treuhandch Web www polonius-",
+   "page": 1,
+   "bbox": [
+    226,
+    2670,
+    1861,
+    2724
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 7.03 + tax 340.00 = 347.03, the invoice shows 367.54 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "367.54",
+     "347.03"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 2 line amounts add up to 225.00, the subtotal shows 7.03",
+    "candidates": [
+     "7.03",
+     "225.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    999,
+    508,
+    1341,
+    551
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.921,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1000,
+    552,
+    1206,
+    600
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1005,
+    601,
+    1201,
+    634
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1004,
+    645,
+    1175,
+    683
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1004,
+    645,
+    1175,
+    683
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1002,
+    691,
+    1136,
+    729
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    183,
+    627,
+    667,
+    669
+   ],
+   "raw_text": "Faktura-Nr: 000O1",
+   "normalized_value": "000O1",
+   "confidence": 0.215,
+   "extraction_method": "label_value ('faktura-nr')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    187,
+    677,
+    745,
+    719
+   ],
+   "raw_text": "Datum: 15.02.2025",
+   "normalized_value": "2025-02-15",
+   "confidence": 0.873,
+   "extraction_method": "label_value:date_dmy ('datum')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    182,
+    521,
+    676,
+    563
+   ],
+   "raw_text": "Ihre Kundennummer: 97.107",
+   "normalized_value": "97.107",
+   "confidence": 0.89,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    184,
+    571,
+    770,
+    615
+   ],
+   "raw_text": "4574113235",
+   "normalized_value": "4574113235",
+   "confidence": 0.959,
+   "extraction_method": "label_value ('bestellnummer')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    208,
+    1253,
+    711,
+    1364
+   ],
+   "raw_text": "POL-364 Spesen und Auslagen",
+   "normalized_value": "POL-364",
+   "confidence": 0.565,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    330,
+    248,
+    827,
+    308
+   ],
+   "raw_text": "Polonius Treuhand AG",
+   "normalized_value": "Polonius Treuhand AG",
+   "confidence": 0.997,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    333,
+    352,
+    481,
+    385
+   ],
+   "raw_text": "3014 Bern",
+   "normalized_value": "3014",
+   "confidence": 0.874,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    333,
+    352,
+    481,
+    385
+   ],
+   "raw_text": "3014 Bern",
+   "normalized_value": "Bern",
+   "confidence": 0.874,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    333,
+    393,
+    454,
+    424
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1484,
+    232,
+    1844,
+    270
+   ],
+   "raw_text": "Telefon +41 61 821 59 26",
+   "normalized_value": "+41 61 821 59 26",
+   "confidence": 0.825,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    776,
+    2716,
+    1313,
+    2750
+   ],
+   "raw_text": "CHE-840.361.253",
+   "normalized_value": "CHE-840.361.253",
+   "confidence": 0.645,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Kirchgasse 128",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    208,
+    1253,
+    711,
+    1289
+   ],
+   "raw_text": "24.01.2025 Lieferschein-Nr. DN 403671",
+   "normalized_value": {
+    "number": "DN403671",
+    "date": "2025-01-24"
+   },
+   "confidence": 0.565,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    208,
+    1373,
+    712,
+    1411
+   ],
+   "raw_text": "26.01.2025 Lieferschein-Nr. DN 871280",
+   "normalized_value": {
+    "number": "DN871280",
+    "date": "2025-01-26"
+   },
+   "confidence": 0.717,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    207,
+    1182,
+    1841,
+    1244
+   ],
+   "raw_text": "POL-428 Buchführung und Abschluss 2.00 Stunden 115.00 A 230-",
+   "normalized_value": "2.00",
+   "confidence": 0.971,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    207,
+    1182,
+    1841,
+    1244
+   ],
+   "raw_text": "POL-428 Buchführung und Abschluss 2.00 Stunden 115.00 A 230-",
+   "normalized_value": "115.00",
+   "confidence": 0.971,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    207,
+    1182,
+    1841,
+    1244
+   ],
+   "raw_text": "POL-428 Buchführung und Abschluss 2.00 Stunden 115.00 A 230-",
+   "normalized_value": "Buchführung und Abschluss",
+   "confidence": 0.971,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    209,
+    1301,
+    1841,
+    1364
+   ],
+   "raw_text": "POL-364 Spesen und Auslagen 1.00 Pauschal 110.00 A 110-",
+   "normalized_value": "1.00",
+   "confidence": 0.54,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    209,
+    1301,
+    1841,
+    1364
+   ],
+   "raw_text": "POL-364 Spesen und Auslagen 1.00 Pauschal 110.00 A 110-",
+   "normalized_value": "110.00",
+   "confidence": 0.54,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    209,
+    1301,
+    1841,
+    1364
+   ],
+   "raw_text": "POL-364 Spesen und Auslagen 1.00 Pauschal 110.00 A 110-",
+   "normalized_value": "Spesen und Auslagen A = MWST 8.1%",
+   "confidence": 0.54,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1148,
+    1984,
+    1531,
+    2024
+   ],
+   "raw_text": "CH5O 2600 6005 9109 9494 8",
+   "normalized_value": "CH5026006005910994948",
+   "confidence": 0.453,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1155,
+    2190,
+    1439,
+    2227
+   ],
+   "raw_text": "RF91 1411 7057 8034",
+   "normalized_value": "RF91141170578034",
+   "confidence": 0.815,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    199,
+    1771,
+    746,
+    1823
+   ],
+   "raw_text": "Zahlungskonditionen: 20 Tage netto",
+   "normalized_value": "Zahlungskonditionen: 20 Tage netto",
+   "confidence": 0.799,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1150,
+    2020,
+    1437,
+    2058
+   ],
+   "raw_text": "Polonius Treuhand AG",
+   "normalized_value": "Polonius Treuhand AG",
+   "confidence": 0.656,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1154,
+    2288,
+    1375,
+    2329
+   ],
+   "raw_text": "Rechnung 00001",
+   "normalized_value": "Rechnung 00001",
+   "confidence": 0.919,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    50,
+    2625,
+    870,
+    2667
+   ],
+   "raw_text": "CHF 367.54 CHF 367.54",
+   "normalized_value": "367.54",
+   "confidence": 0.932,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    651,
+    2045,
+    1119,
+    2505
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH5026006005910994948",
+    "amount": "367.54",
+    "currency": "CHF",
+    "reference": "RF91141170578034"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    198,
+    1771,
+    746,
+    1888
+   ],
+   "raw_text": "Zahlungskonditionen: 20 Tage netto Fälligkeitsdatum: 07.03.2025",
+   "normalized_value": "7.03",
+   "confidence": 0.799,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1110,
+    1570,
+    1841,
+    1621
+   ],
+   "raw_text": "zuzüglich MWST 8.1% auf 340.- 27.54",
+   "normalized_value": "340.00",
+   "confidence": 0.646,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "367.54",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "367.54",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-32367166d7c3.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 27
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 23
+ },
+ "raw_ocr": {
+  "id": "doc-32367166d7c3",
+  "file": "doc-32367166d7c3.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Polonius Treuhand AG Telefon +41 61 821 59 26",
+     "E finanzen@polonius-treuhandch",
+     "PT Kirchgasse 128 Web www polonius-treuhandch",
+     "3014 Bern",
+     "Schweiz",
+     "Ihre Kundennummer: 97.107 Elsinore Research AG",
+     "Bestellnummer: 4574113235 Buchhaltung",
+     "Austrasse 39",
+     "Faktura-Nr: 000O1 4052 Basel",
+     "Datum: 15.02.2025 Schweiz",
+     "Rechnung 00001",
+     "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+     "MWST-",
+     "Art Nr: Beschreibung Menge ME Stückpreis Satz Gesamtpreis",
+     "POL-428 Buchführung und Abschluss 2.00 Stunden 115.00 A 230-",
+     "24.01.2025 Lieferschein-Nr. DN 403671",
+     "POL-364 Spesen und Auslagen 1.00 Pauschal 110.00 A 110-",
+     "26.01.2025 Lieferschein-Nr. DN 871280",
+     "A = MWST 8.1%",
+     "Nettobetrag CHF 340-",
+     "zuzüglich MWST 8.1% auf 340.- 27.54",
+     "Totalbetrag CHF 367.54",
+     "Zahlungskonditionen: 20 Tage netto",
+     "Fälligkeitsdatum: 07.03.2025",
+     "Besten Dank für Ihren Auftrag.",
+     "Polonius Treuhand AG Kirchgasse 128 3014 Bern Telefon +41 61 821 59 26 E finanzen@polonius-treuhandch Web www polonius-",
+     "treuhandch UID: CHE-840.361.253 MWST"
+    ],
+    "words": [
+     {
+      "text": "Telefon +41 61 821 59 26",
+      "conf": 0.825,
+      "box": [
+       1484,
+       232,
+       1844,
+       270
+      ]
+     },
+     {
+      "text": "Polonius Treuhand AG",
+      "conf": 0.997,
+      "box": [
+       330,
+       248,
+       827,
+       308
+      ]
+     },
+     {
+      "text": "E finanzen@polonius-treuhandch",
+      "conf": 0.805,
+      "box": [
+       1381,
+       270,
+       1842,
+       313
+      ]
+     },
+     {
+      "text": "PT",
+      "conf": 0.982,
+      "box": [
+       206,
+       308,
+       275,
+       358
+      ]
+     },
+     {
+      "text": "Kirchgasse 128",
+      "conf": 0.956,
+      "box": [
+       332,
+       309,
+       548,
+       350
+      ]
+     },
+     {
+      "text": "Web www polonius-treuhandch",
+      "conf": 0.88,
+      "box": [
+       1394,
+       307,
+       1842,
+       359
+      ]
+     },
+     {
+      "text": "3014 Bern",
+      "conf": 0.874,
+      "box": [
+       333,
+       352,
+       481,
+       385
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.999,
+      "box": [
+       333,
+       393,
+       454,
+       424
+      ]
+     },
+     {
+      "text": "Ihre Kundennummer:",
+      "conf": 0.958,
+      "box": [
+       182,
+       521,
+       533,
+       563
+      ]
+     },
+     {
+      "text": "97.107",
+      "conf": 0.89,
+      "box": [
+       563,
+       522,
+       676,
+       558
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.921,
+      "box": [
+       999,
+       508,
+       1341,
+       551
+      ]
+     },
+     {
+      "text": "Bestellnummer:",
+      "conf": 0.975,
+      "box": [
+       184,
+       579,
+       439,
+       615
+      ]
+     },
+     {
+      "text": "4574113235",
+      "conf": 0.959,
+      "box": [
+       565,
+       571,
+       770,
+       613
+      ]
+     },
+     {
+      "text": "Buchhaltung",
+      "conf": 1.0,
+      "box": [
+       1000,
+       552,
+       1206,
+       600
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1005,
+       601,
+       1201,
+       634
+      ]
+     },
+     {
+      "text": "Faktura-Nr:",
+      "conf": 0.999,
+      "box": [
+       183,
+       631,
+       384,
+       669
+      ]
+     },
+     {
+      "text": "000O1",
+      "conf": 0.215,
+      "box": [
+       563,
+       627,
+       667,
+       665
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1004,
+       645,
+       1175,
+       683
+      ]
+     },
+     {
+      "text": "Datum:",
+      "conf": 0.873,
+      "box": [
+       187,
+       687,
+       308,
+       719
+      ]
+     },
+     {
+      "text": "15.02.2025",
+      "conf": 0.934,
+      "box": [
+       565,
+       677,
+       745,
+       718
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       1002,
+       691,
+       1136,
+       729
+      ]
+     },
+     {
+      "text": "Rechnung 00001",
+      "conf": 0.767,
+      "box": [
+       187,
+       880,
+       679,
+       961
+      ]
+     },
+     {
+      "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+      "conf": 0.908,
+      "box": [
+       187,
+       983,
+       1222,
+       1038
+      ]
+     },
+     {
+      "text": "MWST-",
+      "conf": 0.77,
+      "box": [
+       1490,
+       1066,
+       1615,
+       1104
+      ]
+     },
+     {
+      "text": "Art Nr:",
+      "conf": 0.521,
+      "box": [
+       206,
+       1105,
+       323,
+       1147
+      ]
+     },
+     {
+      "text": "Beschreibung",
+      "conf": 1.0,
+      "box": [
+       364,
+       1103,
+       585,
+       1145
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 1.0,
+      "box": [
+       998,
+       1096,
+       1118,
+       1140
+      ]
+     },
+     {
+      "text": "ME",
+      "conf": 0.999,
+      "box": [
+       1136,
+       1095,
+       1197,
+       1131
+      ]
+     },
+     {
+      "text": "Stückpreis",
+      "conf": 1.0,
+      "box": [
+       1296,
+       1090,
+       1472,
+       1135
+      ]
+     },
+     {
+      "text": "Satz",
+      "conf": 1.0,
+      "box": [
+       1543,
+       1111,
+       1618,
+       1149
+      ]
+     },
+     {
+      "text": "Gesamtpreis",
+      "conf": 1.0,
+      "box": [
+       1636,
+       1086,
+       1842,
+       1128
+      ]
+     },
+     {
+      "text": "POL-428",
+      "conf": 0.987,
+      "box": [
+       207,
+       1203,
+       345,
+       1241
+      ]
+     },
+     {
+      "text": "Buchführung und Abschluss",
+      "conf": 1.0,
+      "box": [
+       365,
+       1195,
+       801,
+       1244
+      ]
+     },
+     {
+      "text": "2.00",
+      "conf": 0.975,
+      "box": [
+       1043,
+       1191,
+       1117,
+       1229
+      ]
+     },
+     {
+      "text": "Stunden",
+      "conf": 1.0,
+      "box": [
+       1136,
+       1188,
+       1271,
+       1230
+      ]
+     },
+     {
+      "text": "115.00",
+      "conf": 0.971,
+      "box": [
+       1360,
+       1187,
+       1471,
+       1225
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1585,
+       1188,
+       1612,
+       1217
+      ]
+     },
+     {
+      "text": "230-",
+      "conf": 0.998,
+      "box": [
+       1753,
+       1182,
+       1841,
+       1220
+      ]
+     },
+     {
+      "text": "24.01.2025",
+      "conf": 0.565,
+      "box": [
+       208,
+       1258,
+       351,
+       1288
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 403671",
+      "conf": 0.773,
+      "box": [
+       362,
+       1253,
+       711,
+       1289
+      ]
+     },
+     {
+      "text": "POL-364",
+      "conf": 0.999,
+      "box": [
+       209,
+       1321,
+       347,
+       1359
+      ]
+     },
+     {
+      "text": "Spesen und Auslagen",
+      "conf": 0.985,
+      "box": [
+       366,
+       1312,
+       699,
+       1364
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.994,
+      "box": [
+       1045,
+       1310,
+       1120,
+       1348
+      ]
+     },
+     {
+      "text": "Pauschal",
+      "conf": 0.992,
+      "box": [
+       1138,
+       1307,
+       1282,
+       1349
+      ]
+     },
+     {
+      "text": "110.00",
+      "conf": 0.886,
+      "box": [
+       1360,
+       1305,
+       1474,
+       1343
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1587,
+       1306,
+       1614,
+       1336
+      ]
+     },
+     {
+      "text": "110-",
+      "conf": 0.54,
+      "box": [
+       1755,
+       1301,
+       1841,
+       1337
+      ]
+     },
+     {
+      "text": "26.01.2025",
+      "conf": 0.993,
+      "box": [
+       208,
+       1375,
+       354,
+       1411
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 871280",
+      "conf": 0.717,
+      "box": [
+       365,
+       1373,
+       712,
+       1404
+      ]
+     },
+     {
+      "text": "A = MWST 8.1%",
+      "conf": 0.555,
+      "box": [
+       199,
+       1455,
+       401,
+       1486
+      ]
+     },
+     {
+      "text": "Nettobetrag",
+      "conf": 1.0,
+      "box": [
+       1111,
+       1516,
+       1300,
+       1558
+      ]
+     },
+     {
+      "text": "CHF 340-",
+      "conf": 0.998,
+      "box": [
+       1676,
+       1511,
+       1839,
+       1547
+      ]
+     },
+     {
+      "text": "zuzüglich MWST 8.1% auf 340.-",
+      "conf": 0.646,
+      "box": [
+       1110,
+       1572,
+       1600,
+       1621
+      ]
+     },
+     {
+      "text": "27.54",
+      "conf": 1.0,
+      "box": [
+       1746,
+       1570,
+       1841,
+       1606
+      ]
+     },
+     {
+      "text": "Totalbetrag",
+      "conf": 1.0,
+      "box": [
+       1112,
+       1646,
+       1322,
+       1697
+      ]
+     },
+     {
+      "text": "CHF 367.54",
+      "conf": 0.683,
+      "box": [
+       1631,
+       1641,
+       1844,
+       1685
+      ]
+     },
+     {
+      "text": "Zahlungskonditionen: 20 Tage netto",
+      "conf": 0.799,
+      "box": [
+       199,
+       1771,
+       746,
+       1823
+      ]
+     },
+     {
+      "text": "Fälligkeitsdatum: 07.03.2025",
+      "conf": 0.981,
+      "box": [
+       198,
+       1836,
+       661,
+       1888
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag.",
+      "conf": 0.711,
+      "box": [
+       201,
+       1918,
+       681,
+       1967
+      ]
+     },
+     {
+      "text": "Polonius Treuhand AG",
+      "conf": 0.916,
+      "box": [
+       226,
+       2691,
+       502,
+       2724
+      ]
+     },
+     {
+      "text": "Kirchgasse 128",
+      "conf": 0.989,
+      "box": [
+       513,
+       2687,
+       704,
+       2723
+      ]
+     },
+     {
+      "text": "3014 Bern",
+      "conf": 0.628,
+      "box": [
+       717,
+       2688,
+       849,
+       2718
+      ]
+     },
+     {
+      "text": "Telefon +41 61 821 59 26",
+      "conf": 0.638,
+      "box": [
+       863,
+       2682,
+       1178,
+       2715
+      ]
+     },
+     {
+      "text": "E finanzen@polonius-treuhandch",
+      "conf": 0.774,
+      "box": [
+       1189,
+       2675,
+       1597,
+       2716
+      ]
+     },
+     {
+      "text": "Web",
+      "conf": 1.0,
+      "box": [
+       1610,
+       2677,
+       1671,
+       2704
+      ]
+     },
+     {
+      "text": "www polonius-",
+      "conf": 0.747,
+      "box": [
+       1670,
+       2670,
+       1861,
+       2711
+      ]
+     },
+     {
+      "text": "treuhandch",
+      "conf": 0.645,
+      "box": [
+       776,
+       2720,
+       927,
+       2750
+      ]
+     },
+     {
+      "text": "UID: CHE-840.361.253 MWST",
+      "conf": 0.737,
+      "box": [
+       939,
+       2716,
+       1313,
+       2747
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH5O 2600 6005 9109 9494 8",
+     "Konto Zahlbar an Polonius Treuhand AG",
+     "CHSO 2600 6005 9109 9494 8 Kirchgasse 128",
+     "Polonius Treuhand AG CH-3014 Bern",
+     "Kirchgasse 128",
+     "CH-3014 Bern Referenz",
+     "RF91 1411 7057 8034",
+     "Referenz",
+     "RF91 1411 7057 8034 Zusätzliche Informationen",
+     "Zahlbar durch Rechnung 00001",
+     "Elsinore Research AG",
+     "Austrasse 39 Zahlbar durch",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 367.54 CHF 367.54",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       645,
+       1960,
+       775,
+       2002
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.669,
+      "box": [
+       1149,
+       1955,
+       1374,
+       1988
+      ]
+     },
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       36,
+       1968,
+       315,
+       2020
+      ]
+     },
+     {
+      "text": "CH5O 2600 6005 9109 9494 8",
+      "conf": 0.453,
+      "box": [
+       1148,
+       1984,
+       1531,
+       2024
+      ]
+     },
+     {
+      "text": "Konto",
+      "conf": 1.0,
+      "box": [
+       39,
+       2033,
+       109,
+       2057
+      ]
+     },
+     {
+      "text": "Zahlbar an",
+      "conf": 0.617,
+      "box": [
+       121,
+       2031,
+       239,
+       2057
+      ]
+     },
+     {
+      "text": "Polonius Treuhand AG",
+      "conf": 0.656,
+      "box": [
+       1150,
+       2020,
+       1437,
+       2058
+      ]
+     },
+     {
+      "text": "CHSO 2600 6005 9109 9494 8",
+      "conf": 0.807,
+      "box": [
+       38,
+       2055,
+       418,
+       2097
+      ]
+     },
+     {
+      "text": "Kirchgasse 128",
+      "conf": 1.0,
+      "box": [
+       1150,
+       2059,
+       1353,
+       2095
+      ]
+     },
+     {
+      "text": "Polonius Treuhand AG",
+      "conf": 0.928,
+      "box": [
+       40,
+       2091,
+       329,
+       2127
+      ]
+     },
+     {
+      "text": "CH-3014 Bern",
+      "conf": 0.978,
+      "box": [
+       1151,
+       2095,
+       1336,
+       2126
+      ]
+     },
+     {
+      "text": "Kirchgasse 128",
+      "conf": 1.0,
+      "box": [
+       40,
+       2128,
+       240,
+       2166
+      ]
+     },
+     {
+      "text": "CH-3014 Bern",
+      "conf": 0.999,
+      "box": [
+       41,
+       2165,
+       225,
+       2195
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       1153,
+       2161,
+       1265,
+       2190
+      ]
+     },
+     {
+      "text": "RF91 1411 7057 8034",
+      "conf": 0.815,
+      "box": [
+       1155,
+       2190,
+       1439,
+       2227
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       41,
+       2213,
+       143,
+       2240
+      ]
+     },
+     {
+      "text": "RF91 1411 7057 8034",
+      "conf": 0.843,
+      "box": [
+       43,
+       2241,
+       324,
+       2274
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.796,
+      "box": [
+       1154,
+       2254,
+       1471,
+       2291
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.988,
+      "box": [
+       43,
+       2291,
+       198,
+       2320
+      ]
+     },
+     {
+      "text": "Rechnung 00001",
+      "conf": 0.919,
+      "box": [
+       1154,
+       2288,
+       1375,
+       2329
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       44,
+       2317,
+       325,
+       2355
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.99,
+      "box": [
+       44,
+       2354,
+       215,
+       2390
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 1.0,
+      "box": [
+       1156,
+       2357,
+       1329,
+       2386
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.999,
+      "box": [
+       45,
+       2392,
+       241,
+       2423
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.829,
+      "box": [
+       1157,
+       2384,
+       1442,
+       2422
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.876,
+      "box": [
+       1158,
+       2424,
+       1329,
+       2455
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1158,
+       2458,
+       1354,
+       2491
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 0.993,
+      "box": [
+       47,
+       2591,
+       153,
+       2622
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       167,
+       2593,
+       244,
+       2619
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.939,
+      "box": [
+       658,
+       2576,
+       864,
+       2612
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       50,
+       2638,
+       113,
+       2667
+      ]
+     },
+     {
+      "text": "367.54",
+      "conf": 0.932,
+      "box": [
+       167,
+       2636,
+       260,
+       2665
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       660,
+       2627,
+       723,
+       2656
+      ]
+     },
+     {
+      "text": "367.54",
+      "conf": 1.0,
+      "box": [
+       776,
+       2625,
+       870,
+       2654
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       406,
+       2723,
+       570,
+       2750
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2749 @@
+{
+ "document": {
+  "id": "doc-4ba9caed87ca",
+  "file": "doc-4ba9caed87ca.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2303,
+     "height": 3071,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2471,
+     "height": 3295,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0007",
+  "issue_date": null,
+  "due_date": "2025-03-26",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Moreau & Fils SNC",
+  "address": {
+   "street": "Chemin des Écoliers 5",
+   "postal_code": "1950",
+   "city": "Sion",
+   "country": "CH"
+  },
+  "phone": "+41(0/33005 2164",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-395.252.547",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": null,
+   "description": "fft Service selon prescriptions du constructeur BUG 35 4",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "940.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "940.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "716845",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "1",
+   "product_code": "BUG 354",
+   "description": "fft Service selon prescriptions du constructeur 2302 2025 BLnsON 911469",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "940.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "940.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG-371",
+   "description": "Main-dœuvre mécanicien",
+   "quantity": "7.5",
+   "unit": "hrs",
+   "unit_price": "120.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "900.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "740905",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG 371",
+   "description": "Main-dœuvre mecanicien",
+   "quantity": "160",
+   "unit": "hrs",
+   "unit_price": "120.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "19200.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "792695",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG 371",
+   "description": "hrs Main-dœuvre mecanicien 02032025 BLn? ON 774558",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "120.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "720.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG 371",
+   "description": "Main-dœuvre mécanicien 2202 2025 Blns ON 791727",
+   "quantity": "75",
+   "unit": "hrs",
+   "unit_price": "120.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "900.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG 371",
+   "description": "Main-dœuvre mécanicien",
+   "quantity": "8",
+   "unit": "hrs",
+   "unit_price": "120.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "960.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "370217",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG 371",
+   "description": "Main-dœuvre mécanicien",
+   "quantity": "24",
+   "unit": "hrs",
+   "unit_price": "120.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "2880.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "829187",
+     "date": null
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "27440.00",
+   "tax_amount": "2222.64"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "27440.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "395252.547",
+  "total_including_tax": "29662.64",
+  "amount_paid": null,
+  "amount_due": "29662.64"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH9731107900178899106",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Moreau & Fils SNC",
+  "reference": "978609327555125582604688518",
+  "additional_information": "Facture 2025-0007",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9731107900178899106",
+   "creditor": {
+    "name": "Moreau & Fils SNC",
+    "street": "Chemin des Écoliers",
+    "house_number": "5",
+    "postal_code": "1950",
+    "city": "Sion",
+    "country": "CH"
+   },
+   "amount": "29662.64",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "978609327555125582604688518",
+   "message": "Facture 2025-0007",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "N' DE COMMANDE 967956",
+   "page": 1,
+   "bbox": [
+    409,
+    647,
+    852,
+    694
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VOTRE CONTACT 5. Blanc",
+   "page": 1,
+   "bbox": [
+    438,
+    697,
+    849,
+    742
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+   "page": 1,
+   "bbox": [
+    292,
+    1072,
+    1409,
+    1136
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable à 14 jours net",
+   "page": 1,
+   "bbox": [
+    272,
+    2682,
+    583,
+    2722
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "line_items[5].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "75 x 120.00 = 9000.00, the line shows 900.00",
+    "candidates": [
+     "900.00",
+     "9000.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 27440.00 + tax 395252.547 = 422692.547, the invoice shows 29662.64 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "29662.64",
+     "422692.547"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 2222.64, the tax total shows 395252.547",
+    "candidates": [
+     "395252.547",
+     "2222.64"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1199,
+    541,
+    1498,
+    586
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.721,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1199,
+    587,
+    1383,
+    627
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.76,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1199,
+    628,
+    1414,
+    670
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.944,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1199,
+    628,
+    1414,
+    670
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.944,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1199,
+    628,
+    1414,
+    670
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.944,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    486,
+    741,
+    898,
+    787
+   ],
+   "raw_text": "RÉF FACTURE 2025-0007",
+   "normalized_value": "2025-0007",
+   "confidence": 0.565,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    273,
+    2740,
+    624,
+    2779
+   ],
+   "raw_text": "ÉCHÉANCE: 26.03.2025",
+   "normalized_value": "2025-03-26",
+   "confidence": 0.898,
+   "extraction_method": "label_value:date_dmy ('echeance')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1001,
+    290,
+    1358,
+    347
+   ],
+   "raw_text": "Moreau & Fils SNC",
+   "normalized_value": "Moreau & Fils SNC",
+   "confidence": 0.967,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1000,
+    347,
+    1272,
+    384
+   ],
+   "raw_text": "Chemin des Écoliers 5",
+   "normalized_value": "Chemin des Écoliers 5",
+   "confidence": 0.793,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    997,
+    385,
+    1179,
+    424
+   ],
+   "raw_text": "CH-1950 Sion",
+   "normalized_value": "1950",
+   "confidence": 0.991,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    997,
+    385,
+    1179,
+    424
+   ],
+   "raw_text": "CH-1950 Sion",
+   "normalized_value": "Sion",
+   "confidence": 0.991,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    1000,
+    347,
+    1272,
+    384
+   ],
+   "raw_text": "Chemin des Écoliers 5",
+   "normalized_value": "CH",
+   "confidence": 0.793,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1717,
+    263,
+    2031,
+    305
+   ],
+   "raw_text": "Tel +41(0/33005 2164",
+   "normalized_value": "+41(0/33005 2164",
+   "confidence": 0.59,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1000,
+    426,
+    1339,
+    468
+   ],
+   "raw_text": "CHE-395.252.547",
+   "normalized_value": "CHE-395.252.547",
+   "confidence": 0.366,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    307,
+    1327,
+    645,
+    1362
+   ],
+   "raw_text": "2502 2025 BLn  DN 716845",
+   "normalized_value": {
+    "number": "716845",
+    "date": null
+   },
+   "confidence": 0.131,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    302,
+    1620,
+    642,
+    1655
+   ],
+   "raw_text": "2802 2025 Bln'DN 740905",
+   "normalized_value": {
+    "number": "740905",
+    "date": null
+   },
+   "confidence": 0.182,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    302,
+    1766,
+    642,
+    1802
+   ],
+   "raw_text": "2802 2025 BLns DN 792695",
+   "normalized_value": {
+    "number": "792695",
+    "date": null
+   },
+   "confidence": 0.189,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    295,
+    2208,
+    635,
+    2241
+   ],
+   "raw_text": "2102 2025 BLn DN 370217",
+   "normalized_value": {
+    "number": "370217",
+    "date": null
+   },
+   "confidence": 0.388,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    293,
+    2357,
+    635,
+    2390
+   ],
+   "raw_text": "2102 2025 BLn DN 829187",
+   "normalized_value": {
+    "number": "829187",
+    "date": null
+   },
+   "confidence": 0.2,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    1146,
+    1209,
+    2021,
+    1262
+   ],
+   "raw_text": "1 fft 940.00 8.1 % 940.00",
+   "normalized_value": "940.00",
+   "confidence": 0.743,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    1146,
+    1209,
+    2021,
+    1262
+   ],
+   "raw_text": "1 fft 940.00 8.1 % 940.00",
+   "normalized_value": "940.00",
+   "confidence": 0.743,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    1146,
+    1209,
+    2021,
+    1262
+   ],
+   "raw_text": "1 fft 940.00 8.1 % 940.00",
+   "normalized_value": "fft Service selon prescriptions du constructeur BUG 35 4",
+   "confidence": 0.743,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    1142,
+    1357,
+    2021,
+    1410
+   ],
+   "raw_text": "1 fft 940.00 8.1 % 940.00",
+   "normalized_value": "940.00",
+   "confidence": 0.549,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    1142,
+    1357,
+    2021,
+    1410
+   ],
+   "raw_text": "1 fft 940.00 8.1 % 940.00",
+   "normalized_value": "940.00",
+   "confidence": 0.549,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    1142,
+    1357,
+    2021,
+    1410
+   ],
+   "raw_text": "1 fft 940.00 8.1 % 940.00",
+   "normalized_value": "fft Service selon prescriptions du constructeur 2302 2025 BLnsON 911469",
+   "confidence": 0.549,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    304,
+    1506,
+    2023,
+    1572
+   ],
+   "raw_text": "Main-dœuvre mécanicien 7.5 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "7.5",
+   "confidence": 0.452,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    304,
+    1506,
+    2023,
+    1572
+   ],
+   "raw_text": "Main-dœuvre mécanicien 7.5 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "120.00",
+   "confidence": 0.452,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    304,
+    1506,
+    2023,
+    1572
+   ],
+   "raw_text": "Main-dœuvre mécanicien 7.5 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "900.00",
+   "confidence": 0.452,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    304,
+    1506,
+    2023,
+    1572
+   ],
+   "raw_text": "Main-dœuvre mécanicien 7.5 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "Main-dœuvre mécanicien",
+   "confidence": 0.452,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    304,
+    1653,
+    2024,
+    1719
+   ],
+   "raw_text": "Main-dœuvre mecanicien 160 hrs 120.00 8.1 % 19'200.00",
+   "normalized_value": "160",
+   "confidence": 0.707,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    304,
+    1653,
+    2024,
+    1719
+   ],
+   "raw_text": "Main-dœuvre mecanicien 160 hrs 120.00 8.1 % 19'200.00",
+   "normalized_value": "120.00",
+   "confidence": 0.707,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    304,
+    1653,
+    2024,
+    1719
+   ],
+   "raw_text": "Main-dœuvre mecanicien 160 hrs 120.00 8.1 % 19'200.00",
+   "normalized_value": "19200.00",
+   "confidence": 0.707,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    304,
+    1653,
+    2024,
+    1719
+   ],
+   "raw_text": "Main-dœuvre mecanicien 160 hrs 120.00 8.1 % 19'200.00",
+   "normalized_value": "Main-dœuvre mecanicien",
+   "confidence": 0.707,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    1186,
+    1804,
+    2023,
+    1850
+   ],
+   "raw_text": "hrs 120.00 8.1 % 720.00",
+   "normalized_value": "120.00",
+   "confidence": 0.671,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    1186,
+    1804,
+    2023,
+    1850
+   ],
+   "raw_text": "hrs 120.00 8.1 % 720.00",
+   "normalized_value": "720.00",
+   "confidence": 0.671,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    1186,
+    1804,
+    2023,
+    1850
+   ],
+   "raw_text": "hrs 120.00 8.1 % 720.00",
+   "normalized_value": "hrs Main-dœuvre mecanicien 02032025 BLn? ON 774558",
+   "confidence": 0.671,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    299,
+    1955,
+    2026,
+    2011
+   ],
+   "raw_text": "Main-dœuvre mécanicien 75 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "75",
+   "confidence": 0.875,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    299,
+    1955,
+    2026,
+    2011
+   ],
+   "raw_text": "Main-dœuvre mécanicien 75 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "120.00",
+   "confidence": 0.875,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    299,
+    1955,
+    2026,
+    2011
+   ],
+   "raw_text": "Main-dœuvre mécanicien 75 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "900.00",
+   "confidence": 0.875,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    299,
+    1955,
+    2026,
+    2011
+   ],
+   "raw_text": "Main-dœuvre mécanicien 75 hrs 120.00 8.1 % 900.00",
+   "normalized_value": "Main-dœuvre mécanicien 2202 2025 Blns ON 791727",
+   "confidence": 0.875,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    299,
+    2106,
+    2026,
+    2158
+   ],
+   "raw_text": "Main-dœuvre mécanicien 8 hrs 120.00 8.1 % 960.00",
+   "normalized_value": "8",
+   "confidence": 0.871,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    299,
+    2106,
+    2026,
+    2158
+   ],
+   "raw_text": "Main-dœuvre mécanicien 8 hrs 120.00 8.1 % 960.00",
+   "normalized_value": "120.00",
+   "confidence": 0.871,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    299,
+    2106,
+    2026,
+    2158
+   ],
+   "raw_text": "Main-dœuvre mécanicien 8 hrs 120.00 8.1 % 960.00",
+   "normalized_value": "960.00",
+   "confidence": 0.871,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    299,
+    2106,
+    2026,
+    2158
+   ],
+   "raw_text": "Main-dœuvre mécanicien 8 hrs 120.00 8.1 % 960.00",
+   "normalized_value": "Main-dœuvre mécanicien",
+   "confidence": 0.871,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    297,
+    2253,
+    2026,
+    2307
+   ],
+   "raw_text": "Main-dœuvre mécanicien 24 hrs 120.00 8.1 % 2'880.00",
+   "normalized_value": "24",
+   "confidence": 0.555,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    297,
+    2253,
+    2026,
+    2307
+   ],
+   "raw_text": "Main-dœuvre mécanicien 24 hrs 120.00 8.1 % 2'880.00",
+   "normalized_value": "120.00",
+   "confidence": 0.555,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    297,
+    2253,
+    2026,
+    2307
+   ],
+   "raw_text": "Main-dœuvre mécanicien 24 hrs 120.00 8.1 % 2'880.00",
+   "normalized_value": "2880.00",
+   "confidence": 0.555,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    297,
+    2253,
+    2026,
+    2307
+   ],
+   "raw_text": "Main-dœuvre mécanicien 24 hrs 120.00 8.1 % 2'880.00",
+   "normalized_value": "Main-dœuvre mécanicien",
+   "confidence": 0.555,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    277,
+    2487,
+    2045,
+    2544
+   ],
+   "raw_text": "TVAÀ8.1 % SUR 27440.00 2*222.64",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "27440.00",
+    "tax_amount": "2222.64"
+   },
+   "confidence": 0.691,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    254,
+    2173,
+    633,
+    2226
+   ],
+   "raw_text": "CH97 3110 7900 1788 9910 6",
+   "normalized_value": "CH9731107900178899106",
+   "confidence": 0.759,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    250,
+    2354,
+    709,
+    2409
+   ],
+   "raw_text": "97 86093 27555 12558 26046 88518",
+   "normalized_value": "978609327555125582604688518",
+   "confidence": 0.836,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    242,
+    2723,
+    1067,
+    2786
+   ],
+   "raw_text": "ChF 29 662.64 Monnaie  Montant",
+   "normalized_value": "29662.64",
+   "confidence": 0.246,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    848,
+    2206,
+    1301,
+    2676
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9731107900178899106",
+    "amount": "29662.64",
+    "currency": "CHF",
+    "reference": "978609327555125582604688518"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Moreau & Fils SNC",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Facture 2025-0007",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    277,
+    2433,
+    2045,
+    2479
+   ],
+   "raw_text": "MONTANT NET 27'440.00",
+   "normalized_value": "27440.00",
+   "confidence": 0.631,
+   "extraction_method": "label_value ('montant net')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1000,
+    426,
+    1339,
+    468
+   ],
+   "raw_text": "Ne TVA: CHE-395.252.547",
+   "normalized_value": "395252.547",
+   "confidence": 0.366,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    277,
+    2562,
+    2043,
+    2609
+   ],
+   "raw_text": "TOTAL CHF 29'662.64",
+   "normalized_value": "29662.64",
+   "confidence": 0.968,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "29662.64",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-4ba9caed87ca.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 47
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 23
+   }
+  ],
+  "unassigned_segments": 24
+ },
+ "raw_ocr": {
+  "id": "doc-4ba9caed87ca",
+  "file": "doc-4ba9caed87ca.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Tel +41(0/33005 2164",
+     "Moreau & Fils SNC E facturation@moreau-fls ch",
+     "Moreau & Fils Chemin des Écoliers 5 Web wwwmoreau-hls ch",
+     "CH-1950 Sion",
+     "Ne TVA: CHE-395.252.547",
+     "Elsinore Research AG",
+     "DATE DE FACTURATION 1203.2025 Austrasse 39",
+     "N' DE COMMANDE 967956 CH-4052 Basel",
+     "VOTRE CONTACT 5. Blanc",
+     "RÉF FACTURE 2025-0007",
+     "Facture",
+     "Madame; Monsieur;",
+     "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+     "QTÉ UNITÉ PRIX UNITAIRE CHF TVA TOTAL CHF",
+     "PRESTATION",
+     "fft 940.00 8.1 % 940.00",
+     "Service selon prescriptions du constructeur 1",
+     "BUG 35 4",
+     "2502 2025 BLn  DN 716845",
+     "Service selon prescriptions du constructeur 1 fft 940.00 8.1 % 940.00",
+     "BUG 354",
+     "2302 2025 BLnsON 911469",
+     "Main-dœuvre mécanicien 7.5 hrs 120.00 8.1 % 900.00",
+     "BUG-371",
+     "2802 2025 Bln'DN 740905",
+     "Main-dœuvre mecanicien 160 hrs 120.00 8.1 % 19'200.00",
+     "BUG 371",
+     "2802 2025 BLns DN 792695",
+     "hrs 120.00 8.1 % 720.00",
+     "Main-dœuvre mecanicien",
+     "BUG 371",
+     "02032025 BLn? ON 774558",
+     "Main-dœuvre mécanicien 75 hrs 120.00 8.1 % 900.00",
+     "BUG 371",
+     "2202 2025 Blns ON 791727",
+     "Main-dœuvre mécanicien 8 hrs 120.00 8.1 % 960.00",
+     "BUG 371",
+     "2102 2025 BLn DN 370217",
+     "Main-dœuvre mécanicien 24 hrs 120.00 8.1 % 2'880.00",
+     "BUG 371",
+     "2102 2025 BLn DN 829187",
+     "MONTANT NET 27'440.00",
+     "TVAÀ8.1 % SUR 27440.00 2*222.64",
+     "TOTAL CHF 29'662.64",
+     "Payable à 14 jours net",
+     "ÉCHÉANCE: 26.03.2025"
+    ],
+    "words": [
+     {
+      "text": "Tel +41(0/33005 2164",
+      "conf": 0.59,
+      "box": [
+       1717,
+       263,
+       2031,
+       305
+      ]
+     },
+     {
+      "text": "Moreau & Fils SNC",
+      "conf": 0.967,
+      "box": [
+       1001,
+       290,
+       1358,
+       347
+      ]
+     },
+     {
+      "text": "E facturation@moreau-fls ch",
+      "conf": 0.819,
+      "box": [
+       1667,
+       299,
+       2031,
+       343
+      ]
+     },
+     {
+      "text": "Chemin des Écoliers 5",
+      "conf": 0.793,
+      "box": [
+       1000,
+       347,
+       1272,
+       384
+      ]
+     },
+     {
+      "text": "Web wwwmoreau-hls ch",
+      "conf": 0.512,
+      "box": [
+       1713,
+       335,
+       2031,
+       377
+      ]
+     },
+     {
+      "text": "Moreau & Fils",
+      "conf": 1.0,
+      "box": [
+       306,
+       359,
+       710,
+       438
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.991,
+      "box": [
+       997,
+       385,
+       1179,
+       424
+      ]
+     },
+     {
+      "text": "Ne TVA: CHE-395.252.547",
+      "conf": 0.366,
+      "box": [
+       1000,
+       426,
+       1339,
+       468
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.721,
+      "box": [
+       1199,
+       541,
+       1498,
+       586
+      ]
+     },
+     {
+      "text": "DATE DE FACTURATION",
+      "conf": 0.948,
+      "box": [
+       338,
+       601,
+       710,
+       652
+      ]
+     },
+     {
+      "text": "1203.2025",
+      "conf": 0.768,
+      "box": [
+       738,
+       597,
+       903,
+       634
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.76,
+      "box": [
+       1199,
+       587,
+       1383,
+       627
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.944,
+      "box": [
+       1199,
+       628,
+       1414,
+       670
+      ]
+     },
+     {
+      "text": "N' DE COMMANDE",
+      "conf": 0.625,
+      "box": [
+       409,
+       649,
+       709,
+       694
+      ]
+     },
+     {
+      "text": "967956",
+      "conf": 0.999,
+      "box": [
+       736,
+       647,
+       852,
+       684
+      ]
+     },
+     {
+      "text": "VOTRE CONTACT",
+      "conf": 0.999,
+      "box": [
+       438,
+       697,
+       709,
+       742
+      ]
+     },
+     {
+      "text": "5. Blanc",
+      "conf": 0.452,
+      "box": [
+       737,
+       698,
+       849,
+       729
+      ]
+     },
+     {
+      "text": "RÉF FACTURE",
+      "conf": 0.67,
+      "box": [
+       486,
+       748,
+       708,
+       787
+      ]
+     },
+     {
+      "text": "2025-0007",
+      "conf": 0.565,
+      "box": [
+       736,
+       741,
+       898,
+       778
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.657,
+      "box": [
+       296,
+       927,
+       486,
+       980
+      ]
+     },
+     {
+      "text": "Madame; Monsieur;",
+      "conf": 0.819,
+      "box": [
+       297,
+       1026,
+       564,
+       1063
+      ]
+     },
+     {
+      "text": "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+      "conf": 0.659,
+      "box": [
+       292,
+       1072,
+       1409,
+       1136
+      ]
+     },
+     {
+      "text": "QTÉ",
+      "conf": 0.994,
+      "box": [
+       1088,
+       1153,
+       1167,
+       1203
+      ]
+     },
+     {
+      "text": "UNITÉ",
+      "conf": 0.999,
+      "box": [
+       1189,
+       1153,
+       1291,
+       1195
+      ]
+     },
+     {
+      "text": "PRIX UNITAIRE CHF",
+      "conf": 0.755,
+      "box": [
+       1374,
+       1148,
+       1671,
+       1191
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.982,
+      "box": [
+       1726,
+       1147,
+       1792,
+       1180
+      ]
+     },
+     {
+      "text": "TOTAL CHF",
+      "conf": 0.784,
+      "box": [
+       1845,
+       1139,
+       2021,
+       1179
+      ]
+     },
+     {
+      "text": "PRESTATION",
+      "conf": 1.0,
+      "box": [
+       308,
+       1176,
+       500,
+       1219
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.999,
+      "box": [
+       1146,
+       1237,
+       1165,
+       1261
+      ]
+     },
+     {
+      "text": "fft",
+      "conf": 0.743,
+      "box": [
+       1188,
+       1231,
+       1230,
+       1262
+      ]
+     },
+     {
+      "text": "940.00",
+      "conf": 0.975,
+      "box": [
+       1563,
+       1215,
+       1674,
+       1257
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.824,
+      "box": [
+       1705,
+       1212,
+       1796,
+       1254
+      ]
+     },
+     {
+      "text": "940.00",
+      "conf": 0.893,
+      "box": [
+       1912,
+       1209,
+       2021,
+       1246
+      ]
+     },
+     {
+      "text": "Service selon prescriptions du constructeur",
+      "conf": 0.992,
+      "box": [
+       305,
+       1236,
+       887,
+       1285
+      ]
+     },
+     {
+      "text": "BUG 35 4",
+      "conf": 0.495,
+      "box": [
+       307,
+       1286,
+       424,
+       1319
+      ]
+     },
+     {
+      "text": "2502 2025",
+      "conf": 0.851,
+      "box": [
+       307,
+       1332,
+       438,
+       1362
+      ]
+     },
+     {
+      "text": "BLn  DN 716845",
+      "conf": 0.131,
+      "box": [
+       449,
+       1327,
+       645,
+       1360
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1142,
+       1380,
+       1168,
+       1408
+      ]
+     },
+     {
+      "text": "fft",
+      "conf": 0.985,
+      "box": [
+       1188,
+       1378,
+       1230,
+       1410
+      ]
+     },
+     {
+      "text": "940.00",
+      "conf": 0.963,
+      "box": [
+       1564,
+       1365,
+       1673,
+       1402
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.563,
+      "box": [
+       1708,
+       1362,
+       1795,
+       1399
+      ]
+     },
+     {
+      "text": "940.00",
+      "conf": 0.549,
+      "box": [
+       1912,
+       1357,
+       2021,
+       1395
+      ]
+     },
+     {
+      "text": "Service selon prescriptions du constructeur",
+      "conf": 0.862,
+      "box": [
+       304,
+       1384,
+       886,
+       1429
+      ]
+     },
+     {
+      "text": "BUG 354",
+      "conf": 0.668,
+      "box": [
+       307,
+       1433,
+       422,
+       1463
+      ]
+     },
+     {
+      "text": "2302 2025",
+      "conf": 0.742,
+      "box": [
+       305,
+       1478,
+       436,
+       1509
+      ]
+     },
+     {
+      "text": "BLnsON 911469",
+      "conf": 0.141,
+      "box": [
+       446,
+       1476,
+       645,
+       1506
+      ]
+     },
+     {
+      "text": "7.5",
+      "conf": 0.452,
+      "box": [
+       1115,
+       1523,
+       1169,
+       1560
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 0.999,
+      "box": [
+       1186,
+       1522,
+       1238,
+       1554
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.549,
+      "box": [
+       1564,
+       1513,
+       1673,
+       1551
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.873,
+      "box": [
+       1708,
+       1511,
+       1795,
+       1548
+      ]
+     },
+     {
+      "text": "900.00",
+      "conf": 0.952,
+      "box": [
+       1912,
+       1506,
+       2023,
+       1543
+      ]
+     },
+     {
+      "text": "Main-dœuvre mécanicien",
+      "conf": 0.663,
+      "box": [
+       304,
+       1531,
+       653,
+       1572
+      ]
+     },
+     {
+      "text": "BUG-371",
+      "conf": 0.77,
+      "box": [
+       304,
+       1576,
+       418,
+       1613
+      ]
+     },
+     {
+      "text": "2802 2025",
+      "conf": 0.625,
+      "box": [
+       302,
+       1625,
+       436,
+       1655
+      ]
+     },
+     {
+      "text": "Bln'DN 740905",
+      "conf": 0.182,
+      "box": [
+       444,
+       1620,
+       642,
+       1653
+      ]
+     },
+     {
+      "text": "160",
+      "conf": 0.999,
+      "box": [
+       1103,
+       1669,
+       1169,
+       1707
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 1.0,
+      "box": [
+       1183,
+       1668,
+       1240,
+       1705
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.953,
+      "box": [
+       1563,
+       1659,
+       1674,
+       1700
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.825,
+      "box": [
+       1708,
+       1660,
+       1795,
+       1697
+      ]
+     },
+     {
+      "text": "19'200.00",
+      "conf": 0.707,
+      "box": [
+       1870,
+       1653,
+       2024,
+       1695
+      ]
+     },
+     {
+      "text": "Main-dœuvre mecanicien",
+      "conf": 0.774,
+      "box": [
+       304,
+       1678,
+       653,
+       1719
+      ]
+     },
+     {
+      "text": "BUG 371",
+      "conf": 0.664,
+      "box": [
+       301,
+       1722,
+       418,
+       1759
+      ]
+     },
+     {
+      "text": "2802 2025",
+      "conf": 0.858,
+      "box": [
+       302,
+       1771,
+       434,
+       1802
+      ]
+     },
+     {
+      "text": "BLns DN 792695",
+      "conf": 0.189,
+      "box": [
+       444,
+       1766,
+       642,
+       1799
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 0.999,
+      "box": [
+       1186,
+       1817,
+       1238,
+       1850
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.684,
+      "box": [
+       1563,
+       1807,
+       1674,
+       1849
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.963,
+      "box": [
+       1708,
+       1809,
+       1795,
+       1846
+      ]
+     },
+     {
+      "text": "720.00",
+      "conf": 0.671,
+      "box": [
+       1914,
+       1804,
+       2023,
+       1841
+      ]
+     },
+     {
+      "text": "Main-dœuvre mecanicien",
+      "conf": 0.783,
+      "box": [
+       301,
+       1828,
+       651,
+       1865
+      ]
+     },
+     {
+      "text": "BUG 371",
+      "conf": 0.844,
+      "box": [
+       300,
+       1870,
+       414,
+       1902
+      ]
+     },
+     {
+      "text": "02032025",
+      "conf": 0.876,
+      "box": [
+       298,
+       1918,
+       431,
+       1948
+      ]
+     },
+     {
+      "text": "BLn? ON 774558",
+      "conf": 0.177,
+      "box": [
+       442,
+       1913,
+       640,
+       1946
+      ]
+     },
+     {
+      "text": "Main-dœuvre mécanicien",
+      "conf": 0.952,
+      "box": [
+       299,
+       1974,
+       648,
+       2011
+      ]
+     },
+     {
+      "text": "75",
+      "conf": 0.999,
+      "box": [
+       1113,
+       1965,
+       1167,
+       2002
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 1.0,
+      "box": [
+       1185,
+       1965,
+       1239,
+       2002
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.875,
+      "box": [
+       1564,
+       1960,
+       1673,
+       1997
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.929,
+      "box": [
+       1708,
+       1957,
+       1798,
+       1995
+      ]
+     },
+     {
+      "text": "900.00",
+      "conf": 0.895,
+      "box": [
+       1914,
+       1955,
+       2026,
+       1992
+      ]
+     },
+     {
+      "text": "BUG 371",
+      "conf": 0.947,
+      "box": [
+       298,
+       2016,
+       412,
+       2049
+      ]
+     },
+     {
+      "text": "2202 2025",
+      "conf": 0.802,
+      "box": [
+       298,
+       2064,
+       431,
+       2094
+      ]
+     },
+     {
+      "text": "Blns ON 791727",
+      "conf": 0.156,
+      "box": [
+       439,
+       2062,
+       638,
+       2092
+      ]
+     },
+     {
+      "text": "Main-dœuvre mécanicien",
+      "conf": 0.871,
+      "box": [
+       299,
+       2121,
+       648,
+       2158
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       1138,
+       2117,
+       1163,
+       2147
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 1.0,
+      "box": [
+       1185,
+       2113,
+       1239,
+       2151
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.961,
+      "box": [
+       1564,
+       2109,
+       1673,
+       2146
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.916,
+      "box": [
+       1708,
+       2109,
+       1798,
+       2146
+      ]
+     },
+     {
+      "text": "960.00",
+      "conf": 0.97,
+      "box": [
+       1914,
+       2106,
+       2026,
+       2143
+      ]
+     },
+     {
+      "text": "BUG 371",
+      "conf": 0.872,
+      "box": [
+       297,
+       2161,
+       411,
+       2199
+      ]
+     },
+     {
+      "text": "2102 2025",
+      "conf": 0.494,
+      "box": [
+       295,
+       2213,
+       429,
+       2241
+      ]
+     },
+     {
+      "text": "BLn DN 370217",
+      "conf": 0.388,
+      "box": [
+       439,
+       2208,
+       635,
+       2238
+      ]
+     },
+     {
+      "text": "Main-dœuvre mécanicien",
+      "conf": 0.741,
+      "box": [
+       297,
+       2269,
+       646,
+       2307
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 0.99,
+      "box": [
+       1118,
+       2266,
+       1163,
+       2298
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 0.997,
+      "box": [
+       1186,
+       2266,
+       1235,
+       2296
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.675,
+      "box": [
+       1564,
+       2260,
+       1673,
+       2297
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.755,
+      "box": [
+       1708,
+       2257,
+       1798,
+       2295
+      ]
+     },
+     {
+      "text": "2'880.00",
+      "conf": 0.555,
+      "box": [
+       1889,
+       2253,
+       2026,
+       2295
+      ]
+     },
+     {
+      "text": "BUG 371",
+      "conf": 0.815,
+      "box": [
+       295,
+       2311,
+       410,
+       2344
+      ]
+     },
+     {
+      "text": "2102 2025",
+      "conf": 0.906,
+      "box": [
+       293,
+       2359,
+       426,
+       2390
+      ]
+     },
+     {
+      "text": "BLn DN 829187",
+      "conf": 0.2,
+      "box": [
+       437,
+       2357,
+       635,
+       2387
+      ]
+     },
+     {
+      "text": "MONTANT NET",
+      "conf": 0.904,
+      "box": [
+       277,
+       2442,
+       507,
+       2479
+      ]
+     },
+     {
+      "text": "27'440.00",
+      "conf": 0.631,
+      "box": [
+       1888,
+       2433,
+       2045,
+       2470
+      ]
+     },
+     {
+      "text": "TVAÀ8.1 % SUR 27440.00",
+      "conf": 0.691,
+      "box": [
+       277,
+       2497,
+       663,
+       2539
+      ]
+     },
+     {
+      "text": "2*222.64",
+      "conf": 0.752,
+      "box": [
+       1904,
+       2487,
+       2045,
+       2544
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 0.999,
+      "box": [
+       277,
+       2572,
+       391,
+       2609
+      ]
+     },
+     {
+      "text": "CHF 29'662.64",
+      "conf": 0.968,
+      "box": [
+       1794,
+       2562,
+       2043,
+       2602
+      ]
+     },
+     {
+      "text": "Payable à 14 jours net",
+      "conf": 0.84,
+      "box": [
+       272,
+       2682,
+       583,
+       2722
+      ]
+     },
+     {
+      "text": "ÉCHÉANCE: 26.03.2025",
+      "conf": 0.898,
+      "box": [
+       273,
+       2740,
+       624,
+       2779
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Meilleures salutations",
+     "Forjndque : Sion",
+     "Récépisse Section paiement",
+     "Compte / Payable Compte / Payable",
+     "CH97 3110 7900 1788 9910 6 CH97 3110 7900 1788 9910 6",
+     "Moreau & Fils SNC Moreau & Fils SNC",
+     "Chemin des Écoliers 5 Chemin des Ecoliers 5",
+     "CH-1950 Sion CH-1950 Sion",
+     "Reicrence 97 86093 27555 12558 26046 88518 848608s =",
+     "27555 12558 26046 88518",
+     "Payable par",
+     "Elsinore Research AG Intormations supplémentaires",
+     "Austrasse 39 Facture 2025-0007",
+     "CH-4052 Basel",
+     "Payable par",
+     "Elsinore Research AG",
+     "Austasse 39",
+     "CH-4052 Basel",
+     "Monnale Montant",
+     "Monnaie  Montant",
+     "ChF 29 662.64",
+     "ChF 29 662.64",
+     "Point de dcpot"
+    ],
+    "words": [
+     {
+      "text": "Meilleures salutations",
+      "conf": 0.962,
+      "box": [
+       398,
+       373,
+       700,
+       426
+      ]
+     },
+     {
+      "text": "Forjndque : Sion",
+      "conf": 0.623,
+      "box": [
+       396,
+       450,
+       595,
+       488
+      ]
+     },
+     {
+      "text": "Récépisse",
+      "conf": 0.878,
+      "box": [
+       259,
+       2093,
+       433,
+       2137
+      ]
+     },
+     {
+      "text": "Section paiement",
+      "conf": 0.897,
+      "box": [
+       854,
+       2114,
+       1139,
+       2164
+      ]
+     },
+     {
+      "text": "Compte / Payable",
+      "conf": 0.97,
+      "box": [
+       255,
+       2145,
+       450,
+       2188
+      ]
+     },
+     {
+      "text": "Compte / Payable",
+      "conf": 0.955,
+      "box": [
+       1344,
+       2143,
+       1561,
+       2186
+      ]
+     },
+     {
+      "text": "CH97 3110 7900 1788 9910 6",
+      "conf": 0.759,
+      "box": [
+       254,
+       2173,
+       633,
+       2226
+      ]
+     },
+     {
+      "text": "CH97 3110 7900 1788 9910 6",
+      "conf": 0.85,
+      "box": [
+       1345,
+       2174,
+       1718,
+       2224
+      ]
+     },
+     {
+      "text": "Moreau & Fils SNC",
+      "conf": 0.673,
+      "box": [
+       255,
+       2210,
+       497,
+       2253
+      ]
+     },
+     {
+      "text": "Moreau & Fils SNC",
+      "conf": 0.923,
+      "box": [
+       1344,
+       2210,
+       1588,
+       2252
+      ]
+     },
+     {
+      "text": "Chemin des Écoliers 5",
+      "conf": 0.763,
+      "box": [
+       253,
+       2243,
+       539,
+       2293
+      ]
+     },
+     {
+      "text": "Chemin des",
+      "conf": 0.999,
+      "box": [
+       1342,
+       2241,
+       1499,
+       2283
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.997,
+      "box": [
+       1603,
+       2259,
+       1623,
+       2285
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.955,
+      "box": [
+       253,
+       2275,
+       435,
+       2317
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.698,
+      "box": [
+       1342,
+       2275,
+       1524,
+       2315
+      ]
+     },
+     {
+      "text": "Reicrence",
+      "conf": 0.608,
+      "box": [
+       250,
+       2324,
+       369,
+       2361
+      ]
+     },
+     {
+      "text": "97 86093 27555 12558 26046 88518",
+      "conf": 0.836,
+      "box": [
+       250,
+       2354,
+       709,
+       2409
+      ]
+     },
+     {
+      "text": "848608s =",
+      "conf": 0.091,
+      "box": [
+       1338,
+       2337,
+       1474,
+       2413
+      ]
+     },
+     {
+      "text": "27555 12558 26046 88518",
+      "conf": 0.951,
+      "box": [
+       1459,
+       2374,
+       1798,
+       2424
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.848,
+      "box": [
+       250,
+       2405,
+       383,
+       2437
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.997,
+      "box": [
+       248,
+       2432,
+       528,
+       2477
+      ]
+     },
+     {
+      "text": "Intormations supplémentaires",
+      "conf": 0.77,
+      "box": [
+       1336,
+       2436,
+       1701,
+       2484
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.948,
+      "box": [
+       247,
+       2467,
+       420,
+       2508
+      ]
+     },
+     {
+      "text": "Facture 2025-0007",
+      "conf": 0.743,
+      "box": [
+       1340,
+       2470,
+       1578,
+       2511
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.709,
+      "box": [
+       246,
+       2502,
+       443,
+       2541
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.998,
+      "box": [
+       1337,
+       2535,
+       1486,
+       2572
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       1337,
+       2566,
+       1617,
+       2611
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.975,
+      "box": [
+       1337,
+       2601,
+       1506,
+       2642
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.894,
+      "box": [
+       1337,
+       2632,
+       1533,
+       2676
+      ]
+     },
+     {
+      "text": "Monnale",
+      "conf": 0.617,
+      "box": [
+       240,
+       2699,
+       341,
+       2735
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.961,
+      "box": [
+       360,
+       2708,
+       455,
+       2737
+      ]
+     },
+     {
+      "text": "Monnaie  Montant",
+      "conf": 0.826,
+      "box": [
+       840,
+       2723,
+       1067,
+       2766
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.246,
+      "box": [
+       242,
+       2745,
+       305,
+       2777
+      ]
+     },
+     {
+      "text": "29 662.64",
+      "conf": 0.706,
+      "box": [
+       357,
+       2749,
+       489,
+       2786
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.279,
+      "box": [
+       842,
+       2771,
+       908,
+       2803
+      ]
+     },
+     {
+      "text": "29 662.64",
+      "conf": 0.58,
+      "box": [
+       957,
+       2775,
+       1089,
+       2812
+      ]
+     },
+     {
+      "text": "Point de dcpot",
+      "conf": 0.462,
+      "box": [
+       591,
+       2852,
+       754,
+       2889
+      ]
+     },
+     {
+      "text": "Ecoliers",
+      "conf": 0.805,
+      "box": [
+       1492,
+       2244,
+       1606,
+       2293
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

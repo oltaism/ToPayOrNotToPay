@@ -1,0 +1,1946 @@
+{
+ "document": {
+  "id": "doc-38ea5daac3c7",
+  "file": "doc-38ea5daac3c7.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0052/2025",
+  "issue_date": "2025-10-18",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "Particulars"
+ },
+ "supplier": {
+  "name": "Lee Precision Ltd",
+  "address": {
+   "street": "Castle Street 86",
+   "postal_code": null,
+   "city": null,
+   "country": "IE"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-147.011.230",
+  "company_id": "IE4417470W"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "KUN-743",
+   "description": "Window cleaning 6 . 00 hr",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "63.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "381.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-371364",
+     "date": "2025-10-06"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-743",
+   "description": "Window cleaning 5",
+   "quantity": "00",
+   "unit": "hrs",
+   "unit_price": "63.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "317.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-131150",
+     "date": "2025-10-07"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-743",
+   "description": "Window cleaning 10 . 63 .5",
+   "quantity": "00",
+   "unit": "hrs",
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "635.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-704866",
+     "date": "2025-10-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-743",
+   "description": "Window cleaning",
+   "quantity": "160.00",
+   "unit": "hrs",
+   "unit_price": "63.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "160.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-188274",
+     "date": "2025-10-06"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "11493.50",
+  "total_including_tax": "12424.47",
+  "amount_paid": null,
+  "amount_due": "12424.47"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "NL78WWXL3382595257",
+  "bic": "WWXLNLZF",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-992106",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-371364",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-131150",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +353 (0)13 298 4515",
+   "page": 1,
+   "bbox": [
+    1516,
+    268,
+    1915,
+    306
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Website www lee-precision ie",
+   "page": 1,
+   "bbox": [
+    1536,
+    344,
+    1912,
+    382
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    143,
+    1163,
+    422,
+    1202
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Please find below our invoice for the following:",
+   "page": 1,
+   "bbox": [
+    139,
+    1236,
+    809,
+    1284
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Registered office: Cork",
+   "page": 1,
+   "bbox": [
+    1658,
+    2645,
+    1930,
+    2677
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 2,
+   "bbox": [
+    163,
+    208,
+    580,
+    249
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email finance@lee-precisionie"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 63.50 = 0.00, the line shows 317.50",
+    "candidates": [
+     "317.50",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.19 = 0.00, the line shows 635.00",
+    "candidates": [
+     "635.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "160.00 x 63.50 = 10160.00, the line shows 160.00",
+    "candidates": [
+     "160.00",
+     "10160.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    149,
+    548,
+    471,
+    590
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.732,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    150,
+    595,
+    453,
+    633
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.894,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    150,
+    636,
+    344,
+    669
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    147,
+    677,
+    363,
+    713
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.903,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    147,
+    677,
+    363,
+    713
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.903,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    147,
+    677,
+    363,
+    713
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.903,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    140,
+    1018,
+    311,
+    1099
+   ],
+   "raw_text": "Invoice # 0052/2025",
+   "normalized_value": "0052/2025",
+   "confidence": 0.881,
+   "extraction_method": "label_value ('invoice #')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    379,
+    1023,
+    593,
+    1100
+   ],
+   "raw_text": "Date of issue 18/10/2025",
+   "normalized_value": "2025-10-18",
+   "confidence": 0.673,
+   "extraction_method": "label_value:date_dmy ('date of issue')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    138,
+    1305,
+    780,
+    1424
+   ],
+   "raw_text": "Your contact L Flynn Dispatch note LS-992106 Particulars",
+   "normalized_value": "Particulars",
+   "confidence": 0.985,
+   "extraction_method": "label_value ('contact')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 1 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    138,
+    1305,
+    780,
+    1346
+   ],
+   "raw_text": "LS-992106",
+   "normalized_value": "LS-992106",
+   "confidence": 0.985,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    150,
+    1543,
+    587,
+    1581
+   ],
+   "raw_text": "LS-371364",
+   "normalized_value": "LS-371364",
+   "confidence": 0.885,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    148,
+    1693,
+    570,
+    1724
+   ],
+   "raw_text": "LS-131150",
+   "normalized_value": "LS-131150",
+   "confidence": 0.625,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    933,
+    266,
+    1286,
+    311
+   ],
+   "raw_text": "Lee Precision Ltd",
+   "normalized_value": "Lee Precision Ltd",
+   "confidence": 0.694,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    932,
+    320,
+    1144,
+    352
+   ],
+   "raw_text": "86 Castle Street",
+   "normalized_value": "Castle Street 86",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "IE",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1133,
+    2567,
+    1443,
+    2600
+   ],
+   "raw_text": "CHE-147.011.230",
+   "normalized_value": "CHE-147.011.230",
+   "confidence": 0.652,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 1,
+   "bbox": [
+    1658,
+    2576,
+    1891,
+    2607
+   ],
+   "raw_text": "VAT No. IE4417470W",
+   "normalized_value": "IE4417470W",
+   "confidence": 0.534,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    150,
+    1543,
+    587,
+    1581
+   ],
+   "raw_text": "06/10/2025 . Dispatch note LS-371364",
+   "normalized_value": {
+    "number": "LS-371364",
+    "date": "2025-10-06"
+   },
+   "confidence": 0.885,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    148,
+    1693,
+    570,
+    1724
+   ],
+   "raw_text": "07/10/2025 - Dispatch note LS-131150",
+   "normalized_value": {
+    "number": "LS-131150",
+    "date": "2025-10-07"
+   },
+   "confidence": 0.625,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    145,
+    1838,
+    590,
+    1875
+   ],
+   "raw_text": "03/10/2025 . Dispatch note LS-704866",
+   "normalized_value": {
+    "number": "LS-704866",
+    "date": "2025-10-03"
+   },
+   "confidence": 0.932,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    146,
+    1987,
+    579,
+    2019
+   ],
+   "raw_text": "06/10/2025 Dispatch note LS-188274",
+   "normalized_value": {
+    "number": "LS-188274",
+    "date": "2025-10-06"
+   },
+   "confidence": 0.937,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    151,
+    1452,
+    1932,
+    1511
+   ],
+   "raw_text": "Window cleaning 6 . 00 hrs 63 .50 8 . 1% 381 .00",
+   "normalized_value": "63.50",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    151,
+    1452,
+    1932,
+    1511
+   ],
+   "raw_text": "Window cleaning 6 . 00 hrs 63 .50 8 . 1% 381 .00",
+   "normalized_value": "381.00",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    151,
+    1452,
+    1932,
+    1511
+   ],
+   "raw_text": "Window cleaning 6 . 00 hrs 63 .50 8 . 1% 381 .00",
+   "normalized_value": "Window cleaning 6 . 00 hr",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    151,
+    1601,
+    1931,
+    1661
+   ],
+   "raw_text": "Window cleaning 5 .00 hrs 63 .50 8 . 1% 317 . 50",
+   "normalized_value": "00",
+   "confidence": 0.714,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    151,
+    1601,
+    1931,
+    1661
+   ],
+   "raw_text": "Window cleaning 5 .00 hrs 63 .50 8 . 1% 317 . 50",
+   "normalized_value": "63.50",
+   "confidence": 0.714,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    151,
+    1601,
+    1931,
+    1661
+   ],
+   "raw_text": "Window cleaning 5 .00 hrs 63 .50 8 . 1% 317 . 50",
+   "normalized_value": "317.50",
+   "confidence": 0.714,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    151,
+    1601,
+    1931,
+    1661
+   ],
+   "raw_text": "Window cleaning 5 .00 hrs 63 .50 8 . 1% 317 . 50",
+   "normalized_value": "Window cleaning 5",
+   "confidence": 0.714,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    151,
+    1745,
+    1931,
+    1807
+   ],
+   "raw_text": "Window cleaning 10 .00 hrs 63 .50 8 . 19 635 .00",
+   "normalized_value": "00",
+   "confidence": 0.569,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    151,
+    1745,
+    1931,
+    1807
+   ],
+   "raw_text": "Window cleaning 10 .00 hrs 63 .50 8 . 19 635 .00",
+   "normalized_value": "8.19",
+   "confidence": 0.569,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    151,
+    1745,
+    1931,
+    1807
+   ],
+   "raw_text": "Window cleaning 10 .00 hrs 63 .50 8 . 19 635 .00",
+   "normalized_value": "635.00",
+   "confidence": 0.569,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    151,
+    1745,
+    1931,
+    1807
+   ],
+   "raw_text": "Window cleaning 10 .00 hrs 63 .50 8 . 19 635 .00",
+   "normalized_value": "Window cleaning 10 . 63 .5",
+   "confidence": 0.569,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    146,
+    1893,
+    1928,
+    1956
+   ],
+   "raw_text": "Window cleaning 160.00 hrs 63 . 50 8 . 1% 10, 160 .00",
+   "normalized_value": "160.00",
+   "confidence": 0.505,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    146,
+    1893,
+    1928,
+    1956
+   ],
+   "raw_text": "Window cleaning 160.00 hrs 63 . 50 8 . 1% 10, 160 .00",
+   "normalized_value": "63.50",
+   "confidence": 0.505,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    146,
+    1893,
+    1928,
+    1956
+   ],
+   "raw_text": "Window cleaning 160.00 hrs 63 . 50 8 . 1% 10, 160 .00",
+   "normalized_value": "160.00",
+   "confidence": 0.505,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    146,
+    1893,
+    1928,
+    1956
+   ],
+   "raw_text": "Window cleaning 160.00 hrs 63 . 50 8 . 1% 10, 160 .00",
+   "normalized_value": "Window cleaning",
+   "confidence": 0.505,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    123,
+    2310,
+    1109,
+    2363
+   ],
+   "raw_text": "NL78 WWXL 3382 5952 57",
+   "normalized_value": "NL78WWXL3382595257",
+   "confidence": 0.735,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    123,
+    2419,
+    361,
+    2458
+   ],
+   "raw_text": "BIC: WWXLNLZF",
+   "normalized_value": "WWXLNLZF",
+   "confidence": 0.94,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    127,
+    2128,
+    423,
+    2164
+   ],
+   "raw_text": "VAT 8.1% on 11,493.50",
+   "normalized_value": "11493.50",
+   "confidence": 0.896,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    127,
+    2199,
+    1937,
+    2259
+   ],
+   "raw_text": "Total due Fr . 12,424.47",
+   "normalized_value": "12424.47",
+   "confidence": 0.566,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    127,
+    2199,
+    1937,
+    2259
+   ],
+   "raw_text": "Total due Fr . 12,424.47",
+   "normalized_value": "12424.47",
+   "confidence": 0.566,
+   "extraction_method": "label_value ('total due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-38ea5daac3c7.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 40
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 6
+   }
+  ],
+  "unassigned_segments": 43
+ },
+ "raw_ocr": {
+  "id": "doc-38ea5daac3c7",
+  "file": "doc-38ea5daac3c7.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Lee Precision Ltd Telephone +353 (0)13 298 4515",
+     "Lee Precision 86 Castle Street Email finance@lee-precisionie",
+     "Cork TI2 P928 Website www lee-precision ie",
+     "Ireland",
+     "Elsinore Research AG",
+     "Attn: Accounts Payable",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Invoice",
+     "Invoice # Date of issue",
+     "0052/2025 18/10/2025",
+     "Dear Sir or Madam,",
+     "Please find below our invoice for the following:",
+     "Your contact L Flynn Dispatch note LS-992106",
+     "Particulars Qty UoM Rate VAT Line total",
+     "Window cleaning 6 . 00 hrs 63 .50 8 . 1% 381 .00",
+     "KUN-743",
+     "06/10/2025 . Dispatch note LS-371364",
+     "Window cleaning 5 .00 hrs 63 .50 8 . 1% 317 . 50",
+     "KUN-743",
+     "07/10/2025 - Dispatch note LS-131150",
+     "Window cleaning 10 .00 hrs 63 .50 8 . 19 635 .00",
+     "KUN-743",
+     "03/10/2025 . Dispatch note LS-704866",
+     "Window cleaning 160.00 hrs 63 . 50 8 . 1% 10, 160 .00",
+     "KUN-743",
+     "06/10/2025 Dispatch note LS-188274",
+     "Total before VAT",
+     "Fr . 11,493.50",
+     "VAT 8.1% on 11,493.50",
+     "930 . 97",
+     "Total due Fr . 12,424.47",
+     "Kindly remit Fr. 12,424.47 to NL78 WWXL 3382 5952 57 by 02/12/2025.",
+     "Remit to",
+     "BIC: WWXLNLZF",
+     "Lee Precision Ltd Telephone +353 (0)13 298 4515 UID (CH): CHE-147.011.230 VAT No. IE4417470W",
+     "86 Castle Street Email finance@lee-precisionie Company No. 555124",
+     "Cork TI2 P928 Website WWW.I Jee-precisionie",
+     "Registered office: Cork",
+     "Directors: N. Hughes"
+    ],
+    "words": [
+     {
+      "text": "Lee Precision Ltd",
+      "conf": 0.694,
+      "box": [
+       933,
+       266,
+       1286,
+       311
+      ]
+     },
+     {
+      "text": "Telephone +353 (0)13 298 4515",
+      "conf": 0.724,
+      "box": [
+       1516,
+       268,
+       1915,
+       306
+      ]
+     },
+     {
+      "text": "Lee Precision",
+      "conf": 0.964,
+      "box": [
+       282,
+       302,
+       663,
+       367
+      ]
+     },
+     {
+      "text": "86 Castle Street",
+      "conf": 0.998,
+      "box": [
+       932,
+       320,
+       1144,
+       352
+      ]
+     },
+     {
+      "text": "Email finance@lee-precisionie",
+      "conf": 0.882,
+      "box": [
+       1509,
+       307,
+       1915,
+       345
+      ]
+     },
+     {
+      "text": "Cork TI2 P928",
+      "conf": 0.959,
+      "box": [
+       930,
+       356,
+       1114,
+       388
+      ]
+     },
+     {
+      "text": "Website www lee-precision ie",
+      "conf": 0.618,
+      "box": [
+       1536,
+       344,
+       1912,
+       382
+      ]
+     },
+     {
+      "text": "Ireland",
+      "conf": 1.0,
+      "box": [
+       930,
+       395,
+       1025,
+       424
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.732,
+      "box": [
+       149,
+       548,
+       471,
+       590
+      ]
+     },
+     {
+      "text": "Attn: Accounts Payable",
+      "conf": 0.894,
+      "box": [
+       150,
+       595,
+       453,
+       633
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.996,
+      "box": [
+       150,
+       636,
+       344,
+       669
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.903,
+      "box": [
+       147,
+       677,
+       363,
+       713
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 0.649,
+      "box": [
+       141,
+       911,
+       347,
+       968
+      ]
+     },
+     {
+      "text": "Invoice #",
+      "conf": 1.0,
+      "box": [
+       140,
+       1018,
+       293,
+       1056
+      ]
+     },
+     {
+      "text": "Date of issue",
+      "conf": 0.998,
+      "box": [
+       381,
+       1023,
+       593,
+       1061
+      ]
+     },
+     {
+      "text": "0052/2025",
+      "conf": 0.881,
+      "box": [
+       143,
+       1061,
+       311,
+       1099
+      ]
+     },
+     {
+      "text": "18/10/2025",
+      "conf": 0.673,
+      "box": [
+       379,
+       1067,
+       547,
+       1100
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam,",
+      "conf": 0.586,
+      "box": [
+       143,
+       1163,
+       422,
+       1202
+      ]
+     },
+     {
+      "text": "Please find below our invoice for the following:",
+      "conf": 0.959,
+      "box": [
+       139,
+       1236,
+       809,
+       1284
+      ]
+     },
+     {
+      "text": "Your contact L Flynn",
+      "conf": 0.985,
+      "box": [
+       138,
+       1305,
+       425,
+       1343
+      ]
+     },
+     {
+      "text": "Dispatch note LS-992106",
+      "conf": 0.99,
+      "box": [
+       435,
+       1310,
+       780,
+       1346
+      ]
+     },
+     {
+      "text": "Particulars",
+      "conf": 1.0,
+      "box": [
+       151,
+       1386,
+       325,
+       1424
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 1.0,
+      "box": [
+       1082,
+       1399,
+       1149,
+       1439
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.846,
+      "box": [
+       1169,
+       1405,
+       1242,
+       1434
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 1.0,
+      "box": [
+       1382,
+       1402,
+       1468,
+       1438
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.903,
+      "box": [
+       1555,
+       1407,
+       1619,
+       1438
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 1.0,
+      "box": [
+       1736,
+       1405,
+       1822,
+       1442
+      ]
+     },
+     {
+      "text": "total",
+      "conf": 0.646,
+      "box": [
+       1831,
+       1406,
+       1931,
+       1442
+      ]
+     },
+     {
+      "text": "Window cleaning",
+      "conf": 1.0,
+      "box": [
+       151,
+       1452,
+       410,
+       1501
+      ]
+     },
+     {
+      "text": "6 . 00",
+      "conf": 0.954,
+      "box": [
+       1064,
+       1469,
+       1148,
+       1500
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 1.0,
+      "box": [
+       1168,
+       1470,
+       1223,
+       1503
+      ]
+     },
+     {
+      "text": "63 .50",
+      "conf": 0.583,
+      "box": [
+       1363,
+       1470,
+       1467,
+       1506
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.698,
+      "box": [
+       1535,
+       1475,
+       1619,
+       1507
+      ]
+     },
+     {
+      "text": "381 .00",
+      "conf": 0.975,
+      "box": [
+       1811,
+       1478,
+       1932,
+       1511
+      ]
+     },
+     {
+      "text": "KUN-743",
+      "conf": 0.995,
+      "box": [
+       153,
+       1498,
+       262,
+       1525
+      ]
+     },
+     {
+      "text": "06/10/2025 . Dispatch note LS-371364",
+      "conf": 0.885,
+      "box": [
+       150,
+       1543,
+       587,
+       1581
+      ]
+     },
+     {
+      "text": "Window cleaning",
+      "conf": 0.976,
+      "box": [
+       151,
+       1601,
+       404,
+       1646
+      ]
+     },
+     {
+      "text": "5 .00",
+      "conf": 0.758,
+      "box": [
+       1063,
+       1614,
+       1147,
+       1650
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 0.999,
+      "box": [
+       1167,
+       1617,
+       1219,
+       1649
+      ]
+     },
+     {
+      "text": "63 .50",
+      "conf": 0.814,
+      "box": [
+       1363,
+       1618,
+       1465,
+       1654
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.879,
+      "box": [
+       1533,
+       1622,
+       1617,
+       1655
+      ]
+     },
+     {
+      "text": "317 . 50",
+      "conf": 0.714,
+      "box": [
+       1808,
+       1625,
+       1931,
+       1661
+      ]
+     },
+     {
+      "text": "KUN-743",
+      "conf": 1.0,
+      "box": [
+       149,
+       1644,
+       260,
+       1675
+      ]
+     },
+     {
+      "text": "07/10/2025 - Dispatch note LS-131150",
+      "conf": 0.625,
+      "box": [
+       148,
+       1693,
+       570,
+       1724
+      ]
+     },
+     {
+      "text": "Window",
+      "conf": 1.0,
+      "box": [
+       151,
+       1752,
+       269,
+       1783
+      ]
+     },
+     {
+      "text": "cleaning",
+      "conf": 1.0,
+      "box": [
+       266,
+       1745,
+       403,
+       1796
+      ]
+     },
+     {
+      "text": "10 .00",
+      "conf": 0.691,
+      "box": [
+       1040,
+       1760,
+       1145,
+       1796
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 1.0,
+      "box": [
+       1162,
+       1763,
+       1220,
+       1799
+      ]
+     },
+     {
+      "text": "63 .50",
+      "conf": 0.584,
+      "box": [
+       1361,
+       1766,
+       1461,
+       1799
+      ]
+     },
+     {
+      "text": "8 . 19",
+      "conf": 0.648,
+      "box": [
+       1529,
+       1767,
+       1618,
+       1803
+      ]
+     },
+     {
+      "text": "635 .00",
+      "conf": 0.569,
+      "box": [
+       1808,
+       1771,
+       1931,
+       1807
+      ]
+     },
+     {
+      "text": "KUN-743",
+      "conf": 0.961,
+      "box": [
+       148,
+       1793,
+       257,
+       1820
+      ]
+     },
+     {
+      "text": "03/10/2025 . Dispatch note LS-704866",
+      "conf": 0.932,
+      "box": [
+       145,
+       1838,
+       590,
+       1875
+      ]
+     },
+     {
+      "text": "Window cleaning",
+      "conf": 0.998,
+      "box": [
+       146,
+       1893,
+       402,
+       1942
+      ]
+     },
+     {
+      "text": "160.00",
+      "conf": 0.983,
+      "box": [
+       1020,
+       1906,
+       1142,
+       1944
+      ]
+     },
+     {
+      "text": "hrs",
+      "conf": 0.979,
+      "box": [
+       1165,
+       1914,
+       1215,
+       1943
+      ]
+     },
+     {
+      "text": "63 . 50",
+      "conf": 0.79,
+      "box": [
+       1358,
+       1913,
+       1460,
+       1949
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.505,
+      "box": [
+       1527,
+       1915,
+       1613,
+       1951
+      ]
+     },
+     {
+      "text": "10, 160 .00",
+      "conf": 0.598,
+      "box": [
+       1749,
+       1918,
+       1928,
+       1956
+      ]
+     },
+     {
+      "text": "KUN-743",
+      "conf": 0.852,
+      "box": [
+       145,
+       1939,
+       256,
+       1970
+      ]
+     },
+     {
+      "text": "06/10/2025",
+      "conf": 1.0,
+      "box": [
+       146,
+       1987,
+       285,
+       2014
+      ]
+     },
+     {
+      "text": "Dispatch note LS-188274",
+      "conf": 0.937,
+      "box": [
+       294,
+       1989,
+       579,
+       2019
+      ]
+     },
+     {
+      "text": "Total before VAT",
+      "conf": 0.997,
+      "box": [
+       129,
+       2071,
+       358,
+       2104
+      ]
+     },
+     {
+      "text": "Fr .",
+      "conf": 0.442,
+      "box": [
+       1688,
+       2090,
+       1744,
+       2121
+      ]
+     },
+     {
+      "text": "11,493.50",
+      "conf": 0.998,
+      "box": [
+       1760,
+       2091,
+       1940,
+       2127
+      ]
+     },
+     {
+      "text": "VAT 8.1% on 11,493.50",
+      "conf": 0.896,
+      "box": [
+       127,
+       2128,
+       423,
+       2164
+      ]
+     },
+     {
+      "text": "930 . 97",
+      "conf": 0.798,
+      "box": [
+       1817,
+       2151,
+       1937,
+       2189
+      ]
+     },
+     {
+      "text": "Total due",
+      "conf": 0.978,
+      "box": [
+       127,
+       2199,
+       288,
+       2237
+      ]
+     },
+     {
+      "text": "Fr .",
+      "conf": 0.566,
+      "box": [
+       1654,
+       2216,
+       1722,
+       2253
+      ]
+     },
+     {
+      "text": "12,424.47",
+      "conf": 0.999,
+      "box": [
+       1739,
+       2217,
+       1937,
+       2259
+      ]
+     },
+     {
+      "text": "Kindly remit Fr. 12,424.47 to NL78 WWXL 3382 5952 57 by 02/12/2025.",
+      "conf": 0.735,
+      "box": [
+       123,
+       2310,
+       1109,
+       2363
+      ]
+     },
+     {
+      "text": "Remit to",
+      "conf": 0.792,
+      "box": [
+       124,
+       2372,
+       270,
+       2408
+      ]
+     },
+     {
+      "text": "BIC: WWXLNLZF",
+      "conf": 0.94,
+      "box": [
+       123,
+       2419,
+       361,
+       2458
+      ]
+     },
+     {
+      "text": "Lee Precision Ltd",
+      "conf": 0.905,
+      "box": [
+       121,
+       2556,
+       326,
+       2585
+      ]
+     },
+     {
+      "text": "Telephone +353 (0)13 298 4515",
+      "conf": 0.894,
+      "box": [
+       539,
+       2558,
+       909,
+       2597
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-147.011.230",
+      "conf": 0.652,
+      "box": [
+       1133,
+       2567,
+       1443,
+       2600
+      ]
+     },
+     {
+      "text": "86 Castle Street",
+      "conf": 0.878,
+      "box": [
+       121,
+       2588,
+       319,
+       2617
+      ]
+     },
+     {
+      "text": "VAT No. IE4417470W",
+      "conf": 0.534,
+      "box": [
+       1658,
+       2576,
+       1891,
+       2607
+      ]
+     },
+     {
+      "text": "Email finance@lee-precisionie",
+      "conf": 0.853,
+      "box": [
+       542,
+       2594,
+       919,
+       2631
+      ]
+     },
+     {
+      "text": "Cork TI2 P928",
+      "conf": 0.684,
+      "box": [
+       121,
+       2622,
+       292,
+       2651
+      ]
+     },
+     {
+      "text": "Website WWW.I",
+      "conf": 0.316,
+      "box": [
+       543,
+       2627,
+       712,
+       2656
+      ]
+     },
+     {
+      "text": "Company No. 555124",
+      "conf": 0.748,
+      "box": [
+       1654,
+       2607,
+       1908,
+       2646
+      ]
+     },
+     {
+      "text": "Jee-precisionie",
+      "conf": 0.755,
+      "box": [
+       700,
+       2628,
+       894,
+       2666
+      ]
+     },
+     {
+      "text": "Registered office: Cork",
+      "conf": 0.996,
+      "box": [
+       1658,
+       2645,
+       1930,
+       2677
+      ]
+     },
+     {
+      "text": "Directors: N. Hughes",
+      "conf": 0.924,
+      "box": [
+       1654,
+       2675,
+       1903,
+       2714
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "We appreciate your business.",
+     "Lee Precision Ltd Telephone +353 (0)13 298 4515 UID (CH): CHE-147.011.230",
+     "86 Castle Street Email finance@lee-precisionie VAT No. IE4417470W",
+     "Cork TI2 P928 Website www lee-precisionie Company No. 555124",
+     "Registered office: Cork",
+     "Directors: N. Hughes"
+    ],
+    "words": [
+     {
+      "text": "We appreciate your business.",
+      "conf": 0.972,
+      "box": [
+       163,
+       208,
+       580,
+       249
+      ]
+     },
+     {
+      "text": "Lee Precision Ltd",
+      "conf": 0.973,
+      "box": [
+       110,
+       2549,
+       317,
+       2581
+      ]
+     },
+     {
+      "text": "Telephone +353 (0)13 298 4515",
+      "conf": 0.907,
+      "box": [
+       531,
+       2557,
+       900,
+       2593
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-147.011.230",
+      "conf": 0.918,
+      "box": [
+       1121,
+       2567,
+       1435,
+       2605
+      ]
+     },
+     {
+      "text": "86 Castle Street",
+      "conf": 0.971,
+      "box": [
+       114,
+       2583,
+       311,
+       2616
+      ]
+     },
+     {
+      "text": "Email finance@lee-precisionie",
+      "conf": 0.783,
+      "box": [
+       533,
+       2591,
+       910,
+       2630
+      ]
+     },
+     {
+      "text": "VAT No. IE4417470W",
+      "conf": 0.526,
+      "box": [
+       1649,
+       2581,
+       1882,
+       2614
+      ]
+     },
+     {
+      "text": "Cork TI2 P928",
+      "conf": 0.723,
+      "box": [
+       112,
+       2618,
+       282,
+       2647
+      ]
+     },
+     {
+      "text": "Website www lee-precisionie",
+      "conf": 0.86,
+      "box": [
+       533,
+       2626,
+       884,
+       2662
+      ]
+     },
+     {
+      "text": "Company No. 555124",
+      "conf": 0.945,
+      "box": [
+       1645,
+       2614,
+       1899,
+       2651
+      ]
+     },
+     {
+      "text": "Registered office: Cork",
+      "conf": 0.828,
+      "box": [
+       1647,
+       2650,
+       1920,
+       2681
+      ]
+     },
+     {
+      "text": "Directors: N. Hughes",
+      "conf": 0.883,
+      "box": [
+       1645,
+       2679,
+       1894,
+       2719
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1832 @@
+{
+ "document": {
+  "id": "doc-4809853bd01b",
+  "file": "doc-4809853bd01b.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2024-03-19",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Packaging Pagani Sagl",
+  "address": {
+   "street": "Via al Fiume 52",
+   "postal_code": "6926",
+   "city": "Montagnola",
+   "country": "CH"
+  },
+  "phone": "031 516 02",
+  "email": "contabilita@packaging-pagani.ch",
+  "website": null,
+  "vat_id": "CHE-722.289.781",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Alla C.a. contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "150.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "87.15",
+  "total_including_tax": "237.15",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Condizioni di pagamento: 30 giorni netto",
+  "iban": "IT0964760440690442614855359",
+  "bic": "JOWFITMJ",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "4933033",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "payment_instruction",
+   "text": "Pagabile entro 1l",
+   "page": 1,
+   "bbox": [
+    700,
+    1098,
+    1067,
+    1140
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pannello touch 10 pollici",
+   "page": 1,
+   "bbox": [
+    364,
+    1419,
+    868,
+    1468
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Condizioni di pagamento: 30 giorni netto",
+   "page": 1,
+   "bbox": [
+    134,
+    1832,
+    935,
+    1885
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Via al Fiume 52",
+   "page": 1,
+   "bbox": [
+    518,
+    2718,
+    762,
+    2750
+   ]
+  },
+  {
+   "category": "other",
+   "text": "W WWW . packaging-pagani.ch",
+   "page": 1,
+   "bbox": [
+    650,
+    2751,
+    1049,
+    2787
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "payment.iban",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "IBAN IT0964760440690442614855359 fails its mod-97 check"
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1120,
+    661,
+    1525,
+    699
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1120,
+    705,
+    1729,
+    743
+   ],
+   "raw_text": "Alla C.a. contabilità fornitori",
+   "normalized_value": "Alla C.a. contabilità fornitori",
+   "confidence": 0.888,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1120,
+    750,
+    1366,
+    790
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1120,
+    794,
+    1327,
+    834
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1120,
+    794,
+    1327,
+    834
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    164,
+    1096,
+    373,
+    1179
+   ],
+   "raw_text": "Data 2024-03-19",
+   "normalized_value": "2024-03-19",
+   "confidence": 0.894,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    136,
+    604,
+    656,
+    644
+   ],
+   "raw_text": "4933033",
+   "normalized_value": "4933033",
+   "confidence": 0.789,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    953,
+    184,
+    1524,
+    244
+   ],
+   "raw_text": "Packaging Pagani Sagl",
+   "normalized_value": "Packaging Pagani Sagl",
+   "confidence": 0.963,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    954,
+    243,
+    1229,
+    279
+   ],
+   "raw_text": "Via al Fiume 52",
+   "normalized_value": "Via al Fiume 52",
+   "confidence": 0.978,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    954,
+    282,
+    1227,
+    320
+   ],
+   "raw_text": "6926 Montagnola",
+   "normalized_value": "6926",
+   "confidence": 0.95,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    954,
+    282,
+    1227,
+    320
+   ],
+   "raw_text": "6926 Montagnola",
+   "normalized_value": "Montagnola",
+   "confidence": 0.95,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1299,
+    431,
+    1965,
+    476
+   ],
+   "raw_text": "Email contabilita@packaging-pagani.ch",
+   "normalized_value": "contabilita@packaging-pagani.ch",
+   "confidence": 0.956,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1080,
+    2717,
+    1322,
+    2753
+   ],
+   "raw_text": "T031 516 02",
+   "normalized_value": "031 516 02",
+   "confidence": 0.43,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1087,
+    2752,
+    1473,
+    2784
+   ],
+   "raw_text": "CHE-722.289 781",
+   "normalized_value": "CHE-722.289.781",
+   "confidence": 0.424,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    134,
+    1945,
+    679,
+    1985
+   ],
+   "raw_text": "IT0964760440690442614855359",
+   "normalized_value": "IT0964760440690442614855359",
+   "confidence": 0.691,
+   "extraction_method": "regex:iban"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    134,
+    1832,
+    935,
+    1885
+   ],
+   "raw_text": "Condizioni di pagamento: 30 giorni netto",
+   "normalized_value": "Condizioni di pagamento: 30 giorni netto",
+   "confidence": 0.999,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    135,
+    2062,
+    446,
+    2100
+   ],
+   "raw_text": "SWIFT: JOWFITMJ",
+   "normalized_value": "JOWFITMJ",
+   "confidence": 0.989,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1285,
+    1591,
+    1940,
+    1629
+   ],
+   "raw_text": "Subtotale CHF 75' 150.00",
+   "normalized_value": "150.00",
+   "confidence": 0.756,
+   "extraction_method": "label_value ('subtotale')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1285,
+    1650,
+    1942,
+    1688
+   ],
+   "raw_text": "IVA 6 ' 087 .15",
+   "normalized_value": "87.15",
+   "confidence": 0.477,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1285,
+    1721,
+    1942,
+    1764
+   ],
+   "raw_text": "Totale CHF 81 ' 237 .15",
+   "normalized_value": "237.15",
+   "confidence": 0.407,
+   "extraction_method": "label_value ('totale')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-4809853bd01b.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 32
+   }
+  ],
+  "unassigned_segments": 58
+ },
+ "raw_ocr": {
+  "id": "doc-4809853bd01b",
+  "file": "doc-4809853bd01b.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Packaging Pagani Sagl",
+     "Packaging Pagani Via al Fiume 52",
+     "6926 Montagnola",
+     "Svizzera",
+     "T 031 516*02*06",
+     "Email contabilita@packaging-pagani.ch",
+     "8 WWW packaging-pagani.ch",
+     "Bolla n 4933033 Packaging Pagani Sagl Via a1 Fiume*52 6926 Montagnola",
+     "Periodo 2024-02-01 Elsinore Research AG",
+     "fatturato 2024-02-29 Alla C.a. contabilità fornitori",
+     "Rif ordine 749596 Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "Fattura",
+     "Data Pagabile entro 1l Ne documento",
+     "2024-03-19 2024-04-18 00011",
+     "Gentili Signori,",
+     "Cod art. Articolo Q.tà U.M. Prezzo un IVA Importo",
+     "TEC-639 Pannello touch 10 pollici 150 pz 485 .00 8 . 1% 72' 750.00",
+     "TEC-257 Modulo PLC 8 pz 300.00 8 . 1% 2' 400.00",
+     "Riepilogo IVA Subtotale CHF 75' 150.00",
+     "IVA Imponibile IVA",
+     "IVA 6 ' 087 .15",
+     "8 . 18 75' 150 .00 6' 087 .15",
+     "Totale CHF 81 ' 237 .15",
+     "Condizioni di pagamento: 30 giorni netto",
+     "Si prega di bonificare CHF 81 237 .15 entro il 2024-04-18 sul conto",
+     "It0964760440690442614855359",
+     "Dati bancari",
+     "SWIFT: JOWFITMJ",
+     "Packaging Pagani Sagl Via al Fiume 52 6926 Montagnola T031 516 02*06 Email contabilitaepackaging-pagani.ch",
+     "W WWW . packaging-pagani.ch IVA : CHE-722.289 781 IVA"
+    ],
+    "words": [
+     {
+      "text": "Packaging Pagani",
+      "conf": 0.992,
+      "box": [
+       953,
+       187,
+       1388,
+       243
+      ]
+     },
+     {
+      "text": "Sagl",
+      "conf": 0.963,
+      "box": [
+       1404,
+       184,
+       1524,
+       244
+      ]
+     },
+     {
+      "text": "Packaging",
+      "conf": 0.999,
+      "box": [
+       223,
+       237,
+       523,
+       304
+      ]
+     },
+     {
+      "text": "Pagani",
+      "conf": 1.0,
+      "box": [
+       544,
+       236,
+       748,
+       305
+      ]
+     },
+     {
+      "text": "Via al",
+      "conf": 0.978,
+      "box": [
+       954,
+       243,
+       1067,
+       279
+      ]
+     },
+     {
+      "text": "Fiume",
+      "conf": 0.999,
+      "box": [
+       1078,
+       244,
+       1173,
+       276
+      ]
+     },
+     {
+      "text": "52",
+      "conf": 1.0,
+      "box": [
+       1187,
+       243,
+       1229,
+       279
+      ]
+     },
+     {
+      "text": "6926 Montagnola",
+      "conf": 0.95,
+      "box": [
+       954,
+       282,
+       1227,
+       320
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.998,
+      "box": [
+       955,
+       324,
+       1103,
+       356
+      ]
+     },
+     {
+      "text": "T",
+      "conf": 0.941,
+      "box": [
+       1690,
+       395,
+       1715,
+       424
+      ]
+     },
+     {
+      "text": "031",
+      "conf": 1.0,
+      "box": [
+       1726,
+       394,
+       1787,
+       430
+      ]
+     },
+     {
+      "text": "516*02*06",
+      "conf": 0.306,
+      "box": [
+       1798,
+       397,
+       1966,
+       429
+      ]
+     },
+     {
+      "text": "Email contabilita@packaging-pagani.ch",
+      "conf": 0.956,
+      "box": [
+       1299,
+       431,
+       1965,
+       476
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.488,
+      "box": [
+       1512,
+       477,
+       1539,
+       506
+      ]
+     },
+     {
+      "text": "WWW",
+      "conf": 0.522,
+      "box": [
+       1546,
+       482,
+       1610,
+       506
+      ]
+     },
+     {
+      "text": "packaging-pagani.ch",
+      "conf": 0.963,
+      "box": [
+       1618,
+       475,
+       1965,
+       515
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 1.0,
+      "box": [
+       136,
+       604,
+       249,
+       642
+      ]
+     },
+     {
+      "text": "n",
+      "conf": 0.994,
+      "box": [
+       262,
+       612,
+       292,
+       641
+      ]
+     },
+     {
+      "text": "4933033",
+      "conf": 0.789,
+      "box": [
+       508,
+       606,
+       656,
+       644
+      ]
+     },
+     {
+      "text": "Packaging Pagani Sagl",
+      "conf": 0.734,
+      "box": [
+       1118,
+       599,
+       1419,
+       635
+      ]
+     },
+     {
+      "text": "Via a1 Fiume*52",
+      "conf": 0.321,
+      "box": [
+       1453,
+       603,
+       1667,
+       630
+      ]
+     },
+     {
+      "text": "6926 Montagnola",
+      "conf": 0.882,
+      "box": [
+       1702,
+       603,
+       1916,
+       632
+      ]
+     },
+     {
+      "text": "Periodo",
+      "conf": 1.0,
+      "box": [
+       136,
+       659,
+       293,
+       697
+      ]
+     },
+     {
+      "text": "2024-02-01",
+      "conf": 1.0,
+      "box": [
+       506,
+       659,
+       711,
+       695
+      ]
+     },
+     {
+      "text": "Elsinore",
+      "conf": 1.0,
+      "box": [
+       1120,
+       661,
+       1289,
+       699
+      ]
+     },
+     {
+      "text": "Research",
+      "conf": 1.0,
+      "box": [
+       1300,
+       665,
+       1464,
+       696
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.994,
+      "box": [
+       1478,
+       665,
+       1525,
+       698
+      ]
+     },
+     {
+      "text": "fatturato",
+      "conf": 1.0,
+      "box": [
+       138,
+       702,
+       334,
+       740
+      ]
+     },
+     {
+      "text": "2024-02-29",
+      "conf": 0.889,
+      "box": [
+       507,
+       706,
+       712,
+       737
+      ]
+     },
+     {
+      "text": "Alla",
+      "conf": 1.0,
+      "box": [
+       1120,
+       705,
+       1206,
+       743
+      ]
+     },
+     {
+      "text": "C.a.",
+      "conf": 0.992,
+      "box": [
+       1217,
+       713,
+       1294,
+       742
+      ]
+     },
+     {
+      "text": "contabilità",
+      "conf": 0.888,
+      "box": [
+       1315,
+       705,
+       1535,
+       743
+      ]
+     },
+     {
+      "text": "fornitori",
+      "conf": 1.0,
+      "box": [
+       1548,
+       705,
+       1729,
+       743
+      ]
+     },
+     {
+      "text": "Rif",
+      "conf": 0.943,
+      "box": [
+       136,
+       755,
+       210,
+       793
+      ]
+     },
+     {
+      "text": "ordine",
+      "conf": 0.999,
+      "box": [
+       241,
+       757,
+       375,
+       793
+      ]
+     },
+     {
+      "text": "749596",
+      "conf": 1.0,
+      "box": [
+       508,
+       757,
+       635,
+       795
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 1.0,
+      "box": [
+       1120,
+       750,
+       1305,
+       790
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       1317,
+       750,
+       1366,
+       788
+      ]
+     },
+     {
+      "text": "4052",
+      "conf": 1.0,
+      "box": [
+       1120,
+       794,
+       1209,
+       832
+      ]
+     },
+     {
+      "text": "Basel",
+      "conf": 0.999,
+      "box": [
+       1219,
+       796,
+       1327,
+       834
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.936,
+      "box": [
+       1120,
+       839,
+       1284,
+       875
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 1.0,
+      "box": [
+       134,
+       968,
+       393,
+       1028
+      ]
+     },
+     {
+      "text": "Data",
+      "conf": 0.975,
+      "box": [
+       164,
+       1096,
+       260,
+       1139
+      ]
+     },
+     {
+      "text": "Pagabile",
+      "conf": 1.0,
+      "box": [
+       700,
+       1098,
+       877,
+       1140
+      ]
+     },
+     {
+      "text": "entro",
+      "conf": 1.0,
+      "box": [
+       891,
+       1101,
+       1002,
+       1132
+      ]
+     },
+     {
+      "text": "1l",
+      "conf": 0.55,
+      "box": [
+       1018,
+       1098,
+       1067,
+       1136
+      ]
+     },
+     {
+      "text": "Ne",
+      "conf": 0.66,
+      "box": [
+       1398,
+       1101,
+       1441,
+       1132
+      ]
+     },
+     {
+      "text": "documento",
+      "conf": 0.997,
+      "box": [
+       1459,
+       1098,
+       1659,
+       1138
+      ]
+     },
+     {
+      "text": "2024-03-19",
+      "conf": 0.894,
+      "box": [
+       166,
+       1141,
+       373,
+       1179
+      ]
+     },
+     {
+      "text": "2024-04-18",
+      "conf": 0.902,
+      "box": [
+       700,
+       1143,
+       909,
+       1181
+      ]
+     },
+     {
+      "text": "00011",
+      "conf": 0.998,
+      "box": [
+       1397,
+       1143,
+       1501,
+       1181
+      ]
+     },
+     {
+      "text": "Gentili Signori,",
+      "conf": 0.772,
+      "box": [
+       134,
+       1262,
+       455,
+       1305
+      ]
+     },
+     {
+      "text": "Cod",
+      "conf": 1.0,
+      "box": [
+       147,
+       1349,
+       220,
+       1387
+      ]
+     },
+     {
+      "text": "art.",
+      "conf": 0.996,
+      "box": [
+       247,
+       1349,
+       332,
+       1387
+      ]
+     },
+     {
+      "text": "Articolo",
+      "conf": 1.0,
+      "box": [
+       364,
+       1349,
+       532,
+       1387
+      ]
+     },
+     {
+      "text": "Q.tà",
+      "conf": 0.746,
+      "box": [
+       1187,
+       1351,
+       1275,
+       1389
+      ]
+     },
+     {
+      "text": "U.M.",
+      "conf": 0.643,
+      "box": [
+       1295,
+       1354,
+       1377,
+       1386
+      ]
+     },
+     {
+      "text": "Prezzo",
+      "conf": 0.617,
+      "box": [
+       1416,
+       1354,
+       1541,
+       1386
+      ]
+     },
+     {
+      "text": "un",
+      "conf": 0.991,
+      "box": [
+       1555,
+       1359,
+       1605,
+       1386
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.998,
+      "box": [
+       1666,
+       1353,
+       1736,
+       1389
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       1800,
+       1353,
+       1952,
+       1398
+      ]
+     },
+     {
+      "text": "TEC-639",
+      "conf": 0.665,
+      "box": [
+       150,
+       1424,
+       297,
+       1460
+      ]
+     },
+     {
+      "text": "Pannello",
+      "conf": 1.0,
+      "box": [
+       364,
+       1422,
+       532,
+       1462
+      ]
+     },
+     {
+      "text": "touch",
+      "conf": 1.0,
+      "box": [
+       542,
+       1424,
+       649,
+       1462
+      ]
+     },
+     {
+      "text": "10 pollici",
+      "conf": 0.818,
+      "box": [
+       660,
+       1419,
+       868,
+       1468
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 1.0,
+      "box": [
+       1208,
+       1428,
+       1276,
+       1461
+      ]
+     },
+     {
+      "text": "pz",
+      "conf": 0.433,
+      "box": [
+       1296,
+       1431,
+       1348,
+       1467
+      ]
+     },
+     {
+      "text": "485 .00",
+      "conf": 0.775,
+      "box": [
+       1496,
+       1428,
+       1623,
+       1461
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.913,
+      "box": [
+       1646,
+       1427,
+       1736,
+       1465
+      ]
+     },
+     {
+      "text": "72' 750.00",
+      "conf": 0.906,
+      "box": [
+       1762,
+       1427,
+       1951,
+       1465
+      ]
+     },
+     {
+      "text": "TEC-257",
+      "conf": 0.999,
+      "box": [
+       151,
+       1494,
+       294,
+       1527
+      ]
+     },
+     {
+      "text": "Modulo",
+      "conf": 1.0,
+      "box": [
+       364,
+       1490,
+       491,
+       1531
+      ]
+     },
+     {
+      "text": "PLC",
+      "conf": 1.0,
+      "box": [
+       501,
+       1493,
+       571,
+       1531
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       1247,
+       1496,
+       1272,
+       1527
+      ]
+     },
+     {
+      "text": "pz",
+      "conf": 0.76,
+      "box": [
+       1295,
+       1501,
+       1345,
+       1534
+      ]
+     },
+     {
+      "text": "300.00",
+      "conf": 0.999,
+      "box": [
+       1493,
+       1495,
+       1624,
+       1533
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.533,
+      "box": [
+       1646,
+       1495,
+       1736,
+       1533
+      ]
+     },
+     {
+      "text": "2' 400.00",
+      "conf": 0.651,
+      "box": [
+       1781,
+       1495,
+       1951,
+       1533
+      ]
+     },
+     {
+      "text": "Riepilogo",
+      "conf": 0.999,
+      "box": [
+       695,
+       1572,
+       867,
+       1614
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.971,
+      "box": [
+       875,
+       1578,
+       936,
+       1607
+      ]
+     },
+     {
+      "text": "Subtotale",
+      "conf": 0.756,
+      "box": [
+       1285,
+       1591,
+       1474,
+       1629
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       1673,
+       1591,
+       1743,
+       1629
+      ]
+     },
+     {
+      "text": "75' 150.00",
+      "conf": 0.869,
+      "box": [
+       1755,
+       1591,
+       1940,
+       1629
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.988,
+      "box": [
+       733,
+       1631,
+       792,
+       1662
+      ]
+     },
+     {
+      "text": "Imponibile",
+      "conf": 0.999,
+      "box": [
+       821,
+       1627,
+       999,
+       1666
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.966,
+      "box": [
+       1114,
+       1630,
+       1174,
+       1666
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.997,
+      "box": [
+       1285,
+       1650,
+       1353,
+       1688
+      ]
+     },
+     {
+      "text": "6 ' 087 .15",
+      "conf": 0.477,
+      "box": [
+       1774,
+       1650,
+       1942,
+       1688
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.481,
+      "box": [
+       715,
+       1681,
+       792,
+       1710
+      ]
+     },
+     {
+      "text": "75' 150 .00",
+      "conf": 0.671,
+      "box": [
+       840,
+       1681,
+       1000,
+       1712
+      ]
+     },
+     {
+      "text": "6' 087 .15",
+      "conf": 0.699,
+      "box": [
+       1030,
+       1681,
+       1173,
+       1712
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 1.0,
+      "box": [
+       1285,
+       1721,
+       1428,
+       1764
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.993,
+      "box": [
+       1644,
+       1723,
+       1720,
+       1764
+      ]
+     },
+     {
+      "text": "81 ' 237 .15",
+      "conf": 0.407,
+      "box": [
+       1733,
+       1723,
+       1942,
+       1764
+      ]
+     },
+     {
+      "text": "Condizioni",
+      "conf": 1.0,
+      "box": [
+       134,
+       1838,
+       338,
+       1876
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.999,
+      "box": [
+       351,
+       1838,
+       398,
+       1876
+      ]
+     },
+     {
+      "text": "pagamento:",
+      "conf": 1.0,
+      "box": [
+       410,
+       1842,
+       612,
+       1884
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 1.0,
+      "box": [
+       627,
+       1840,
+       679,
+       1876
+      ]
+     },
+     {
+      "text": "giorni",
+      "conf": 1.0,
+      "box": [
+       683,
+       1832,
+       818,
+       1885
+      ]
+     },
+     {
+      "text": "netto",
+      "conf": 1.0,
+      "box": [
+       826,
+       1842,
+       935,
+       1878
+      ]
+     },
+     {
+      "text": "Si",
+      "conf": 0.998,
+      "box": [
+       134,
+       1904,
+       181,
+       1942
+      ]
+     },
+     {
+      "text": "prega",
+      "conf": 0.997,
+      "box": [
+       191,
+       1909,
+       299,
+       1947
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.988,
+      "box": [
+       312,
+       1904,
+       359,
+       1942
+      ]
+     },
+     {
+      "text": "bonificare",
+      "conf": 1.0,
+      "box": [
+       371,
+       1902,
+       578,
+       1942
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.99,
+      "box": [
+       588,
+       1904,
+       656,
+       1942
+      ]
+     },
+     {
+      "text": "81",
+      "conf": 1.0,
+      "box": [
+       668,
+       1906,
+       715,
+       1942
+      ]
+     },
+     {
+      "text": "237 .15",
+      "conf": 0.955,
+      "box": [
+       725,
+       1904,
+       857,
+       1942
+      ]
+     },
+     {
+      "text": "entro",
+      "conf": 1.0,
+      "box": [
+       866,
+       1907,
+       972,
+       1939
+      ]
+     },
+     {
+      "text": "il",
+      "conf": 0.996,
+      "box": [
+       983,
+       1904,
+       1033,
+       1942
+      ]
+     },
+     {
+      "text": "2024-04-18 sul",
+      "conf": 0.705,
+      "box": [
+       1043,
+       1904,
+       1330,
+       1944
+      ]
+     },
+     {
+      "text": "conto",
+      "conf": 1.0,
+      "box": [
+       1341,
+       1910,
+       1448,
+       1943
+      ]
+     },
+     {
+      "text": "It0964760440690442614855359",
+      "conf": 0.691,
+      "box": [
+       134,
+       1945,
+       679,
+       1985
+      ]
+     },
+     {
+      "text": "Dati",
+      "conf": 1.0,
+      "box": [
+       134,
+       2011,
+       224,
+       2049
+      ]
+     },
+     {
+      "text": "bancari",
+      "conf": 1.0,
+      "box": [
+       240,
+       2015,
+       390,
+       2046
+      ]
+     },
+     {
+      "text": "SWIFT:",
+      "conf": 0.989,
+      "box": [
+       135,
+       2063,
+       264,
+       2096
+      ]
+     },
+     {
+      "text": "JOWFITMJ",
+      "conf": 0.996,
+      "box": [
+       277,
+       2062,
+       446,
+       2100
+      ]
+     },
+     {
+      "text": "Packaging Pagani",
+      "conf": 0.975,
+      "box": [
+       142,
+       2713,
+       400,
+       2754
+      ]
+     },
+     {
+      "text": "Sagl",
+      "conf": 0.963,
+      "box": [
+       409,
+       2718,
+       479,
+       2750
+      ]
+     },
+     {
+      "text": "Via al Fiume",
+      "conf": 0.479,
+      "box": [
+       518,
+       2718,
+       712,
+       2747
+      ]
+     },
+     {
+      "text": "52",
+      "conf": 1.0,
+      "box": [
+       722,
+       2718,
+       762,
+       2750
+      ]
+     },
+     {
+      "text": "6926 Montagnola",
+      "conf": 0.784,
+      "box": [
+       798,
+       2717,
+       1042,
+       2755
+      ]
+     },
+     {
+      "text": "T031",
+      "conf": 0.921,
+      "box": [
+       1080,
+       2718,
+       1164,
+       2747
+      ]
+     },
+     {
+      "text": "516",
+      "conf": 1.0,
+      "box": [
+       1175,
+       2717,
+       1231,
+       2753
+      ]
+     },
+     {
+      "text": "02*06",
+      "conf": 0.43,
+      "box": [
+       1238,
+       2720,
+       1322,
+       2750
+      ]
+     },
+     {
+      "text": "Email contabilitaepackaging-pagani.ch",
+      "conf": 0.886,
+      "box": [
+       1363,
+       2715,
+       1949,
+       2758
+      ]
+     },
+     {
+      "text": "W WWW . packaging-pagani.ch",
+      "conf": 0.404,
+      "box": [
+       650,
+       2751,
+       1049,
+       2787
+      ]
+     },
+     {
+      "text": "IVA :",
+      "conf": 0.424,
+      "box": [
+       1087,
+       2755,
+       1157,
+       2782
+      ]
+     },
+     {
+      "text": "CHE-722.289",
+      "conf": 0.665,
+      "box": [
+       1167,
+       2752,
+       1349,
+       2782
+      ]
+     },
+     {
+      "text": "781",
+      "conf": 1.0,
+      "box": [
+       1357,
+       2755,
+       1409,
+       2782
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.997,
+      "box": [
+       1418,
+       2755,
+       1473,
+       2784
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2795 @@
+{
+ "document": {
+  "id": "doc-06c726884981",
+  "file": "doc-06c726884981.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00068",
+  "issue_date": null,
+  "due_date": "2026-05-21",
+  "order_date": "2026-03-16",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Pedrazzini Service Sgl",
+  "address": {
+   "street": "Via Cantonale 26",
+   "postal_code": "6834",
+   "city": "Morbio Inferiore",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-005.891.743",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "PED-272",
+   "description": "SPZ V-belt 150 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "21.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "3150.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "BL854452",
+     "date": "2026-04-15"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "PED-272",
+   "description": "SPZ V-belt 50 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "21.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "1050.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "BL824671",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "PED-272",
+   "description": "SPZ V-belt 25 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "21.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "525.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "BL499830",
+     "date": "2026-04-09"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "PED-536",
+   "description": "Hydraulic oil HLP 46, 20 [ 500 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "89.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "44500.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "8L447641",
+     "date": "2026-04-06"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "PED-536",
+   "description": "Hydraulic oil HLP 46, 20 / 15 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "89.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "1335.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "8L214719",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "PED-507",
+   "description": "Emergency call-out surcharge 1 lump sum",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "325.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "325.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "A = VAT",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.1096",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Pedrazzini Service Sgl Telephone *4163 033 75 86 Uid: CHE Via Cantonale 26 E-mail accounts@pedrazzini-service ch 6834 Morbio Inferiore WWW pedrazzini-servicech 2/2",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "5891.743",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "50885.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "50885.00",
+  "total_including_tax": "55006.69",
+  "amount_paid": null,
+  "amount_due": "55006.69"
+ },
+ "payment": {
+  "terms": "Payment terms: 30 days net",
+  "iban": "CH4930126236361970341",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Pedrazzini Service Sgl",
+  "reference": "378915404061547846735788792",
+  "additional_information": "Invoice 00068",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH4930126236361970341",
+   "creditor": {
+    "name": "Pedrazzini Service Sgl",
+    "street": "Via Cantonale",
+    "house_number": "26",
+    "postal_code": "6834",
+    "city": "Morbio Inferiore",
+    "country": "CH"
+   },
+   "amount": "55006.69",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "378915404061547846735788792",
+   "message": "Invoice 00068",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "PO-913728",
+   "date": "2026-03-16"
+  },
+  {
+   "type": "order",
+   "number": "913728",
+   "date": "2026-03-16"
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL854452",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL824671",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL499830",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +41 63 033 75 86 Email accounts@pedrazzini-service ch WWW pedrazzini-service ch",
+   "page": 1,
+   "bbox": [
+    172,
+    500,
+    1630,
+    553
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Morbio Inferiore; 21 April 2026",
+   "page": 1,
+   "bbox": [
+    1414,
+    1023,
+    1918,
+    1080
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    171,
+    1418,
+    501,
+    1468
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 30 days net",
+   "page": 2,
+   "bbox": [
+    196,
+    507,
+    661,
+    562
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 2,
+   "bbox": [
+    194,
+    594,
+    689,
+    645
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telephone *4163 033 75 86",
+   "page": 2,
+   "bbox": [
+    520,
+    1673,
+    845,
+    1709
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of jurisdiction: Morbio Inferiore.",
+   "page": 2,
+   "bbox": [
+    1459,
+    1690,
+    1915,
+    1729
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Telephone +41 63 033 75 86 Email accounts@pedrazzini-service ch WWW pedrazzini-service ch"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 50885.00 + tax 50885.00 = 101770.00, the invoice shows 55006.69 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "55006.69",
+     "101770.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 8 line amounts add up to 56784.8526, the subtotal shows 50885.00",
+    "candidates": [
+     "50885.00",
+     "56784.8526"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1068,
+    673,
+    1426,
+    715
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.973,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1066,
+    723,
+    1453,
+    773
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1068,
+    775,
+    1284,
+    813
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1068,
+    823,
+    1255,
+    865
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1068,
+    823,
+    1255,
+    865
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    170,
+    1264,
+    377,
+    1353
+   ],
+   "raw_text": "INVOICE NO 00068",
+   "normalized_value": "00068",
+   "confidence": 0.753,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    447,
+    1267,
+    651,
+    1362
+   ],
+   "raw_text": "PAY BY 21 May 2026",
+   "normalized_value": "2026-05-21",
+   "confidence": 0.999,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    172,
+    734,
+    674,
+    775
+   ],
+   "raw_text": "ORDERED ON 16 March 2026",
+   "normalized_value": "2026-03-16",
+   "confidence": 0.759,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    172,
+    677,
+    610,
+    718
+   ],
+   "raw_text": "PO-913728",
+   "normalized_value": "PO-913728",
+   "confidence": 0.996,
+   "extraction_method": "label_value ('po')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    435,
+    680,
+    610,
+    718
+   ],
+   "raw_text": "913728",
+   "normalized_value": "913728",
+   "confidence": 0.996,
+   "extraction_method": "label_value ('po')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    186,
+    1748,
+    690,
+    1792
+   ],
+   "raw_text": "BL854452",
+   "normalized_value": "BL854452",
+   "confidence": 0.925,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    186,
+    1874,
+    681,
+    1918
+   ],
+   "raw_text": "BL824671",
+   "normalized_value": "BL824671",
+   "confidence": 0.622,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[4].number",
+   "page": 1,
+   "bbox": [
+    188,
+    2002,
+    679,
+    2046
+   ],
+   "raw_text": "BL499830",
+   "normalized_value": "BL499830",
+   "confidence": 0.882,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1073,
+    2602,
+    1370,
+    2631
+   ],
+   "raw_text": "CHE-005.891.743",
+   "normalized_value": "CHE-005.891.743",
+   "confidence": 0.549,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Pedrazzini Service Sgl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Via Cantonale 26",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "6834",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Morbio Inferiore",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    186,
+    1748,
+    690,
+    1792
+   ],
+   "raw_text": "15 April 2026 - Delivery note BL854452",
+   "normalized_value": {
+    "number": "BL854452",
+    "date": "2026-04-15"
+   },
+   "confidence": 0.925,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    186,
+    1874,
+    681,
+    1918
+   ],
+   "raw_text": "71 April 2026 - Delivery note BL824671",
+   "normalized_value": {
+    "number": "BL824671",
+    "date": null
+   },
+   "confidence": 0.622,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    188,
+    2002,
+    679,
+    2046
+   ],
+   "raw_text": "9 April 2026 - Delivery note BL499830",
+   "normalized_value": {
+    "number": "BL499830",
+    "date": "2026-04-09"
+   },
+   "confidence": 0.882,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    186,
+    2127,
+    672,
+    2172
+   ],
+   "raw_text": "6 April 2026 - Delivery note 8L447641",
+   "normalized_value": {
+    "number": "8L447641",
+    "date": "2026-04-06"
+   },
+   "confidence": 0.457,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    208,
+    2255,
+    670,
+    2300
+   ],
+   "raw_text": "April 2026 - Delivery note 8L214719",
+   "normalized_value": {
+    "number": "8L214719",
+    "date": null
+   },
+   "confidence": 0.608,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    188,
+    1692,
+    1896,
+    1736
+   ],
+   "raw_text": "PED-272 SPZ V-belt 150 ea 21.00 A 3'150.00",
+   "normalized_value": "21.00",
+   "confidence": 0.871,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    188,
+    1692,
+    1896,
+    1736
+   ],
+   "raw_text": "PED-272 SPZ V-belt 150 ea 21.00 A 3'150.00",
+   "normalized_value": "3150.00",
+   "confidence": 0.871,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    188,
+    1692,
+    1896,
+    1736
+   ],
+   "raw_text": "PED-272 SPZ V-belt 150 ea 21.00 A 3'150.00",
+   "normalized_value": "SPZ V-belt 150 ea",
+   "confidence": 0.871,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    188,
+    1817,
+    1896,
+    1860
+   ],
+   "raw_text": "PED-272 SPZ V-belt 50 ea 21.00 A 1'050.00",
+   "normalized_value": "21.00",
+   "confidence": 0.845,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    188,
+    1817,
+    1896,
+    1860
+   ],
+   "raw_text": "PED-272 SPZ V-belt 50 ea 21.00 A 1'050.00",
+   "normalized_value": "1050.00",
+   "confidence": 0.845,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    188,
+    1817,
+    1896,
+    1860
+   ],
+   "raw_text": "PED-272 SPZ V-belt 50 ea 21.00 A 1'050.00",
+   "normalized_value": "SPZ V-belt 50 ea",
+   "confidence": 0.845,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    188,
+    1945,
+    1896,
+    1988
+   ],
+   "raw_text": "PED-272 SPZ V-belt 25 ea 21.00 A 525.00",
+   "normalized_value": "21.00",
+   "confidence": 0.833,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    188,
+    1945,
+    1896,
+    1988
+   ],
+   "raw_text": "PED-272 SPZ V-belt 25 ea 21.00 A 525.00",
+   "normalized_value": "525.00",
+   "confidence": 0.833,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    188,
+    1945,
+    1896,
+    1988
+   ],
+   "raw_text": "PED-272 SPZ V-belt 25 ea 21.00 A 525.00",
+   "normalized_value": "SPZ V-belt 25 ea",
+   "confidence": 0.833,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    188,
+    2065,
+    1896,
+    2120
+   ],
+   "raw_text": "PED-536 Hydraulic oil HLP 46, 20 [ 500 ea 89.00 A 44'500.00",
+   "normalized_value": "89.00",
+   "confidence": 0.682,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    188,
+    2065,
+    1896,
+    2120
+   ],
+   "raw_text": "PED-536 Hydraulic oil HLP 46, 20 [ 500 ea 89.00 A 44'500.00",
+   "normalized_value": "44500.00",
+   "confidence": 0.682,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    188,
+    2065,
+    1896,
+    2120
+   ],
+   "raw_text": "PED-536 Hydraulic oil HLP 46, 20 [ 500 ea 89.00 A 44'500.00",
+   "normalized_value": "Hydraulic oil HLP 46, 20 [ 500 ea",
+   "confidence": 0.682,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    188,
+    2195,
+    1896,
+    2248
+   ],
+   "raw_text": "PED-536 Hydraulic oil HLP 46, 20 / 15 ea 89.00 A 1335.00",
+   "normalized_value": "89.00",
+   "confidence": 0.565,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    188,
+    2195,
+    1896,
+    2248
+   ],
+   "raw_text": "PED-536 Hydraulic oil HLP 46, 20 / 15 ea 89.00 A 1335.00",
+   "normalized_value": "1335.00",
+   "confidence": 0.565,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    188,
+    2195,
+    1896,
+    2248
+   ],
+   "raw_text": "PED-536 Hydraulic oil HLP 46, 20 / 15 ea 89.00 A 1335.00",
+   "normalized_value": "Hydraulic oil HLP 46, 20 / 15 ea",
+   "confidence": 0.565,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    186,
+    2322,
+    1896,
+    2375
+   ],
+   "raw_text": "PED-507 Emergency call-out surcharge 1 lump sum 325.00 A 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.981,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    186,
+    2322,
+    1896,
+    2375
+   ],
+   "raw_text": "PED-507 Emergency call-out surcharge 1 lump sum 325.00 A 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.981,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    186,
+    2322,
+    1896,
+    2375
+   ],
+   "raw_text": "PED-507 Emergency call-out surcharge 1 lump sum 325.00 A 325.00",
+   "normalized_value": "Emergency call-out surcharge 1 lump sum",
+   "confidence": 0.981,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    171,
+    2417,
+    353,
+    2448
+   ],
+   "raw_text": "A = VAT 8.1096",
+   "normalized_value": "8.1096",
+   "confidence": 0.554,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    171,
+    2417,
+    353,
+    2448
+   ],
+   "raw_text": "A = VAT 8.1096",
+   "normalized_value": "A = VAT",
+   "confidence": 0.554,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    170,
+    2598,
+    1909,
+    2636
+   ],
+   "raw_text": "Pedrazzini Service Sgl Telephone *4163 033 75 86 Uid: CHE-005.891.743 VAT Place ofjurisdiction: Morbio Inferiore.",
+   "normalized_value": "5891.743",
+   "confidence": 0.512,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    170,
+    2598,
+    1909,
+    2636
+   ],
+   "raw_text": "Pedrazzini Service Sgl Telephone *4163 033 75 86 Uid: CHE-005.891.743 VAT Place ofjurisdiction: Morbio Inferiore.",
+   "normalized_value": "Pedrazzini Service Sgl Telephone *4163 033 75 86 Uid: CHE Via Cantonale 26 E-mail accounts@pedrazzini-service ch 6834 Morbio Inferiore WWW pedrazzini-servicech 2/2",
+   "confidence": 0.512,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1162,
+    1991,
+    1542,
+    2029
+   ],
+   "raw_text": "CH49 3012 6236 3619 7034 1",
+   "normalized_value": "CH4930126236361970341",
+   "confidence": 0.625,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    44,
+    2201,
+    510,
+    2241
+   ],
+   "raw_text": "37 89154 04061 54784 67357 88792",
+   "normalized_value": "378915404061547846735788792",
+   "confidence": 0.853,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    196,
+    507,
+    661,
+    562
+   ],
+   "raw_text": "Payment terms: 30 days net",
+   "normalized_value": "Payment terms: 30 days net",
+   "confidence": 0.938,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    39,
+    2595,
+    899,
+    2642
+   ],
+   "raw_text": "ChF 55 006.69 CHF 55 006.69",
+   "normalized_value": "55006.69",
+   "confidence": 0.453,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    655,
+    2032,
+    1116,
+    2494
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH4930126236361970341",
+    "amount": "55006.69",
+    "currency": "CHF",
+    "reference": "378915404061547846735788792"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Pedrazzini Service Sgl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 00068",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1187,
+    264,
+    1924,
+    315
+   ],
+   "raw_text": "SUBTOTAL 50'885.00",
+   "normalized_value": "50885.00",
+   "confidence": 0.945,
+   "extraction_method": "label_value ('subtotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1187,
+    330,
+    1925,
+    385
+   ],
+   "raw_text": "VAT AT 8.109 ON 50'885.00 4121.69",
+   "normalized_value": "50885.00",
+   "confidence": 0.79,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    1183,
+    402,
+    1923,
+    463
+   ],
+   "raw_text": "AMOUNT DUE CHF 55'006.69",
+   "normalized_value": "55006.69",
+   "confidence": 0.794,
+   "extraction_method": "label_value ('amount due')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "55006.69",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-06c726884981.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 36
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 27
+   }
+  ],
+  "unassigned_segments": 39
+ },
+ "raw_ocr": {
+  "id": "doc-06c726884981",
+  "file": "doc-06c726884981.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Pedrazzini Service Sgl",
+     "Pedrazzini Service Via Cantonale 26",
+     "6834 Morbio Inferiore",
+     "Switzerland",
+     "Telephone +41 63 033 75 86 Email accounts@pedrazzini-service ch WWW pedrazzini-service ch",
+     "PO NUMBER PO-913728 Elsinore Research AG",
+     "ORDERED ON 16 March 2026 Attn: Accounts Payable",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Morbio Inferiore; 21 April 2026",
+     "Invoice",
+     "INVOICE NO PAY BY",
+     "00068 21 May 2026",
+     "Dear Sir or Madam,",
+     "UNIT NET",
+     "VAT",
+     "CODE SERVICE QTY:. UOM PRICE AMOUNT",
+     "%",
+     "CHF CHF",
+     "PED-272 SPZ V-belt 150 ea 21.00 A 3'150.00",
+     "15 April 2026 - Delivery note BL854452",
+     "PED-272 SPZ V-belt 50 ea 21.00 A 1'050.00",
+     "71 April 2026 - Delivery note BL824671",
+     "PED-272 SPZ V-belt 25 ea 21.00 A 525.00",
+     "9 April 2026 - Delivery note BL499830",
+     "PED-536 Hydraulic oil HLP 46, 20 [ 500 ea 89.00 A 44'500.00",
+     "6 April 2026 - Delivery note 8L447641",
+     "PED-536 Hydraulic oil HLP 46, 20 / 15 ea 89.00 A 1335.00",
+     "April 2026 - Delivery note 8L214719",
+     "PED-507 Emergency call-out surcharge 1 lump sum 325.00 A 325.00",
+     "A = VAT 8.1096",
+     "Pedrazzini Service Sgl Telephone *4163 033 75 86 Uid: CHE-005.891.743 VAT Place ofjurisdiction: Morbio Inferiore.",
+     "Via Cantonale 26 E-mail accounts@pedrazzini-service ch",
+     "6834 Morbio Inferiore WWW pedrazzini-servicech"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 0.44,
+      "box": [
+       1868,
+       109,
+       1914,
+       136
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sgl",
+      "conf": 0.982,
+      "box": [
+       899,
+       253,
+       1403,
+       320
+      ]
+     },
+     {
+      "text": "Pedrazzini Service",
+      "conf": 0.959,
+      "box": [
+       231,
+       318,
+       607,
+       369
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.986,
+      "box": [
+       901,
+       321,
+       1158,
+       359
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.902,
+      "box": [
+       901,
+       362,
+       1231,
+       402
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.773,
+      "box": [
+       901,
+       408,
+       1085,
+       446
+      ]
+     },
+     {
+      "text": "Telephone +41 63 033 75 86",
+      "conf": 0.87,
+      "box": [
+       172,
+       504,
+       578,
+       546
+      ]
+     },
+     {
+      "text": "Email",
+      "conf": 0.998,
+      "box": [
+       607,
+       505,
+       710,
+       538
+      ]
+     },
+     {
+      "text": "accounts@pedrazzini-service ch",
+      "conf": 0.844,
+      "box": [
+       708,
+       500,
+       1201,
+       553
+      ]
+     },
+     {
+      "text": "WWW pedrazzini-service ch",
+      "conf": 0.865,
+      "box": [
+       1226,
+       503,
+       1630,
+       551
+      ]
+     },
+     {
+      "text": "PO NUMBER",
+      "conf": 0.998,
+      "box": [
+       172,
+       677,
+       386,
+       718
+      ]
+     },
+     {
+      "text": "PO-913728",
+      "conf": 0.996,
+      "box": [
+       435,
+       680,
+       610,
+       718
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.973,
+      "box": [
+       1068,
+       673,
+       1426,
+       715
+      ]
+     },
+     {
+      "text": "ORDERED ON",
+      "conf": 0.993,
+      "box": [
+       172,
+       737,
+       402,
+       775
+      ]
+     },
+     {
+      "text": "16 March 2026",
+      "conf": 0.759,
+      "box": [
+       433,
+       734,
+       674,
+       775
+      ]
+     },
+     {
+      "text": "Attn: Accounts Payable",
+      "conf": 0.997,
+      "box": [
+       1066,
+       723,
+       1453,
+       773
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.995,
+      "box": [
+       1068,
+       775,
+       1284,
+       813
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1068,
+       823,
+       1255,
+       865
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1068,
+       871,
+       1270,
+       912
+      ]
+     },
+     {
+      "text": "Morbio Inferiore; 21 April 2026",
+      "conf": 0.858,
+      "box": [
+       1414,
+       1023,
+       1918,
+       1080
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 1.0,
+      "box": [
+       167,
+       1136,
+       399,
+       1213
+      ]
+     },
+     {
+      "text": "INVOICE NO",
+      "conf": 0.753,
+      "box": [
+       170,
+       1264,
+       377,
+       1305
+      ]
+     },
+     {
+      "text": "PAY BY",
+      "conf": 0.999,
+      "box": [
+       449,
+       1267,
+       574,
+       1305
+      ]
+     },
+     {
+      "text": "00068",
+      "conf": 0.997,
+      "box": [
+       172,
+       1315,
+       281,
+       1353
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 1.0,
+      "box": [
+       447,
+       1317,
+       489,
+       1353
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 1.0,
+      "box": [
+       563,
+       1317,
+       651,
+       1355
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam,",
+      "conf": 0.741,
+      "box": [
+       171,
+       1418,
+       501,
+       1468
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.985,
+      "box": [
+       1493,
+       1520,
+       1581,
+       1558
+      ]
+     },
+     {
+      "text": "NET",
+      "conf": 0.997,
+      "box": [
+       1826,
+       1520,
+       1899,
+       1558
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1612,
+       1545,
+       1682,
+       1583
+      ]
+     },
+     {
+      "text": "CODE",
+      "conf": 0.999,
+      "box": [
+       188,
+       1566,
+       286,
+       1604
+      ]
+     },
+     {
+      "text": "SERVICE",
+      "conf": 1.0,
+      "box": [
+       351,
+       1566,
+       496,
+       1604
+      ]
+     },
+     {
+      "text": "QTY:.",
+      "conf": 0.397,
+      "box": [
+       1132,
+       1566,
+       1213,
+       1606
+      ]
+     },
+     {
+      "text": "UOM",
+      "conf": 0.991,
+      "box": [
+       1232,
+       1568,
+       1321,
+       1606
+      ]
+     },
+     {
+      "text": "PRICE",
+      "conf": 1.0,
+      "box": [
+       1474,
+       1568,
+       1581,
+       1606
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 1.0,
+      "box": [
+       1746,
+       1568,
+       1899,
+       1606
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.954,
+      "box": [
+       1639,
+       1593,
+       1679,
+       1631
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.981,
+      "box": [
+       1506,
+       1618,
+       1581,
+       1656
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.975,
+      "box": [
+       1824,
+       1618,
+       1899,
+       1656
+      ]
+     },
+     {
+      "text": "PED-272",
+      "conf": 0.993,
+      "box": [
+       188,
+       1692,
+       325,
+       1732
+      ]
+     },
+     {
+      "text": "SPZ V-belt",
+      "conf": 0.89,
+      "box": [
+       351,
+       1692,
+       532,
+       1732
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 0.999,
+      "box": [
+       1148,
+       1694,
+       1211,
+       1732
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 0.999,
+      "box": [
+       1233,
+       1699,
+       1281,
+       1731
+      ]
+     },
+     {
+      "text": "21.00",
+      "conf": 0.987,
+      "box": [
+       1485,
+       1693,
+       1580,
+       1736
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.992,
+      "box": [
+       1649,
+       1697,
+       1676,
+       1728
+      ]
+     },
+     {
+      "text": "3'150.00",
+      "conf": 0.871,
+      "box": [
+       1755,
+       1694,
+       1896,
+       1734
+      ]
+     },
+     {
+      "text": "15 April 2026 - Delivery note BL854452",
+      "conf": 0.925,
+      "box": [
+       186,
+       1748,
+       690,
+       1792
+      ]
+     },
+     {
+      "text": "PED-272",
+      "conf": 0.985,
+      "box": [
+       188,
+       1819,
+       325,
+       1857
+      ]
+     },
+     {
+      "text": "SPZ V-belt",
+      "conf": 0.94,
+      "box": [
+       351,
+       1817,
+       532,
+       1857
+      ]
+     },
+     {
+      "text": "50",
+      "conf": 0.999,
+      "box": [
+       1164,
+       1819,
+       1211,
+       1860
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 0.899,
+      "box": [
+       1232,
+       1824,
+       1282,
+       1860
+      ]
+     },
+     {
+      "text": "21.00",
+      "conf": 0.953,
+      "box": [
+       1486,
+       1822,
+       1579,
+       1860
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.898,
+      "box": [
+       1649,
+       1823,
+       1676,
+       1854
+      ]
+     },
+     {
+      "text": "1'050.00",
+      "conf": 0.845,
+      "box": [
+       1755,
+       1819,
+       1896,
+       1860
+      ]
+     },
+     {
+      "text": "71 April 2026 - Delivery note BL824671",
+      "conf": 0.622,
+      "box": [
+       186,
+       1874,
+       681,
+       1918
+      ]
+     },
+     {
+      "text": "PED-272",
+      "conf": 0.993,
+      "box": [
+       188,
+       1945,
+       325,
+       1985
+      ]
+     },
+     {
+      "text": "SPZ V-belt",
+      "conf": 0.833,
+      "box": [
+       351,
+       1945,
+       532,
+       1985
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1164,
+       1947,
+       1211,
+       1985
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 1.0,
+      "box": [
+       1232,
+       1952,
+       1279,
+       1988
+      ]
+     },
+     {
+      "text": "21.00",
+      "conf": 0.971,
+      "box": [
+       1486,
+       1950,
+       1579,
+       1988
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.984,
+      "box": [
+       1649,
+       1951,
+       1676,
+       1982
+      ]
+     },
+     {
+      "text": "525.00",
+      "conf": 0.998,
+      "box": [
+       1783,
+       1950,
+       1896,
+       1988
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 0.955,
+      "box": [
+       188,
+       2009,
+       208,
+       2034
+      ]
+     },
+     {
+      "text": "April 2026 - Delivery note BL499830",
+      "conf": 0.882,
+      "box": [
+       208,
+       2002,
+       679,
+       2046
+      ]
+     },
+     {
+      "text": "PED-536",
+      "conf": 0.981,
+      "box": [
+       188,
+       2073,
+       331,
+       2111
+      ]
+     },
+     {
+      "text": "Hydraulic oil HLP 46, 20 [",
+      "conf": 0.682,
+      "box": [
+       351,
+       2065,
+       769,
+       2120
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.975,
+      "box": [
+       1143,
+       2073,
+       1211,
+       2113
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 0.999,
+      "box": [
+       1233,
+       2079,
+       1278,
+       2112
+      ]
+     },
+     {
+      "text": "89.00",
+      "conf": 0.999,
+      "box": [
+       1481,
+       2075,
+       1579,
+       2113
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.996,
+      "box": [
+       1649,
+       2076,
+       1676,
+       2108
+      ]
+     },
+     {
+      "text": "44'500.00",
+      "conf": 0.732,
+      "box": [
+       1733,
+       2073,
+       1896,
+       2113
+      ]
+     },
+     {
+      "text": "6 April 2026 - Delivery note 8L447641",
+      "conf": 0.457,
+      "box": [
+       186,
+       2127,
+       672,
+       2172
+      ]
+     },
+     {
+      "text": "PED-536",
+      "conf": 0.993,
+      "box": [
+       188,
+       2199,
+       331,
+       2239
+      ]
+     },
+     {
+      "text": "Hydraulic oil HLP 46, 20 /",
+      "conf": 0.565,
+      "box": [
+       351,
+       2195,
+       769,
+       2248
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       1168,
+       2201,
+       1211,
+       2239
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 0.999,
+      "box": [
+       1232,
+       2205,
+       1279,
+       2241
+      ]
+     },
+     {
+      "text": "89.00",
+      "conf": 0.862,
+      "box": [
+       1481,
+       2201,
+       1579,
+       2241
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.992,
+      "box": [
+       1649,
+       2204,
+       1676,
+       2236
+      ]
+     },
+     {
+      "text": "1335.00",
+      "conf": 0.99,
+      "box": [
+       1758,
+       2201,
+       1896,
+       2241
+      ]
+     },
+     {
+      "text": "April 2026 - Delivery note 8L214719",
+      "conf": 0.608,
+      "box": [
+       208,
+       2255,
+       670,
+       2300
+      ]
+     },
+     {
+      "text": "PED-507",
+      "conf": 0.981,
+      "box": [
+       186,
+       2327,
+       329,
+       2365
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.987,
+      "box": [
+       351,
+       2322,
+       852,
+       2374
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1189,
+       2333,
+       1207,
+       2360
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.998,
+      "box": [
+       1226,
+       2324,
+       1404,
+       2375
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.997,
+      "box": [
+       1463,
+       2329,
+       1579,
+       2367
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.991,
+      "box": [
+       1649,
+       2330,
+       1676,
+       2361
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.998,
+      "box": [
+       1783,
+       2329,
+       1896,
+       2367
+      ]
+     },
+     {
+      "text": "A = VAT 8.1096",
+      "conf": 0.554,
+      "box": [
+       171,
+       2417,
+       353,
+       2448
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sgl",
+      "conf": 0.68,
+      "box": [
+       170,
+       2598,
+       434,
+       2636
+      ]
+     },
+     {
+      "text": "Telephone *4163 033 75 86",
+      "conf": 0.512,
+      "box": [
+       518,
+       2602,
+       840,
+       2633
+      ]
+     },
+     {
+      "text": "Uid: CHE-005.891.743 VAT",
+      "conf": 0.549,
+      "box": [
+       1073,
+       2602,
+       1370,
+       2631
+      ]
+     },
+     {
+      "text": "Place ofjurisdiction: Morbio Inferiore.",
+      "conf": 0.533,
+      "box": [
+       1457,
+       2602,
+       1909,
+       2633
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.986,
+      "box": [
+       169,
+       2634,
+       374,
+       2663
+      ]
+     },
+     {
+      "text": "E-mail accounts@pedrazzini-service ch",
+      "conf": 0.949,
+      "box": [
+       515,
+       2632,
+       987,
+       2671
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.583,
+      "box": [
+       169,
+       2668,
+       431,
+       2697
+      ]
+     },
+     {
+      "text": "WWW pedrazzini-servicech",
+      "conf": 0.901,
+      "box": [
+       515,
+       2664,
+       837,
+       2704
+      ]
+     },
+     {
+      "text": "May",
+      "conf": 1.0,
+      "box": [
+       488,
+       1313,
+       569,
+       1362
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/2",
+     "SUBTOTAL 50'885.00",
+     "VAT AT 8.109 ON 50'885.00 4121.69",
+     "AMOUNT DUE CHF 55'006.69",
+     "Payment terms: 30 days net",
+     "We appreciate your business.",
+     "Pedrazzini Service Sgl Telephone *4163 033 75 86 Uid: ChE-005.891.743 VAT Place of jurisdiction: Morbio Inferiore.",
+     "Via Cantonale 26 Eemail accounts@pedrazzini-service ch",
+     "6834 Morbio Inferiore WVW pedrazzini-service ch",
+     "Receipt Payment part Account / Payable to",
+     "Account Payable t0 CH49 3012 6236 3619 7034 1",
+     "CH49 3012 6236 3619 7034 1 Pedrazzini Service Sgl",
+     "Pedrazzini Service Sgl Via Cantonale 26",
+     "Via Cantonale 26 CH-6834 Morbio Interiore",
+     "CH-6834 Morbio Interiore",
+     "Relerence Reterence",
+     "37 89154 04061 54784 67357 88792 37 89154 04061 54784 67357 88792",
+     "Payable by Additional intormation",
+     "Elsinore Research AG Invoice 00068",
+     "Austrasse 39",
+     "CH-4052 Basel Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "ChF 55 006.69 CHF 55 006.69",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "2/2",
+      "conf": 0.92,
+      "box": [
+       1898,
+       121,
+       1946,
+       150
+      ]
+     },
+     {
+      "text": "SUBTOTAL",
+      "conf": 0.995,
+      "box": [
+       1187,
+       264,
+       1359,
+       304
+      ]
+     },
+     {
+      "text": "50'885.00",
+      "conf": 0.945,
+      "box": [
+       1760,
+       275,
+       1924,
+       315
+      ]
+     },
+     {
+      "text": "VAT AT 8.109 ON 50'885.00",
+      "conf": 0.79,
+      "box": [
+       1187,
+       330,
+       1627,
+       375
+      ]
+     },
+     {
+      "text": "4121.69",
+      "conf": 0.987,
+      "box": [
+       1790,
+       337,
+       1925,
+       385
+      ]
+     },
+     {
+      "text": "AMOUNT DUE",
+      "conf": 0.999,
+      "box": [
+       1183,
+       402,
+       1440,
+       451
+      ]
+     },
+     {
+      "text": "CHF 55'006.69",
+      "conf": 0.794,
+      "box": [
+       1654,
+       412,
+       1923,
+       463
+      ]
+     },
+     {
+      "text": "Payment terms: 30 days net",
+      "conf": 0.938,
+      "box": [
+       196,
+       507,
+       661,
+       562
+      ]
+     },
+     {
+      "text": "We appreciate your business.",
+      "conf": 0.615,
+      "box": [
+       194,
+       594,
+       689,
+       645
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sgl",
+      "conf": 0.697,
+      "box": [
+       175,
+       1666,
+       439,
+       1707
+      ]
+     },
+     {
+      "text": "Telephone *4163 033 75 86",
+      "conf": 0.714,
+      "box": [
+       520,
+       1673,
+       845,
+       1709
+      ]
+     },
+     {
+      "text": "Uid: ChE-005.891.743 VAT",
+      "conf": 0.426,
+      "box": [
+       1078,
+       1686,
+       1374,
+       1718
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.679,
+      "box": [
+       173,
+       1701,
+       378,
+       1734
+      ]
+     },
+     {
+      "text": "Eemail",
+      "conf": 0.647,
+      "box": [
+       521,
+       1708,
+       605,
+       1738
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Morbio Inferiore.",
+      "conf": 0.817,
+      "box": [
+       1459,
+       1690,
+       1915,
+       1729
+      ]
+     },
+     {
+      "text": "accounts@pedrazzini-service ch",
+      "conf": 0.982,
+      "box": [
+       603,
+       1713,
+       991,
+       1744
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.787,
+      "box": [
+       173,
+       1734,
+       436,
+       1767
+      ]
+     },
+     {
+      "text": "WVW pedrazzini-service ch",
+      "conf": 0.303,
+      "box": [
+       520,
+       1740,
+       839,
+       1776
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       51,
+       1934,
+       183,
+       1976
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.998,
+      "box": [
+       659,
+       1941,
+       886,
+       1992
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.977,
+      "box": [
+       1164,
+       1959,
+       1417,
+       1997
+      ]
+     },
+     {
+      "text": "Account",
+      "conf": 0.993,
+      "box": [
+       50,
+       1989,
+       148,
+       2016
+      ]
+     },
+     {
+      "text": "Payable t0",
+      "conf": 0.626,
+      "box": [
+       157,
+       1992,
+       278,
+       2021
+      ]
+     },
+     {
+      "text": "CH49 3012 6236 3619 7034 1",
+      "conf": 0.625,
+      "box": [
+       1162,
+       1991,
+       1542,
+       2029
+      ]
+     },
+     {
+      "text": "CH49 3012 6236 3619 7034 1",
+      "conf": 0.948,
+      "box": [
+       49,
+       2018,
+       427,
+       2058
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sgl",
+      "conf": 0.973,
+      "box": [
+       1161,
+       2025,
+       1451,
+       2068
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sgl",
+      "conf": 0.961,
+      "box": [
+       48,
+       2052,
+       338,
+       2095
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.996,
+      "box": [
+       1162,
+       2061,
+       1385,
+       2097
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.998,
+      "box": [
+       49,
+       2087,
+       272,
+       2125
+      ]
+     },
+     {
+      "text": "CH-6834 Morbio Interiore",
+      "conf": 0.835,
+      "box": [
+       1159,
+       2094,
+       1483,
+       2132
+      ]
+     },
+     {
+      "text": "CH-6834 Morbio Interiore",
+      "conf": 0.821,
+      "box": [
+       47,
+       2121,
+       371,
+       2160
+      ]
+     },
+     {
+      "text": "Relerence",
+      "conf": 0.552,
+      "box": [
+       45,
+       2172,
+       161,
+       2199
+      ]
+     },
+     {
+      "text": "Reterence",
+      "conf": 0.855,
+      "box": [
+       1160,
+       2161,
+       1288,
+       2190
+      ]
+     },
+     {
+      "text": "37 89154 04061 54784 67357 88792",
+      "conf": 0.853,
+      "box": [
+       44,
+       2201,
+       510,
+       2241
+      ]
+     },
+     {
+      "text": "37 89154 04061 54784 67357 88792",
+      "conf": 0.773,
+      "box": [
+       1157,
+       2194,
+       1624,
+       2234
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.91,
+      "box": [
+       45,
+       2250,
+       168,
+       2281
+      ]
+     },
+     {
+      "text": "Additional intormation",
+      "conf": 0.759,
+      "box": [
+       1157,
+       2258,
+       1433,
+       2294
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       44,
+       2279,
+       327,
+       2317
+      ]
+     },
+     {
+      "text": "Invoice 00068",
+      "conf": 0.913,
+      "box": [
+       1154,
+       2290,
+       1341,
+       2328
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.973,
+      "box": [
+       44,
+       2315,
+       217,
+       2351
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.892,
+      "box": [
+       42,
+       2349,
+       240,
+       2385
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 1.0,
+      "box": [
+       1154,
+       2356,
+       1295,
+       2394
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.81,
+      "box": [
+       1154,
+       2389,
+       1439,
+       2429
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.748,
+      "box": [
+       1152,
+       2424,
+       1327,
+       2460
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.997,
+      "box": [
+       1152,
+       2456,
+       1353,
+       2495
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 0.993,
+      "box": [
+       38,
+       2548,
+       146,
+       2581
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.983,
+      "box": [
+       157,
+       2551,
+       250,
+       2578
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.99,
+      "box": [
+       646,
+       2556,
+       873,
+       2596
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.453,
+      "box": [
+       39,
+       2595,
+       104,
+       2626
+      ]
+     },
+     {
+      "text": "55 006.69",
+      "conf": 0.917,
+      "box": [
+       154,
+       2596,
+       290,
+       2632
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.802,
+      "box": [
+       649,
+       2606,
+       714,
+       2638
+      ]
+     },
+     {
+      "text": "55 006.69",
+      "conf": 0.973,
+      "box": [
+       767,
+       2609,
+       899,
+       2642
+      ]
+     },
+     {
+      "text": "Acceptance point",
+      "conf": 0.947,
+      "box": [
+       361,
+       2691,
+       558,
+       2727
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

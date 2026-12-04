@@ -1,0 +1,2803 @@
+{
+ "document": {
+  "id": "doc-1ab20fe682f6",
+  "file": "doc-1ab20fe682f6.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2387,
+     "height": 3183,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2408,
+     "height": 3211,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00051",
+  "issue_date": "2026-02-21",
+  "due_date": "2026-03-23",
+  "order_date": "2026-01-12",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Pedrazzini Service Sagl",
+  "address": {
+   "street": "Via Cantonale 26",
+   "postal_code": "6834",
+   "city": "Morbio Inferiore",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "hr Ped-954 Service technician labour",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "130.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "520.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "0.25 hr Ped-773 Electrician labour ecbtuan 2070 Deivcry nore Bi93n27",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "33.75",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "0.5 hr Ped-773 Electrician labour Feoruaty 7026 Delncry note Bibesj4o",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "67.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "hr Ped-773 Electrician labour 12 Februaty 2076 Dcinery no{e BuTJY",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "135.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Ca Ped-536 Hydraulic oil HLP 46, 20 (",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "89.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "89.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "lump sum Ped-507 Emergency call-out surcharge",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "325.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "325.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "61681282",
+     "date": "2026-02-17"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "lump sum Ped-507 Emergency call-out surcharge 1 February 7026 Detrvernote 82511163",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "325.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "325.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "lump sum Ped-S07 Emergency call-out surcharge Pcoralnai Serice Sar Via Canionac 26 69u arountsoeprdrannni senvkech 8a1Morbio Irterion a Pcrfallin Reniech e UNIT Net VA 8 ChF Chf 14 Fcoruary 2026 elnerynote 01661370 VArnoi",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "325.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "325.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "1820.25",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1820.25",
+  "total_including_tax": "1967.69",
+  "amount_paid": null,
+  "amount_due": "1967.69"
+ },
+ "payment": {
+  "terms": "Payment terms: 30 days net",
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": "017211055286009895430621002",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "61681282",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone *4161013 75 86 eeman accounts@pedrazzini-service_ch",
+   "page": 1,
+   "bbox": [
+    329,
+    671,
+    1318,
+    745
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Morbio Inferiore, 21 February 2026",
+   "page": 1,
+   "bbox": [
+    1473,
+    1150,
+    2031,
+    1207
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    352,
+    1577,
+    667,
+    1622
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Uo Che Oos Bi7ivai",
+   "page": 1,
+   "bbox": [
+    1263,
+    2705,
+    1560,
+    2743
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Face @ Jurisdkuon Morbro inleriore",
+   "page": 1,
+   "bbox": [
+    1636,
+    2693,
+    2082,
+    2732
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 30 days net",
+   "page": 2,
+   "bbox": [
+    369,
+    1035,
+    817,
+    1087
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 2,
+   "bbox": [
+    369,
+    1119,
+    844,
+    1173
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pce oinno tionMorbio Intrrore",
+   "page": 2,
+   "bbox": [
+    1598,
+    1814,
+    2024,
+    1846
+   ]
+  },
+  {
+   "category": "other",
+   "text": "{~mem #(ouei ePoutariny Cetkeeh",
+   "page": 2,
+   "bbox": [
+    709,
+    1858,
+    1165,
+    1895
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "payment.reference",
+    "type": "check_digit_invalid",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "reference 017211055286009895430621002 fails its check digit"
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 1820.25 + tax 1820.25 = 3640.50, the invoice shows 1967.69",
+    "candidates": [
+     "1967.69",
+     "3640.50"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1192,
+    824,
+    1541,
+    877
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.872,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1195,
+    870,
+    1570,
+    925
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.637,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1198,
+    927,
+    1408,
+    970
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.913,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1200,
+    974,
+    1379,
+    1017
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.826,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1200,
+    974,
+    1379,
+    1017
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.826,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    345,
+    1428,
+    548,
+    1520
+   ],
+   "raw_text": "InVOICE No 00051",
+   "normalized_value": "00051",
+   "confidence": 0.225,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    612,
+    1424,
+    850,
+    1513
+   ],
+   "raw_text": "Pay BY 23 March 2026",
+   "normalized_value": "2026-03-23",
+   "confidence": 0.617,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    335,
+    908,
+    843,
+    968
+   ],
+   "raw_text": "ordeRed ON 12 January 2026",
+   "normalized_value": "2026-01-12",
+   "confidence": 0.165,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1473,
+    1150,
+    2031,
+    1207
+   ],
+   "raw_text": "Morbio Inferiore, 21 February 2026",
+   "normalized_value": "2026-02-21",
+   "confidence": 0.819,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 1 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    389,
+    2404,
+    927,
+    2455
+   ],
+   "raw_text": "61681282",
+   "normalized_value": "61681282",
+   "confidence": 0.129,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1019,
+    426,
+    1533,
+    501
+   ],
+   "raw_text": "Pedrazzini Service Sagl",
+   "normalized_value": "Pedrazzini Service Sagl",
+   "confidence": 0.861,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1021,
+    496,
+    1271,
+    540
+   ],
+   "raw_text": "Via Cantonale 26",
+   "normalized_value": "Via Cantonale 26",
+   "confidence": 0.742,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1023,
+    534,
+    1342,
+    586
+   ],
+   "raw_text": "6834 Morbio Inferiore",
+   "normalized_value": "6834",
+   "confidence": 0.678,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1023,
+    534,
+    1342,
+    586
+   ],
+   "raw_text": "6834 Morbio Inferiore",
+   "normalized_value": "Morbio Inferiore",
+   "confidence": 0.678,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    389,
+    2404,
+    927,
+    2455
+   ],
+   "raw_text": "17 February 2026 < Delivery note 61681282",
+   "normalized_value": {
+    "number": "61681282",
+    "date": "2026-02-17"
+   },
+   "confidence": 0.129,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    1390,
+    1797,
+    2040,
+    1853
+   ],
+   "raw_text": "hr 130.00 520.00",
+   "normalized_value": "130.00",
+   "confidence": 0.598,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    1390,
+    1797,
+    2040,
+    1853
+   ],
+   "raw_text": "hr 130.00 520.00",
+   "normalized_value": "520.00",
+   "confidence": 0.598,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    1390,
+    1797,
+    2040,
+    1853
+   ],
+   "raw_text": "hr 130.00 520.00",
+   "normalized_value": "hr Ped-954 Service technician labour",
+   "confidence": 0.598,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    1295,
+    1870,
+    2042,
+    1930
+   ],
+   "raw_text": "0.25 hr 135.00 33.75",
+   "normalized_value": "135.00",
+   "confidence": 0.313,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    1295,
+    1870,
+    2042,
+    1930
+   ],
+   "raw_text": "0.25 hr 135.00 33.75",
+   "normalized_value": "33.75",
+   "confidence": 0.313,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    1295,
+    1870,
+    2042,
+    1930
+   ],
+   "raw_text": "0.25 hr 135.00 33.75",
+   "normalized_value": "0.25 hr Ped-773 Electrician labour ecbtuan 2070 Deivcry nore Bi93n27",
+   "confidence": 0.313,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    1317,
+    1994,
+    2047,
+    2055
+   ],
+   "raw_text": "0.5 hr 135.00 67.50",
+   "normalized_value": "135.00",
+   "confidence": 0.779,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    1317,
+    1994,
+    2047,
+    2055
+   ],
+   "raw_text": "0.5 hr 135.00 67.50",
+   "normalized_value": "67.50",
+   "confidence": 0.779,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    1317,
+    1994,
+    2047,
+    2055
+   ],
+   "raw_text": "0.5 hr 135.00 67.50",
+   "normalized_value": "0.5 hr Ped-773 Electrician labour Feoruaty 7026 Delncry note Bibesj4o",
+   "confidence": 0.779,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    1399,
+    2118,
+    2052,
+    2174
+   ],
+   "raw_text": "hr 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.908,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    1399,
+    2118,
+    2052,
+    2174
+   ],
+   "raw_text": "hr 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.908,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    1399,
+    2118,
+    2052,
+    2174
+   ],
+   "raw_text": "hr 135.00 135.00",
+   "normalized_value": "hr Ped-773 Electrician labour 12 Februaty 2076 Dcinery no{e BuTJY",
+   "confidence": 0.908,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    1403,
+    2245,
+    2057,
+    2297
+   ],
+   "raw_text": "Ca 89.00 89.00",
+   "normalized_value": "89.00",
+   "confidence": 0.5,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    1403,
+    2245,
+    2057,
+    2297
+   ],
+   "raw_text": "Ca 89.00 89.00",
+   "normalized_value": "89.00",
+   "confidence": 0.5,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    1403,
+    2245,
+    2057,
+    2297
+   ],
+   "raw_text": "Ca 89.00 89.00",
+   "normalized_value": "Ca Ped-536 Hydraulic oil HLP 46, 20 (",
+   "confidence": 0.5,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    1402,
+    2317,
+    2060,
+    2378
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.821,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    1402,
+    2317,
+    2060,
+    2378
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.821,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    1402,
+    2317,
+    2060,
+    2378
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "lump sum Ped-507 Emergency call-out surcharge",
+   "confidence": 0.821,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    1406,
+    2442,
+    2065,
+    2501
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.866,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    1406,
+    2442,
+    2065,
+    2501
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.866,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    1406,
+    2442,
+    2065,
+    2501
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "lump sum Ped-507 Emergency call-out surcharge 1 February 7026 Detrvernote 82511163",
+   "confidence": 0.866,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    1411,
+    2569,
+    2067,
+    2628
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    1411,
+    2569,
+    2067,
+    2628
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    1411,
+    2569,
+    2067,
+    2628
+   ],
+   "raw_text": "lump sum 325.00 325.00",
+   "normalized_value": "lump sum Ped-S07 Emergency call-out surcharge Pcoralnai Serice Sar Via Canionac 26 69u arountsoeprdrannni senvkech 8a1Morbio Irterion a Pcrfallin Reniech e UNIT Net VA 8 ChF Chf 14 Fcoruary 2026 elnerynote 01661370 VArnoi",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1319,
+    2300,
+    1767,
+    2341
+   ],
+   "raw_text": "01 72110 55286 00989 54306 21002",
+   "normalized_value": "017211055286009895430621002",
+   "confidence": 0.262,
+   "extraction_method": "regex:reference"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    369,
+    1035,
+    817,
+    1087
+   ],
+   "raw_text": "Payment terms: 30 days net",
+   "normalized_value": "Payment terms: 30 days net",
+   "confidence": 0.994,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1367,
+    784,
+    1759,
+    886
+   ],
+   "raw_text": "SUBTOTAL VAT AT 8.10 ON 1820.25",
+   "normalized_value": "1820.25",
+   "confidence": 0.366,
+   "extraction_method": "label_value ('subtotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1367,
+    842,
+    2007,
+    886
+   ],
+   "raw_text": "VAT AT 8.10 ON 1820.25 16746",
+   "normalized_value": "1820.25",
+   "confidence": 0.161,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    1367,
+    915,
+    2010,
+    959
+   ],
+   "raw_text": "amount Due CHF 1*967.69",
+   "normalized_value": "1967.69",
+   "confidence": 0.396,
+   "extraction_method": "label_value ('amount due')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "1967.69",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-1ab20fe682f6.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 43
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 35
+   }
+  ],
+  "unassigned_segments": 41
+ },
+ "raw_ocr": {
+  "id": "doc-1ab20fe682f6",
+  "file": "doc-1ab20fe682f6.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pedrazzini Service Sagl",
+     "Pedrazzini Service Via Cantonale 26",
+     "6834 Morbio Inferiore",
+     "Switzerland",
+     "Telephone *4161013 75 86 eeman accounts@pedrazzini-service_ch K pedrazzini-servicech",
+     "Elsinore Research AG",
+     "Po NuMBeR PO-842549 Attn: Accounts Payable",
+     "ordeRed ON 12 January 2026 Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Morbio Inferiore, 21 February 2026",
+     "Invoice",
+     "InVOICE No Pay BY",
+     "00051 23 March 2026",
+     "Dear Sir or Madam,",
+     "UNIT Net",
+     "QTY UoM Price Vat AMOUNT",
+     "ode SeRviCE ChF 8 Chf",
+     "hr 130.00 520.00",
+     "Ped-954 Service technician labour",
+     "0.25 hr 135.00 33.75",
+     "Ped-773 Electrician labour",
+     "ecbtuan 2070 Deivcry nore Bi93n27",
+     "0.5 hr 135.00 67.50",
+     "Ped-773 Electrician labour",
+     "Feoruaty 7026 Delncry note Bibesj4o",
+     "hr 135.00 135.00",
+     "Ped-773 Electrician labour",
+     "12 Februaty 2076 Dcinery no{e BuTJY",
+     "Ca 89.00 89.00",
+     "Ped-536 Hydraulic oil HLP 46, 20 (",
+     "Emergency call-out surcharge lump sum 325.00 325.00",
+     "Ped-507",
+     "17 February 2026 < Delivery note 61681282",
+     "Emergency call-out surcharge lump sum 325.00 325.00",
+     "Ped-507",
+     "1 February 7026 Detrvernote 82511163",
+     "Emergency call-out surcharge lump sum 325.00 325.00",
+     "Ped-S07",
+     "Icscphone *10101786 Uo Che Oos Bi7ivai Face @ Jurisdkuon Morbro inleriore",
+     "Pcoralnai Serice Sar",
+     "Via Canionac 26 69u arountsoeprdrannni senvkech",
+     "8a1Morbio Irterion a Pcrfallin Reniech"
+    ],
+    "words": [
+     {
+      "text": "Pedrazzini Service Sagl",
+      "conf": 0.861,
+      "box": [
+       1019,
+       426,
+       1533,
+       501
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.742,
+      "box": [
+       1021,
+       496,
+       1271,
+       540
+      ]
+     },
+     {
+      "text": "Pedrazzini Service",
+      "conf": 1.0,
+      "box": [
+       324,
+       514,
+       720,
+       582
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.678,
+      "box": [
+       1023,
+       534,
+       1342,
+       586
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.453,
+      "box": [
+       1023,
+       583,
+       1202,
+       623
+      ]
+     },
+     {
+      "text": "accounts@pedrazzini-service_ch",
+      "conf": 0.714,
+      "box": [
+       842,
+       671,
+       1318,
+       731
+      ]
+     },
+     {
+      "text": "K",
+      "conf": 0.029,
+      "box": [
+       1344,
+       678,
+       1421,
+       699
+      ]
+     },
+     {
+      "text": "pedrazzini-servicech",
+      "conf": 0.971,
+      "box": [
+       1414,
+       653,
+       1732,
+       709
+      ]
+     },
+     {
+      "text": "Telephone *4161013 75 86",
+      "conf": 0.336,
+      "box": [
+       329,
+       694,
+       722,
+       745
+      ]
+     },
+     {
+      "text": "eeman",
+      "conf": 0.207,
+      "box": [
+       745,
+       690,
+       849,
+       727
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.872,
+      "box": [
+       1192,
+       824,
+       1541,
+       877
+      ]
+     },
+     {
+      "text": "Po NuMBeR",
+      "conf": 0.157,
+      "box": [
+       334,
+       863,
+       542,
+       911
+      ]
+     },
+     {
+      "text": "PO-842549",
+      "conf": 0.659,
+      "box": [
+       586,
+       857,
+       764,
+       901
+      ]
+     },
+     {
+      "text": "Attn: Accounts",
+      "conf": 0.637,
+      "box": [
+       1195,
+       882,
+       1430,
+       923
+      ]
+     },
+     {
+      "text": "Payable",
+      "conf": 0.694,
+      "box": [
+       1429,
+       870,
+       1570,
+       925
+      ]
+     },
+     {
+      "text": "ordeRed ON",
+      "conf": 0.165,
+      "box": [
+       335,
+       919,
+       561,
+       968
+      ]
+     },
+     {
+      "text": "12 January 2026",
+      "conf": 0.954,
+      "box": [
+       585,
+       908,
+       843,
+       959
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.913,
+      "box": [
+       1198,
+       927,
+       1408,
+       970
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.826,
+      "box": [
+       1200,
+       974,
+       1379,
+       1017
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.933,
+      "box": [
+       1199,
+       1020,
+       1400,
+       1068
+      ]
+     },
+     {
+      "text": "Morbio Inferiore, 21 February 2026",
+      "conf": 0.819,
+      "box": [
+       1473,
+       1150,
+       2031,
+       1207
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 1.0,
+      "box": [
+       341,
+       1307,
+       564,
+       1382
+      ]
+     },
+     {
+      "text": "InVOICE No",
+      "conf": 0.225,
+      "box": [
+       345,
+       1428,
+       548,
+       1477
+      ]
+     },
+     {
+      "text": "Pay BY",
+      "conf": 0.617,
+      "box": [
+       613,
+       1424,
+       736,
+       1463
+      ]
+     },
+     {
+      "text": "00051",
+      "conf": 0.914,
+      "box": [
+       350,
+       1482,
+       450,
+       1520
+      ]
+     },
+     {
+      "text": "23 March 2026",
+      "conf": 0.728,
+      "box": [
+       612,
+       1465,
+       850,
+       1513
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam,",
+      "conf": 0.693,
+      "box": [
+       352,
+       1577,
+       667,
+       1622
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.556,
+      "box": [
+       1638,
+       1636,
+       1724,
+       1677
+      ]
+     },
+     {
+      "text": "Net",
+      "conf": 0.245,
+      "box": [
+       1959,
+       1626,
+       2032,
+       1664
+      ]
+     },
+     {
+      "text": "Vat",
+      "conf": 0.23,
+      "box": [
+       1755,
+       1658,
+       1826,
+       1696
+      ]
+     },
+     {
+      "text": "QTY",
+      "conf": 0.555,
+      "box": [
+       1285,
+       1695,
+       1366,
+       1734
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.524,
+      "box": [
+       1385,
+       1690,
+       1473,
+       1731
+      ]
+     },
+     {
+      "text": "Price",
+      "conf": 0.734,
+      "box": [
+       1621,
+       1683,
+       1726,
+       1724
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 0.567,
+      "box": [
+       1881,
+       1673,
+       2035,
+       1717
+      ]
+     },
+     {
+      "text": "ode",
+      "conf": 0.514,
+      "box": [
+       370,
+       1723,
+       468,
+       1764
+      ]
+     },
+     {
+      "text": "SeRviCE",
+      "conf": 0.164,
+      "box": [
+       528,
+       1714,
+       672,
+       1759
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.622,
+      "box": [
+       1654,
+       1729,
+       1730,
+       1772
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.464,
+      "box": [
+       1785,
+       1705,
+       1826,
+       1744
+      ]
+     },
+     {
+      "text": "Chf",
+      "conf": 0.385,
+      "box": [
+       1962,
+       1723,
+       2035,
+       1761
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 0.987,
+      "box": [
+       1390,
+       1815,
+       1435,
+       1853
+      ]
+     },
+     {
+      "text": "130.00",
+      "conf": 0.598,
+      "box": [
+       1616,
+       1802,
+       1733,
+       1850
+      ]
+     },
+     {
+      "text": "520.00",
+      "conf": 0.702,
+      "box": [
+       1924,
+       1797,
+       2040,
+       1838
+      ]
+     },
+     {
+      "text": "Ped-954",
+      "conf": 0.822,
+      "box": [
+       373,
+       1840,
+       517,
+       1888
+      ]
+     },
+     {
+      "text": "Service technician labour",
+      "conf": 0.992,
+      "box": [
+       532,
+       1829,
+       951,
+       1883
+      ]
+     },
+     {
+      "text": "0.25",
+      "conf": 0.313,
+      "box": [
+       1295,
+       1889,
+       1373,
+       1930
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 0.913,
+      "box": [
+       1390,
+       1887,
+       1438,
+       1925
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.525,
+      "box": [
+       1623,
+       1877,
+       1734,
+       1920
+      ]
+     },
+     {
+      "text": "33.75",
+      "conf": 0.893,
+      "box": [
+       1952,
+       1870,
+       2042,
+       1910
+      ]
+     },
+     {
+      "text": "Ped-773",
+      "conf": 0.661,
+      "box": [
+       375,
+       1917,
+       510,
+       1958
+      ]
+     },
+     {
+      "text": "Electrician labour",
+      "conf": 0.978,
+      "box": [
+       534,
+       1901,
+       833,
+       1957
+      ]
+     },
+     {
+      "text": "ecbtuan 2070",
+      "conf": 0.231,
+      "box": [
+       396,
+       1972,
+       587,
+       2010
+      ]
+     },
+     {
+      "text": "Deivcry nore Bi93n27",
+      "conf": 0.147,
+      "box": [
+       598,
+       1959,
+       899,
+       2002
+      ]
+     },
+     {
+      "text": "0.5",
+      "conf": 0.859,
+      "box": [
+       1317,
+       2014,
+       1376,
+       2055
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 0.779,
+      "box": [
+       1394,
+       2011,
+       1440,
+       2050
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.878,
+      "box": [
+       1628,
+       2004,
+       1739,
+       2045
+      ]
+     },
+     {
+      "text": "67.50",
+      "conf": 0.792,
+      "box": [
+       1954,
+       1994,
+       2047,
+       2035
+      ]
+     },
+     {
+      "text": "Ped-773",
+      "conf": 0.667,
+      "box": [
+       375,
+       2033,
+       515,
+       2085
+      ]
+     },
+     {
+      "text": "Electrician labour",
+      "conf": 0.972,
+      "box": [
+       537,
+       2028,
+       834,
+       2080
+      ]
+     },
+     {
+      "text": "Feoruaty 7026",
+      "conf": 0.375,
+      "box": [
+       399,
+       2096,
+       590,
+       2132
+      ]
+     },
+     {
+      "text": "Delncry note Bibesj4o",
+      "conf": 0.053,
+      "box": [
+       601,
+       2086,
+       913,
+       2127
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 0.954,
+      "box": [
+       1399,
+       2136,
+       1445,
+       2174
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.952,
+      "box": [
+       1631,
+       2126,
+       1744,
+       2169
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.908,
+      "box": [
+       1939,
+       2118,
+       2052,
+       2159
+      ]
+     },
+     {
+      "text": "Ped-773",
+      "conf": 0.885,
+      "box": [
+       382,
+       2163,
+       515,
+       2204
+      ]
+     },
+     {
+      "text": "Electrician labour",
+      "conf": 0.967,
+      "box": [
+       539,
+       2152,
+       839,
+       2202
+      ]
+     },
+     {
+      "text": "12 Februaty 2076",
+      "conf": 0.185,
+      "box": [
+       385,
+       2218,
+       604,
+       2257
+      ]
+     },
+     {
+      "text": "Dcinery no{e BuTJY",
+      "conf": 0.076,
+      "box": [
+       615,
+       2210,
+       915,
+       2252
+      ]
+     },
+     {
+      "text": "Ca",
+      "conf": 0.5,
+      "box": [
+       1403,
+       2266,
+       1449,
+       2297
+      ]
+     },
+     {
+      "text": "89.00",
+      "conf": 0.838,
+      "box": [
+       1651,
+       2253,
+       1746,
+       2293
+      ]
+     },
+     {
+      "text": "89.00",
+      "conf": 0.917,
+      "box": [
+       1959,
+       2245,
+       2057,
+       2286
+      ]
+     },
+     {
+      "text": "Ped-536",
+      "conf": 0.535,
+      "box": [
+       385,
+       2285,
+       527,
+       2328
+      ]
+     },
+     {
+      "text": "Hydraulic oil HLP 46, 20 (",
+      "conf": 0.551,
+      "box": [
+       544,
+       2274,
+       951,
+       2331
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.966,
+      "box": [
+       1402,
+       2330,
+       1576,
+       2378
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.821,
+      "box": [
+       1636,
+       2325,
+       1749,
+       2366
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.939,
+      "box": [
+       1944,
+       2317,
+       2060,
+       2358
+      ]
+     },
+     {
+      "text": "Ped-507",
+      "conf": 0.906,
+      "box": [
+       387,
+       2360,
+       525,
+       2400
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.994,
+      "box": [
+       547,
+       2341,
+       1035,
+       2402
+      ]
+     },
+     {
+      "text": "17 February 2026 < Delivery note 61681282",
+      "conf": 0.129,
+      "box": [
+       389,
+       2404,
+       927,
+       2455
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.923,
+      "box": [
+       1406,
+       2456,
+       1580,
+       2501
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.866,
+      "box": [
+       1640,
+       2448,
+       1755,
+       2493
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.987,
+      "box": [
+       1949,
+       2442,
+       2065,
+       2483
+      ]
+     },
+     {
+      "text": "Ped-507",
+      "conf": 0.883,
+      "box": [
+       390,
+       2482,
+       527,
+       2525
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.996,
+      "box": [
+       549,
+       2465,
+       1040,
+       2527
+      ]
+     },
+     {
+      "text": "1 February 7026",
+      "conf": 0.228,
+      "box": [
+       392,
+       2539,
+       614,
+       2578
+      ]
+     },
+     {
+      "text": "Detrvernote 82511163",
+      "conf": 0.205,
+      "box": [
+       623,
+       2527,
+       924,
+       2570
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.921,
+      "box": [
+       1411,
+       2583,
+       1585,
+       2628
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.651,
+      "box": [
+       1643,
+       2576,
+       1759,
+       2617
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.583,
+      "box": [
+       1954,
+       2569,
+       2067,
+       2609
+      ]
+     },
+     {
+      "text": "Ped-S07",
+      "conf": 0.425,
+      "box": [
+       392,
+       2608,
+       532,
+       2649
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.849,
+      "box": [
+       553,
+       2593,
+       1041,
+       2650
+      ]
+     },
+     {
+      "text": "Uo Che Oos Bi7ivai",
+      "conf": 0.016,
+      "box": [
+       1263,
+       2705,
+       1560,
+       2743
+      ]
+     },
+     {
+      "text": "Face @ Jurisdkuon Morbro inleriore",
+      "conf": 0.14,
+      "box": [
+       1636,
+       2693,
+       2082,
+       2732
+      ]
+     },
+     {
+      "text": "Pcoralnai Serice Sar",
+      "conf": 0.063,
+      "box": [
+       380,
+       2726,
+       651,
+       2765
+      ]
+     },
+     {
+      "text": "Icscphone *10101786",
+      "conf": 0.258,
+      "box": [
+       725,
+       2718,
+       1042,
+       2756
+      ]
+     },
+     {
+      "text": "Via Canionac 26",
+      "conf": 0.037,
+      "box": [
+       381,
+       2766,
+       579,
+       2795
+      ]
+     },
+     {
+      "text": "69u",
+      "conf": 0.011,
+      "box": [
+       726,
+       2759,
+       810,
+       2788
+      ]
+     },
+     {
+      "text": "arountsoeprdrannni senvkech",
+      "conf": 0.051,
+      "box": [
+       804,
+       2748,
+       1190,
+       2793
+      ]
+     },
+     {
+      "text": "8a1Morbio Irterion",
+      "conf": 0.111,
+      "box": [
+       378,
+       2797,
+       637,
+       2833
+      ]
+     },
+     {
+      "text": "a",
+      "conf": 0.081,
+      "box": [
+       735,
+       2802,
+       789,
+       2819
+      ]
+     },
+     {
+      "text": "Pcrfallin Reniech",
+      "conf": 0.041,
+      "box": [
+       784,
+       2784,
+       1041,
+       2824
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "e",
+     "UNIT Net",
+     "VA",
+     "code SeRVICE QTY: UoM Price AMOUNT",
+     "8",
+     "ChF Chf",
+     "14 Fcoruary 2026 elnerynote 01661370",
+     "VArnoi",
+     "SUBTOTAL 1820 25",
+     "VAT AT 8.10 ON 1820.25 16746",
+     "amount Due CHF 1*967.69",
+     "Payment terms: 30 days net",
+     "We appreciate your business.",
+     "Fraruiri Stnnte 8a Icirohone'6161091786 Uid (Mf CoiPuiyai Pce oinno tionMorbio Intrrore",
+     "Ye (amionae /6 {~mem #(ouei ePoutariny Cetkeeh",
+     "6a}Motbio Ialenor 4n Oodrarrin: Lhnen",
+     "Receipt Payment part accouni / Pevabielo",
+     "Chao 3012 6236 3619 70341",
+     "courireycote 0 Prwun SenceStd",
+     "Co 3012 6236 3019 7034 1 Ma Canone 76",
+     "Pequnn Sene Sao CH 6834 Moio Inenore",
+     "Ma Canonde 26",
+     "Ch-6834 Mobio Intenoe Aclarenco",
+     "01 72110 55286 00989 54306 21002",
+     "Hchono",
+     "01 73110 55286 00988 54306 21062",
+     "Aqquonmlormanon",
+     "Peraond Inoe 00051",
+     "Elnore Rescach AG",
+     "[uasie 39 Pegable by",
+     "Ch4057 8asel Ehinore Reseaich AG",
+     "Ausuasie J9",
+     "CH 4052 Basei",
+     "Curronoy An Cunrency Amount",
+     "Che 1 96760 Che 10o7 60",
+     "Acccouance Dan"
+    ],
+    "words": [
+     {
+      "text": "e",
+      "conf": 0.283,
+      "box": [
+       1977,
+       329,
+       2022,
+       355
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.76,
+      "box": [
+       1633,
+       481,
+       1716,
+       519
+      ]
+     },
+     {
+      "text": "Net",
+      "conf": 0.392,
+      "box": [
+       1941,
+       481,
+       2013,
+       517
+      ]
+     },
+     {
+      "text": "VA",
+      "conf": 0.868,
+      "box": [
+       1746,
+       503,
+       1812,
+       542
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 0.305,
+      "box": [
+       390,
+       531,
+       487,
+       572
+      ]
+     },
+     {
+      "text": "SeRVICE",
+      "conf": 0.385,
+      "box": [
+       549,
+       531,
+       690,
+       570
+      ]
+     },
+     {
+      "text": "QTY:",
+      "conf": 0.593,
+      "box": [
+       1291,
+       528,
+       1370,
+       567
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.637,
+      "box": [
+       1387,
+       528,
+       1470,
+       567
+      ]
+     },
+     {
+      "text": "Price",
+      "conf": 0.825,
+      "box": [
+       1615,
+       526,
+       1719,
+       565
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 0.317,
+      "box": [
+       1866,
+       526,
+       2013,
+       565
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.912,
+      "box": [
+       1773,
+       551,
+       1812,
+       587
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.423,
+      "box": [
+       1645,
+       574,
+       1719,
+       612
+      ]
+     },
+     {
+      "text": "Chf",
+      "conf": 0.391,
+      "box": [
+       1941,
+       571,
+       2013,
+       610
+      ]
+     },
+     {
+      "text": "14 Fcoruary 2026",
+      "conf": 0.173,
+      "box": [
+       390,
+       637,
+       610,
+       673
+      ]
+     },
+     {
+      "text": "elnerynote 01661370",
+      "conf": 0.117,
+      "box": [
+       621,
+       634,
+       923,
+       673
+      ]
+     },
+     {
+      "text": "VArnoi",
+      "conf": 0.047,
+      "box": [
+       417,
+       715,
+       549,
+       744
+      ]
+     },
+     {
+      "text": "SUBTOTAL",
+      "conf": 0.943,
+      "box": [
+       1367,
+       784,
+       1533,
+       823
+      ]
+     },
+     {
+      "text": "1820 25",
+      "conf": 0.647,
+      "box": [
+       1881,
+       782,
+       2010,
+       821
+      ]
+     },
+     {
+      "text": "VAT AT 8.10 ON 1820.25",
+      "conf": 0.366,
+      "box": [
+       1367,
+       845,
+       1759,
+       886
+      ]
+     },
+     {
+      "text": "16746",
+      "conf": 0.161,
+      "box": [
+       1906,
+       842,
+       2007,
+       878
+      ]
+     },
+     {
+      "text": "amount Due",
+      "conf": 0.396,
+      "box": [
+       1367,
+       917,
+       1611,
+       959
+      ]
+     },
+     {
+      "text": "CHF 1*967.69",
+      "conf": 0.613,
+      "box": [
+       1786,
+       915,
+       2010,
+       956
+      ]
+     },
+     {
+      "text": "Payment terms: 30 days net",
+      "conf": 0.994,
+      "box": [
+       369,
+       1035,
+       817,
+       1087
+      ]
+     },
+     {
+      "text": "We appreciate your business.",
+      "conf": 0.732,
+      "box": [
+       369,
+       1119,
+       844,
+       1173
+      ]
+     },
+     {
+      "text": "Stnnte",
+      "conf": 0.192,
+      "box": [
+       487,
+       1834,
+       579,
+       1863
+      ]
+     },
+     {
+      "text": "Icirohone'6161091786",
+      "conf": 0.049,
+      "box": [
+       709,
+       1828,
+       1021,
+       1866
+      ]
+     },
+     {
+      "text": "Uid (Mf CoiPuiyai",
+      "conf": 0.011,
+      "box": [
+       1236,
+       1818,
+       1526,
+       1854
+      ]
+     },
+     {
+      "text": "Pce oinno tionMorbio Intrrore",
+      "conf": 0.009,
+      "box": [
+       1598,
+       1814,
+       2024,
+       1846
+      ]
+     },
+     {
+      "text": "Fraruiri",
+      "conf": 0.077,
+      "box": [
+       366,
+       1837,
+       488,
+       1866
+      ]
+     },
+     {
+      "text": "8a",
+      "conf": 0.116,
+      "box": [
+       574,
+       1832,
+       636,
+       1869
+      ]
+     },
+     {
+      "text": "Ye (amionae /6",
+      "conf": 0.017,
+      "box": [
+       364,
+       1869,
+       564,
+       1899
+      ]
+     },
+     {
+      "text": "{~mem #(ouei ePoutariny Cetkeeh",
+      "conf": 0.002,
+      "box": [
+       709,
+       1858,
+       1165,
+       1895
+      ]
+     },
+     {
+      "text": "6a}Motbio Ialenor",
+      "conf": 0.014,
+      "box": [
+       366,
+       1900,
+       619,
+       1931
+      ]
+     },
+     {
+      "text": "4n",
+      "conf": 0.014,
+      "box": [
+       716,
+       1906,
+       771,
+       1923
+      ]
+     },
+     {
+      "text": "Oodrarrin: Lhnen",
+      "conf": 0.007,
+      "box": [
+       768,
+       1894,
+       1016,
+       1926
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.898,
+      "box": [
+       839,
+       2086,
+       1055,
+       2128
+      ]
+     },
+     {
+      "text": "accouni / Pevabielo",
+      "conf": 0.057,
+      "box": [
+       1322,
+       2083,
+       1565,
+       2112
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 0.947,
+      "box": [
+       250,
+       2094,
+       379,
+       2138
+      ]
+     },
+     {
+      "text": "Chao 3012 6236 3619 70341",
+      "conf": 0.147,
+      "box": [
+       1319,
+       2109,
+       1684,
+       2146
+      ]
+     },
+     {
+      "text": "courireycote 0",
+      "conf": 0.02,
+      "box": [
+       251,
+       2151,
+       471,
+       2180
+      ]
+     },
+     {
+      "text": "Prwun SenceStd",
+      "conf": 0.102,
+      "box": [
+       1319,
+       2143,
+       1612,
+       2180
+      ]
+     },
+     {
+      "text": "Co 3012 6236 3019 7034 1",
+      "conf": 0.414,
+      "box": [
+       247,
+       2175,
+       617,
+       2213
+      ]
+     },
+     {
+      "text": "Ma Canone 76",
+      "conf": 0.19,
+      "box": [
+       1322,
+       2181,
+       1535,
+       2212
+      ]
+     },
+     {
+      "text": "Pequnn Sene Sao",
+      "conf": 0.129,
+      "box": [
+       247,
+       2210,
+       545,
+       2246
+      ]
+     },
+     {
+      "text": "CH 6834 Moio Inenore",
+      "conf": 0.21,
+      "box": [
+       1321,
+       2210,
+       1629,
+       2246
+      ]
+     },
+     {
+      "text": "Ma Canonde 26",
+      "conf": 0.246,
+      "box": [
+       248,
+       2246,
+       466,
+       2278
+      ]
+     },
+     {
+      "text": "Ch-6834 Mobio Intenoe",
+      "conf": 0.378,
+      "box": [
+       248,
+       2279,
+       561,
+       2310
+      ]
+     },
+     {
+      "text": "Aclarenco",
+      "conf": 0.11,
+      "box": [
+       1320,
+       2279,
+       1444,
+       2305
+      ]
+     },
+     {
+      "text": "01 72110 55286 00989 54306 21002",
+      "conf": 0.262,
+      "box": [
+       1319,
+       2300,
+       1767,
+       2341
+      ]
+     },
+     {
+      "text": "Hchono",
+      "conf": 0.026,
+      "box": [
+       251,
+       2331,
+       360,
+       2355
+      ]
+     },
+     {
+      "text": "01 73110 55286 00988 54306 21062",
+      "conf": 0.631,
+      "box": [
+       247,
+       2348,
+       700,
+       2390
+      ]
+     },
+     {
+      "text": "Aqquonmlormanon",
+      "conf": 0.137,
+      "box": [
+       1322,
+       2371,
+       1582,
+       2400
+      ]
+     },
+     {
+      "text": "Peraond",
+      "conf": 0.014,
+      "box": [
+       245,
+       2403,
+       368,
+       2435
+      ]
+     },
+     {
+      "text": "Inoe 00051",
+      "conf": 0.606,
+      "box": [
+       1321,
+       2400,
+       1493,
+       2437
+      ]
+     },
+     {
+      "text": "Elnore Rescach AG",
+      "conf": 0.15,
+      "box": [
+       247,
+       2428,
+       522,
+       2464
+      ]
+     },
+     {
+      "text": "[uasie 39",
+      "conf": 0.051,
+      "box": [
+       246,
+       2467,
+       413,
+       2498
+      ]
+     },
+     {
+      "text": "Pegable by",
+      "conf": 0.208,
+      "box": [
+       1320,
+       2467,
+       1454,
+       2498
+      ]
+     },
+     {
+      "text": "Ch4057 8asel",
+      "conf": 0.127,
+      "box": [
+       245,
+       2498,
+       442,
+       2534
+      ]
+     },
+     {
+      "text": "Ehinore Reseaich AG",
+      "conf": 0.145,
+      "box": [
+       1321,
+       2491,
+       1593,
+       2529
+      ]
+     },
+     {
+      "text": "Ausuasie J9",
+      "conf": 0.057,
+      "box": [
+       1322,
+       2529,
+       1485,
+       2561
+      ]
+     },
+     {
+      "text": "CH 4052 Basei",
+      "conf": 0.361,
+      "box": [
+       1322,
+       2562,
+       1510,
+       2594
+      ]
+     },
+     {
+      "text": "Cunrency Amount",
+      "conf": 0.248,
+      "box": [
+       838,
+       2680,
+       1053,
+       2712
+      ]
+     },
+     {
+      "text": "Curronoy",
+      "conf": 0.105,
+      "box": [
+       246,
+       2695,
+       348,
+       2724
+      ]
+     },
+     {
+      "text": "An",
+      "conf": 0.539,
+      "box": [
+       365,
+       2699,
+       450,
+       2718
+      ]
+     },
+     {
+      "text": "Che",
+      "conf": 0.385,
+      "box": [
+       246,
+       2740,
+       308,
+       2772
+      ]
+     },
+     {
+      "text": "1 96760",
+      "conf": 0.472,
+      "box": [
+       364,
+       2738,
+       473,
+       2769
+      ]
+     },
+     {
+      "text": "Che",
+      "conf": 0.273,
+      "box": [
+       838,
+       2725,
+       900,
+       2757
+      ]
+     },
+     {
+      "text": "10o7 60",
+      "conf": 0.169,
+      "box": [
+       954,
+       2725,
+       1065,
+       2754
+      ]
+     },
+     {
+      "text": "Acccouance Dan",
+      "conf": 0.041,
+      "box": [
+       565,
+       2823,
+       750,
+       2852
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

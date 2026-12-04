@@ -1,0 +1,3307 @@
+{
+ "document": {
+  "id": "doc-1c3830fea99b",
+  "file": "doc-1c3830fea99b.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2367,
+     "height": 3156,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2319,
+     "height": 3093,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2026",
+  "issue_date": "2026-01-07",
+  "due_date": "2026-01-17",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Placement Matthey SA",
+  "address": {
+   "street": "Chemin des Ecoliers 5",
+   "postal_code": "1950",
+   "city": "Sion",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-395.252.547",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Taxe de séjour HOr110",
+   "quantity": "36",
+   "unit": "pce",
+   "unit_price": "5.90",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "212.40",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "766292",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Taxe de sejour pce HOr110",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "5.90",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "23.60",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "168279",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Taxe de sejour Hor1O 16 122025 BlnsON 783137",
+   "quantity": "40",
+   "unit": "pce",
+   "unit_price": "5.90",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "236.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Location salle de séminaire (s) HoT686",
+   "quantity": "22",
+   "unit": "jour",
+   "unit_price": "380.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "8360.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Location salle de seminaire (s) HOT- 686 2412 2025 BLne ON 707383",
+   "quantity": "2",
+   "unit": "jour",
+   "unit_price": "380.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "760.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Chambre simple petit-déjeuner inclus nuits HOr919 1512 2025 8LneoN 830868",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "260.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "3.80",
+   "net_amount": "1040.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "HOT919",
+   "description": "Chambre simple petit- dejeuner inclus 5 nuits 2412 2025 BlnsON 828232",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "260.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "3.80",
+   "net_amount": "1300.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "HOI 919",
+   "description": "Chambre simple petit-dejeuner inclus 2 nuits",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "260.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "3.80",
+   "net_amount": "520.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "530649",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Forfait séminaire par personne (s) 11500 Hor734 18 12 2025 BLoe ON 856211",
+   "quantity": "22",
+   "unit": "jour",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "2530.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "HOT-734",
+   "description": "Forfait seminaire par personne (s) 11500",
+   "quantity": "15",
+   "unit": "jour",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1725.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "896757",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Forfait seminaire par personne jour(s) Hor734 PRESTATION",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "115.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "HOT-358",
+   "description": "25.12 2025 *Bln? DN 30 pce Diner menu 1868200",
+   "quantity": "868319",
+   "unit": null,
+   "unit_price": "50.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1515.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": "212.40",
+  "amount_paid": null,
+  "amount_due": "20034.03"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH9731107900178899106",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Placement Matthey SA",
+  "reference": "956008674666795702528623358",
+  "additional_information": "Facture 0001/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9731107900178899106",
+   "creditor": {
+    "name": "Placement Matthey SA",
+    "street": "Chemin des Écoliers",
+    "house_number": "5",
+    "postal_code": "1950",
+    "city": "Sion",
+    "country": "CH"
+   },
+   "amount": "20034.03",
+   "currency": "EUR",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "956008674666795702528623358",
+   "message": "Facture 0001/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Ne DE COMMANDE 584791",
+   "page": 1,
+   "bbox": [
+    448,
+    675,
+    898,
+    713
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VOTRE CONTACT 5. Blanc",
+   "page": 1,
+   "bbox": [
+    475,
+    724,
+    898,
+    762
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :",
+   "page": 1,
+   "bbox": [
+    322,
+    1119,
+    1460,
+    1163
+   ]
+  },
+  {
+   "category": "other",
+   "text": "TVAÀ0 % SUR 47200",
+   "page": 2,
+   "bbox": [
+    251,
+    638,
+    572,
+    689
+   ]
+  },
+  {
+   "category": "other",
+   "text": "TVAÀ8.1 % SUR 15*35000",
+   "page": 2,
+   "bbox": [
+    253,
+    689,
+    640,
+    741
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable à 10 jours net.",
+   "page": 2,
+   "bbox": [
+    265,
+    925,
+    575,
+    975
+   ]
+  },
+  {
+   "category": "other",
+   "text": "For Jundique : Siton",
+   "page": 2,
+   "bbox": [
+    277,
+    1145,
+    476,
+    1183
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "line_items[11].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "868319 x 50.50 = 43850109.50, the line shows 1515.00",
+    "candidates": [
+     "1515.00",
+     "43850109.50"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1254,
+    588,
+    1551,
+    627
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.85,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1251,
+    630,
+    1438,
+    673
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1249,
+    672,
+    1465,
+    710
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1249,
+    672,
+    1465,
+    710
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1249,
+    672,
+    1465,
+    710
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    524,
+    771,
+    950,
+    811
+   ],
+   "raw_text": "RÉF FACTURE 0001/2026",
+   "normalized_value": "0001/2026",
+   "confidence": 0.722,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    376,
+    625,
+    952,
+    663
+   ],
+   "raw_text": "DATE DE FACTURATION 07.01.2026",
+   "normalized_value": "2026-01-07",
+   "confidence": 0.744,
+   "extraction_method": "label_value:date_dmy ('date de facturation')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 2,
+   "bbox": [
+    268,
+    982,
+    620,
+    1035
+   ],
+   "raw_text": "ÉCHÉANCE: 17.01.2026",
+   "normalized_value": "2026-01-17",
+   "confidence": 0.768,
+   "extraction_method": "label_value:date_dmy ('echeance')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 6 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1059,
+    325,
+    1486,
+    382
+   ],
+   "raw_text": "Placement Matthey SA",
+   "normalized_value": "Placement Matthey SA",
+   "confidence": 0.955,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1058,
+    380,
+    1331,
+    413
+   ],
+   "raw_text": "Chemin des Ecoliers 5",
+   "normalized_value": "Chemin des Ecoliers 5",
+   "confidence": 0.606,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1056,
+    419,
+    1237,
+    450
+   ],
+   "raw_text": "CH-1950 Sion",
+   "normalized_value": "1950",
+   "confidence": 0.907,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1056,
+    419,
+    1237,
+    450
+   ],
+   "raw_text": "CH-1950 Sion",
+   "normalized_value": "Sion",
+   "confidence": 0.907,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    1058,
+    380,
+    1331,
+    413
+   ],
+   "raw_text": "Chemin des Ecoliers 5",
+   "normalized_value": "CH",
+   "confidence": 0.606,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1056,
+    466,
+    1397,
+    497
+   ],
+   "raw_text": "ChE-395 252547",
+   "normalized_value": "CHE-395.252.547",
+   "confidence": 0.503,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    330,
+    1361,
+    677,
+    1393
+   ],
+   "raw_text": "2112 2025 ' BLn DN 766292]",
+   "normalized_value": {
+    "number": "766292",
+    "date": null
+   },
+   "confidence": 0.349,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    326,
+    1509,
+    675,
+    1541
+   ],
+   "raw_text": "2512 2025 BLn? DN 168279",
+   "normalized_value": {
+    "number": "168279",
+    "date": null
+   },
+   "confidence": 0.309,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    303,
+    2388,
+    651,
+    2424
+   ],
+   "raw_text": "2612 2025 Blns DN 530649",
+   "normalized_value": {
+    "number": "530649",
+    "date": null
+   },
+   "confidence": 0.225,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    295,
+    2682,
+    644,
+    2718
+   ],
+   "raw_text": "2712 2025 * BUn? DN 896757",
+   "normalized_value": {
+    "number": "896757",
+    "date": null
+   },
+   "confidence": 0.28,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    334,
+    1268,
+    2041,
+    1315
+   ],
+   "raw_text": "Taxe de séjour 36 pce 5.90 0 % 212,40",
+   "normalized_value": "36",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    334,
+    1268,
+    2041,
+    1315
+   ],
+   "raw_text": "Taxe de séjour 36 pce 5.90 0 % 212,40",
+   "normalized_value": "5.90",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    334,
+    1268,
+    2041,
+    1315
+   ],
+   "raw_text": "Taxe de séjour 36 pce 5.90 0 % 212,40",
+   "normalized_value": "212.40",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    334,
+    1268,
+    2041,
+    1315
+   ],
+   "raw_text": "Taxe de séjour 36 pce 5.90 0 % 212,40",
+   "normalized_value": "Taxe de séjour HOr110",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    330,
+    1412,
+    2040,
+    1459
+   ],
+   "raw_text": "Taxe de sejour pce 5.90 0 % 23.60",
+   "normalized_value": "5.90",
+   "confidence": 0.58,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    330,
+    1412,
+    2040,
+    1459
+   ],
+   "raw_text": "Taxe de sejour pce 5.90 0 % 23.60",
+   "normalized_value": "23.60",
+   "confidence": 0.58,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    330,
+    1412,
+    2040,
+    1459
+   ],
+   "raw_text": "Taxe de sejour pce 5.90 0 % 23.60",
+   "normalized_value": "Taxe de sejour pce HOr110",
+   "confidence": 0.58,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    326,
+    1559,
+    2034,
+    1607
+   ],
+   "raw_text": "Taxe de sejour 40 pce 5.90 0 % 236.00",
+   "normalized_value": "40",
+   "confidence": 0.471,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    326,
+    1559,
+    2034,
+    1607
+   ],
+   "raw_text": "Taxe de sejour 40 pce 5.90 0 % 236.00",
+   "normalized_value": "5.90",
+   "confidence": 0.471,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    326,
+    1559,
+    2034,
+    1607
+   ],
+   "raw_text": "Taxe de sejour 40 pce 5.90 0 % 236.00",
+   "normalized_value": "236.00",
+   "confidence": 0.471,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    326,
+    1559,
+    2034,
+    1607
+   ],
+   "raw_text": "Taxe de sejour 40 pce 5.90 0 % 236.00",
+   "normalized_value": "Taxe de sejour Hor1O 16 122025 BlnsON 783137",
+   "confidence": 0.471,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    322,
+    1703,
+    2032,
+    1754
+   ],
+   "raw_text": "Location salle de séminaire 22 jour(s) 380.00 8.1 % 8360.00",
+   "normalized_value": "22",
+   "confidence": 0.447,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    322,
+    1703,
+    2032,
+    1754
+   ],
+   "raw_text": "Location salle de séminaire 22 jour(s) 380.00 8.1 % 8360.00",
+   "normalized_value": "380.00",
+   "confidence": 0.447,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    322,
+    1703,
+    2032,
+    1754
+   ],
+   "raw_text": "Location salle de séminaire 22 jour(s) 380.00 8.1 % 8360.00",
+   "normalized_value": "8360.00",
+   "confidence": 0.447,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    322,
+    1703,
+    2032,
+    1754
+   ],
+   "raw_text": "Location salle de séminaire 22 jour(s) 380.00 8.1 % 8360.00",
+   "normalized_value": "Location salle de séminaire (s) HoT686",
+   "confidence": 0.447,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    317,
+    1849,
+    2027,
+    1902
+   ],
+   "raw_text": "Location salle de seminaire 2 jour(s) 380.00 8.1 % 760.00",
+   "normalized_value": "2",
+   "confidence": 0.591,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    317,
+    1849,
+    2027,
+    1902
+   ],
+   "raw_text": "Location salle de seminaire 2 jour(s) 380.00 8.1 % 760.00",
+   "normalized_value": "380.00",
+   "confidence": 0.591,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    317,
+    1849,
+    2027,
+    1902
+   ],
+   "raw_text": "Location salle de seminaire 2 jour(s) 380.00 8.1 % 760.00",
+   "normalized_value": "760.00",
+   "confidence": 0.591,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    317,
+    1849,
+    2027,
+    1902
+   ],
+   "raw_text": "Location salle de seminaire 2 jour(s) 380.00 8.1 % 760.00",
+   "normalized_value": "Location salle de seminaire (s) HOT- 686 2412 2025 BLne ON 707383",
+   "confidence": 0.591,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    312,
+    1994,
+    2025,
+    2051
+   ],
+   "raw_text": "Chambre simple petit-déjeuner inclus nuits 260.00 3.8 % 1'040.00",
+   "normalized_value": "260.00",
+   "confidence": 0.401,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    312,
+    1994,
+    2025,
+    2051
+   ],
+   "raw_text": "Chambre simple petit-déjeuner inclus nuits 260.00 3.8 % 1'040.00",
+   "normalized_value": "1040.00",
+   "confidence": 0.401,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    312,
+    1994,
+    2025,
+    2051
+   ],
+   "raw_text": "Chambre simple petit-déjeuner inclus nuits 260.00 3.8 % 1'040.00",
+   "normalized_value": "Chambre simple petit-déjeuner inclus nuits HOr919 1512 2025 8LneoN 830868",
+   "confidence": 0.401,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    311,
+    2141,
+    2017,
+    2195
+   ],
+   "raw_text": "Chambre simple petit- dejeuner inclus 5 nuits 260.00 3.8% 1'300.00",
+   "normalized_value": "260.00",
+   "confidence": 0.442,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    311,
+    2141,
+    2017,
+    2195
+   ],
+   "raw_text": "Chambre simple petit- dejeuner inclus 5 nuits 260.00 3.8% 1'300.00",
+   "normalized_value": "1300.00",
+   "confidence": 0.442,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    311,
+    2141,
+    2017,
+    2195
+   ],
+   "raw_text": "Chambre simple petit- dejeuner inclus 5 nuits 260.00 3.8% 1'300.00",
+   "normalized_value": "Chambre simple petit- dejeuner inclus 5 nuits 2412 2025 BlnsON 828232",
+   "confidence": 0.442,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    305,
+    2285,
+    2015,
+    2342
+   ],
+   "raw_text": "Chambre simple petit-dejeuner inclus 2 nuits 260.00 3.8% 520.00",
+   "normalized_value": "260.00",
+   "confidence": 0.71,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    305,
+    2285,
+    2015,
+    2342
+   ],
+   "raw_text": "Chambre simple petit-dejeuner inclus 2 nuits 260.00 3.8% 520.00",
+   "normalized_value": "520.00",
+   "confidence": 0.71,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    305,
+    2285,
+    2015,
+    2342
+   ],
+   "raw_text": "Chambre simple petit-dejeuner inclus 2 nuits 260.00 3.8% 520.00",
+   "normalized_value": "Chambre simple petit-dejeuner inclus 2 nuits",
+   "confidence": 0.71,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 1,
+   "bbox": [
+    302,
+    2433,
+    2013,
+    2491
+   ],
+   "raw_text": "Forfait séminaire par personne 22 jour(s) 11500 8.1% 2*530.00",
+   "normalized_value": "22",
+   "confidence": 0.443,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    302,
+    2433,
+    2013,
+    2491
+   ],
+   "raw_text": "Forfait séminaire par personne 22 jour(s) 11500 8.1% 2*530.00",
+   "normalized_value": "2530.00",
+   "confidence": 0.443,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    302,
+    2433,
+    2013,
+    2491
+   ],
+   "raw_text": "Forfait séminaire par personne 22 jour(s) 11500 8.1% 2*530.00",
+   "normalized_value": "Forfait séminaire par personne (s) 11500 Hor734 18 12 2025 BLoe ON 856211",
+   "confidence": 0.443,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 1,
+   "bbox": [
+    297,
+    2576,
+    2006,
+    2637
+   ],
+   "raw_text": "Forfait seminaire par personne 15 jour(s) 11500 8.1 % 1'725.00",
+   "normalized_value": "15",
+   "confidence": 0.356,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    297,
+    2576,
+    2006,
+    2637
+   ],
+   "raw_text": "Forfait seminaire par personne 15 jour(s) 11500 8.1 % 1'725.00",
+   "normalized_value": "1725.00",
+   "confidence": 0.356,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    297,
+    2576,
+    2006,
+    2637
+   ],
+   "raw_text": "Forfait seminaire par personne 15 jour(s) 11500 8.1 % 1'725.00",
+   "normalized_value": "Forfait seminaire par personne (s) 11500",
+   "confidence": 0.356,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 1,
+   "bbox": [
+    295,
+    2722,
+    2003,
+    2785
+   ],
+   "raw_text": "Forfait seminaire par personne jour(s) 115.00 8.1 % 46000",
+   "normalized_value": "115.00",
+   "confidence": 0.556,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 1,
+   "bbox": [
+    295,
+    2722,
+    2003,
+    2785
+   ],
+   "raw_text": "Forfait seminaire par personne jour(s) 115.00 8.1 % 46000",
+   "normalized_value": "Forfait seminaire par personne jour(s) Hor734 PRESTATION",
+   "confidence": 0.556,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    254,
+    400,
+    1952,
+    455
+   ],
+   "raw_text": "25.12 2025 *Bln? DN 868319 50.50 8.1 % 1'515.00",
+   "normalized_value": "868319",
+   "confidence": 0.318,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    254,
+    400,
+    1952,
+    455
+   ],
+   "raw_text": "25.12 2025 *Bln? DN 868319 50.50 8.1 % 1'515.00",
+   "normalized_value": "50.50",
+   "confidence": 0.318,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    254,
+    400,
+    1952,
+    455
+   ],
+   "raw_text": "25.12 2025 *Bln? DN 868319 50.50 8.1 % 1'515.00",
+   "normalized_value": "1515.00",
+   "confidence": 0.318,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    254,
+    400,
+    1952,
+    455
+   ],
+   "raw_text": "25.12 2025 *Bln? DN 868319 50.50 8.1 % 1'515.00",
+   "normalized_value": "25.12 2025 *Bln? DN 30 pce Diner menu 1868200",
+   "confidence": 0.318,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1306,
+    2051,
+    1680,
+    2094
+   ],
+   "raw_text": "CH97 3110 7900 1788 9910 6",
+   "normalized_value": "CH9731107900178899106",
+   "confidence": 0.851,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1318,
+    2246,
+    1775,
+    2295
+   ],
+   "raw_text": "95 60086 74666 79570 25286 23358",
+   "normalized_value": "956008674666795702528623358",
+   "confidence": 0.544,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    261,
+    2681,
+    1096,
+    2737
+   ],
+   "raw_text": "EUR 20 034 03 EuR 20 034 03",
+   "normalized_value": "20034.03",
+   "confidence": 0.358,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    827,
+    2114,
+    1301,
+    2569
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9731107900178899106",
+    "amount": "20034.03",
+    "currency": "EUR",
+    "reference": "956008674666795702528623358"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Placement Matthey SA",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Facture 0001/2026",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1873,
+    1198,
+    2045,
+    1299
+   ],
+   "raw_text": "TOTAL EUR 212,40",
+   "normalized_value": "212.40",
+   "confidence": 0.46,
+   "extraction_method": "label_value ('total eur')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "20034.03",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-1c3830fea99b.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 46
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 35
+   }
+  ],
+  "unassigned_segments": 31
+ },
+ "raw_ocr": {
+  "id": "doc-1c3830fea99b",
+  "file": "doc-1c3830fea99b.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Placement Matthey SA TCL 441(0133005 2164",
+     "Elacturation@placement-mattheych",
+     "Placement Matthey Chemin des Ecoliers 5 Webvvplacement-matthcy ch",
+     "CH-1950 Sion",
+     "Ne TVA ChE-395 252547",
+     "Elsinore Research AG",
+     "DATE DE FACTURATION 07.01.2026 Austrasse 39",
+     "Ne DE COMMANDE 584791 CH-4052 Basel",
+     "VOTRE CONTACT 5. Blanc",
+     "RÉF FACTURE 0001/2026",
+     "Facture",
+     "Madame Monsieur;",
+     "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :",
+     "PRESTATION QTÉ UNITÉ PRIX UNITAIRE EUR TVA TOTAL EUR",
+     "Taxe de séjour 36 pce 5.90 0 % 212,40",
+     "HOr110",
+     "2112 2025 ' BLn DN 766292]",
+     "Taxe de sejour pce 5.90 0 % 23.60",
+     "HOr110",
+     "2512 2025 BLn? DN 168279",
+     "Taxe de sejour 40 pce 5.90 0 % 236.00",
+     "Hor1O",
+     "16 122025 BlnsON 783137",
+     "Location salle de séminaire 22 jour(s) 380.00 8.1 % 8360.00",
+     "HoT686",
+     "1912,2025 BlneON 269143",
+     "Location salle de seminaire 2 jour(s) 380.00 8.1 % 760.00",
+     "HOT- 686",
+     "2412 2025 BLne ON 707383",
+     "Chambre simple petit-déjeuner inclus nuits 260.00 3.8 % 1'040.00",
+     "HOr919",
+     "1512 2025 8LneoN 830868",
+     "Chambre simple petit- dejeuner inclus 5 nuits 260.00 3.8% 1'300.00",
+     "HOT919",
+     "2412 2025 BlnsON 828232",
+     "Chambre simple petit-dejeuner inclus 2 nuits 260.00 3.8% 520.00",
+     "HOI 919",
+     "2612 2025 Blns DN 530649",
+     "Forfait séminaire par personne 22 jour(s) 11500 8.1% 2*530.00",
+     "Hor734",
+     "18 12 2025 BLoe ON 856211",
+     "Forfait seminaire par personne 15 jour(s) 11500 8.1 % 1'725.00",
+     "HOT-734",
+     "2712 2025 * BUn? DN 896757",
+     "Forfait seminaire par personne jour(s) 115.00 8.1 % 46000",
+     "Hor734"
+    ],
+    "words": [
+     {
+      "text": "Placement Matthey SA",
+      "conf": 0.955,
+      "box": [
+       1059,
+       325,
+       1486,
+       382
+      ]
+     },
+     {
+      "text": "TCL 441(0133005 2164",
+      "conf": 0.378,
+      "box": [
+       1778,
+       326,
+       2083,
+       359
+      ]
+     },
+     {
+      "text": "Elacturation@placement-mattheych",
+      "conf": 0.568,
+      "box": [
+       1630,
+       363,
+       2083,
+       396
+      ]
+     },
+     {
+      "text": "Chemin des Ecoliers 5",
+      "conf": 0.606,
+      "box": [
+       1058,
+       380,
+       1331,
+       413
+      ]
+     },
+     {
+      "text": "Placement Matthey",
+      "conf": 0.84,
+      "box": [
+       401,
+       382,
+       812,
+       442
+      ]
+     },
+     {
+      "text": "Webvvplacement-matthcy ch",
+      "conf": 0.429,
+      "box": [
+       1675,
+       400,
+       2081,
+       433
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.907,
+      "box": [
+       1056,
+       419,
+       1237,
+       450
+      ]
+     },
+     {
+      "text": "Ne TVA ChE-395 252547",
+      "conf": 0.503,
+      "box": [
+       1056,
+       466,
+       1397,
+       497
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.85,
+      "box": [
+       1254,
+       588,
+       1551,
+       627
+      ]
+     },
+     {
+      "text": "DATE DE FACTURATION",
+      "conf": 0.744,
+      "box": [
+       376,
+       625,
+       755,
+       663
+      ]
+     },
+     {
+      "text": "07.01.2026",
+      "conf": 0.942,
+      "box": [
+       783,
+       625,
+       952,
+       663
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1251,
+       630,
+       1438,
+       673
+      ]
+     },
+     {
+      "text": "Ne DE COMMANDE",
+      "conf": 0.463,
+      "box": [
+       448,
+       675,
+       755,
+       713
+      ]
+     },
+     {
+      "text": "584791",
+      "conf": 1.0,
+      "box": [
+       783,
+       675,
+       898,
+       713
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1249,
+       672,
+       1465,
+       710
+      ]
+     },
+     {
+      "text": "VOTRE CONTACT",
+      "conf": 0.989,
+      "box": [
+       475,
+       724,
+       755,
+       762
+      ]
+     },
+     {
+      "text": "5. Blanc",
+      "conf": 0.611,
+      "box": [
+       781,
+       724,
+       898,
+       760
+      ]
+     },
+     {
+      "text": "RÉF FACTURE",
+      "conf": 0.722,
+      "box": [
+       524,
+       771,
+       752,
+       811
+      ]
+     },
+     {
+      "text": "0001/2026",
+      "conf": 0.997,
+      "box": [
+       781,
+       773,
+       950,
+       809
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 1.0,
+      "box": [
+       326,
+       948,
+       521,
+       1005
+      ]
+     },
+     {
+      "text": "Madame Monsieur;",
+      "conf": 0.627,
+      "box": [
+       325,
+       1053,
+       600,
+       1090
+      ]
+     },
+     {
+      "text": "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :",
+      "conf": 0.979,
+      "box": [
+       322,
+       1119,
+       1460,
+       1163
+      ]
+     },
+     {
+      "text": "PRESTATION",
+      "conf": 1.0,
+      "box": [
+       334,
+       1208,
+       530,
+       1246
+      ]
+     },
+     {
+      "text": "QTÉ",
+      "conf": 0.992,
+      "box": [
+       1131,
+       1198,
+       1206,
+       1241
+      ]
+     },
+     {
+      "text": "UNITÉ",
+      "conf": 0.998,
+      "box": [
+       1230,
+       1198,
+       1332,
+       1241
+      ]
+     },
+     {
+      "text": "PRIX UNITAIRE EUR",
+      "conf": 0.99,
+      "box": [
+       1415,
+       1200,
+       1707,
+       1238
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.99,
+      "box": [
+       1758,
+       1200,
+       1825,
+       1236
+      ]
+     },
+     {
+      "text": "TOTAL EUR",
+      "conf": 0.966,
+      "box": [
+       1873,
+       1198,
+       2045,
+       1236
+      ]
+     },
+     {
+      "text": "Taxe de séjour",
+      "conf": 0.755,
+      "box": [
+       334,
+       1277,
+       535,
+       1315
+      ]
+     },
+     {
+      "text": "36",
+      "conf": 1.0,
+      "box": [
+       1161,
+       1272,
+       1209,
+       1310
+      ]
+     },
+     {
+      "text": "pce",
+      "conf": 0.998,
+      "box": [
+       1226,
+       1278,
+       1284,
+       1309
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.997,
+      "box": [
+       1634,
+       1269,
+       1707,
+       1305
+      ]
+     },
+     {
+      "text": "0 %",
+      "conf": 0.476,
+      "box": [
+       1762,
+       1269,
+       1825,
+       1305
+      ]
+     },
+     {
+      "text": "212,40",
+      "conf": 0.46,
+      "box": [
+       1939,
+       1268,
+       2041,
+       1299
+      ]
+     },
+     {
+      "text": "HOr110",
+      "conf": 0.726,
+      "box": [
+       333,
+       1317,
+       450,
+       1348
+      ]
+     },
+     {
+      "text": "2112 2025 ' BLn DN 766292]",
+      "conf": 0.349,
+      "box": [
+       330,
+       1361,
+       677,
+       1393
+      ]
+     },
+     {
+      "text": "Taxe de sejour",
+      "conf": 0.723,
+      "box": [
+       330,
+       1426,
+       532,
+       1459
+      ]
+     },
+     {
+      "text": "pce",
+      "conf": 0.986,
+      "box": [
+       1223,
+       1423,
+       1279,
+       1454
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.923,
+      "box": [
+       1629,
+       1415,
+       1702,
+       1453
+      ]
+     },
+     {
+      "text": "0 %",
+      "conf": 0.58,
+      "box": [
+       1761,
+       1416,
+       1822,
+       1449
+      ]
+     },
+     {
+      "text": "23.60",
+      "conf": 0.996,
+      "box": [
+       1950,
+       1412,
+       2040,
+       1448
+      ]
+     },
+     {
+      "text": "HOr110",
+      "conf": 0.268,
+      "box": [
+       328,
+       1465,
+       445,
+       1496
+      ]
+     },
+     {
+      "text": "2512 2025",
+      "conf": 0.843,
+      "box": [
+       326,
+       1512,
+       463,
+       1541
+      ]
+     },
+     {
+      "text": "BLn? DN 168279",
+      "conf": 0.309,
+      "box": [
+       474,
+       1509,
+       675,
+       1541
+      ]
+     },
+     {
+      "text": "Taxe de sejour",
+      "conf": 0.924,
+      "box": [
+       326,
+       1574,
+       527,
+       1607
+      ]
+     },
+     {
+      "text": "40",
+      "conf": 0.996,
+      "box": [
+       1154,
+       1566,
+       1198,
+       1597
+      ]
+     },
+     {
+      "text": "pce",
+      "conf": 0.996,
+      "box": [
+       1218,
+       1571,
+       1274,
+       1602
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.997,
+      "box": [
+       1627,
+       1560,
+       1699,
+       1598
+      ]
+     },
+     {
+      "text": "0 %",
+      "conf": 0.471,
+      "box": [
+       1755,
+       1560,
+       1818,
+       1596
+      ]
+     },
+     {
+      "text": "236.00",
+      "conf": 0.729,
+      "box": [
+       1929,
+       1559,
+       2034,
+       1592
+      ]
+     },
+     {
+      "text": "Hor1O",
+      "conf": 0.264,
+      "box": [
+       326,
+       1611,
+       443,
+       1642
+      ]
+     },
+     {
+      "text": "16 122025",
+      "conf": 0.758,
+      "box": [
+       323,
+       1660,
+       458,
+       1689
+      ]
+     },
+     {
+      "text": "BlnsON 783137",
+      "conf": 0.106,
+      "box": [
+       469,
+       1657,
+       670,
+       1689
+      ]
+     },
+     {
+      "text": "Location salle de séminaire",
+      "conf": 0.716,
+      "box": [
+       322,
+       1716,
+       691,
+       1754
+      ]
+     },
+     {
+      "text": "22",
+      "conf": 1.0,
+      "box": [
+       1148,
+       1711,
+       1196,
+       1749
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.914,
+      "box": [
+       1212,
+       1711,
+       1310,
+       1751
+      ]
+     },
+     {
+      "text": "380.00",
+      "conf": 0.922,
+      "box": [
+       1585,
+       1706,
+       1694,
+       1744
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.447,
+      "box": [
+       1725,
+       1706,
+       1813,
+       1744
+      ]
+     },
+     {
+      "text": "8360.00",
+      "conf": 0.681,
+      "box": [
+       1901,
+       1703,
+       2032,
+       1741
+      ]
+     },
+     {
+      "text": "HoT686",
+      "conf": 0.729,
+      "box": [
+       321,
+       1759,
+       438,
+       1790
+      ]
+     },
+     {
+      "text": "1912,2025",
+      "conf": 0.345,
+      "box": [
+       321,
+       1805,
+       455,
+       1837
+      ]
+     },
+     {
+      "text": "BlneON 269143",
+      "conf": 0.176,
+      "box": [
+       464,
+       1805,
+       665,
+       1834
+      ]
+     },
+     {
+      "text": "Location salle de seminaire",
+      "conf": 0.828,
+      "box": [
+       317,
+       1864,
+       688,
+       1902
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.895,
+      "box": [
+       1164,
+       1860,
+       1188,
+       1891
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.918,
+      "box": [
+       1208,
+       1856,
+       1305,
+       1897
+      ]
+     },
+     {
+      "text": "380.00",
+      "conf": 0.961,
+      "box": [
+       1583,
+       1855,
+       1689,
+       1888
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.773,
+      "box": [
+       1723,
+       1851,
+       1810,
+       1889
+      ]
+     },
+     {
+      "text": "760.00",
+      "conf": 0.591,
+      "box": [
+       1920,
+       1849,
+       2027,
+       1887
+      ]
+     },
+     {
+      "text": "HOT- 686",
+      "conf": 0.437,
+      "box": [
+       316,
+       1902,
+       437,
+       1941
+      ]
+     },
+     {
+      "text": "2412 2025",
+      "conf": 0.881,
+      "box": [
+       316,
+       1953,
+       450,
+       1982
+      ]
+     },
+     {
+      "text": "BLne ON 707383",
+      "conf": 0.182,
+      "box": [
+       461,
+       1951,
+       662,
+       1982
+      ]
+     },
+     {
+      "text": "Chambre simple petit-déjeuner inclus",
+      "conf": 0.962,
+      "box": [
+       312,
+       2007,
+       826,
+       2051
+      ]
+     },
+     {
+      "text": "nuits",
+      "conf": 0.999,
+      "box": [
+       1206,
+       2005,
+       1282,
+       2036
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.85,
+      "box": [
+       1577,
+       1999,
+       1687,
+       2035
+      ]
+     },
+     {
+      "text": "3.8 %",
+      "conf": 0.793,
+      "box": [
+       1718,
+       1997,
+       1805,
+       2035
+      ]
+     },
+     {
+      "text": "1'040.00",
+      "conf": 0.401,
+      "box": [
+       1893,
+       1994,
+       2025,
+       2032
+      ]
+     },
+     {
+      "text": "HOr919",
+      "conf": 0.353,
+      "box": [
+       313,
+       2052,
+       431,
+       2083
+      ]
+     },
+     {
+      "text": "1512 2025",
+      "conf": 0.821,
+      "box": [
+       311,
+       2099,
+       445,
+       2130
+      ]
+     },
+     {
+      "text": "8LneoN 830868",
+      "conf": 0.117,
+      "box": [
+       456,
+       2099,
+       658,
+       2128
+      ]
+     },
+     {
+      "text": "Chambre simple",
+      "conf": 0.827,
+      "box": [
+       311,
+       2161,
+       534,
+       2194
+      ]
+     },
+     {
+      "text": "dejeuner inclus",
+      "conf": 0.872,
+      "box": [
+       606,
+       2155,
+       821,
+       2193
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       1158,
+       2152,
+       1179,
+       2183
+      ]
+     },
+     {
+      "text": "nuits",
+      "conf": 1.0,
+      "box": [
+       1204,
+       2151,
+       1277,
+       2184
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.888,
+      "box": [
+       1573,
+       2145,
+       1682,
+       2183
+      ]
+     },
+     {
+      "text": "3.8%",
+      "conf": 0.606,
+      "box": [
+       1714,
+       2146,
+       1800,
+       2177
+      ]
+     },
+     {
+      "text": "1'300.00",
+      "conf": 0.442,
+      "box": [
+       1889,
+       2141,
+       2017,
+       2174
+      ]
+     },
+     {
+      "text": "HOT919",
+      "conf": 0.275,
+      "box": [
+       308,
+       2200,
+       426,
+       2231
+      ]
+     },
+     {
+      "text": "2412 2025",
+      "conf": 0.748,
+      "box": [
+       306,
+       2247,
+       443,
+       2276
+      ]
+     },
+     {
+      "text": "BlnsON 828232",
+      "conf": 0.153,
+      "box": [
+       454,
+       2244,
+       655,
+       2276
+      ]
+     },
+     {
+      "text": "Chambre simple petit-dejeuner inclus",
+      "conf": 0.941,
+      "box": [
+       305,
+       2300,
+       819,
+       2342
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.972,
+      "box": [
+       1152,
+       2299,
+       1178,
+       2330
+      ]
+     },
+     {
+      "text": "nuits",
+      "conf": 0.999,
+      "box": [
+       1198,
+       2295,
+       1275,
+       2331
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.926,
+      "box": [
+       1570,
+       2290,
+       1677,
+       2328
+      ]
+     },
+     {
+      "text": "3.8%",
+      "conf": 0.883,
+      "box": [
+       1711,
+       2288,
+       1798,
+       2326
+      ]
+     },
+     {
+      "text": "520.00",
+      "conf": 0.71,
+      "box": [
+       1908,
+       2285,
+       2015,
+       2323
+      ]
+     },
+     {
+      "text": "HOI 919",
+      "conf": 0.244,
+      "box": [
+       306,
+       2346,
+       423,
+       2379
+      ]
+     },
+     {
+      "text": "2612 2025",
+      "conf": 0.785,
+      "box": [
+       303,
+       2392,
+       438,
+       2424
+      ]
+     },
+     {
+      "text": "Blns DN 530649",
+      "conf": 0.225,
+      "box": [
+       449,
+       2388,
+       651,
+       2421
+      ]
+     },
+     {
+      "text": "Forfait séminaire par personne",
+      "conf": 0.75,
+      "box": [
+       302,
+       2449,
+       721,
+       2491
+      ]
+     },
+     {
+      "text": "22",
+      "conf": 1.0,
+      "box": [
+       1129,
+       2441,
+       1177,
+       2479
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.908,
+      "box": [
+       1191,
+       2439,
+       1291,
+       2482
+      ]
+     },
+     {
+      "text": "11500",
+      "conf": 0.689,
+      "box": [
+       1566,
+       2437,
+       1671,
+       2470
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.443,
+      "box": [
+       1707,
+       2437,
+       1790,
+       2468
+      ]
+     },
+     {
+      "text": "2*530.00",
+      "conf": 0.605,
+      "box": [
+       1881,
+       2433,
+       2013,
+       2469
+      ]
+     },
+     {
+      "text": "Hor734",
+      "conf": 0.317,
+      "box": [
+       301,
+       2494,
+       418,
+       2525
+      ]
+     },
+     {
+      "text": "18 12 2025",
+      "conf": 0.777,
+      "box": [
+       301,
+       2540,
+       433,
+       2571
+      ]
+     },
+     {
+      "text": "BLoe ON 856211",
+      "conf": 0.15,
+      "box": [
+       444,
+       2538,
+       645,
+       2569
+      ]
+     },
+     {
+      "text": "Forfait seminaire par personne",
+      "conf": 0.811,
+      "box": [
+       297,
+       2599,
+       718,
+       2637
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.996,
+      "box": [
+       1126,
+       2589,
+       1172,
+       2627
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.791,
+      "box": [
+       1188,
+       2589,
+       1285,
+       2629
+      ]
+     },
+     {
+      "text": "11500",
+      "conf": 0.99,
+      "box": [
+       1563,
+       2581,
+       1670,
+       2619
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.787,
+      "box": [
+       1701,
+       2581,
+       1788,
+       2619
+      ]
+     },
+     {
+      "text": "1'725.00",
+      "conf": 0.356,
+      "box": [
+       1875,
+       2576,
+       2006,
+       2615
+      ]
+     },
+     {
+      "text": "HOT-734",
+      "conf": 0.818,
+      "box": [
+       297,
+       2638,
+       414,
+       2674
+      ]
+     },
+     {
+      "text": "2712 2025 * BUn? DN 896757",
+      "conf": 0.28,
+      "box": [
+       295,
+       2682,
+       644,
+       2718
+      ]
+     },
+     {
+      "text": "Forfait seminaire par personne",
+      "conf": 0.968,
+      "box": [
+       295,
+       2744,
+       714,
+       2785
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.556,
+      "box": [
+       1183,
+       2734,
+       1280,
+       2775
+      ]
+     },
+     {
+      "text": "115.00",
+      "conf": 0.773,
+      "box": [
+       1558,
+       2727,
+       1667,
+       2765
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.719,
+      "box": [
+       1698,
+       2727,
+       1786,
+       2765
+      ]
+     },
+     {
+      "text": "46000",
+      "conf": 0.986,
+      "box": [
+       1896,
+       2722,
+       2003,
+       2760
+      ]
+     },
+     {
+      "text": "Hor734",
+      "conf": 0.208,
+      "box": [
+       293,
+       2787,
+       408,
+       2818
+      ]
+     },
+     {
+      "text": "petit-",
+      "conf": 0.994,
+      "box": [
+       533,
+       2155,
+       614,
+       2195
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "QTÉ UNITÉ PRIX UNITAIRE EUR TVA TOTAL EUR",
+     "PRESTATION",
+     "25.12 2025 *Bln? DN 868319 50.50 8.1 % 1'515.00",
+     "30 pce",
+     "Diner menu",
+     "HOT-358",
+     "1868200",
+     "MONTANT NET 000",
+     "TVAÀ0 % SUR 47200 1'243,35",
+     "TVAÀ8.1 % SUR 15*35000 108.68",
+     "TVAÀ 3.8 % SUR 2860.00 EUR 20'034.03",
+     "TOTAL",
+     "Payable à 10 jours net.",
+     "ÉCHÉANCE: 17.01.2026",
+     "Meilleures salutations",
+     "For Jundique : Siton",
+     "Section paiement Compte / Payable",
+     "Récépissé CH97 3110 7900 1788 9910 6",
+     "Placement Matthey SA",
+     "Compte / Payable_ CH97 3110 7900 1788 9910 6 Chemin des Ecoliers 5",
+     "Placement Matthey SA CH-1950 Sion",
+     "Chemin des Ecolers 5 Reterence",
+     "CH-1950 Sion 95 60086 74666 79570 25286 23358",
+     "Reicrence",
+     "95 60086 74666 79570 25286 23358 Inlormauons supplementaires",
+     "Payable par Facture 0001/2026",
+     "Elsinore Research AG",
+     "Austrasse 39 Payable par",
+     "Elsinore Research AG",
+     "CH-4052 Basel",
+     "Ausuasse 39",
+     "CH-4052 Basel",
+     "Monnaic Montant",
+     "Monnac Montant",
+     "EUR 20 034 03 EuR 20 034 03",
+     "Point de Ocpor"
+    ],
+    "words": [
+     {
+      "text": "UNITÉ",
+      "conf": 0.995,
+      "box": [
+       1125,
+       311,
+       1234,
+       363
+      ]
+     },
+     {
+      "text": "PRIX UNITAIRE EUR",
+      "conf": 0.746,
+      "box": [
+       1313,
+       302,
+       1606,
+       352
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.997,
+      "box": [
+       1655,
+       299,
+       1724,
+       336
+      ]
+     },
+     {
+      "text": "TOTAL EUR",
+      "conf": 0.993,
+      "box": [
+       1771,
+       289,
+       1944,
+       331
+      ]
+     },
+     {
+      "text": "QTÉ",
+      "conf": 0.958,
+      "box": [
+       1033,
+       320,
+       1107,
+       363
+      ]
+     },
+     {
+      "text": "PRESTATION",
+      "conf": 1.0,
+      "box": [
+       251,
+       350,
+       447,
+       398
+      ]
+     },
+     {
+      "text": "25.12 2025 *Bln? DN 868319",
+      "conf": 0.318,
+      "box": [
+       254,
+       400,
+       595,
+       445
+      ]
+     },
+     {
+      "text": "50.50",
+      "conf": 0.996,
+      "box": [
+       1522,
+       415,
+       1612,
+       455
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.703,
+      "box": [
+       1645,
+       412,
+       1731,
+       450
+      ]
+     },
+     {
+      "text": "1'515.00",
+      "conf": 0.529,
+      "box": [
+       1818,
+       400,
+       1952,
+       444
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 0.999,
+      "box": [
+       1070,
+       436,
+       1117,
+       474
+      ]
+     },
+     {
+      "text": "pce",
+      "conf": 0.994,
+      "box": [
+       1136,
+       440,
+       1191,
+       470
+      ]
+     },
+     {
+      "text": "Diner menu",
+      "conf": 0.987,
+      "box": [
+       260,
+       470,
+       423,
+       508
+      ]
+     },
+     {
+      "text": "HOT-358",
+      "conf": 0.539,
+      "box": [
+       259,
+       502,
+       378,
+       544
+      ]
+     },
+     {
+      "text": "1868200",
+      "conf": 0.995,
+      "box": [
+       1823,
+       523,
+       1976,
+       568
+      ]
+     },
+     {
+      "text": "MONTANT NET",
+      "conf": 0.959,
+      "box": [
+       249,
+       586,
+       476,
+       631
+      ]
+     },
+     {
+      "text": "000",
+      "conf": 0.971,
+      "box": [
+       1905,
+       585,
+       1976,
+       618
+      ]
+     },
+     {
+      "text": "TVAÀ0 % SUR 47200",
+      "conf": 0.904,
+      "box": [
+       251,
+       638,
+       572,
+       689
+      ]
+     },
+     {
+      "text": "1'243,35",
+      "conf": 0.376,
+      "box": [
+       1850,
+       637,
+       1978,
+       677
+      ]
+     },
+     {
+      "text": "TVAÀ8.1 % SUR 15*35000",
+      "conf": 0.576,
+      "box": [
+       253,
+       689,
+       640,
+       741
+      ]
+     },
+     {
+      "text": "108.68",
+      "conf": 0.905,
+      "box": [
+       1876,
+       694,
+       1986,
+       748
+      ]
+     },
+     {
+      "text": "TVAÀ 3.8 % SUR 2860.00",
+      "conf": 0.678,
+      "box": [
+       259,
+       745,
+       626,
+       796
+      ]
+     },
+     {
+      "text": "EUR 20'034.03",
+      "conf": 0.743,
+      "box": [
+       1747,
+       762,
+       1987,
+       807
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 0.714,
+      "box": [
+       262,
+       826,
+       377,
+       865
+      ]
+     },
+     {
+      "text": "Payable à 10 jours net.",
+      "conf": 0.616,
+      "box": [
+       265,
+       925,
+       575,
+       975
+      ]
+     },
+     {
+      "text": "ÉCHÉANCE: 17.01.2026",
+      "conf": 0.768,
+      "box": [
+       268,
+       982,
+       620,
+       1035
+      ]
+     },
+     {
+      "text": "Meilleures salutations",
+      "conf": 0.764,
+      "box": [
+       274,
+       1065,
+       571,
+       1107
+      ]
+     },
+     {
+      "text": "For Jundique : Siton",
+      "conf": 0.286,
+      "box": [
+       277,
+       1145,
+       476,
+       1183
+      ]
+     },
+     {
+      "text": "Section paiement",
+      "conf": 0.994,
+      "box": [
+       817,
+       2027,
+       1100,
+       2081
+      ]
+     },
+     {
+      "text": "Compte / Payable",
+      "conf": 0.987,
+      "box": [
+       1306,
+       2023,
+       1519,
+       2063
+      ]
+     },
+     {
+      "text": "Récépissé",
+      "conf": 0.826,
+      "box": [
+       229,
+       2052,
+       401,
+       2104
+      ]
+     },
+     {
+      "text": "CH97 3110 7900 1788 9910 6",
+      "conf": 0.851,
+      "box": [
+       1306,
+       2051,
+       1680,
+       2094
+      ]
+     },
+     {
+      "text": "Placement Matthey SA",
+      "conf": 0.84,
+      "box": [
+       1309,
+       2087,
+       1595,
+       2127
+      ]
+     },
+     {
+      "text": "Compte / Payable_",
+      "conf": 0.369,
+      "box": [
+       230,
+       2108,
+       422,
+       2145
+      ]
+     },
+     {
+      "text": "Chemin des Ecoliers 5",
+      "conf": 0.651,
+      "box": [
+       1311,
+       2121,
+       1593,
+       2161
+      ]
+     },
+     {
+      "text": "CH97 3110 7900 1788 9910 6",
+      "conf": 0.687,
+      "box": [
+       232,
+       2131,
+       604,
+       2179
+      ]
+     },
+     {
+      "text": "Placement Matthey SA",
+      "conf": 0.937,
+      "box": [
+       236,
+       2170,
+       517,
+       2209
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.765,
+      "box": [
+       1313,
+       2159,
+       1494,
+       2195
+      ]
+     },
+     {
+      "text": "Chemin des Ecolers 5",
+      "conf": 0.933,
+      "box": [
+       236,
+       2206,
+       515,
+       2243
+      ]
+     },
+     {
+      "text": "Reterence",
+      "conf": 0.571,
+      "box": [
+       1316,
+       2222,
+       1446,
+       2258
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.876,
+      "box": [
+       239,
+       2241,
+       415,
+       2274
+      ]
+     },
+     {
+      "text": "95 60086 74666 79570 25286 23358",
+      "conf": 0.544,
+      "box": [
+       1318,
+       2246,
+       1775,
+       2295
+      ]
+     },
+     {
+      "text": "Reicrence",
+      "conf": 0.303,
+      "box": [
+       242,
+       2291,
+       352,
+       2320
+      ]
+     },
+     {
+      "text": "95 60086 74666 79570 25286 23358",
+      "conf": 0.876,
+      "box": [
+       240,
+       2306,
+       695,
+       2355
+      ]
+     },
+     {
+      "text": "Inlormauons",
+      "conf": 0.616,
+      "box": [
+       1322,
+       2323,
+       1478,
+       2351
+      ]
+     },
+     {
+      "text": "supplementaires",
+      "conf": 0.898,
+      "box": [
+       1474,
+       2307,
+       1682,
+       2356
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.881,
+      "box": [
+       242,
+       2364,
+       375,
+       2400
+      ]
+     },
+     {
+      "text": "Facture 0001/2026",
+      "conf": 0.987,
+      "box": [
+       1324,
+       2348,
+       1564,
+       2388
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.996,
+      "box": [
+       245,
+       2390,
+       520,
+       2429
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.796,
+      "box": [
+       248,
+       2426,
+       413,
+       2463
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.894,
+      "box": [
+       1327,
+       2420,
+       1474,
+       2450
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.997,
+      "box": [
+       1328,
+       2443,
+       1608,
+       2483
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.658,
+      "box": [
+       249,
+       2463,
+       441,
+       2496
+      ]
+     },
+     {
+      "text": "Ausuasse 39",
+      "conf": 0.847,
+      "box": [
+       1332,
+       2482,
+       1498,
+       2515
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.932,
+      "box": [
+       1334,
+       2516,
+       1527,
+       2549
+      ]
+     },
+     {
+      "text": "Monnaic Montant",
+      "conf": 0.479,
+      "box": [
+       850,
+       2639,
+       1070,
+       2671
+      ]
+     },
+     {
+      "text": "Monnac",
+      "conf": 0.416,
+      "box": [
+       259,
+       2661,
+       354,
+       2687
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.637,
+      "box": [
+       375,
+       2656,
+       468,
+       2682
+      ]
+     },
+     {
+      "text": "EuR",
+      "conf": 0.358,
+      "box": [
+       851,
+       2683,
+       920,
+       2720
+      ]
+     },
+     {
+      "text": "20 034 03",
+      "conf": 0.562,
+      "box": [
+       967,
+       2681,
+       1096,
+       2714
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.458,
+      "box": [
+       261,
+       2700,
+       330,
+       2737
+      ]
+     },
+     {
+      "text": "20 034 03",
+      "conf": 0.608,
+      "box": [
+       374,
+       2696,
+       505,
+       2732
+      ]
+     },
+     {
+      "text": "Point de Ocpor",
+      "conf": 0.318,
+      "box": [
+       611,
+       2782,
+       773,
+       2810
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

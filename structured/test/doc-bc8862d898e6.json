@@ -1,0 +1,4040 @@
+{
+ "document": {
+  "id": "doc-bc8862d898e6",
+  "file": "doc-bc8862d898e6.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2412,
+     "height": 3217,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2412,
+     "height": 3217,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0060",
+  "issue_date": "2025-11-21",
+  "due_date": "2026-01-20",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Riosrse umane Pagani SA",
+  "address": {
+   "street": "Via Lugano 25",
+   "postal_code": "6834",
+   "city": "Morbio Inferiore",
+   "country": "CH"
+  },
+  "phone": "+41 59 953 03 83",
+  "email": null,
+  "website": "www.riosrse-umane-pagani.ch",
+  "vat_id": "CHE-666.415.435",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Ufficio contabilità",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "RIS-523",
+   "description": "Collaboratore temporaneo addetto alla produzione",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "57.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN686310",
+     "date": "2025-11-08"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "RIS-523",
+   "description": "Collaboratore temporaneo addetto alla produzione",
+   "quantity": "120",
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "57.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN894042",
+     "date": "2025-11-13"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "RIS-523",
+   "description": "Collaboratore temporaneo addetto alla produzione",
+   "quantity": "2.5",
+   "unit": null,
+   "unit_price": "57.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "142.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN226892",
+     "date": "2025-11-01"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "RIS-523",
+   "description": "Collaboratore temporaneo addetto alla produzione",
+   "quantity": "42.5",
+   "unit": null,
+   "unit_price": "57.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "422.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN253591",
+     "date": "2025-11-04"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "RIS-523",
+   "description": "Collaboratore temporaneo addetto alla produzione",
+   "quantity": "0.75",
+   "unit": null,
+   "unit_price": "57.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "42.75",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN636962",
+     "date": "2025-11-01"
+    }
+   ]
+  },
+  {
+   "line_number": "6",
+   "product_code": "RIS-523",
+   "description": "Collaboratore temporaneo addetto alla produzione",
+   "quantity": "2",
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "57.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN22953",
+     "date": "2025-11-10"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "RIS-954",
+   "description": "Maggiorazione ore straordinarie 25 %",
+   "quantity": "32",
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "25.00",
+   "net_amount": "23.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN358921",
+     "date": "2025-11-04"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "RIS-954",
+   "description": "Maggiorazione ore straordinarie 25 %",
+   "quantity": "8",
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "25.00",
+   "net_amount": "23.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN429372",
+     "date": "2025-11-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "RIS-954",
+   "description": "Maggiorazione ore straordinarie 25 %",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "25.00",
+   "net_amount": "23.50",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Riosrse umane Pagani SA Telefono +41 59 953 03 83 IDI: CHE Via Lugano 25 Eamministrazione@riosrse-umane-paganich 6834 Morbio Inferiore Sito www riosrse-umane paganich 2/2",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "666415.435",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "15330.25",
+  "total_including_tax": "16572.00",
+  "amount_paid": null,
+  "amount_due": "16572.00"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH1621386626082127434",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Riosrse umane Pagani SA",
+  "reference": null,
+  "additional_information": "Fattura 2025-0060",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1621386626082127434",
+   "creditor": {
+    "name": "Riosrse umane Pagani SA",
+    "street": "Via Lugano",
+    "house_number": "25",
+    "postal_code": "6834",
+    "city": "Morbio Inferiore",
+    "country": "CH"
+   },
+   "amount": "16572.00",
+   "currency": "EUR",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Fattura 2025-0060",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "RIS-523",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "RIS-954",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefono +41 59 953 03 83",
+   "page": 1,
+   "bbox": [
+    1701,
+    597,
+    2016,
+    634
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Riosrse umane Pagani SA Via Lugano 25 6834 Morbio Interiore",
+   "page": 1,
+   "bbox": [
+    422,
+    811,
+    1050,
+    847
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ringraziandovi per lordine; vi addebitiamo:",
+   "page": 1,
+   "bbox": [
+    381,
+    1540,
+    1001,
+    1585
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Bolla n. DN 249535",
+   "page": 2,
+   "bbox": [
+    477,
+    441,
+    693,
+    485
+   ]
+  },
+  {
+   "category": "other",
+   "text": "RIS-954 Maggiorazione ore straordinarie 25 %",
+   "page": 2,
+   "bbox": [
+    455,
+    581,
+    1127,
+    663
+   ]
+  },
+  {
+   "category": "other",
+   "text": "RIS-965 Forfait spese di montaggio",
+   "page": 2,
+   "bbox": [
+    462,
+    701,
+    980,
+    769
+   ]
+  },
+  {
+   "category": "other",
+   "text": "16 '572 . EUR",
+   "page": 2,
+   "bbox": [
+    1753,
+    1115,
+    2016,
+    1170
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Termine di pagamento: 60 giorni netti",
+   "page": 2,
+   "bbox": [
+    369,
+    1299,
+    904,
+    1375
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Foro competente: Morbio Inferiore.",
+   "page": 2,
+   "bbox": [
+    1629,
+    1780,
+    2042,
+    1836
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Riosrse umane Pagani SA Telefono +41 59 953 03 83 amministrazione@riosrse-umane- pagani c ch",
+   "page": 2,
+   "bbox": [
+    400,
+    1844,
+    1251,
+    1923
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sito www riosrse-umane C pagani ch",
+   "page": 2,
+   "bbox": [
+    733,
+    1897,
+    1133,
+    1953
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Conto / Pagabile",
+   "page": 2,
+   "bbox": [
+    1348,
+    2071,
+    1548,
+    2113
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "42.5 x 57.00 = 2422.50, the line shows 422.50",
+    "candidates": [
+     "422.50",
+     "2422.50"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    413,
+    865,
+    729,
+    903
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.806,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    414,
+    907,
+    654,
+    950
+   ],
+   "raw_text": "Ufficio contabilità",
+   "normalized_value": "Ufficio contabilità",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    411,
+    951,
+    591,
+    989
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    410,
+    993,
+    560,
+    1025
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.979,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    410,
+    993,
+    560,
+    1025
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.979,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    391,
+    1260,
+    867,
+    1321
+   ],
+   "raw_text": "Fattura 2025-0060",
+   "normalized_value": "2025-0060",
+   "confidence": 0.898,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    389,
+    1367,
+    978,
+    1410
+   ],
+   "raw_text": "SCADENZA PAGAMENTO: 20.01.2026",
+   "normalized_value": "2026-01-20",
+   "confidence": 0.979,
+   "extraction_method": "label_value:date_dmy ('scadenza')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1646,
+    1168,
+    2044,
+    1212
+   ],
+   "raw_text": "Morbio Inferiore, 21.11.2025",
+   "normalized_value": "2025-11-21",
+   "confidence": 0.762,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    372,
+    1966,
+    1456,
+    2077
+   ],
+   "raw_text": "RIS-523 Collaboratore temporaneo addetto alla produzione 42.5",
+   "normalized_value": "RIS-523",
+   "confidence": 0.582,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    357,
+    2300,
+    1140,
+    2407
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 %",
+   "normalized_value": "RIS-954",
+   "confidence": 0.628,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1185,
+    400,
+    1675,
+    456
+   ],
+   "raw_text": "Riosrse umane Pagani SA",
+   "normalized_value": "Riosrse umane Pagani SA",
+   "confidence": 0.942,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1183,
+    451,
+    1365,
+    494
+   ],
+   "raw_text": "Via Lugano 25",
+   "normalized_value": "Via Lugano 25",
+   "confidence": 0.983,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1181,
+    487,
+    1464,
+    526
+   ],
+   "raw_text": "6834 Morbio Inferiore",
+   "normalized_value": "6834",
+   "confidence": 0.834,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1181,
+    487,
+    1464,
+    526
+   ],
+   "raw_text": "6834 Morbio Inferiore",
+   "normalized_value": "Morbio Inferiore",
+   "confidence": 0.834,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1701,
+    597,
+    2016,
+    634
+   ],
+   "raw_text": "Telefono +41 59 953 03 83",
+   "normalized_value": "+41 59 953 03 83",
+   "confidence": 0.652,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1572,
+    669,
+    2015,
+    718
+   ],
+   "raw_text": "www.riosrse-umane-pagani.ch",
+   "normalized_value": "www.riosrse-umane-pagani.ch",
+   "confidence": 0.601,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1234,
+    2710,
+    1533,
+    2742
+   ],
+   "raw_text": "CHE-666.415.435",
+   "normalized_value": "CHE-666.415.435",
+   "confidence": 0.723,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    385,
+    1745,
+    736,
+    1776
+   ],
+   "raw_text": "08.11.2025 Bolla n. DN 686310",
+   "normalized_value": {
+    "number": "DN686310",
+    "date": "2025-11-08"
+   },
+   "confidence": 0.884,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    380,
+    1855,
+    731,
+    1887
+   ],
+   "raw_text": "13.11.2025 Bolla n. DN 894042",
+   "normalized_value": {
+    "number": "DN894042",
+    "date": "2025-11-13"
+   },
+   "confidence": 0.682,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    372,
+    1966,
+    726,
+    1998
+   ],
+   "raw_text": "01.11.2025 Bolla n. DN 226892",
+   "normalized_value": {
+    "number": "DN226892",
+    "date": "2025-11-01"
+   },
+   "confidence": 0.582,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    367,
+    2077,
+    718,
+    2108
+   ],
+   "raw_text": "04.11.2025 Bolla n DN 253591",
+   "normalized_value": {
+    "number": "DN253591",
+    "date": "2025-11-04"
+   },
+   "confidence": 0.398,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    362,
+    2190,
+    713,
+    2221
+   ],
+   "raw_text": "01.11.2025 Bolla n. DN 636962",
+   "normalized_value": {
+    "number": "DN636962",
+    "date": "2025-11-01"
+   },
+   "confidence": 0.756,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    357,
+    2300,
+    708,
+    2332
+   ],
+   "raw_text": "10.11.2025 Bolla n. DN 22953 4",
+   "normalized_value": {
+    "number": "DN22953",
+    "date": "2025-11-10"
+   },
+   "confidence": 0.628,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    349,
+    2414,
+    700,
+    2443
+   ],
+   "raw_text": "04.11.2025 Bolla n DN 358921",
+   "normalized_value": {
+    "number": "DN358921",
+    "date": "2025-11-04"
+   },
+   "confidence": 0.794,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    344,
+    2524,
+    698,
+    2556
+   ],
+   "raw_text": "03.11.2025 Bolla n. DN 429372",
+   "normalized_value": {
+    "number": "DN429372",
+    "date": "2025-11-03"
+   },
+   "confidence": 0.603,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    492,
+    1692,
+    1975,
+    1747
+   ],
+   "raw_text": "RIS-523 Collaboratore temporaneo addetto alla produzione 57.00 7 ore 57",
+   "normalized_value": "57.00",
+   "confidence": 0.136,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    492,
+    1692,
+    1975,
+    1747
+   ],
+   "raw_text": "RIS-523 Collaboratore temporaneo addetto alla produzione 57.00 7 ore 57",
+   "normalized_value": "Collaboratore temporaneo addetto alla produzione",
+   "confidence": 0.136,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    382,
+    1803,
+    1976,
+    1860
+   ],
+   "raw_text": "2 RIS-523 Collaboratore temporaneo addetto alla produzione 120 57 .00 7 ore 6 ' 840",
+   "normalized_value": "120",
+   "confidence": 0.33,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    382,
+    1803,
+    1976,
+    1860
+   ],
+   "raw_text": "2 RIS-523 Collaboratore temporaneo addetto alla produzione 120 57 .00 7 ore 6 ' 840",
+   "normalized_value": "57.00",
+   "confidence": 0.33,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    382,
+    1803,
+    1976,
+    1860
+   ],
+   "raw_text": "2 RIS-523 Collaboratore temporaneo addetto alla produzione 120 57 .00 7 ore 6 ' 840",
+   "normalized_value": "Collaboratore temporaneo addetto alla produzione",
+   "confidence": 0.33,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    377,
+    1913,
+    2006,
+    1971
+   ],
+   "raw_text": "3 RIS-523 Collaboratore temporaneo addetto alla produzione 2.5 57.00 7 ore 142 . 50",
+   "normalized_value": "2.5",
+   "confidence": 0.354,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    377,
+    1913,
+    2006,
+    1971
+   ],
+   "raw_text": "3 RIS-523 Collaboratore temporaneo addetto alla produzione 2.5 57.00 7 ore 142 . 50",
+   "normalized_value": "57.00",
+   "confidence": 0.354,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    377,
+    1913,
+    2006,
+    1971
+   ],
+   "raw_text": "3 RIS-523 Collaboratore temporaneo addetto alla produzione 2.5 57.00 7 ore 142 . 50",
+   "normalized_value": "142.50",
+   "confidence": 0.354,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    377,
+    1913,
+    2006,
+    1971
+   ],
+   "raw_text": "3 RIS-523 Collaboratore temporaneo addetto alla produzione 2.5 57.00 7 ore 142 . 50",
+   "normalized_value": "Collaboratore temporaneo addetto alla produzione",
+   "confidence": 0.354,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    477,
+    2024,
+    2001,
+    2082
+   ],
+   "raw_text": "RIS-523 Collaboratore temporaneo addetto alla produzione 42.5 57 .00 7 ore 2' 422 . 50",
+   "normalized_value": "42.5",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    477,
+    2024,
+    2001,
+    2082
+   ],
+   "raw_text": "RIS-523 Collaboratore temporaneo addetto alla produzione 42.5 57 .00 7 ore 2' 422 . 50",
+   "normalized_value": "57.00",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    477,
+    2024,
+    2001,
+    2082
+   ],
+   "raw_text": "RIS-523 Collaboratore temporaneo addetto alla produzione 42.5 57 .00 7 ore 2' 422 . 50",
+   "normalized_value": "422.50",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    477,
+    2024,
+    2001,
+    2082
+   ],
+   "raw_text": "RIS-523 Collaboratore temporaneo addetto alla produzione 42.5 57 .00 7 ore 2' 422 . 50",
+   "normalized_value": "Collaboratore temporaneo addetto alla produzione",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    371,
+    2137,
+    1999,
+    2195
+   ],
+   "raw_text": "5 RIS-523 Collaboratore temporaneo addetto alla produzione 0.75 57.00 7 ore 42 .75",
+   "normalized_value": "0.75",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    371,
+    2137,
+    1999,
+    2195
+   ],
+   "raw_text": "5 RIS-523 Collaboratore temporaneo addetto alla produzione 0.75 57.00 7 ore 42 .75",
+   "normalized_value": "57.00",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    371,
+    2137,
+    1999,
+    2195
+   ],
+   "raw_text": "5 RIS-523 Collaboratore temporaneo addetto alla produzione 0.75 57.00 7 ore 42 .75",
+   "normalized_value": "42.75",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    371,
+    2137,
+    1999,
+    2195
+   ],
+   "raw_text": "5 RIS-523 Collaboratore temporaneo addetto alla produzione 0.75 57.00 7 ore 42 .75",
+   "normalized_value": "Collaboratore temporaneo addetto alla produzione",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    363,
+    2248,
+    1955,
+    2303
+   ],
+   "raw_text": "6 RIS-523 Collaboratore temporaneo addetto alla produzione 2 57 .00 7 ore 114",
+   "normalized_value": "2",
+   "confidence": 0.575,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    363,
+    2248,
+    1955,
+    2303
+   ],
+   "raw_text": "6 RIS-523 Collaboratore temporaneo addetto alla produzione 2 57 .00 7 ore 114",
+   "normalized_value": "57.00",
+   "confidence": 0.575,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    363,
+    2248,
+    1955,
+    2303
+   ],
+   "raw_text": "6 RIS-523 Collaboratore temporaneo addetto alla produzione 2 57 .00 7 ore 114",
+   "normalized_value": "Collaboratore temporaneo addetto alla produzione",
+   "confidence": 0.575,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    459,
+    2357,
+    1956,
+    2416
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 32 23 . 50 4 ore 752",
+   "normalized_value": "32",
+   "confidence": 0.116,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    459,
+    2357,
+    1956,
+    2416
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 32 23 . 50 4 ore 752",
+   "normalized_value": "23.50",
+   "confidence": 0.116,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    459,
+    2357,
+    1956,
+    2416
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 32 23 . 50 4 ore 752",
+   "normalized_value": "Maggiorazione ore straordinarie 25 %",
+   "confidence": 0.116,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    455,
+    2474,
+    1947,
+    2524
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 8 23 .50 7 ore 188",
+   "normalized_value": "8",
+   "confidence": 0.624,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    455,
+    2474,
+    1947,
+    2524
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 8 23 .50 7 ore 188",
+   "normalized_value": "23.50",
+   "confidence": 0.624,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    455,
+    2474,
+    1947,
+    2524
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 8 23 .50 7 ore 188",
+   "normalized_value": "Maggiorazione ore straordinarie 25 %",
+   "confidence": 0.624,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    447,
+    2583,
+    1945,
+    2637
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 23 . 50 7 ore 94",
+   "normalized_value": "23.50",
+   "confidence": 0.421,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    447,
+    2583,
+    1945,
+    2637
+   ],
+   "raw_text": "RIS-954 Maggiorazione ore straordinarie 25 % 23 . 50 7 ore 94",
+   "normalized_value": "Maggiorazione ore straordinarie 25 %",
+   "confidence": 0.421,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    320,
+    2696,
+    1991,
+    2748
+   ],
+   "raw_text": "Riosrse umane Pagani SA Telefono +41 59 953 03 83 IDI: CHE-666.415.435 IVA Foro competente: Morbio Inferiore .",
+   "normalized_value": "666415.435",
+   "confidence": 0.723,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    320,
+    2696,
+    1991,
+    2748
+   ],
+   "raw_text": "Riosrse umane Pagani SA Telefono +41 59 953 03 83 IDI: CHE-666.415.435 IVA Foro competente: Morbio Inferiore .",
+   "normalized_value": "Riosrse umane Pagani SA Telefono +41 59 953 03 83 IDI: CHE Via Lugano 25 Eamministrazione@riosrse-umane-paganich 6834 Morbio Inferiore Sito www riosrse-umane paganich 2/2",
+   "confidence": 0.723,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    286,
+    2208,
+    652,
+    2261
+   ],
+   "raw_text": "CH16 2138 6626 0821 2743 4",
+   "normalized_value": "CH1621386626082127434",
+   "confidence": 0.828,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    314,
+    2723,
+    1136,
+    2769
+   ],
+   "raw_text": "Valuta Importo EUR 16 572.00",
+   "normalized_value": "16572.00",
+   "confidence": 0.81,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    872,
+    2168,
+    1338,
+    2626
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1621386626082127434",
+    "amount": "16572.00",
+    "currency": "EUR",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Riosrse umane Pagani SA",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Fattura 2025-0060",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1329,
+    1069,
+    1640,
+    1131
+   ],
+   "raw_text": "IVA 8.1% DI 15*330.25",
+   "normalized_value": "15330.25",
+   "confidence": 0.561,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "16572.00",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "16572.00",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-bc8862d898e6.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 40
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 47
+   }
+  ],
+  "unassigned_segments": 80
+ },
+ "raw_ocr": {
+  "id": "doc-bc8862d898e6",
+  "file": "doc-bc8862d898e6.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Riosrse umane Pagani SA",
+     "Riosrse umane Pagani Via Lugano 25",
+     "6834 Morbio Inferiore",
+     "Svizzera",
+     "Telefono +41 59 953 03 83",
+     "Eamministrazione@riosrse-umane-pagani ch",
+     "Sito www.riosrse-umane-pagani.ch",
+     "Riosrse umane Pagani SA Via Lugano 25 6834 Morbio Interiore CLIENTE N :",
+     "D168862",
+     "Elsinore Research AG PERIODO DI 01.10.2025",
+     "Ufficio contabilità RIFERIMENTO: 31.10.2025",
+     "Austrasse 39 CONTATTO: P. Cattaneo",
+     "4052 Basel",
+     "Svizzera RIF: ORDINE: B-19344",
+     "Morbio Inferiore, 21.11.2025",
+     "Fattura 2025-0060",
+     "SCADENZA PAGAMENTO: 20.01.2026",
+     "Spettabile Ditta,",
+     "Ringraziandovi per lordine; vi addebitiamo:",
+     "RIGA RIF PRESTAZIONE QTA PREZZO UNITARIO Totale",
+     "RIS-523 Collaboratore temporaneo addetto alla produzione 57.00 7 ore 57",
+     "08.11.2025 Bolla n. DN 686310",
+     "2 RIS-523 Collaboratore temporaneo addetto alla produzione 120 57 .00 7 ore 6 ' 840",
+     "13.11.2025 Bolla n. DN 894042",
+     "3 RIS-523 Collaboratore temporaneo addetto alla produzione 2.5 57.00 7 ore 142 . 50",
+     "01.11.2025 Bolla n. DN 226892",
+     "RIS-523 Collaboratore temporaneo addetto alla produzione 42.5 57 .00 7 ore 2' 422 . 50",
+     "04.11.2025 Bolla n DN 253591",
+     "5 RIS-523 Collaboratore temporaneo addetto alla produzione 0.75 57.00 7 ore 42 .75",
+     "01.11.2025 Bolla n. DN 636962",
+     "6 RIS-523 Collaboratore temporaneo addetto alla produzione 2 57 .00 7 ore 114",
+     "10.11.2025 Bolla n. DN 22953 4",
+     "RIS-954 Maggiorazione ore straordinarie 25 % 32 23 . 50 4 ore 752",
+     "04.11.2025 Bolla n DN 358921",
+     "RIS-954 Maggiorazione ore straordinarie 25 % 8 23 .50 7 ore 188",
+     "03.11.2025 Bolla n. DN 429372",
+     "RIS-954 Maggiorazione ore straordinarie 25 % 23 . 50 7 ore 94",
+     "Riosrse umane Pagani SA Telefono +41 59 953 03 83 IDI: CHE-666.415.435 IVA Foro competente: Morbio Inferiore .",
+     "Via Lugano 25 Eamministrazione@riosrse-umane-paganich",
+     "6834 Morbio Inferiore Sito www riosrse-umane paganich"
+    ],
+    "words": [
+     {
+      "text": "Riosrse umane Pagani SA",
+      "conf": 0.942,
+      "box": [
+       1185,
+       400,
+       1675,
+       456
+      ]
+     },
+     {
+      "text": "Riosrse umane Pagani",
+      "conf": 0.793,
+      "box": [
+       482,
+       439,
+       918,
+       501
+      ]
+     },
+     {
+      "text": "Via Lugano 25",
+      "conf": 0.983,
+      "box": [
+       1183,
+       451,
+       1365,
+       494
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.834,
+      "box": [
+       1181,
+       487,
+       1464,
+       526
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.88,
+      "box": [
+       1177,
+       524,
+       1291,
+       561
+      ]
+     },
+     {
+      "text": "Telefono +41 59 953 03 83",
+      "conf": 0.652,
+      "box": [
+       1701,
+       597,
+       2016,
+       634
+      ]
+     },
+     {
+      "text": "Eamministrazione@riosrse-umane-pagani ch",
+      "conf": 0.744,
+      "box": [
+       1439,
+       629,
+       2015,
+       680
+      ]
+     },
+     {
+      "text": "Sito www.riosrse-umane-pagani.ch",
+      "conf": 0.601,
+      "box": [
+       1572,
+       669,
+       2015,
+       718
+      ]
+     },
+     {
+      "text": "Riosrse umane Pagani SA",
+      "conf": 0.892,
+      "box": [
+       422,
+       811,
+       670,
+       843
+      ]
+     },
+     {
+      "text": "Via Lugano 25",
+      "conf": 0.948,
+      "box": [
+       679,
+       815,
+       824,
+       847
+      ]
+     },
+     {
+      "text": "6834 Morbio Interiore",
+      "conf": 0.52,
+      "box": [
+       830,
+       817,
+       1050,
+       844
+      ]
+     },
+     {
+      "text": "CLIENTE N :",
+      "conf": 0.669,
+      "box": [
+       1288,
+       828,
+       1491,
+       866
+      ]
+     },
+     {
+      "text": "D168862",
+      "conf": 0.975,
+      "box": [
+       1750,
+       834,
+       1876,
+       874
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.806,
+      "box": [
+       413,
+       865,
+       729,
+       903
+      ]
+     },
+     {
+      "text": "PERIODO DI",
+      "conf": 0.899,
+      "box": [
+       1287,
+       880,
+       1487,
+       912
+      ]
+     },
+     {
+      "text": "01.10.2025",
+      "conf": 0.99,
+      "box": [
+       1750,
+       887,
+       1900,
+       919
+      ]
+     },
+     {
+      "text": "Ufficio contabilità",
+      "conf": 0.998,
+      "box": [
+       414,
+       907,
+       654,
+       950
+      ]
+     },
+     {
+      "text": "RIFERIMENTO:",
+      "conf": 0.999,
+      "box": [
+       1287,
+       923,
+       1535,
+       954
+      ]
+     },
+     {
+      "text": "31.10.2025",
+      "conf": 1.0,
+      "box": [
+       1746,
+       927,
+       1898,
+       963
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       411,
+       951,
+       591,
+       989
+      ]
+     },
+     {
+      "text": "CONTATTO:",
+      "conf": 0.99,
+      "box": [
+       1283,
+       968,
+       1479,
+       1006
+      ]
+     },
+     {
+      "text": "P. Cattaneo",
+      "conf": 0.819,
+      "box": [
+       1745,
+       978,
+       1907,
+       1010
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.979,
+      "box": [
+       410,
+       993,
+       560,
+       1025
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       406,
+       1031,
+       529,
+       1069
+      ]
+     },
+     {
+      "text": "RIF: ORDINE:",
+      "conf": 0.546,
+      "box": [
+       1282,
+       1021,
+       1500,
+       1052
+      ]
+     },
+     {
+      "text": "B-19344",
+      "conf": 0.995,
+      "box": [
+       1745,
+       1026,
+       1859,
+       1057
+      ]
+     },
+     {
+      "text": "Morbio Inferiore, 21.11.2025",
+      "conf": 0.762,
+      "box": [
+       1646,
+       1168,
+       2044,
+       1212
+      ]
+     },
+     {
+      "text": "Fattura 2025-0060",
+      "conf": 0.898,
+      "box": [
+       391,
+       1260,
+       867,
+       1321
+      ]
+     },
+     {
+      "text": "SCADENZA PAGAMENTO:",
+      "conf": 0.979,
+      "box": [
+       389,
+       1367,
+       794,
+       1405
+      ]
+     },
+     {
+      "text": "20.01.2026",
+      "conf": 0.993,
+      "box": [
+       824,
+       1374,
+       978,
+       1410
+      ]
+     },
+     {
+      "text": "Spettabile Ditta,",
+      "conf": 0.828,
+      "box": [
+       384,
+       1470,
+       618,
+       1512
+      ]
+     },
+     {
+      "text": "Ringraziandovi per lordine; vi addebitiamo:",
+      "conf": 0.606,
+      "box": [
+       381,
+       1540,
+       1001,
+       1585
+      ]
+     },
+     {
+      "text": "RIGA",
+      "conf": 0.999,
+      "box": [
+       392,
+       1627,
+       472,
+       1658
+      ]
+     },
+     {
+      "text": "RIF",
+      "conf": 0.825,
+      "box": [
+       495,
+       1629,
+       560,
+       1658
+      ]
+     },
+     {
+      "text": "PRESTAZIONE",
+      "conf": 0.996,
+      "box": [
+       639,
+       1632,
+       854,
+       1663
+      ]
+     },
+     {
+      "text": "QTA",
+      "conf": 0.952,
+      "box": [
+       1403,
+       1635,
+       1473,
+       1678
+      ]
+     },
+     {
+      "text": "PREZZO UNITARIO",
+      "conf": 0.878,
+      "box": [
+       1532,
+       1640,
+       1826,
+       1682
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 0.826,
+      "box": [
+       1892,
+       1646,
+       2016,
+       1684
+      ]
+     },
+     {
+      "text": "RIS-523",
+      "conf": 0.719,
+      "box": [
+       492,
+       1693,
+       608,
+       1732
+      ]
+     },
+     {
+      "text": "Collaboratore temporaneo addetto alla produzione",
+      "conf": 0.909,
+      "box": [
+       633,
+       1692,
+       1349,
+       1744
+      ]
+     },
+     {
+      "text": "57.00",
+      "conf": 0.992,
+      "box": [
+       1608,
+       1711,
+       1710,
+       1747
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.136,
+      "box": [
+       1723,
+       1721,
+       1740,
+       1743
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.996,
+      "box": [
+       1755,
+       1717,
+       1819,
+       1746
+      ]
+     },
+     {
+      "text": "57",
+      "conf": 1.0,
+      "box": [
+       1931,
+       1715,
+       1975,
+       1746
+      ]
+     },
+     {
+      "text": "08.11.2025",
+      "conf": 0.884,
+      "box": [
+       385,
+       1745,
+       509,
+       1774
+      ]
+     },
+     {
+      "text": "Bolla n. DN 686310",
+      "conf": 0.898,
+      "box": [
+       520,
+       1747,
+       736,
+       1776
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       382,
+       1805,
+       406,
+       1834
+      ]
+     },
+     {
+      "text": "RIS-523",
+      "conf": 0.944,
+      "box": [
+       488,
+       1805,
+       600,
+       1837
+      ]
+     },
+     {
+      "text": "Collaboratore temporaneo addetto alla produzione",
+      "conf": 0.888,
+      "box": [
+       628,
+       1803,
+       1346,
+       1854
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 0.999,
+      "box": [
+       1399,
+       1817,
+       1466,
+       1853
+      ]
+     },
+     {
+      "text": "57 .00",
+      "conf": 0.758,
+      "box": [
+       1603,
+       1819,
+       1707,
+       1858
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.33,
+      "box": [
+       1721,
+       1829,
+       1735,
+       1853
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.999,
+      "box": [
+       1752,
+       1828,
+       1814,
+       1857
+      ]
+     },
+     {
+      "text": "6 ' 840",
+      "conf": 0.862,
+      "box": [
+       1867,
+       1822,
+       1976,
+       1860
+      ]
+     },
+     {
+      "text": "13.11.2025",
+      "conf": 0.888,
+      "box": [
+       380,
+       1855,
+       504,
+       1885
+      ]
+     },
+     {
+      "text": "Bolla n. DN 894042",
+      "conf": 0.682,
+      "box": [
+       515,
+       1858,
+       731,
+       1887
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       377,
+       1916,
+       401,
+       1945
+      ]
+     },
+     {
+      "text": "RIS-523",
+      "conf": 0.887,
+      "box": [
+       483,
+       1916,
+       595,
+       1947
+      ]
+     },
+     {
+      "text": "Collaboratore temporaneo addetto alla produzione",
+      "conf": 1.0,
+      "box": [
+       624,
+       1913,
+       1341,
+       1965
+      ]
+     },
+     {
+      "text": "2.5",
+      "conf": 0.992,
+      "box": [
+       1394,
+       1927,
+       1458,
+       1963
+      ]
+     },
+     {
+      "text": "57.00",
+      "conf": 0.993,
+      "box": [
+       1598,
+       1930,
+       1699,
+       1966
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.354,
+      "box": [
+       1716,
+       1939,
+       1733,
+       1964
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.996,
+      "box": [
+       1747,
+       1938,
+       1809,
+       1967
+      ]
+     },
+     {
+      "text": "142 . 50",
+      "conf": 0.688,
+      "box": [
+       1885,
+       1935,
+       2006,
+       1971
+      ]
+     },
+     {
+      "text": "01.11.2025",
+      "conf": 0.666,
+      "box": [
+       372,
+       1966,
+       499,
+       1995
+      ]
+     },
+     {
+      "text": "Bolla n. DN 226892",
+      "conf": 0.582,
+      "box": [
+       508,
+       1969,
+       726,
+       1998
+      ]
+     },
+     {
+      "text": "RIS-523",
+      "conf": 0.918,
+      "box": [
+       477,
+       2025,
+       591,
+       2062
+      ]
+     },
+     {
+      "text": "Collaboratore temporaneo addetto alla produzione",
+      "conf": 0.788,
+      "box": [
+       618,
+       2024,
+       1336,
+       2075
+      ]
+     },
+     {
+      "text": "42.5",
+      "conf": 0.997,
+      "box": [
+       1372,
+       2038,
+       1456,
+       2077
+      ]
+     },
+     {
+      "text": "57 .00",
+      "conf": 0.908,
+      "box": [
+       1593,
+       2040,
+       1697,
+       2079
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.417,
+      "box": [
+       1711,
+       2050,
+       1730,
+       2075
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.992,
+      "box": [
+       1742,
+       2049,
+       1807,
+       2078
+      ]
+     },
+     {
+      "text": "2' 422 . 50",
+      "conf": 0.592,
+      "box": [
+       1839,
+       2045,
+       2001,
+       2082
+      ]
+     },
+     {
+      "text": "04.11.2025",
+      "conf": 0.398,
+      "box": [
+       367,
+       2077,
+       492,
+       2106
+      ]
+     },
+     {
+      "text": "Bolla n DN 253591",
+      "conf": 0.772,
+      "box": [
+       503,
+       2079,
+       718,
+       2108
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       371,
+       2143,
+       388,
+       2168
+      ]
+     },
+     {
+      "text": "RIS-523",
+      "conf": 0.985,
+      "box": [
+       473,
+       2139,
+       585,
+       2171
+      ]
+     },
+     {
+      "text": "Collaboratore temporaneo addetto alla produzione",
+      "conf": 0.946,
+      "box": [
+       614,
+       2137,
+       1332,
+       2189
+      ]
+     },
+     {
+      "text": "0.75",
+      "conf": 0.999,
+      "box": [
+       1367,
+       2149,
+       1453,
+       2187
+      ]
+     },
+     {
+      "text": "57.00",
+      "conf": 0.999,
+      "box": [
+       1590,
+       2151,
+       1694,
+       2190
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.509,
+      "box": [
+       1708,
+       2161,
+       1725,
+       2185
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.997,
+      "box": [
+       1740,
+       2160,
+       1802,
+       2189
+      ]
+     },
+     {
+      "text": "42 .75",
+      "conf": 0.891,
+      "box": [
+       1895,
+       2156,
+       1999,
+       2195
+      ]
+     },
+     {
+      "text": "01.11.2025",
+      "conf": 0.825,
+      "box": [
+       362,
+       2190,
+       487,
+       2219
+      ]
+     },
+     {
+      "text": "Bolla n. DN 636962",
+      "conf": 0.756,
+      "box": [
+       498,
+       2192,
+       713,
+       2221
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       363,
+       2256,
+       380,
+       2278
+      ]
+     },
+     {
+      "text": "RIS-523",
+      "conf": 0.939,
+      "box": [
+       467,
+       2248,
+       582,
+       2288
+      ]
+     },
+     {
+      "text": "Collaboratore temporaneo addetto alla produzione",
+      "conf": 0.727,
+      "box": [
+       608,
+       2249,
+       1327,
+       2299
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       1418,
+       2263,
+       1442,
+       2294
+      ]
+     },
+     {
+      "text": "57 .00",
+      "conf": 0.575,
+      "box": [
+       1585,
+       2264,
+       1689,
+       2303
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.689,
+      "box": [
+       1703,
+       2274,
+       1720,
+       2298
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.99,
+      "box": [
+       1735,
+       2270,
+       1799,
+       2299
+      ]
+     },
+     {
+      "text": "114",
+      "conf": 1.0,
+      "box": [
+       1891,
+       2270,
+       1955,
+       2299
+      ]
+     },
+     {
+      "text": "10.11.2025",
+      "conf": 0.717,
+      "box": [
+       357,
+       2300,
+       482,
+       2330
+      ]
+     },
+     {
+      "text": "Bolla n. DN 22953 4",
+      "conf": 0.628,
+      "box": [
+       493,
+       2303,
+       708,
+       2332
+      ]
+     },
+     {
+      "text": "RIS-954",
+      "conf": 0.644,
+      "box": [
+       459,
+       2359,
+       575,
+       2397
+      ]
+     },
+     {
+      "text": "Maggiorazione ore straordinarie 25 %",
+      "conf": 0.937,
+      "box": [
+       603,
+       2357,
+       1140,
+       2407
+      ]
+     },
+     {
+      "text": "32",
+      "conf": 1.0,
+      "box": [
+       1395,
+       2373,
+       1440,
+       2405
+      ]
+     },
+     {
+      "text": "23 . 50",
+      "conf": 0.641,
+      "box": [
+       1580,
+       2375,
+       1684,
+       2413
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.116,
+      "box": [
+       1698,
+       2384,
+       1715,
+       2406
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.996,
+      "box": [
+       1732,
+       2383,
+       1794,
+       2410
+      ]
+     },
+     {
+      "text": "752",
+      "conf": 1.0,
+      "box": [
+       1887,
+       2377,
+       1956,
+       2416
+      ]
+     },
+     {
+      "text": "04.11.2025",
+      "conf": 0.794,
+      "box": [
+       349,
+       2414,
+       477,
+       2440
+      ]
+     },
+     {
+      "text": "Bolla n DN 358921",
+      "conf": 0.805,
+      "box": [
+       488,
+       2414,
+       700,
+       2443
+      ]
+     },
+     {
+      "text": "RIS-954",
+      "conf": 0.968,
+      "box": [
+       455,
+       2474,
+       567,
+       2506
+      ]
+     },
+     {
+      "text": "Maggiorazione ore straordinarie 25 %",
+      "conf": 0.888,
+      "box": [
+       600,
+       2475,
+       1134,
+       2517
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       1414,
+       2490,
+       1434,
+       2517
+      ]
+     },
+     {
+      "text": "23 .50",
+      "conf": 0.806,
+      "box": [
+       1575,
+       2485,
+       1682,
+       2524
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.624,
+      "box": [
+       1695,
+       2495,
+       1713,
+       2520
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.995,
+      "box": [
+       1727,
+       2494,
+       1789,
+       2523
+      ]
+     },
+     {
+      "text": "188",
+      "conf": 1.0,
+      "box": [
+       1883,
+       2491,
+       1947,
+       2523
+      ]
+     },
+     {
+      "text": "03.11.2025",
+      "conf": 0.874,
+      "box": [
+       344,
+       2524,
+       472,
+       2553
+      ]
+     },
+     {
+      "text": "Bolla n. DN 429372",
+      "conf": 0.603,
+      "box": [
+       480,
+       2527,
+       698,
+       2556
+      ]
+     },
+     {
+      "text": "RIS-954",
+      "conf": 0.998,
+      "box": [
+       447,
+       2583,
+       566,
+       2622
+      ]
+     },
+     {
+      "text": "Maggiorazione ore straordinarie 25 %",
+      "conf": 0.997,
+      "box": [
+       595,
+       2588,
+       1129,
+       2630
+      ]
+     },
+     {
+      "text": "23 . 50",
+      "conf": 0.627,
+      "box": [
+       1570,
+       2599,
+       1677,
+       2637
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.421,
+      "box": [
+       1690,
+       2608,
+       1708,
+       2633
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.662,
+      "box": [
+       1722,
+       2607,
+       1786,
+       2636
+      ]
+     },
+     {
+      "text": "94",
+      "conf": 1.0,
+      "box": [
+       1898,
+       2605,
+       1945,
+       2636
+      ]
+     },
+     {
+      "text": "Riosrse umane Pagani SA",
+      "conf": 0.914,
+      "box": [
+       320,
+       2696,
+       618,
+       2737
+      ]
+     },
+     {
+      "text": "Telefono +41 59 953 03 83",
+      "conf": 0.728,
+      "box": [
+       661,
+       2703,
+       954,
+       2734
+      ]
+     },
+     {
+      "text": "IDI: CHE-666.415.435 IVA",
+      "conf": 0.723,
+      "box": [
+       1234,
+       2710,
+       1533,
+       2742
+      ]
+     },
+     {
+      "text": "Foro competente: Morbio Inferiore .",
+      "conf": 0.756,
+      "box": [
+       1575,
+       2712,
+       1991,
+       2748
+      ]
+     },
+     {
+      "text": "Via Lugano 25",
+      "conf": 0.981,
+      "box": [
+       321,
+       2729,
+       490,
+       2772
+      ]
+     },
+     {
+      "text": "Eamministrazione@riosrse-umane-paganich",
+      "conf": 0.998,
+      "box": [
+       663,
+       2734,
+       1192,
+       2777
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.961,
+      "box": [
+       317,
+       2765,
+       577,
+       2797
+      ]
+     },
+     {
+      "text": "Sito www riosrse-umane",
+      "conf": 0.785,
+      "box": [
+       656,
+       2771,
+       945,
+       2804
+      ]
+     },
+     {
+      "text": "paganich",
+      "conf": 0.998,
+      "box": [
+       943,
+       2769,
+       1065,
+       2811
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/2",
+     "PREZZO UNITARIO TOTALE",
+     "QTÀ",
+     "RIGA RIF: PRESTAZIONE 117 .50",
+     "Bolla n. DN 249535 5 23 .50 ore",
+     "02.11.2025 straordinarie 25 %",
+     "RIS-954 Maggiorazione ore",
+     "10 DN 340806 23 . 50 7 ore 2' 820",
+     "12.11.2025 Bolla n straordinarie 25 % 120",
+     "RIS-954 Maggiorazione ore",
+     "1l giorno/i 580",
+     "2025 + Bolla n. DN 355636 10 58.00 7",
+     "04.11",
+     "RIS-965 Forfait spese di montaggio",
+     "12 giorno/i 870",
+     "02.11.2025 * Bolla n. DN 102037 15 58.00",
+     "RIS-965 Forfait spese di montaggio",
+     "13 giornoli 290",
+     "05.11 . 2025 Bolla n. DN 750079 5 58.00 7",
+     "RIS-965 Forfait spese di montaggio",
+     "14",
+     "02.11 22025 Bolla n. DN 574918 TOTALE NETTO 15 ' 330.25 EUR",
+     "1'241.75",
+     "IVA 8.1% DI 15*330.25",
+     "IMPORTO TOTALE 16 '572 . EUR",
+     "Termine di pagamento: 60 giorni netti",
+     "Cordiali saluti",
+     "IDI: CHE-666.415,.435 IVA Foro competente: Morbio Inferiore.",
+     "Riosrse umane Pagani SA Telefono +41 59 953 03 83 amministrazione@riosrse-umane- pagani c ch",
+     "Via Lugano 25 Sito www riosrse-umane C pagani ch",
+     "6834 Morbio Inferiore",
+     "Sezione pagamento Con16 2138 6626 0821 2743 4 Conto / Pagabile",
+     "Ricevuta Riosrse umane Pagani SA",
+     "Conto / Pagabile CH-6834 Morbio Inferiore Via Lugano 25",
+     "CH16 2138 6626 0821 2743 4",
+     "Riosrse umane Pagani SA Via Lugano 25 Intormaz2onssupole supplementari",
+     "CH-6834 Morbio Inferiore Fattura",
+     "Pagabile da Elsinore Research AG Pagabile da Elsinore Research AG",
+     "Austrasse 39 Austrasse 39",
+     "CH-4052 Basel CH-4052 Basel",
+     "Valuta Importo",
+     "Valuta Importo EUR 16 572.00",
+     "EUR 16 572.00",
+     "Punto di accettazione"
+    ],
+    "words": [
+     {
+      "text": "2/2",
+      "conf": 0.717,
+      "box": [
+       1931,
+       186,
+       1975,
+       215
+      ]
+     },
+     {
+      "text": "PREZZO UNITARIO",
+      "conf": 0.796,
+      "box": [
+       1476,
+       304,
+       1779,
+       368
+      ]
+     },
+     {
+      "text": "TOTALE",
+      "conf": 0.968,
+      "box": [
+       1839,
+       291,
+       1971,
+       340
+      ]
+     },
+     {
+      "text": "QTÀ",
+      "conf": 0.863,
+      "box": [
+       1348,
+       328,
+       1421,
+       377
+      ]
+     },
+     {
+      "text": "RIGA",
+      "conf": 0.999,
+      "box": [
+       341,
+       409,
+       422,
+       445
+      ]
+     },
+     {
+      "text": "RIF:",
+      "conf": 0.633,
+      "box": [
+       443,
+       401,
+       514,
+       439
+      ]
+     },
+     {
+      "text": "PRESTAZIONE",
+      "conf": 0.999,
+      "box": [
+       584,
+       377,
+       802,
+       430
+      ]
+     },
+     {
+      "text": "117 .50",
+      "conf": 0.801,
+      "box": [
+       1849,
+       409,
+       1974,
+       447
+      ]
+     },
+     {
+      "text": "Bolla n. DN 249535",
+      "conf": 0.787,
+      "box": [
+       477,
+       441,
+       693,
+       485
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       1395,
+       450,
+       1419,
+       482
+      ]
+     },
+     {
+      "text": "23 .50",
+      "conf": 0.633,
+      "box": [
+       1560,
+       431,
+       1664,
+       473
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.999,
+      "box": [
+       1710,
+       425,
+       1776,
+       461
+      ]
+     },
+     {
+      "text": "02.11.2025",
+      "conf": 0.752,
+      "box": [
+       343,
+       458,
+       469,
+       495
+      ]
+     },
+     {
+      "text": "25 %",
+      "conf": 1.0,
+      "box": [
+       1045,
+       472,
+       1121,
+       510
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.999,
+      "box": [
+       805,
+       495,
+       859,
+       524
+      ]
+     },
+     {
+      "text": "straordinarie",
+      "conf": 1.0,
+      "box": [
+       853,
+       472,
+       1051,
+       525
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.996,
+      "box": [
+       349,
+       525,
+       386,
+       557
+      ]
+     },
+     {
+      "text": "RIS-954",
+      "conf": 0.972,
+      "box": [
+       450,
+       512,
+       563,
+       552
+      ]
+     },
+     {
+      "text": "2' 820",
+      "conf": 0.897,
+      "box": [
+       1832,
+       521,
+       1942,
+       564
+      ]
+     },
+     {
+      "text": "DN 340806",
+      "conf": 0.998,
+      "box": [
+       572,
+       551,
+       698,
+       591
+      ]
+     },
+     {
+      "text": "23 . 50",
+      "conf": 0.972,
+      "box": [
+       1565,
+       542,
+       1669,
+       583
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.159,
+      "box": [
+       1683,
+       547,
+       1700,
+       571
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.998,
+      "box": [
+       1717,
+       541,
+       1779,
+       570
+      ]
+     },
+     {
+      "text": "12.11.2025",
+      "conf": 0.929,
+      "box": [
+       347,
+       570,
+       475,
+       608
+      ]
+     },
+     {
+      "text": "Bolla n",
+      "conf": 0.994,
+      "box": [
+       483,
+       566,
+       570,
+       595
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 1.0,
+      "box": [
+       1362,
+       560,
+       1428,
+       598
+      ]
+     },
+     {
+      "text": "ore",
+      "conf": 0.998,
+      "box": [
+       810,
+       606,
+       864,
+       635
+      ]
+     },
+     {
+      "text": "straordinarie 25 %",
+      "conf": 0.849,
+      "box": [
+       858,
+       581,
+       1127,
+       636
+      ]
+     },
+     {
+      "text": "1l",
+      "conf": 0.483,
+      "box": [
+       354,
+       639,
+       389,
+       668
+      ]
+     },
+     {
+      "text": "RIS-954",
+      "conf": 0.915,
+      "box": [
+       455,
+       623,
+       568,
+       663
+      ]
+     },
+     {
+      "text": "580",
+      "conf": 1.0,
+      "box": [
+       1877,
+       633,
+       1946,
+       671
+      ]
+     },
+     {
+      "text": "2025 + Bolla n. DN 355636",
+      "conf": 0.643,
+      "box": [
+       415,
+       660,
+       706,
+       712
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 1.0,
+      "box": [
+       1387,
+       670,
+       1433,
+       706
+      ]
+     },
+     {
+      "text": "58.00",
+      "conf": 0.997,
+      "box": [
+       1477,
+       660,
+       1581,
+       699
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.373,
+      "box": [
+       1595,
+       665,
+       1612,
+       689
+      ]
+     },
+     {
+      "text": "04.11",
+      "conf": 0.894,
+      "box": [
+       354,
+       686,
+       421,
+       715
+      ]
+     },
+     {
+      "text": "RIS-965",
+      "conf": 0.995,
+      "box": [
+       462,
+       729,
+       577,
+       769
+      ]
+     },
+     {
+      "text": "Forfait spese di",
+      "conf": 0.991,
+      "box": [
+       602,
+       712,
+       826,
+       763
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       360,
+       747,
+       399,
+       778
+      ]
+     },
+     {
+      "text": "870",
+      "conf": 1.0,
+      "box": [
+       1882,
+       746,
+       1951,
+       784
+      ]
+     },
+     {
+      "text": "02.11.2025 * Bolla n. DN 102037",
+      "conf": 0.653,
+      "box": [
+       359,
+       771,
+       709,
+       827
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       1392,
+       781,
+       1438,
+       820
+      ]
+     },
+     {
+      "text": "58.00",
+      "conf": 0.999,
+      "box": [
+       1482,
+       771,
+       1586,
+       810
+      ]
+     },
+     {
+      "text": "giorno/i",
+      "conf": 0.894,
+      "box": [
+       1627,
+       750,
+       1791,
+       807
+      ]
+     },
+     {
+      "text": "RIS-965",
+      "conf": 0.998,
+      "box": [
+       469,
+       840,
+       582,
+       880
+      ]
+     },
+     {
+      "text": "Forfait",
+      "conf": 1.0,
+      "box": [
+       608,
+       830,
+       713,
+       873
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       791,
+       824,
+       830,
+       860
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       365,
+       857,
+       404,
+       886
+      ]
+     },
+     {
+      "text": "290",
+      "conf": 1.0,
+      "box": [
+       1885,
+       856,
+       1953,
+       892
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 1.0,
+      "box": [
+       427,
+       900,
+       489,
+       929
+      ]
+     },
+     {
+      "text": "Bolla n. DN 750079",
+      "conf": 0.913,
+      "box": [
+       499,
+       883,
+       713,
+       925
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       1415,
+       893,
+       1442,
+       924
+      ]
+     },
+     {
+      "text": "58.00",
+      "conf": 0.999,
+      "box": [
+       1487,
+       881,
+       1591,
+       920
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.731,
+      "box": [
+       1605,
+       886,
+       1622,
+       911
+      ]
+     },
+     {
+      "text": "giornoli",
+      "conf": 0.771,
+      "box": [
+       1631,
+       859,
+       1797,
+       919
+      ]
+     },
+     {
+      "text": "05.11 .",
+      "conf": 0.479,
+      "box": [
+       366,
+       904,
+       435,
+       936
+      ]
+     },
+     {
+      "text": "RIS-965",
+      "conf": 0.993,
+      "box": [
+       472,
+       952,
+       586,
+       992
+      ]
+     },
+     {
+      "text": "Forfait spese di montaggio",
+      "conf": 0.824,
+      "box": [
+       611,
+       922,
+       990,
+       987
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.998,
+      "box": [
+       370,
+       965,
+       409,
+       997
+      ]
+     },
+     {
+      "text": "22025",
+      "conf": 0.391,
+      "box": [
+       432,
+       1011,
+       494,
+       1040
+      ]
+     },
+     {
+      "text": "Bolla n. DN 574918",
+      "conf": 0.825,
+      "box": [
+       504,
+       992,
+       720,
+       1036
+      ]
+     },
+     {
+      "text": "330.25 EUR",
+      "conf": 0.938,
+      "box": [
+       1808,
+       986,
+       2011,
+       1037
+      ]
+     },
+     {
+      "text": "02.11",
+      "conf": 0.944,
+      "box": [
+       371,
+       1014,
+       440,
+       1047
+      ]
+     },
+     {
+      "text": "TOTALE NETTO",
+      "conf": 0.999,
+      "box": [
+       1326,
+       1016,
+       1561,
+       1069
+      ]
+     },
+     {
+      "text": "1'241.75",
+      "conf": 0.997,
+      "box": [
+       1852,
+       1047,
+       2009,
+       1089
+      ]
+     },
+     {
+      "text": "IVA 8.1% DI 15*330.25",
+      "conf": 0.561,
+      "box": [
+       1329,
+       1069,
+       1640,
+       1131
+      ]
+     },
+     {
+      "text": "16 '572 .",
+      "conf": 0.866,
+      "box": [
+       1753,
+       1121,
+       1907,
+       1170
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1942,
+       1115,
+       2016,
+       1156
+      ]
+     },
+     {
+      "text": "IMPORTO TOTALE",
+      "conf": 0.999,
+      "box": [
+       1330,
+       1137,
+       1645,
+       1201
+      ]
+     },
+     {
+      "text": "Termine di pagamento: 60 giorni",
+      "conf": 0.819,
+      "box": [
+       369,
+       1302,
+       835,
+       1375
+      ]
+     },
+     {
+      "text": "Cordiali saluti",
+      "conf": 0.999,
+      "box": [
+       376,
+       1399,
+       581,
+       1452
+      ]
+     },
+     {
+      "text": "Foro",
+      "conf": 0.999,
+      "box": [
+       1629,
+       1805,
+       1688,
+       1832
+      ]
+     },
+     {
+      "text": "competente: Morbio Inferiore.",
+      "conf": 0.949,
+      "box": [
+       1683,
+       1780,
+       2042,
+       1836
+      ]
+     },
+     {
+      "text": "IDI: CHE-666.415,.435 IVA",
+      "conf": 0.599,
+      "box": [
+       1289,
+       1809,
+       1586,
+       1853
+      ]
+     },
+     {
+      "text": "Telefono +41 59 953 03 83",
+      "conf": 0.96,
+      "box": [
+       731,
+       1844,
+       1016,
+       1888
+      ]
+     },
+     {
+      "text": "ch",
+      "conf": 0.999,
+      "box": [
+       1214,
+       1860,
+       1251,
+       1892
+      ]
+     },
+     {
+      "text": "Riosrse umane Pagani SA",
+      "conf": 0.942,
+      "box": [
+       400,
+       1863,
+       690,
+       1912
+      ]
+     },
+     {
+      "text": "amministrazione@riosrse-umane-",
+      "conf": 0.972,
+      "box": [
+       749,
+       1871,
+       1138,
+       1923
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.126,
+      "box": [
+       738,
+       1897,
+       755,
+       1919
+      ]
+     },
+     {
+      "text": "Via Lugano 25",
+      "conf": 0.59,
+      "box": [
+       404,
+       1905,
+       568,
+       1945
+      ]
+     },
+     {
+      "text": "Sito www riosrse-umane",
+      "conf": 0.717,
+      "box": [
+       733,
+       1913,
+       1017,
+       1953
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 1.0,
+      "box": [
+       404,
+       1929,
+       657,
+       1974
+      ]
+     },
+     {
+      "text": "Conto /",
+      "conf": 0.989,
+      "box": [
+       1348,
+       2082,
+       1440,
+       2111
+      ]
+     },
+     {
+      "text": "Pagabile",
+      "conf": 1.0,
+      "box": [
+       1433,
+       2071,
+       1548,
+       2113
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.8,
+      "box": [
+       862,
+       2090,
+       1177,
+       2145
+      ]
+     },
+     {
+      "text": "Con16 2138 6626 0821 2743 4",
+      "conf": 0.635,
+      "box": [
+       1346,
+       2091,
+       1718,
+       2145
+      ]
+     },
+     {
+      "text": "Ricevuta",
+      "conf": 1.0,
+      "box": [
+       283,
+       2138,
+       426,
+       2179
+      ]
+     },
+     {
+      "text": "Riosrse umane Pagani SA",
+      "conf": 0.889,
+      "box": [
+       1347,
+       2130,
+       1673,
+       2181
+      ]
+     },
+     {
+      "text": "Conto /",
+      "conf": 0.859,
+      "box": [
+       287,
+       2197,
+       366,
+       2224
+      ]
+     },
+     {
+      "text": "Pagabile",
+      "conf": 1.0,
+      "box": [
+       363,
+       2187,
+       464,
+       2224
+      ]
+     },
+     {
+      "text": "Via Lugano 25",
+      "conf": 0.887,
+      "box": [
+       1352,
+       2171,
+       1534,
+       2214
+      ]
+     },
+     {
+      "text": "CH16 2138 6626 0821 2743 4",
+      "conf": 0.828,
+      "box": [
+       286,
+       2208,
+       652,
+       2261
+      ]
+     },
+     {
+      "text": "CH-6834 Morbio Inferiore",
+      "conf": 0.727,
+      "box": [
+       1351,
+       2198,
+       1665,
+       2246
+      ]
+     },
+     {
+      "text": "Riosrse umane Pagani SA",
+      "conf": 0.694,
+      "box": [
+       289,
+       2241,
+       609,
+       2292
+      ]
+     },
+     {
+      "text": "supplementari",
+      "conf": 1.0,
+      "box": [
+       1502,
+       2253,
+       1683,
+       2305
+      ]
+     },
+     {
+      "text": "Via Lugano 25",
+      "conf": 0.997,
+      "box": [
+       291,
+       2282,
+       473,
+       2324
+      ]
+     },
+     {
+      "text": "Intormaz2onssupole",
+      "conf": 0.156,
+      "box": [
+       1350,
+       2266,
+       1591,
+       2340
+      ]
+     },
+     {
+      "text": "CH-6834 Morbio Inferiore",
+      "conf": 0.783,
+      "box": [
+       292,
+       2308,
+       602,
+       2357
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 0.817,
+      "box": [
+       1358,
+       2308,
+       1450,
+       2340
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.994,
+      "box": [
+       294,
+       2365,
+       422,
+       2403
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 1.0,
+      "box": [
+       1358,
+       2365,
+       1503,
+       2406
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       297,
+       2384,
+       567,
+       2432
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.958,
+      "box": [
+       1360,
+       2386,
+       1635,
+       2436
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       297,
+       2423,
+       463,
+       2464
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.773,
+      "box": [
+       1363,
+       2428,
+       1529,
+       2468
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.765,
+      "box": [
+       301,
+       2455,
+       491,
+       2496
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.999,
+      "box": [
+       1364,
+       2460,
+       1557,
+       2499
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 0.999,
+      "box": [
+       893,
+       2695,
+       974,
+       2722
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.994,
+      "box": [
+       1006,
+       2688,
+       1103,
+       2717
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 0.81,
+      "box": [
+       314,
+       2728,
+       386,
+       2754
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.994,
+      "box": [
+       425,
+       2723,
+       514,
+       2752
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       898,
+       2738,
+       959,
+       2769
+      ]
+     },
+     {
+      "text": "16 572.00",
+      "conf": 0.817,
+      "box": [
+       1007,
+       2727,
+       1136,
+       2763
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.936,
+      "box": [
+       317,
+       2771,
+       379,
+       2802
+      ]
+     },
+     {
+      "text": "16 572.00",
+      "conf": 0.955,
+      "box": [
+       426,
+       2759,
+       556,
+       2796
+      ]
+     },
+     {
+      "text": "Punto di accettazione",
+      "conf": 0.974,
+      "box": [
+       587,
+       2832,
+       816,
+       2871
+      ]
+     },
+     {
+      "text": "Maggiorazione",
+      "conf": 1.0,
+      "box": [
+       591,
+       489,
+       809,
+       549
+      ]
+     },
+     {
+      "text": "Maggiorazione",
+      "conf": 0.825,
+      "box": [
+       598,
+       599,
+       813,
+       660
+      ]
+     },
+     {
+      "text": "giorno/i",
+      "conf": 0.968,
+      "box": [
+       1623,
+       639,
+       1786,
+       694
+      ]
+     },
+     {
+      "text": "montaggio",
+      "conf": 1.0,
+      "box": [
+       819,
+       701,
+       980,
+       756
+      ]
+     },
+     {
+      "text": "montaggio",
+      "conf": 0.924,
+      "box": [
+       824,
+       811,
+       985,
+       866
+      ]
+     },
+     {
+      "text": "spese",
+      "conf": 1.0,
+      "box": [
+       707,
+       829,
+       795,
+       871
+      ]
+     },
+     {
+      "text": "15 '",
+      "conf": 0.655,
+      "box": [
+       1755,
+       998,
+       1816,
+       1039
+      ]
+     },
+     {
+      "text": "netti",
+      "conf": 0.992,
+      "box": [
+       827,
+       1299,
+       904,
+       1343
+      ]
+     },
+     {
+      "text": "pagani c",
+      "conf": 0.557,
+      "box": [
+       1130,
+       1861,
+       1226,
+       1905
+      ]
+     },
+     {
+      "text": "pagani ch",
+      "conf": 0.659,
+      "box": [
+       1009,
+       1897,
+       1133,
+       1945
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

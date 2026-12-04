@@ -1,0 +1,1757 @@
+{
+ "document": {
+  "id": "doc-0da04116776a",
+  "file": "doc-0da04116776a.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2024-05-31",
+  "due_date": null,
+  "order_date": "2024-05-11",
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Clément SA",
+  "address": {
+   "street": "Avenue Foch 65",
+   "postal_code": "74100",
+   "city": "Annemasse",
+   "country": "FR"
+  },
+  "phone": "01 65 85 93 56",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-049.778.276",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Service comptabilité",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "CLE-204",
+   "description": "Licence ERP module de base 10 licences",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "180.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1800.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "CLE-148",
+   "description": "Sauvegarde de données en ligne",
+   "quantity": "6",
+   "unit": "mois",
+   "unit_price": "235.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1410.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "CLE-454",
+   "description": "Journée de projet consultant 3",
+   "quantity": "1",
+   "unit": null,
+   "unit_price": "1400.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "4200.00",
+   "currency": null,
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "7410.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "600.21",
+  "total_including_tax": "8010.21",
+  "amount_paid": null,
+  "amount_due": "8010.21"
+ },
+ "payment": {
+  "terms": "Paiement à 10 jours date de facture",
+  "iban": "FR7671002993716649938018868",
+  "bic": "HIGHFRMA",
+  "bank_name": "Banque",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Page 1 sur 2",
+   "page": 1,
+   "bbox": [
+    1745,
+    75,
+    1885,
+    112
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T01 65 85 93 56",
+   "page": 1,
+   "bbox": [
+    1594,
+    210,
+    1837,
+    251
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Clement SA 65 Avenue Foch 71oo Annemasse",
+   "page": 1,
+   "bbox": [
+    1035,
+    534,
+    1573,
+    568
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Taux TVA Base HT Montant de la TVA",
+   "page": 1,
+   "bbox": [
+    470,
+    1923,
+    1076,
+    1967
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Montant de la TVA",
+   "page": 1,
+   "bbox": [
+    1186,
+    1951,
+    1478,
+    1994
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CHE09 778 276 TVAintracomFR42595726480 Ne SIRET 34887190618447 SAS au capital de 250 000 €",
+   "page": 1,
+   "bbox": [
+    411,
+    2668,
+    1606,
+    2712
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Paiement à 10 jours date de facture",
+   "page": 2,
+   "bbox": [
+    200,
+    161,
+    740,
+    206
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IBAN: FR76 7100 2993 7166 4993 8018 868",
+   "page": 2,
+   "bbox": [
+    200,
+    357,
+    896,
+    398
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous remercions de votre confiance.",
+   "page": 2,
+   "bbox": [
+    199,
+    783,
+    840,
+    832
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Clement SA 65 Avenue Foch 74100 Annemasse 101 65 85 93 56 E-mail comptabilite @clement_Ir Web Wnw clemenetr Ne [VAsuisses",
+   "page": 2,
+   "bbox": [
+    292,
+    2626,
+    1822,
+    2667
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CHE049 778 276 IVMinuacom FR42595726480 Ne SIRET 3887190618447 SAS au capital de 250 000 €",
+   "page": 2,
+   "bbox": [
+    461,
+    2662,
+    1656,
+    2701
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail comptabilite@clement fr"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1 x 1400.00 = 1400.00, the line shows 4200.00",
+    "candidates": [
+     "4200.00",
+     "1400.00"
+    ]
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country FR"
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1033,
+    598,
+    1394,
+    643
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.902,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1033,
+    649,
+    1353,
+    701
+   ],
+   "raw_text": "Service comptabilité",
+   "normalized_value": "Service comptabilité",
+   "confidence": 0.899,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1032,
+    701,
+    1234,
+    744
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1034,
+    750,
+    1210,
+    793
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1034,
+    750,
+    1210,
+    793
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    211,
+    1070,
+    393,
+    1158
+   ],
+   "raw_text": "Date 31/05/2024",
+   "normalized_value": "2024-05-31",
+   "confidence": 0.983,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    179,
+    1321,
+    985,
+    1369
+   ],
+   "raw_text": "Commande du 11/05/2024 No de livraison DN 648957",
+   "normalized_value": "2024-05-11",
+   "confidence": 0.714,
+   "extraction_method": "label_value:date_dmy ('commande du')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    413,
+    199,
+    677,
+    255
+   ],
+   "raw_text": "Clément SA",
+   "normalized_value": "Clément SA",
+   "confidence": 0.995,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    412,
+    266,
+    640,
+    304
+   ],
+   "raw_text": "65 Avenue Foch",
+   "normalized_value": "Avenue Foch 65",
+   "confidence": 0.962,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    411,
+    309,
+    668,
+    349
+   ],
+   "raw_text": "74100 Annemasse",
+   "normalized_value": "74100",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    411,
+    309,
+    668,
+    349
+   ],
+   "raw_text": "74100 Annemasse",
+   "normalized_value": "Annemasse",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    413,
+    358,
+    511,
+    390
+   ],
+   "raw_text": "France",
+   "normalized_value": "FR",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1594,
+    210,
+    1837,
+    251
+   ],
+   "raw_text": "T01 65 85 93 56",
+   "normalized_value": "01 65 85 93 56",
+   "confidence": 0.691,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 2,
+   "bbox": [
+    461,
+    2662,
+    1656,
+    2701
+   ],
+   "raw_text": "CHE049 778 276",
+   "normalized_value": "CHE-049.778.276",
+   "confidence": 0.143,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    191,
+    1493,
+    1855,
+    1554
+   ],
+   "raw_text": "Licence ERP module de base 10 licences 180,00 € 1 800,00",
+   "normalized_value": "180.00",
+   "confidence": 0.676,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    191,
+    1493,
+    1855,
+    1554
+   ],
+   "raw_text": "Licence ERP module de base 10 licences 180,00 € 1 800,00",
+   "normalized_value": "1800.00",
+   "confidence": 0.676,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    191,
+    1493,
+    1855,
+    1554
+   ],
+   "raw_text": "Licence ERP module de base 10 licences 180,00 € 1 800,00",
+   "normalized_value": "Licence ERP module de base 10 licences",
+   "confidence": 0.676,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    189,
+    1608,
+    1853,
+    1672
+   ],
+   "raw_text": "Sauvegarde de données en ligne 6 mois 235,00 €1410,00",
+   "normalized_value": "6",
+   "confidence": 0.962,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    189,
+    1608,
+    1853,
+    1672
+   ],
+   "raw_text": "Sauvegarde de données en ligne 6 mois 235,00 €1410,00",
+   "normalized_value": "235.00",
+   "confidence": 0.962,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    189,
+    1608,
+    1853,
+    1672
+   ],
+   "raw_text": "Sauvegarde de données en ligne 6 mois 235,00 €1410,00",
+   "normalized_value": "1410.00",
+   "confidence": 0.962,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    189,
+    1608,
+    1853,
+    1672
+   ],
+   "raw_text": "Sauvegarde de données en ligne 6 mois 235,00 €1410,00",
+   "normalized_value": "Sauvegarde de données en ligne",
+   "confidence": 0.962,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    187,
+    1729,
+    1853,
+    1791
+   ],
+   "raw_text": "Journée de projet consultant 3 1 1 400,00 € 4 200,00",
+   "normalized_value": "1",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    187,
+    1729,
+    1853,
+    1791
+   ],
+   "raw_text": "Journée de projet consultant 3 1 1 400,00 € 4 200,00",
+   "normalized_value": "1400.00",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    187,
+    1729,
+    1853,
+    1791
+   ],
+   "raw_text": "Journée de projet consultant 3 1 1 400,00 € 4 200,00",
+   "normalized_value": "4200.00",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    187,
+    1729,
+    1853,
+    1791
+   ],
+   "raw_text": "Journée de projet consultant 3 1 1 400,00 € 4 200,00",
+   "normalized_value": "Journée de projet consultant 3",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    200,
+    357,
+    896,
+    398
+   ],
+   "raw_text": "FR76 7100 2993 7166 4993 8018 868",
+   "normalized_value": "FR7671002993716649938018868",
+   "confidence": 0.858,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    200,
+    161,
+    740,
+    206
+   ],
+   "raw_text": "Paiement à 10 jours date de facture",
+   "normalized_value": "Paiement à 10 jours date de facture",
+   "confidence": 0.886,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 2,
+   "bbox": [
+    198,
+    303,
+    340,
+    351
+   ],
+   "raw_text": "Banque",
+   "normalized_value": "Banque",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    202,
+    407,
+    494,
+    450
+   ],
+   "raw_text": "BIC: HIGHFRMA",
+   "normalized_value": "HIGHFRMA",
+   "confidence": 0.792,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1187,
+    1886,
+    1846,
+    1935
+   ],
+   "raw_text": "Total HT 7 410,00",
+   "normalized_value": "7410.00",
+   "confidence": 0.67,
+   "extraction_method": "label_value ('total ht')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    470,
+    1923,
+    1076,
+    2022
+   ],
+   "raw_text": "Taux TVA Base HT Montant de la TVA 600,21",
+   "normalized_value": "600.21",
+   "confidence": 0.747,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1183,
+    2029,
+    1842,
+    2082
+   ],
+   "raw_text": "Total à payer €8 010,21",
+   "normalized_value": "8010.21",
+   "confidence": 0.74,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1183,
+    2029,
+    1842,
+    2082
+   ],
+   "raw_text": "Total à payer €8 010,21",
+   "normalized_value": "8010.21",
+   "confidence": 0.74,
+   "extraction_method": "label_value ('total a payer')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-0da04116776a.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 29
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 10
+   }
+  ],
+  "unassigned_segments": 33
+ },
+ "raw_ocr": {
+  "id": "doc-0da04116776a",
+  "file": "doc-0da04116776a.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 sur 2",
+     "Clément SA T01 65 85 93 56",
+     "65 Avenue Foch E-mail comptabilite@clement fr",
+     "74100 Annemasse Web wWIclemenc tr",
+     "France",
+     "Clement SA 65 Avenue Foch 71oo Annemasse",
+     "Elsinore Research AG",
+     "Service comptabilité",
+     "Austrasse 39",
+     "4052 Basel",
+     "Suisse",
+     "Facture",
+     "Date",
+     "31/05/2024",
+     "Madame; Monsieur,",
+     "Commande du 11/05/2024 No de livraison DN 648957",
+     "Libellé Qté U. PU. Montant HT",
+     "Licence ERP module de base 10 licences 180,00 € 1 800,00",
+     "CLE-204",
+     "Sauvegarde de données en ligne 6 mois 235,00 €1410,00",
+     "CLE-148",
+     "Journée de projet consultant 3 1 1 400,00 € 4 200,00",
+     "CLE-454",
+     "Récapitulatif TVA Total HT 7 410,00",
+     "Taux TVA Base HT Montant de la TVA",
+     "Montant de la TVA 600,21",
+     "8,19 7 410,00 600,21",
+     "Total à payer €8 010,21",
+     "Clement SA 65 Avenue Foch 74100 Aunemasse 101 65,85 9356 Email comptabilite @clement (r Web wwwclement Er Ne TVA suisse",
+     "CHE09 778 276 TVAintracomFR42595726480 Ne SIRET 34887190618447 SAS au capital de 250 000 €"
+    ],
+    "words": [
+     {
+      "text": "Page 1 sur 2",
+      "conf": 0.649,
+      "box": [
+       1745,
+       75,
+       1885,
+       112
+      ]
+     },
+     {
+      "text": "Clément SA",
+      "conf": 0.995,
+      "box": [
+       413,
+       199,
+       677,
+       255
+      ]
+     },
+     {
+      "text": "T01 65 85 93 56",
+      "conf": 0.691,
+      "box": [
+       1594,
+       210,
+       1837,
+       251
+      ]
+     },
+     {
+      "text": "65 Avenue Foch",
+      "conf": 0.962,
+      "box": [
+       412,
+       266,
+       640,
+       304
+      ]
+     },
+     {
+      "text": "E-mail comptabilite@clement fr",
+      "conf": 0.916,
+      "box": [
+       1389,
+       254,
+       1835,
+       297
+      ]
+     },
+     {
+      "text": "74100 Annemasse",
+      "conf": 0.999,
+      "box": [
+       411,
+       309,
+       668,
+       349
+      ]
+     },
+     {
+      "text": "Web wWIclemenc tr",
+      "conf": 0.283,
+      "box": [
+       1544,
+       304,
+       1834,
+       337
+      ]
+     },
+     {
+      "text": "France",
+      "conf": 0.999,
+      "box": [
+       413,
+       358,
+       511,
+       390
+      ]
+     },
+     {
+      "text": "Clement SA",
+      "conf": 0.828,
+      "box": [
+       1035,
+       534,
+       1169,
+       566
+      ]
+     },
+     {
+      "text": "65 Avenue Foch",
+      "conf": 0.869,
+      "box": [
+       1183,
+       537,
+       1361,
+       566
+      ]
+     },
+     {
+      "text": "71oo Annemasse",
+      "conf": 0.482,
+      "box": [
+       1373,
+       539,
+       1573,
+       568
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.902,
+      "box": [
+       1033,
+       598,
+       1394,
+       643
+      ]
+     },
+     {
+      "text": "Service comptabilité",
+      "conf": 0.899,
+      "box": [
+       1033,
+       649,
+       1353,
+       701
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.997,
+      "box": [
+       1032,
+       701,
+       1234,
+       744
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1034,
+       750,
+       1210,
+       793
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1031,
+       803,
+       1138,
+       841
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.986,
+      "box": [
+       178,
+       928,
+       419,
+       996
+      ]
+     },
+     {
+      "text": "Date",
+      "conf": 1.0,
+      "box": [
+       214,
+       1070,
+       299,
+       1108
+      ]
+     },
+     {
+      "text": "31/05/2024",
+      "conf": 0.983,
+      "box": [
+       211,
+       1118,
+       393,
+       1158
+      ]
+     },
+     {
+      "text": "Madame; Monsieur,",
+      "conf": 0.861,
+      "box": [
+       180,
+       1240,
+       491,
+       1290
+      ]
+     },
+     {
+      "text": "Commande du 11/05/2024",
+      "conf": 0.789,
+      "box": [
+       179,
+       1321,
+       569,
+       1362
+      ]
+     },
+     {
+      "text": "No de livraison DN 648957",
+      "conf": 0.714,
+      "box": [
+       582,
+       1325,
+       985,
+       1369
+      ]
+     },
+     {
+      "text": "Libellé",
+      "conf": 0.97,
+      "box": [
+       191,
+       1413,
+       313,
+       1453
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 1.0,
+      "box": [
+       989,
+       1421,
+       1062,
+       1466
+      ]
+     },
+     {
+      "text": "U.",
+      "conf": 0.898,
+      "box": [
+       1079,
+       1424,
+       1120,
+       1462
+      ]
+     },
+     {
+      "text": "PU.",
+      "conf": 0.864,
+      "box": [
+       1440,
+       1429,
+       1510,
+       1467
+      ]
+     },
+     {
+      "text": "Montant HT",
+      "conf": 0.997,
+      "box": [
+       1643,
+       1430,
+       1855,
+       1473
+      ]
+     },
+     {
+      "text": "Licence ERP module de base",
+      "conf": 0.817,
+      "box": [
+       191,
+       1493,
+       638,
+       1535
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.982,
+      "box": [
+       1013,
+       1502,
+       1058,
+       1540
+      ]
+     },
+     {
+      "text": "licences",
+      "conf": 0.96,
+      "box": [
+       1075,
+       1502,
+       1209,
+       1542
+      ]
+     },
+     {
+      "text": "180,00",
+      "conf": 0.995,
+      "box": [
+       1401,
+       1506,
+       1515,
+       1549
+      ]
+     },
+     {
+      "text": "€ 1 800,00",
+      "conf": 0.676,
+      "box": [
+       1685,
+       1511,
+       1855,
+       1554
+      ]
+     },
+     {
+      "text": "CLE-204",
+      "conf": 0.998,
+      "box": [
+       192,
+       1542,
+       319,
+       1575
+      ]
+     },
+     {
+      "text": "Sauvegarde de données en ligne",
+      "conf": 0.962,
+      "box": [
+       189,
+       1608,
+       680,
+       1662
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       1028,
+       1622,
+       1055,
+       1655
+      ]
+     },
+     {
+      "text": "mois",
+      "conf": 1.0,
+      "box": [
+       1077,
+       1623,
+       1158,
+       1661
+      ]
+     },
+     {
+      "text": "235,00",
+      "conf": 0.998,
+      "box": [
+       1399,
+       1625,
+       1512,
+       1668
+      ]
+     },
+     {
+      "text": "€1410,00",
+      "conf": 0.996,
+      "box": [
+       1682,
+       1628,
+       1853,
+       1672
+      ]
+     },
+     {
+      "text": "CLE-148",
+      "conf": 0.966,
+      "box": [
+       189,
+       1661,
+       317,
+       1694
+      ]
+     },
+     {
+      "text": "Journée de projet consultant",
+      "conf": 0.807,
+      "box": [
+       187,
+       1729,
+       620,
+       1779
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1025,
+       1743,
+       1057,
+       1776
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.392,
+      "box": [
+       1070,
+       1746,
+       1090,
+       1778
+      ]
+     },
+     {
+      "text": "1 400,00",
+      "conf": 0.838,
+      "box": [
+       1369,
+       1744,
+       1512,
+       1787
+      ]
+     },
+     {
+      "text": "€ 4 200,00",
+      "conf": 0.815,
+      "box": [
+       1682,
+       1746,
+       1853,
+       1791
+      ]
+     },
+     {
+      "text": "CLE-454",
+      "conf": 0.833,
+      "box": [
+       186,
+       1776,
+       318,
+       1812
+      ]
+     },
+     {
+      "text": "Récapitulatif TVA",
+      "conf": 0.968,
+      "box": [
+       453,
+       1867,
+       718,
+       1908
+      ]
+     },
+     {
+      "text": "Total HT",
+      "conf": 0.993,
+      "box": [
+       1187,
+       1886,
+       1332,
+       1924
+      ]
+     },
+     {
+      "text": "7 410,00",
+      "conf": 0.67,
+      "box": [
+       1705,
+       1893,
+       1846,
+       1935
+      ]
+     },
+     {
+      "text": "Taux TVA",
+      "conf": 0.837,
+      "box": [
+       470,
+       1923,
+       617,
+       1960
+      ]
+     },
+     {
+      "text": "Base HT",
+      "conf": 0.983,
+      "box": [
+       649,
+       1926,
+       777,
+       1962
+      ]
+     },
+     {
+      "text": "Montant de la TVA",
+      "conf": 0.747,
+      "box": [
+       806,
+       1928,
+       1076,
+       1967
+      ]
+     },
+     {
+      "text": "Montant de la TVA",
+      "conf": 0.738,
+      "box": [
+       1186,
+       1951,
+       1478,
+       1994
+      ]
+     },
+     {
+      "text": "600,21",
+      "conf": 0.991,
+      "box": [
+       1730,
+       1959,
+       1841,
+       2001
+      ]
+     },
+     {
+      "text": "8,19",
+      "conf": 0.454,
+      "box": [
+       542,
+       1979,
+       622,
+       2015
+      ]
+     },
+     {
+      "text": "7 410,00",
+      "conf": 0.909,
+      "box": [
+       654,
+       1979,
+       777,
+       2017
+      ]
+     },
+     {
+      "text": "600,21",
+      "conf": 0.902,
+      "box": [
+       979,
+       1984,
+       1074,
+       2022
+      ]
+     },
+     {
+      "text": "Total à payer",
+      "conf": 0.74,
+      "box": [
+       1183,
+       2029,
+       1431,
+       2080
+      ]
+     },
+     {
+      "text": "€8 010,21",
+      "conf": 0.962,
+      "box": [
+       1654,
+       2033,
+       1842,
+       2082
+      ]
+     },
+     {
+      "text": "Clement SA",
+      "conf": 0.596,
+      "box": [
+       241,
+       2630,
+       376,
+       2662
+      ]
+     },
+     {
+      "text": "65 Avenue Foch",
+      "conf": 0.768,
+      "box": [
+       389,
+       2631,
+       569,
+       2667
+      ]
+     },
+     {
+      "text": "74100 Aunemasse",
+      "conf": 0.747,
+      "box": [
+       580,
+       2636,
+       780,
+       2665
+      ]
+     },
+     {
+      "text": "101 65,85 9356",
+      "conf": 0.255,
+      "box": [
+       795,
+       2638,
+       981,
+       2667
+      ]
+     },
+     {
+      "text": "Email comptabilite @clement (r",
+      "conf": 0.31,
+      "box": [
+       993,
+       2641,
+       1340,
+       2674
+      ]
+     },
+     {
+      "text": "Web wwwclement Er",
+      "conf": 0.219,
+      "box": [
+       1352,
+       2645,
+       1585,
+       2674
+      ]
+     },
+     {
+      "text": "Ne TVA suisse",
+      "conf": 0.455,
+      "box": [
+       1597,
+       2647,
+       1773,
+       2680
+      ]
+     },
+     {
+      "text": "CHE09 778 276",
+      "conf": 0.415,
+      "box": [
+       411,
+       2668,
+       611,
+       2697
+      ]
+     },
+     {
+      "text": "TVAintracomFR42595726480",
+      "conf": 0.49,
+      "box": [
+       623,
+       2670,
+       968,
+       2702
+      ]
+     },
+     {
+      "text": "Ne SIRET 34887190618447",
+      "conf": 0.342,
+      "box": [
+       982,
+       2675,
+       1286,
+       2706
+      ]
+     },
+     {
+      "text": "SAS au capital de 250 000 €",
+      "conf": 0.738,
+      "box": [
+       1299,
+       2676,
+       1606,
+       2712
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page sur 2",
+     "Paiement à 10 jours date de facture",
+     "Date déchéance: 10/06/2024",
+     "Banque",
+     "IBAN: FR76 7100 2993 7166 4993 8018 868",
+     "BIC: HIGHFRMA",
+     "Scannez pour payer",
+     "Nous vous remercions de votre confiance.",
+     "Clement SA 65 Avenue Foch 74100 Annemasse 101 65 85 93 56 E-mail comptabilite @clement_Ir Web Wnw clemenetr Ne [VAsuisses",
+     "CHE049 778 276 IVMinuacom FR42595726480 Ne SIRET 3887190618447 SAS au capital de 250 000 €"
+    ],
+    "words": [
+     {
+      "text": "sur 2",
+      "conf": 0.648,
+      "box": [
+       1811,
+       55,
+       1891,
+       84
+      ]
+     },
+     {
+      "text": "Paiement à 10 jours date de facture",
+      "conf": 0.886,
+      "box": [
+       200,
+       161,
+       740,
+       206
+      ]
+     },
+     {
+      "text": "Date déchéance: 10/06/2024",
+      "conf": 0.985,
+      "box": [
+       200,
+       232,
+       670,
+       272
+      ]
+     },
+     {
+      "text": "Banque",
+      "conf": 1.0,
+      "box": [
+       198,
+       303,
+       340,
+       351
+      ]
+     },
+     {
+      "text": "IBAN: FR76 7100 2993 7166 4993 8018 868",
+      "conf": 0.858,
+      "box": [
+       200,
+       357,
+       896,
+       398
+      ]
+     },
+     {
+      "text": "BIC: HIGHFRMA",
+      "conf": 0.792,
+      "box": [
+       202,
+       407,
+       494,
+       450
+      ]
+     },
+     {
+      "text": "Scannez pour payer",
+      "conf": 0.992,
+      "box": [
+       485,
+       588,
+       734,
+       626
+      ]
+     },
+     {
+      "text": "Nous vous remercions de votre confiance.",
+      "conf": 0.79,
+      "box": [
+       199,
+       783,
+       840,
+       832
+      ]
+     },
+     {
+      "text": "Clement SA",
+      "conf": 0.783,
+      "box": [
+       292,
+       2636,
+       426,
+       2665
+      ]
+     },
+     {
+      "text": "65 Avenue Foch",
+      "conf": 0.979,
+      "box": [
+       441,
+       2636,
+       618,
+       2665
+      ]
+     },
+     {
+      "text": "74100 Annemasse",
+      "conf": 0.948,
+      "box": [
+       630,
+       2636,
+       831,
+       2663
+      ]
+     },
+     {
+      "text": "101 65 85 93 56",
+      "conf": 0.228,
+      "box": [
+       843,
+       2634,
+       1032,
+       2663
+      ]
+     },
+     {
+      "text": "E-mail",
+      "conf": 0.779,
+      "box": [
+       1044,
+       2634,
+       1123,
+       2661
+      ]
+     },
+     {
+      "text": "comptabilite @clement_Ir",
+      "conf": 0.637,
+      "box": [
+       1120,
+       2626,
+       1394,
+       2667
+      ]
+     },
+     {
+      "text": "Web Wnw clemenetr",
+      "conf": 0.19,
+      "box": [
+       1405,
+       2631,
+       1635,
+       2661
+      ]
+     },
+     {
+      "text": "Ne [VAsuisses",
+      "conf": 0.122,
+      "box": [
+       1647,
+       2629,
+       1822,
+       2658
+      ]
+     },
+     {
+      "text": "CHE049 778 276",
+      "conf": 0.291,
+      "box": [
+       461,
+       2670,
+       662,
+       2697
+      ]
+     },
+     {
+      "text": "IVMinuacom FR42595726480",
+      "conf": 0.143,
+      "box": [
+       674,
+       2668,
+       1018,
+       2697
+      ]
+     },
+     {
+      "text": "Ne SIRET 3887190618447",
+      "conf": 0.462,
+      "box": [
+       1032,
+       2666,
+       1336,
+       2695
+      ]
+     },
+     {
+      "text": "SAS au capital de 250 000 €",
+      "conf": 0.796,
+      "box": [
+       1349,
+       2662,
+       1656,
+       2701
+      ]
+     },
+     {
+      "text": "Page",
+      "conf": 0.661,
+      "box": [
+       1751,
+       54,
+       1815,
+       91
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1617 @@
+{
+ "document": {
+  "id": "doc-89fc8a733bb7",
+  "file": "doc-89fc8a733bb7.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2457,
+     "height": 3277,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0027/2024",
+  "issue_date": "2024-06-18",
+  "due_date": null,
+  "order_date": "2024-06-18",
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Énergie Bettex SA",
+  "address": {
+   "street": "Rue de lIndustrie 121",
+   "postal_code": "1820",
+   "city": "Montreux",
+   "country": "CH"
+  },
+  "phone": "+41 53 649 26 97",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-696.359.778",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "CLE-454",
+   "description": "09.06.24 N\" de livraison 7354663 15.00 J 2 Formation des utilisateurs",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "1400.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "21000.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "CLE-726",
+   "description": "17.06.24 - N\" de livraison 9679526 3 Sauvegarde de données en ligne",
+   "quantity": "200",
+   "unit": "h",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "330.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "CLE-148",
+   "description": "17.06.24 . N\" de livraison 4029543",
+   "quantity": "3.00",
+   "unit": "mois",
+   "unit_price": "235.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "705.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "22035.00",
+   "tax_amount": "1784.84"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "22035.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1784.84",
+  "total_including_tax": "23819.84",
+  "amount_paid": null,
+  "amount_due": "23819.84"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "NL78WWXL3382595257",
+  "bic": "WWXLNLQL",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tél +41 53 649 26 97",
+   "page": 1,
+   "bbox": [
+    1810,
+    527,
+    2051,
+    566
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "PAYABLE JUSQU'AU",
+   "page": 1,
+   "bbox": [
+    868,
+    1262,
+    1167,
+    1313
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Journée de projet consultant",
+   "page": 1,
+   "bbox": [
+    556,
+    1570,
+    946,
+    1619
+   ]
+  },
+  {
+   "category": "other",
+   "text": "COMPTE: NL78 WWXL 3382 5952 57",
+   "page": 1,
+   "bbox": [
+    399,
+    2184,
+    897,
+    2237
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Avec nos salutations distinguées",
+   "page": 1,
+   "bbox": [
+    396,
+    2309,
+    848,
+    2361
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Énergie Bettex SA Rue de lIndustrie 121+ 1820 Montreux . Tél +41 53 649 26 97",
+   "page": 1,
+   "bbox": [
+    435,
+    2813,
+    1358,
+    2879
+   ]
+  },
+  {
+   "category": "other",
+   "text": "www.energie-bettexch N\"EDE: CHE-6963597786,$0r Cordiiu comptabilite@energie-bettexch - Site",
+   "page": 1,
+   "bbox": [
+    734,
+    2849,
+    1910,
+    2916
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-696.359.778 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Courriel comptabilite@energie-bettexch"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "200 x 165.00 = 33000.00, the line shows 330.00",
+    "candidates": [
+     "330.00",
+     "33000.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1234,
+    733,
+    1530,
+    782
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.902,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1234,
+    774,
+    1556,
+    824
+   ],
+   "raw_text": "Comptabilité fournisseurs",
+   "normalized_value": "Comptabilité fournisseurs",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1232,
+    813,
+    1411,
+    853
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1231,
+    852,
+    1385,
+    889
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.747,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1231,
+    852,
+    1385,
+    889
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.747,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1225,
+    935,
+    1600,
+    985
+   ],
+   "raw_text": "ChE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.674,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    451,
+    1149,
+    692,
+    1229
+   ],
+   "raw_text": "N' DE FACTURE 0027/2024",
+   "normalized_value": "0027/2024",
+   "confidence": 0.7,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    758,
+    1163,
+    1084,
+    1236
+   ],
+   "raw_text": "DATE DE COMMANDE 18.06.24",
+   "normalized_value": "2024-06-18",
+   "confidence": 0.934,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    758,
+    1163,
+    1084,
+    1236
+   ],
+   "raw_text": "DATE DE COMMANDE 18.06.24",
+   "normalized_value": "2024-06-18",
+   "confidence": 0.934,
+   "extraction_method": "label_value:date_dmy ('date de commande')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    570,
+    464,
+    860,
+    526
+   ],
+   "raw_text": "Énergie Bettex SA",
+   "normalized_value": "Énergie Bettex SA",
+   "confidence": 0.924,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    573,
+    516,
+    825,
+    558
+   ],
+   "raw_text": "Rue de lIndustrie 121",
+   "normalized_value": "Rue de lIndustrie 121",
+   "confidence": 0.755,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    570,
+    552,
+    754,
+    591
+   ],
+   "raw_text": "1820 Montreux",
+   "normalized_value": "1820",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    570,
+    552,
+    754,
+    591
+   ],
+   "raw_text": "1820 Montreux",
+   "normalized_value": "Montreux",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1810,
+    527,
+    2051,
+    566
+   ],
+   "raw_text": "Tél +41 53 649 26 97",
+   "normalized_value": "+41 53 649 26 97",
+   "confidence": 0.846,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    734,
+    2849,
+    1910,
+    2916
+   ],
+   "raw_text": "CHE-696359778",
+   "normalized_value": "CHE-696.359.778",
+   "confidence": 0.085,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    445,
+    1601,
+    2003,
+    1663
+   ],
+   "raw_text": "09.06.24 N\" de livraison 7354663 CLE-454 15.00 J 1400.00 21000.00",
+   "normalized_value": "1400.00",
+   "confidence": 0.571,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    445,
+    1601,
+    2003,
+    1663
+   ],
+   "raw_text": "09.06.24 N\" de livraison 7354663 CLE-454 15.00 J 1400.00 21000.00",
+   "normalized_value": "21000.00",
+   "confidence": 0.571,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    445,
+    1601,
+    2003,
+    1663
+   ],
+   "raw_text": "09.06.24 N\" de livraison 7354663 CLE-454 15.00 J 1400.00 21000.00",
+   "normalized_value": "09.06.24 N\" de livraison 7354663 15.00 J 2 Formation des utilisateurs",
+   "confidence": 0.571,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    440,
+    1704,
+    1999,
+    1768
+   ],
+   "raw_text": "17.06.24 - N\" de livraison 9679526 CLE-726 200 h 165.00 330.00",
+   "normalized_value": "200",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    440,
+    1704,
+    1999,
+    1768
+   ],
+   "raw_text": "17.06.24 - N\" de livraison 9679526 CLE-726 200 h 165.00 330.00",
+   "normalized_value": "165.00",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    440,
+    1704,
+    1999,
+    1768
+   ],
+   "raw_text": "17.06.24 - N\" de livraison 9679526 CLE-726 200 h 165.00 330.00",
+   "normalized_value": "330.00",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    440,
+    1704,
+    1999,
+    1768
+   ],
+   "raw_text": "17.06.24 - N\" de livraison 9679526 CLE-726 200 h 165.00 330.00",
+   "normalized_value": "17.06.24 - N\" de livraison 9679526 3 Sauvegarde de données en ligne",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    434,
+    1809,
+    1994,
+    1868
+   ],
+   "raw_text": "17.06.24 . N\" de livraison 4029543 CLE-148 3.00 mois 235.00 705.00",
+   "normalized_value": "3.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    434,
+    1809,
+    1994,
+    1868
+   ],
+   "raw_text": "17.06.24 . N\" de livraison 4029543 CLE-148 3.00 mois 235.00 705.00",
+   "normalized_value": "235.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    434,
+    1809,
+    1994,
+    1868
+   ],
+   "raw_text": "17.06.24 . N\" de livraison 4029543 CLE-148 3.00 mois 235.00 705.00",
+   "normalized_value": "705.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    434,
+    1809,
+    1994,
+    1868
+   ],
+   "raw_text": "17.06.24 . N\" de livraison 4029543 CLE-148 3.00 mois 235.00 705.00",
+   "normalized_value": "17.06.24 . N\" de livraison 4029543",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1341,
+    2002,
+    1981,
+    2055
+   ],
+   "raw_text": "TVA 8.10% DE 22'035.00 1784.84",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "22035.00",
+    "tax_amount": "1784.84"
+   },
+   "confidence": 0.699,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    399,
+    2184,
+    897,
+    2237
+   ],
+   "raw_text": "NL78 WWXL 3382 5952 57",
+   "normalized_value": "NL78WWXL3382595257",
+   "confidence": 0.944,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    398,
+    2226,
+    834,
+    2279
+   ],
+   "raw_text": "BICISWIFT: WWXLNLQL",
+   "normalized_value": "WWXLNLQL",
+   "confidence": 0.435,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1343,
+    1946,
+    1983,
+    2005
+   ],
+   "raw_text": "SOUS-TOTAL 22'035.00",
+   "normalized_value": "22035.00",
+   "confidence": 0.92,
+   "extraction_method": "label_value ('sous-total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1341,
+    2002,
+    1652,
+    2045
+   ],
+   "raw_text": "TVA 8.10% DE 22'035.00",
+   "normalized_value": "1784.84",
+   "confidence": 0.699,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1340,
+    2067,
+    1980,
+    2127
+   ],
+   "raw_text": "MONTANT DÛ EUR 23'819.84",
+   "normalized_value": "23819.84",
+   "confidence": 0.699,
+   "extraction_method": "label_value ('montant du')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "23819.84",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-89fc8a733bb7.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 36
+   }
+  ],
+  "unassigned_segments": 36
+ },
+ "raw_ocr": {
+  "id": "doc-89fc8a733bb7",
+  "file": "doc-89fc8a733bb7.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Énergie Bettex SA",
+     "Rue de lIndustrie 121 Tél +41 53 649 26 97",
+     "1820 Montreux Courriel comptabilite@energie-bettexch",
+     "Suisse Site www energie-bettexch",
+     "Elsinore Research AG",
+     "Comptabilité fournisseurs",
+     "Austrasse 39",
+     "4052 Basel",
+     "Suisse",
+     "IDE CLIENT:ChE-030.006.295",
+     "Facture",
+     "N' DE FACTURE DATE DE COMMANDE PÉRIODE DE PRESTATION",
+     "0027/2024 18.06.24 TRAITÉ PAR",
+     "01.05.24 31.05.24",
+     "DATE DE FACTURATION PAYABLE JUSQU'AU R. Rey",
+     "30.06.24 10.07.24",
+     "Madame, Monsieur,",
+     "LIGNE PRESTATION CoDE UNITÉ DE",
+     "ARTICLE QTÉ PRIX TOTAL",
+     "Journée de projet consultant MESURE EUR LIGNE EUR",
+     "09.06.24 N\" de livraison 7354663 CLE-454 15.00 J 1400.00 21000.00",
+     "2 Formation des utilisateurs",
+     "17.06.24 - N\" de livraison 9679526 CLE-726 200 h 165.00 330.00",
+     "3 Sauvegarde de données en ligne",
+     "17.06.24 . N\" de livraison 4029543 CLE-148 3.00 mois 235.00 705.00",
+     "SOUS-TOTAL 22'035.00",
+     "TVA 8.10% DE 22'035.00 1784.84",
+     "MONTANT DÛ EUR 23'819.84",
+     "RELATION BANCAIRE",
+     "COMPTE: NL78 WWXL 3382 5952 57",
+     "CODE BICISWIFT: WWXLNLQL",
+     "Avec nos salutations distinguées",
+     "Énergie Bettex SA Rue de lIndustrie 121+ 1820 Montreux . Tél +41 53 649 26 97",
+     "www.energie-bettexch N\"EDE: CHE-6963597786,$0r Cordiiu comptabilite@energie-bettexch - Site",
+     "juridique : Montreux"
+    ],
+    "words": [
+     {
+      "text": "Énergie Bettex SA",
+      "conf": 0.924,
+      "box": [
+       570,
+       464,
+       860,
+       526
+      ]
+     },
+     {
+      "text": "Rue de lIndustrie 121",
+      "conf": 0.755,
+      "box": [
+       573,
+       516,
+       825,
+       558
+      ]
+     },
+     {
+      "text": "Tél +41 53 649 26 97",
+      "conf": 0.846,
+      "box": [
+       1810,
+       527,
+       2051,
+       566
+      ]
+     },
+     {
+      "text": "1820 Montreux",
+      "conf": 0.999,
+      "box": [
+       570,
+       552,
+       754,
+       591
+      ]
+     },
+     {
+      "text": "Courriel comptabilite@energie-bettexch",
+      "conf": 0.99,
+      "box": [
+       1570,
+       548,
+       2051,
+       603
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       566,
+       582,
+       659,
+       620
+      ]
+     },
+     {
+      "text": "Site www energie-bettexch",
+      "conf": 0.814,
+      "box": [
+       1728,
+       591,
+       2050,
+       636
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.902,
+      "box": [
+       1234,
+       733,
+       1530,
+       782
+      ]
+     },
+     {
+      "text": "Comptabilité fournisseurs",
+      "conf": 0.998,
+      "box": [
+       1234,
+       774,
+       1556,
+       824
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1232,
+       813,
+       1411,
+       853
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.747,
+      "box": [
+       1231,
+       852,
+       1385,
+       889
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1232,
+       891,
+       1326,
+       923
+      ]
+     },
+     {
+      "text": "IDE CLIENT:ChE-030.006.295",
+      "conf": 0.674,
+      "box": [
+       1225,
+       935,
+       1600,
+       985
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 1.0,
+      "box": [
+       456,
+       1048,
+       624,
+       1113
+      ]
+     },
+     {
+      "text": "N' DE FACTURE",
+      "conf": 0.7,
+      "box": [
+       455,
+       1149,
+       692,
+       1193
+      ]
+     },
+     {
+      "text": "DATE DE",
+      "conf": 0.995,
+      "box": [
+       761,
+       1163,
+       896,
+       1201
+      ]
+     },
+     {
+      "text": "0027/2024",
+      "conf": 0.999,
+      "box": [
+       451,
+       1188,
+       605,
+       1229
+      ]
+     },
+     {
+      "text": "18.06.24",
+      "conf": 0.934,
+      "box": [
+       758,
+       1204,
+       872,
+       1236
+      ]
+     },
+     {
+      "text": "COMMANDE",
+      "conf": 0.999,
+      "box": [
+       897,
+       1169,
+       1084,
+       1211
+      ]
+     },
+     {
+      "text": "PÉRIODE DE PRESTATION",
+      "conf": 0.959,
+      "box": [
+       1151,
+       1173,
+       1537,
+       1233
+      ]
+     },
+     {
+      "text": "TRAITÉ PAR",
+      "conf": 1.0,
+      "box": [
+       1602,
+       1200,
+       1780,
+       1239
+      ]
+     },
+     {
+      "text": "01.05.24",
+      "conf": 0.753,
+      "box": [
+       1151,
+       1220,
+       1266,
+       1257
+      ]
+     },
+     {
+      "text": "31.05.24",
+      "conf": 0.868,
+      "box": [
+       1281,
+       1227,
+       1392,
+       1259
+      ]
+     },
+     {
+      "text": "DATE DE FACTURATION",
+      "conf": 0.932,
+      "box": [
+       448,
+       1244,
+       801,
+       1296
+      ]
+     },
+     {
+      "text": "R. Rey",
+      "conf": 0.812,
+      "box": [
+       1602,
+       1241,
+       1688,
+       1282
+      ]
+     },
+     {
+      "text": "30.06.24",
+      "conf": 0.693,
+      "box": [
+       446,
+       1284,
+       569,
+       1322
+      ]
+     },
+     {
+      "text": "PAYABLE JUSQU'AU",
+      "conf": 0.965,
+      "box": [
+       868,
+       1262,
+       1167,
+       1313
+      ]
+     },
+     {
+      "text": "10.07.24",
+      "conf": 0.986,
+      "box": [
+       866,
+       1302,
+       979,
+       1341
+      ]
+     },
+     {
+      "text": "Madame, Monsieur,",
+      "conf": 0.798,
+      "box": [
+       442,
+       1380,
+       714,
+       1428
+      ]
+     },
+     {
+      "text": "LIGNE",
+      "conf": 0.994,
+      "box": [
+       451,
+       1485,
+       542,
+       1518
+      ]
+     },
+     {
+      "text": "PRESTATION",
+      "conf": 0.998,
+      "box": [
+       559,
+       1486,
+       738,
+       1529
+      ]
+     },
+     {
+      "text": "CoDE",
+      "conf": 0.333,
+      "box": [
+       1273,
+       1501,
+       1356,
+       1533
+      ]
+     },
+     {
+      "text": "QTÉ",
+      "conf": 1.0,
+      "box": [
+       1446,
+       1520,
+       1508,
+       1562
+      ]
+     },
+     {
+      "text": "UNITÉ DE",
+      "conf": 0.669,
+      "box": [
+       1528,
+       1507,
+       1662,
+       1547
+      ]
+     },
+     {
+      "text": "PRIX",
+      "conf": 0.993,
+      "box": [
+       1754,
+       1521,
+       1825,
+       1551
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 0.999,
+      "box": [
+       1913,
+       1524,
+       2006,
+       1563
+      ]
+     },
+     {
+      "text": "ARTICLE",
+      "conf": 0.933,
+      "box": [
+       1273,
+       1539,
+       1390,
+       1571
+      ]
+     },
+     {
+      "text": "MESURE",
+      "conf": 0.999,
+      "box": [
+       1527,
+       1547,
+       1650,
+       1586
+      ]
+     },
+     {
+      "text": "Journée de projet consultant",
+      "conf": 0.815,
+      "box": [
+       556,
+       1570,
+       946,
+       1619
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.999,
+      "box": [
+       1762,
+       1560,
+       1825,
+       1592
+      ]
+     },
+     {
+      "text": "LIGNE EUR",
+      "conf": 0.911,
+      "box": [
+       1854,
+       1565,
+       2004,
+       1597
+      ]
+     },
+     {
+      "text": "09.06.24",
+      "conf": 0.974,
+      "box": [
+       445,
+       1615,
+       543,
+       1648
+      ]
+     },
+     {
+      "text": "N\" de livraison 7354663",
+      "conf": 0.571,
+      "box": [
+       550,
+       1620,
+       810,
+       1660
+      ]
+     },
+     {
+      "text": "CLE-454",
+      "conf": 1.0,
+      "box": [
+       1268,
+       1601,
+       1384,
+       1638
+      ]
+     },
+     {
+      "text": "15.00",
+      "conf": 0.973,
+      "box": [
+       1427,
+       1605,
+       1505,
+       1644
+      ]
+     },
+     {
+      "text": "J",
+      "conf": 0.827,
+      "box": [
+       1525,
+       1620,
+       1540,
+       1645
+      ]
+     },
+     {
+      "text": "1400.00",
+      "conf": 0.963,
+      "box": [
+       1709,
+       1618,
+       1824,
+       1656
+      ]
+     },
+     {
+      "text": "21000.00",
+      "conf": 0.713,
+      "box": [
+       1873,
+       1625,
+       2003,
+       1663
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       443,
+       1675,
+       468,
+       1702
+      ]
+     },
+     {
+      "text": "Formation des utilisateurs",
+      "conf": 0.999,
+      "box": [
+       550,
+       1675,
+       916,
+       1725
+      ]
+     },
+     {
+      "text": "17.06.24 - N\" de livraison 9679526",
+      "conf": 0.596,
+      "box": [
+       440,
+       1720,
+       794,
+       1762
+      ]
+     },
+     {
+      "text": "CLE-726",
+      "conf": 0.998,
+      "box": [
+       1263,
+       1704,
+       1379,
+       1743
+      ]
+     },
+     {
+      "text": "200",
+      "conf": 0.986,
+      "box": [
+       1434,
+       1711,
+       1502,
+       1749
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.998,
+      "box": [
+       1525,
+       1722,
+       1542,
+       1747
+      ]
+     },
+     {
+      "text": "165.00",
+      "conf": 0.973,
+      "box": [
+       1729,
+       1726,
+       1817,
+       1758
+      ]
+     },
+     {
+      "text": "330.00",
+      "conf": 0.714,
+      "box": [
+       1898,
+       1731,
+       1999,
+       1768
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       438,
+       1780,
+       462,
+       1807
+      ]
+     },
+     {
+      "text": "Sauvegarde de données en ligne",
+      "conf": 0.955,
+      "box": [
+       545,
+       1780,
+       984,
+       1835
+      ]
+     },
+     {
+      "text": "17.06.24 . N\" de livraison 4029543",
+      "conf": 0.798,
+      "box": [
+       434,
+       1828,
+       791,
+       1867
+      ]
+     },
+     {
+      "text": "CLE-148",
+      "conf": 0.993,
+      "box": [
+       1258,
+       1809,
+       1371,
+       1846
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.988,
+      "box": [
+       1432,
+       1818,
+       1495,
+       1848
+      ]
+     },
+     {
+      "text": "mois",
+      "conf": 1.0,
+      "box": [
+       1519,
+       1823,
+       1589,
+       1853
+      ]
+     },
+     {
+      "text": "235.00",
+      "conf": 0.992,
+      "box": [
+       1718,
+       1829,
+       1815,
+       1861
+      ]
+     },
+     {
+      "text": "705.00",
+      "conf": 0.933,
+      "box": [
+       1900,
+       1836,
+       1994,
+       1868
+      ]
+     },
+     {
+      "text": "SOUS-TOTAL",
+      "conf": 0.991,
+      "box": [
+       1343,
+       1946,
+       1512,
+       1986
+      ]
+     },
+     {
+      "text": "22'035.00",
+      "conf": 0.92,
+      "box": [
+       1847,
+       1964,
+       1983,
+       2005
+      ]
+     },
+     {
+      "text": "TVA 8.10% DE 22'035.00",
+      "conf": 0.699,
+      "box": [
+       1341,
+       2002,
+       1652,
+       2045
+      ]
+     },
+     {
+      "text": "1784.84",
+      "conf": 0.996,
+      "box": [
+       1872,
+       2023,
+       1981,
+       2055
+      ]
+     },
+     {
+      "text": "MONTANT DÛ",
+      "conf": 0.699,
+      "box": [
+       1340,
+       2067,
+       1552,
+       2110
+      ]
+     },
+     {
+      "text": "EUR 23'819.84",
+      "conf": 0.924,
+      "box": [
+       1758,
+       2084,
+       1980,
+       2127
+      ]
+     },
+     {
+      "text": "RELATION BANCAIRE",
+      "conf": 0.849,
+      "box": [
+       402,
+       2141,
+       726,
+       2189
+      ]
+     },
+     {
+      "text": "COMPTE: NL78 WWXL 3382 5952 57",
+      "conf": 0.944,
+      "box": [
+       399,
+       2184,
+       897,
+       2237
+      ]
+     },
+     {
+      "text": "CODE BICISWIFT: WWXLNLQL",
+      "conf": 0.435,
+      "box": [
+       398,
+       2226,
+       834,
+       2279
+      ]
+     },
+     {
+      "text": "Avec nos salutations",
+      "conf": 0.79,
+      "box": [
+       396,
+       2309,
+       681,
+       2348
+      ]
+     },
+     {
+      "text": "distinguées",
+      "conf": 1.0,
+      "box": [
+       680,
+       2316,
+       848,
+       2361
+      ]
+     },
+     {
+      "text": "Bettex SA",
+      "conf": 0.65,
+      "box": [
+       535,
+       2825,
+       655,
+       2854
+      ]
+     },
+     {
+      "text": "Rue de lIndustrie 121+ 1820 Montreux . Tél +41 53 649 26 97",
+      "conf": 0.558,
+      "box": [
+       661,
+       2827,
+       1358,
+       2879
+      ]
+     },
+     {
+      "text": "www.energie-bettexch",
+      "conf": 0.72,
+      "box": [
+       734,
+       2867,
+       1009,
+       2905
+      ]
+     },
+     {
+      "text": "N\"EDE: CHE-6963597786,$0r Cordiiu",
+      "conf": 0.085,
+      "box": [
+       1014,
+       2849,
+       1467,
+       2916
+      ]
+     },
+     {
+      "text": "comptabilite@energie-bettexch - Site",
+      "conf": 0.897,
+      "box": [
+       1459,
+       2850,
+       1910,
+       2901
+      ]
+     },
+     {
+      "text": "juridique : Montreux",
+      "conf": 0.999,
+      "box": [
+       1361,
+       2885,
+       1614,
+       2924
+      ]
+     },
+     {
+      "text": "Énergie",
+      "conf": 0.999,
+      "box": [
+       435,
+       2813,
+       540,
+       2862
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3908 @@
+{
+ "document": {
+  "id": "doc-c7845146860a",
+  "file": "doc-c7845146860a.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00067",
+  "issue_date": "2025-08-18",
+  "due_date": "2025-09-17",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Shannon Teelecom Ltd",
+  "address": {
+   "street": "Church Street 114",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-018.425.020",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "SHA-441",
+   "description": "Activation fee 1.00 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "260.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "260.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "2 10 Gbit /s fibre internet (s)",
+   "quantity": "1.00",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-104782",
+     "date": "2025-08-10"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "3 10 Gbit/s fibre internet (s)",
+   "quantity": "3.00",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1050.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-919304",
+     "date": "2025-08-15"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-845",
+   "description": "Business unlimited mobile plan (s)",
+   "quantity": "12.00",
+   "unit": "month",
+   "unit_price": "68.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "822.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-223203",
+     "date": "2025-08-14"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "SHA-845",
+   "description": "Business unlimited mobile plan (s)",
+   "quantity": "6.00",
+   "unit": "month",
+   "unit_price": "68.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "411.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-900609",
+     "date": "2025-08-08"
+    }
+   ]
+  },
+  {
+   "line_number": "6",
+   "product_code": "SHA-845",
+   "description": "Business unlimited mobile plan (s)",
+   "quantity": "2.00",
+   "unit": "month",
+   "unit_price": "68.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "137.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-134336",
+     "date": "2025-08-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-845",
+   "description": "Business unlimited mobile plan (s)",
+   "quantity": "1.00",
+   "unit": "month",
+   "unit_price": "68.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "68.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-924332",
+     "date": "2025-08-11"
+    }
+   ]
+  },
+  {
+   "line_number": "8",
+   "product_code": "SHA-845",
+   "description": "Business unlimited mobile plan (s)",
+   "quantity": "1.00",
+   "unit": "month",
+   "unit_price": "68.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "68.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-320048",
+     "date": "2025-08-08"
+    }
+   ]
+  },
+  {
+   "line_number": "9",
+   "product_code": "SHA-845",
+   "description": "Business unlimited mobile plan (s)",
+   "quantity": "1.00",
+   "unit": "month",
+   "unit_price": "68.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "68.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-155245",
+     "date": "2025-08-14"
+    }
+   ]
+  },
+  {
+   "line_number": "10",
+   "product_code": "SHA-845",
+   "description": "Business unlimited mobile plan (s)",
+   "quantity": "1.00",
+   "unit": "month",
+   "unit_price": "68.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "68.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-257275",
+     "date": "2025-08-06"
+    }
+   ]
+  },
+  {
+   "line_number": "11",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1.00 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-445495",
+     "date": "2025-08-14"
+    }
+   ]
+  },
+  {
+   "line_number": "12",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1.00 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-530951",
+     "date": "2025-08-13"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "teelecom ch .UIDIVaT: CHE Page 2/2 UNIT NET EUR EUR",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "18425.02",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "13",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1.00 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-564910",
+     "date": "2025-08-10"
+    }
+   ]
+  },
+  {
+   "line_number": "14",
+   "product_code": "SHA-772",
+   "description": "EU roami ing charges 1.00 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-889245",
+     "date": "2025-08-09"
+    }
+   ]
+  },
+  {
+   "line_number": "15",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1.00 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-377139",
+     "date": "2025-08-12"
+    }
+   ]
+  },
+  {
+   "line_number": "16",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1.00 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-775414",
+     "date": "2025-08-03"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "3463.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "3463.00",
+  "total_including_tax": "3743.50",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH3921690862351742941",
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-127498",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-104782",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-919304",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +41 (0)94 981 61 83 E-mail billing@shannon-teelecom ch wwW shannon-teelecom ch",
+   "page": 1,
+   "bbox": [
+    337,
+    405,
+    1716,
+    453
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "DELIVERY NOTE LS-127498",
+   "page": 1,
+   "bbox": [
+    1075,
+    545,
+    1547,
+    583
+   ]
+  },
+  {
+   "category": "other",
+   "text": "SERVICE PERIOD 1 July 2025 31 July 2025",
+   "page": 1,
+   "bbox": [
+    1056,
+    595,
+    1775,
+    640
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order. We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    201,
+    1156,
+    997,
+    1205
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Shannon Teelecom Ltd 114 Church Street Limerick V94 TIPX - Telephone +41 (0/94 981 61 83 . E-mail billing@shannon-teelecom ch WMshannon",
+   "page": 1,
+   "bbox": [
+    215,
+    2635,
+    1836,
+    2673
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IBAN: CH39 2169 0862 3517 4294 1",
+   "page": 2,
+   "bbox": [
+    202,
+    1082,
+    736,
+    1124
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your business.",
+   "page": 2,
+   "bbox": [
+    202,
+    1162,
+    648,
+    1212
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Shannon Teelecom Ltd 114 Church Street - Limerick V94 TIPX - Telephone +41 (0/94 981 61 83 Email billing@shannon-teelecom ch - www shannon-",
+   "page": 2,
+   "bbox": [
+    200,
+    2623,
+    1823,
+    2677
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Telephone +41 (0)94 981 61 83 E-mail billing@shannon-teelecom ch wwW shannon-teelecom ch"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 3463.00 + tax 3463.00 = 6926.00, the invoice shows 3743.50",
+    "candidates": [
+     "3743.50",
+     "6926.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 17 line amounts add up to 21888.02, the subtotal shows 3463.00",
+    "candidates": [
+     "3463.00",
+     "21888.02"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    202,
+    537,
+    546,
+    580
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    201,
+    583,
+    400,
+    626
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.99,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    202,
+    627,
+    375,
+    665
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    202,
+    627,
+    375,
+    665
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    878,
+    1011,
+    1184,
+    1094
+   ],
+   "raw_text": "INVOICE NUMBER 00067",
+   "normalized_value": "00067",
+   "confidence": 0.965,
+   "extraction_method": "label_value ('invoice number')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    202,
+    1013,
+    439,
+    1101
+   ],
+   "raw_text": "DATE 18 August 2025",
+   "normalized_value": "2025-08-18",
+   "confidence": 0.735,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    507,
+    1011,
+    810,
+    1101
+   ],
+   "raw_text": "PAYMENT DUE 17 September 2025",
+   "normalized_value": "2025-09-17",
+   "confidence": 0.959,
+   "extraction_method": "label_value:date_dmy ('payment due')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1075,
+    545,
+    1547,
+    583
+   ],
+   "raw_text": "LS-127498",
+   "normalized_value": "LS-127498",
+   "confidence": 0.927,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    214,
+    1508,
+    718,
+    1552
+   ],
+   "raw_text": "LS-104782",
+   "normalized_value": "LS-104782",
+   "confidence": 0.78,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    214,
+    1613,
+    720,
+    1655
+   ],
+   "raw_text": "LS-919304",
+   "normalized_value": "LS-919304",
+   "confidence": 0.873,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    756,
+    178,
+    1299,
+    234
+   ],
+   "raw_text": "Shannon Teelecom Ltd",
+   "normalized_value": "Shannon Teelecom Ltd",
+   "confidence": 0.889,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    902,
+    240,
+    1153,
+    273
+   ],
+   "raw_text": "114 Church Street",
+   "normalized_value": "Church Street 114",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    587,
+    2670,
+    1466,
+    2702
+   ],
+   "raw_text": "CHE-018,425.020",
+   "normalized_value": "CHE-018.425.020",
+   "confidence": 0.25,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    1508,
+    718,
+    1552
+   ],
+   "raw_text": "10 August 2025 - Delivery note LS-104782",
+   "normalized_value": {
+    "number": "LS-104782",
+    "date": "2025-08-10"
+   },
+   "confidence": 0.78,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    1613,
+    720,
+    1655
+   ],
+   "raw_text": "15 August 2025 - Delivery note LS-919304",
+   "normalized_value": {
+    "number": "LS-919304",
+    "date": "2025-08-15"
+   },
+   "confidence": 0.873,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    1720,
+    720,
+    1761
+   ],
+   "raw_text": "14 August 2025 - Delivery note LS-223203",
+   "normalized_value": {
+    "number": "LS-223203",
+    "date": "2025-08-14"
+   },
+   "confidence": 0.901,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    1824,
+    704,
+    1867
+   ],
+   "raw_text": "8 August 2025 - Delivery note LS-900609",
+   "normalized_value": {
+    "number": "LS-900609",
+    "date": "2025-08-08"
+   },
+   "confidence": 0.756,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    1929,
+    707,
+    1972
+   ],
+   "raw_text": "3 August 2025 - Delivery note LS-134336",
+   "normalized_value": {
+    "number": "LS-134336",
+    "date": "2025-08-03"
+   },
+   "confidence": 0.629,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    2034,
+    720,
+    2077
+   ],
+   "raw_text": "11 August 2025 - Delivery note LS-924332",
+   "normalized_value": {
+    "number": "LS-924332",
+    "date": "2025-08-11"
+   },
+   "confidence": 0.613,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    2141,
+    706,
+    2184
+   ],
+   "raw_text": "8 August 2025 * Delivery note LS-320048",
+   "normalized_value": {
+    "number": "LS-320048",
+    "date": "2025-08-08"
+   },
+   "confidence": 0.608,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    2246,
+    720,
+    2289
+   ],
+   "raw_text": "14 August 2025 * Delivery note LS-155245",
+   "normalized_value": {
+    "number": "LS-155245",
+    "date": "2025-08-14"
+   },
+   "confidence": 0.514,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    2351,
+    704,
+    2394
+   ],
+   "raw_text": "6 August 2025 * Delivery note LS-257275",
+   "normalized_value": {
+    "number": "LS-257275",
+    "date": "2025-08-06"
+   },
+   "confidence": 0.664,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[10].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    2456,
+    720,
+    2501
+   ],
+   "raw_text": "14 August 2025 . Delivery note LS-445495",
+   "normalized_value": {
+    "number": "LS-445495",
+    "date": "2025-08-14"
+   },
+   "confidence": 0.88,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    214,
+    2561,
+    718,
+    2603
+   ],
+   "raw_text": "13 August 2025 . Delivery note LS-530951",
+   "normalized_value": {
+    "number": "LS-530951",
+    "date": "2025-08-13"
+   },
+   "confidence": 0.681,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    226,
+    386,
+    732,
+    435
+   ],
+   "raw_text": "10 August 2025 . Delivery note LS-564910",
+   "normalized_value": {
+    "number": "LS-564910",
+    "date": "2025-08-10"
+   },
+   "confidence": 0.82,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    223,
+    494,
+    715,
+    537
+   ],
+   "raw_text": "9 August 2025 - Delivery note LS-889245",
+   "normalized_value": {
+    "number": "LS-889245",
+    "date": "2025-08-09"
+   },
+   "confidence": 0.579,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[15].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    223,
+    599,
+    727,
+    642
+   ],
+   "raw_text": "12 August 2025 * Delivery note LS-377139",
+   "normalized_value": {
+    "number": "LS-377139",
+    "date": "2025-08-12"
+   },
+   "confidence": 0.637,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    223,
+    705,
+    711,
+    746
+   ],
+   "raw_text": "3 August 2025 . Delivery note LS-775414",
+   "normalized_value": {
+    "number": "LS-775414",
+    "date": "2025-08-03"
+   },
+   "confidence": 0.634,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    325,
+    1399,
+    1845,
+    1450
+   ],
+   "raw_text": "Activation fee SHA-441 1.00 LS 260.00 260.00",
+   "normalized_value": "260.00",
+   "confidence": 0.783,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    325,
+    1399,
+    1845,
+    1450
+   ],
+   "raw_text": "Activation fee SHA-441 1.00 LS 260.00 260.00",
+   "normalized_value": "260.00",
+   "confidence": 0.783,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    325,
+    1399,
+    1845,
+    1450
+   ],
+   "raw_text": "Activation fee SHA-441 1.00 LS 260.00 260.00",
+   "normalized_value": "Activation fee 1.00 LS",
+   "confidence": 0.783,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    217,
+    1455,
+    1846,
+    1506
+   ],
+   "raw_text": "2 10 Gbit /s fibre internet SHA-547 1.00 month(s) 350.00 350.00",
+   "normalized_value": "1.00",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    217,
+    1455,
+    1846,
+    1506
+   ],
+   "raw_text": "2 10 Gbit /s fibre internet SHA-547 1.00 month(s) 350.00 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    217,
+    1455,
+    1846,
+    1506
+   ],
+   "raw_text": "2 10 Gbit /s fibre internet SHA-547 1.00 month(s) 350.00 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    217,
+    1455,
+    1846,
+    1506
+   ],
+   "raw_text": "2 10 Gbit /s fibre internet SHA-547 1.00 month(s) 350.00 350.00",
+   "normalized_value": "2 10 Gbit /s fibre internet (s)",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    217,
+    1560,
+    1846,
+    1614
+   ],
+   "raw_text": "3 10 Gbit/s fibre internet SHA-547 3.00 month(s) 350.00 1050.00",
+   "normalized_value": "3.00",
+   "confidence": 0.59,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    217,
+    1560,
+    1846,
+    1614
+   ],
+   "raw_text": "3 10 Gbit/s fibre internet SHA-547 3.00 month(s) 350.00 1050.00",
+   "normalized_value": "350.00",
+   "confidence": 0.59,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    217,
+    1560,
+    1846,
+    1614
+   ],
+   "raw_text": "3 10 Gbit/s fibre internet SHA-547 3.00 month(s) 350.00 1050.00",
+   "normalized_value": "1050.00",
+   "confidence": 0.59,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    217,
+    1560,
+    1846,
+    1614
+   ],
+   "raw_text": "3 10 Gbit/s fibre internet SHA-547 3.00 month(s) 350.00 1050.00",
+   "normalized_value": "3 10 Gbit/s fibre internet (s)",
+   "confidence": 0.59,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    324,
+    1665,
+    1841,
+    1714
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 12.00 month(s) 68.50 822.00",
+   "normalized_value": "12.00",
+   "confidence": 0.366,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    324,
+    1665,
+    1841,
+    1714
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 12.00 month(s) 68.50 822.00",
+   "normalized_value": "68.50",
+   "confidence": 0.366,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    324,
+    1665,
+    1841,
+    1714
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 12.00 month(s) 68.50 822.00",
+   "normalized_value": "822.00",
+   "confidence": 0.366,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    324,
+    1665,
+    1841,
+    1714
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 12.00 month(s) 68.50 822.00",
+   "normalized_value": "Business unlimited mobile plan (s)",
+   "confidence": 0.366,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    217,
+    1765,
+    1848,
+    1824
+   ],
+   "raw_text": "5 Business unlimited mobile plan SHA-845 6.00 month(s) 68.50 411.00",
+   "normalized_value": "6.00",
+   "confidence": 0.769,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    217,
+    1765,
+    1848,
+    1824
+   ],
+   "raw_text": "5 Business unlimited mobile plan SHA-845 6.00 month(s) 68.50 411.00",
+   "normalized_value": "68.50",
+   "confidence": 0.769,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    217,
+    1765,
+    1848,
+    1824
+   ],
+   "raw_text": "5 Business unlimited mobile plan SHA-845 6.00 month(s) 68.50 411.00",
+   "normalized_value": "411.00",
+   "confidence": 0.769,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    217,
+    1765,
+    1848,
+    1824
+   ],
+   "raw_text": "5 Business unlimited mobile plan SHA-845 6.00 month(s) 68.50 411.00",
+   "normalized_value": "Business unlimited mobile plan (s)",
+   "confidence": 0.769,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    217,
+    1873,
+    1844,
+    1926
+   ],
+   "raw_text": "6 Business unlimited mobile plan SHA-845 2.00 month(s) 68.50 137.00",
+   "normalized_value": "2.00",
+   "confidence": 0.929,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    217,
+    1873,
+    1844,
+    1926
+   ],
+   "raw_text": "6 Business unlimited mobile plan SHA-845 2.00 month(s) 68.50 137.00",
+   "normalized_value": "68.50",
+   "confidence": 0.929,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    217,
+    1873,
+    1844,
+    1926
+   ],
+   "raw_text": "6 Business unlimited mobile plan SHA-845 2.00 month(s) 68.50 137.00",
+   "normalized_value": "137.00",
+   "confidence": 0.929,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    217,
+    1873,
+    1844,
+    1926
+   ],
+   "raw_text": "6 Business unlimited mobile plan SHA-845 2.00 month(s) 68.50 137.00",
+   "normalized_value": "Business unlimited mobile plan (s)",
+   "confidence": 0.929,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    324,
+    1979,
+    1841,
+    2030
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "1.00",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    324,
+    1979,
+    1841,
+    2030
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    324,
+    1979,
+    1841,
+    2030
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    324,
+    1979,
+    1841,
+    2030
+   ],
+   "raw_text": "Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "Business unlimited mobile plan (s)",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    217,
+    2086,
+    1841,
+    2135
+   ],
+   "raw_text": "8 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "1.00",
+   "confidence": 0.767,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    217,
+    2086,
+    1841,
+    2135
+   ],
+   "raw_text": "8 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.767,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    217,
+    2086,
+    1841,
+    2135
+   ],
+   "raw_text": "8 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.767,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    217,
+    2086,
+    1841,
+    2135
+   ],
+   "raw_text": "8 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "Business unlimited mobile plan (s)",
+   "confidence": 0.767,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 1,
+   "bbox": [
+    218,
+    2191,
+    1844,
+    2242
+   ],
+   "raw_text": "9 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "1.00",
+   "confidence": 0.827,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 1,
+   "bbox": [
+    218,
+    2191,
+    1844,
+    2242
+   ],
+   "raw_text": "9 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.827,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    218,
+    2191,
+    1844,
+    2242
+   ],
+   "raw_text": "9 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.827,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    218,
+    2191,
+    1844,
+    2242
+   ],
+   "raw_text": "9 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "Business unlimited mobile plan (s)",
+   "confidence": 0.827,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 1,
+   "bbox": [
+    216,
+    2291,
+    1841,
+    2344
+   ],
+   "raw_text": "10 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "1.00",
+   "confidence": 0.551,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 1,
+   "bbox": [
+    216,
+    2291,
+    1841,
+    2344
+   ],
+   "raw_text": "10 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.551,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    216,
+    2291,
+    1841,
+    2344
+   ],
+   "raw_text": "10 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "68.50",
+   "confidence": 0.551,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    216,
+    2291,
+    1841,
+    2344
+   ],
+   "raw_text": "10 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+   "normalized_value": "Business unlimited mobile plan (s)",
+   "confidence": 0.551,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 1,
+   "bbox": [
+    216,
+    2395,
+    1841,
+    2456
+   ],
+   "raw_text": "11 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.773,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 1,
+   "bbox": [
+    216,
+    2395,
+    1841,
+    2456
+   ],
+   "raw_text": "11 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.773,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 1,
+   "bbox": [
+    216,
+    2395,
+    1841,
+    2456
+   ],
+   "raw_text": "11 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "EU roaming charges 1.00 LS",
+   "confidence": 0.773,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 1,
+   "bbox": [
+    216,
+    2500,
+    1841,
+    2562
+   ],
+   "raw_text": "12 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.594,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 1,
+   "bbox": [
+    216,
+    2500,
+    1841,
+    2562
+   ],
+   "raw_text": "12 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.594,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 1,
+   "bbox": [
+    216,
+    2500,
+    1841,
+    2562
+   ],
+   "raw_text": "12 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "EU roaming charges 1.00 LS",
+   "confidence": 0.594,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 1,
+   "bbox": [
+    587,
+    2670,
+    1466,
+    2702
+   ],
+   "raw_text": "teelecom ch .UIDIVaT: CHE-018,425.020 VAT Place of jurisdiction: Ecublens VD.",
+   "normalized_value": "18425.02",
+   "confidence": 0.25,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 1,
+   "bbox": [
+    587,
+    2670,
+    1466,
+    2702
+   ],
+   "raw_text": "teelecom ch .UIDIVaT: CHE-018,425.020 VAT Place of jurisdiction: Ecublens VD.",
+   "normalized_value": "teelecom ch .UIDIVaT: CHE Page 2/2 UNIT NET EUR EUR",
+   "confidence": 0.25,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    227,
+    327,
+    1854,
+    395
+   ],
+   "raw_text": "13 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    227,
+    327,
+    1854,
+    395
+   ],
+   "raw_text": "13 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    227,
+    327,
+    1854,
+    395
+   ],
+   "raw_text": "13 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "EU roaming charges 1.00 LS",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    225,
+    437,
+    1853,
+    505
+   ],
+   "raw_text": "14 EU roami ing charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.62,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    225,
+    437,
+    1853,
+    505
+   ],
+   "raw_text": "14 EU roami ing charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.62,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    225,
+    437,
+    1853,
+    505
+   ],
+   "raw_text": "14 EU roami ing charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "EU roami ing charges 1.00 LS",
+   "confidence": 0.62,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    225,
+    537,
+    1855,
+    611
+   ],
+   "raw_text": "15 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.838,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    225,
+    537,
+    1855,
+    611
+   ],
+   "raw_text": "15 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.838,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    225,
+    537,
+    1855,
+    611
+   ],
+   "raw_text": "15 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "EU roaming charges 1.00 LS",
+   "confidence": 0.838,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 2,
+   "bbox": [
+    225,
+    646,
+    1848,
+    713
+   ],
+   "raw_text": "16 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.673,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    225,
+    646,
+    1848,
+    713
+   ],
+   "raw_text": "16 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.673,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    225,
+    646,
+    1848,
+    713
+   ],
+   "raw_text": "16 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+   "normalized_value": "EU roaming charges 1.00 LS",
+   "confidence": 0.673,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    202,
+    1082,
+    736,
+    1124
+   ],
+   "raw_text": "CH39 2169 0862 3517 4294 1",
+   "normalized_value": "CH3921690862351742941",
+   "confidence": 0.825,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    597,
+    791,
+    1298,
+    836
+   ],
+   "raw_text": "TOTAL EXCL. VAT 3463.00",
+   "normalized_value": "3463.00",
+   "confidence": 0.731,
+   "extraction_method": "label_value ('total excl')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    597,
+    791,
+    1298,
+    836
+   ],
+   "raw_text": "TOTAL EXCL. VAT 3463.00",
+   "normalized_value": "3463.00",
+   "confidence": 0.731,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    597,
+    923,
+    1295,
+    971
+   ],
+   "raw_text": "TOTAL INCL. VAT EUR 3 743.50",
+   "normalized_value": "3743.50",
+   "confidence": 0.768,
+   "extraction_method": "label_value ('total incl')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-c7845146860a.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 42
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 21
+   }
+  ],
+  "unassigned_segments": 38
+ },
+ "raw_ocr": {
+  "id": "doc-c7845146860a",
+  "file": "doc-c7845146860a.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1/2",
+     "Shannon Teelecom Ltd",
+     "114 Church Street",
+     "Limerick V94 T9PX",
+     "Ireland",
+     "Telephone +41 (0)94 981 61 83 E-mail billing@shannon-teelecom ch wwW shannon-teelecom ch",
+     "Elsinore Research AG DELIVERY NOTE LS-127498",
+     "Austrasse 39 SERVICE PERIOD 1 July 2025 31 July 2025",
+     "4052 Basel",
+     "Switzerland",
+     "VAT Invoice",
+     "DATE PAYMENT DUE INVOICE NUMBER",
+     "18 August 2025 17 September 2025 00067",
+     "Thank you for your order. We invoice you as follows:",
+     "UNIT NET",
+     "ITEM DESCRIPTION CODE QUANTITY COST AMOUNT",
+     "EUR EUR",
+     "Activation fee SHA-441 1.00 LS 260.00 260.00",
+     "2 10 Gbit /s fibre internet SHA-547 1.00 month(s) 350.00 350.00",
+     "10 August 2025 - Delivery note LS-104782",
+     "3 10 Gbit/s fibre internet SHA-547 3.00 month(s) 350.00 1050.00",
+     "15 August 2025 - Delivery note LS-919304",
+     "Business unlimited mobile plan SHA-845 12.00 month(s) 68.50 822.00",
+     "14 August 2025 - Delivery note LS-223203",
+     "5 Business unlimited mobile plan SHA-845 6.00 month(s) 68.50 411.00",
+     "8 August 2025 - Delivery note LS-900609",
+     "6 Business unlimited mobile plan SHA-845 2.00 month(s) 68.50 137.00",
+     "3 August 2025 - Delivery note LS-134336",
+     "Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+     "11 August 2025 - Delivery note LS-924332",
+     "8 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+     "8 August 2025 * Delivery note LS-320048",
+     "9 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+     "14 August 2025 * Delivery note LS-155245",
+     "10 Business unlimited mobile plan SHA-845 1.00 month(s) 68.50 68.50",
+     "6 August 2025 * Delivery note LS-257275",
+     "11 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+     "14 August 2025 . Delivery note LS-445495",
+     "12 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+     "13 August 2025 . Delivery note LS-530951",
+     "Shannon Teelecom Ltd 114 Church Street Limerick V94 TIPX - Telephone +41 (0/94 981 61 83 . E-mail billing@shannon-teelecom ch WMshannon",
+     "teelecom ch .UIDIVaT: CHE-018,425.020 VAT Place of jurisdiction: Ecublens VD."
+    ],
+    "words": [
+     {
+      "text": "Page 1/2",
+      "conf": 0.985,
+      "box": [
+       1752,
+       76,
+       1855,
+       112
+      ]
+     },
+     {
+      "text": "Shannon Teelecom Ltd",
+      "conf": 0.889,
+      "box": [
+       756,
+       178,
+       1299,
+       234
+      ]
+     },
+     {
+      "text": "114 Church Street",
+      "conf": 0.998,
+      "box": [
+       902,
+       240,
+       1153,
+       273
+      ]
+     },
+     {
+      "text": "Limerick V94 T9PX",
+      "conf": 0.828,
+      "box": [
+       900,
+       281,
+       1160,
+       314
+      ]
+     },
+     {
+      "text": "Ireland",
+      "conf": 0.998,
+      "box": [
+       974,
+       316,
+       1081,
+       354
+      ]
+     },
+     {
+      "text": "Telephone +41 (0)94 981 61 83",
+      "conf": 0.607,
+      "box": [
+       337,
+       405,
+       762,
+       453
+      ]
+     },
+     {
+      "text": "E-mail billing@shannon-teelecom ch",
+      "conf": 0.902,
+      "box": [
+       789,
+       408,
+       1302,
+       450
+      ]
+     },
+     {
+      "text": "wwW shannon-teelecom ch",
+      "conf": 0.631,
+      "box": [
+       1333,
+       409,
+       1716,
+       447
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       202,
+       537,
+       546,
+       580
+      ]
+     },
+     {
+      "text": "DELIVERY NOTE",
+      "conf": 0.927,
+      "box": [
+       1075,
+       545,
+       1348,
+       583
+      ]
+     },
+     {
+      "text": "LS-127498",
+      "conf": 0.998,
+      "box": [
+       1379,
+       545,
+       1547,
+       583
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.99,
+      "box": [
+       201,
+       583,
+       400,
+       626
+      ]
+     },
+     {
+      "text": "SERVICE PERIOD",
+      "conf": 0.998,
+      "box": [
+       1056,
+       595,
+       1346,
+       633
+      ]
+     },
+     {
+      "text": "1 July 2025",
+      "conf": 0.97,
+      "box": [
+       1376,
+       597,
+       1558,
+       640
+      ]
+     },
+     {
+      "text": "31 July 2025",
+      "conf": 0.683,
+      "box": [
+       1577,
+       597,
+       1775,
+       640
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       202,
+       627,
+       375,
+       665
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       202,
+       670,
+       391,
+       708
+      ]
+     },
+     {
+      "text": "VAT Invoice",
+      "conf": 0.997,
+      "box": [
+       202,
+       895,
+       576,
+       964
+      ]
+     },
+     {
+      "text": "DATE",
+      "conf": 0.988,
+      "box": [
+       202,
+       1013,
+       295,
+       1049
+      ]
+     },
+     {
+      "text": "PAYMENT DUE",
+      "conf": 0.987,
+      "box": [
+       508,
+       1011,
+       756,
+       1049
+      ]
+     },
+     {
+      "text": "INVOICE NUMBER",
+      "conf": 0.976,
+      "box": [
+       878,
+       1011,
+       1184,
+       1049
+      ]
+     },
+     {
+      "text": "18 August 2025",
+      "conf": 0.735,
+      "box": [
+       202,
+       1056,
+       439,
+       1101
+      ]
+     },
+     {
+      "text": "17 September 2025",
+      "conf": 0.959,
+      "box": [
+       507,
+       1052,
+       810,
+       1101
+      ]
+     },
+     {
+      "text": "00067",
+      "conf": 0.965,
+      "box": [
+       878,
+       1056,
+       978,
+       1094
+      ]
+     },
+     {
+      "text": "Thank you for",
+      "conf": 0.846,
+      "box": [
+       201,
+       1156,
+       424,
+       1205
+      ]
+     },
+     {
+      "text": "order. We invoice you as follows:",
+      "conf": 0.59,
+      "box": [
+       493,
+       1156,
+       997,
+       1205
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.917,
+      "box": [
+       1541,
+       1246,
+       1631,
+       1284
+      ]
+     },
+     {
+      "text": "NET",
+      "conf": 0.996,
+      "box": [
+       1767,
+       1248,
+       1841,
+       1284
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 0.999,
+      "box": [
+       216,
+       1289,
+       304,
+       1327
+      ]
+     },
+     {
+      "text": "DESCRIPTION",
+      "conf": 0.882,
+      "box": [
+       325,
+       1287,
+       553,
+       1327
+      ]
+     },
+     {
+      "text": "CODE",
+      "conf": 1.0,
+      "box": [
+       1066,
+       1289,
+       1163,
+       1327
+      ]
+     },
+     {
+      "text": "QUANTITY",
+      "conf": 1.0,
+      "box": [
+       1287,
+       1289,
+       1462,
+       1332
+      ]
+     },
+     {
+      "text": "COST",
+      "conf": 0.965,
+      "box": [
+       1534,
+       1289,
+       1629,
+       1327
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 0.999,
+      "box": [
+       1689,
+       1289,
+       1841,
+       1327
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.999,
+      "box": [
+       1554,
+       1335,
+       1629,
+       1371
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.999,
+      "box": [
+       1765,
+       1335,
+       1841,
+       1373
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 0.998,
+      "box": [
+       325,
+       1399,
+       542,
+       1439
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.947,
+      "box": [
+       1063,
+       1401,
+       1202,
+       1439
+      ]
+     },
+     {
+      "text": "1.00 LS",
+      "conf": 0.783,
+      "box": [
+       1344,
+       1401,
+       1462,
+       1439
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.991,
+      "box": [
+       1520,
+       1401,
+       1631,
+       1439
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.984,
+      "box": [
+       1729,
+       1400,
+       1845,
+       1450
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       217,
+       1462,
+       241,
+       1500
+      ]
+     },
+     {
+      "text": "10 Gbit /s fibre internet",
+      "conf": 0.605,
+      "box": [
+       325,
+       1455,
+       679,
+       1500
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.693,
+      "box": [
+       1063,
+       1458,
+       1202,
+       1496
+      ]
+     },
+     {
+      "text": "1.00 month(s)",
+      "conf": 0.805,
+      "box": [
+       1241,
+       1459,
+       1460,
+       1499
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.997,
+      "box": [
+       1520,
+       1459,
+       1631,
+       1499
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.991,
+      "box": [
+       1730,
+       1461,
+       1846,
+       1506
+      ]
+     },
+     {
+      "text": "10 August 2025 - Delivery note LS-104782",
+      "conf": 0.78,
+      "box": [
+       214,
+       1508,
+       718,
+       1552
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       217,
+       1567,
+       241,
+       1598
+      ]
+     },
+     {
+      "text": "10 Gbit/s fibre internet",
+      "conf": 0.59,
+      "box": [
+       325,
+       1560,
+       679,
+       1605
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.968,
+      "box": [
+       1066,
+       1564,
+       1202,
+       1602
+      ]
+     },
+     {
+      "text": "3.00 month(s)",
+      "conf": 0.996,
+      "box": [
+       1241,
+       1561,
+       1460,
+       1604
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.994,
+      "box": [
+       1520,
+       1564,
+       1629,
+       1604
+      ]
+     },
+     {
+      "text": "1050.00",
+      "conf": 0.871,
+      "box": [
+       1706,
+       1562,
+       1846,
+       1614
+      ]
+     },
+     {
+      "text": "15 August 2025 - Delivery note LS-919304",
+      "conf": 0.873,
+      "box": [
+       214,
+       1613,
+       720,
+       1655
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.976,
+      "box": [
+       324,
+       1665,
+       812,
+       1714
+      ]
+     },
+     {
+      "text": "SHA-845",
+      "conf": 0.366,
+      "box": [
+       1063,
+       1669,
+       1204,
+       1707
+      ]
+     },
+     {
+      "text": "12.00 month(s)",
+      "conf": 0.941,
+      "box": [
+       1223,
+       1669,
+       1460,
+       1709
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.999,
+      "box": [
+       1538,
+       1669,
+       1631,
+       1707
+      ]
+     },
+     {
+      "text": "822.00",
+      "conf": 0.834,
+      "box": [
+       1730,
+       1671,
+       1841,
+       1713
+      ]
+     },
+     {
+      "text": "14 August 2025 - Delivery note LS-223203",
+      "conf": 0.901,
+      "box": [
+       214,
+       1720,
+       720,
+       1761
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       217,
+       1777,
+       241,
+       1808
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.991,
+      "box": [
+       324,
+       1770,
+       812,
+       1820
+      ]
+     },
+     {
+      "text": "SHA-845",
+      "conf": 0.769,
+      "box": [
+       1066,
+       1774,
+       1204,
+       1812
+      ]
+     },
+     {
+      "text": "6.00 month(s)",
+      "conf": 0.992,
+      "box": [
+       1241,
+       1774,
+       1460,
+       1814
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 1.0,
+      "box": [
+       1538,
+       1774,
+       1629,
+       1812
+      ]
+     },
+     {
+      "text": "8 August 2025 - Delivery note LS-900609",
+      "conf": 0.756,
+      "box": [
+       214,
+       1824,
+       704,
+       1867
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       217,
+       1882,
+       241,
+       1916
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.993,
+      "box": [
+       324,
+       1873,
+       812,
+       1925
+      ]
+     },
+     {
+      "text": "SHA-845",
+      "conf": 1.0,
+      "box": [
+       1063,
+       1879,
+       1204,
+       1917
+      ]
+     },
+     {
+      "text": "2.00 month(s)",
+      "conf": 0.929,
+      "box": [
+       1241,
+       1877,
+       1460,
+       1919
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.999,
+      "box": [
+       1538,
+       1879,
+       1629,
+       1917
+      ]
+     },
+     {
+      "text": "137.00",
+      "conf": 0.996,
+      "box": [
+       1728,
+       1876,
+       1844,
+       1926
+      ]
+     },
+     {
+      "text": "3 August 2025 - Delivery note LS-134336",
+      "conf": 0.629,
+      "box": [
+       214,
+       1929,
+       707,
+       1972
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.998,
+      "box": [
+       324,
+       1979,
+       812,
+       2030
+      ]
+     },
+     {
+      "text": "SHA-845",
+      "conf": 0.964,
+      "box": [
+       1063,
+       1984,
+       1204,
+       2022
+      ]
+     },
+     {
+      "text": "1.00 month(s)",
+      "conf": 0.638,
+      "box": [
+       1241,
+       1982,
+       1460,
+       2024
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.999,
+      "box": [
+       1538,
+       1984,
+       1629,
+       2022
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.997,
+      "box": [
+       1749,
+       1984,
+       1841,
+       2029
+      ]
+     },
+     {
+      "text": "11 August 2025 - Delivery note LS-924332",
+      "conf": 0.613,
+      "box": [
+       214,
+       2034,
+       720,
+       2077
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       217,
+       2090,
+       241,
+       2126
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.995,
+      "box": [
+       324,
+       2086,
+       812,
+       2135
+      ]
+     },
+     {
+      "text": "SHA-845",
+      "conf": 0.987,
+      "box": [
+       1063,
+       2089,
+       1204,
+       2127
+      ]
+     },
+     {
+      "text": "1.00 month(s)",
+      "conf": 0.767,
+      "box": [
+       1241,
+       2087,
+       1460,
+       2129
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.999,
+      "box": [
+       1538,
+       2089,
+       1629,
+       2127
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.891,
+      "box": [
+       1749,
+       2089,
+       1841,
+       2132
+      ]
+     },
+     {
+      "text": "8 August 2025 * Delivery note LS-320048",
+      "conf": 0.608,
+      "box": [
+       214,
+       2141,
+       706,
+       2184
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       218,
+       2198,
+       238,
+       2228
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.827,
+      "box": [
+       324,
+       2191,
+       812,
+       2240
+      ]
+     },
+     {
+      "text": "SHA-845",
+      "conf": 0.987,
+      "box": [
+       1063,
+       2194,
+       1204,
+       2232
+      ]
+     },
+     {
+      "text": "1.00 month(s)",
+      "conf": 0.845,
+      "box": [
+       1241,
+       2192,
+       1460,
+       2234
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.999,
+      "box": [
+       1538,
+       2194,
+       1629,
+       2232
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.977,
+      "box": [
+       1746,
+       2192,
+       1844,
+       2242
+      ]
+     },
+     {
+      "text": "14 August 2025 * Delivery note LS-155245",
+      "conf": 0.514,
+      "box": [
+       214,
+       2246,
+       720,
+       2289
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.997,
+      "box": [
+       216,
+       2299,
+       263,
+       2339
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.952,
+      "box": [
+       325,
+       2299,
+       811,
+       2344
+      ]
+     },
+     {
+      "text": "SHA-845",
+      "conf": 0.99,
+      "box": [
+       1063,
+       2299,
+       1204,
+       2337
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.626,
+      "box": [
+       1241,
+       2301,
+       1314,
+       2337
+      ]
+     },
+     {
+      "text": "month(s)",
+      "conf": 1.0,
+      "box": [
+       1310,
+       2291,
+       1462,
+       2344
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.551,
+      "box": [
+       1538,
+       2301,
+       1629,
+       2339
+      ]
+     },
+     {
+      "text": "68.50",
+      "conf": 0.998,
+      "box": [
+       1749,
+       2299,
+       1841,
+       2344
+      ]
+     },
+     {
+      "text": "6 August 2025 * Delivery note LS-257275",
+      "conf": 0.664,
+      "box": [
+       214,
+       2351,
+       704,
+       2394
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.773,
+      "box": [
+       216,
+       2407,
+       261,
+       2444
+      ]
+     },
+     {
+      "text": "EU",
+      "conf": 0.992,
+      "box": [
+       325,
+       2404,
+       375,
+       2442
+      ]
+     },
+     {
+      "text": "roaming charges",
+      "conf": 1.0,
+      "box": [
+       370,
+       2395,
+       641,
+       2456
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.921,
+      "box": [
+       1063,
+       2404,
+       1202,
+       2442
+      ]
+     },
+     {
+      "text": "1.00 LS",
+      "conf": 0.982,
+      "box": [
+       1344,
+       2404,
+       1462,
+       2444
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.977,
+      "box": [
+       1536,
+       2407,
+       1629,
+       2444
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.905,
+      "box": [
+       1749,
+       2407,
+       1841,
+       2449
+      ]
+     },
+     {
+      "text": "14 August 2025 . Delivery note LS-445495",
+      "conf": 0.88,
+      "box": [
+       214,
+       2456,
+       720,
+       2501
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       216,
+       2509,
+       261,
+       2547
+      ]
+     },
+     {
+      "text": "EU",
+      "conf": 0.991,
+      "box": [
+       325,
+       2509,
+       375,
+       2547
+      ]
+     },
+     {
+      "text": "roaming charges",
+      "conf": 0.988,
+      "box": [
+       369,
+       2500,
+       642,
+       2562
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.999,
+      "box": [
+       1063,
+       2509,
+       1202,
+       2547
+      ]
+     },
+     {
+      "text": "1.00 LS",
+      "conf": 0.594,
+      "box": [
+       1344,
+       2509,
+       1462,
+       2547
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.996,
+      "box": [
+       1536,
+       2509,
+       1629,
+       2550
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.999,
+      "box": [
+       1746,
+       2509,
+       1841,
+       2552
+      ]
+     },
+     {
+      "text": "13 August 2025 . Delivery note LS-530951",
+      "conf": 0.681,
+      "box": [
+       214,
+       2561,
+       718,
+       2603
+      ]
+     },
+     {
+      "text": "Shannon Teelecom Ltd",
+      "conf": 0.957,
+      "box": [
+       215,
+       2636,
+       472,
+       2665
+      ]
+     },
+     {
+      "text": "114 Church Street",
+      "conf": 0.765,
+      "box": [
+       480,
+       2636,
+       682,
+       2665
+      ]
+     },
+     {
+      "text": "Limerick V94 TIPX - Telephone +41 (0/94 981 61 83 . E-mail billing@shannon-teelecom ch",
+      "conf": 0.471,
+      "box": [
+       689,
+       2635,
+       1656,
+       2673
+      ]
+     },
+     {
+      "text": "WMshannon",
+      "conf": 0.384,
+      "box": [
+       1663,
+       2638,
+       1836,
+       2667
+      ]
+     },
+     {
+      "text": "teelecom ch .UIDIVaT: CHE-018,425.020 VAT",
+      "conf": 0.25,
+      "box": [
+       587,
+       2670,
+       1082,
+       2702
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Ecublens VD.",
+      "conf": 0.632,
+      "box": [
+       1092,
+       2670,
+       1466,
+       2702
+      ]
+     },
+     {
+      "text": "your",
+      "conf": 1.0,
+      "box": [
+       415,
+       1160,
+       499,
+       1204
+      ]
+     },
+     {
+      "text": "411.00",
+      "conf": 0.985,
+      "box": [
+       1726,
+       1765,
+       1848,
+       1824
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 2/2",
+     "UNIT NET",
+     "ITEM DESCRIPTION CODE QUANTITY COST AMOUNT",
+     "EUR EUR",
+     "13 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+     "10 August 2025 . Delivery note LS-564910",
+     "14 EU roami ing charges SHA-772 1.00 LS 26.50 26.50",
+     "9 August 2025 - Delivery note LS-889245",
+     "15 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+     "12 August 2025 * Delivery note LS-377139",
+     "16 EU roaming charges SHA-772 1.00 LS 26.50 26.50",
+     "3 August 2025 . Delivery note LS-775414",
+     "TOTAL EXCL. VAT 3463.00 VAT BREAKDOWN",
+     "VAT AMOUNT 280.50 VAT BASE VAT AMOUNT",
+     "8.109 3463.00 280.50",
+     "TOTAL INCL. VAT EUR 3 743.50",
+     "REMIT To",
+     "IBAN: CH39 2169 0862 3517 4294 1",
+     "Thank you for your business.",
+     "Shannon Teelecom Ltd 114 Church Street - Limerick V94 TIPX - Telephone +41 (0/94 981 61 83 Email billing@shannon-teelecom ch - www shannon-",
+     "teelecom ch - Uidivat: ChE-018.425.020 VAT Place ofjurisdiction: Ecublens VD"
+    ],
+    "words": [
+     {
+      "text": "2/2",
+      "conf": 0.932,
+      "box": [
+       1823,
+       82,
+       1868,
+       111
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.978,
+      "box": [
+       1554,
+       198,
+       1643,
+       236
+      ]
+     },
+     {
+      "text": "NET",
+      "conf": 0.997,
+      "box": [
+       1781,
+       200,
+       1855,
+       238
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 0.999,
+      "box": [
+       227,
+       225,
+       318,
+       263
+      ]
+     },
+     {
+      "text": "DESCRIPTION",
+      "conf": 1.0,
+      "box": [
+       339,
+       227,
+       567,
+       265
+      ]
+     },
+     {
+      "text": "CODE",
+      "conf": 1.0,
+      "box": [
+       1077,
+       234,
+       1174,
+       272
+      ]
+     },
+     {
+      "text": "QUANTITY",
+      "conf": 0.999,
+      "box": [
+       1301,
+       236,
+       1474,
+       279
+      ]
+     },
+     {
+      "text": "COST",
+      "conf": 0.956,
+      "box": [
+       1548,
+       241,
+       1643,
+       279
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 0.999,
+      "box": [
+       1701,
+       243,
+       1853,
+       281
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.999,
+      "box": [
+       1567,
+       288,
+       1642,
+       321
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.999,
+      "box": [
+       1776,
+       289,
+       1853,
+       325
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 0.472,
+      "box": [
+       227,
+       337,
+       274,
+       373
+      ]
+     },
+     {
+      "text": "EU",
+      "conf": 0.99,
+      "box": [
+       337,
+       337,
+       389,
+       375
+      ]
+     },
+     {
+      "text": "roaming charges",
+      "conf": 1.0,
+      "box": [
+       381,
+       327,
+       655,
+       392
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.999,
+      "box": [
+       1077,
+       346,
+       1216,
+       384
+      ]
+     },
+     {
+      "text": "1.00 LS",
+      "conf": 0.934,
+      "box": [
+       1356,
+       348,
+       1474,
+       389
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.997,
+      "box": [
+       1550,
+       351,
+       1643,
+       389
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.651,
+      "box": [
+       1759,
+       352,
+       1854,
+       395
+      ]
+     },
+     {
+      "text": "10 August 2025 . Delivery note LS-564910",
+      "conf": 0.82,
+      "box": [
+       226,
+       386,
+       732,
+       435
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       225,
+       442,
+       272,
+       482
+      ]
+     },
+     {
+      "text": "EU roami",
+      "conf": 0.62,
+      "box": [
+       337,
+       442,
+       473,
+       482
+      ]
+     },
+     {
+      "text": "charges",
+      "conf": 1.0,
+      "box": [
+       517,
+       440,
+       652,
+       497
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.901,
+      "box": [
+       1074,
+       448,
+       1214,
+       490
+      ]
+     },
+     {
+      "text": "1.00 LS",
+      "conf": 0.692,
+      "box": [
+       1353,
+       453,
+       1471,
+       491
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.89,
+      "box": [
+       1548,
+       456,
+       1640,
+       494
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.999,
+      "box": [
+       1760,
+       460,
+       1853,
+       505
+      ]
+     },
+     {
+      "text": "9 August 2025 - Delivery note LS-889245",
+      "conf": 0.579,
+      "box": [
+       223,
+       494,
+       715,
+       537
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       225,
+       545,
+       272,
+       585
+      ]
+     },
+     {
+      "text": "EU",
+      "conf": 0.991,
+      "box": [
+       335,
+       547,
+       386,
+       585
+      ]
+     },
+     {
+      "text": "roaming charges",
+      "conf": 0.999,
+      "box": [
+       379,
+       537,
+       650,
+       601
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 1.0,
+      "box": [
+       1072,
+       554,
+       1212,
+       595
+      ]
+     },
+     {
+      "text": "1.00 LS",
+      "conf": 0.838,
+      "box": [
+       1353,
+       558,
+       1471,
+       596
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.999,
+      "box": [
+       1548,
+       561,
+       1640,
+       599
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.986,
+      "box": [
+       1755,
+       561,
+       1855,
+       611
+      ]
+     },
+     {
+      "text": "12 August 2025 * Delivery note LS-377139",
+      "conf": 0.637,
+      "box": [
+       223,
+       599,
+       727,
+       642
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       225,
+       652,
+       270,
+       692
+      ]
+     },
+     {
+      "text": "EU roaming charges",
+      "conf": 1.0,
+      "box": [
+       330,
+       646,
+       651,
+       708
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.673,
+      "box": [
+       1072,
+       661,
+       1211,
+       699
+      ]
+     },
+     {
+      "text": "1.00 LS",
+      "conf": 0.714,
+      "box": [
+       1351,
+       666,
+       1469,
+       704
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.997,
+      "box": [
+       1545,
+       668,
+       1638,
+       706
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.748,
+      "box": [
+       1758,
+       670,
+       1848,
+       713
+      ]
+     },
+     {
+      "text": "3 August 2025 . Delivery note LS-775414",
+      "conf": 0.634,
+      "box": [
+       223,
+       705,
+       711,
+       746
+      ]
+     },
+     {
+      "text": "TOTAL EXCL. VAT",
+      "conf": 0.731,
+      "box": [
+       597,
+       791,
+       861,
+       832
+      ]
+     },
+     {
+      "text": "3463.00",
+      "conf": 0.996,
+      "box": [
+       1162,
+       798,
+       1298,
+       836
+      ]
+     },
+     {
+      "text": "VAT BREAKDOWN",
+      "conf": 0.996,
+      "box": [
+       1365,
+       791,
+       1620,
+       830
+      ]
+     },
+     {
+      "text": "VAT AMOUNT",
+      "conf": 0.869,
+      "box": [
+       597,
+       851,
+       809,
+       891
+      ]
+     },
+     {
+      "text": "280.50",
+      "conf": 0.98,
+      "box": [
+       1184,
+       860,
+       1295,
+       905
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.986,
+      "box": [
+       1418,
+       847,
+       1475,
+       879
+      ]
+     },
+     {
+      "text": "BASE",
+      "conf": 0.998,
+      "box": [
+       1544,
+       850,
+       1621,
+       881
+      ]
+     },
+     {
+      "text": "VAT AMOUNT",
+      "conf": 0.99,
+      "box": [
+       1654,
+       850,
+       1838,
+       883
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.884,
+      "box": [
+       1386,
+       895,
+       1475,
+       927
+      ]
+     },
+     {
+      "text": "3463.00",
+      "conf": 0.973,
+      "box": [
+       1505,
+       898,
+       1621,
+       931
+      ]
+     },
+     {
+      "text": "280.50",
+      "conf": 0.998,
+      "box": [
+       1742,
+       899,
+       1839,
+       935
+      ]
+     },
+     {
+      "text": "TOTAL INCL. VAT",
+      "conf": 0.768,
+      "box": [
+       597,
+       923,
+       898,
+       967
+      ]
+     },
+     {
+      "text": "EUR 3 743.50",
+      "conf": 0.872,
+      "box": [
+       1052,
+       929,
+       1295,
+       971
+      ]
+     },
+     {
+      "text": "REMIT To",
+      "conf": 0.769,
+      "box": [
+       204,
+       1032,
+       377,
+       1073
+      ]
+     },
+     {
+      "text": "IBAN: CH39 2169 0862 3517 4294 1",
+      "conf": 0.825,
+      "box": [
+       202,
+       1082,
+       736,
+       1124
+      ]
+     },
+     {
+      "text": "Thank you for your business.",
+      "conf": 0.847,
+      "box": [
+       202,
+       1162,
+       648,
+       1212
+      ]
+     },
+     {
+      "text": "Shannon Teelecom Ltd",
+      "conf": 0.991,
+      "box": [
+       200,
+       2623,
+       458,
+       2656
+      ]
+     },
+     {
+      "text": "114 Church Street - Limerick V94 TIPX - Telephone +41 (0/94 981 61 83",
+      "conf": 0.554,
+      "box": [
+       465,
+       2626,
+       1225,
+       2668
+      ]
+     },
+     {
+      "text": "Email",
+      "conf": 0.872,
+      "box": [
+       1233,
+       2638,
+       1308,
+       2665
+      ]
+     },
+     {
+      "text": "billing@shannon-teelecom ch - www shannon-",
+      "conf": 0.629,
+      "box": [
+       1305,
+       2634,
+       1823,
+       2677
+      ]
+     },
+     {
+      "text": "teelecom ch - Uidivat: ChE-018.425.020 VAT",
+      "conf": 0.319,
+      "box": [
+       570,
+       2662,
+       1066,
+       2695
+      ]
+     },
+     {
+      "text": "Place ofjurisdiction: Ecublens VD",
+      "conf": 0.479,
+      "box": [
+       1076,
+       2668,
+       1443,
+       2699
+      ]
+     },
+     {
+      "text": "Page",
+      "conf": 0.766,
+      "box": [
+       1764,
+       79,
+       1831,
+       117
+      ]
+     },
+     {
+      "text": "ing",
+      "conf": 1.0,
+      "box": [
+       454,
+       437,
+       530,
+       493
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

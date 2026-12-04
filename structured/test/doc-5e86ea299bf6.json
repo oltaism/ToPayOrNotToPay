@@ -1,0 +1,2021 @@
+{
+ "document": {
+  "id": "doc-5e86ea299bf6",
+  "file": "doc-5e86ea299bf6.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2584,
+     "height": 3446,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2357,
+     "height": 3143,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0032/2025",
+  "issue_date": "2025-04-30",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": "2025-04-30",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "ôtels Léman SA",
+  "address": {
+   "street": "Rue des Moulins 88",
+   "postal_code": "1290",
+   "city": "Versoix",
+   "country": "CH"
+  },
+  "phone": "079 802 81 96",
+  "email": "comptabilite@otels-leman.ch",
+  "website": null,
+  "vat_id": "CHE-263.443.982",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "5.90",
+  "total_including_tax": "5.90",
+  "amount_paid": null,
+  "amount_due": "5.90"
+ },
+ "payment": {
+  "terms": "Conditions de paiement",
+  "iban": "CH7930174569384857391",
+  "bic": null,
+  "bank_name": null,
+  "payee": "ôtels Léman SA",
+  "reference": "297589335245832368181237590",
+  "additional_information": "Facture 0032/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7930174569384857391",
+   "creditor": {
+    "name": "ôtels Léman SA",
+    "street": "Rue des Moulins",
+    "house_number": "88",
+    "postal_code": "1290",
+    "city": "Versoix",
+    "country": "CH"
+   },
+   "amount": "5.90",
+   "currency": "EUR",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "297589335245832368181237590",
+   "message": "Facture 0032/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel 079 802 81 96",
+   "page": 1,
+   "bbox": [
+    1698,
+    602,
+    2014,
+    643
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rue des Moulins 88 1290 Versoix",
+   "page": 1,
+   "bbox": [
+    1503,
+    895,
+    1974,
+    932
+   ]
+  },
+  {
+   "category": "other",
+   "text": "TVA BASE   IMPOSABLE MONTANT DE LA TVA",
+   "page": 1,
+   "bbox": [
+    563,
+    1759,
+    1227,
+    1792
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MONTANT DE LA TVA",
+   "page": 1,
+   "bbox": [
+    530,
+    1935,
+    880,
+    1976
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous remercions de votre confiance.",
+   "page": 1,
+   "bbox": [
+    511,
+    2186,
+    1317,
+    2228
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rue des Moulins 88",
+   "page": 1,
+   "bbox": [
+    512,
+    2825,
+    791,
+    2856
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1262,
+    955,
+    1675,
+    994
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.789,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1263,
+    997,
+    1512,
+    1030
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1262,
+    1033,
+    1470,
+    1074
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1262,
+    1033,
+    1470,
+    1074
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    591,
+    1073,
+    1185,
+    1123
+   ],
+   "raw_text": "NUMÉRO DE FACTURE 0032/2025",
+   "normalized_value": "0032/2025",
+   "confidence": 0.901,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    570,
+    985,
+    1206,
+    1026
+   ],
+   "raw_text": "DATE DE PRESTATION 30.04 .2025",
+   "normalized_value": "2025-04-30",
+   "confidence": 0.758,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    570,
+    985,
+    1206,
+    1026
+   ],
+   "raw_text": "DATE DE PRESTATION 30.04 .2025",
+   "normalized_value": "2025-04-30",
+   "confidence": 0.758,
+   "extraction_method": "label_value:date_dmy ('date de prestation')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    706,
+    604,
+    1056,
+    658
+   ],
+   "raw_text": "ôtels Léman SA",
+   "normalized_value": "ôtels Léman SA",
+   "confidence": 0.863,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    705,
+    659,
+    1045,
+    698
+   ],
+   "raw_text": "Rue des Moulins 88",
+   "normalized_value": "Rue des Moulins 88",
+   "confidence": 0.99,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    705,
+    694,
+    934,
+    735
+   ],
+   "raw_text": "1290 Versoix",
+   "normalized_value": "1290",
+   "confidence": 0.933,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    705,
+    694,
+    934,
+    735
+   ],
+   "raw_text": "1290 Versoix",
+   "normalized_value": "Versoix",
+   "confidence": 0.933,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1698,
+    602,
+    2014,
+    643
+   ],
+   "raw_text": "Tel 079 802 81 96",
+   "normalized_value": "079 802 81 96",
+   "confidence": 0.904,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1356,
+    640,
+    2011,
+    678
+   ],
+   "raw_text": "Courriel comptabilite@otels-leman.ch",
+   "normalized_value": "comptabilite@otels-leman.ch",
+   "confidence": 0.85,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1694,
+    2785,
+    2070,
+    2818
+   ],
+   "raw_text": "Che-263.443.982",
+   "normalized_value": "CHE-263.443.982",
+   "confidence": 0.631,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    245,
+    2167,
+    615,
+    2215
+   ],
+   "raw_text": "CH79 3017 4569 3848 5739 1",
+   "normalized_value": "CH7930174569384857391",
+   "confidence": 0.791,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1329,
+    2266,
+    1792,
+    2320
+   ],
+   "raw_text": "29 75893 35245 83236 81812 37590",
+   "normalized_value": "297589335245832368181237590",
+   "confidence": 0.916,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    511,
+    2105,
+    960,
+    2153
+   ],
+   "raw_text": "Conditions de paiement",
+   "normalized_value": "Conditions de paiement",
+   "confidence": 0.902,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1335,
+    2374,
+    1575,
+    2415
+   ],
+   "raw_text": "Facture 0032/2025",
+   "normalized_value": "Facture 0032/2025",
+   "confidence": 0.996,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    860,
+    2718,
+    1037,
+    2755
+   ],
+   "raw_text": "EUR 5.90",
+   "normalized_value": "5.90",
+   "confidence": 0.996,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    839,
+    2140,
+    1305,
+    2606
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7930174569384857391",
+    "amount": "5.90",
+    "currency": "EUR",
+    "reference": "297589335245832368181237590"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "ôtels Léman SA",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1227,
+    1486,
+    2057,
+    1636
+   ],
+   "raw_text": "TVA LIGNE HOT-110 1.00 pièce(s) 5.90 0 .008 5.90",
+   "normalized_value": "5.90",
+   "confidence": 0.729,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    530,
+    1876,
+    2055,
+    1920
+   ],
+   "raw_text": "SOUS- TOTAL 5.90",
+   "normalized_value": "5.90",
+   "confidence": 0.778,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    530,
+    2000,
+    2052,
+    2046
+   ],
+   "raw_text": "TOTAL À PAYER 5.90 €",
+   "normalized_value": "5.90",
+   "confidence": 0.885,
+   "extraction_method": "label_value ('total a payer')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-5e86ea299bf6.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 29
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 43
+ },
+ "raw_ocr": {
+  "id": "doc-5e86ea299bf6",
+  "file": "doc-5e86ea299bf6.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 / 2",
+     "ôtels Léman SA Tel 079 802 81 96",
+     "Courriel comptabilite@otels-leman.ch",
+     "Rue des Moulins 88 Site WWW.otels-leman. ch",
+     "1290 Versoix",
+     "Suisse",
+     "Btels Leman SA Rue des Moulins 88 1290 Versoix",
+     "RÉF CLIENT 57.655",
+     "Elsinore Research AG",
+     "DATE DE PRESTATION 30.04 .2025 Austrasse 39",
+     "BL No LS-956536 4052 Basel",
+     "NUMÉRO DE FACTURE 0032/2025 Suisse",
+     "DATE DE FACTURATION 07 .05 . 2025",
+     "A PAYER AVANT LE 17.05.2025",
+     "Facture",
+     "PRIX TOTAL",
+     "LIGNE DESCRIPTION RÉF_ QTÉ UNIT TVA LIGNE",
+     "1 Taxe de séjour HOT-110 1.00 pièce(s) 5.90 0 .008 5.90",
+     "25.04 .2025 BL ne LS-747358",
+     "DÉTAIL TVA",
+     "TVA BASE   IMPOSABLE MONTANT DE LA TVA",
+     "0.008 5.90 0.00",
+     "SOUS- TOTAL 5.90",
+     "MONTANT DE LA TVA 0.00",
+     "TOTAL À PAYER 5.90 €",
+     "Conditions de paiement 10 jours net",
+     "Nous vous remercions de votre confiance.",
+     "ôtels Leman SA Tel 079*802*81 96 Ide/tva: Che-263.443.982",
+     "Rue des Moulins 88 Courriel comptabilite@otels-leman.ch",
+     "1290 Versoix Site Mveotels-lenan.ch"
+    ],
+    "words": [
+     {
+      "text": "Page 1 / 2",
+      "conf": 0.944,
+      "box": [
+       1909,
+       418,
+       2073,
+       457
+      ]
+     },
+     {
+      "text": "ôtels Léman SA",
+      "conf": 0.863,
+      "box": [
+       706,
+       604,
+       1056,
+       658
+      ]
+     },
+     {
+      "text": "Tel 079 802 81 96",
+      "conf": 0.904,
+      "box": [
+       1698,
+       602,
+       2014,
+       643
+      ]
+     },
+     {
+      "text": "Courriel",
+      "conf": 1.0,
+      "box": [
+       1356,
+       640,
+       1508,
+       676
+      ]
+     },
+     {
+      "text": "comptabilite@otels-leman.ch",
+      "conf": 0.85,
+      "box": [
+       1518,
+       640,
+       2011,
+       678
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.99,
+      "box": [
+       705,
+       659,
+       1045,
+       698
+      ]
+     },
+     {
+      "text": "Site",
+      "conf": 1.0,
+      "box": [
+       1589,
+       679,
+       1671,
+       712
+      ]
+     },
+     {
+      "text": "WWW.otels-leman. ch",
+      "conf": 0.64,
+      "box": [
+       1680,
+       674,
+       2011,
+       715
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.933,
+      "box": [
+       705,
+       694,
+       934,
+       735
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       706,
+       733,
+       823,
+       766
+      ]
+     },
+     {
+      "text": "Btels Leman SA",
+      "conf": 0.42,
+      "box": [
+       1263,
+       900,
+       1466,
+       928
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.61,
+      "box": [
+       1503,
+       895,
+       1763,
+       928
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.91,
+      "box": [
+       1793,
+       896,
+       1974,
+       932
+      ]
+     },
+     {
+      "text": "RÉF",
+      "conf": 0.993,
+      "box": [
+       718,
+       931,
+       797,
+       975
+      ]
+     },
+     {
+      "text": "CLIENT",
+      "conf": 0.975,
+      "box": [
+       826,
+       936,
+       964,
+       975
+      ]
+     },
+     {
+      "text": "57.655",
+      "conf": 0.996,
+      "box": [
+       996,
+       936,
+       1125,
+       977
+      ]
+     },
+     {
+      "text": "Elsinore",
+      "conf": 0.789,
+      "box": [
+       1262,
+       955,
+       1432,
+       994
+      ]
+     },
+     {
+      "text": "Research AG",
+      "conf": 0.84,
+      "box": [
+       1443,
+       955,
+       1675,
+       994
+      ]
+     },
+     {
+      "text": "DATE",
+      "conf": 0.998,
+      "box": [
+       570,
+       985,
+       665,
+       1026
+      ]
+     },
+     {
+      "text": "DE",
+      "conf": 0.985,
+      "box": [
+       676,
+       986,
+       726,
+       1019
+      ]
+     },
+     {
+      "text": "PRESTATION",
+      "conf": 0.995,
+      "box": [
+       740,
+       985,
+       967,
+       1023
+      ]
+     },
+     {
+      "text": "30.04 .2025",
+      "conf": 0.758,
+      "box": [
+       996,
+       985,
+       1206,
+       1023
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 1.0,
+      "box": [
+       1263,
+       997,
+       1450,
+       1030
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       1465,
+       997,
+       1512,
+       1030
+      ]
+     },
+     {
+      "text": "BL",
+      "conf": 0.999,
+      "box": [
+       847,
+       1033,
+       897,
+       1069
+      ]
+     },
+     {
+      "text": "No",
+      "conf": 0.657,
+      "box": [
+       912,
+       1031,
+       961,
+       1069
+      ]
+     },
+     {
+      "text": "LS-956536",
+      "conf": 0.727,
+      "box": [
+       996,
+       1031,
+       1185,
+       1072
+      ]
+     },
+     {
+      "text": "4052",
+      "conf": 0.996,
+      "box": [
+       1262,
+       1033,
+       1354,
+       1074
+      ]
+     },
+     {
+      "text": "Basel",
+      "conf": 0.997,
+      "box": [
+       1365,
+       1033,
+       1470,
+       1072
+      ]
+     },
+     {
+      "text": "NUMÉRO",
+      "conf": 0.995,
+      "box": [
+       591,
+       1073,
+       731,
+       1121
+      ]
+     },
+     {
+      "text": "DE",
+      "conf": 0.901,
+      "box": [
+       742,
+       1082,
+       794,
+       1120
+      ]
+     },
+     {
+      "text": "FACTURE",
+      "conf": 0.998,
+      "box": [
+       804,
+       1079,
+       961,
+       1117
+      ]
+     },
+     {
+      "text": "0032/2025",
+      "conf": 0.946,
+      "box": [
+       993,
+       1079,
+       1185,
+       1123
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1262,
+       1074,
+       1392,
+       1112
+      ]
+     },
+     {
+      "text": "DATE",
+      "conf": 0.997,
+      "box": [
+       549,
+       1128,
+       643,
+       1169
+      ]
+     },
+     {
+      "text": "DE",
+      "conf": 0.963,
+      "box": [
+       656,
+       1130,
+       708,
+       1169
+      ]
+     },
+     {
+      "text": "FACTURATION",
+      "conf": 0.999,
+      "box": [
+       721,
+       1128,
+       967,
+       1169
+      ]
+     },
+     {
+      "text": "07 .05 . 2025",
+      "conf": 0.65,
+      "box": [
+       993,
+       1128,
+       1206,
+       1169
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.954,
+      "box": [
+       618,
+       1175,
+       639,
+       1210
+      ]
+     },
+     {
+      "text": "PAYER",
+      "conf": 1.0,
+      "box": [
+       656,
+       1176,
+       773,
+       1214
+      ]
+     },
+     {
+      "text": "AVANT",
+      "conf": 0.977,
+      "box": [
+       783,
+       1176,
+       902,
+       1214
+      ]
+     },
+     {
+      "text": "LE",
+      "conf": 0.933,
+      "box": [
+       912,
+       1176,
+       961,
+       1212
+      ]
+     },
+     {
+      "text": "17.05.2025",
+      "conf": 0.993,
+      "box": [
+       993,
+       1173,
+       1206,
+       1214
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 1.0,
+      "box": [
+       504,
+       1328,
+       747,
+       1400
+      ]
+     },
+     {
+      "text": "PRIX",
+      "conf": 1.0,
+      "box": [
+       1707,
+       1448,
+       1799,
+       1489
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 1.0,
+      "box": [
+       1946,
+       1448,
+       2057,
+       1489
+      ]
+     },
+     {
+      "text": "LIGNE",
+      "conf": 1.0,
+      "box": [
+       524,
+       1491,
+       635,
+       1532
+      ]
+     },
+     {
+      "text": "DESCRIPTION",
+      "conf": 0.999,
+      "box": [
+       654,
+       1491,
+       888,
+       1529
+      ]
+     },
+     {
+      "text": "RÉF_",
+      "conf": 0.977,
+      "box": [
+       1226,
+       1482,
+       1302,
+       1530
+      ]
+     },
+     {
+      "text": "QTÉ",
+      "conf": 0.999,
+      "box": [
+       1593,
+       1480,
+       1673,
+       1535
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.999,
+      "box": [
+       1685,
+       1488,
+       1783,
+       1529
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.999,
+      "box": [
+       1857,
+       1488,
+       1928,
+       1527
+      ]
+     },
+     {
+      "text": "LIGNE",
+      "conf": 0.97,
+      "box": [
+       1946,
+       1486,
+       2057,
+       1527
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       529,
+       1601,
+       550,
+       1627
+      ]
+     },
+     {
+      "text": "Taxe",
+      "conf": 1.0,
+      "box": [
+       656,
+       1593,
+       743,
+       1629
+      ]
+     },
+     {
+      "text": "de séjour",
+      "conf": 0.921,
+      "box": [
+       755,
+       1590,
+       949,
+       1638
+      ]
+     },
+     {
+      "text": "HOT-110",
+      "conf": 0.993,
+      "box": [
+       1227,
+       1591,
+       1379,
+       1632
+      ]
+     },
+     {
+      "text": "1.00 pièce(s)",
+      "conf": 0.984,
+      "box": [
+       1396,
+       1585,
+       1666,
+       1636
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.999,
+      "box": [
+       1709,
+       1588,
+       1799,
+       1629
+      ]
+     },
+     {
+      "text": "0 .008",
+      "conf": 0.729,
+      "box": [
+       1814,
+       1588,
+       1931,
+       1629
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.977,
+      "box": [
+       1968,
+       1588,
+       2057,
+       1629
+      ]
+     },
+     {
+      "text": "25.04 .2025",
+      "conf": 0.926,
+      "box": [
+       524,
+       1642,
+       695,
+       1678
+      ]
+     },
+     {
+      "text": "BL",
+      "conf": 0.874,
+      "box": [
+       733,
+       1646,
+       772,
+       1674
+      ]
+     },
+     {
+      "text": "ne",
+      "conf": 0.476,
+      "box": [
+       784,
+       1646,
+       820,
+       1674
+      ]
+     },
+     {
+      "text": "LS-747358",
+      "conf": 0.962,
+      "box": [
+       830,
+       1643,
+       982,
+       1674
+      ]
+     },
+     {
+      "text": "DÉTAIL",
+      "conf": 0.999,
+      "box": [
+       508,
+       1707,
+       625,
+       1745
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.94,
+      "box": [
+       638,
+       1713,
+       699,
+       1744
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.859,
+      "box": [
+       563,
+       1761,
+       621,
+       1792
+      ]
+     },
+     {
+      "text": "BASE   IMPOSABLE",
+      "conf": 0.79,
+      "box": [
+       652,
+       1759,
+       898,
+       1792
+      ]
+     },
+     {
+      "text": "MONTANT DE",
+      "conf": 0.926,
+      "box": [
+       929,
+       1759,
+       1108,
+       1792
+      ]
+     },
+     {
+      "text": "LA",
+      "conf": 0.953,
+      "box": [
+       1118,
+       1761,
+       1157,
+       1790
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.538,
+      "box": [
+       1169,
+       1759,
+       1227,
+       1792
+      ]
+     },
+     {
+      "text": "0.008",
+      "conf": 0.852,
+      "box": [
+       527,
+       1803,
+       625,
+       1839
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.987,
+      "box": [
+       823,
+       1803,
+       899,
+       1839
+      ]
+     },
+     {
+      "text": "0.00",
+      "conf": 0.974,
+      "box": [
+       1150,
+       1804,
+       1227,
+       1835
+      ]
+     },
+     {
+      "text": "SOUS- TOTAL",
+      "conf": 0.778,
+      "box": [
+       530,
+       1882,
+       738,
+       1920
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.999,
+      "box": [
+       1965,
+       1876,
+       2055,
+       1917
+      ]
+     },
+     {
+      "text": "MONTANT",
+      "conf": 0.999,
+      "box": [
+       530,
+       1938,
+       678,
+       1976
+      ]
+     },
+     {
+      "text": "DE",
+      "conf": 0.996,
+      "box": [
+       689,
+       1938,
+       740,
+       1976
+      ]
+     },
+     {
+      "text": "LA TVA",
+      "conf": 0.847,
+      "box": [
+       751,
+       1935,
+       880,
+       1976
+      ]
+     },
+     {
+      "text": "0.00",
+      "conf": 0.997,
+      "box": [
+       1962,
+       1933,
+       2055,
+       1974
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 1.0,
+      "box": [
+       530,
+       2005,
+       649,
+       2046
+      ]
+     },
+     {
+      "text": "À",
+      "conf": 1.0,
+      "box": [
+       665,
+       2001,
+       691,
+       2040
+      ]
+     },
+     {
+      "text": "PAYER",
+      "conf": 1.0,
+      "box": [
+       710,
+       2005,
+       832,
+       2046
+      ]
+     },
+     {
+      "text": "5.90 €",
+      "conf": 0.885,
+      "box": [
+       1909,
+       2000,
+       2052,
+       2041
+      ]
+     },
+     {
+      "text": "Conditions",
+      "conf": 0.999,
+      "box": [
+       511,
+       2110,
+       719,
+       2149
+      ]
+     },
+     {
+      "text": "de paiement",
+      "conf": 0.902,
+      "box": [
+       731,
+       2105,
+       960,
+       2153
+      ]
+     },
+     {
+      "text": "10 jours",
+      "conf": 0.621,
+      "box": [
+       1012,
+       2108,
+       1179,
+       2151
+      ]
+     },
+     {
+      "text": "net",
+      "conf": 1.0,
+      "box": [
+       1192,
+       2110,
+       1260,
+       2146
+      ]
+     },
+     {
+      "text": "Nous",
+      "conf": 0.999,
+      "box": [
+       511,
+       2191,
+       598,
+       2227
+      ]
+     },
+     {
+      "text": "vous",
+      "conf": 0.895,
+      "box": [
+       611,
+       2195,
+       696,
+       2226
+      ]
+     },
+     {
+      "text": "remercions",
+      "conf": 1.0,
+      "box": [
+       710,
+       2189,
+       921,
+       2227
+      ]
+     },
+     {
+      "text": "de",
+      "conf": 1.0,
+      "box": [
+       931,
+       2189,
+       980,
+       2227
+      ]
+     },
+     {
+      "text": "votre",
+      "conf": 1.0,
+      "box": [
+       992,
+       2186,
+       1100,
+       2228
+      ]
+     },
+     {
+      "text": "confiance.",
+      "conf": 0.726,
+      "box": [
+       1111,
+       2186,
+       1317,
+       2224
+      ]
+     },
+     {
+      "text": "ôtels",
+      "conf": 0.981,
+      "box": [
+       512,
+       2793,
+       594,
+       2824
+      ]
+     },
+     {
+      "text": "Leman SA",
+      "conf": 0.915,
+      "box": [
+       603,
+       2793,
+       729,
+       2824
+      ]
+     },
+     {
+      "text": "Tel 079*802*81 96",
+      "conf": 0.22,
+      "box": [
+       967,
+       2790,
+       1232,
+       2821
+      ]
+     },
+     {
+      "text": "Ide/tva: Che-263.443.982",
+      "conf": 0.631,
+      "box": [
+       1694,
+       2785,
+       2070,
+       2818
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.786,
+      "box": [
+       512,
+       2825,
+       791,
+       2856
+      ]
+     },
+     {
+      "text": "Courriel comptabilite@otels-leman.ch",
+      "conf": 0.752,
+      "box": [
+       966,
+       2817,
+       1519,
+       2858
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.714,
+      "box": [
+       509,
+       2857,
+       702,
+       2888
+      ]
+     },
+     {
+      "text": "Site",
+      "conf": 0.999,
+      "box": [
+       967,
+       2857,
+       1038,
+       2886
+      ]
+     },
+     {
+      "text": "Mveotels-lenan.ch",
+      "conf": 0.329,
+      "box": [
+       1045,
+       2855,
+       1321,
+       2886
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Section paiement Compteß Paya588 3848 5739 1",
+     "Récépissé",
+     "ôtels Léman SA",
+     "Compte / Payable Rue des Moulins 88",
+     "CH79 3017 4569 3848 5739 1 CH-1290 Versoix",
+     "ôtels Léman SA",
+     "Rue des Moulins 88 Relérence",
+     "CH-1290 Versoix 29 75893 35245 83236 81812 37590",
+     "29 75893 35245 83236 81812 37590 Reference Informations supplémentaires",
+     "Facture 0032/2025",
+     "Payable par",
+     "Elsinore Research AG Payable par",
+     "Austrasse 39 Elsinore Research AG",
+     "CH-4052 Basel Austrasse 39",
+     "CH-4052 Basel",
+     "Monnaie Montant",
+     "Monnaie Montant",
+     "EUR 5.90",
+     "EUR 5.90",
+     "Point de depôt"
+    ],
+    "words": [
+     {
+      "text": "Section paiement",
+      "conf": 0.916,
+      "box": [
+       831,
+       2055,
+       1113,
+       2109
+      ]
+     },
+     {
+      "text": "Compteß Paya588 3848 5739 1",
+      "conf": 0.166,
+      "box": [
+       1317,
+       2043,
+       1698,
+       2120
+      ]
+     },
+     {
+      "text": "Récépissé",
+      "conf": 0.976,
+      "box": [
+       243,
+       2088,
+       417,
+       2138
+      ]
+     },
+     {
+      "text": "ôtels Léman SA",
+      "conf": 0.541,
+      "box": [
+       1323,
+       2114,
+       1525,
+       2152
+      ]
+     },
+     {
+      "text": "Compte / Payable",
+      "conf": 0.895,
+      "box": [
+       246,
+       2147,
+       434,
+       2178
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.861,
+      "box": [
+       1325,
+       2146,
+       1577,
+       2186
+      ]
+     },
+     {
+      "text": "CH79 3017 4569 3848 5739 1",
+      "conf": 0.791,
+      "box": [
+       245,
+       2167,
+       615,
+       2215
+      ]
+     },
+     {
+      "text": "CH-1290 Versoix",
+      "conf": 0.959,
+      "box": [
+       1327,
+       2182,
+       1546,
+       2222
+      ]
+     },
+     {
+      "text": "ôtels Léman SA",
+      "conf": 0.797,
+      "box": [
+       247,
+       2207,
+       445,
+       2245
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.954,
+      "box": [
+       249,
+       2239,
+       496,
+       2279
+      ]
+     },
+     {
+      "text": "Relérence",
+      "conf": 0.361,
+      "box": [
+       1331,
+       2252,
+       1458,
+       2283
+      ]
+     },
+     {
+      "text": "CH-1290 Versoix",
+      "conf": 0.904,
+      "box": [
+       248,
+       2275,
+       464,
+       2315
+      ]
+     },
+     {
+      "text": "29 75893 35245 83236 81812 37590",
+      "conf": 0.916,
+      "box": [
+       1329,
+       2266,
+       1792,
+       2320
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 0.656,
+      "box": [
+       253,
+       2328,
+       365,
+       2357
+      ]
+     },
+     {
+      "text": "29 75893 35245 83236 81812 37590",
+      "conf": 0.881,
+      "box": [
+       251,
+       2341,
+       704,
+       2391
+      ]
+     },
+     {
+      "text": "Informations supplémentaires",
+      "conf": 0.995,
+      "box": [
+       1331,
+       2331,
+       1697,
+       2383
+      ]
+     },
+     {
+      "text": "Facture 0032/2025",
+      "conf": 0.996,
+      "box": [
+       1335,
+       2374,
+       1575,
+       2415
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.991,
+      "box": [
+       253,
+       2402,
+       386,
+       2439
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       254,
+       2426,
+       528,
+       2469
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.914,
+      "box": [
+       1336,
+       2444,
+       1486,
+       2486
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       257,
+       2465,
+       423,
+       2503
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.936,
+      "box": [
+       1340,
+       2470,
+       1619,
+       2513
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.995,
+      "box": [
+       257,
+       2499,
+       450,
+       2537
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1342,
+       2509,
+       1513,
+       2548
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1343,
+       2543,
+       1541,
+       2582
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 0.999,
+      "box": [
+       857,
+       2677,
+       964,
+       2706
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.936,
+      "box": [
+       973,
+       2675,
+       1077,
+       2703
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 0.903,
+      "box": [
+       265,
+       2702,
+       360,
+       2728
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.991,
+      "box": [
+       378,
+       2699,
+       471,
+       2725
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.997,
+      "box": [
+       860,
+       2724,
+       923,
+       2755
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.996,
+      "box": [
+       974,
+       2718,
+       1037,
+       2754
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.962,
+      "box": [
+       265,
+       2746,
+       331,
+       2777
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 0.977,
+      "box": [
+       378,
+       2738,
+       444,
+       2777
+      ]
+     },
+     {
+      "text": "Point de depôt",
+      "conf": 0.693,
+      "box": [
+       616,
+       2822,
+       775,
+       2853
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

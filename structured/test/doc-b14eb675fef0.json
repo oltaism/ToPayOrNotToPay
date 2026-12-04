@@ -1,0 +1,1166 @@
+{
+ "document": {
+  "id": "doc-b14eb675fef0",
+  "file": "doc-b14eb675fef0.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0005/2025",
+  "issue_date": "2025-08-10",
+  "due_date": "2025-08-20",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Arnold Revision AG",
+  "address": {
+   "street": "Oberdorfstrasse 136",
+   "postal_code": "8840",
+   "city": "Einsiedeln",
+   "country": "CH"
+  },
+  "phone": "096 964 43 82",
+  "email": "rechnungen@arnold-revision.ch",
+  "website": "www.arnold-revision.ch",
+  "vat_id": "CHE-017.290.527",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "z. Hd. Kreditorenbuchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "ARN-640",
+   "description": "Rechtsberatung Vertragsrecht Std.",
+   "quantity": "20.00",
+   "unit": null,
+   "unit_price": "315.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "6300.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "ARN-341",
+   "description": "MWST-Abrechnung g Quartal Psch.",
+   "quantity": "1.00",
+   "unit": null,
+   "unit_price": "665.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "665.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "ARN-657",
+   "description": "Revisionshonorar eingeschränkte Revision Psch.",
+   "quantity": "1.00",
+   "unit": null,
+   "unit_price": "13000.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "13000.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "4",
+   "product_code": "ARN-131",
+   "description": "Lohnabrechnung pro Mitarbeitende Mehrwertsteuer",
+   "quantity": "1.00",
+   "unit": "St",
+   "unit_price": "28.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "28.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "19993.50",
+   "tax_amount": "1619.47"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "19993.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1619.47",
+  "total_including_tax": "21612.97",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH1524231161621803199",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Arnold Revision AG",
+  "reference": "RF66210576237704",
+  "additional_information": "Rechnung 0005/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1524231161621803199",
+   "creditor": {
+    "name": "Arnold Revision AG",
+    "street": "Oberdorfstrasse",
+    "house_number": "136",
+    "postal_code": "8840",
+    "city": "Einsiedeln",
+    "country": "CH"
+   },
+   "amount": "21612.97",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF66210576237704",
+   "message": "Rechnung 0005/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "A r n o l d R e v i s i o n",
+   "page": 1,
+   "bbox": [
+    256,
+    187,
+    692,
+    230
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel. 096 964 43 82",
+   "page": 1,
+   "bbox": [
+    1680,
+    333,
+    1899,
+    357
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Arnold Revision AG · Oberdorfstrasse 136 · 8840 Einsiedeln",
+   "page": 1,
+   "bbox": [
+    1062,
+    533,
+    1619,
+    551
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+   "page": 1,
+   "bbox": [
+    167,
+    1146,
+    1082,
+    1181
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Einsiedeln.",
+   "page": 1,
+   "bbox": [
+    994,
+    2695,
+    1273,
+    2714
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E m p f a n g s s c h e i n",
+   "page": 2,
+   "bbox": [
+    51,
+    1963,
+    313,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Z a h l t e i l",
+   "page": 2,
+   "bbox": [
+    660,
+    1963,
+    773,
+    1988
+   ]
+  },
+  {
+   "category": "other",
+   "text": "K o n t o / Z a h l b a r a n",
+   "page": 2,
+   "bbox": [
+    1163,
+    1969,
+    1379,
+    1988
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H 1 5 2 4 2 3 1 1 6 1 6 2 1 8 0 3 1 9 9",
+   "page": 2,
+   "bbox": [
+    1162,
+    2002,
+    1532,
+    2022
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A r n o l d R e v i s i o n A G",
+   "page": 2,
+   "bbox": [
+    1161,
+    2036,
+    1401,
+    2057
+   ]
+  },
+  {
+   "category": "other",
+   "text": "O b e r d o r f s t r a s s e 1 3 6",
+   "page": 2,
+   "bbox": [
+    1162,
+    2071,
+    1413,
+    2091
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 8 8 4 0 E i n s i e d e l n",
+   "page": 2,
+   "bbox": [
+    1202,
+    2105,
+    1406,
+    2126
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e f e r e n z",
+   "page": 2,
+   "bbox": [
+    1163,
+    2171,
+    1266,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R F 6 6 2 1 0 5 7 6 2 3 7 7 0 4",
+   "page": 2,
+   "bbox": [
+    1163,
+    2204,
+    1437,
+    2224
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Z u s ä t z l i c h e I n f o r m a t i o n e n",
+   "page": 2,
+   "bbox": [
+    1162,
+    2269,
+    1469,
+    2288
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Z a h l b a r d u r c h",
+   "page": 2,
+   "bbox": [
+    49,
+    2281,
+    196,
+    2298
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E l s i n o r e R e s e a r c h A G",
+   "page": 2,
+   "bbox": [
+    51,
+    2312,
+    321,
+    2332
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e c h n u n g 0 0 0 5 / 2 0 2 5",
+   "page": 2,
+   "bbox": [
+    1163,
+    2302,
+    1425,
+    2328
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A u s t r a s s e 3 9",
+   "page": 2,
+   "bbox": [
+    49,
+    2347,
+    210,
+    2367
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H - 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    50,
+    2381,
+    235,
+    2401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    1202,
+    2469,
+    1347,
+    2490
+   ]
+  },
+  {
+   "category": "other",
+   "text": "W ä h r u n g",
+   "page": 2,
+   "bbox": [
+    49,
+    2582,
+    144,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "W ä h r u n g B e t r a g",
+   "page": 2,
+   "bbox": [
+    659,
+    2580,
+    855,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A n n a h m e s t e l l e",
+   "page": 2,
+   "bbox": [
+    403,
+    2719,
+    560,
+    2736
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1063,
+    590,
+    1376,
+    616
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1063,
+    632,
+    1468,
+    667
+   ],
+   "raw_text": "z. Hd. Kreditorenbuchhaltung",
+   "normalized_value": "z. Hd. Kreditorenbuchhaltung",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1062,
+    674,
+    1228,
+    700
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1063,
+    715,
+    1203,
+    741
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1063,
+    715,
+    1203,
+    741
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1064,
+    757,
+    1168,
+    783
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    168,
+    891,
+    795,
+    949
+   ],
+   "raw_text": "Rechnung 0005/2025",
+   "normalized_value": "0005/2025",
+   "confidence": null,
+   "extraction_method": "label_value ('rechnung')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    394,
+    1004,
+    658,
+    1072
+   ],
+   "raw_text": "Rechnungsdatum 10.08.25",
+   "normalized_value": "2025-08-10",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('rechnungsdatum')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    741,
+    1004,
+    874,
+    1072
+   ],
+   "raw_text": "Fällig am 20.08.25",
+   "normalized_value": "2025-08-20",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('fallig am')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    984,
+    134,
+    1420,
+    170
+   ],
+   "raw_text": "Arnold Revision AG",
+   "normalized_value": "Arnold Revision AG",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    985,
+    191,
+    1224,
+    215
+   ],
+   "raw_text": "Oberdorfstrasse 136",
+   "normalized_value": "Oberdorfstrasse 136",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    986,
+    229,
+    1173,
+    252
+   ],
+   "raw_text": "8840 Einsiedeln",
+   "normalized_value": "8840",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    986,
+    229,
+    1173,
+    252
+   ],
+   "raw_text": "8840 Einsiedeln",
+   "normalized_value": "Einsiedeln",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    985,
+    266,
+    1078,
+    289
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1680,
+    333,
+    1899,
+    357
+   ],
+   "raw_text": "Tel. 096 964 43 82",
+   "normalized_value": "096 964 43 82",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1431,
+    371,
+    1898,
+    402
+   ],
+   "raw_text": "rechnungen@arnold-revision.ch",
+   "normalized_value": "rechnungen@arnold-revision.ch",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1580,
+    408,
+    1898,
+    431
+   ],
+   "raw_text": "www.arnold-revision.ch",
+   "normalized_value": "www.arnold-revision.ch",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    793,
+    2696,
+    978,
+    2715
+   ],
+   "raw_text": "CHE-017.290.527",
+   "normalized_value": "CHE-017.290.527",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    185,
+    1292,
+    1882,
+    1327
+   ],
+   "raw_text": "1 Rechtsberatung Vertragsrecht ARN-640 20.00 315.00 / 8.1 % CHF 6 300.00",
+   "normalized_value": "20.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    185,
+    1292,
+    1882,
+    1327
+   ],
+   "raw_text": "1 Rechtsberatung Vertragsrecht ARN-640 20.00 315.00 / 8.1 % CHF 6 300.00",
+   "normalized_value": "315.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    185,
+    1292,
+    1882,
+    1327
+   ],
+   "raw_text": "1 Rechtsberatung Vertragsrecht ARN-640 20.00 315.00 / 8.1 % CHF 6 300.00",
+   "normalized_value": "6300.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    185,
+    1292,
+    1882,
+    1327
+   ],
+   "raw_text": "1 Rechtsberatung Vertragsrecht ARN-640 20.00 315.00 / 8.1 % CHF 6 300.00",
+   "normalized_value": "Rechtsberatung Vertragsrecht Std.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    183,
+    1388,
+    1882,
+    1423
+   ],
+   "raw_text": "2 MWST-Abrechnung g Quartal ARN-341 1.00 665.00 / 8.1 % CHF 665.00",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    183,
+    1388,
+    1882,
+    1423
+   ],
+   "raw_text": "2 MWST-Abrechnung g Quartal ARN-341 1.00 665.00 / 8.1 % CHF 665.00",
+   "normalized_value": "665.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    183,
+    1388,
+    1882,
+    1423
+   ],
+   "raw_text": "2 MWST-Abrechnung g Quartal ARN-341 1.00 665.00 / 8.1 % CHF 665.00",
+   "normalized_value": "665.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    183,
+    1388,
+    1882,
+    1423
+   ],
+   "raw_text": "2 MWST-Abrechnung g Quartal ARN-341 1.00 665.00 / 8.1 % CHF 665.00",
+   "normalized_value": "MWST-Abrechnung g Quartal Psch.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    183,
+    1483,
+    1882,
+    1518
+   ],
+   "raw_text": "3 Revisionshonorar eingeschränkte Revision ARN-657 1.00 13 000.00 / 8.1 % CHF 13 000.00",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    183,
+    1483,
+    1882,
+    1518
+   ],
+   "raw_text": "3 Revisionshonorar eingeschränkte Revision ARN-657 1.00 13 000.00 / 8.1 % CHF 13 000.00",
+   "normalized_value": "13000.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    183,
+    1483,
+    1882,
+    1518
+   ],
+   "raw_text": "3 Revisionshonorar eingeschränkte Revision ARN-657 1.00 13 000.00 / 8.1 % CHF 13 000.00",
+   "normalized_value": "13000.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    183,
+    1483,
+    1882,
+    1518
+   ],
+   "raw_text": "3 Revisionshonorar eingeschränkte Revision ARN-657 1.00 13 000.00 / 8.1 % CHF 13 000.00",
+   "normalized_value": "Revisionshonorar eingeschränkte Revision Psch.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    182,
+    1578,
+    1882,
+    1613
+   ],
+   "raw_text": "4 Lohnabrechnung pro Mitarbeitende ARN-131 1.00 28.50 / St. 8.1 % CHF 28.50",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    182,
+    1578,
+    1882,
+    1613
+   ],
+   "raw_text": "4 Lohnabrechnung pro Mitarbeitende ARN-131 1.00 28.50 / St. 8.1 % CHF 28.50",
+   "normalized_value": "28.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    182,
+    1578,
+    1882,
+    1613
+   ],
+   "raw_text": "4 Lohnabrechnung pro Mitarbeitende ARN-131 1.00 28.50 / St. 8.1 % CHF 28.50",
+   "normalized_value": "28.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    182,
+    1578,
+    1882,
+    1613
+   ],
+   "raw_text": "4 Lohnabrechnung pro Mitarbeitende ARN-131 1.00 28.50 / St. 8.1 % CHF 28.50",
+   "normalized_value": "Lohnabrechnung pro Mitarbeitende Mehrwertsteuer",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    189,
+    1752,
+    724,
+    1772
+   ],
+   "raw_text": "8.1 % 19 993.50 1 619.47",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "19993.50",
+    "tax_amount": "1619.47"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    659,
+    2050,
+    1110,
+    2500
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1524231161621803199",
+    "amount": "21612.97",
+    "currency": "CHF",
+    "reference": "RF66210576237704"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH1524231161621803199",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "RF66210576237704",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Arnold Revision AG",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Rechnung 0005/2025",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    317,
+    1706,
+    472,
+    1772
+   ],
+   "raw_text": "Netto 19 993.50",
+   "normalized_value": "19993.50",
+   "confidence": null,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    515,
+    1704,
+    725,
+    1772
+   ],
+   "raw_text": "Steuerbetrag 1 619.47",
+   "normalized_value": "1619.47",
+   "confidence": null,
+   "extraction_method": "label_value ('steuerbetrag')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    187,
+    1957,
+    1877,
+    1986
+   ],
+   "raw_text": "Total CHF 21 612.97",
+   "normalized_value": "21612.97",
+   "confidence": null,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-b14eb675fef0.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 34
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 25
+   }
+  ],
+  "unassigned_segments": 91
+ },
+ "raw_ocr": {
+  "id": "doc-b14eb675fef0",
+  "file": "doc-b14eb675fef0.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Arnold Revision AG",
+     "Oberdorfstrasse 136",
+     "8840 Einsiedeln",
+     "Schweiz",
+     "Tel. 096 964 43 82",
+     "E-Mail rechnungen@arnold-revision.ch",
+     "W www.arnold-revision.ch",
+     "Arnold Revision AG · Oberdorfstrasse 136 · 8840 Einsiedeln",
+     "Elsinore Research AG",
+     "z. Hd. Kreditorenbuchhaltung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Rechnung 0005/2025",
+     "Beleg-Nr.",
+     "0005/2025",
+     "Rechnungsdatum",
+     "10.08.25",
+     "Fällig am",
+     "20.08.25",
+     "Ihre Bestellung",
+     "26254/96",
+     "Kontakt",
+     "D. Graf",
+     "Periode",
+     "01.07.25 – 31.07.25",
+     "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+     "Pos. Bezeichnung Code Mng. Preis MWST Summe",
+     "1 Rechtsberatung Vertragsrecht ARN-640 20.00 315.00 /",
+     "Std.",
+     "8.1 % CHF 6 300.00",
+     "2 MWST-Abrechnung Quartal ARN-341 1.00 665.00 /",
+     "Psch.",
+     "8.1 % CHF 665.00",
+     "3 Revisionshonorar eingeschränkte Revision ARN-657 1.00 13 000.00 /",
+     "Psch.",
+     "8.1 % CHF 13 000.00",
+     "4 Lohnabrechnung pro Mitarbeitende ARN-131 1.00 28.50 / St. 8.1 % CHF 28.50",
+     "Mehrwertsteuer",
+     "MWST Netto Steuerbetrag",
+     "8.1 % 19 993.50 1 619.47",
+     "Total netto 19 965.00",
+     "Steuerbetrag 1 619.47",
+     "Total CHF 21 612.97",
+     "Freundliche Grüsse",
+     "Arnold Revision",
+     "Arnold Revision AG · Oberdorfstrasse 136 · 8840 Einsiedeln · Tel. 096 964 43 82 · E-Mail rechnungen@arnold-revision.ch · W www.arnold-revision.ch · MWST-Nr.: ",
+     "CHE-017.290.527 · Gerichtsstand ist Einsiedeln."
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "E",
+     "mpfangsschein",
+     "Konto/Zahlbaran",
+     "CH1524231161621803199",
+     "ArnoldRevisionAG",
+     "Oberdorfstrasse136",
+     "CH-8840Einsiedeln",
+     "Referenz",
+     "RF66210576237704",
+     "Zahlbardurch",
+     "ElsinoreResearchAG",
+     "Austrasse39",
+     "CH-4052Basel Währung Betrag CHF 21 61",
+     "2.97",
+     "Annahmestelle",
+     "Zahlteil",
+     "WährungBetrag",
+     "CHF21612.97",
+     "Konto/Zahlbaran",
+     "CH1524231161621803199",
+     "ArnoldRevisionAG",
+     "Oberdorfstrasse136",
+     "CH-8840Einsiedeln",
+     "Referenz",
+     "RF66210576237704",
+     "ZusätzlicheInformationen",
+     "Rechnung0005/2025",
+     "Zahlbardurch",
+     "ElsinoreResearchAG",
+     "Austrasse39",
+     "CH-4052Basel"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

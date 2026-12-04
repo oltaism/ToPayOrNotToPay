@@ -29,8 +29,9 @@ Our code is in `src/invoice` (pipeline) and `src/webapp` (app); notes in `docs/`
 Example of the structured JSON built for one invoice (a training invoice, scanned):
 [docs/example_structured.json](docs/example_structured.json) — invoice, supplier, customer,
 line items, tax summary, totals, payment, validation, the evidence of every value and the raw OCR.
-The outputs for all invoices are not committed; `uv run python -m invoice.structure --ocr
-ocr_output/test --pdfs data/test --out structured/test` rebuilds them.
+The structured JSON of all 200 test invoices is in [structured/test/](structured/test/), one file per
+invoice (same name as the PDF); `uv run python -m invoice.structure --ocr ocr_output/test --pdfs
+data/test --out structured/test` rebuilds it.
 
 ## 🎯 The Challenge
 

@@ -1,0 +1,2567 @@
+{
+ "document": {
+  "id": "doc-671d0566a8e1",
+  "file": "doc-671d0566a8e1.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2532,
+     "height": 3377,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2420,
+     "height": 3226,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2473,
+     "height": 3298,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0057/2025",
+  "issue_date": "2025-11-17",
+  "due_date": "2025-11-27",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "590517",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Dorsaz Talent Sàrl",
+  "address": {
+   "street": "Rue de l'Industrie 20",
+   "postal_code": "1202",
+   "city": "Genève",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": "invoices@dorsaz-talent.ch",
+  "website": null,
+  "vat_id": "CHE-667.635.896",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "8.00 hr DOR-324 Temporary worker, electronics technician",
+   "quantity": "84.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "676.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "8072588",
+     "date": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "2.50 hr 2 DOR-324   Temporary worker, electronics technician",
+   "quantity": "84.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "211.25",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "7243725",
+     "date": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "8.00 hr 3 DOR-324 Temporary worker, electronics technician",
+   "quantity": "84.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "676.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "8214097",
+     "date": "2025-11-15"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "12.00 hr DOR-324 Temporary worker, electronics technician",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "84.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1014.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1305229",
+     "date": "2025-11-15"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "2577.25",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "208.76",
+  "total_including_tax": "667635.896",
+  "amount_paid": null,
+  "amount_due": "667635.896"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH8131731164541365243",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Dorsaz Talent Sàrl",
+  "reference": "065188865350789253813069573",
+  "additional_information": "Invoice 0057/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH8131731164541365243",
+   "creditor": {
+    "name": "Dorsaz Talent Sàrl",
+    "street": "Rue de l'Industrie",
+    "house_number": "20",
+    "postal_code": "1202",
+    "city": "Genève",
+    "country": "CH"
+   },
+   "amount": "2786.01",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "065188865350789253813069573",
+   "message": "Invoice 0057/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "8072588",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "7243725",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "8214097",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +41 41 676 36 34",
+   "page": 1,
+   "bbox": [
+    1653,
+    510,
+    2059,
+    558
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dorsaz Talent Sàrl - Rue de l'Industrie 20 - 1202 Genève",
+   "page": 1,
+   "bbox": [
+    1303,
+    859,
+    1913,
+    900
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VAT rate Net amount",
+   "page": 1,
+   "bbox": [
+    929,
+    2564,
+    1265,
+    2606
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of jurisdiction: Genève:",
+   "page": 1,
+   "bbox": [
+    1798,
+    2730,
+    2139,
+    2778
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telephone +41 41 676 36 34 E-mail invoices@dorsaz-talentch",
+   "page": 1,
+   "bbox": [
+    789,
+    2769,
+    1187,
+    2848
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rue de l'Industrie 20",
+   "page": 1,
+   "bbox": [
+    416,
+    2820,
+    668,
+    2861
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Website WwW dorsaz-talent ch",
+   "page": 1,
+   "bbox": [
+    794,
+    2837,
+    1155,
+    2878
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of jurisdiction: Genève",
+   "page": 2,
+   "bbox": [
+    1721,
+    2702,
+    2062,
+    2740
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Website www dorsaz-talent ch",
+   "page": 2,
+   "bbox": [
+    687,
+    2782,
+    1057,
+    2819
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "84.50 x 8.19 = 692.055, the line shows 676.00",
+    "candidates": [
+     "676.00",
+     "692.055"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "84.50 x 8.19 = 692.055, the line shows 211.25",
+    "candidates": [
+     "211.25",
+     "692.055"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "84.50 x 8.19 = 692.055, the line shows 676.00",
+    "candidates": [
+     "676.00",
+     "692.055"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 2577.25 + tax 208.76 = 2786.01, the invoice shows 667635.896",
+    "candidates": [
+     "667635.896",
+     "2786.01"
+    ]
+   },
+   {
+    "field": "totals.amount_due",
+    "type": "conflict",
+    "severity": "error",
+    "origin": "document",
+    "message": "the payment slip amount 2786.01 differs from the amount due 667635.896",
+    "candidates": [
+     "667635.896",
+     "2786.01"
+    ]
+   },
+   {
+    "field": "totals.amount_due",
+    "type": "conflict",
+    "severity": "error",
+    "origin": "document",
+    "message": "the QR code amount 2786.01 differs from the amount due 667635.896",
+    "candidates": [
+     "667635.896",
+     "2786.01"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1305,
+    930,
+    1668,
+    974
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.736,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1304,
+    981,
+    1657,
+    1032
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.749,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1308,
+    1039,
+    1520,
+    1079
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.951,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1308,
+    1091,
+    1487,
+    1132
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.986,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1308,
+    1091,
+    1487,
+    1132
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.986,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    933,
+    1411,
+    1396,
+    1457
+   ],
+   "raw_text": "Invoice number 0057/2025",
+   "normalized_value": "0057/2025",
+   "confidence": 0.988,
+   "extraction_method": "label_value ('invoice number')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    384,
+    1424,
+    813,
+    1472
+   ],
+   "raw_text": "Date of issue 17.11.2025",
+   "normalized_value": "2025-11-17",
+   "confidence": 0.653,
+   "extraction_method": "label_value:date_dmy ('date of issue')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    387,
+    1485,
+    813,
+    1538
+   ],
+   "raw_text": "Due by 27.11.2025",
+   "normalized_value": "2025-11-27",
+   "confidence": 0.754,
+   "extraction_method": "label_value:date_dmy ('due by')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    387,
+    1598,
+    773,
+    1642
+   ],
+   "raw_text": "Customer number 590517",
+   "normalized_value": "590517",
+   "confidence": 0.859,
+   "extraction_method": "label_value ('customer number')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    410,
+    1911,
+    870,
+    1961
+   ],
+   "raw_text": "8072588",
+   "normalized_value": "8072588",
+   "confidence": 0.772,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    413,
+    2087,
+    871,
+    2132
+   ],
+   "raw_text": "7243725",
+   "normalized_value": "7243725",
+   "confidence": 0.768,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    420,
+    2258,
+    873,
+    2303
+   ],
+   "raw_text": "8214097",
+   "normalized_value": "8214097",
+   "confidence": 0.824,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1138,
+    526,
+    1542,
+    579
+   ],
+   "raw_text": "Dorsaz Talent Sàrl",
+   "normalized_value": "Dorsaz Talent Sàrl",
+   "confidence": 0.972,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1137,
+    593,
+    1438,
+    633
+   ],
+   "raw_text": "Rue de l'Industrie 20",
+   "normalized_value": "Rue de l'Industrie 20",
+   "confidence": 0.867,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1139,
+    646,
+    1333,
+    683
+   ],
+   "raw_text": "1202 Genève",
+   "normalized_value": "1202",
+   "confidence": 0.808,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1139,
+    646,
+    1333,
+    683
+   ],
+   "raw_text": "1202 Genève",
+   "normalized_value": "Genève",
+   "confidence": 0.808,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1589,
+    557,
+    2060,
+    607
+   ],
+   "raw_text": "E-mail invoices@dorsaz-talent.ch",
+   "normalized_value": "invoices@dorsaz-talent.ch",
+   "confidence": 0.88,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1310,
+    2752,
+    1676,
+    2796
+   ],
+   "raw_text": "CHE-667.635.896",
+   "normalized_value": "CHE-667.635.896",
+   "confidence": 0.948,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    410,
+    1911,
+    870,
+    1961
+   ],
+   "raw_text": "12.11.2025 . Dispatch note 8072588",
+   "normalized_value": {
+    "number": "8072588",
+    "date": "2025-11-12"
+   },
+   "confidence": 0.772,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    413,
+    2087,
+    871,
+    2132
+   ],
+   "raw_text": "12.11.2025 Dispatch note 7243725",
+   "normalized_value": {
+    "number": "7243725",
+    "date": "2025-11-12"
+   },
+   "confidence": 0.768,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    420,
+    2258,
+    873,
+    2303
+   ],
+   "raw_text": "15.11.2025 Dispatch note 8214097",
+   "normalized_value": {
+    "number": "8214097",
+    "date": "2025-11-15"
+   },
+   "confidence": 0.824,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    420,
+    2426,
+    880,
+    2476
+   ],
+   "raw_text": "15.11.2025 - Dispatch note 1305229",
+   "normalized_value": {
+    "number": "1305229",
+    "date": "2025-11-15"
+   },
+   "confidence": 0.805,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    1482,
+    1791,
+    2119,
+    1845
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "84.50",
+   "confidence": 0.759,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    1482,
+    1791,
+    2119,
+    1845
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "8.19",
+   "confidence": 0.759,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    1482,
+    1791,
+    2119,
+    1845
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "676.00",
+   "confidence": 0.759,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    1482,
+    1791,
+    2119,
+    1845
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "8.00 hr DOR-324 Temporary worker, electronics technician",
+   "confidence": 0.759,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    1485,
+    1960,
+    2116,
+    2016
+   ],
+   "raw_text": "2.50 hr 84.50 8.19 211.25",
+   "normalized_value": "84.50",
+   "confidence": 0.765,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    1485,
+    1960,
+    2116,
+    2016
+   ],
+   "raw_text": "2.50 hr 84.50 8.19 211.25",
+   "normalized_value": "8.19",
+   "confidence": 0.765,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    1485,
+    1960,
+    2116,
+    2016
+   ],
+   "raw_text": "2.50 hr 84.50 8.19 211.25",
+   "normalized_value": "211.25",
+   "confidence": 0.765,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    1485,
+    1960,
+    2116,
+    2016
+   ],
+   "raw_text": "2.50 hr 84.50 8.19 211.25",
+   "normalized_value": "2.50 hr 2 DOR-324   Temporary worker, electronics technician",
+   "confidence": 0.765,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    1489,
+    2132,
+    2122,
+    2184
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "84.50",
+   "confidence": 0.577,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    1489,
+    2132,
+    2122,
+    2184
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "8.19",
+   "confidence": 0.577,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    1489,
+    2132,
+    2122,
+    2184
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "676.00",
+   "confidence": 0.577,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    1489,
+    2132,
+    2122,
+    2184
+   ],
+   "raw_text": "8.00 hr 84.50 8.19 676.00",
+   "normalized_value": "8.00 hr 3 DOR-324 Temporary worker, electronics technician",
+   "confidence": 0.577,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    1472,
+    2300,
+    2119,
+    2357
+   ],
+   "raw_text": "12.00 hr 84.50 8.1% 1'014.00",
+   "normalized_value": "84.50",
+   "confidence": 0.493,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    1472,
+    2300,
+    2119,
+    2357
+   ],
+   "raw_text": "12.00 hr 84.50 8.1% 1'014.00",
+   "normalized_value": "1014.00",
+   "confidence": 0.493,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    1472,
+    2300,
+    2119,
+    2357
+   ],
+   "raw_text": "12.00 hr 84.50 8.1% 1'014.00",
+   "normalized_value": "12.00 hr DOR-324 Temporary worker, electronics technician",
+   "confidence": 0.493,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 3,
+   "bbox": [
+    1335,
+    2170,
+    1705,
+    2203
+   ],
+   "raw_text": "CH81 3173 1164 5413 6524 3",
+   "normalized_value": "CH8131731164541365243",
+   "confidence": 0.747,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 3,
+   "bbox": [
+    1327,
+    2369,
+    1780,
+    2398
+   ],
+   "raw_text": "06 51888 65350 78925 38130 69573",
+   "normalized_value": "065188865350789253813069573",
+   "confidence": 0.913,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 3,
+   "bbox": [
+    1335,
+    2204,
+    1566,
+    2236
+   ],
+   "raw_text": "Dorsaz Talent Sàrl",
+   "normalized_value": "Dorsaz Talent Sàrl",
+   "confidence": 0.789,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 3,
+   "bbox": [
+    1322,
+    2464,
+    1553,
+    2496
+   ],
+   "raw_text": "Invoice 0057/2025",
+   "normalized_value": "Invoice 0057/2025",
+   "confidence": 0.998,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 3,
+   "bbox": [
+    222,
+    2779,
+    1045,
+    2815
+   ],
+   "raw_text": "CHF 2 786.01 CHF 2 786.01",
+   "normalized_value": "2786.01",
+   "confidence": 0.961,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 3,
+   "bbox": [
+    828,
+    2223,
+    1289,
+    2665
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH8131731164541365243",
+    "amount": "2786.01",
+    "currency": "CHF",
+    "reference": "065188865350789253813069573"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1474,
+    2482,
+    2140,
+    2544
+   ],
+   "raw_text": "Net amount CHF 2'577.25",
+   "normalized_value": "2577.25",
+   "confidence": 0.732,
+   "extraction_method": "label_value ('net amount')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    929,
+    2564,
+    1390,
+    2657
+   ],
+   "raw_text": "VAT rate Net amount 2577.25 208.76",
+   "normalized_value": "208.76",
+   "confidence": 0.987,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1310,
+    2645,
+    1679,
+    2796
+   ],
+   "raw_text": "Total due UIDNAT: CHE-667.635.896 VAT",
+   "normalized_value": "667635.896",
+   "confidence": 0.948,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1310,
+    2645,
+    1679,
+    2796
+   ],
+   "raw_text": "Total due UIDNAT: CHE-667.635.896 VAT",
+   "normalized_value": "667635.896",
+   "confidence": 0.948,
+   "extraction_method": "label_value ('total due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-671d0566a8e1.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 38
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 5
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 43
+ },
+ "raw_ocr": {
+  "id": "doc-671d0566a8e1",
+  "file": "doc-671d0566a8e1.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/3",
+     "Dorsaz Talent Sàrl Telephone +41 41 676 36 34",
+     "E-mail invoices@dorsaz-talent.ch",
+     "Rue de l'Industrie 20 Website www dorsaz-talent.ch",
+     "1202 Genève",
+     "Switzerland",
+     "Dorsaz Talent Sàrl - Rue de l'Industrie 20 - 1202 Genève",
+     "Elsinore Research AG",
+     "Attn: Accounts Payable",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Invoice",
+     "Date of issue 17.11.2025 Invoice number 0057/2025",
+     "Due by 27.11.2025",
+     "Customer number 590517",
+     "Unit VAT Line",
+     "SKU Details Qty Units cost rate total",
+     "Temporary worker, electronics technician 8.00 hr 84.50 8.19 676.00",
+     "DOR-324",
+     "12.11.2025 . Dispatch note 8072588",
+     "DOR-324   Temporary worker, electronics technician 2.50 hr 84.50 8.19 211.25",
+     "2",
+     "12.11.2025 Dispatch note 7243725",
+     "Temporary worker, electronics technician 8.00 hr 84.50 8.19 676.00",
+     "3 DOR-324",
+     "15.11.2025 Dispatch note 8214097",
+     "Temporary worker, electronics technician 12.00 hr 84.50 8.1% 1'014.00",
+     "DOR-324",
+     "15.11.2025 - Dispatch note 1305229",
+     "Net amount CHF 2'577.25",
+     "VAT summary",
+     "VAT rate Net amount Tax Tax 208.76",
+     "8.19 2577.25 208.76 CHF 2'786.01",
+     "Total due",
+     "UIDNAT: CHE-667.635.896 VAT Place of jurisdiction: Genève:",
+     "Dorsaz Talent Sarl Telephone +41 41 676 36 34 E-mail invoices@dorsaz-talentch",
+     "Rue de l'Industrie 20 dorsaz-talent ch",
+     "1202 Geneve Website WwW"
+    ],
+    "words": [
+     {
+      "text": "1/3",
+      "conf": 0.999,
+      "box": [
+       2067,
+       341,
+       2113,
+       368
+      ]
+     },
+     {
+      "text": "Telephone +41 41 676 36 34",
+      "conf": 0.729,
+      "box": [
+       1653,
+       510,
+       2059,
+       558
+      ]
+     },
+     {
+      "text": "Dorsaz Talent Sàrl",
+      "conf": 0.972,
+      "box": [
+       1138,
+       526,
+       1542,
+       579
+      ]
+     },
+     {
+      "text": "E-mail invoices@dorsaz-talent.ch",
+      "conf": 0.88,
+      "box": [
+       1589,
+       557,
+       2060,
+       607
+      ]
+     },
+     {
+      "text": "Rue de l'Industrie 20",
+      "conf": 0.867,
+      "box": [
+       1137,
+       593,
+       1438,
+       633
+      ]
+     },
+     {
+      "text": "Website www dorsaz-talent.ch",
+      "conf": 0.78,
+      "box": [
+       1627,
+       606,
+       2058,
+       651
+      ]
+     },
+     {
+      "text": "1202 Genève",
+      "conf": 0.808,
+      "box": [
+       1139,
+       646,
+       1333,
+       683
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1136,
+       690,
+       1312,
+       730
+      ]
+     },
+     {
+      "text": "Dorsaz Talent Sàrl - Rue de l'Industrie 20 - 1202 Genève",
+      "conf": 0.475,
+      "box": [
+       1303,
+       859,
+       1913,
+       900
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.736,
+      "box": [
+       1305,
+       930,
+       1668,
+       974
+      ]
+     },
+     {
+      "text": "Attn: Accounts Payable",
+      "conf": 0.749,
+      "box": [
+       1304,
+       981,
+       1657,
+       1032
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.951,
+      "box": [
+       1308,
+       1039,
+       1520,
+       1079
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.986,
+      "box": [
+       1308,
+       1091,
+       1487,
+       1132
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1307,
+       1141,
+       1500,
+       1186
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 1.0,
+      "box": [
+       379,
+       1299,
+       607,
+       1368
+      ]
+     },
+     {
+      "text": "Date of issue",
+      "conf": 0.653,
+      "box": [
+       384,
+       1432,
+       599,
+       1472
+      ]
+     },
+     {
+      "text": "17.11.2025",
+      "conf": 0.964,
+      "box": [
+       630,
+       1424,
+       813,
+       1467
+      ]
+     },
+     {
+      "text": "Invoice number",
+      "conf": 1.0,
+      "box": [
+       933,
+       1414,
+       1191,
+       1457
+      ]
+     },
+     {
+      "text": "0057/2025",
+      "conf": 0.988,
+      "box": [
+       1218,
+       1411,
+       1396,
+       1451
+      ]
+     },
+     {
+      "text": "Due by",
+      "conf": 1.0,
+      "box": [
+       387,
+       1493,
+       507,
+       1538
+      ]
+     },
+     {
+      "text": "27.11.2025",
+      "conf": 0.754,
+      "box": [
+       630,
+       1485,
+       813,
+       1525
+      ]
+     },
+     {
+      "text": "Customer number 590517",
+      "conf": 0.859,
+      "box": [
+       387,
+       1598,
+       773,
+       1642
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1736,
+       1659,
+       1816,
+       1699
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1876,
+       1656,
+       1945,
+       1694
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 0.818,
+      "box": [
+       2036,
+       1651,
+       2114,
+       1689
+      ]
+     },
+     {
+      "text": "SKU",
+      "conf": 0.986,
+      "box": [
+       511,
+       1720,
+       588,
+       1760
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       682,
+       1713,
+       811,
+       1758
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 1.0,
+      "box": [
+       1484,
+       1691,
+       1563,
+       1742
+      ]
+     },
+     {
+      "text": "Units",
+      "conf": 0.97,
+      "box": [
+       1575,
+       1685,
+       1678,
+       1733
+      ]
+     },
+     {
+      "text": "cost",
+      "conf": 0.998,
+      "box": [
+       1735,
+       1714,
+       1816,
+       1751
+      ]
+     },
+     {
+      "text": "rate",
+      "conf": 1.0,
+      "box": [
+       1869,
+       1710,
+       1944,
+       1743
+      ]
+     },
+     {
+      "text": "total",
+      "conf": 1.0,
+      "box": [
+       2026,
+       1704,
+       2114,
+       1742
+      ]
+     },
+     {
+      "text": "8.00",
+      "conf": 0.926,
+      "box": [
+       1482,
+       1807,
+       1557,
+       1845
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1578,
+       1805,
+       1619,
+       1838
+      ]
+     },
+     {
+      "text": "84.50",
+      "conf": 0.996,
+      "box": [
+       1720,
+       1799,
+       1816,
+       1837
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.759,
+      "box": [
+       1863,
+       1797,
+       1944,
+       1830
+      ]
+     },
+     {
+      "text": "676.00",
+      "conf": 0.997,
+      "box": [
+       2002,
+       1791,
+       2119,
+       1831
+      ]
+     },
+     {
+      "text": "DOR-324",
+      "conf": 0.999,
+      "box": [
+       512,
+       1828,
+       667,
+       1878
+      ]
+     },
+     {
+      "text": "Temporary worker, electronics technician",
+      "conf": 0.777,
+      "box": [
+       681,
+       1808,
+       1343,
+       1873
+      ]
+     },
+     {
+      "text": "12.11.2025 . Dispatch note 8072588",
+      "conf": 0.772,
+      "box": [
+       410,
+       1911,
+       870,
+       1961
+      ]
+     },
+     {
+      "text": "2.50",
+      "conf": 0.999,
+      "box": [
+       1485,
+       1978,
+       1560,
+       2016
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1581,
+       1977,
+       1622,
+       2010
+      ]
+     },
+     {
+      "text": "84.50",
+      "conf": 0.999,
+      "box": [
+       1722,
+       1971,
+       1821,
+       2011
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.765,
+      "box": [
+       1865,
+       1965,
+       1947,
+       2003
+      ]
+     },
+     {
+      "text": "211.25",
+      "conf": 1.0,
+      "box": [
+       2005,
+       1960,
+       2116,
+       1998
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       418,
+       2017,
+       436,
+       2046
+      ]
+     },
+     {
+      "text": "DOR-324   Temporary worker, electronics technician",
+      "conf": 0.811,
+      "box": [
+       515,
+       1979,
+       1347,
+       2053
+      ]
+     },
+     {
+      "text": "12.11.2025",
+      "conf": 0.987,
+      "box": [
+       413,
+       2095,
+       562,
+       2132
+      ]
+     },
+     {
+      "text": "Dispatch note 7243725",
+      "conf": 0.768,
+      "box": [
+       574,
+       2087,
+       871,
+       2131
+      ]
+     },
+     {
+      "text": "8.00",
+      "conf": 0.996,
+      "box": [
+       1489,
+       2151,
+       1561,
+       2184
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1584,
+       2148,
+       1622,
+       2181
+      ]
+     },
+     {
+      "text": "84.50",
+      "conf": 0.769,
+      "box": [
+       1724,
+       2138,
+       1824,
+       2183
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.577,
+      "box": [
+       1868,
+       2137,
+       1950,
+       2174
+      ]
+     },
+     {
+      "text": "676.00",
+      "conf": 0.613,
+      "box": [
+       2007,
+       2132,
+       2122,
+       2172
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       417,
+       2185,
+       442,
+       2218
+      ]
+     },
+     {
+      "text": "DOR-324",
+      "conf": 0.958,
+      "box": [
+       520,
+       2173,
+       675,
+       2222
+      ]
+     },
+     {
+      "text": "Temporary worker, electronics technician",
+      "conf": 0.808,
+      "box": [
+       689,
+       2151,
+       1351,
+       2219
+      ]
+     },
+     {
+      "text": "15.11.2025",
+      "conf": 0.835,
+      "box": [
+       420,
+       2270,
+       564,
+       2303
+      ]
+     },
+     {
+      "text": "Dispatch note 8214097",
+      "conf": 0.824,
+      "box": [
+       576,
+       2258,
+       873,
+       2303
+      ]
+     },
+     {
+      "text": "12.00",
+      "conf": 0.998,
+      "box": [
+       1472,
+       2319,
+       1565,
+       2357
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1586,
+       2317,
+       1627,
+       2350
+      ]
+     },
+     {
+      "text": "84.50",
+      "conf": 0.999,
+      "box": [
+       1728,
+       2308,
+       1826,
+       2351
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.591,
+      "box": [
+       1868,
+       2306,
+       1953,
+       2343
+      ]
+     },
+     {
+      "text": "1'014.00",
+      "conf": 0.493,
+      "box": [
+       1986,
+       2300,
+       2119,
+       2338
+      ]
+     },
+     {
+      "text": "DOR-324",
+      "conf": 0.996,
+      "box": [
+       527,
+       2348,
+       678,
+       2391
+      ]
+     },
+     {
+      "text": "Temporary worker, electronics technician",
+      "conf": 0.859,
+      "box": [
+       690,
+       2319,
+       1355,
+       2396
+      ]
+     },
+     {
+      "text": "15.11.2025 - Dispatch note 1305229",
+      "conf": 0.805,
+      "box": [
+       420,
+       2426,
+       880,
+       2476
+      ]
+     },
+     {
+      "text": "VAT summary",
+      "conf": 0.799,
+      "box": [
+       908,
+       2518,
+       1099,
+       2548
+      ]
+     },
+     {
+      "text": "Net amount",
+      "conf": 0.986,
+      "box": [
+       1474,
+       2503,
+       1671,
+       2544
+      ]
+     },
+     {
+      "text": "CHF 2'577.25",
+      "conf": 0.732,
+      "box": [
+       1928,
+       2482,
+       2140,
+       2533
+      ]
+     },
+     {
+      "text": "VAT rate",
+      "conf": 0.987,
+      "box": [
+       929,
+       2576,
+       1052,
+       2606
+      ]
+     },
+     {
+      "text": "Net amount",
+      "conf": 0.988,
+      "box": [
+       1084,
+       2564,
+       1265,
+       2602
+      ]
+     },
+     {
+      "text": "Tax",
+      "conf": 0.999,
+      "box": [
+       1330,
+       2558,
+       1392,
+       2595
+      ]
+     },
+     {
+      "text": "Tax",
+      "conf": 1.0,
+      "box": [
+       1475,
+       2576,
+       1537,
+       2609
+      ]
+     },
+     {
+      "text": "208.76",
+      "conf": 0.963,
+      "box": [
+       2026,
+       2551,
+       2140,
+       2591
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.977,
+      "box": [
+       982,
+       2629,
+       1054,
+       2659
+      ]
+     },
+     {
+      "text": "2577.25",
+      "conf": 0.998,
+      "box": [
+       1144,
+       2617,
+       1265,
+       2657
+      ]
+     },
+     {
+      "text": "208.76",
+      "conf": 1.0,
+      "box": [
+       1293,
+       2615,
+       1390,
+       2648
+      ]
+     },
+     {
+      "text": "Total due",
+      "conf": 1.0,
+      "box": [
+       1494,
+       2645,
+       1679,
+       2695
+      ]
+     },
+     {
+      "text": "CHF 2'786.01",
+      "conf": 0.599,
+      "box": [
+       1885,
+       2626,
+       2121,
+       2679
+      ]
+     },
+     {
+      "text": "UIDNAT: CHE-667.635.896 VAT",
+      "conf": 0.948,
+      "box": [
+       1310,
+       2752,
+       1676,
+       2796
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Genève:",
+      "conf": 0.573,
+      "box": [
+       1798,
+       2730,
+       2139,
+       2778
+      ]
+     },
+     {
+      "text": "Telephone +41 41 676 36 34",
+      "conf": 0.984,
+      "box": [
+       789,
+       2769,
+       1133,
+       2819
+      ]
+     },
+     {
+      "text": "Dorsaz Talent Sarl",
+      "conf": 0.624,
+      "box": [
+       416,
+       2791,
+       639,
+       2829
+      ]
+     },
+     {
+      "text": "E-mail invoices@dorsaz-talentch",
+      "conf": 0.986,
+      "box": [
+       792,
+       2800,
+       1187,
+       2848
+      ]
+     },
+     {
+      "text": "Rue de l'Industrie 20",
+      "conf": 0.821,
+      "box": [
+       416,
+       2820,
+       668,
+       2861
+      ]
+     },
+     {
+      "text": "dorsaz-talent ch",
+      "conf": 0.947,
+      "box": [
+       961,
+       2837,
+       1155,
+       2870
+      ]
+     },
+     {
+      "text": "Website WwW",
+      "conf": 0.407,
+      "box": [
+       794,
+       2848,
+       962,
+       2878
+      ]
+     },
+     {
+      "text": "1202 Geneve",
+      "conf": 0.82,
+      "box": [
+       420,
+       2858,
+       579,
+       2891
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/3",
+     "Kind regards",
+     "Dorsaz Talent Sarl Telephone +41 41 676 36 34 UIDNAT: CHE-667.635.896 VAT Place of jurisdiction: Genève",
+     "Rue de l'Industrie 20 E-mail invoices@dorsaz-talent.ch",
+     "1202 Genève Website www dorsaz-talent ch"
+    ],
+    "words": [
+     {
+      "text": "2/3",
+      "conf": 0.636,
+      "box": [
+       2037,
+       310,
+       2084,
+       337
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 0.999,
+      "box": [
+       364,
+       424,
+       574,
+       474
+      ]
+     },
+     {
+      "text": "Talent Sarl",
+      "conf": 0.884,
+      "box": [
+       396,
+       2723,
+       531,
+       2755
+      ]
+     },
+     {
+      "text": "Telephone +41 41 676 36 34",
+      "conf": 0.832,
+      "box": [
+       690,
+       2717,
+       1034,
+       2756
+      ]
+     },
+     {
+      "text": "UIDNAT: CHE-667.635.896 VAT",
+      "conf": 0.954,
+      "box": [
+       1217,
+       2709,
+       1593,
+       2745
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Genève",
+      "conf": 0.957,
+      "box": [
+       1721,
+       2702,
+       2062,
+       2740
+      ]
+     },
+     {
+      "text": "Dorsaz",
+      "conf": 0.999,
+      "box": [
+       305,
+       2728,
+       397,
+       2757
+      ]
+     },
+     {
+      "text": "Rue de l'Industrie 20",
+      "conf": 0.669,
+      "box": [
+       305,
+       2758,
+       559,
+       2790
+      ]
+     },
+     {
+      "text": "E-mail invoices@dorsaz-talent.ch",
+      "conf": 0.896,
+      "box": [
+       690,
+       2750,
+       1087,
+       2786
+      ]
+     },
+     {
+      "text": "1202 Genève",
+      "conf": 0.834,
+      "box": [
+       305,
+       2791,
+       468,
+       2823
+      ]
+     },
+     {
+      "text": "Website www dorsaz-talent ch",
+      "conf": 0.785,
+      "box": [
+       687,
+       2782,
+       1057,
+       2819
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Receipt Payment part Account Payable to",
+     "CH81 3173 1164 5413 6524 3",
+     "Account / Payable to Dorsaz Talent Sàrl",
+     "CH81 3173 1164 5413 6524 3",
+     "Dorsaz Talent Sàrl Rue de lIndustrie 20",
+     "Rue de lIndustrie 20 CH-1202 Genève",
+     "CH-1202 Genève",
+     "Reference",
+     "Reference 06 51888 65350 78925 38130 69573",
+     "06 51888 65350 78925 38130 69573",
+     "Payable by @ Additional information",
+     "Elsinore Research AG Invoice 0057/2025",
+     "Austrasse 39",
+     "CH-4052 Basel Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "CHF 2 786.01 CHF 2 786.01",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       249,
+       2133,
+       379,
+       2178
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.944,
+      "box": [
+       844,
+       2136,
+       1062,
+       2175
+      ]
+     },
+     {
+      "text": "Account",
+      "conf": 1.0,
+      "box": [
+       1338,
+       2139,
+       1442,
+       2169
+      ]
+     },
+     {
+      "text": "Payable to",
+      "conf": 0.858,
+      "box": [
+       1454,
+       2139,
+       1584,
+       2172
+      ]
+     },
+     {
+      "text": "CH81 3173 1164 5413 6524 3",
+      "conf": 0.747,
+      "box": [
+       1335,
+       2170,
+       1705,
+       2203
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.863,
+      "box": [
+       248,
+       2191,
+       468,
+       2221
+      ]
+     },
+     {
+      "text": "Dorsaz Talent Sàrl",
+      "conf": 0.789,
+      "box": [
+       1335,
+       2204,
+       1566,
+       2236
+      ]
+     },
+     {
+      "text": "CH81 3173 1164 5413 6524 3",
+      "conf": 0.851,
+      "box": [
+       245,
+       2219,
+       617,
+       2252
+      ]
+     },
+     {
+      "text": "Rue de lIndustrie 20",
+      "conf": 0.775,
+      "box": [
+       1333,
+       2240,
+       1589,
+       2270
+      ]
+     },
+     {
+      "text": "Dorsaz Talent Sàrl",
+      "conf": 0.966,
+      "box": [
+       242,
+       2253,
+       478,
+       2285
+      ]
+     },
+     {
+      "text": "CH-1202 Genève",
+      "conf": 0.801,
+      "box": [
+       1330,
+       2271,
+       1550,
+       2303
+      ]
+     },
+     {
+      "text": "Rue de lIndustrie 20",
+      "conf": 0.826,
+      "box": [
+       242,
+       2286,
+       499,
+       2319
+      ]
+     },
+     {
+      "text": "CH-1202 Genève",
+      "conf": 0.733,
+      "box": [
+       240,
+       2320,
+       460,
+       2352
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 0.675,
+      "box": [
+       1327,
+       2338,
+       1455,
+       2365
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 0.966,
+      "box": [
+       237,
+       2369,
+       352,
+       2396
+      ]
+     },
+     {
+      "text": "06 51888 65350 78925 38130 69573",
+      "conf": 0.913,
+      "box": [
+       1327,
+       2369,
+       1780,
+       2398
+      ]
+     },
+     {
+      "text": "06 51888 65350 78925 38130 69573",
+      "conf": 0.865,
+      "box": [
+       236,
+       2394,
+       694,
+       2433
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 1.0,
+      "box": [
+       235,
+       2446,
+       357,
+       2476
+      ]
+     },
+     {
+      "text": "@",
+      "conf": 0.344,
+      "box": [
+       856,
+       2426,
+       913,
+       2483
+      ]
+     },
+     {
+      "text": "Additional information",
+      "conf": 0.832,
+      "box": [
+       1325,
+       2433,
+       1592,
+       2463
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.848,
+      "box": [
+       234,
+       2473,
+       510,
+       2510
+      ]
+     },
+     {
+      "text": "Invoice 0057/2025",
+      "conf": 0.998,
+      "box": [
+       1322,
+       2464,
+       1553,
+       2496
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.997,
+      "box": [
+       232,
+       2510,
+       398,
+       2540
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.677,
+      "box": [
+       1320,
+       2528,
+       1455,
+       2561
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.757,
+      "box": [
+       232,
+       2544,
+       424,
+       2574
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.977,
+      "box": [
+       1320,
+       2559,
+       1594,
+       2592
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.704,
+      "box": [
+       1317,
+       2595,
+       1483,
+       2625
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1317,
+       2626,
+       1509,
+       2659
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       221,
+       2739,
+       327,
+       2770
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       338,
+       2740,
+       429,
+       2767
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.986,
+      "box": [
+       819,
+       2737,
+       1038,
+       2770
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.961,
+      "box": [
+       222,
+       2784,
+       285,
+       2813
+      ]
+     },
+     {
+      "text": "2 786.01",
+      "conf": 0.998,
+      "box": [
+       335,
+       2784,
+       450,
+       2813
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.983,
+      "box": [
+       817,
+       2779,
+       885,
+       2815
+      ]
+     },
+     {
+      "text": "2 786.01",
+      "conf": 0.999,
+      "box": [
+       933,
+       2781,
+       1045,
+       2813
+      ]
+     },
+     {
+      "text": "Acceptance point",
+      "conf": 0.853,
+      "box": [
+       535,
+       2871,
+       731,
+       2907
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

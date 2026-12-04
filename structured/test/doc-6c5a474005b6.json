@@ -1,0 +1,1994 @@
+{
+ "document": {
+  "id": "doc-6c5a474005b6",
+  "file": "doc-6c5a474005b6.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0006/2026",
+  "issue_date": null,
+  "due_date": "2026-02-21",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": "93029",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Donau Getränke GmbH",
+  "address": {
+   "street": "Stadtstraße 14",
+   "postal_code": "1100",
+   "city": "Wien",
+   "country": "AT"
+  },
+  "phone": "+43 865 116286",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "35440.00",
+   "tax_amount": "921.44"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "921.44",
+  "total_including_tax": "440.00",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "AT816740867747012926",
+  "bic": "OXVNATED",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "customer_reference",
+   "number": "4586742779",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefon +43 865 116286",
+   "page": 1,
+   "bbox": [
+    1572,
+    280,
+    1971,
+    317
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ausstellungsdatum 1 Februar 2026",
+   "page": 1,
+   "bbox": [
+    155,
+    1079,
+    851,
+    1128
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Geliefert am 20 Januar 2026",
+   "page": 1,
+   "bbox": [
+    1343,
+    1105,
+    1927,
+    1146
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen berechnen wir Ihnen:",
+   "page": 1,
+   "bbox": [
+    155,
+    1243,
+    1148,
+    1297
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON-963 Kaffeebohnen 1 kg",
+   "page": 1,
+   "bbox": [
+    354,
+    1477,
+    868,
+    1526
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1 .000 , 00 Stk",
+   "page": 1,
+   "bbox": [
+    1088,
+    1489,
+    1333,
+    1529
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON- 344 Sandwichplatte, 20 Stück",
+   "page": 1,
+   "bbox": [
+    352,
+    1566,
+    1005,
+    1616
+   ]
+  },
+  {
+   "category": "other",
+   "text": "7 .440 , 00 €",
+   "page": 1,
+   "bbox": [
+    1729,
+    1589,
+    1934,
+    1630
+   ]
+  },
+  {
+   "category": "other",
+   "text": "USt . 2 , 6 %",
+   "page": 1,
+   "bbox": [
+    210,
+    1665,
+    376,
+    1694
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Total exkl USt .",
+   "page": 1,
+   "bbox": [
+    1249,
+    1763,
+    1568,
+    1801
+   ]
+  },
+  {
+   "category": "other",
+   "text": "USt . -Satz Bemessungsgrundlage",
+   "page": 1,
+   "bbox": [
+    498,
+    1800,
+    1017,
+    1842
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Donau Getranke GmbH Telefon +43 865",
+   "page": 1,
+   "bbox": [
+    132,
+    2574,
+    707,
+    2612
+   ]
+  },
+  {
+   "category": "other",
+   "text": "AT81 6740 8677 4701 2926",
+   "page": 1,
+   "bbox": [
+    827,
+    2620,
+    1210,
+    2651
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country AT"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    165,
+    614,
+    568,
+    655
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    164,
+    661,
+    391,
+    710
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    163,
+    719,
+    408,
+    756
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    163,
+    769,
+    365,
+    805
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    163,
+    769,
+    365,
+    805
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    163,
+    821,
+    307,
+    857
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    754,
+    1144,
+    1159,
+    1190
+   ],
+   "raw_text": "Beleg-Nr 0006/2026",
+   "normalized_value": "0006/2026",
+   "confidence": 0.999,
+   "extraction_method": "label_value ('beleg-nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    138,
+    2009,
+    725,
+    2057
+   ],
+   "raw_text": "Fälligkeit: 21 Februar 2026",
+   "normalized_value": "2026-02-21",
+   "confidence": 0.984,
+   "extraction_method": "label_value:date_dmy ('falligkeit')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    901,
+    1095,
+    1292,
+    1135
+   ],
+   "raw_text": "Kundennummer 93029",
+   "normalized_value": "93029",
+   "confidence": 0.967,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    196,
+    1135,
+    707,
+    1179
+   ],
+   "raw_text": "4586742779",
+   "normalized_value": "4586742779",
+   "confidence": 0.919,
+   "extraction_method": "label_value ('ihre referenz')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    987,
+    286,
+    1437,
+    331
+   ],
+   "raw_text": "Donau Getränke GmbH",
+   "normalized_value": "Donau Getränke GmbH",
+   "confidence": 0.974,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    987,
+    340,
+    1242,
+    377
+   ],
+   "raw_text": "Stadtstraße 14",
+   "normalized_value": "Stadtstraße 14",
+   "confidence": 0.995,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    989,
+    387,
+    1156,
+    420
+   ],
+   "raw_text": "1100 Wien",
+   "normalized_value": "1100",
+   "confidence": 0.981,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    989,
+    387,
+    1156,
+    420
+   ],
+   "raw_text": "1100 Wien",
+   "normalized_value": "Wien",
+   "confidence": 0.981,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "AT",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1572,
+    280,
+    1971,
+    317
+   ],
+   "raw_text": "Telefon +43 865 116286",
+   "normalized_value": "+43 865 116286",
+   "confidence": 0.679,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    566,
+    1855,
+    1155,
+    1894
+   ],
+   "raw_text": "2 , 6 % 35 440 , 00 921 , 44",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "35440.00",
+    "tax_amount": "921.44"
+   },
+   "confidence": 0.375,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    827,
+    2620,
+    1210,
+    2651
+   ],
+   "raw_text": "AT81 6740 8677 4701 2926",
+   "normalized_value": "AT816740867747012926",
+   "confidence": 0.74,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    827,
+    2654,
+    1041,
+    2683
+   ],
+   "raw_text": "BIC: OXVNATED",
+   "normalized_value": "OXVNATED",
+   "confidence": 0.993,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1249,
+    1763,
+    1947,
+    1809
+   ],
+   "raw_text": "Total exkl USt . 35 . 440 , 00",
+   "normalized_value": "440.00",
+   "confidence": 0.676,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "921.44",
+   "confidence": null,
+   "extraction_method": "sum of tax_summary"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-6c5a474005b6.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 35
+   }
+  ],
+  "unassigned_segments": 57
+ },
+ "raw_ocr": {
+  "id": "doc-6c5a474005b6",
+  "file": "doc-6c5a474005b6.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/1",
+     "Donau Getränke GmbH Telefon +43 865 116286",
+     "Donau Getränke Stadtstraße 14 Mail infoodonau-getraenke.at",
+     "1100 Wien WWW donau-getraenke at",
+     "Österreich",
+     "Donau Getränke GmbH Stadtstraße 71 4 1100 Nien",
+     "Elsinore Research AG",
+     "Buchhaltung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Rechnung",
+     "Ausstellungsdatum 1 Februar 2026 Kundennummer 93029 Geliefert am 20 Januar 2026",
+     "Ihre Referenz 4586742779 Beleg-Nr 0006/2026",
+     "Für die erbrachten Leistungen berechnen wir Ihnen:",
+     "Position Code Artikelbezeichnung USt .",
+     "Anzahl Stückpreis Gesantpreis",
+     "Satz",
+     "DON-963 Kaffeebohnen 1 kg 1 .000 , 00 Stk 28 , 00 A 28 . 000 , 00 €",
+     "2 DON- 344 Sandwichplatte, 20 Stück 120 , 00 Stk 62 , 00 A 7 .440 , 00 €",
+     "A USt . 2 , 6 %",
+     "Steuerbeträge",
+     "Total exkl USt . 35 . 440 , 00",
+     "USt . -Satz Bemessungsgrundlage USt",
+     "USt 921 , 44",
+     "2 , 6 % 35 440 , 00 921 , 44",
+     "Summe brutto 36.361,44 €",
+     "Fälligkeit: 21 Februar 2026",
+     "Donau Getranke GmbH Telefon +43 865 Konto/ IBAN :",
+     "Stadtstraße 14 116286 AT81 6740 8677 4701 2926 USt-IdNr",
+     "1100 Wien Mail infoodonau- BIC: OXVNATED ATU49467241",
+     "getraenke.at Firmenbuch FN",
+     "351305F",
+     "WwW .donau",
+     "getraenke at"
+    ],
+    "words": [
+     {
+      "text": "1/1",
+      "conf": 0.999,
+      "box": [
+       1919,
+       144,
+       1973,
+       171
+      ]
+     },
+     {
+      "text": "Donau Getränke GmbH",
+      "conf": 0.974,
+      "box": [
+       987,
+       286,
+       1437,
+       331
+      ]
+     },
+     {
+      "text": "Telefon",
+      "conf": 0.996,
+      "box": [
+       1572,
+       280,
+       1705,
+       316
+      ]
+     },
+     {
+      "text": "+43",
+      "conf": 0.679,
+      "box": [
+       1715,
+       288,
+       1774,
+       314
+      ]
+     },
+     {
+      "text": "865",
+      "conf": 1.0,
+      "box": [
+       1786,
+       288,
+       1845,
+       314
+      ]
+     },
+     {
+      "text": "116286",
+      "conf": 1.0,
+      "box": [
+       1857,
+       290,
+       1971,
+       317
+      ]
+     },
+     {
+      "text": "Donau Getränke",
+      "conf": 0.916,
+      "box": [
+       334,
+       332,
+       725,
+       387
+      ]
+     },
+     {
+      "text": "Stadtstraße",
+      "conf": 0.995,
+      "box": [
+       987,
+       340,
+       1191,
+       377
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       1204,
+       347,
+       1242,
+       374
+      ]
+     },
+     {
+      "text": "Mail",
+      "conf": 1.0,
+      "box": [
+       1464,
+       326,
+       1541,
+       356
+      ]
+     },
+     {
+      "text": "infoodonau-getraenke.at",
+      "conf": 0.743,
+      "box": [
+       1554,
+       326,
+       1969,
+       366
+      ]
+     },
+     {
+      "text": "1100",
+      "conf": 0.981,
+      "box": [
+       989,
+       388,
+       1064,
+       417
+      ]
+     },
+     {
+      "text": "Wien",
+      "conf": 1.0,
+      "box": [
+       1075,
+       387,
+       1156,
+       420
+      ]
+     },
+     {
+      "text": "WWW",
+      "conf": 0.285,
+      "box": [
+       1572,
+       382,
+       1632,
+       403
+      ]
+     },
+     {
+      "text": "donau-getraenke",
+      "conf": 1.0,
+      "box": [
+       1641,
+       375,
+       1917,
+       415
+      ]
+     },
+     {
+      "text": "at",
+      "conf": 0.949,
+      "box": [
+       1928,
+       384,
+       1968,
+       410
+      ]
+     },
+     {
+      "text": "Österreich",
+      "conf": 0.999,
+      "box": [
+       985,
+       428,
+       1173,
+       471
+      ]
+     },
+     {
+      "text": "Donau Getränke GmbH",
+      "conf": 0.739,
+      "box": [
+       167,
+       553,
+       438,
+       582
+      ]
+     },
+     {
+      "text": "Stadtstraße",
+      "conf": 0.906,
+      "box": [
+       473,
+       557,
+       632,
+       584
+      ]
+     },
+     {
+      "text": "71 4",
+      "conf": 0.128,
+      "box": [
+       638,
+       563,
+       672,
+       583
+      ]
+     },
+     {
+      "text": "1100 Nien",
+      "conf": 0.587,
+      "box": [
+       708,
+       562,
+       840,
+       589
+      ]
+     },
+     {
+      "text": "Elsinore",
+      "conf": 1.0,
+      "box": [
+       165,
+       614,
+       332,
+       653
+      ]
+     },
+     {
+      "text": "Research",
+      "conf": 1.0,
+      "box": [
+       345,
+       623,
+       509,
+       653
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.998,
+      "box": [
+       523,
+       626,
+       568,
+       655
+      ]
+     },
+     {
+      "text": "Buchhaltung",
+      "conf": 1.0,
+      "box": [
+       164,
+       661,
+       391,
+       710
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 1.0,
+      "box": [
+       163,
+       719,
+       350,
+       756
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       363,
+       724,
+       408,
+       753
+      ]
+     },
+     {
+      "text": "4052",
+      "conf": 1.0,
+      "box": [
+       163,
+       769,
+       250,
+       805
+      ]
+     },
+     {
+      "text": "Basel",
+      "conf": 1.0,
+      "box": [
+       262,
+       774,
+       365,
+       803
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       163,
+       821,
+       307,
+       857
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 0.976,
+      "box": [
+       152,
+       955,
+       431,
+       1039
+      ]
+     },
+     {
+      "text": "Ausstellungsdatum",
+      "conf": 0.999,
+      "box": [
+       155,
+       1079,
+       534,
+       1128
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       550,
+       1094,
+       579,
+       1121
+      ]
+     },
+     {
+      "text": "Februar",
+      "conf": 1.0,
+      "box": [
+       604,
+       1089,
+       752,
+       1127
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 0.985,
+      "box": [
+       767,
+       1096,
+       851,
+       1125
+      ]
+     },
+     {
+      "text": "Kundennummer",
+      "conf": 0.967,
+      "box": [
+       901,
+       1095,
+       1170,
+       1135
+      ]
+     },
+     {
+      "text": "93029",
+      "conf": 1.0,
+      "box": [
+       1185,
+       1103,
+       1292,
+       1135
+      ]
+     },
+     {
+      "text": "Geliefert",
+      "conf": 0.98,
+      "box": [
+       1343,
+       1105,
+       1541,
+       1137
+      ]
+     },
+     {
+      "text": "am",
+      "conf": 0.952,
+      "box": [
+       1560,
+       1115,
+       1610,
+       1139
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.701,
+      "box": [
+       1626,
+       1110,
+       1671,
+       1139
+      ]
+     },
+     {
+      "text": "Januar",
+      "conf": 1.0,
+      "box": [
+       1703,
+       1112,
+       1827,
+       1145
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 1.0,
+      "box": [
+       1843,
+       1115,
+       1927,
+       1146
+      ]
+     },
+     {
+      "text": "Ihre",
+      "conf": 0.919,
+      "box": [
+       196,
+       1137,
+       287,
+       1167
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       302,
+       1135,
+       485,
+       1173
+      ]
+     },
+     {
+      "text": "4586742779",
+      "conf": 1.0,
+      "box": [
+       499,
+       1139,
+       707,
+       1179
+      ]
+     },
+     {
+      "text": "Beleg-Nr",
+      "conf": 0.999,
+      "box": [
+       754,
+       1144,
+       937,
+       1186
+      ]
+     },
+     {
+      "text": "0006/2026",
+      "conf": 0.999,
+      "box": [
+       971,
+       1147,
+       1159,
+       1190
+      ]
+     },
+     {
+      "text": "Für",
+      "conf": 0.929,
+      "box": [
+       155,
+       1245,
+       221,
+       1276
+      ]
+     },
+     {
+      "text": "die erbrachten Leistungen",
+      "conf": 0.968,
+      "box": [
+       233,
+       1243,
+       738,
+       1295
+      ]
+     },
+     {
+      "text": "berechnen",
+      "conf": 1.0,
+      "box": [
+       749,
+       1256,
+       934,
+       1288
+      ]
+     },
+     {
+      "text": "wir",
+      "conf": 0.997,
+      "box": [
+       948,
+       1258,
+       1011,
+       1290
+      ]
+     },
+     {
+      "text": "Ihnen:",
+      "conf": 1.0,
+      "box": [
+       1026,
+       1258,
+       1148,
+       1297
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 0.963,
+      "box": [
+       169,
+       1366,
+       333,
+       1397
+      ]
+     },
+     {
+      "text": "Code",
+      "conf": 1.0,
+      "box": [
+       356,
+       1368,
+       440,
+       1400
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.998,
+      "box": [
+       520,
+       1364,
+       888,
+       1416
+      ]
+     },
+     {
+      "text": "USt .",
+      "conf": 0.846,
+      "box": [
+       1585,
+       1366,
+       1667,
+       1395
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 0.995,
+      "box": [
+       1208,
+       1384,
+       1331,
+       1416
+      ]
+     },
+     {
+      "text": "Stückpreis",
+      "conf": 1.0,
+      "box": [
+       1355,
+       1384,
+       1561,
+       1425
+      ]
+     },
+     {
+      "text": "Gesantpreis",
+      "conf": 0.906,
+      "box": [
+       1712,
+       1392,
+       1935,
+       1431
+      ]
+     },
+     {
+      "text": "Satz",
+      "conf": 0.998,
+      "box": [
+       1603,
+       1415,
+       1688,
+       1448
+      ]
+     },
+     {
+      "text": "DON-963",
+      "conf": 0.733,
+      "box": [
+       354,
+       1480,
+       497,
+       1509
+      ]
+     },
+     {
+      "text": "Kaffeebohnen",
+      "conf": 1.0,
+      "box": [
+       521,
+       1477,
+       766,
+       1520
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       784,
+       1492,
+       802,
+       1515
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.999,
+      "box": [
+       817,
+       1486,
+       868,
+       1526
+      ]
+     },
+     {
+      "text": "1 .000 , 00",
+      "conf": 0.751,
+      "box": [
+       1088,
+       1489,
+       1252,
+       1529
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.999,
+      "box": [
+       1265,
+       1496,
+       1333,
+       1527
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.986,
+      "box": [
+       1514,
+       1501,
+       1559,
+       1532
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1661,
+       1503,
+       1687,
+       1532
+      ]
+     },
+     {
+      "text": "28 . 000 , 00",
+      "conf": 0.74,
+      "box": [
+       1709,
+       1499,
+       1899,
+       1541
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1907,
+       1507,
+       1936,
+       1537
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       168,
+       1568,
+       188,
+       1593
+      ]
+     },
+     {
+      "text": "DON- 344",
+      "conf": 0.789,
+      "box": [
+       352,
+       1569,
+       495,
+       1601
+      ]
+     },
+     {
+      "text": "Sandwichplatte,",
+      "conf": 0.982,
+      "box": [
+       518,
+       1566,
+       820,
+       1616
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       838,
+       1578,
+       883,
+       1610
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 1.0,
+      "box": [
+       897,
+       1575,
+       1005,
+       1613
+      ]
+     },
+     {
+      "text": "120 , 00",
+      "conf": 0.809,
+      "box": [
+       1123,
+       1579,
+       1252,
+       1619
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1264,
+       1584,
+       1334,
+       1620
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.94,
+      "box": [
+       1512,
+       1590,
+       1559,
+       1621
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1658,
+       1592,
+       1685,
+       1621
+      ]
+     },
+     {
+      "text": "7 .440 , 00",
+      "conf": 0.674,
+      "box": [
+       1729,
+       1589,
+       1894,
+       1630
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 1.0,
+      "box": [
+       1907,
+       1597,
+       1934,
+       1626
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.987,
+      "box": [
+       146,
+       1663,
+       173,
+       1690
+      ]
+     },
+     {
+      "text": "USt .",
+      "conf": 0.931,
+      "box": [
+       210,
+       1665,
+       278,
+       1692
+      ]
+     },
+     {
+      "text": "2 , 6 %",
+      "conf": 0.394,
+      "box": [
+       290,
+       1667,
+       376,
+       1694
+      ]
+     },
+     {
+      "text": "Steuerbeträge",
+      "conf": 0.99,
+      "box": [
+       478,
+       1735,
+       727,
+       1776
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.994,
+      "box": [
+       1249,
+       1763,
+       1352,
+       1795
+      ]
+     },
+     {
+      "text": "exkl",
+      "conf": 0.998,
+      "box": [
+       1368,
+       1766,
+       1457,
+       1797
+      ]
+     },
+     {
+      "text": "USt .",
+      "conf": 0.865,
+      "box": [
+       1485,
+       1765,
+       1568,
+       1801
+      ]
+     },
+     {
+      "text": "35 . 440 , 00",
+      "conf": 0.676,
+      "box": [
+       1760,
+       1771,
+       1947,
+       1809
+      ]
+     },
+     {
+      "text": "USt . -Satz",
+      "conf": 0.792,
+      "box": [
+       498,
+       1800,
+       657,
+       1829
+      ]
+     },
+     {
+      "text": "Bemessungsgrundlage",
+      "conf": 0.96,
+      "box": [
+       688,
+       1801,
+       1017,
+       1842
+      ]
+     },
+     {
+      "text": "USt",
+      "conf": 0.999,
+      "box": [
+       1083,
+       1809,
+       1141,
+       1838
+      ]
+     },
+     {
+      "text": "USt",
+      "conf": 0.999,
+      "box": [
+       1249,
+       1832,
+       1317,
+       1863
+      ]
+     },
+     {
+      "text": "921 , 44",
+      "conf": 0.892,
+      "box": [
+       1816,
+       1837,
+       1942,
+       1877
+      ]
+     },
+     {
+      "text": "2 , 6",
+      "conf": 0.635,
+      "box": [
+       566,
+       1855,
+       623,
+       1884
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.375,
+      "box": [
+       630,
+       1857,
+       657,
+       1882
+      ]
+     },
+     {
+      "text": "35",
+      "conf": 1.0,
+      "box": [
+       859,
+       1859,
+       899,
+       1886
+      ]
+     },
+     {
+      "text": "440 , 00",
+      "conf": 0.691,
+      "box": [
+       909,
+       1862,
+       1016,
+       1891
+      ]
+     },
+     {
+      "text": "921 , 44",
+      "conf": 0.702,
+      "box": [
+       1047,
+       1862,
+       1155,
+       1894
+      ]
+     },
+     {
+      "text": "Summe",
+      "conf": 1.0,
+      "box": [
+       1247,
+       1910,
+       1363,
+       1943
+      ]
+     },
+     {
+      "text": "brutto",
+      "conf": 0.876,
+      "box": [
+       1379,
+       1911,
+       1522,
+       1949
+      ]
+     },
+     {
+      "text": "36.361,44",
+      "conf": 0.977,
+      "box": [
+       1689,
+       1912,
+       1902,
+       1960
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.998,
+      "box": [
+       1912,
+       1923,
+       1946,
+       1955
+      ]
+     },
+     {
+      "text": "Fälligkeit:",
+      "conf": 0.999,
+      "box": [
+       138,
+       2009,
+       382,
+       2053
+      ]
+     },
+     {
+      "text": "Februar 2026",
+      "conf": 0.984,
+      "box": [
+       475,
+       2016,
+       725,
+       2057
+      ]
+     },
+     {
+      "text": "Donau",
+      "conf": 0.999,
+      "box": [
+       132,
+       2574,
+       216,
+       2601
+      ]
+     },
+     {
+      "text": "Getranke",
+      "conf": 0.899,
+      "box": [
+       226,
+       2577,
+       356,
+       2603
+      ]
+     },
+     {
+      "text": "GmbH",
+      "conf": 0.888,
+      "box": [
+       365,
+       2579,
+       436,
+       2606
+      ]
+     },
+     {
+      "text": "Telefon",
+      "conf": 0.68,
+      "box": [
+       466,
+       2576,
+       586,
+       2612
+      ]
+     },
+     {
+      "text": "+43",
+      "conf": 0.585,
+      "box": [
+       594,
+       2583,
+       646,
+       2608
+      ]
+     },
+     {
+      "text": "865",
+      "conf": 1.0,
+      "box": [
+       655,
+       2583,
+       707,
+       2610
+      ]
+     },
+     {
+      "text": "Konto/ IBAN :",
+      "conf": 0.695,
+      "box": [
+       826,
+       2586,
+       1016,
+       2615
+      ]
+     },
+     {
+      "text": "Stadtstraße",
+      "conf": 0.999,
+      "box": [
+       132,
+       2607,
+       310,
+       2639
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       320,
+       2611,
+       356,
+       2638
+      ]
+     },
+     {
+      "text": "116286",
+      "conf": 0.999,
+      "box": [
+       468,
+       2615,
+       568,
+       2642
+      ]
+     },
+     {
+      "text": "USt-IdNr",
+      "conf": 0.672,
+      "box": [
+       1683,
+       2602,
+       1815,
+       2629
+      ]
+     },
+     {
+      "text": "AT81",
+      "conf": 0.74,
+      "box": [
+       827,
+       2620,
+       895,
+       2647
+      ]
+     },
+     {
+      "text": "6740",
+      "conf": 1.0,
+      "box": [
+       907,
+       2622,
+       975,
+       2649
+      ]
+     },
+     {
+      "text": "8677",
+      "conf": 0.83,
+      "box": [
+       984,
+       2622,
+       1052,
+       2649
+      ]
+     },
+     {
+      "text": "4701",
+      "conf": 1.0,
+      "box": [
+       1062,
+       2625,
+       1130,
+       2651
+      ]
+     },
+     {
+      "text": "2926",
+      "conf": 0.999,
+      "box": [
+       1140,
+       2625,
+       1210,
+       2651
+      ]
+     },
+     {
+      "text": "1100",
+      "conf": 0.958,
+      "box": [
+       130,
+       2643,
+       200,
+       2667
+      ]
+     },
+     {
+      "text": "Wien",
+      "conf": 0.922,
+      "box": [
+       208,
+       2643,
+       278,
+       2670
+      ]
+     },
+     {
+      "text": "Mail",
+      "conf": 1.0,
+      "box": [
+       466,
+       2645,
+       534,
+       2674
+      ]
+     },
+     {
+      "text": "infoodonau-",
+      "conf": 0.78,
+      "box": [
+       544,
+       2646,
+       723,
+       2682
+      ]
+     },
+     {
+      "text": "BIC:",
+      "conf": 0.993,
+      "box": [
+       827,
+       2654,
+       897,
+       2681
+      ]
+     },
+     {
+      "text": "OXVNATED",
+      "conf": 0.998,
+      "box": [
+       909,
+       2657,
+       1041,
+       2683
+      ]
+     },
+     {
+      "text": "ATU49467241",
+      "conf": 0.96,
+      "box": [
+       1681,
+       2634,
+       1859,
+       2665
+      ]
+     },
+     {
+      "text": "Firmenbuch",
+      "conf": 0.969,
+      "box": [
+       1681,
+       2667,
+       1843,
+       2699
+      ]
+     },
+     {
+      "text": "FN",
+      "conf": 0.997,
+      "box": [
+       1852,
+       2673,
+       1891,
+       2697
+      ]
+     },
+     {
+      "text": "getraenke.at",
+      "conf": 0.989,
+      "box": [
+       465,
+       2680,
+       659,
+       2713
+      ]
+     },
+     {
+      "text": "351305F",
+      "conf": 0.804,
+      "box": [
+       1681,
+       2702,
+       1797,
+       2729
+      ]
+     },
+     {
+      "text": "WwW .donau",
+      "conf": 0.607,
+      "box": [
+       464,
+       2716,
+       625,
+       2743
+      ]
+     },
+     {
+      "text": "getraenke",
+      "conf": 1.0,
+      "box": [
+       465,
+       2748,
+       612,
+       2780
+      ]
+     },
+     {
+      "text": "at",
+      "conf": 0.978,
+      "box": [
+       621,
+       2752,
+       659,
+       2779
+      ]
+     },
+     {
+      "text": "28 ,",
+      "conf": 0.924,
+      "box": [
+       1451,
+       1496,
+       1519,
+       1534
+      ]
+     },
+     {
+      "text": "62 ,",
+      "conf": 0.958,
+      "box": [
+       1448,
+       1584,
+       1518,
+       1626
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 1.0,
+      "box": [
+       397,
+       2014,
+       447,
+       2050
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

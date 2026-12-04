@@ -1,0 +1,5148 @@
+{
+ "document": {
+  "id": "doc-21267c05244a",
+  "file": "doc-21267c05244a.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2555,
+     "height": 3407,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2547,
+     "height": 3397,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2377,
+     "height": 3170,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": "93029",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Donau Getränke GmbH",
+  "address": {
+   "street": "Stadtstraße 14",
+   "postal_code": "1100",
+   "city": "Wien",
+   "country": "AT"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-950.279.642",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": "721.55",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "AT816740867747012926",
+  "bic": "OXVNATED",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "99677-2",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "23705-5",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "84780-4",
+   "date": null
+  },
+  {
+   "type": "customer_reference",
+   "number": "4544887995",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "www . donau- 'getraenke-at",
+   "page": 1,
+   "bbox": [
+    1722,
+    583,
+    2107,
+    634
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Geliefert am 27 . September",
+   "page": 1,
+   "bbox": [
+    1537,
+    1292,
+    2066,
+    1353
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Fur die erbrachten Leistungen",
+   "page": 1,
+   "bbox": [
+    396,
+    1510,
+    965,
+    1571
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Don-383 Gipfeli, 50 Stück",
+   "page": 1,
+   "bbox": [
+    598,
+    1724,
+    1099,
+    1786
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 729 Orangensaft frisch gepresst",
+   "page": 1,
+   "bbox": [
+    602,
+    1797,
+    1298,
+    1871
+   ]
+  },
+  {
+   "category": "other",
+   "text": "16 . Septenber 2025 Lieferschein 99677-2",
+   "page": 1,
+   "bbox": [
+    429,
+    1895,
+    1067,
+    1962
+   ]
+  },
+  {
+   "category": "other",
+   "text": "e Septenber 2025 Lieferachein 50635-6",
+   "page": 1,
+   "bbox": [
+    435,
+    2062,
+    1072,
+    2127
+   ]
+  },
+  {
+   "category": "other",
+   "text": "25 . September 2025 Lleferschein 75083-6",
+   "page": 1,
+   "bbox": [
+    439,
+    2226,
+    1080,
+    2295
+   ]
+  },
+  {
+   "category": "other",
+   "text": "250 , 0o Stk",
+   "page": 1,
+   "bbox": [
+    1373,
+    2277,
+    1572,
+    2322
+   ]
+  },
+  {
+   "category": "other",
+   "text": "21  Septenber 2025 Lieferschein 23705-5",
+   "page": 1,
+   "bbox": [
+    447,
+    2391,
+    1086,
+    2460
+   ]
+  },
+  {
+   "category": "other",
+   "text": "29 * Septenber 2025 Lieferschein 84780-4",
+   "page": 1,
+   "bbox": [
+    453,
+    2555,
+    1088,
+    2624
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mineralwasser 6 X 1.5 1",
+   "page": 1,
+   "bbox": [
+    793,
+    2628,
+    1245,
+    2690
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Getrlnke Gnbk Teleton 483 865",
+   "page": 1,
+   "bbox": [
+    531,
+    2793,
+    1005,
+    2852
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Konto/IBAN At81 6740 8677 4701 2926",
+   "page": 1,
+   "bbox": [
+    1116,
+    2771,
+    1488,
+    2847
+   ]
+  },
+  {
+   "category": "other",
+   "text": "27 . septerber 2025 Licferachein 509963",
+   "page": 2,
+   "bbox": [
+    437,
+    668,
+    1064,
+    709
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 344 Sandwichplatte, 20 Stuck",
+   "page": 2,
+   "bbox": [
+    612,
+    749,
+    1239,
+    798
+   ]
+  },
+  {
+   "category": "other",
+   "text": "27 Septenber 2025 Leferechein 8184728",
+   "page": 2,
+   "bbox": [
+    433,
+    831,
+    1064,
+    871
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON =344 Sandwichplatte, 20 Stück",
+   "page": 2,
+   "bbox": [
+    611,
+    909,
+    1236,
+    966
+   ]
+  },
+  {
+   "category": "other",
+   "text": "26 , septenber 2025 Lieferschein 3267923",
+   "page": 2,
+   "bbox": [
+    430,
+    994,
+    1062,
+    1035
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON - 344 Sandwichplatte, 20 Stuck",
+   "page": 2,
+   "bbox": [
+    607,
+    1075,
+    1235,
+    1126
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22 * Septenber 2025",
+   "page": 2,
+   "bbox": [
+    430,
+    1160,
+    708,
+    1191
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 344 Sandwichplatte, 20 Stück",
+   "page": 2,
+   "bbox": [
+    605,
+    1239,
+    1233,
+    1288
+   ]
+  },
+  {
+   "category": "other",
+   "text": "6 .200 ,00 €",
+   "page": 2,
+   "bbox": [
+    1928,
+    1266,
+    2125,
+    1308
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22 * septenber 2025 Lieferachein 36840-0",
+   "page": 2,
+   "bbox": [
+    427,
+    1321,
+    1059,
+    1362
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 506 Gruyère AOP",
+   "page": 2,
+   "bbox": [
+    604,
+    1403,
+    984,
+    1447
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22. septenber 2025 Lieferachein 1054623",
+   "page": 2,
+   "bbox": [
+    420,
+    1482,
+    1056,
+    1526
+   ]
+  },
+  {
+   "category": "other",
+   "text": "B 69 .440 ,00 C",
+   "page": 2,
+   "bbox": [
+    1861,
+    1594,
+    2125,
+    1634
+   ]
+  },
+  {
+   "category": "other",
+   "text": "25 . septenber 2025 Lieterechein 1678228",
+   "page": 2,
+   "bbox": [
+    419,
+    1650,
+    1053,
+    1688
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON - 506 Gruyère AOP",
+   "page": 2,
+   "bbox": [
+    598,
+    1732,
+    978,
+    1778
+   ]
+  },
+  {
+   "category": "other",
+   "text": "4 ,200 , 00 C",
+   "page": 2,
+   "bbox": [
+    1926,
+    1758,
+    2125,
+    1801
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17sepeenber 2025 Liererachein 9937820",
+   "page": 2,
+   "bbox": [
+    420,
+    1818,
+    1054,
+    1855
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1S . septenber 2025 Lleferschein 1444029",
+   "page": 2,
+   "bbox": [
+    414,
+    1981,
+    1051,
+    2020
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 652 Servicepersonal Anlass",
+   "page": 2,
+   "bbox": [
+    593,
+    2062,
+    1188,
+    2113
+   ]
+  },
+  {
+   "category": "other",
+   "text": "26 < September 2025 Lieterschein 6242028",
+   "page": 2,
+   "bbox": [
+    412,
+    2146,
+    1048,
+    2186
+   ]
+  },
+  {
+   "category": "other",
+   "text": "5 .580 , 00 €",
+   "page": 2,
+   "bbox": [
+    1923,
+    2251,
+    2123,
+    2294
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15 . sepcenber 2025",
+   "page": 2,
+   "bbox": [
+    412,
+    2315,
+    692,
+    2346
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON - 652 Servicepersonal Anlass",
+   "page": 2,
+   "bbox": [
+    588,
+    2396,
+    1182,
+    2442
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON= 591 Frischgemüse Saisonmix",
+   "page": 2,
+   "bbox": [
+    585,
+    2561,
+    1183,
+    2611
+   ]
+  },
+  {
+   "category": "other",
+   "text": "6 .500 , 00 C",
+   "page": 2,
+   "bbox": [
+    1920,
+    2584,
+    2123,
+    2626
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Donau Getranke Gabh relefon 443865",
+   "page": 2,
+   "bbox": [
+    388,
+    2761,
+    949,
+    2797
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ar81 6760 86776701 2926",
+   "page": 2,
+   "bbox": [
+    1062,
+    2806,
+    1435,
+    2839
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Total exkl USt .",
+   "page": 3,
+   "bbox": [
+    1348,
+    429,
+    1656,
+    468
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Falligkeit: 21 . Oktober 2025",
+   "page": 3,
+   "bbox": [
+    286,
+    696,
+    856,
+    743
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Donau Getranke GabM releron 343 865",
+   "page": 3,
+   "bbox": [
+    348,
+    2658,
+    908,
+    2705
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country AT"
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    370,
+    908,
+    768,
+    962
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.873,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    374,
+    966,
+    597,
+    1011
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    374,
+    1017,
+    617,
+    1061
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    380,
+    1065,
+    581,
+    1107
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    380,
+    1065,
+    581,
+    1107
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    379,
+    1118,
+    525,
+    1161
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    775,
+    1319,
+    1494,
+    1394
+   ],
+   "raw_text": "1 . Oktober 2025 Kundennummer 93029",
+   "normalized_value": "93029",
+   "confidence": 0.908,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    429,
+    1895,
+    1067,
+    1962
+   ],
+   "raw_text": "99677-2",
+   "normalized_value": "99677-2",
+   "confidence": 0.11,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    447,
+    2391,
+    1086,
+    2460
+   ],
+   "raw_text": "23705-5",
+   "normalized_value": "23705-5",
+   "confidence": 0.375,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    453,
+    2555,
+    1088,
+    2624
+   ],
+   "raw_text": "84780-4",
+   "normalized_value": "84780-4",
+   "confidence": 0.103,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    525,
+    1396,
+    1024,
+    1457
+   ],
+   "raw_text": "4544887995",
+   "normalized_value": "4544887995",
+   "confidence": 0.766,
+   "extraction_method": "label_value ('ihre referenz')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1158,
+    527,
+    2105,
+    596
+   ],
+   "raw_text": "Donau Getränke GmbH Mail infoedonau-getraenke-at",
+   "normalized_value": "Donau Getränke GmbH",
+   "confidence": 0.831,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1156,
+    595,
+    1408,
+    640
+   ],
+   "raw_text": "Stadtstraße 14",
+   "normalized_value": "Stadtstraße 14",
+   "confidence": 0.34,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1158,
+    643,
+    1323,
+    684
+   ],
+   "raw_text": "1100 Wien",
+   "normalized_value": "1100",
+   "confidence": 0.93,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1158,
+    643,
+    1323,
+    684
+   ],
+   "raw_text": "1100 Wien",
+   "normalized_value": "Wien",
+   "confidence": 0.93,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "AT",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1565,
+    2772,
+    1875,
+    2817
+   ],
+   "raw_text": "CHE-950.279.642",
+   "normalized_value": "CHE-950.279.642",
+   "confidence": 0.201,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    1116,
+    2771,
+    1488,
+    2847
+   ],
+   "raw_text": "AT81 6740 8677 4701 2926",
+   "normalized_value": "AT816740867747012926",
+   "confidence": 0.181,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    1118,
+    2835,
+    1332,
+    2879
+   ],
+   "raw_text": "BIC: OXVNATED",
+   "normalized_value": "OXVNATED",
+   "confidence": 0.346,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 3,
+   "bbox": [
+    1348,
+    425,
+    2009,
+    468
+   ],
+   "raw_text": "Total exkl USt . 108 . 721,55",
+   "normalized_value": "721.55",
+   "confidence": 0.791,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-21267c05244a.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 52
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 39
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 15
+   }
+  ],
+  "unassigned_segments": 224
+ },
+ "raw_ocr": {
+  "id": "doc-21267c05244a",
+  "file": "doc-21267c05244a.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/3",
+     "Telecon 443 865*116286",
+     "Donau Getränke GmbH Mail infoedonau-getraenke-at",
+     "Stadtstraße 14 www . donau- 'getraenke-at",
+     "Donau Getränke 1100 Wien",
+     "Osterreich",
+     "Stadtetrade 26 1100 5in",
+     "Donau Cefranke Ceok",
+     "Elsinore Research AG",
+     "Buchhaltung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Rechnung",
+     "Kundennummer 93029 Geliefert am 27 . September",
+     "Ausstellungsdatum 1 . Oktober 2025",
+     "2025 Ihre Referenz 4544887995",
+     "die erbrachten Leistungen berechnen wir Ihnen:",
+     "Fur USt . Gesantpreis",
+     "Anzahl Stuckpreis Satz",
+     "Artikelbezeichnung",
+     "Position Code",
+     "52,00 B 780 ,00 C",
+     "15 ,00 Stk",
+     "Don-383 Gipfeli, 50 Stück",
+     "5,15 B 128 , 75 €",
+     "Orangensaft frisch gepresst 25 , 00 1",
+     "DON = 729",
+     "2",
+     "16 . Septenber 2025 Lieferschein 99677-2 5,15 B 1.030,00 €",
+     "Orangensaft frisch gepresst 200 , 00 1",
+     "DON = 729",
+     "Septenber 2025 Lieferachein 50635-6 B 1.230,00 C",
+     "e 60,00 Stk 20 , 50",
+     "Mineralwasser 6 X 1.5 1",
+     "DON-983",
+     "September 2025 Lleferschein 75083-6 5.125,00 C",
+     "25 . 0o Stk 20,50 3",
+     "Mineralwasser 6 x 1.5 1 250 ,",
+     "DON-983",
+     "Septenber 2025 Lieferschein 23705-5 20, 50 B 82 ,00 C",
+     "21  4 ,00 Stk",
+     "Mineralwasser 6 X 1.5 1",
+     "DON- 983",
+     "Septenber 2025 Lieferschein 84780-4 B 984 , 00 €",
+     "29 * 48 ,00 Stk 20, 50",
+     "Mineralwasser 6 X 1.5 1",
+     "DON-983",
+     "UsteIdNr",
+     "UID (CK) : AIU49467241",
+     "Getrlnke Gnbk Teleton 483 865 Konto/IBAN At81 6740 8677 4701 2926 CHE-950.279.642 NXSI Firnenbuch FN",
+     "Stadtetrape Donau 14 116286 BIC: OXVNATED 251J0SF",
+     "Marl Incoddonau",
+     "1100 Nien getraenke.at",
+     "H  donaus",
+     "getraenke OC"
+    ],
+    "words": [
+     {
+      "text": "1/3",
+      "conf": 0.882,
+      "box": [
+       2049,
+       361,
+       2093,
+       381
+      ]
+     },
+     {
+      "text": "Telecon",
+      "conf": 0.628,
+      "box": [
+       1717,
+       509,
+       1847,
+       542
+      ]
+     },
+     {
+      "text": "443",
+      "conf": 0.112,
+      "box": [
+       1856,
+       506,
+       1913,
+       534
+      ]
+     },
+     {
+      "text": "865*116286",
+      "conf": 0.499,
+      "box": [
+       1924,
+       494,
+       2104,
+       532
+      ]
+     },
+     {
+      "text": "Donau",
+      "conf": 0.98,
+      "box": [
+       1158,
+       554,
+       1287,
+       587
+      ]
+     },
+     {
+      "text": "Getränke GmbH",
+      "conf": 0.978,
+      "box": [
+       1284,
+       527,
+       1595,
+       590
+      ]
+     },
+     {
+      "text": "Mail infoedonau-getraenke-at",
+      "conf": 0.831,
+      "box": [
+       1612,
+       536,
+       2105,
+       596
+      ]
+     },
+     {
+      "text": "Stadtstraße",
+      "conf": 0.983,
+      "box": [
+       1156,
+       597,
+       1359,
+       640
+      ]
+     },
+     {
+      "text": "www . donau-",
+      "conf": 0.263,
+      "box": [
+       1722,
+       598,
+       1898,
+       634
+      ]
+     },
+     {
+      "text": "'getraenke-at",
+      "conf": 0.573,
+      "box": [
+       1889,
+       583,
+       2107,
+       631
+      ]
+     },
+     {
+      "text": "Donau Getränke",
+      "conf": 0.992,
+      "box": [
+       520,
+       615,
+       910,
+       688
+      ]
+     },
+     {
+      "text": "1100 Wien",
+      "conf": 0.93,
+      "box": [
+       1158,
+       643,
+       1323,
+       684
+      ]
+     },
+     {
+      "text": "Osterreich",
+      "conf": 0.845,
+      "box": [
+       1160,
+       686,
+       1342,
+       727
+      ]
+     },
+     {
+      "text": "Stadtetrade",
+      "conf": 0.389,
+      "box": [
+       667,
+       842,
+       826,
+       878
+      ]
+     },
+     {
+      "text": "26",
+      "conf": 0.256,
+      "box": [
+       835,
+       845,
+       863,
+       866
+      ]
+     },
+     {
+      "text": "1100",
+      "conf": 0.949,
+      "box": [
+       900,
+       839,
+       960,
+       864
+      ]
+     },
+     {
+      "text": "5in",
+      "conf": 0.036,
+      "box": [
+       968,
+       837,
+       1026,
+       858
+      ]
+     },
+     {
+      "text": "Donau Cefranke",
+      "conf": 0.334,
+      "box": [
+       373,
+       858,
+       569,
+       888
+      ]
+     },
+     {
+      "text": "Ceok",
+      "conf": 0.021,
+      "box": [
+       576,
+       856,
+       637,
+       876
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.873,
+      "box": [
+       370,
+       908,
+       712,
+       962
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.994,
+      "box": [
+       719,
+       911,
+       768,
+       941
+      ]
+     },
+     {
+      "text": "Buchhaltung",
+      "conf": 1.0,
+      "box": [
+       374,
+       966,
+       597,
+       1011
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 0.999,
+      "box": [
+       374,
+       1019,
+       560,
+       1061
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       573,
+       1017,
+       617,
+       1048
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.999,
+      "box": [
+       380,
+       1065,
+       581,
+       1107
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.997,
+      "box": [
+       379,
+       1118,
+       525,
+       1161
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       387,
+       1263,
+       648,
+       1319
+      ]
+     },
+     {
+      "text": "Geliefert",
+      "conf": 0.997,
+      "box": [
+       1537,
+       1309,
+       1734,
+       1353
+      ]
+     },
+     {
+      "text": "am",
+      "conf": 0.57,
+      "box": [
+       1749,
+       1313,
+       1796,
+       1341
+      ]
+     },
+     {
+      "text": "27 . September",
+      "conf": 0.743,
+      "box": [
+       1809,
+       1292,
+       2066,
+       1340
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 1.0,
+      "box": [
+       980,
+       1344,
+       1066,
+       1384
+      ]
+     },
+     {
+      "text": "Kundennummer 93029",
+      "conf": 0.937,
+      "box": [
+       1112,
+       1319,
+       1494,
+       1379
+      ]
+     },
+     {
+      "text": "Ausstellungsdatum",
+      "conf": 0.997,
+      "box": [
+       385,
+       1358,
+       762,
+       1422
+      ]
+     },
+     {
+      "text": "1 .",
+      "conf": 0.908,
+      "box": [
+       775,
+       1366,
+       814,
+       1394
+      ]
+     },
+     {
+      "text": "Oktober",
+      "conf": 0.993,
+      "box": [
+       826,
+       1352,
+       972,
+       1392
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 1.0,
+      "box": [
+       392,
+       1425,
+       478,
+       1465
+      ]
+     },
+     {
+      "text": "Ihre",
+      "conf": 0.99,
+      "box": [
+       525,
+       1418,
+       618,
+       1457
+      ]
+     },
+     {
+      "text": "Referenz 4544887995",
+      "conf": 0.766,
+      "box": [
+       631,
+       1396,
+       1024,
+       1453
+      ]
+     },
+     {
+      "text": "berechnen wir",
+      "conf": 0.827,
+      "box": [
+       969,
+       1494,
+       1231,
+       1543
+      ]
+     },
+     {
+      "text": "Ihnen:",
+      "conf": 0.999,
+      "box": [
+       1244,
+       1491,
+       1359,
+       1524
+      ]
+     },
+     {
+      "text": "Fur",
+      "conf": 0.925,
+      "box": [
+       396,
+       1535,
+       463,
+       1571
+      ]
+     },
+     {
+      "text": "die erbrachten Leistungen",
+      "conf": 0.92,
+      "box": [
+       472,
+       1510,
+       965,
+       1566
+      ]
+     },
+     {
+      "text": "USt .",
+      "conf": 0.718,
+      "box": [
+       1783,
+       1551,
+       1866,
+       1587
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 0.997,
+      "box": [
+       1422,
+       1590,
+       1546,
+       1635
+      ]
+     },
+     {
+      "text": "Stuckpreis",
+      "conf": 0.987,
+      "box": [
+       1567,
+       1582,
+       1766,
+       1624
+      ]
+     },
+     {
+      "text": "Satz",
+      "conf": 0.882,
+      "box": [
+       1805,
+       1603,
+       1889,
+       1634
+      ]
+     },
+     {
+      "text": "Gesantpreis",
+      "conf": 0.791,
+      "box": [
+       1906,
+       1559,
+       2127,
+       1612
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 0.996,
+      "box": [
+       412,
+       1642,
+       580,
+       1690
+      ]
+     },
+     {
+      "text": "Code",
+      "conf": 0.519,
+      "box": [
+       599,
+       1643,
+       683,
+       1674
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.999,
+      "box": [
+       758,
+       1614,
+       1117,
+       1669
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.98,
+      "box": [
+       1864,
+       1683,
+       1889,
+       1711
+      ]
+     },
+     {
+      "text": "780 ,00",
+      "conf": 0.782,
+      "box": [
+       1969,
+       1669,
+       2090,
+       1707
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.917,
+      "box": [
+       2101,
+       1670,
+       2129,
+       1698
+      ]
+     },
+     {
+      "text": "15 ,00",
+      "conf": 0.898,
+      "box": [
+       1370,
+       1703,
+       1475,
+       1741
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.997,
+      "box": [
+       1486,
+       1699,
+       1548,
+       1732
+      ]
+     },
+     {
+      "text": "52,00",
+      "conf": 0.995,
+      "box": [
+       1666,
+       1687,
+       1768,
+       1725
+      ]
+     },
+     {
+      "text": "Don-383 Gipfeli,",
+      "conf": 0.811,
+      "box": [
+       598,
+       1729,
+       926,
+       1786
+      ]
+     },
+     {
+      "text": "50",
+      "conf": 0.994,
+      "box": [
+       940,
+       1731,
+       984,
+       1761
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 0.985,
+      "box": [
+       995,
+       1724,
+       1099,
+       1760
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.715,
+      "box": [
+       1873,
+       1772,
+       1894,
+       1798
+      ]
+     },
+     {
+      "text": "128 , 75",
+      "conf": 0.645,
+      "box": [
+       1969,
+       1756,
+       2093,
+       1794
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.373,
+      "box": [
+       2104,
+       1755,
+       2132,
+       1785
+      ]
+     },
+     {
+      "text": "25 , 00",
+      "conf": 0.529,
+      "box": [
+       1413,
+       1788,
+       1515,
+       1826
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1526,
+       1787,
+       1551,
+       1817
+      ]
+     },
+     {
+      "text": "5,15",
+      "conf": 0.999,
+      "box": [
+       1688,
+       1776,
+       1769,
+       1809
+      ]
+     },
+     {
+      "text": "DON = 729",
+      "conf": 0.641,
+      "box": [
+       602,
+       1829,
+       749,
+       1871
+      ]
+     },
+     {
+      "text": "Orangensaft frisch gepresst",
+      "conf": 0.921,
+      "box": [
+       764,
+       1797,
+       1298,
+       1870
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.996,
+      "box": [
+       427,
+       1854,
+       445,
+       1878
+      ]
+     },
+     {
+      "text": "16 .",
+      "conf": 0.11,
+      "box": [
+       429,
+       1936,
+       475,
+       1961
+      ]
+     },
+     {
+      "text": "Septenber 2025",
+      "conf": 0.745,
+      "box": [
+       483,
+       1917,
+       712,
+       1962
+      ]
+     },
+     {
+      "text": "Lieferschein 99677-2",
+      "conf": 0.621,
+      "box": [
+       745,
+       1895,
+       1067,
+       1947
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.881,
+      "box": [
+       1872,
+       1933,
+       1900,
+       1964
+      ]
+     },
+     {
+      "text": "1.030,00",
+      "conf": 0.612,
+      "box": [
+       1937,
+       1919,
+       2101,
+       1961
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.668,
+      "box": [
+       2109,
+       1920,
+       2137,
+       1950
+      ]
+     },
+     {
+      "text": "200 , 00",
+      "conf": 0.662,
+      "box": [
+       1397,
+       1953,
+       1520,
+       1991
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1531,
+       1952,
+       1556,
+       1982
+      ]
+     },
+     {
+      "text": "5,15",
+      "conf": 0.999,
+      "box": [
+       1693,
+       1937,
+       1776,
+       1975
+      ]
+     },
+     {
+      "text": "729",
+      "conf": 1.0,
+      "box": [
+       690,
+       1997,
+       752,
+       2030
+      ]
+     },
+     {
+      "text": "Orangensaft frisch gepresst",
+      "conf": 0.921,
+      "box": [
+       770,
+       1962,
+       1304,
+       2035
+      ]
+     },
+     {
+      "text": "Septenber 2025",
+      "conf": 0.616,
+      "box": [
+       493,
+       2084,
+       716,
+       2127
+      ]
+     },
+     {
+      "text": "Lieferachein 50635-6",
+      "conf": 0.441,
+      "box": [
+       750,
+       2062,
+       1072,
+       2112
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.991,
+      "box": [
+       1877,
+       2098,
+       1905,
+       2126
+      ]
+     },
+     {
+      "text": "1.230,00",
+      "conf": 0.663,
+      "box": [
+       1941,
+       2080,
+       2108,
+       2130
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.836,
+      "box": [
+       2114,
+       2085,
+       2142,
+       2113
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.6,
+      "box": [
+       435,
+       2105,
+       480,
+       2125
+      ]
+     },
+     {
+      "text": "20 , 50",
+      "conf": 0.583,
+      "box": [
+       1679,
+       2103,
+       1784,
+       2140
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1201,
+       2135,
+       1229,
+       2166
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.996,
+      "box": [
+       1386,
+       2119,
+       1488,
+       2159
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.979,
+      "box": [
+       1499,
+       2117,
+       1564,
+       2150
+      ]
+     },
+     {
+      "text": "Mineralwasser",
+      "conf": 1.0,
+      "box": [
+       777,
+       2142,
+       1040,
+       2195
+      ]
+     },
+     {
+      "text": "6 X 1.5",
+      "conf": 0.672,
+      "box": [
+       1048,
+       2136,
+       1194,
+       2175
+      ]
+     },
+     {
+      "text": "DON-983",
+      "conf": 0.937,
+      "box": [
+       615,
+       2160,
+       760,
+       2204
+      ]
+     },
+     {
+      "text": "September 2025",
+      "conf": 0.698,
+      "box": [
+       495,
+       2246,
+       726,
+       2295
+      ]
+     },
+     {
+      "text": "Lleferschein 75083-6",
+      "conf": 0.642,
+      "box": [
+       756,
+       2226,
+       1080,
+       2277
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.474,
+      "box": [
+       1889,
+       2264,
+       1910,
+       2290
+      ]
+     },
+     {
+      "text": "5.125,00",
+      "conf": 0.99,
+      "box": [
+       1950,
+       2246,
+       2109,
+       2289
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.2,
+      "box": [
+       2120,
+       2247,
+       2147,
+       2275
+      ]
+     },
+     {
+      "text": "25 .",
+      "conf": 0.565,
+      "box": [
+       439,
+       2269,
+       489,
+       2294
+      ]
+     },
+     {
+      "text": "0o Stk",
+      "conf": 0.828,
+      "box": [
+       1448,
+       2277,
+       1572,
+       2316
+      ]
+     },
+     {
+      "text": "20,50",
+      "conf": 0.926,
+      "box": [
+       1685,
+       2268,
+       1789,
+       2306
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.959,
+      "box": [
+       1055,
+       2309,
+       1082,
+       2339
+      ]
+     },
+     {
+      "text": "x 1.5 1",
+      "conf": 0.581,
+      "box": [
+       1091,
+       2297,
+       1235,
+       2340
+      ]
+     },
+     {
+      "text": "250 ,",
+      "conf": 0.76,
+      "box": [
+       1373,
+       2286,
+       1454,
+       2322
+      ]
+     },
+     {
+      "text": "DON-983",
+      "conf": 0.938,
+      "box": [
+       621,
+       2324,
+       768,
+       2368
+      ]
+     },
+     {
+      "text": "Mineralwasser",
+      "conf": 0.991,
+      "box": [
+       782,
+       2308,
+       1046,
+       2358
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 0.949,
+      "box": [
+       657,
+       2414,
+       729,
+       2447
+      ]
+     },
+     {
+      "text": "Lieferschein 23705-5",
+      "conf": 0.803,
+      "box": [
+       762,
+       2391,
+       1086,
+       2442
+      ]
+     },
+     {
+      "text": "82 ,00",
+      "conf": 0.904,
+      "box": [
+       2012,
+       2411,
+       2117,
+       2449
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.7,
+      "box": [
+       2125,
+       2410,
+       2155,
+       2440
+      ]
+     },
+     {
+      "text": "21 ",
+      "conf": 0.375,
+      "box": [
+       447,
+       2434,
+       494,
+       2459
+      ]
+     },
+     {
+      "text": "Septenber",
+      "conf": 0.809,
+      "box": [
+       501,
+       2419,
+       653,
+       2460
+      ]
+     },
+     {
+      "text": "20, 50",
+      "conf": 0.689,
+      "box": [
+       1693,
+       2430,
+       1794,
+       2468
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.932,
+      "box": [
+       1891,
+       2426,
+       1916,
+       2454
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1212,
+       2463,
+       1240,
+       2496
+      ]
+     },
+     {
+      "text": "4 ,00 Stk",
+      "conf": 0.706,
+      "box": [
+       1416,
+       2442,
+       1578,
+       2487
+      ]
+     },
+     {
+      "text": "Mineralwasser",
+      "conf": 0.999,
+      "box": [
+       787,
+       2472,
+       1051,
+       2525
+      ]
+     },
+     {
+      "text": "6 X 1.5",
+      "conf": 0.72,
+      "box": [
+       1062,
+       2466,
+       1205,
+       2505
+      ]
+     },
+     {
+      "text": "DON- 983",
+      "conf": 0.685,
+      "box": [
+       626,
+       2490,
+       773,
+       2534
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 0.998,
+      "box": [
+       663,
+       2577,
+       736,
+       2613
+      ]
+     },
+     {
+      "text": "Lieferschein 84780-4",
+      "conf": 0.768,
+      "box": [
+       769,
+       2555,
+       1088,
+       2607
+      ]
+     },
+     {
+      "text": "984 , 00",
+      "conf": 0.899,
+      "box": [
+       1999,
+       2574,
+       2122,
+       2612
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.404,
+      "box": [
+       2133,
+       2575,
+       2161,
+       2605
+      ]
+     },
+     {
+      "text": "29 *",
+      "conf": 0.103,
+      "box": [
+       453,
+       2599,
+       502,
+       2624
+      ]
+     },
+     {
+      "text": "Septenber",
+      "conf": 0.863,
+      "box": [
+       510,
+       2585,
+       658,
+       2624
+      ]
+     },
+     {
+      "text": "20, 50",
+      "conf": 0.57,
+      "box": [
+       1695,
+       2595,
+       1800,
+       2633
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.927,
+      "box": [
+       1900,
+       2592,
+       1920,
+       2618
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1217,
+       2628,
+       1245,
+       2661
+      ]
+     },
+     {
+      "text": "48 ,00 Stk",
+      "conf": 0.598,
+      "box": [
+       1402,
+       2607,
+       1585,
+       2652
+      ]
+     },
+     {
+      "text": "Mineralwasser",
+      "conf": 0.998,
+      "box": [
+       793,
+       2637,
+       1059,
+       2690
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       1068,
+       2639,
+       1093,
+       2669
+      ]
+     },
+     {
+      "text": "X",
+      "conf": 0.392,
+      "box": [
+       1102,
+       2639,
+       1136,
+       2667
+      ]
+     },
+     {
+      "text": "DON-983",
+      "conf": 0.964,
+      "box": [
+       634,
+       2655,
+       779,
+       2699
+      ]
+     },
+     {
+      "text": "UsteIdNr",
+      "conf": 0.281,
+      "box": [
+       1938,
+       2729,
+       2068,
+       2760
+      ]
+     },
+     {
+      "text": "UID",
+      "conf": 0.914,
+      "box": [
+       1563,
+       2756,
+       1620,
+       2784
+      ]
+     },
+     {
+      "text": "(CK) :",
+      "conf": 0.386,
+      "box": [
+       1630,
+       2751,
+       1716,
+       2781
+      ]
+     },
+     {
+      "text": "AIU49467241",
+      "conf": 0.512,
+      "box": [
+       1939,
+       2754,
+       2112,
+       2794
+      ]
+     },
+     {
+      "text": "483 865",
+      "conf": 0.252,
+      "box": [
+       897,
+       2793,
+       1005,
+       2824
+      ]
+     },
+     {
+      "text": "Konto/IBAN",
+      "conf": 0.845,
+      "box": [
+       1116,
+       2771,
+       1295,
+       2816
+      ]
+     },
+     {
+      "text": "2926",
+      "conf": 0.997,
+      "box": [
+       1418,
+       2794,
+       1488,
+       2827
+      ]
+     },
+     {
+      "text": "CHE-950.279.642 NXSI",
+      "conf": 0.201,
+      "box": [
+       1565,
+       2772,
+       1875,
+       2817
+      ]
+     },
+     {
+      "text": "Firnenbuch FN",
+      "conf": 0.786,
+      "box": [
+       1939,
+       2787,
+       2146,
+       2829
+      ]
+     },
+     {
+      "text": "Getrlnke Gnbk",
+      "conf": 0.222,
+      "box": [
+       531,
+       2807,
+       744,
+       2852
+      ]
+     },
+     {
+      "text": "Teleton",
+      "conf": 0.376,
+      "box": [
+       770,
+       2801,
+       885,
+       2832
+      ]
+     },
+     {
+      "text": "At81 6740 8677 4701",
+      "conf": 0.181,
+      "box": [
+       1119,
+       2799,
+       1415,
+       2847
+      ]
+     },
+     {
+      "text": "Donau",
+      "conf": 0.939,
+      "box": [
+       446,
+       2826,
+       530,
+       2855
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.848,
+      "box": [
+       626,
+       2846,
+       664,
+       2874
+      ]
+     },
+     {
+      "text": "116286",
+      "conf": 0.778,
+      "box": [
+       770,
+       2830,
+       872,
+       2870
+      ]
+     },
+     {
+      "text": "BIC: OXVNATED",
+      "conf": 0.346,
+      "box": [
+       1118,
+       2835,
+       1332,
+       2879
+      ]
+     },
+     {
+      "text": "251J0SF",
+      "conf": 0.294,
+      "box": [
+       1941,
+       2821,
+       2057,
+       2860
+      ]
+     },
+     {
+      "text": "Stadtetrape",
+      "conf": 0.385,
+      "box": [
+       445,
+       2849,
+       621,
+       2889
+      ]
+     },
+     {
+      "text": "Marl",
+      "conf": 0.481,
+      "box": [
+       772,
+       2868,
+       840,
+       2898
+      ]
+     },
+     {
+      "text": "Incoddonau",
+      "conf": 0.268,
+      "box": [
+       852,
+       2865,
+       1019,
+       2893
+      ]
+     },
+     {
+      "text": "1100 Nien",
+      "conf": 0.509,
+      "box": [
+       445,
+       2885,
+       591,
+       2921
+      ]
+     },
+     {
+      "text": "getraenke.at",
+      "conf": 0.461,
+      "box": [
+       770,
+       2893,
+       964,
+       2938
+      ]
+     },
+     {
+      "text": "H ",
+      "conf": 0.008,
+      "box": [
+       776,
+       2939,
+       831,
+       2964
+      ]
+     },
+     {
+      "text": "donaus",
+      "conf": 0.542,
+      "box": [
+       839,
+       2934,
+       931,
+       2960
+      ]
+     },
+     {
+      "text": "getraenke",
+      "conf": 0.968,
+      "box": [
+       775,
+       2961,
+       922,
+       3002
+      ]
+     },
+     {
+      "text": "OC",
+      "conf": 0.053,
+      "box": [
+       930,
+       2965,
+       964,
+       2985
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.34,
+      "box": [
+       1363,
+       595,
+       1408,
+       628
+      ]
+     },
+     {
+      "text": "DON =",
+      "conf": 0.974,
+      "box": [
+       608,
+       1997,
+       695,
+       2037
+      ]
+     },
+     {
+      "text": "1.5",
+      "conf": 0.668,
+      "box": [
+       1140,
+       2628,
+       1210,
+       2669
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/3",
+     "Position Code Artikelbezeichnung Anzahl Stuckpreis USE",
+     "Gesantpreis",
+     "Satz",
+     "27 . septerber 2025 Licferachein 509963",
+     "DON = 344 Sandwichplatte, 20 Stuck 40 , 00 Stk 62,00 B 2 . 480 , 00",
+     "€",
+     "27 Septenber 2025 Leferechein 8184728",
+     "DON =344 Sandwichplatte, 20 Stück 5 , 00 Stk 62 , 00 B 310 , 00",
+     "C",
+     "26 , septenber 2025 Lieferschein 3267923",
+     "10 DON - 344 Sandwichplatte, 20 Stuck 1 , 00 Stk 62 , 00",
+     "B 62 , 00 C",
+     "22 * Septenber 2025 Lieferachein 42258*3",
+     "11 DON = 344 Sandwichplatte, 20 Stück 100 ,00 Stk",
+     "62 ,00 B 6 .200 ,00 €",
+     "22 * septenber 2025 Lieferachein 36840-0",
+     "12 DON = 506 Gruyère AOP 18 , 60 kg 28 , 00 B",
+     "520 , 80 €",
+     "22. septenber 2025 Lieferachein 1054623",
+     "13 DON = 506 Gruyère AOP 2 . 480,00 kg 28 , 00 B 69 .440 ,00",
+     "C",
+     "25 . septenber 2025 Lieterechein 1678228",
+     "14 DON - 506 Gruyère AOP 150,00 kg",
+     "28 , 00 B 4 ,200 , 00 C",
+     "17sepeenber 2025 Liererachein 9937820",
+     "15 DON = 506 Gruyère AOP 2 , 50 kg 28 , 00 3 70 , 00 C",
+     "1S . septenber 2025 Lleferschein 1444029",
+     "16 DON = 652 Servicepersonal Anlass 80 ,00 Std . 46 , 50 A 3 . 720 ,00",
+     "€",
+     "26 < September 2025 Lieterschein 6242028",
+     "17 DON = 652 Servicepersonal Anlass 120 , 00 Std . 46 , 50 5 .580 , 00",
+     "€",
+     "15 . sepcenber 2025 Licferschein 1346226",
+     "18 DON - 652 Servicepersonal Anlass 6 , 00 Std . 46 , 50 279 ,00",
+     "€",
+     "18  septenber 2025 Licrerechein 6617621",
+     "19 DON= 591 Frischgemüse Saisonmix 1 .250,00 kg 5 , 20 6 .500 , 00",
+     "B C",
+     "4 USt . 8,1 0 0 USt . 2,6 *",
+     "Donau Getranke Gabh relefon 443865 Konco/IBAN : UID (CK) :",
+     "Stadestraße 4 416286 Ar81 6760 86776701 2926 CHEF950.279.642 Mast USt-Iaxr",
+     "4100 Ken Marl Infoedonau BIC : OXVNATED ArU49467241",
+     "getraenke GC Pirnenbuch F4",
+     "38190SF",
+     "Aa donaus",
+     "getraenke O6"
+    ],
+    "words": [
+     {
+      "text": "2/3",
+      "conf": 0.988,
+      "box": [
+       2093,
+       431,
+       2140,
+       452
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 0.998,
+      "box": [
+       434,
+       565,
+       598,
+       603
+      ]
+     },
+     {
+      "text": "Code",
+      "conf": 0.958,
+      "box": [
+       616,
+       571,
+       700,
+       601
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.999,
+      "box": [
+       775,
+       568,
+       1127,
+       620
+      ]
+     },
+     {
+      "text": "USE",
+      "conf": 0.245,
+      "box": [
+       1792,
+       574,
+       1857,
+       604
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 0.857,
+      "box": [
+       1429,
+       586,
+       1553,
+       624
+      ]
+     },
+     {
+      "text": "Stuckpreis",
+      "conf": 0.897,
+      "box": [
+       1573,
+       590,
+       1771,
+       631
+      ]
+     },
+     {
+      "text": "Gesantpreis",
+      "conf": 0.999,
+      "box": [
+       1913,
+       599,
+       2129,
+       638
+      ]
+     },
+     {
+      "text": "Satz",
+      "conf": 0.823,
+      "box": [
+       1809,
+       620,
+       1894,
+       656
+      ]
+     },
+     {
+      "text": "27 . septerber 2025",
+      "conf": 0.373,
+      "box": [
+       437,
+       668,
+       717,
+       704
+      ]
+     },
+     {
+      "text": "Licferachein 509963",
+      "conf": 0.466,
+      "box": [
+       750,
+       672,
+       1064,
+       709
+      ]
+     },
+     {
+      "text": "DON = 344",
+      "conf": 0.642,
+      "box": [
+       612,
+       749,
+       754,
+       787
+      ]
+     },
+     {
+      "text": "Sandwichplatte,",
+      "conf": 0.995,
+      "box": [
+       773,
+       750,
+       1066,
+       798
+      ]
+     },
+     {
+      "text": "20 Stuck",
+      "conf": 0.821,
+      "box": [
+       1081,
+       762,
+       1239,
+       795
+      ]
+     },
+     {
+      "text": "40 , 00",
+      "conf": 0.893,
+      "box": [
+       1375,
+       770,
+       1475,
+       803
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.919,
+      "box": [
+       1487,
+       770,
+       1552,
+       803
+      ]
+     },
+     {
+      "text": "62,00",
+      "conf": 0.979,
+      "box": [
+       1666,
+       774,
+       1771,
+       810
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.989,
+      "box": [
+       1864,
+       781,
+       1892,
+       809
+      ]
+     },
+     {
+      "text": "2 . 480 , 00",
+      "conf": 0.652,
+      "box": [
+       1931,
+       777,
+       2090,
+       819
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.621,
+      "box": [
+       2103,
+       786,
+       2128,
+       814
+      ]
+     },
+     {
+      "text": "27",
+      "conf": 0.925,
+      "box": [
+       433,
+       831,
+       474,
+       859
+      ]
+     },
+     {
+      "text": "Septenber 2025",
+      "conf": 0.49,
+      "box": [
+       492,
+       832,
+       714,
+       868
+      ]
+     },
+     {
+      "text": "Leferechein 8184728",
+      "conf": 0.35,
+      "box": [
+       747,
+       834,
+       1064,
+       871
+      ]
+     },
+     {
+      "text": "DON =344",
+      "conf": 0.921,
+      "box": [
+       611,
+       916,
+       750,
+       947
+      ]
+     },
+     {
+      "text": "Sandwichplatte,",
+      "conf": 0.931,
+      "box": [
+       769,
+       909,
+       1064,
+       966
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       1078,
+       924,
+       1122,
+       955
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 0.922,
+      "box": [
+       1134,
+       924,
+       1236,
+       957
+      ]
+     },
+     {
+      "text": "5 , 00",
+      "conf": 0.726,
+      "box": [
+       1391,
+       932,
+       1475,
+       965
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.991,
+      "box": [
+       1487,
+       935,
+       1549,
+       965
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.92,
+      "box": [
+       1723,
+       940,
+       1767,
+       970
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.861,
+      "box": [
+       1864,
+       943,
+       1892,
+       973
+      ]
+     },
+     {
+      "text": "310 , 00",
+      "conf": 0.535,
+      "box": [
+       1967,
+       945,
+       2088,
+       978
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.258,
+      "box": [
+       2100,
+       948,
+       2128,
+       978
+      ]
+     },
+     {
+      "text": "26 , septenber 2025",
+      "conf": 0.37,
+      "box": [
+       430,
+       994,
+       711,
+       1030
+      ]
+     },
+     {
+      "text": "Lieferschein 3267923",
+      "conf": 0.408,
+      "box": [
+       747,
+       998,
+       1062,
+       1035
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.998,
+      "box": [
+       430,
+       1075,
+       474,
+       1103
+      ]
+     },
+     {
+      "text": "DON - 344",
+      "conf": 0.389,
+      "box": [
+       607,
+       1075,
+       749,
+       1113
+      ]
+     },
+     {
+      "text": "Sandwichplatte,",
+      "conf": 0.994,
+      "box": [
+       767,
+       1075,
+       1061,
+       1126
+      ]
+     },
+     {
+      "text": "20 Stuck",
+      "conf": 0.607,
+      "box": [
+       1074,
+       1083,
+       1235,
+       1123
+      ]
+     },
+     {
+      "text": "1 , 00",
+      "conf": 0.375,
+      "box": [
+       1391,
+       1094,
+       1472,
+       1127
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.982,
+      "box": [
+       1484,
+       1097,
+       1549,
+       1127
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.782,
+      "box": [
+       1723,
+       1102,
+       1767,
+       1132
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.982,
+      "box": [
+       1864,
+       1107,
+       1889,
+       1132
+      ]
+     },
+     {
+      "text": "62 , 00",
+      "conf": 0.343,
+      "box": [
+       1986,
+       1107,
+       2088,
+       1140
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.343,
+      "box": [
+       2097,
+       1110,
+       2128,
+       1140
+      ]
+     },
+     {
+      "text": "22 * Septenber 2025",
+      "conf": 0.121,
+      "box": [
+       430,
+       1160,
+       708,
+       1191
+      ]
+     },
+     {
+      "text": "Lieferachein 42258*3",
+      "conf": 0.264,
+      "box": [
+       745,
+       1160,
+       1059,
+       1198
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.616,
+      "box": [
+       428,
+       1240,
+       469,
+       1268
+      ]
+     },
+     {
+      "text": "DON = 344",
+      "conf": 0.713,
+      "box": [
+       605,
+       1243,
+       747,
+       1273
+      ]
+     },
+     {
+      "text": "Sandwichplatte,",
+      "conf": 0.979,
+      "box": [
+       765,
+       1239,
+       1058,
+       1288
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       1073,
+       1251,
+       1116,
+       1281
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 0.84,
+      "box": [
+       1131,
+       1251,
+       1233,
+       1284
+      ]
+     },
+     {
+      "text": "100 ,00 Stk",
+      "conf": 0.822,
+      "box": [
+       1350,
+       1257,
+       1548,
+       1293
+      ]
+     },
+     {
+      "text": "62 ,00",
+      "conf": 0.541,
+      "box": [
+       1665,
+       1264,
+       1764,
+       1297
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.959,
+      "box": [
+       1864,
+       1269,
+       1889,
+       1297
+      ]
+     },
+     {
+      "text": "6 .200 ,00",
+      "conf": 0.769,
+      "box": [
+       1928,
+       1266,
+       2090,
+       1308
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.368,
+      "box": [
+       2100,
+       1274,
+       2125,
+       1302
+      ]
+     },
+     {
+      "text": "22 * septenber 2025",
+      "conf": 0.236,
+      "box": [
+       427,
+       1321,
+       706,
+       1357
+      ]
+     },
+     {
+      "text": "Lieferachein 36840-0",
+      "conf": 0.335,
+      "box": [
+       742,
+       1325,
+       1059,
+       1362
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       425,
+       1402,
+       466,
+       1430
+      ]
+     },
+     {
+      "text": "DON = 506",
+      "conf": 0.548,
+      "box": [
+       604,
+       1403,
+       746,
+       1439
+      ]
+     },
+     {
+      "text": "Gruyère",
+      "conf": 0.99,
+      "box": [
+       764,
+       1406,
+       908,
+       1447
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.988,
+      "box": [
+       919,
+       1410,
+       984,
+       1440
+      ]
+     },
+     {
+      "text": "60",
+      "conf": 0.999,
+      "box": [
+       1444,
+       1423,
+       1488,
+       1454
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.999,
+      "box": [
+       1499,
+       1422,
+       1548,
+       1460
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.416,
+      "box": [
+       1720,
+       1428,
+       1764,
+       1459
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.909,
+      "box": [
+       1861,
+       1431,
+       1889,
+       1462
+      ]
+     },
+     {
+      "text": "520 , 80",
+      "conf": 0.786,
+      "box": [
+       1965,
+       1434,
+       2088,
+       1467
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.775,
+      "box": [
+       2100,
+       1436,
+       2125,
+       1464
+      ]
+     },
+     {
+      "text": "22. septenber 2025",
+      "conf": 0.457,
+      "box": [
+       420,
+       1482,
+       706,
+       1522
+      ]
+     },
+     {
+      "text": "Lieferachein 1054623",
+      "conf": 0.579,
+      "box": [
+       739,
+       1489,
+       1056,
+       1526
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       422,
+       1566,
+       463,
+       1597
+      ]
+     },
+     {
+      "text": "DON = 506",
+      "conf": 0.763,
+      "box": [
+       601,
+       1568,
+       744,
+       1604
+      ]
+     },
+     {
+      "text": "Gruyère",
+      "conf": 0.898,
+      "box": [
+       760,
+       1570,
+       906,
+       1611
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.986,
+      "box": [
+       916,
+       1577,
+       981,
+       1608
+      ]
+     },
+     {
+      "text": "2 . 480,00 kg",
+      "conf": 0.727,
+      "box": [
+       1326,
+       1584,
+       1545,
+       1625
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.76,
+      "box": [
+       1718,
+       1593,
+       1764,
+       1624
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.951,
+      "box": [
+       1861,
+       1596,
+       1886,
+       1626
+      ]
+     },
+     {
+      "text": "69 .440 ,00",
+      "conf": 0.757,
+      "box": [
+       1907,
+       1594,
+       2087,
+       1634
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.215,
+      "box": [
+       2097,
+       1601,
+       2125,
+       1631
+      ]
+     },
+     {
+      "text": "25 . septenber 2025",
+      "conf": 0.316,
+      "box": [
+       419,
+       1650,
+       703,
+       1686
+      ]
+     },
+     {
+      "text": "Lieterechein 1678228",
+      "conf": 0.302,
+      "box": [
+       738,
+       1655,
+       1053,
+       1688
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.999,
+      "box": [
+       420,
+       1731,
+       461,
+       1762
+      ]
+     },
+     {
+      "text": "DON - 506",
+      "conf": 0.569,
+      "box": [
+       598,
+       1732,
+       741,
+       1769
+      ]
+     },
+     {
+      "text": "Gruyère",
+      "conf": 0.96,
+      "box": [
+       760,
+       1735,
+       903,
+       1778
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.988,
+      "box": [
+       913,
+       1742,
+       978,
+       1772
+      ]
+     },
+     {
+      "text": "150,00",
+      "conf": 0.997,
+      "box": [
+       1362,
+       1745,
+       1486,
+       1788
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1496,
+       1751,
+       1545,
+       1789
+      ]
+     },
+     {
+      "text": "28 , 00",
+      "conf": 0.955,
+      "box": [
+       1659,
+       1758,
+       1762,
+       1791
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.983,
+      "box": [
+       1858,
+       1760,
+       1886,
+       1791
+      ]
+     },
+     {
+      "text": "4 ,200 , 00",
+      "conf": 0.596,
+      "box": [
+       1926,
+       1758,
+       2087,
+       1801
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.312,
+      "box": [
+       2100,
+       1768,
+       2125,
+       1793
+      ]
+     },
+     {
+      "text": "17sepeenber 2025",
+      "conf": 0.276,
+      "box": [
+       420,
+       1818,
+       700,
+       1850
+      ]
+     },
+     {
+      "text": "Liererachein 9937820",
+      "conf": 0.381,
+      "box": [
+       734,
+       1819,
+       1054,
+       1855
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.998,
+      "box": [
+       417,
+       1896,
+       458,
+       1926
+      ]
+     },
+     {
+      "text": "DON = 506",
+      "conf": 0.53,
+      "box": [
+       597,
+       1898,
+       737,
+       1931
+      ]
+     },
+     {
+      "text": "Gruyère",
+      "conf": 0.997,
+      "box": [
+       757,
+       1899,
+       901,
+       1943
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.969,
+      "box": [
+       911,
+       1906,
+       976,
+       1937
+      ]
+     },
+     {
+      "text": "2 , 50",
+      "conf": 0.775,
+      "box": [
+       1402,
+       1914,
+       1485,
+       1947
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.999,
+      "box": [
+       1496,
+       1916,
+       1545,
+       1954
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.936,
+      "box": [
+       1718,
+       1922,
+       1762,
+       1953
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.268,
+      "box": [
+       1858,
+       1925,
+       1884,
+       1953
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.686,
+      "box": [
+       2039,
+       1927,
+       2085,
+       1958
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.944,
+      "box": [
+       2097,
+       1930,
+       2125,
+       1958
+      ]
+     },
+     {
+      "text": "1S .",
+      "conf": 0.143,
+      "box": [
+       414,
+       1981,
+       463,
+       2008
+      ]
+     },
+     {
+      "text": "septenber 2025",
+      "conf": 0.354,
+      "box": [
+       473,
+       1983,
+       697,
+       2014
+      ]
+     },
+     {
+      "text": "Lleferschein 1444029",
+      "conf": 0.505,
+      "box": [
+       732,
+       1984,
+       1051,
+       2020
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       414,
+       2063,
+       458,
+       2091
+      ]
+     },
+     {
+      "text": "DON = 652",
+      "conf": 0.629,
+      "box": [
+       593,
+       2062,
+       736,
+       2100
+      ]
+     },
+     {
+      "text": "Servicepersonal Anlass",
+      "conf": 0.999,
+      "box": [
+       754,
+       2064,
+       1188,
+       2113
+      ]
+     },
+     {
+      "text": "80 ,00",
+      "conf": 0.81,
+      "box": [
+       1342,
+       2078,
+       1447,
+       2116
+      ]
+     },
+     {
+      "text": "Std .",
+      "conf": 0.871,
+      "box": [
+       1457,
+       2080,
+       1537,
+       2116
+      ]
+     },
+     {
+      "text": "46 , 50",
+      "conf": 0.611,
+      "box": [
+       1659,
+       2087,
+       1759,
+       2120
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.899,
+      "box": [
+       1858,
+       2089,
+       1884,
+       2120
+      ]
+     },
+     {
+      "text": "3 . 720 ,00",
+      "conf": 0.629,
+      "box": [
+       1924,
+       2091,
+       2086,
+       2129
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.709,
+      "box": [
+       2097,
+       2095,
+       2125,
+       2125
+      ]
+     },
+     {
+      "text": "26 < September 2025",
+      "conf": 0.329,
+      "box": [
+       412,
+       2146,
+       695,
+       2183
+      ]
+     },
+     {
+      "text": "Lieterschein 6242028",
+      "conf": 0.383,
+      "box": [
+       729,
+       2149,
+       1048,
+       2186
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 1.0,
+      "box": [
+       412,
+       2227,
+       453,
+       2258
+      ]
+     },
+     {
+      "text": "DON = 652",
+      "conf": 0.889,
+      "box": [
+       592,
+       2230,
+       732,
+       2263
+      ]
+     },
+     {
+      "text": "Servicepersonal",
+      "conf": 0.843,
+      "box": [
+       753,
+       2233,
+       1049,
+       2274
+      ]
+     },
+     {
+      "text": "Anlass",
+      "conf": 1.0,
+      "box": [
+       1060,
+       2238,
+       1185,
+       2275
+      ]
+     },
+     {
+      "text": "120 , 00",
+      "conf": 0.87,
+      "box": [
+       1322,
+       2246,
+       1443,
+       2279
+      ]
+     },
+     {
+      "text": "Std .",
+      "conf": 0.49,
+      "box": [
+       1455,
+       2249,
+       1536,
+       2279
+      ]
+     },
+     {
+      "text": "46 , 50",
+      "conf": 0.762,
+      "box": [
+       1656,
+       2250,
+       1760,
+       2288
+      ]
+     },
+     {
+      "text": "5 .580 , 00",
+      "conf": 0.793,
+      "box": [
+       1923,
+       2251,
+       2084,
+       2294
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.645,
+      "box": [
+       2095,
+       2259,
+       2123,
+       2290
+      ]
+     },
+     {
+      "text": "15 .",
+      "conf": 0.447,
+      "box": [
+       412,
+       2315,
+       458,
+       2340
+      ]
+     },
+     {
+      "text": "sepcenber",
+      "conf": 0.574,
+      "box": [
+       470,
+       2318,
+       615,
+       2346
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 0.664,
+      "box": [
+       624,
+       2318,
+       692,
+       2346
+      ]
+     },
+     {
+      "text": "Licferschein 1346226",
+      "conf": 0.301,
+      "box": [
+       729,
+       2316,
+       1046,
+       2352
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       409,
+       2395,
+       453,
+       2425
+      ]
+     },
+     {
+      "text": "DON - 652",
+      "conf": 0.376,
+      "box": [
+       588,
+       2396,
+       730,
+       2432
+      ]
+     },
+     {
+      "text": "Servicepersonal",
+      "conf": 1.0,
+      "box": [
+       750,
+       2398,
+       1046,
+       2442
+      ]
+     },
+     {
+      "text": "Anlass",
+      "conf": 1.0,
+      "box": [
+       1057,
+       2402,
+       1182,
+       2442
+      ]
+     },
+     {
+      "text": "6 ,",
+      "conf": 0.92,
+      "box": [
+       1358,
+       2410,
+       1402,
+       2447
+      ]
+     },
+     {
+      "text": "Std .",
+      "conf": 0.609,
+      "box": [
+       1455,
+       2413,
+       1533,
+       2446
+      ]
+     },
+     {
+      "text": "46 , 50",
+      "conf": 0.475,
+      "box": [
+       1657,
+       2419,
+       1759,
+       2452
+      ]
+     },
+     {
+      "text": "279 ,00",
+      "conf": 0.852,
+      "box": [
+       1960,
+       2419,
+       2084,
+       2459
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.687,
+      "box": [
+       2095,
+       2427,
+       2123,
+       2457
+      ]
+     },
+     {
+      "text": "18 ",
+      "conf": 0.487,
+      "box": [
+       406,
+       2480,
+       455,
+       2508
+      ]
+     },
+     {
+      "text": "septenber",
+      "conf": 0.763,
+      "box": [
+       465,
+       2482,
+       612,
+       2513
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 0.515,
+      "box": [
+       621,
+       2485,
+       689,
+       2510
+      ]
+     },
+     {
+      "text": "Licrerechein 6617621",
+      "conf": 0.471,
+      "box": [
+       728,
+       2485,
+       1042,
+       2518
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       404,
+       2562,
+       447,
+       2590
+      ]
+     },
+     {
+      "text": "DON= 591",
+      "conf": 0.435,
+      "box": [
+       585,
+       2561,
+       728,
+       2599
+      ]
+     },
+     {
+      "text": "Frischgemüse Saisonmix",
+      "conf": 0.575,
+      "box": [
+       746,
+       2562,
+       1183,
+       2611
+      ]
+     },
+     {
+      "text": "1 .250,00 kg",
+      "conf": 0.552,
+      "box": [
+       1319,
+       2577,
+       1537,
+       2617
+      ]
+     },
+     {
+      "text": "5 , 20",
+      "conf": 0.502,
+      "box": [
+       1672,
+       2582,
+       1757,
+       2620
+      ]
+     },
+     {
+      "text": "B",
+      "conf": 0.536,
+      "box": [
+       1859,
+       2592,
+       1880,
+       2618
+      ]
+     },
+     {
+      "text": "6 .500 , 00",
+      "conf": 0.875,
+      "box": [
+       1920,
+       2584,
+       2084,
+       2626
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.897,
+      "box": [
+       2095,
+       2594,
+       2123,
+       2622
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.199,
+      "box": [
+       388,
+       2657,
+       413,
+       2683
+      ]
+     },
+     {
+      "text": "USt . 8,1",
+      "conf": 0.46,
+      "box": [
+       451,
+       2657,
+       580,
+       2688
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.071,
+      "box": [
+       590,
+       2664,
+       611,
+       2684
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.119,
+      "box": [
+       654,
+       2666,
+       677,
+       2687
+      ]
+     },
+     {
+      "text": "USt .",
+      "conf": 0.467,
+      "box": [
+       713,
+       2662,
+       780,
+       2691
+      ]
+     },
+     {
+      "text": "2,6 *",
+      "conf": 0.763,
+      "box": [
+       791,
+       2665,
+       875,
+       2691
+      ]
+     },
+     {
+      "text": "Donau Getranke Gabh",
+      "conf": 0.324,
+      "box": [
+       388,
+       2761,
+       684,
+       2794
+      ]
+     },
+     {
+      "text": "relefon",
+      "conf": 0.502,
+      "box": [
+       714,
+       2766,
+       827,
+       2797
+      ]
+     },
+     {
+      "text": "443865",
+      "conf": 0.251,
+      "box": [
+       839,
+       2769,
+       949,
+       2797
+      ]
+     },
+     {
+      "text": "Konco/IBAN :",
+      "conf": 0.667,
+      "box": [
+       1062,
+       2774,
+       1249,
+       2805
+      ]
+     },
+     {
+      "text": "Stadestraße",
+      "conf": 0.352,
+      "box": [
+       383,
+       2790,
+       563,
+       2827
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.121,
+      "box": [
+       572,
+       2802,
+       606,
+       2822
+      ]
+     },
+     {
+      "text": "416286",
+      "conf": 0.601,
+      "box": [
+       714,
+       2801,
+       811,
+       2829
+      ]
+     },
+     {
+      "text": "UID",
+      "conf": 0.968,
+      "box": [
+       1513,
+       2782,
+       1570,
+       2810
+      ]
+     },
+     {
+      "text": "(CK) :",
+      "conf": 0.52,
+      "box": [
+       1580,
+       2782,
+       1669,
+       2813
+      ]
+     },
+     {
+      "text": "USt-Iaxr",
+      "conf": 0.564,
+      "box": [
+       1896,
+       2790,
+       2024,
+       2818
+      ]
+     },
+     {
+      "text": "Ar81",
+      "conf": 0.1,
+      "box": [
+       1062,
+       2806,
+       1130,
+       2834
+      ]
+     },
+     {
+      "text": "6760",
+      "conf": 0.362,
+      "box": [
+       1139,
+       2809,
+       1207,
+       2837
+      ]
+     },
+     {
+      "text": "86776701",
+      "conf": 0.389,
+      "box": [
+       1216,
+       2809,
+       1358,
+       2839
+      ]
+     },
+     {
+      "text": "2926",
+      "conf": 0.878,
+      "box": [
+       1367,
+       2811,
+       1435,
+       2839
+      ]
+     },
+     {
+      "text": "CHEF950.279.642 Mast",
+      "conf": 0.115,
+      "box": [
+       1513,
+       2814,
+       1823,
+       2847
+      ]
+     },
+     {
+      "text": "ArU49467241",
+      "conf": 0.332,
+      "box": [
+       1893,
+       2820,
+       2067,
+       2853
+      ]
+     },
+     {
+      "text": "4100 Ken",
+      "conf": 0.105,
+      "box": [
+       385,
+       2827,
+       530,
+       2855
+      ]
+     },
+     {
+      "text": "Marl",
+      "conf": 0.155,
+      "box": [
+       712,
+       2833,
+       779,
+       2863
+      ]
+     },
+     {
+      "text": "Infoedonau",
+      "conf": 0.229,
+      "box": [
+       789,
+       2835,
+       949,
+       2863
+      ]
+     },
+     {
+      "text": "BIC :",
+      "conf": 0.532,
+      "box": [
+       1062,
+       2838,
+       1132,
+       2866
+      ]
+     },
+     {
+      "text": "OXVNATED",
+      "conf": 0.251,
+      "box": [
+       1142,
+       2841,
+       1273,
+       2869
+      ]
+     },
+     {
+      "text": "Pirnenbuch",
+      "conf": 0.545,
+      "box": [
+       1893,
+       2854,
+       2051,
+       2884
+      ]
+     },
+     {
+      "text": "F4",
+      "conf": 0.048,
+      "box": [
+       2061,
+       2863,
+       2098,
+       2883
+      ]
+     },
+     {
+      "text": "getraenke",
+      "conf": 0.932,
+      "box": [
+       711,
+       2865,
+       857,
+       2898
+      ]
+     },
+     {
+      "text": "GC",
+      "conf": 0.023,
+      "box": [
+       866,
+       2873,
+       901,
+       2898
+      ]
+     },
+     {
+      "text": "38190SF",
+      "conf": 0.107,
+      "box": [
+       1893,
+       2888,
+       2006,
+       2916
+      ]
+     },
+     {
+      "text": "Aa donaus",
+      "conf": 0.209,
+      "box": [
+       714,
+       2902,
+       870,
+       2932
+      ]
+     },
+     {
+      "text": "getraenke",
+      "conf": 0.934,
+      "box": [
+       708,
+       2930,
+       858,
+       2966
+      ]
+     },
+     {
+      "text": "O6",
+      "conf": 0.021,
+      "box": [
+       867,
+       2940,
+       900,
+       2960
+      ]
+     },
+     {
+      "text": "62 ,",
+      "conf": 0.915,
+      "box": [
+       1662,
+       933,
+       1731,
+       976
+      ]
+     },
+     {
+      "text": "62 ,",
+      "conf": 0.808,
+      "box": [
+       1660,
+       1095,
+       1729,
+       1138
+      ]
+     },
+     {
+      "text": "18 ,",
+      "conf": 0.95,
+      "box": [
+       1384,
+       1416,
+       1452,
+       1459
+      ]
+     },
+     {
+      "text": "28 ,",
+      "conf": 0.859,
+      "box": [
+       1657,
+       1422,
+       1728,
+       1464
+      ]
+     },
+     {
+      "text": "28 ,",
+      "conf": 0.999,
+      "box": [
+       1657,
+       1586,
+       1726,
+       1629
+      ]
+     },
+     {
+      "text": "28 ,",
+      "conf": 0.999,
+      "box": [
+       1654,
+       1915,
+       1723,
+       1958
+      ]
+     },
+     {
+      "text": "70 ,",
+      "conf": 0.986,
+      "box": [
+       1978,
+       1921,
+       2047,
+       1964
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.615,
+      "box": [
+       1393,
+       2406,
+       1447,
+       2447
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "79",
+     "steuerbetrage Total exkl USt . 108 . 721,55",
+     "Ust.-Satz Benessungsgrundlage Ust USt 3.353,61",
+     "2,6 < 99 .142,55 2.577,71",
+     "8,1 < 9 ,579 ,00 775,90 Summe brutto 112,075 , 16 C",
+     "Falligkeit: 21 . Oktober 2025",
+     "UID (Ck) : USt-Iaxr",
+     "Donau Getranke GabM releron 343 865 Konto/IBAN 47012926 CHE-950.279.642 Kist Aru49467241",
+     "Ar81 76740*8677 Pirrenbuch Fx",
+     "Stadtstrane 24 116286 BIC: OXVNATED 3s1J0SF",
+     "1100 Ken Ma1l Ancoedonau",
+     "getraenkesat",
+     "Cd . donau-",
+     "getraenke.at"
+    ],
+    "words": [
+     {
+      "text": "79",
+      "conf": 0.116,
+      "box": [
+       1955,
+       280,
+       2006,
+       306
+      ]
+     },
+     {
+      "text": "steuerbetrage",
+      "conf": 0.425,
+      "box": [
+       573,
+       425,
+       815,
+       464
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.996,
+      "box": [
+       1348,
+       429,
+       1452,
+       468
+      ]
+     },
+     {
+      "text": "exkl",
+      "conf": 0.995,
+      "box": [
+       1464,
+       431,
+       1550,
+       462
+      ]
+     },
+     {
+      "text": "USt .",
+      "conf": 0.791,
+      "box": [
+       1576,
+       431,
+       1656,
+       462
+      ]
+     },
+     {
+      "text": "108 . 721,55",
+      "conf": 0.903,
+      "box": [
+       1817,
+       425,
+       2009,
+       464
+      ]
+     },
+     {
+      "text": "Ust.-Satz",
+      "conf": 0.326,
+      "box": [
+       595,
+       488,
+       750,
+       517
+      ]
+     },
+     {
+      "text": "Benessungsgrundlage",
+      "conf": 0.717,
+      "box": [
+       779,
+       482,
+       1097,
+       518
+      ]
+     },
+     {
+      "text": "Ust",
+      "conf": 0.315,
+      "box": [
+       1194,
+       483,
+       1250,
+       509
+      ]
+     },
+     {
+      "text": "USt",
+      "conf": 0.891,
+      "box": [
+       1353,
+       498,
+       1419,
+       529
+      ]
+     },
+     {
+      "text": "3.353,61",
+      "conf": 0.98,
+      "box": [
+       1855,
+       492,
+       2014,
+       533
+      ]
+     },
+     {
+      "text": "2,6 <",
+      "conf": 0.516,
+      "box": [
+       664,
+       540,
+       755,
+       569
+      ]
+     },
+     {
+      "text": "99 .142,55",
+      "conf": 0.59,
+      "box": [
+       949,
+       535,
+       1099,
+       566
+      ]
+     },
+     {
+      "text": "2.577,71",
+      "conf": 0.63,
+      "box": [
+       1130,
+       535,
+       1265,
+       566
+      ]
+     },
+     {
+      "text": "Summe",
+      "conf": 1.0,
+      "box": [
+       1355,
+       575,
+       1466,
+       606
+      ]
+     },
+     {
+      "text": "brutto",
+      "conf": 1.0,
+      "box": [
+       1478,
+       571,
+       1615,
+       607
+      ]
+     },
+     {
+      "text": "112,075 , 16",
+      "conf": 0.54,
+      "box": [
+       1759,
+       570,
+       1971,
+       603
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.968,
+      "box": [
+       1987,
+       570,
+       2016,
+       599
+      ]
+     },
+     {
+      "text": "8,1 <",
+      "conf": 0.575,
+      "box": [
+       666,
+       592,
+       755,
+       623
+      ]
+     },
+     {
+      "text": "9 ,579 ,00",
+      "conf": 0.309,
+      "box": [
+       964,
+       590,
+       1101,
+       618
+      ]
+     },
+     {
+      "text": "775,90",
+      "conf": 0.994,
+      "box": [
+       1163,
+       586,
+       1267,
+       619
+      ]
+     },
+     {
+      "text": "Falligkeit:",
+      "conf": 0.957,
+      "box": [
+       286,
+       699,
+       528,
+       743
+      ]
+     },
+     {
+      "text": "21 .",
+      "conf": 0.633,
+      "box": [
+       543,
+       704,
+       603,
+       732
+      ]
+     },
+     {
+      "text": "Oktober",
+      "conf": 0.996,
+      "box": [
+       618,
+       696,
+       761,
+       735
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 0.999,
+      "box": [
+       773,
+       699,
+       856,
+       730
+      ]
+     },
+     {
+      "text": "USt-Iaxr",
+      "conf": 0.124,
+      "box": [
+       1833,
+       2619,
+       1961,
+       2647
+      ]
+     },
+     {
+      "text": "UID (Ck) :",
+      "conf": 0.215,
+      "box": [
+       1463,
+       2631,
+       1612,
+       2663
+      ]
+     },
+     {
+      "text": "GabM",
+      "conf": 0.222,
+      "box": [
+       576,
+       2667,
+       647,
+       2698
+      ]
+     },
+     {
+      "text": "releron",
+      "conf": 0.179,
+      "box": [
+       676,
+       2663,
+       789,
+       2692
+      ]
+     },
+     {
+      "text": "343",
+      "conf": 0.092,
+      "box": [
+       800,
+       2663,
+       849,
+       2687
+      ]
+     },
+     {
+      "text": "865",
+      "conf": 0.387,
+      "box": [
+       857,
+       2658,
+       908,
+       2684
+      ]
+     },
+     {
+      "text": "Konto/IBAN",
+      "conf": 0.565,
+      "box": [
+       1021,
+       2645,
+       1197,
+       2681
+      ]
+     },
+     {
+      "text": "CHE-950.279.642 Kist",
+      "conf": 0.135,
+      "box": [
+       1463,
+       2655,
+       1769,
+       2694
+      ]
+     },
+     {
+      "text": "Aru49467241",
+      "conf": 0.224,
+      "box": [
+       1832,
+       2644,
+       2005,
+       2681
+      ]
+     },
+     {
+      "text": "Donau Getranke",
+      "conf": 0.883,
+      "box": [
+       348,
+       2668,
+       571,
+       2705
+      ]
+     },
+     {
+      "text": "Ar81",
+      "conf": 0.275,
+      "box": [
+       1023,
+       2683,
+       1089,
+       2712
+      ]
+     },
+     {
+      "text": "76740*8677",
+      "conf": 0.192,
+      "box": [
+       1097,
+       2678,
+       1240,
+       2707
+      ]
+     },
+     {
+      "text": "47012926",
+      "conf": 0.734,
+      "box": [
+       1249,
+       2670,
+       1390,
+       2702
+      ]
+     },
+     {
+      "text": "Pirrenbuch",
+      "conf": 0.664,
+      "box": [
+       1834,
+       2676,
+       1991,
+       2715
+      ]
+     },
+     {
+      "text": "Fx",
+      "conf": 0.198,
+      "box": [
+       1997,
+       2678,
+       2033,
+       2704
+      ]
+     },
+     {
+      "text": "Stadtstrane",
+      "conf": 0.65,
+      "box": [
+       347,
+       2701,
+       526,
+       2741
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 0.358,
+      "box": [
+       533,
+       2705,
+       569,
+       2732
+      ]
+     },
+     {
+      "text": "116286",
+      "conf": 0.86,
+      "box": [
+       676,
+       2695,
+       774,
+       2724
+      ]
+     },
+     {
+      "text": "BIC: OXVNATED",
+      "conf": 0.536,
+      "box": [
+       1021,
+       2708,
+       1232,
+       2746
+      ]
+     },
+     {
+      "text": "3s1J0SF",
+      "conf": 0.134,
+      "box": [
+       1836,
+       2713,
+       1946,
+       2741
+      ]
+     },
+     {
+      "text": "Ma1l",
+      "conf": 0.479,
+      "box": [
+       676,
+       2728,
+       745,
+       2756
+      ]
+     },
+     {
+      "text": "Ancoedonau",
+      "conf": 0.559,
+      "box": [
+       756,
+       2725,
+       911,
+       2754
+      ]
+     },
+     {
+      "text": "1100 Ken",
+      "conf": 0.608,
+      "box": [
+       349,
+       2740,
+       494,
+       2771
+      ]
+     },
+     {
+      "text": "getraenkesat",
+      "conf": 0.522,
+      "box": [
+       676,
+       2755,
+       867,
+       2795
+      ]
+     },
+     {
+      "text": "Cd . donau-",
+      "conf": 0.057,
+      "box": [
+       677,
+       2792,
+       834,
+       2824
+      ]
+     },
+     {
+      "text": "getraenke.at",
+      "conf": 0.549,
+      "box": [
+       677,
+       2821,
+       870,
+       2860
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

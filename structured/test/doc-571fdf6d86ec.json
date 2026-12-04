@@ -1,0 +1,1428 @@
+{
+ "document": {
+  "id": "doc-571fdf6d86ec",
+  "file": "doc-571fdf6d86ec.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2533,
+     "height": 3378,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2025-12-21",
+  "due_date": "2026-01-20",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "W wwwimprimere-sarine . con"
+ },
+ "supplier": {
+  "name": "Imprimerie Sarine Sàrl",
+  "address": {
+   "street": "Rue des Moulins 80",
+   "postal_code": "1763",
+   "city": "Granges-Paccot",
+   "country": "CH"
+  },
+  "phone": "+41 (0)19 120 01 30",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-871.874.264",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "586.81",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "120.25",
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Délai de paiement 30 jours.",
+  "iban": "CH9220192370465847221",
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tél. +41 (0)19 120 01 30",
+   "page": 1,
+   "bbox": [
+    1698,
+    341,
+    2034,
+    391
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous remercions de votre commande et vous facturons",
+   "page": 1,
+   "bbox": [
+    452,
+    1312,
+    1314,
+    1379
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IMP-770 Manuel dutilisation relié",
+   "page": 1,
+   "bbox": [
+    563,
+    1529,
+    1088,
+    1590
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IMP-781 Lettrage adhésif véhicule",
+   "page": 1,
+   "bbox": [
+    566,
+    1605,
+    1094,
+    1664
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Taux TVA Montant HT",
+   "page": 1,
+   "bbox": [
+    482,
+    1763,
+    823,
+    1806
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Délai de paiement 30 jours.",
+   "page": 1,
+   "bbox": [
+    476,
+    2212,
+    895,
+    2267
+   ]
+  },
+  {
+   "category": "other",
+   "text": "No de compte (IBAN): CH92 2019 2370 4658 4722 1",
+   "page": 1,
+   "bbox": [
+    480,
+    2318,
+    1251,
+    2384
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Avec nos salutations distinguées",
+   "page": 1,
+   "bbox": [
+    483,
+    2413,
+    953,
+    2473
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "For juridique : Granges-Paccot",
+   "page": 1,
+   "bbox": [
+    1776,
+    2848,
+    2112,
+    2890
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel +41 (0)19 120 01 30",
+   "page": 1,
+   "bbox": [
+    876,
+    2884,
+    1148,
+    2925
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rue des Moulins 80",
+   "page": 1,
+   "bbox": [
+    498,
+    2935,
+    718,
+    2972
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1205,
+    703,
+    1550,
+    753
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1205,
+    748,
+    1589,
+    808
+   ],
+   "raw_text": "Comptabilité fournisseurs",
+   "normalized_value": "Comptabilité fournisseurs",
+   "confidence": 0.92,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1213,
+    804,
+    1404,
+    847
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.956,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1213,
+    854,
+    1379,
+    897
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.808,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1213,
+    854,
+    1379,
+    897
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.808,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    714,
+    1129,
+    1871,
+    1215
+   ],
+   "raw_text": "Date de facture 21.12.2025 Échéance 20.01.2026 Période facturée 01.11.2025",
+   "normalized_value": "2025-12-21",
+   "confidence": 0.918,
+   "extraction_method": "label_value:date_dmy ('date de facture')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    714,
+    1129,
+    1871,
+    1215
+   ],
+   "raw_text": "Date de facture 21.12.2025 Échéance 20.01.2026 Période facturée 01.11.2025",
+   "normalized_value": "2026-01-20",
+   "confidence": 0.918,
+   "extraction_method": "label_value:date_dmy ('echeance')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    882,
+    2918,
+    1246,
+    2994
+   ],
+   "raw_text": "L contact@imprimerie-sarine com W wwwimprimere-sarine . con",
+   "normalized_value": "W wwwimprimere-sarine . con",
+   "confidence": 0.334,
+   "extraction_method": "label_value ('contact')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1137,
+    363,
+    2034,
+    443
+   ],
+   "raw_text": "Imprimerie Sarine Sàrl E contact@imprimerie-sarine com",
+   "normalized_value": "Imprimerie Sarine Sàrl",
+   "confidence": 0.789,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1145,
+    432,
+    1410,
+    475
+   ],
+   "raw_text": "Rue des Moulins 80",
+   "normalized_value": "Rue des Moulins 80",
+   "confidence": 0.992,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1143,
+    477,
+    1428,
+    521
+   ],
+   "raw_text": "1763 Granges-Paccot",
+   "normalized_value": "1763",
+   "confidence": 0.99,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1143,
+    477,
+    1428,
+    521
+   ],
+   "raw_text": "1763 Granges-Paccot",
+   "normalized_value": "Granges-Paccot",
+   "confidence": 0.99,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1698,
+    341,
+    2034,
+    391
+   ],
+   "raw_text": "Tél. +41 (0)19 120 01 30",
+   "normalized_value": "+41 (0)19 120 01 30",
+   "confidence": 0.617,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1376,
+    2863,
+    1642,
+    2905
+   ],
+   "raw_text": "CHE-871.874.264",
+   "normalized_value": "CHE-871.874.264",
+   "confidence": 0.532,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    480,
+    2318,
+    1251,
+    2384
+   ],
+   "raw_text": "CH92 2019 2370 4658 4722 1",
+   "normalized_value": "CH9220192370465847221",
+   "confidence": 0.75,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    476,
+    2212,
+    895,
+    2267
+   ],
+   "raw_text": "Délai de paiement 30 jours.",
+   "normalized_value": "Délai de paiement 30 jours.",
+   "confidence": 0.9,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    468,
+    1960,
+    2085,
+    2008
+   ],
+   "raw_text": "Sous-total 586.81",
+   "normalized_value": "586.81",
+   "confidence": 0.997,
+   "extraction_method": "label_value ('sous-total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    482,
+    1763,
+    950,
+    1847
+   ],
+   "raw_text": "Taux TVA Montant HT 4625.00 120.25",
+   "normalized_value": "120.25",
+   "confidence": 0.935,
+   "extraction_method": "label_value ('tva')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-571fdf6d86ec.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 41
+   }
+  ],
+  "unassigned_segments": 42
+ },
+ "raw_ocr": {
+  "id": "doc-571fdf6d86ec",
+  "file": "doc-571fdf6d86ec.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 sur",
+     "Imprimerie Sarine Sàrl Tél. +41 (0)19 120 01 30",
+     "E contact@imprimerie-sarine com",
+     "Imprimerie Sarine Rue des Moulins 80 WWWW: imprimerie-sarine com",
+     "1763 Granges-Paccot",
+     "Suisse",
+     "Imprimerie Sarine Sarl Rue des Moulins 80 1763 Granges-Paccot",
+     "Elsinore Research AG",
+     "Comptabilité fournisseurs",
+     "Austrasse 39",
+     "4052 Basel",
+     "Suisse",
+     "Facture",
+     "Date de facture 21.12.2025 Échéance 20.01.2026 Période facturée 01.11.2025",
+     "Facture n? 00011",
+     "30.11.2025",
+     "remercions de votre commande et vous facturons",
+     "Nous vous",
+     "Taux Montant HT",
+     "Qté. Unité PU. TVA",
+     "Pos. Article Désignation",
+     "250 pièce(s) 18.50 2.60% 4625.00 CHF",
+     "IMP-770 Manuel dutilisation relié",
+     "80 M? 72.00 8.109 5'760.00 CHF",
+     "IMP-781 Lettrage adhésif véhicule",
+     "2",
+     "Récapitulatif TVA",
+     "Taux TVA Montant HT TVA",
+     "2.6096 4625.00 120.25",
+     "8.1096 5'760.00 466.56",
+     "10'385.00",
+     "Sous-total 586.81",
+     "TVA 10'971.81 CHF",
+     "Total TTC",
+     "Délai de paiement 30 jours.",
+     "Relation bancaire",
+     "No de compte (IBAN): CH92 2019 2370 4658 4722 1",
+     "Avec nos salutations distinguées",
+     "TVA: CHE-871.874.264 For juridique : Granges-Paccot",
+     "Imprimerie Sarine Sarl Tel +41 (0)19 120 01 30",
+     "Rue des Moulins 80 L contact@imprimerie-sarine com",
+     "W wwwimprimere-sarine . con",
+     "1763 Granges-Paccot"
+    ],
+    "words": [
+     {
+      "text": "Page 1 sur",
+      "conf": 0.84,
+      "box": [
+       1888,
+       259,
+       2011,
+       295
+      ]
+     },
+     {
+      "text": "Tél. +41 (0)19 120 01 30",
+      "conf": 0.617,
+      "box": [
+       1698,
+       341,
+       2034,
+       391
+      ]
+     },
+     {
+      "text": "Imprimerie Sarine Sàrl",
+      "conf": 0.896,
+      "box": [
+       1137,
+       363,
+       1571,
+       443
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.991,
+      "box": [
+       1584,
+       404,
+       1612,
+       434
+      ]
+     },
+     {
+      "text": "contact@imprimerie-sarine com",
+      "conf": 0.789,
+      "box": [
+       1607,
+       387,
+       2034,
+       442
+      ]
+     },
+     {
+      "text": "Rue des Moulins 80",
+      "conf": 0.992,
+      "box": [
+       1145,
+       432,
+       1410,
+       475
+      ]
+     },
+     {
+      "text": "WWWW:",
+      "conf": 0.139,
+      "box": [
+       1624,
+       444,
+       1741,
+       474
+      ]
+     },
+     {
+      "text": "imprimerie-sarine com",
+      "conf": 0.882,
+      "box": [
+       1729,
+       428,
+       2034,
+       478
+      ]
+     },
+     {
+      "text": "Imprimerie Sarine",
+      "conf": 0.986,
+      "box": [
+       415,
+       454,
+       784,
+       538
+      ]
+     },
+     {
+      "text": "1763 Granges-Paccot",
+      "conf": 0.99,
+      "box": [
+       1143,
+       477,
+       1428,
+       521
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1146,
+       528,
+       1237,
+       561
+      ]
+     },
+     {
+      "text": "Sarine Sarl",
+      "conf": 0.956,
+      "box": [
+       1323,
+       647,
+       1440,
+       677
+      ]
+     },
+     {
+      "text": "Rue des Moulins 80",
+      "conf": 0.964,
+      "box": [
+       1451,
+       635,
+       1660,
+       673
+      ]
+     },
+     {
+      "text": "1763 Granges-Paccot",
+      "conf": 0.557,
+      "box": [
+       1671,
+       630,
+       1892,
+       663
+      ]
+     },
+     {
+      "text": "Imprimerie",
+      "conf": 0.915,
+      "box": [
+       1206,
+       654,
+       1325,
+       684
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1205,
+       703,
+       1550,
+       753
+      ]
+     },
+     {
+      "text": "Comptabilité fournisseurs",
+      "conf": 0.92,
+      "box": [
+       1205,
+       748,
+       1589,
+       808
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.956,
+      "box": [
+       1213,
+       804,
+       1404,
+       847
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.808,
+      "box": [
+       1213,
+       854,
+       1379,
+       897
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1214,
+       908,
+       1311,
+       941
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.725,
+      "box": [
+       441,
+       1072,
+       641,
+       1134
+      ]
+     },
+     {
+      "text": "Échéance 20.01.2026",
+      "conf": 0.977,
+      "box": [
+       1125,
+       1149,
+       1445,
+       1197
+      ]
+     },
+     {
+      "text": "Période facturée 01.11.2025",
+      "conf": 0.988,
+      "box": [
+       1457,
+       1129,
+       1871,
+       1186
+      ]
+     },
+     {
+      "text": "Facture n? 00011",
+      "conf": 0.772,
+      "box": [
+       445,
+       1182,
+       697,
+       1225
+      ]
+     },
+     {
+      "text": "Date de facture 21.12.2025",
+      "conf": 0.918,
+      "box": [
+       714,
+       1162,
+       1112,
+       1215
+      ]
+     },
+     {
+      "text": "30.11.2025",
+      "conf": 0.979,
+      "box": [
+       444,
+       1229,
+       617,
+       1279
+      ]
+     },
+     {
+      "text": "remercions de votre commande et vous facturons",
+      "conf": 0.994,
+      "box": [
+       603,
+       1312,
+       1314,
+       1379
+      ]
+     },
+     {
+      "text": "Nous vous",
+      "conf": 0.984,
+      "box": [
+       452,
+       1346,
+       609,
+       1379
+      ]
+     },
+     {
+      "text": "Taux",
+      "conf": 1.0,
+      "box": [
+       1735,
+       1386,
+       1818,
+       1416
+      ]
+     },
+     {
+      "text": "Montant HT",
+      "conf": 0.998,
+      "box": [
+       1846,
+       1396,
+       2048,
+       1439
+      ]
+     },
+     {
+      "text": "Qté.",
+      "conf": 0.993,
+      "box": [
+       1367,
+       1417,
+       1449,
+       1465
+      ]
+     },
+     {
+      "text": "Unité",
+      "conf": 0.97,
+      "box": [
+       1466,
+       1413,
+       1561,
+       1458
+      ]
+     },
+     {
+      "text": "PU.",
+      "conf": 0.915,
+      "box": [
+       1626,
+       1412,
+       1696,
+       1445
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.998,
+      "box": [
+       1740,
+       1431,
+       1818,
+       1464
+      ]
+     },
+     {
+      "text": "Pos.",
+      "conf": 0.774,
+      "box": [
+       470,
+       1463,
+       540,
+       1496
+      ]
+     },
+     {
+      "text": "Article",
+      "conf": 0.705,
+      "box": [
+       560,
+       1451,
+       676,
+       1493
+      ]
+     },
+     {
+      "text": "Désignation",
+      "conf": 0.994,
+      "box": [
+       718,
+       1440,
+       910,
+       1495
+      ]
+     },
+     {
+      "text": "250",
+      "conf": 0.999,
+      "box": [
+       1382,
+       1520,
+       1449,
+       1560
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 1.0,
+      "box": [
+       1465,
+       1512,
+       1591,
+       1562
+      ]
+     },
+     {
+      "text": "18.50",
+      "conf": 0.994,
+      "box": [
+       1612,
+       1506,
+       1703,
+       1547
+      ]
+     },
+     {
+      "text": "2.60%",
+      "conf": 0.697,
+      "box": [
+       1720,
+       1504,
+       1827,
+       1544
+      ]
+     },
+     {
+      "text": "4625.00 CHF",
+      "conf": 0.978,
+      "box": [
+       1843,
+       1491,
+       2056,
+       1540
+      ]
+     },
+     {
+      "text": "IMP-770",
+      "conf": 0.988,
+      "box": [
+       563,
+       1547,
+       703,
+       1590
+      ]
+     },
+     {
+      "text": "Manuel dutilisation relié",
+      "conf": 0.905,
+      "box": [
+       721,
+       1529,
+       1088,
+       1586
+      ]
+     },
+     {
+      "text": "72.00",
+      "conf": 0.969,
+      "box": [
+       1612,
+       1583,
+       1705,
+       1621
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.627,
+      "box": [
+       1723,
+       1575,
+       1827,
+       1615
+      ]
+     },
+     {
+      "text": "5'760.00 CHF",
+      "conf": 0.908,
+      "box": [
+       1843,
+       1566,
+       2057,
+       1614
+      ]
+     },
+     {
+      "text": "IMP-781",
+      "conf": 0.999,
+      "box": [
+       566,
+       1621,
+       703,
+       1664
+      ]
+     },
+     {
+      "text": "Lettrage adhésif véhicule",
+      "conf": 1.0,
+      "box": [
+       721,
+       1605,
+       1094,
+       1662
+      ]
+     },
+     {
+      "text": "80",
+      "conf": 1.0,
+      "box": [
+       1404,
+       1594,
+       1452,
+       1631
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       479,
+       1638,
+       497,
+       1664
+      ]
+     },
+     {
+      "text": "Récapitulatif TVA",
+      "conf": 0.702,
+      "box": [
+       460,
+       1712,
+       686,
+       1756
+      ]
+     },
+     {
+      "text": "Taux TVA",
+      "conf": 0.996,
+      "box": [
+       482,
+       1768,
+       620,
+       1806
+      ]
+     },
+     {
+      "text": "Montant HT",
+      "conf": 0.99,
+      "box": [
+       651,
+       1763,
+       823,
+       1800
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.999,
+      "box": [
+       874,
+       1754,
+       944,
+       1792
+      ]
+     },
+     {
+      "text": "2.6096",
+      "conf": 0.66,
+      "box": [
+       536,
+       1822,
+       622,
+       1855
+      ]
+     },
+     {
+      "text": "4625.00",
+      "conf": 0.935,
+      "box": [
+       713,
+       1814,
+       825,
+       1847
+      ]
+     },
+     {
+      "text": "120.25",
+      "conf": 0.99,
+      "box": [
+       854,
+       1807,
+       950,
+       1845
+      ]
+     },
+     {
+      "text": "8.1096",
+      "conf": 0.662,
+      "box": [
+       539,
+       1874,
+       625,
+       1907
+      ]
+     },
+     {
+      "text": "5'760.00",
+      "conf": 0.51,
+      "box": [
+       716,
+       1867,
+       825,
+       1900
+      ]
+     },
+     {
+      "text": "466.56",
+      "conf": 0.997,
+      "box": [
+       855,
+       1861,
+       949,
+       1894
+      ]
+     },
+     {
+      "text": "10'385.00",
+      "conf": 0.657,
+      "box": [
+       1933,
+       1899,
+       2083,
+       1944
+      ]
+     },
+     {
+      "text": "Sous-total",
+      "conf": 0.999,
+      "box": [
+       468,
+       1960,
+       621,
+       2001
+      ]
+     },
+     {
+      "text": "586.81",
+      "conf": 0.997,
+      "box": [
+       1974,
+       1960,
+       2085,
+       2008
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       472,
+       2027,
+       546,
+       2067
+      ]
+     },
+     {
+      "text": "10'971.81 CHF",
+      "conf": 0.935,
+      "box": [
+       1803,
+       2038,
+       2069,
+       2092
+      ]
+     },
+     {
+      "text": "Total TTC",
+      "conf": 0.678,
+      "box": [
+       491,
+       2094,
+       679,
+       2146
+      ]
+     },
+     {
+      "text": "Délai de paiement",
+      "conf": 1.0,
+      "box": [
+       476,
+       2212,
+       747,
+       2267
+      ]
+     },
+     {
+      "text": "30 jours.",
+      "conf": 0.9,
+      "box": [
+       759,
+       2214,
+       895,
+       2254
+      ]
+     },
+     {
+      "text": "Relation bancaire",
+      "conf": 0.998,
+      "box": [
+       477,
+       2283,
+       757,
+       2334
+      ]
+     },
+     {
+      "text": "(IBAN): CH92 2019 2370 4658 4722 1",
+      "conf": 0.913,
+      "box": [
+       677,
+       2318,
+       1251,
+       2384
+      ]
+     },
+     {
+      "text": "No de compte",
+      "conf": 0.75,
+      "box": [
+       480,
+       2346,
+       686,
+       2384
+      ]
+     },
+     {
+      "text": "Avec nos salutations distinguées",
+      "conf": 0.56,
+      "box": [
+       483,
+       2413,
+       953,
+       2473
+      ]
+     },
+     {
+      "text": "TVA: CHE-871.874.264",
+      "conf": 0.532,
+      "box": [
+       1376,
+       2863,
+       1642,
+       2905
+      ]
+     },
+     {
+      "text": "For juridique : Granges-Paccot",
+      "conf": 0.834,
+      "box": [
+       1776,
+       2848,
+       2112,
+       2890
+      ]
+     },
+     {
+      "text": "Sarl",
+      "conf": 0.97,
+      "box": [
+       692,
+       2901,
+       743,
+       2929
+      ]
+     },
+     {
+      "text": "Tel +41 (0)19 120 01 30",
+      "conf": 0.476,
+      "box": [
+       876,
+       2884,
+       1148,
+       2925
+      ]
+     },
+     {
+      "text": "Imprimerie Sarine",
+      "conf": 0.995,
+      "box": [
+       495,
+       2903,
+       697,
+       2943
+      ]
+     },
+     {
+      "text": "contact@imprimerie-sarine com",
+      "conf": 0.702,
+      "box": [
+       899,
+       2918,
+       1246,
+       2958
+      ]
+     },
+     {
+      "text": "Rue des Moulins 80",
+      "conf": 0.84,
+      "box": [
+       498,
+       2935,
+       718,
+       2972
+      ]
+     },
+     {
+      "text": "L",
+      "conf": 0.334,
+      "box": [
+       883,
+       2931,
+       903,
+       2954
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.972,
+      "box": [
+       882,
+       2962,
+       912,
+       2990
+      ]
+     },
+     {
+      "text": "wwwimprimere-sarine .",
+      "conf": 0.37,
+      "box": [
+       909,
+       2952,
+       1168,
+       2994
+      ]
+     },
+     {
+      "text": "con",
+      "conf": 0.67,
+      "box": [
+       1165,
+       2958,
+       1215,
+       2978
+      ]
+     },
+     {
+      "text": "1763 Granges-Paccot",
+      "conf": 0.9,
+      "box": [
+       499,
+       2973,
+       733,
+       3006
+      ]
+     },
+     {
+      "text": "M?",
+      "conf": 0.277,
+      "box": [
+       1465,
+       1582,
+       1525,
+       1632
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

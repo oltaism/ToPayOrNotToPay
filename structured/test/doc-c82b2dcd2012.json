@@ -1,0 +1,4151 @@
+{
+ "document": {
+  "id": "doc-c82b2dcd2012",
+  "file": "doc-c82b2dcd2012.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0068/2025",
+  "issue_date": "2025-10-07",
+  "due_date": "2025-10-17",
+  "order_date": "2025-08-27",
+  "delivery_date": "2025-10-02",
+  "currency": "EUR",
+  "customer_account_number": "K-42514",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Hôtels Léman SA",
+  "address": {
+   "street": "Rue des Moulins 88",
+   "postal_code": "1290",
+   "city": "Versoix",
+   "country": "CH"
+  },
+  "phone": "+41 95 009 29 03",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-844.252.864",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": null,
+   "description": "Location salle de séminaire HOT-686 jour(s)",
+   "quantity": "20",
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "380.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": null,
+   "description": "Dîner menu HOT-358 pièce(s)",
+   "quantity": "10.00",
+   "unit": null,
+   "unit_price": "50.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "505.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-319812",
+     "date": "2025-09-24"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": null,
+   "description": "Dîner menu HOT-358 pièce(s)",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "3.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "151.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-157753",
+     "date": "2025-09-25"
+    }
+   ]
+  },
+  {
+   "line_number": "4",
+   "product_code": null,
+   "description": "Dîner menu HOT-358 pièce(s)",
+   "quantity": "250.00",
+   "unit": null,
+   "unit_price": "50.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "12625.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-147261",
+     "date": "2025-09-28"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": null,
+   "description": "Taxe de séjour HOT-110 pièce(s)",
+   "quantity": "30.00",
+   "unit": null,
+   "unit_price": "5.90",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "177.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "-262198",
+     "date": "2025-10-01"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Taxe de séjour HOT-110 pièce(s)",
+   "quantity": "30.00",
+   "unit": null,
+   "unit_price": "5.90",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "177.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-183954",
+     "date": "2025-09-26"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Taxe de séjour 12 HOT-110 pièce(s)",
+   "quantity": "00",
+   "unit": null,
+   "unit_price": "5.90",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "70.80",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-954663",
+     "date": "2025-09-21"
+    }
+   ]
+  },
+  {
+   "line_number": "8",
+   "product_code": null,
+   "description": "Forfait séminaire par personne 5 HOT-734 jour(s)",
+   "quantity": "00",
+   "unit": null,
+   "unit_price": "115.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "575.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-598844",
+     "date": "2025-09-22"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "CHE Page 2 sur 2 TVA",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "844252.864",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "9",
+   "product_code": null,
+   "description": "Forfait séminaire par personne 5 HOT-734 jour(s)",
+   "quantity": "00",
+   "unit": null,
+   "unit_price": "115.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "575.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-937038",
+     "date": "2025-09-21"
+    }
+   ]
+  },
+  {
+   "line_number": "10",
+   "product_code": null,
+   "description": "Forfait séminaire par personne HOT-734 jour(s)",
+   "quantity": "5.00",
+   "unit": null,
+   "unit_price": "115.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "575.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "LS-161777",
+     "date": "2025-10-01"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "taxable_amount": "30.00",
+   "tax_amount": "5.90"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "22606.50",
+   "tax_amount": "1831.13"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1831.13",
+  "total_including_tax": "23031.30",
+  "amount_paid": null,
+  "amount_due": "23031.30"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH5830592499241012111",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Hôtels Léman SA",
+  "reference": "895290999919530865218123223",
+  "additional_information": "Facture 0068/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH5830592499241012111",
+   "creditor": {
+    "name": "Hôtels Léman SA",
+    "street": "Rue des Moulins",
+    "house_number": "88",
+    "postal_code": "1290",
+    "city": "Versoix",
+    "country": "CH"
+   },
+   "amount": "23031.30",
+   "currency": "EUR",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "895290999919530865218123223",
+   "message": "Facture 0068/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-264403",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-319812",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-157753",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Page 1 sur 2",
+   "page": 1,
+   "bbox": [
+    1764,
+    104,
+    1915,
+    141
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tél +41 95 009 29 03",
+   "page": 1,
+   "bbox": [
+    1591,
+    245,
+    1917,
+    286
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hôtels Léman SA Rue des Moulins 88 1290 Versoix",
+   "page": 1,
+   "bbox": [
+    129,
+    528,
+    772,
+    569
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "N' de livraison",
+   "page": 1,
+   "bbox": [
+    1166,
+    616,
+    1462,
+    656
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous nous permettons de vous facturer :",
+   "page": 1,
+   "bbox": [
+    137,
+    1194,
+    828,
+    1245
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hôtels Léman SA Rue des Moulins 88 1290 Versoix Tél +41 95 009 29 03 Courriel info@hotels-leman com Wwww hotels-leman com N' IDE:",
+   "page": 1,
+   "bbox": [
+    192,
+    2670,
+    1900,
+    2715
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Taux TVA Base imposable",
+   "page": 2,
+   "bbox": [
+    480,
+    763,
+    957,
+    812
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hôtels Léman SA Rue des Moulins 88 1290 Versoix Tél +41 95 009 29 03 Courriel info@hotels-leman. com Wwwwhotels-leman com N' IDE:",
+   "page": 2,
+   "bbox": [
+    192,
+    1766,
+    1902,
+    1799
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Courriel info@hotels-leman. com"
+    ]
+   },
+   {
+    "field": "line_items[6].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 5.90 = 0.00, the line shows 70.80",
+    "candidates": [
+     "70.80",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[7].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 115.00 = 0.00, the line shows 575.00",
+    "candidates": [
+     "575.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[9].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 115.00 = 0.00, the line shows 575.00",
+    "candidates": [
+     "575.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "0.00% of 30.00 is 0.00, the invoice shows 5.90 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "5.90",
+     "0.00"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 1837.03, the tax total shows 1831.13",
+    "candidates": [
+     "1831.13",
+     "1837.03"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    131,
+    593,
+    535,
+    638
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.962,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    130,
+    638,
+    575,
+    692
+   ],
+   "raw_text": "Comptabilité fournisseurs",
+   "normalized_value": "Comptabilité fournisseurs",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    134,
+    689,
+    363,
+    729
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.863,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    131,
+    734,
+    331,
+    775
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.972,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    131,
+    734,
+    331,
+    775
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.972,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1168,
+    826,
+    1791,
+    873
+   ],
+   "raw_text": "N' facture 0068/2025",
+   "normalized_value": "0068/2025",
+   "confidence": 0.71,
+   "extraction_method": "label_value ('n' facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1166,
+    558,
+    1789,
+    605
+   ],
+   "raw_text": "Date de facture 07.10.2025",
+   "normalized_value": "2025-10-07",
+   "confidence": 0.959,
+   "extraction_method": "label_value:date_dmy ('date de facture')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 2,
+   "bbox": [
+    151,
+    971,
+    700,
+    1020
+   ],
+   "raw_text": "Date d'échéance: 17.10.2025",
+   "normalized_value": "2025-10-17",
+   "confidence": 0.892,
+   "extraction_method": "label_value:date_dmy ('date d'echeance')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1168,
+    666,
+    1789,
+    712
+   ],
+   "raw_text": "Date de commande 27.08.2025",
+   "normalized_value": "2025-08-27",
+   "confidence": 0.895,
+   "extraction_method": "label_value:date_dmy ('date de commande')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    1166,
+    719,
+    1789,
+    770
+   ],
+   "raw_text": "Date de prestation 02.10.2025",
+   "normalized_value": "2025-10-02",
+   "confidence": 0.677,
+   "extraction_method": "label_value:date_dmy ('date de prestation')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    1168,
+    773,
+    1789,
+    818
+   ],
+   "raw_text": "Réf. client K-42514",
+   "normalized_value": "K-42514",
+   "confidence": 0.996,
+   "extraction_method": "label_value ('ref. client')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 13 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1166,
+    613,
+    1789,
+    656
+   ],
+   "raw_text": "LS-264403",
+   "normalized_value": "LS-264403",
+   "confidence": 0.445,
+   "extraction_method": "label_value ('n' de livraison')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    157,
+    1605,
+    695,
+    1645
+   ],
+   "raw_text": "LS-319812",
+   "normalized_value": "LS-319812",
+   "confidence": 0.588,
+   "extraction_method": "label_value ('n' de livraison')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    156,
+    1759,
+    697,
+    1803
+   ],
+   "raw_text": "LS-157753",
+   "normalized_value": "LS-157753",
+   "confidence": 0.804,
+   "extraction_method": "label_value ('n' de livraison')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    368,
+    258,
+    794,
+    314
+   ],
+   "raw_text": "Hôtels Léman SA",
+   "normalized_value": "Hôtels Léman SA",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    369,
+    321,
+    679,
+    361
+   ],
+   "raw_text": "Rue des Moulins 88",
+   "normalized_value": "Rue des Moulins 88",
+   "confidence": 0.997,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    369,
+    362,
+    576,
+    402
+   ],
+   "raw_text": "1290 Versoix",
+   "normalized_value": "1290",
+   "confidence": 0.938,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    369,
+    362,
+    576,
+    402
+   ],
+   "raw_text": "1290 Versoix",
+   "normalized_value": "Versoix",
+   "confidence": 0.938,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1591,
+    245,
+    1917,
+    286
+   ],
+   "raw_text": "Tél +41 95 009 29 03",
+   "normalized_value": "+41 95 009 29 03",
+   "confidence": 0.82,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    909,
+    2711,
+    1183,
+    2740
+   ],
+   "raw_text": "CHE-844.252.864",
+   "normalized_value": "CHE-844.252.864",
+   "confidence": 0.982,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    157,
+    1605,
+    695,
+    1645
+   ],
+   "raw_text": "24.09.2025 N' de livraison LS-319812",
+   "normalized_value": {
+    "number": "LS-319812",
+    "date": "2025-09-24"
+   },
+   "confidence": 0.588,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    156,
+    1759,
+    697,
+    1803
+   ],
+   "raw_text": "25.09.2025 N' de livraison LS-157753",
+   "normalized_value": {
+    "number": "LS-157753",
+    "date": "2025-09-25"
+   },
+   "confidence": 0.804,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    159,
+    1915,
+    697,
+    1956
+   ],
+   "raw_text": "28.09.2025 N' de livraison LS-147261",
+   "normalized_value": {
+    "number": "LS-147261",
+    "date": "2025-09-28"
+   },
+   "confidence": 0.781,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    161,
+    2071,
+    699,
+    2111
+   ],
+   "raw_text": "01.10.2025 N? de livraison LS-262198",
+   "normalized_value": {
+    "number": "-262198",
+    "date": "2025-10-01"
+   },
+   "confidence": 0.722,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    163,
+    2222,
+    705,
+    2266
+   ],
+   "raw_text": "26.09.2025 N' de livraison LS-183954",
+   "normalized_value": {
+    "number": "LS-183954",
+    "date": "2025-09-26"
+   },
+   "confidence": 0.757,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    164,
+    2379,
+    704,
+    2419
+   ],
+   "raw_text": "21.09.2025 N' de livraison LS-954663",
+   "normalized_value": {
+    "number": "LS-954663",
+    "date": "2025-09-21"
+   },
+   "confidence": 0.836,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    166,
+    2534,
+    708,
+    2575
+   ],
+   "raw_text": "22.09.2025 N' de livraison LS-598844",
+   "normalized_value": {
+    "number": "LS-598844",
+    "date": "2025-09-22"
+   },
+   "confidence": 0.81,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    166,
+    481,
+    706,
+    519
+   ],
+   "raw_text": "21.09.2025 N' de livraison LS-937038",
+   "normalized_value": {
+    "number": "LS-937038",
+    "date": "2025-09-21"
+   },
+   "confidence": 0.855,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[10].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    166,
+    635,
+    699,
+    675
+   ],
+   "raw_text": "01.10.2025 N' de livraison LS-161777",
+   "normalized_value": {
+    "number": "LS-161777",
+    "date": "2025-10-01"
+   },
+   "confidence": 0.669,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    158,
+    1385,
+    1910,
+    1446
+   ],
+   "raw_text": "1 Location salle de séminaire 20 00 380.00 8 .10% EUR 7 '600.00",
+   "normalized_value": "20",
+   "confidence": 0.381,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    158,
+    1385,
+    1910,
+    1446
+   ],
+   "raw_text": "1 Location salle de séminaire 20 00 380.00 8 .10% EUR 7 '600.00",
+   "normalized_value": "380.00",
+   "confidence": 0.381,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    158,
+    1385,
+    1910,
+    1446
+   ],
+   "raw_text": "1 Location salle de séminaire 20 00 380.00 8 .10% EUR 7 '600.00",
+   "normalized_value": "Location salle de séminaire HOT-686 jour(s)",
+   "confidence": 0.381,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    157,
+    1490,
+    1912,
+    1551
+   ],
+   "raw_text": "2 Dîner menu 10.00 50.50 8 .10% EUR 505.00",
+   "normalized_value": "10.00",
+   "confidence": 0.701,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    157,
+    1490,
+    1912,
+    1551
+   ],
+   "raw_text": "2 Dîner menu 10.00 50.50 8 .10% EUR 505.00",
+   "normalized_value": "50.50",
+   "confidence": 0.701,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    157,
+    1490,
+    1912,
+    1551
+   ],
+   "raw_text": "2 Dîner menu 10.00 50.50 8 .10% EUR 505.00",
+   "normalized_value": "505.00",
+   "confidence": 0.701,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    157,
+    1490,
+    1912,
+    1551
+   ],
+   "raw_text": "2 Dîner menu 10.00 50.50 8 .10% EUR 505.00",
+   "normalized_value": "Dîner menu HOT-358 pièce(s)",
+   "confidence": 0.701,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    157,
+    1646,
+    1915,
+    1702
+   ],
+   "raw_text": "3 Dîner menu 3 .00 50 50 8 .10% EUR 151.50",
+   "normalized_value": "3.00",
+   "confidence": 0.61,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    157,
+    1646,
+    1915,
+    1702
+   ],
+   "raw_text": "3 Dîner menu 3 .00 50 50 8 .10% EUR 151.50",
+   "normalized_value": "151.50",
+   "confidence": 0.61,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    157,
+    1646,
+    1915,
+    1702
+   ],
+   "raw_text": "3 Dîner menu 3 .00 50 50 8 .10% EUR 151.50",
+   "normalized_value": "Dîner menu HOT-358 pièce(s)",
+   "confidence": 0.61,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    160,
+    1799,
+    1917,
+    1857
+   ],
+   "raw_text": "4 Dîner menu 250.00 50.50 8 .10% EUR 12 625.00",
+   "normalized_value": "250.00",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    160,
+    1799,
+    1917,
+    1857
+   ],
+   "raw_text": "4 Dîner menu 250.00 50.50 8 .10% EUR 12 625.00",
+   "normalized_value": "50.50",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    160,
+    1799,
+    1917,
+    1857
+   ],
+   "raw_text": "4 Dîner menu 250.00 50.50 8 .10% EUR 12 625.00",
+   "normalized_value": "12625.00",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    160,
+    1799,
+    1917,
+    1857
+   ],
+   "raw_text": "4 Dîner menu 250.00 50.50 8 .10% EUR 12 625.00",
+   "normalized_value": "Dîner menu HOT-358 pièce(s)",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    162,
+    1954,
+    1917,
+    2013
+   ],
+   "raw_text": "5 Taxe de séjour 30.00 5.90 0 .00% EUR 177 .00",
+   "normalized_value": "30.00",
+   "confidence": 0.75,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    162,
+    1954,
+    1917,
+    2013
+   ],
+   "raw_text": "5 Taxe de séjour 30.00 5.90 0 .00% EUR 177 .00",
+   "normalized_value": "5.90",
+   "confidence": 0.75,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    162,
+    1954,
+    1917,
+    2013
+   ],
+   "raw_text": "5 Taxe de séjour 30.00 5.90 0 .00% EUR 177 .00",
+   "normalized_value": "177.00",
+   "confidence": 0.75,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    162,
+    1954,
+    1917,
+    2013
+   ],
+   "raw_text": "5 Taxe de séjour 30.00 5.90 0 .00% EUR 177 .00",
+   "normalized_value": "Taxe de séjour HOT-110 pièce(s)",
+   "confidence": 0.75,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    273,
+    2110,
+    1919,
+    2168
+   ],
+   "raw_text": "Taxe de séjour 30.00 5.90 0 . 00% EUR 177.00",
+   "normalized_value": "30.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    273,
+    2110,
+    1919,
+    2168
+   ],
+   "raw_text": "Taxe de séjour 30.00 5.90 0 . 00% EUR 177.00",
+   "normalized_value": "5.90",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    273,
+    2110,
+    1919,
+    2168
+   ],
+   "raw_text": "Taxe de séjour 30.00 5.90 0 . 00% EUR 177.00",
+   "normalized_value": "177.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    273,
+    2110,
+    1919,
+    2168
+   ],
+   "raw_text": "Taxe de séjour 30.00 5.90 0 . 00% EUR 177.00",
+   "normalized_value": "Taxe de séjour HOT-110 pièce(s)",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    273,
+    2265,
+    1919,
+    2323
+   ],
+   "raw_text": "Taxe de séjour 12 00 5.90 0 00% EUR 70.80",
+   "normalized_value": "00",
+   "confidence": 0.898,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    273,
+    2265,
+    1919,
+    2323
+   ],
+   "raw_text": "Taxe de séjour 12 00 5.90 0 00% EUR 70.80",
+   "normalized_value": "5.90",
+   "confidence": 0.898,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    273,
+    2265,
+    1919,
+    2323
+   ],
+   "raw_text": "Taxe de séjour 12 00 5.90 0 00% EUR 70.80",
+   "normalized_value": "70.80",
+   "confidence": 0.898,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    273,
+    2265,
+    1919,
+    2323
+   ],
+   "raw_text": "Taxe de séjour 12 00 5.90 0 00% EUR 70.80",
+   "normalized_value": "Taxe de séjour 12 HOT-110 pièce(s)",
+   "confidence": 0.898,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    167,
+    2419,
+    1921,
+    2480
+   ],
+   "raw_text": "8 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "00",
+   "confidence": 0.566,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    167,
+    2419,
+    1921,
+    2480
+   ],
+   "raw_text": "8 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "115.00",
+   "confidence": 0.566,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    167,
+    2419,
+    1921,
+    2480
+   ],
+   "raw_text": "8 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "575.00",
+   "confidence": 0.566,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    167,
+    2419,
+    1921,
+    2480
+   ],
+   "raw_text": "8 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "Forfait séminaire par personne 5 HOT-734 jour(s)",
+   "confidence": 0.566,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    909,
+    2711,
+    1183,
+    2740
+   ],
+   "raw_text": "CHE-844.252.864 TVA",
+   "normalized_value": "844252.864",
+   "confidence": 0.982,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    909,
+    2711,
+    1183,
+    2740
+   ],
+   "raw_text": "CHE-844.252.864 TVA",
+   "normalized_value": "CHE Page 2 sur 2 TVA",
+   "confidence": 0.982,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 2,
+   "bbox": [
+    167,
+    376,
+    1924,
+    427
+   ],
+   "raw_text": "9 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "00",
+   "confidence": 0.613,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 2,
+   "bbox": [
+    167,
+    376,
+    1924,
+    427
+   ],
+   "raw_text": "9 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "115.00",
+   "confidence": 0.613,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 2,
+   "bbox": [
+    167,
+    376,
+    1924,
+    427
+   ],
+   "raw_text": "9 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "575.00",
+   "confidence": 0.613,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 2,
+   "bbox": [
+    167,
+    376,
+    1924,
+    427
+   ],
+   "raw_text": "9 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+   "normalized_value": "Forfait séminaire par personne 5 HOT-734 jour(s)",
+   "confidence": 0.613,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].quantity",
+   "page": 2,
+   "bbox": [
+    166,
+    531,
+    1924,
+    582
+   ],
+   "raw_text": "10 Forfait séminaire par personne 5.00 115.00 8.10% EUR 575.00",
+   "normalized_value": "5.00",
+   "confidence": 0.949,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 2,
+   "bbox": [
+    166,
+    531,
+    1924,
+    582
+   ],
+   "raw_text": "10 Forfait séminaire par personne 5.00 115.00 8.10% EUR 575.00",
+   "normalized_value": "115.00",
+   "confidence": 0.949,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 2,
+   "bbox": [
+    166,
+    531,
+    1924,
+    582
+   ],
+   "raw_text": "10 Forfait séminaire par personne 5.00 115.00 8.10% EUR 575.00",
+   "normalized_value": "575.00",
+   "confidence": 0.949,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 2,
+   "bbox": [
+    166,
+    531,
+    1924,
+    582
+   ],
+   "raw_text": "10 Forfait séminaire par personne 5.00 115.00 8.10% EUR 575.00",
+   "normalized_value": "Forfait séminaire par personne HOT-734 jour(s)",
+   "confidence": 0.949,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    162,
+    1954,
+    1917,
+    2013
+   ],
+   "raw_text": "5 Taxe de séjour 30.00 5.90 0 .00% EUR 177 .00",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "0.00",
+    "taxable_amount": "30.00",
+    "tax_amount": "5.90"
+   },
+   "confidence": 0.75,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 2,
+   "bbox": [
+    538,
+    817,
+    1148,
+    855
+   ],
+   "raw_text": "8 .10% 22 606.50 1'831.13",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "22606.50",
+    "tax_amount": "1831.13"
+   },
+   "confidence": 0.548,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1171,
+    1995,
+    1551,
+    2031
+   ],
+   "raw_text": "CH58 3059 2499 2410 1211 1",
+   "normalized_value": "CH5830592499241012111",
+   "confidence": 0.792,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1172,
+    2200,
+    1637,
+    2233
+   ],
+   "raw_text": "89 52909 99919 53086 52181 23223",
+   "normalized_value": "895290999919530865218123223",
+   "confidence": 0.541,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1173,
+    2032,
+    1396,
+    2068
+   ],
+   "raw_text": "Hôtels Léman SA",
+   "normalized_value": "Hôtels Léman SA",
+   "confidence": 0.991,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1173,
+    2297,
+    1417,
+    2333
+   ],
+   "raw_text": "Facture 0068/2025",
+   "normalized_value": "Facture 0068/2025",
+   "confidence": 0.887,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    64,
+    2625,
+    920,
+    2658
+   ],
+   "raw_text": "EUR 23 031.30 EUR 23 031.30",
+   "normalized_value": "23031.30",
+   "confidence": 0.662,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    673,
+    2051,
+    1134,
+    2503
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH5830592499241012111",
+    "amount": "23031.30",
+    "currency": "EUR",
+    "reference": "895290999919530865218123223"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    480,
+    763,
+    1148,
+    855
+   ],
+   "raw_text": "Taux TVA Base imposable 22 606.50 1'831.13",
+   "normalized_value": "1831.13",
+   "confidence": 0.884,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1246,
+    851,
+    1940,
+    898
+   ],
+   "raw_text": "Montant total EUR 23 031.30",
+   "normalized_value": "23031.30",
+   "confidence": 0.965,
+   "extraction_method": "label_value ('montant total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "23031.30",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-c82b2dcd2012.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 44
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 37
+   }
+  ],
+  "unassigned_segments": 40
+ },
+ "raw_ocr": {
+  "id": "doc-c82b2dcd2012",
+  "file": "doc-c82b2dcd2012.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 sur 2",
+     "Hôtels Léman SA Tél +41 95 009 29 03",
+     "Courriel info@hotels-leman. com",
+     "Rue des Moulins 88 W www hotels-leman.com",
+     "1290 Versoix",
+     "Suisse",
+     "Hôtels Léman SA Rue des Moulins 88 1290 Versoix",
+     "Date de facture 07.10.2025",
+     "Elsinore Research AG N' de livraison LS-264403",
+     "Comptabilité fournisseurs",
+     "Date de commande 27.08.2025",
+     "Austrasse 39",
+     "4052 Basel Date de prestation 02.10.2025",
+     "Suisse Réf. client K-42514",
+     "N' facture 0068/2025",
+     "Facture",
+     "Madame; Monsieur;",
+     "Nous nous permettons de vous facturer :",
+     "No Description Qté P.U . Taux Montant HT",
+     "TVA",
+     "1 Location salle de séminaire 20 00 380.00 8 .10% EUR 7 '600.00",
+     "HOT-686 jour(s)",
+     "2 Dîner menu 10.00 50.50 8 .10% EUR 505.00",
+     "HOT-358 pièce(s)",
+     "24.09.2025 N' de livraison LS-319812",
+     "3 Dîner menu 3 .00 50 50 8 .10% EUR 151.50",
+     "HOT-358 pièce(s)",
+     "25.09.2025 N' de livraison LS-157753",
+     "4 Dîner menu 250.00 50.50 8 .10% EUR 12 625.00",
+     "HOT-358 pièce(s)",
+     "28.09.2025 N' de livraison LS-147261",
+     "5 Taxe de séjour 30.00 5.90 0 .00% EUR 177 .00",
+     "HOT-110 pièce(s)",
+     "01.10.2025 N? de livraison LS-262198",
+     "Taxe de séjour 30.00 5.90 0 . 00% EUR 177.00",
+     "HOT-110 pièce(s)",
+     "26.09.2025 N' de livraison LS-183954",
+     "Taxe de séjour 12 00 5.90 0 00% EUR 70.80",
+     "HOT-110 pièce(s)",
+     "21.09.2025 N' de livraison LS-954663",
+     "8 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+     "HOT-734 jour(s)",
+     "22.09.2025 N' de livraison LS-598844",
+     "Hôtels Léman SA Rue des Moulins 88 1290 Versoix Tél +41 95 009 29 03 Courriel info@hotels-leman com Wwww hotels-leman com N' IDE:",
+     "CHE-844.252.864 TVA"
+    ],
+    "words": [
+     {
+      "text": "Page 1 sur 2",
+      "conf": 0.989,
+      "box": [
+       1764,
+       104,
+       1915,
+       141
+      ]
+     },
+     {
+      "text": "Tél +41 95 009 29 03",
+      "conf": 0.82,
+      "box": [
+       1591,
+       245,
+       1917,
+       286
+      ]
+     },
+     {
+      "text": "Hôtels Léman SA",
+      "conf": 0.998,
+      "box": [
+       368,
+       258,
+       794,
+       314
+      ]
+     },
+     {
+      "text": "Courriel info@hotels-leman. com",
+      "conf": 0.853,
+      "box": [
+       1415,
+       289,
+       1915,
+       331
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.997,
+      "box": [
+       369,
+       321,
+       679,
+       361
+      ]
+     },
+     {
+      "text": "W www hotels-leman.com",
+      "conf": 0.602,
+      "box": [
+       1516,
+       329,
+       1915,
+       371
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.938,
+      "box": [
+       369,
+       362,
+       576,
+       402
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       369,
+       405,
+       482,
+       443
+      ]
+     },
+     {
+      "text": "Hôtels Léman SA",
+      "conf": 0.998,
+      "box": [
+       129,
+       533,
+       343,
+       569
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.993,
+      "box": [
+       356,
+       532,
+       595,
+       563
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.998,
+      "box": [
+       608,
+       528,
+       772,
+       564
+      ]
+     },
+     {
+      "text": "Date de facture",
+      "conf": 0.959,
+      "box": [
+       1166,
+       561,
+       1476,
+       605
+      ]
+     },
+     {
+      "text": "07.10.2025",
+      "conf": 0.986,
+      "box": [
+       1591,
+       558,
+       1789,
+       599
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.962,
+      "box": [
+       131,
+       593,
+       535,
+       638
+      ]
+     },
+     {
+      "text": "N' de livraison",
+      "conf": 0.839,
+      "box": [
+       1166,
+       616,
+       1462,
+       656
+      ]
+     },
+     {
+      "text": "LS-264403",
+      "conf": 0.445,
+      "box": [
+       1589,
+       613,
+       1789,
+       654
+      ]
+     },
+     {
+      "text": "Comptabilité fournisseurs",
+      "conf": 1.0,
+      "box": [
+       130,
+       638,
+       575,
+       692
+      ]
+     },
+     {
+      "text": "Date de commande",
+      "conf": 0.895,
+      "box": [
+       1168,
+       668,
+       1554,
+       712
+      ]
+     },
+     {
+      "text": "27.08.2025",
+      "conf": 0.908,
+      "box": [
+       1591,
+       666,
+       1789,
+       706
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.863,
+      "box": [
+       134,
+       689,
+       363,
+       729
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.972,
+      "box": [
+       131,
+       734,
+       331,
+       775
+      ]
+     },
+     {
+      "text": "Date de prestation",
+      "conf": 0.993,
+      "box": [
+       1166,
+       719,
+       1542,
+       770
+      ]
+     },
+     {
+      "text": "02.10.2025",
+      "conf": 0.677,
+      "box": [
+       1589,
+       721,
+       1789,
+       761
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 0.786,
+      "box": [
+       131,
+       780,
+       256,
+       820
+      ]
+     },
+     {
+      "text": "Réf. client",
+      "conf": 0.998,
+      "box": [
+       1168,
+       778,
+       1378,
+       818
+      ]
+     },
+     {
+      "text": "K-42514",
+      "conf": 0.996,
+      "box": [
+       1639,
+       773,
+       1789,
+       813
+      ]
+     },
+     {
+      "text": "N' facture",
+      "conf": 0.71,
+      "box": [
+       1168,
+       833,
+       1375,
+       873
+      ]
+     },
+     {
+      "text": "0068/2025",
+      "conf": 0.75,
+      "box": [
+       1596,
+       826,
+       1791,
+       868
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.948,
+      "box": [
+       136,
+       1009,
+       395,
+       1076
+      ]
+     },
+     {
+      "text": "Madame; Monsieur;",
+      "conf": 0.961,
+      "box": [
+       137,
+       1120,
+       479,
+       1169
+      ]
+     },
+     {
+      "text": "Nous nous permettons de vous facturer :",
+      "conf": 0.829,
+      "box": [
+       137,
+       1194,
+       828,
+       1245
+      ]
+     },
+     {
+      "text": "Taux",
+      "conf": 1.0,
+      "box": [
+       1481,
+       1278,
+       1583,
+       1318
+      ]
+     },
+     {
+      "text": "No",
+      "conf": 0.485,
+      "box": [
+       154,
+       1315,
+       206,
+       1353
+      ]
+     },
+     {
+      "text": "Description",
+      "conf": 0.997,
+      "box": [
+       264,
+       1312,
+       482,
+       1357
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 0.999,
+      "box": [
+       1129,
+       1299,
+       1211,
+       1348
+      ]
+     },
+     {
+      "text": "P.U .",
+      "conf": 0.964,
+      "box": [
+       1333,
+       1301,
+       1426,
+       1339
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.951,
+      "box": [
+       1673,
+       1299,
+       1841,
+       1339
+      ]
+     },
+     {
+      "text": "HT",
+      "conf": 0.534,
+      "box": [
+       1856,
+       1296,
+       1910,
+       1337
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       1506,
+       1324,
+       1583,
+       1362
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       158,
+       1410,
+       176,
+       1437
+      ]
+     },
+     {
+      "text": "Location salle de séminaire",
+      "conf": 0.804,
+      "box": [
+       262,
+       1398,
+       732,
+       1446
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       1088,
+       1395,
+       1145,
+       1435
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.999,
+      "box": [
+       1157,
+       1395,
+       1211,
+       1435
+      ]
+     },
+     {
+      "text": "380.00",
+      "conf": 1.0,
+      "box": [
+       1244,
+       1392,
+       1387,
+       1433
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.381,
+      "box": [
+       1461,
+       1390,
+       1586,
+       1430
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1632,
+       1390,
+       1707,
+       1430
+      ]
+     },
+     {
+      "text": "7 '600.00",
+      "conf": 0.785,
+      "box": [
+       1721,
+       1385,
+       1910,
+       1428
+      ]
+     },
+     {
+      "text": "HOT-686",
+      "conf": 0.998,
+      "box": [
+       264,
+       1445,
+       411,
+       1483
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 1.0,
+      "box": [
+       1265,
+       1431,
+       1434,
+       1484
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       157,
+       1512,
+       182,
+       1543
+      ]
+     },
+     {
+      "text": "Dîner menu",
+      "conf": 0.926,
+      "box": [
+       264,
+       1503,
+       472,
+       1551
+      ]
+     },
+     {
+      "text": "10.00",
+      "conf": 0.999,
+      "box": [
+       1091,
+       1500,
+       1211,
+       1540
+      ]
+     },
+     {
+      "text": "50.50",
+      "conf": 1.0,
+      "box": [
+       1269,
+       1497,
+       1389,
+       1538
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.701,
+      "box": [
+       1463,
+       1495,
+       1586,
+       1535
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1678,
+       1493,
+       1755,
+       1533
+      ]
+     },
+     {
+      "text": "505.00",
+      "conf": 0.87,
+      "box": [
+       1769,
+       1490,
+       1912,
+       1533
+      ]
+     },
+     {
+      "text": "HOT-358",
+      "conf": 1.0,
+      "box": [
+       266,
+       1550,
+       411,
+       1588
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 0.998,
+      "box": [
+       1240,
+       1533,
+       1436,
+       1593
+      ]
+     },
+     {
+      "text": "24.09.2025",
+      "conf": 0.997,
+      "box": [
+       157,
+       1613,
+       321,
+       1644
+      ]
+     },
+     {
+      "text": "N' de livraison LS-319812",
+      "conf": 0.588,
+      "box": [
+       335,
+       1605,
+       695,
+       1645
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       157,
+       1665,
+       184,
+       1699
+      ]
+     },
+     {
+      "text": "Dîner menu",
+      "conf": 0.871,
+      "box": [
+       268,
+       1662,
+       471,
+       1702
+      ]
+     },
+     {
+      "text": "3 .00",
+      "conf": 0.957,
+      "box": [
+       1114,
+       1653,
+       1213,
+       1693
+      ]
+     },
+     {
+      "text": "50",
+      "conf": 1.0,
+      "box": [
+       1269,
+       1653,
+       1325,
+       1691
+      ]
+     },
+     {
+      "text": "50",
+      "conf": 1.0,
+      "box": [
+       1337,
+       1650,
+       1389,
+       1691
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.61,
+      "box": [
+       1463,
+       1648,
+       1588,
+       1688
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1680,
+       1648,
+       1755,
+       1688
+      ]
+     },
+     {
+      "text": "151.50",
+      "conf": 1.0,
+      "box": [
+       1769,
+       1646,
+       1915,
+       1686
+      ]
+     },
+     {
+      "text": "HOT-358",
+      "conf": 1.0,
+      "box": [
+       268,
+       1705,
+       414,
+       1743
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 1.0,
+      "box": [
+       1244,
+       1691,
+       1437,
+       1745
+      ]
+     },
+     {
+      "text": "25.09.2025",
+      "conf": 0.804,
+      "box": [
+       156,
+       1765,
+       325,
+       1803
+      ]
+     },
+     {
+      "text": "N' de livraison LS-157753",
+      "conf": 0.911,
+      "box": [
+       337,
+       1759,
+       697,
+       1800
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       160,
+       1823,
+       184,
+       1850
+      ]
+     },
+     {
+      "text": "Dîner menu",
+      "conf": 0.84,
+      "box": [
+       268,
+       1817,
+       473,
+       1857
+      ]
+     },
+     {
+      "text": "250.00",
+      "conf": 0.999,
+      "box": [
+       1070,
+       1808,
+       1216,
+       1848
+      ]
+     },
+     {
+      "text": "50.50",
+      "conf": 1.0,
+      "box": [
+       1271,
+       1806,
+       1391,
+       1846
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.706,
+      "box": [
+       1465,
+       1803,
+       1590,
+       1844
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1612,
+       1803,
+       1688,
+       1844
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1703,
+       1801,
+       1757,
+       1841
+      ]
+     },
+     {
+      "text": "625.00",
+      "conf": 0.999,
+      "box": [
+       1771,
+       1799,
+       1917,
+       1841
+      ]
+     },
+     {
+      "text": "HOT-358",
+      "conf": 0.999,
+      "box": [
+       267,
+       1859,
+       414,
+       1901
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 1.0,
+      "box": [
+       1246,
+       1844,
+       1439,
+       1900
+      ]
+     },
+     {
+      "text": "28.09.2025",
+      "conf": 0.951,
+      "box": [
+       159,
+       1918,
+       325,
+       1956
+      ]
+     },
+     {
+      "text": "N' de livraison LS-147261",
+      "conf": 0.781,
+      "box": [
+       339,
+       1915,
+       697,
+       1953
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.75,
+      "box": [
+       162,
+       1976,
+       187,
+       2007
+      ]
+     },
+     {
+      "text": "Taxe de séjour",
+      "conf": 0.904,
+      "box": [
+       271,
+       1970,
+       523,
+       2013
+      ]
+     },
+     {
+      "text": "30.00",
+      "conf": 0.999,
+      "box": [
+       1095,
+       1963,
+       1216,
+       2004
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 1.0,
+      "box": [
+       1296,
+       1961,
+       1396,
+       2001
+      ]
+     },
+     {
+      "text": "0 .00%",
+      "conf": 0.983,
+      "box": [
+       1468,
+       1959,
+       1590,
+       1999
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.803,
+      "box": [
+       1682,
+       1956,
+       1759,
+       1997
+      ]
+     },
+     {
+      "text": "177 .00",
+      "conf": 0.83,
+      "box": [
+       1774,
+       1954,
+       1917,
+       1997
+      ]
+     },
+     {
+      "text": "HOT-110",
+      "conf": 0.921,
+      "box": [
+       269,
+       2012,
+       411,
+       2054
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 1.0,
+      "box": [
+       1245,
+       1996,
+       1442,
+       2057
+      ]
+     },
+     {
+      "text": "01.10.2025",
+      "conf": 0.985,
+      "box": [
+       161,
+       2073,
+       325,
+       2111
+      ]
+     },
+     {
+      "text": "N? de livraison LS-262198",
+      "conf": 0.722,
+      "box": [
+       337,
+       2071,
+       699,
+       2109
+      ]
+     },
+     {
+      "text": "Taxe de séjour",
+      "conf": 0.957,
+      "box": [
+       273,
+       2126,
+       526,
+       2168
+      ]
+     },
+     {
+      "text": "30.00",
+      "conf": 0.998,
+      "box": [
+       1098,
+       2116,
+       1218,
+       2159
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 1.0,
+      "box": [
+       1296,
+       2116,
+       1396,
+       2157
+      ]
+     },
+     {
+      "text": "0 . 00%",
+      "conf": 0.524,
+      "box": [
+       1468,
+       2114,
+       1592,
+       2154
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1685,
+       2112,
+       1761,
+       2152
+      ]
+     },
+     {
+      "text": "177.00",
+      "conf": 0.624,
+      "box": [
+       1774,
+       2110,
+       1919,
+       2152
+      ]
+     },
+     {
+      "text": "HOT-110",
+      "conf": 0.789,
+      "box": [
+       273,
+       2169,
+       414,
+       2207
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 1.0,
+      "box": [
+       1247,
+       2157,
+       1440,
+       2210
+      ]
+     },
+     {
+      "text": "26.09.2025",
+      "conf": 0.998,
+      "box": [
+       163,
+       2228,
+       329,
+       2266
+      ]
+     },
+     {
+      "text": "N' de livraison LS-183954",
+      "conf": 0.757,
+      "box": [
+       341,
+       2222,
+       705,
+       2264
+      ]
+     },
+     {
+      "text": "Taxe de séjour",
+      "conf": 0.935,
+      "box": [
+       273,
+       2281,
+       528,
+       2323
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 0.898,
+      "box": [
+       1098,
+       2274,
+       1154,
+       2314
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.999,
+      "box": [
+       1166,
+       2272,
+       1220,
+       2312
+      ]
+     },
+     {
+      "text": "5.90",
+      "conf": 1.0,
+      "box": [
+       1299,
+       2272,
+       1398,
+       2312
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 1.0,
+      "box": [
+       1471,
+       2270,
+       1502,
+       2309
+      ]
+     },
+     {
+      "text": "00%",
+      "conf": 0.989,
+      "box": [
+       1516,
+       2269,
+       1595,
+       2310
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1710,
+       2267,
+       1784,
+       2307
+      ]
+     },
+     {
+      "text": "70.80",
+      "conf": 1.0,
+      "box": [
+       1799,
+       2265,
+       1919,
+       2305
+      ]
+     },
+     {
+      "text": "HOT-110",
+      "conf": 0.992,
+      "box": [
+       272,
+       2322,
+       417,
+       2363
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 0.999,
+      "box": [
+       1248,
+       2307,
+       1445,
+       2367
+      ]
+     },
+     {
+      "text": "21.09.2025",
+      "conf": 0.966,
+      "box": [
+       164,
+       2385,
+       328,
+       2418
+      ]
+     },
+     {
+      "text": "N' de livraison LS-954663",
+      "conf": 0.836,
+      "box": [
+       341,
+       2379,
+       704,
+       2419
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.944,
+      "box": [
+       167,
+       2439,
+       191,
+       2471
+      ]
+     },
+     {
+      "text": "Forfait séminaire par personne",
+      "conf": 0.8,
+      "box": [
+       274,
+       2432,
+       799,
+       2480
+      ]
+     },
+     {
+      "text": "5 .00",
+      "conf": 0.566,
+      "box": [
+       1123,
+       2427,
+       1222,
+       2467
+      ]
+     },
+     {
+      "text": "115.00",
+      "conf": 0.988,
+      "box": [
+       1255,
+       2425,
+       1398,
+       2467
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.708,
+      "box": [
+       1472,
+       2425,
+       1595,
+       2465
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1687,
+       2423,
+       1764,
+       2463
+      ]
+     },
+     {
+      "text": "575.00",
+      "conf": 0.987,
+      "box": [
+       1777,
+       2419,
+       1921,
+       2463
+      ]
+     },
+     {
+      "text": "HOT-734",
+      "conf": 0.999,
+      "box": [
+       275,
+       2480,
+       418,
+       2518
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.998,
+      "box": [
+       1276,
+       2466,
+       1446,
+       2519
+      ]
+     },
+     {
+      "text": "22.09.2025",
+      "conf": 0.996,
+      "box": [
+       166,
+       2539,
+       331,
+       2575
+      ]
+     },
+     {
+      "text": "N' de livraison LS-598844",
+      "conf": 0.81,
+      "box": [
+       346,
+       2534,
+       708,
+       2572
+      ]
+     },
+     {
+      "text": "Hôtels Léman SA",
+      "conf": 0.998,
+      "box": [
+       192,
+       2684,
+       397,
+       2715
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.857,
+      "box": [
+       411,
+       2682,
+       646,
+       2714
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.752,
+      "box": [
+       658,
+       2682,
+       815,
+       2711
+      ]
+     },
+     {
+      "text": "Tél +41 95 009 29 03",
+      "conf": 0.754,
+      "box": [
+       827,
+       2677,
+       1075,
+       2708
+      ]
+     },
+     {
+      "text": "Courriel info@hotels-leman com",
+      "conf": 0.845,
+      "box": [
+       1085,
+       2675,
+       1466,
+       2706
+      ]
+     },
+     {
+      "text": "Wwww hotels-leman com",
+      "conf": 0.737,
+      "box": [
+       1480,
+       2673,
+       1786,
+       2702
+      ]
+     },
+     {
+      "text": "N' IDE:",
+      "conf": 0.747,
+      "box": [
+       1798,
+       2670,
+       1900,
+       2699
+      ]
+     },
+     {
+      "text": "CHE-844.252.864 TVA",
+      "conf": 0.982,
+      "box": [
+       909,
+       2711,
+       1183,
+       2740
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 2 sur 2",
+     "No Description Qté P.U . Taux Montant HT",
+     "TVA",
+     "9 Forfait séminaire par personne 5 .00 115.00 8 .10% EUR 575.00",
+     "HOT-734 jour(s)",
+     "21.09.2025 N' de livraison LS-937038",
+     "10 Forfait séminaire par personne 5.00 115.00 8.10% EUR 575.00",
+     "HOT-734 jour(s)",
+     "01.10.2025 N' de livraison LS-161777",
+     "Récapitulatif TVA Total HT 23 '031.30",
+     "Taux TVA Base imposable TVA TVA 1'831.13",
+     "8 .10% 22 606.50 1'831.13",
+     "0 00% 424 .80 0 00 Montant total EUR 23 031.30",
+     "Date d'échéance: 17.10.2025",
+     "Hôtels Léman SA Rue des Moulins 88 1290 Versoix Tél +41 95 009 29 03 Courriel info@hotels-leman. com Wwwwhotels-leman com N' IDE:",
+     "CHE-844.252.864 TVA",
+     "Récépissé Section paiement Compte / Payable à",
+     "CH58 3059 2499 2410 1211 1",
+     "Compte Payable à Hôtels Léman SA",
+     "CH58 3059 2499 2410 1211 1",
+     "Rue des Moulins 88",
+     "Hôtels Léman SA",
+     "CH-1290 Versoix",
+     "Rue des Moulins 88",
+     "CH-1290 Versoix Référence",
+     "Référence 89 52909 99919 53086 52181 23223",
+     "89 52909 99919 53086 52181 23223",
+     "Payable par Informations supplémentaires",
+     "Elsinore Research AG Facture 0068/2025",
+     "Austrasse 39 Payable par",
+     "CH-4052 Basel",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Monnaie Montant Monnaie Montant",
+     "EUR 23 031.30 EUR 23 031.30",
+     "Point de dépôt"
+    ],
+    "words": [
+     {
+      "text": "Page 2 sur 2",
+      "conf": 0.893,
+      "box": [
+       1786,
+       105,
+       1940,
+       141
+      ]
+     },
+     {
+      "text": "Taux",
+      "conf": 1.0,
+      "box": [
+       1495,
+       266,
+       1595,
+       306
+      ]
+     },
+     {
+      "text": "No",
+      "conf": 0.321,
+      "box": [
+       168,
+       291,
+       220,
+       329
+      ]
+     },
+     {
+      "text": "Description",
+      "conf": 0.995,
+      "box": [
+       276,
+       288,
+       495,
+       337
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 1.0,
+      "box": [
+       1142,
+       281,
+       1223,
+       330
+      ]
+     },
+     {
+      "text": "P.U .",
+      "conf": 0.689,
+      "box": [
+       1347,
+       289,
+       1439,
+       325
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 1.0,
+      "box": [
+       1687,
+       287,
+       1853,
+       327
+      ]
+     },
+     {
+      "text": "HT",
+      "conf": 0.321,
+      "box": [
+       1870,
+       287,
+       1924,
+       327
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       1518,
+       312,
+       1595,
+       350
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       167,
+       384,
+       193,
+       415
+      ]
+     },
+     {
+      "text": "Forfait séminaire par personne",
+      "conf": 0.908,
+      "box": [
+       276,
+       377,
+       799,
+       427
+      ]
+     },
+     {
+      "text": "5 .00",
+      "conf": 0.613,
+      "box": [
+       1123,
+       378,
+       1222,
+       418
+      ]
+     },
+     {
+      "text": "115.00",
+      "conf": 1.0,
+      "box": [
+       1255,
+       378,
+       1401,
+       418
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.66,
+      "box": [
+       1472,
+       378,
+       1597,
+       418
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1689,
+       378,
+       1764,
+       418
+      ]
+     },
+     {
+      "text": "575.00",
+      "conf": 0.999,
+      "box": [
+       1778,
+       376,
+       1924,
+       416
+      ]
+     },
+     {
+      "text": "HOT-734",
+      "conf": 0.976,
+      "box": [
+       278,
+       425,
+       417,
+       458
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.974,
+      "box": [
+       1277,
+       419,
+       1445,
+       470
+      ]
+     },
+     {
+      "text": "21.09.2025",
+      "conf": 0.97,
+      "box": [
+       166,
+       483,
+       331,
+       519
+      ]
+     },
+     {
+      "text": "N' de livraison LS-937038",
+      "conf": 0.855,
+      "box": [
+       344,
+       481,
+       706,
+       519
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 1.0,
+      "box": [
+       166,
+       536,
+       217,
+       576
+      ]
+     },
+     {
+      "text": "Forfait séminaire par personne",
+      "conf": 0.991,
+      "box": [
+       276,
+       532,
+       799,
+       582
+      ]
+     },
+     {
+      "text": "5.00",
+      "conf": 0.988,
+      "box": [
+       1125,
+       533,
+       1222,
+       574
+      ]
+     },
+     {
+      "text": "115.00",
+      "conf": 0.95,
+      "box": [
+       1255,
+       533,
+       1401,
+       574
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.949,
+      "box": [
+       1472,
+       533,
+       1597,
+       574
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1689,
+       533,
+       1764,
+       571
+      ]
+     },
+     {
+      "text": "575.00",
+      "conf": 0.999,
+      "box": [
+       1781,
+       531,
+       1924,
+       571
+      ]
+     },
+     {
+      "text": "HOT-734",
+      "conf": 0.895,
+      "box": [
+       277,
+       579,
+       418,
+       615
+      ]
+     },
+     {
+      "text": "jour(s)",
+      "conf": 0.999,
+      "box": [
+       1278,
+       574,
+       1446,
+       625
+      ]
+     },
+     {
+      "text": "01.10.2025",
+      "conf": 0.984,
+      "box": [
+       166,
+       636,
+       329,
+       674
+      ]
+     },
+     {
+      "text": "N' de livraison LS-161777",
+      "conf": 0.669,
+      "box": [
+       344,
+       635,
+       699,
+       675
+      ]
+     },
+     {
+      "text": "Récapitulatif TVA",
+      "conf": 1.0,
+      "box": [
+       455,
+       709,
+       759,
+       753
+      ]
+     },
+     {
+      "text": "Total HT",
+      "conf": 0.994,
+      "box": [
+       1244,
+       721,
+       1394,
+       759
+      ]
+     },
+     {
+      "text": "23 '031.30",
+      "conf": 0.927,
+      "box": [
+       1726,
+       716,
+       1940,
+       759
+      ]
+     },
+     {
+      "text": "Taux",
+      "conf": 1.0,
+      "box": [
+       480,
+       770,
+       566,
+       803
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       578,
+       770,
+       641,
+       803
+      ]
+     },
+     {
+      "text": "Base imposable",
+      "conf": 0.884,
+      "box": [
+       674,
+       763,
+       957,
+       812
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       1084,
+       766,
+       1152,
+       802
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       1244,
+       782,
+       1323,
+       820
+      ]
+     },
+     {
+      "text": "1'831.13",
+      "conf": 0.762,
+      "box": [
+       1751,
+       778,
+       1940,
+       820
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.548,
+      "box": [
+       538,
+       817,
+       644,
+       855
+      ]
+     },
+     {
+      "text": "22",
+      "conf": 1.0,
+      "box": [
+       774,
+       818,
+       819,
+       851
+      ]
+     },
+     {
+      "text": "606.50",
+      "conf": 1.0,
+      "box": [
+       830,
+       817,
+       955,
+       855
+      ]
+     },
+     {
+      "text": "1'831.13",
+      "conf": 1.0,
+      "box": [
+       989,
+       818,
+       1148,
+       851
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 1.0,
+      "box": [
+       539,
+       870,
+       563,
+       902
+      ]
+     },
+     {
+      "text": "00%",
+      "conf": 0.945,
+      "box": [
+       574,
+       869,
+       644,
+       905
+      ]
+     },
+     {
+      "text": "424 .80",
+      "conf": 0.707,
+      "box": [
+       830,
+       869,
+       955,
+       905
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 1.0,
+      "box": [
+       1064,
+       870,
+       1091,
+       902
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.816,
+      "box": [
+       1102,
+       867,
+       1149,
+       905
+      ]
+     },
+     {
+      "text": "Montant total",
+      "conf": 0.965,
+      "box": [
+       1246,
+       853,
+       1522,
+       898
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.976,
+      "box": [
+       1598,
+       851,
+       1686,
+       896
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 1.0,
+      "box": [
+       1701,
+       851,
+       1761,
+       896
+      ]
+     },
+     {
+      "text": "031.30",
+      "conf": 0.999,
+      "box": [
+       1778,
+       851,
+       1940,
+       896
+      ]
+     },
+     {
+      "text": "Date d'échéance: 17.10.2025",
+      "conf": 0.892,
+      "box": [
+       151,
+       971,
+       700,
+       1020
+      ]
+     },
+     {
+      "text": "Hôtels Léman SA",
+      "conf": 0.862,
+      "box": [
+       192,
+       1768,
+       399,
+       1797
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.979,
+      "box": [
+       413,
+       1768,
+       648,
+       1797
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.624,
+      "box": [
+       658,
+       1768,
+       817,
+       1797
+      ]
+     },
+     {
+      "text": "Tél +41 95 009 29 03",
+      "conf": 0.308,
+      "box": [
+       829,
+       1768,
+       1077,
+       1799
+      ]
+     },
+     {
+      "text": "Courriel info@hotels-leman. com",
+      "conf": 0.598,
+      "box": [
+       1087,
+       1768,
+       1468,
+       1797
+      ]
+     },
+     {
+      "text": "Wwwwhotels-leman com",
+      "conf": 0.628,
+      "box": [
+       1482,
+       1766,
+       1788,
+       1795
+      ]
+     },
+     {
+      "text": "N' IDE:",
+      "conf": 0.547,
+      "box": [
+       1800,
+       1766,
+       1902,
+       1795
+      ]
+     },
+     {
+      "text": "CHE-844.252.864 TVA",
+      "conf": 0.731,
+      "box": [
+       909,
+       1802,
+       1185,
+       1829
+      ]
+     },
+     {
+      "text": "Récépissé",
+      "conf": 1.0,
+      "box": [
+       60,
+       1961,
+       233,
+       2006
+      ]
+     },
+     {
+      "text": "Section paiement",
+      "conf": 0.992,
+      "box": [
+       669,
+       1956,
+       959,
+       2005
+      ]
+     },
+     {
+      "text": "Compte / Payable à",
+      "conf": 0.951,
+      "box": [
+       1171,
+       1966,
+       1406,
+       1999
+      ]
+     },
+     {
+      "text": "CH58 3059 2499 2410 1211 1",
+      "conf": 0.792,
+      "box": [
+       1171,
+       1995,
+       1551,
+       2031
+      ]
+     },
+     {
+      "text": "Compte",
+      "conf": 1.0,
+      "box": [
+       59,
+       2019,
+       151,
+       2050
+      ]
+     },
+     {
+      "text": "Payable à",
+      "conf": 1.0,
+      "box": [
+       161,
+       2018,
+       269,
+       2050
+      ]
+     },
+     {
+      "text": "Hôtels Léman SA",
+      "conf": 0.991,
+      "box": [
+       1173,
+       2032,
+       1396,
+       2068
+      ]
+     },
+     {
+      "text": "CH58 3059 2499 2410 1211 1",
+      "conf": 0.805,
+      "box": [
+       61,
+       2051,
+       438,
+       2083
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.907,
+      "box": [
+       1174,
+       2067,
+       1425,
+       2099
+      ]
+     },
+     {
+      "text": "Hôtels Léman SA",
+      "conf": 0.777,
+      "box": [
+       61,
+       2085,
+       282,
+       2115
+      ]
+     },
+     {
+      "text": "CH-1290 Versoix",
+      "conf": 0.746,
+      "box": [
+       1173,
+       2100,
+       1393,
+       2133
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.686,
+      "box": [
+       61,
+       2120,
+       314,
+       2151
+      ]
+     },
+     {
+      "text": "CH-1290 Versoix",
+      "conf": 0.99,
+      "box": [
+       61,
+       2154,
+       280,
+       2183
+      ]
+     },
+     {
+      "text": "Référence",
+      "conf": 1.0,
+      "box": [
+       1174,
+       2168,
+       1301,
+       2195
+      ]
+     },
+     {
+      "text": "Référence",
+      "conf": 1.0,
+      "box": [
+       61,
+       2202,
+       175,
+       2229
+      ]
+     },
+     {
+      "text": "89 52909 99919 53086 52181 23223",
+      "conf": 0.541,
+      "box": [
+       1172,
+       2200,
+       1637,
+       2233
+      ]
+     },
+     {
+      "text": "89 52909 99919 53086 52181 23223",
+      "conf": 0.966,
+      "box": [
+       61,
+       2232,
+       525,
+       2265
+      ]
+     },
+     {
+      "text": "Informations supplémentaires",
+      "conf": 0.833,
+      "box": [
+       1171,
+       2263,
+       1538,
+       2299
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 1.0,
+      "box": [
+       60,
+       2277,
+       194,
+       2314
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.964,
+      "box": [
+       61,
+       2309,
+       342,
+       2341
+      ]
+     },
+     {
+      "text": "Facture 0068/2025",
+      "conf": 0.887,
+      "box": [
+       1173,
+       2297,
+       1417,
+       2333
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.995,
+      "box": [
+       60,
+       2344,
+       233,
+       2381
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.848,
+      "box": [
+       1172,
+       2362,
+       1323,
+       2400
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 1.0,
+      "box": [
+       61,
+       2380,
+       257,
+       2412
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.97,
+      "box": [
+       1174,
+       2396,
+       1457,
+       2428
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.752,
+      "box": [
+       1174,
+       2433,
+       1345,
+       2464
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1174,
+       2465,
+       1370,
+       2496
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 1.0,
+      "box": [
+       61,
+       2581,
+       159,
+       2608
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 1.0,
+      "box": [
+       180,
+       2581,
+       273,
+       2608
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 1.0,
+      "box": [
+       674,
+       2579,
+       780,
+       2606
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.999,
+      "box": [
+       790,
+       2579,
+       895,
+       2606
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.662,
+      "box": [
+       64,
+       2627,
+       127,
+       2658
+      ]
+     },
+     {
+      "text": "23 031.30",
+      "conf": 0.76,
+      "box": [
+       178,
+       2627,
+       310,
+       2656
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.995,
+      "box": [
+       674,
+       2625,
+       737,
+       2654
+      ]
+     },
+     {
+      "text": "23 031.30",
+      "conf": 0.771,
+      "box": [
+       790,
+       2625,
+       920,
+       2656
+      ]
+     },
+     {
+      "text": "Point de dépôt",
+      "conf": 0.863,
+      "box": [
+       420,
+       2716,
+       582,
+       2747
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

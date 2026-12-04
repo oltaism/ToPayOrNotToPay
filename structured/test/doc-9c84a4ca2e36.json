@@ -1,0 +1,6471 @@
+{
+ "document": {
+  "id": "doc-9c84a4ca2e36",
+  "file": "doc-9c84a4ca2e36.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2561,
+     "height": 3415,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2411,
+     "height": 3214,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2354,
+     "height": 3140,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2026-05-29",
+  "due_date": "2026-07-28",
+  "order_date": "2026-05-05",
+  "delivery_date": "2026-05-29",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research Ag",
+  "department": "Contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "6",
+   "product_code": "TEL-718",
+   "description": "Collegamento sedi VPN 2",
+   "quantity": "00",
+   "unit": "mese",
+   "unit_price": "240.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "480.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "7",
+   "product_code": null,
+   "description": "TeLe718 Collegamento sedi VPN",
+   "quantity": "1.00",
+   "unit": "mese",
+   "unit_price": "240.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "240.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "8",
+   "product_code": "TEL-718",
+   "description": "Collegamento sedi VPN 3",
+   "quantity": "00",
+   "unit": "mese",
+   "unit_price": "240.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "720.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "9",
+   "product_code": null,
+   "description": "TeL718 Collegamento sedi VPN 2",
+   "quantity": "00",
+   "unit": "mese",
+   "unit_price": "240.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "480.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "10",
+   "product_code": null,
+   "description": "TeLE718 Collegamento sedi VPN",
+   "quantity": "1.00",
+   "unit": "mese",
+   "unit_price": "240.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "240.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "11",
+   "product_code": null,
+   "description": "TeL-593 Abbonamento mobile Business illimitato",
+   "quantity": "1.00",
+   "unit": "mese",
+   "unit_price": "37.50",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "37.50",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "12",
+   "product_code": null,
+   "description": "TeLE593 Abbonamento mobile 2 Business illimitato",
+   "quantity": "00",
+   "unit": "mese",
+   "unit_price": "37.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "75.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "13",
+   "product_code": "TEL-593",
+   "description": "Abbonamento mobile Business illimitato",
+   "quantity": "1.00",
+   "unit": "mese",
+   "unit_price": "37.50",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "37.50",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "14",
+   "product_code": null,
+   "description": "TeL=456 Costi di attivazione 1",
+   "quantity": "00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "15",
+   "product_code": null,
+   "description": "TELE456 Costi di attivazione 1",
+   "quantity": "00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "16",
+   "product_code": null,
+   "description": "TeLE 456 Costi di attivazione",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "17",
+   "product_code": null,
+   "description": "TeL-456 Costi di attivazione",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "18",
+   "product_code": null,
+   "description": "TeL-456 Costi di attivazione",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "TeL-456 Costi di attivazione 19",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "TeL-456 Costi di attivazione 20",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "TeL=456 Costi di attivazione 21",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "A Iva 0 A 23900 Leceo bonchi 1e sede lecale: Heb telecoaebfonchi e Lccco Pogina 3 01 3",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.13",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "5060.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "60.00",
+  "total_including_tax": "5469.86",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Termini di pagamento: 60 giorni netto",
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "TEL-718",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "TeL-456",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Pagin ! 01 }",
+   "page": 1,
+   "bbox": [
+    1873,
+    362,
+    2079,
+    400
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel . 430 0297728094 E-mail amministrazione@telecom-bianchisit",
+   "page": 1,
+   "bbox": [
+    618,
+    821,
+    1862,
+    897
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Keb i telecon-bianchi t",
+   "page": 1,
+   "bbox": [
+    982,
+    881,
+    1501,
+    933
+   ]
+  },
+  {
+   "category": "other",
+   "text": "N Iva CliEnTE: Che-030 006. 295 IvA",
+   "page": 1,
+   "bbox": [
+    1319,
+    1248,
+    2036,
+    1307
+   ]
+  },
+  {
+   "category": "other",
+   "text": "24/05/2026 Bolla 0, 81598831",
+   "page": 1,
+   "bbox": [
+    439,
+    2004,
+    978,
+    2062
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22/05/2026 Bollo e 81543411",
+   "page": 1,
+   "bbox": [
+    471,
+    2694,
+    1009,
+    2753
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Iel . 39*02 97128094",
+   "page": 1,
+   "bbox": [
+    830,
+    2821,
+    1140,
+    2865
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telecoe Btanchi 5.P.a. E-0811 oceinistrazioneotelecos",
+   "page": 1,
+   "bbox": [
+    461,
+    2840,
+    1296,
+    2899
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "REA AYe648202",
+   "page": 1,
+   "bbox": [
+    1918,
+    2841,
+    2119,
+    2879
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pagina 2 0: }",
+   "page": 2,
+   "bbox": [
+    1894,
+    241,
+    2099,
+    273
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pos , ARTICOLO DESCRIZIONE ARTICOLO",
+   "page": 2,
+   "bbox": [
+    326,
+    376,
+    1130,
+    419
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Iclccon Bionchy $.0^ ,",
+   "page": 2,
+   "bbox": [
+    298,
+    2756,
+    648,
+    2796
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Iel . 439 82 97/28894",
+   "page": 2,
+   "bbox": [
+    681,
+    2748,
+    996,
+    2782
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Rea Ay-643292",
+   "page": 2,
+   "bbox": [
+    1787,
+    2779,
+    1993,
+    2816
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Termini di pagamento: 60 giorni netto",
+   "page": 3,
+   "bbox": [
+    293,
+    601,
+    1134,
+    659
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Iel. 439 02 97728094",
+   "page": 3,
+   "bbox": [
+    663,
+    2706,
+    977,
+    2745
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VM1 ono , 1go",
+   "page": 3,
+   "bbox": [
+    282,
+    2756,
+    524,
+    2795
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Cooice BIC SRiFT: Plklitnp",
+   "page": 3,
+   "bbox": [
+    1264,
+    2746,
+    1689,
+    2792
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Rea Ay-645292",
+   "page": 3,
+   "bbox": [
+    1768,
+    2738,
+    1971,
+    2775
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Tel . 430 0297728094 E-mail amministrazione@telecom-bianchisit"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 240.00 = 0.00, the line shows 480.00",
+    "candidates": [
+     "480.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 240.00 = 0.00, the line shows 720.00",
+    "candidates": [
+     "720.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 240.00 = 0.00, the line shows 480.00",
+    "candidates": [
+     "480.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[6].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 37.50 = 0.00, the line shows 75.00",
+    "candidates": [
+     "75.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[8].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 165.00 = 0.00, the line shows 165.00",
+    "candidates": [
+     "165.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[9].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 165.00 = 0.00, the line shows 165.00",
+    "candidates": [
+     "165.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 5060.00 + tax 60.00 = 5120.00, the invoice shows 5469.86",
+    "candidates": [
+     "5469.86",
+     "5120.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 17 line amounts add up to 3638.13, the subtotal shows 5060.00",
+    "candidates": [
+     "5060.00",
+     "3638.13"
+    ]
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1305,
+    1005,
+    1751,
+    1058
+   ],
+   "raw_text": "Elsinore Research Ag",
+   "normalized_value": "Elsinore Research Ag",
+   "confidence": 0.784,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1307,
+    1048,
+    1775,
+    1111
+   ],
+   "raw_text": "Contabilità fornitori",
+   "normalized_value": "Contabilità fornitori",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1312,
+    1109,
+    1582,
+    1155
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1310,
+    1155,
+    1542,
+    1211
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.907,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1310,
+    1155,
+    1542,
+    1211
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.907,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1319,
+    1248,
+    2036,
+    1307
+   ],
+   "raw_text": "Che-030 006. 295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.107,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    382,
+    1030,
+    1064,
+    1092
+   ],
+   "raw_text": "DATA PRESTAZIONE: 29/05/2026",
+   "normalized_value": "2026-05-29",
+   "confidence": 0.435,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    1051,
+    1488,
+    2084,
+    1566
+   ],
+   "raw_text": "DATA DI SCADEnZA 28/07/2026 NuMERo FATTURA",
+   "normalized_value": "2026-07-28",
+   "confidence": 0.391,
+   "extraction_method": "label_value:date_dmy ('data di scadenza')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    384,
+    1143,
+    1069,
+    1208
+   ],
+   "raw_text": "ORDINE Del: 05/05/2026",
+   "normalized_value": "2026-05-05",
+   "confidence": 0.634,
+   "extraction_method": "label_value:date_dmy ('ordine del')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    382,
+    1030,
+    1064,
+    1092
+   ],
+   "raw_text": "DATA PRESTAZIONE: 29/05/2026",
+   "normalized_value": "2026-05-29",
+   "confidence": 0.435,
+   "extraction_method": "label_value:date_dmy ('data prestazione')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR, €",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 2,
+   "bbox": [
+    449,
+    668,
+    1150,
+    790
+   ],
+   "raw_text": "TEL-718 Collegamento sedi VPN",
+   "normalized_value": "TEL-718",
+   "confidence": 0.133,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 2,
+   "bbox": [
+    439,
+    2088,
+    1117,
+    2203
+   ],
+   "raw_text": "TeL-456 Costi di attivazione",
+   "normalized_value": "TeL-456",
+   "confidence": 0.386,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 2,
+   "bbox": [
+    329,
+    474,
+    2085,
+    534
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 , 00",
+   "normalized_value": "00",
+   "confidence": 0.382,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 2,
+   "bbox": [
+    329,
+    474,
+    2085,
+    534
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 , 00",
+   "normalized_value": "240.00",
+   "confidence": 0.382,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 2,
+   "bbox": [
+    329,
+    474,
+    2085,
+    534
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 , 00",
+   "normalized_value": "480.00",
+   "confidence": 0.382,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 2,
+   "bbox": [
+    329,
+    474,
+    2085,
+    534
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 , 00",
+   "normalized_value": "Collegamento sedi VPN 2",
+   "confidence": 0.382,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 2,
+   "bbox": [
+    329,
+    607,
+    2083,
+    662
+   ],
+   "raw_text": "7 TeLe718 Collegamento sedi VPN 1,00 mese 240,00 A 240 ,00",
+   "normalized_value": "1.00",
+   "confidence": 0.2,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 2,
+   "bbox": [
+    329,
+    607,
+    2083,
+    662
+   ],
+   "raw_text": "7 TeLe718 Collegamento sedi VPN 1,00 mese 240,00 A 240 ,00",
+   "normalized_value": "240.00",
+   "confidence": 0.2,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 2,
+   "bbox": [
+    329,
+    607,
+    2083,
+    662
+   ],
+   "raw_text": "7 TeLe718 Collegamento sedi VPN 1,00 mese 240,00 A 240 ,00",
+   "normalized_value": "240.00",
+   "confidence": 0.2,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 2,
+   "bbox": [
+    329,
+    607,
+    2083,
+    662
+   ],
+   "raw_text": "7 TeLe718 Collegamento sedi VPN 1,00 mese 240,00 A 240 ,00",
+   "normalized_value": "TeLe718 Collegamento sedi VPN",
+   "confidence": 0.2,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 2,
+   "bbox": [
+    327,
+    735,
+    2082,
+    790
+   ],
+   "raw_text": "8 TEL-718 Collegamento sedi VPN 3 ,00 mese 240,00 A 720,00",
+   "normalized_value": "00",
+   "confidence": 0.618,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 2,
+   "bbox": [
+    327,
+    735,
+    2082,
+    790
+   ],
+   "raw_text": "8 TEL-718 Collegamento sedi VPN 3 ,00 mese 240,00 A 720,00",
+   "normalized_value": "240.00",
+   "confidence": 0.618,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 2,
+   "bbox": [
+    327,
+    735,
+    2082,
+    790
+   ],
+   "raw_text": "8 TEL-718 Collegamento sedi VPN 3 ,00 mese 240,00 A 720,00",
+   "normalized_value": "720.00",
+   "confidence": 0.618,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 2,
+   "bbox": [
+    327,
+    735,
+    2082,
+    790
+   ],
+   "raw_text": "8 TEL-718 Collegamento sedi VPN 3 ,00 mese 240,00 A 720,00",
+   "normalized_value": "Collegamento sedi VPN 3",
+   "confidence": 0.618,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 2,
+   "bbox": [
+    327,
+    861,
+    2077,
+    915
+   ],
+   "raw_text": "9 TeL718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 ,00",
+   "normalized_value": "00",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 2,
+   "bbox": [
+    327,
+    861,
+    2077,
+    915
+   ],
+   "raw_text": "9 TeL718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 ,00",
+   "normalized_value": "240.00",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 2,
+   "bbox": [
+    327,
+    861,
+    2077,
+    915
+   ],
+   "raw_text": "9 TeL718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 ,00",
+   "normalized_value": "480.00",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 2,
+   "bbox": [
+    327,
+    861,
+    2077,
+    915
+   ],
+   "raw_text": "9 TeL718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 ,00",
+   "normalized_value": "TeL718 Collegamento sedi VPN 2",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 2,
+   "bbox": [
+    326,
+    988,
+    2078,
+    1043
+   ],
+   "raw_text": "10 TeLE718 Collegamento sedi VPN 1,00 mese 240 ,00 A 240,00",
+   "normalized_value": "1.00",
+   "confidence": 0.303,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 2,
+   "bbox": [
+    326,
+    988,
+    2078,
+    1043
+   ],
+   "raw_text": "10 TeLE718 Collegamento sedi VPN 1,00 mese 240 ,00 A 240,00",
+   "normalized_value": "240.00",
+   "confidence": 0.303,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 2,
+   "bbox": [
+    326,
+    988,
+    2078,
+    1043
+   ],
+   "raw_text": "10 TeLE718 Collegamento sedi VPN 1,00 mese 240 ,00 A 240,00",
+   "normalized_value": "240.00",
+   "confidence": 0.303,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 2,
+   "bbox": [
+    326,
+    988,
+    2078,
+    1043
+   ],
+   "raw_text": "10 TeLE718 Collegamento sedi VPN 1,00 mese 240 ,00 A 240,00",
+   "normalized_value": "TeLE718 Collegamento sedi VPN",
+   "confidence": 0.303,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 2,
+   "bbox": [
+    323,
+    1109,
+    2079,
+    1161
+   ],
+   "raw_text": "11 TeL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "1.00",
+   "confidence": 0.367,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 2,
+   "bbox": [
+    323,
+    1109,
+    2079,
+    1161
+   ],
+   "raw_text": "11 TeL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "37.50",
+   "confidence": 0.367,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 2,
+   "bbox": [
+    323,
+    1109,
+    2079,
+    1161
+   ],
+   "raw_text": "11 TeL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "37.50",
+   "confidence": 0.367,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 2,
+   "bbox": [
+    323,
+    1109,
+    2079,
+    1161
+   ],
+   "raw_text": "11 TeL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "TeL-593 Abbonamento mobile Business illimitato",
+   "confidence": 0.367,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 2,
+   "bbox": [
+    323,
+    1282,
+    2075,
+    1341
+   ],
+   "raw_text": "12 TeLE593 Abbonamento mobile 2 ,00 mese 37,50 A 75 , 00",
+   "normalized_value": "00",
+   "confidence": 0.307,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 2,
+   "bbox": [
+    323,
+    1282,
+    2075,
+    1341
+   ],
+   "raw_text": "12 TeLE593 Abbonamento mobile 2 ,00 mese 37,50 A 75 , 00",
+   "normalized_value": "37.50",
+   "confidence": 0.307,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 2,
+   "bbox": [
+    323,
+    1282,
+    2075,
+    1341
+   ],
+   "raw_text": "12 TeLE593 Abbonamento mobile 2 ,00 mese 37,50 A 75 , 00",
+   "normalized_value": "75.00",
+   "confidence": 0.307,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 2,
+   "bbox": [
+    323,
+    1282,
+    2075,
+    1341
+   ],
+   "raw_text": "12 TeLE593 Abbonamento mobile 2 ,00 mese 37,50 A 75 , 00",
+   "normalized_value": "TeLE593 Abbonamento mobile 2 Business illimitato",
+   "confidence": 0.307,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 2,
+   "bbox": [
+    323,
+    1462,
+    2073,
+    1520
+   ],
+   "raw_text": "13 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "1.00",
+   "confidence": 0.693,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 2,
+   "bbox": [
+    323,
+    1462,
+    2073,
+    1520
+   ],
+   "raw_text": "13 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "37.50",
+   "confidence": 0.693,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 2,
+   "bbox": [
+    323,
+    1462,
+    2073,
+    1520
+   ],
+   "raw_text": "13 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "37.50",
+   "confidence": 0.693,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 2,
+   "bbox": [
+    323,
+    1462,
+    2073,
+    1520
+   ],
+   "raw_text": "13 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+   "normalized_value": "Abbonamento mobile Business illimitato",
+   "confidence": 0.693,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 2,
+   "bbox": [
+    321,
+    1636,
+    2071,
+    1698
+   ],
+   "raw_text": "14 TeL=456 Costi di attivazione 1 ,00 forf. 165,00 A 165,00",
+   "normalized_value": "00",
+   "confidence": 0.25,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 2,
+   "bbox": [
+    321,
+    1636,
+    2071,
+    1698
+   ],
+   "raw_text": "14 TeL=456 Costi di attivazione 1 ,00 forf. 165,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.25,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 2,
+   "bbox": [
+    321,
+    1636,
+    2071,
+    1698
+   ],
+   "raw_text": "14 TeL=456 Costi di attivazione 1 ,00 forf. 165,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.25,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 2,
+   "bbox": [
+    321,
+    1636,
+    2071,
+    1698
+   ],
+   "raw_text": "14 TeL=456 Costi di attivazione 1 ,00 forf. 165,00 A 165,00",
+   "normalized_value": "TeL=456 Costi di attivazione 1",
+   "confidence": 0.25,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 2,
+   "bbox": [
+    321,
+    1761,
+    2068,
+    1826
+   ],
+   "raw_text": "15 TELE456 Costi di attivazione 1 ,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "00",
+   "confidence": 0.339,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 2,
+   "bbox": [
+    321,
+    1761,
+    2068,
+    1826
+   ],
+   "raw_text": "15 TELE456 Costi di attivazione 1 ,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.339,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 2,
+   "bbox": [
+    321,
+    1761,
+    2068,
+    1826
+   ],
+   "raw_text": "15 TELE456 Costi di attivazione 1 ,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.339,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 2,
+   "bbox": [
+    321,
+    1761,
+    2068,
+    1826
+   ],
+   "raw_text": "15 TELE456 Costi di attivazione 1 ,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "TELE456 Costi di attivazione 1",
+   "confidence": 0.339,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].quantity",
+   "page": 2,
+   "bbox": [
+    318,
+    1884,
+    2068,
+    1952
+   ],
+   "raw_text": "16 TeLE 456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "1.00",
+   "confidence": 0.284,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 2,
+   "bbox": [
+    318,
+    1884,
+    2068,
+    1952
+   ],
+   "raw_text": "16 TeLE 456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.284,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 2,
+   "bbox": [
+    318,
+    1884,
+    2068,
+    1952
+   ],
+   "raw_text": "16 TeLE 456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.284,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 2,
+   "bbox": [
+    318,
+    1884,
+    2068,
+    1952
+   ],
+   "raw_text": "16 TeLE 456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "TeLE 456 Costi di attivazione",
+   "confidence": 0.284,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    318,
+    2007,
+    2066,
+    2080
+   ],
+   "raw_text": "17 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00",
+   "normalized_value": "1.00",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    318,
+    2007,
+    2066,
+    2080
+   ],
+   "raw_text": "17 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    318,
+    2007,
+    2066,
+    2080
+   ],
+   "raw_text": "17 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    318,
+    2007,
+    2066,
+    2080
+   ],
+   "raw_text": "17 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00",
+   "normalized_value": "TeL-456 Costi di attivazione",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    318,
+    2134,
+    2062,
+    2205
+   ],
+   "raw_text": "18 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "1.00",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    318,
+    2134,
+    2062,
+    2205
+   ],
+   "raw_text": "18 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    318,
+    2134,
+    2062,
+    2205
+   ],
+   "raw_text": "18 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    318,
+    2134,
+    2062,
+    2205
+   ],
+   "raw_text": "18 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165 ,00",
+   "normalized_value": "TeL-456 Costi di attivazione",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 2,
+   "bbox": [
+    438,
+    2256,
+    2063,
+    2330
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "1.00",
+   "confidence": 0.531,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    438,
+    2256,
+    2063,
+    2330
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.531,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    438,
+    2256,
+    2063,
+    2330
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.531,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    438,
+    2256,
+    2063,
+    2330
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+   "normalized_value": "TeL-456 Costi di attivazione 19",
+   "confidence": 0.531,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 2,
+   "bbox": [
+    438,
+    2379,
+    2061,
+    2455
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "1.00",
+   "confidence": 0.336,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    438,
+    2379,
+    2061,
+    2455
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.336,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    438,
+    2379,
+    2061,
+    2455
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.336,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    438,
+    2379,
+    2061,
+    2455
+   ],
+   "raw_text": "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "TeL-456 Costi di attivazione 20",
+   "confidence": 0.336,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].quantity",
+   "page": 2,
+   "bbox": [
+    438,
+    2503,
+    2057,
+    2581
+   ],
+   "raw_text": "TeL=456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "1.00",
+   "confidence": 0.304,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    438,
+    2503,
+    2057,
+    2581
+   ],
+   "raw_text": "TeL=456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.304,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    438,
+    2503,
+    2057,
+    2581
+   ],
+   "raw_text": "TeL=456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "165.00",
+   "confidence": 0.304,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    438,
+    2503,
+    2057,
+    2581
+   ],
+   "raw_text": "TeL=456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+   "normalized_value": "TeL=456 Costi di attivazione 21",
+   "confidence": 0.304,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    299,
+    2684,
+    530,
+    2720
+   ],
+   "raw_text": "A Iva 8,13",
+   "normalized_value": "8.13",
+   "confidence": 0.499,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    299,
+    2684,
+    530,
+    2720
+   ],
+   "raw_text": "A Iva 8,13",
+   "normalized_value": "A Iva 0 A 23900 Leceo bonchi 1e sede lecale: Heb telecoaebfonchi e Lccco Pogina 3 01 3",
+   "confidence": 0.499,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 3,
+   "bbox": [
+    293,
+    601,
+    1134,
+    659
+   ],
+   "raw_text": "Termini di pagamento: 60 giorni netto",
+   "normalized_value": "Termini di pagamento: 60 giorni netto",
+   "confidence": 0.733,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 3,
+   "bbox": [
+    1211,
+    330,
+    2052,
+    375
+   ],
+   "raw_text": "IMPONIBILE 5.060 ,00",
+   "normalized_value": "5060.00",
+   "confidence": 0.897,
+   "extraction_method": "label_value ('imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 3,
+   "bbox": [
+    1211,
+    391,
+    2053,
+    444
+   ],
+   "raw_text": "IVA 8,18 DI 5 . 060,00 409 ,86",
+   "normalized_value": "60.00",
+   "confidence": 0.646,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 3,
+   "bbox": [
+    1231,
+    464,
+    2034,
+    524
+   ],
+   "raw_text": "Totale EuR 5.469,86",
+   "normalized_value": "5469.86",
+   "confidence": 0.429,
+   "extraction_method": "label_value ('totale')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-9c84a4ca2e36.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 47
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 47
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 11
+   }
+  ],
+  "unassigned_segments": 109
+ },
+ "raw_ocr": {
+  "id": "doc-9c84a4ca2e36",
+  "file": "doc-9c84a4ca2e36.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagin ! 01 }",
+     "Telecom Bianchi",
+     "Telecom Bianchi S.p.A",
+     "Via Milano, 150",
+     "23900 Lecco",
+     "Italio",
+     "Tel . 430 0297728094 E-mail amministrazione@telecom-bianchisit",
+     "Keb i telecon-bianchi t",
+     "Elsinore Research Ag",
+     "DATA PRESTAZIONE: 29/05/2026 Contabilità fornitori",
+     "VS RIFERIMENTO: 4587639854 Austrasse 39",
+     "ORDINE Del: 05/05/2026 4052 Basel",
+     "Svizzera",
+     "Iva CliEnTE: Che-030 006. 295 IvA",
+     "N",
+     "Fattura",
+     "DI SCADEnZA 28/07/2026 NuMERo FATTURA",
+     "DATA EMISSIONE 29/05/2026 DATA",
+     "00174",
+     "Gentili Signori,",
+     "Pu, ALIQUOTA Totale",
+     "ARTICOLO DESCRIZIONE ARTICOLO QUANTITA UM EUR Iva EuR",
+     "Pos ,",
+     "1,00 mese 130 ,00 130,00",
+     "TEL-155 Telefonia fissa SIP",
+     "trunk",
+     "24/05/2026 Bolla 0, 81598831 260 ,00",
+     "Telefonia fissa SIP 2 ,00 mese 130 ,00 A",
+     "2 TeL-155",
+     "trunk",
+     "27/05/2026 Boulo e 8L848812 130,00 A 130 ,00",
+     "Telefonia fissa SIP 1,00 mese",
+     "3 TeL-155",
+     "trunk",
+     "29/05/2026 Bolla 0, BL892695 A 780,00",
+     "Telefonia fissa SIP 6 ,00 mese 130 ,00",
+     "TEL-155",
+     "trunk",
+     "23/05/2026 Bollo n: 82357432 130,00 A 130 ,00",
+     "Telefonia fissa SIP 1 ,00 mese",
+     "5 TEL-155",
+     "trunk",
+     "22/05/2026 Bollo e 81543411",
+     "2 {va",
+     "Iel . 39*02 97128094 C08703320287526839284227463 11740805091",
+     "Telecoe Btanchi 5.P.a. E-0811 oceinistrazioneotelecos CodICE BIC/SwIFT: PlKLIInP REA AYe648202",
+     "Via Milono 1s0 bionchiet€ Sc: lecole:",
+     "23900 [occo meb telecon-bianchi,f Lecco"
+    ],
+    "words": [
+     {
+      "text": "Pagin ! 01 }",
+      "conf": 0.226,
+      "box": [
+       1873,
+       362,
+       2079,
+       400
+      ]
+     },
+     {
+      "text": "Telecom Bianchi",
+      "conf": 0.8,
+      "box": [
+       890,
+       482,
+       1355,
+       561
+      ]
+     },
+     {
+      "text": "Telecom Bianchi S.p.A",
+      "conf": 0.724,
+      "box": [
+       948,
+       583,
+       1514,
+       658
+      ]
+     },
+     {
+      "text": "Via Milano,",
+      "conf": 0.902,
+      "box": [
+       1080,
+       657,
+       1303,
+       699
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 0.998,
+      "box": [
+       1319,
+       657,
+       1384,
+       690
+      ]
+     },
+     {
+      "text": "23900",
+      "conf": 1.0,
+      "box": [
+       1122,
+       702,
+       1231,
+       743
+      ]
+     },
+     {
+      "text": "Lecco",
+      "conf": 0.977,
+      "box": [
+       1241,
+       705,
+       1347,
+       738
+      ]
+     },
+     {
+      "text": "Italio",
+      "conf": 0.831,
+      "box": [
+       1173,
+       745,
+       1300,
+       785
+      ]
+     },
+     {
+      "text": "Tel .",
+      "conf": 0.664,
+      "box": [
+       618,
+       861,
+       702,
+       897
+      ]
+     },
+     {
+      "text": "430",
+      "conf": 0.366,
+      "box": [
+       721,
+       860,
+       783,
+       890
+      ]
+     },
+     {
+      "text": "0297728094",
+      "conf": 0.967,
+      "box": [
+       794,
+       848,
+       1020,
+       891
+      ]
+     },
+     {
+      "text": "E-mail amministrazione@telecom-bianchisit",
+      "conf": 0.867,
+      "box": [
+       1048,
+       821,
+       1862,
+       886
+      ]
+     },
+     {
+      "text": "Keb",
+      "conf": 0.325,
+      "box": [
+       982,
+       900,
+       1050,
+       933
+      ]
+     },
+     {
+      "text": "i",
+      "conf": 0.162,
+      "box": [
+       1060,
+       902,
+       1130,
+       928
+      ]
+     },
+     {
+      "text": "telecon-bianchi",
+      "conf": 0.946,
+      "box": [
+       1143,
+       881,
+       1446,
+       930
+      ]
+     },
+     {
+      "text": "t",
+      "conf": 0.13,
+      "box": [
+       1455,
+       884,
+       1501,
+       917
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.983,
+      "box": [
+       1305,
+       1006,
+       1686,
+       1058
+      ]
+     },
+     {
+      "text": "Ag",
+      "conf": 0.784,
+      "box": [
+       1699,
+       1005,
+       1751,
+       1046
+      ]
+     },
+     {
+      "text": "DATA PRESTAZIONE:",
+      "conf": 0.435,
+      "box": [
+       382,
+       1037,
+       802,
+       1092
+      ]
+     },
+     {
+      "text": "29/05/2026",
+      "conf": 1.0,
+      "box": [
+       830,
+       1030,
+       1064,
+       1082
+      ]
+     },
+     {
+      "text": "Contabilità fornitori",
+      "conf": 0.997,
+      "box": [
+       1307,
+       1048,
+       1775,
+       1111
+      ]
+     },
+     {
+      "text": "VS",
+      "conf": 0.845,
+      "box": [
+       386,
+       1109,
+       446,
+       1150
+      ]
+     },
+     {
+      "text": "RIFERIMENTO:",
+      "conf": 0.962,
+      "box": [
+       480,
+       1096,
+       781,
+       1150
+      ]
+     },
+     {
+      "text": "4587639854",
+      "conf": 0.632,
+      "box": [
+       835,
+       1087,
+       1066,
+       1137
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 0.999,
+      "box": [
+       1312,
+       1117,
+       1516,
+       1155
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       1528,
+       1109,
+       1582,
+       1150
+      ]
+     },
+     {
+      "text": "ORDINE",
+      "conf": 0.988,
+      "box": [
+       384,
+       1160,
+       543,
+       1208
+      ]
+     },
+     {
+      "text": "Del:",
+      "conf": 0.634,
+      "box": [
+       557,
+       1160,
+       656,
+       1198
+      ]
+     },
+     {
+      "text": "05/05/2026",
+      "conf": 0.969,
+      "box": [
+       835,
+       1143,
+       1069,
+       1196
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.907,
+      "box": [
+       1310,
+       1155,
+       1542,
+       1211
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.99,
+      "box": [
+       1315,
+       1213,
+       1497,
+       1251
+      ]
+     },
+     {
+      "text": "N",
+      "conf": 0.107,
+      "box": [
+       1319,
+       1273,
+       1349,
+       1307
+      ]
+     },
+     {
+      "text": "Iva CliEnTE: Che-030",
+      "conf": 0.2,
+      "box": [
+       1379,
+       1253,
+       1806,
+       1307
+      ]
+     },
+     {
+      "text": "006. 295",
+      "conf": 0.916,
+      "box": [
+       1814,
+       1251,
+       1959,
+       1289
+      ]
+     },
+     {
+      "text": "IvA",
+      "conf": 0.543,
+      "box": [
+       1969,
+       1248,
+       2036,
+       1284
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 1.0,
+      "box": [
+       395,
+       1420,
+       652,
+       1498
+      ]
+     },
+     {
+      "text": "DATA",
+      "conf": 0.969,
+      "box": [
+       1051,
+       1526,
+       1155,
+       1566
+      ]
+     },
+     {
+      "text": "DI SCADEnZA 28/07/2026",
+      "conf": 0.394,
+      "box": [
+       1169,
+       1502,
+       1689,
+       1566
+      ]
+     },
+     {
+      "text": "NuMERo FATTURA",
+      "conf": 0.391,
+      "box": [
+       1737,
+       1488,
+       2084,
+       1545
+      ]
+     },
+     {
+      "text": "DATA EMISSIONE 29/05/2026",
+      "conf": 0.791,
+      "box": [
+       403,
+       1527,
+       1001,
+       1592
+      ]
+     },
+     {
+      "text": "00174",
+      "conf": 0.996,
+      "box": [
+       407,
+       1598,
+       528,
+       1641
+      ]
+     },
+     {
+      "text": "Gentili Signori,",
+      "conf": 0.995,
+      "box": [
+       409,
+       1691,
+       774,
+       1753
+      ]
+     },
+     {
+      "text": "Pu,",
+      "conf": 0.119,
+      "box": [
+       1672,
+       1750,
+       1767,
+       1788
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 0.783,
+      "box": [
+       1785,
+       1735,
+       1974,
+       1791
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 0.858,
+      "box": [
+       1987,
+       1733,
+       2130,
+       1778
+      ]
+     },
+     {
+      "text": "DESCRIZIONE ARTICOLO",
+      "conf": 0.972,
+      "box": [
+       749,
+       1788,
+       1207,
+       1852
+      ]
+     },
+     {
+      "text": "QUANTITA",
+      "conf": 0.841,
+      "box": [
+       1287,
+       1773,
+       1480,
+       1835
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 0.333,
+      "box": [
+       1494,
+       1779,
+       1550,
+       1820
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.778,
+      "box": [
+       1694,
+       1793,
+       1777,
+       1841
+      ]
+     },
+     {
+      "text": "Iva",
+      "conf": 0.867,
+      "box": [
+       1894,
+       1785,
+       1977,
+       1833
+      ]
+     },
+     {
+      "text": "EuR",
+      "conf": 0.422,
+      "box": [
+       2057,
+       1782,
+       2132,
+       1823
+      ]
+     },
+     {
+      "text": "Pos ,",
+      "conf": 0.266,
+      "box": [
+       432,
+       1819,
+       526,
+       1857
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.994,
+      "box": [
+       544,
+       1807,
+       739,
+       1860
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1383,
+       1880,
+       1485,
+       1928
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.999,
+      "box": [
+       1500,
+       1884,
+       1592,
+       1915
+      ]
+     },
+     {
+      "text": "130 ,00",
+      "conf": 0.594,
+      "box": [
+       1634,
+       1870,
+       1777,
+       1914
+      ]
+     },
+     {
+      "text": "130,00",
+      "conf": 0.999,
+      "box": [
+       1993,
+       1852,
+       2135,
+       1906
+      ]
+     },
+     {
+      "text": "TEL-155",
+      "conf": 0.559,
+      "box": [
+       554,
+       1912,
+       716,
+       1954
+      ]
+     },
+     {
+      "text": "Telefonia",
+      "conf": 1.0,
+      "box": [
+       755,
+       1897,
+       965,
+       1948
+      ]
+     },
+     {
+      "text": "fissa",
+      "conf": 1.0,
+      "box": [
+       979,
+       1897,
+       1094,
+       1937
+      ]
+     },
+     {
+      "text": "SIP",
+      "conf": 1.0,
+      "box": [
+       1109,
+       1894,
+       1185,
+       1935
+      ]
+     },
+     {
+      "text": "trunk",
+      "conf": 0.999,
+      "box": [
+       759,
+       1952,
+       879,
+       1997
+      ]
+     },
+     {
+      "text": "24/05/2026",
+      "conf": 0.988,
+      "box": [
+       439,
+       2020,
+       628,
+       2062
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.656,
+      "box": [
+       668,
+       2011,
+       770,
+       2053
+      ]
+     },
+     {
+      "text": "0,",
+      "conf": 0.322,
+      "box": [
+       779,
+       2020,
+       815,
+       2046
+      ]
+     },
+     {
+      "text": "81598831",
+      "conf": 0.518,
+      "box": [
+       826,
+       2004,
+       978,
+       2047
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.64,
+      "box": [
+       1954,
+       2036,
+       1982,
+       2067
+      ]
+     },
+     {
+      "text": "260 ,00",
+      "conf": 0.765,
+      "box": [
+       1999,
+       2024,
+       2144,
+       2072
+      ]
+     },
+     {
+      "text": "fissa",
+      "conf": 0.999,
+      "box": [
+       987,
+       2067,
+       1102,
+       2108
+      ]
+     },
+     {
+      "text": "SIP",
+      "conf": 1.0,
+      "box": [
+       1117,
+       2065,
+       1193,
+       2105
+      ]
+     },
+     {
+      "text": "2 ,00",
+      "conf": 0.776,
+      "box": [
+       1392,
+       2054,
+       1489,
+       2097
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.998,
+      "box": [
+       1508,
+       2055,
+       1603,
+       2086
+      ]
+     },
+     {
+      "text": "130 ,00",
+      "conf": 0.658,
+      "box": [
+       1642,
+       2041,
+       1785,
+       2085
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.614,
+      "box": [
+       446,
+       2095,
+       474,
+       2128
+      ]
+     },
+     {
+      "text": "TeL-155",
+      "conf": 0.371,
+      "box": [
+       562,
+       2083,
+       724,
+       2126
+      ]
+     },
+     {
+      "text": "Telefonia",
+      "conf": 1.0,
+      "box": [
+       763,
+       2069,
+       973,
+       2121
+      ]
+     },
+     {
+      "text": "trunk",
+      "conf": 0.994,
+      "box": [
+       770,
+       2126,
+       887,
+       2167
+      ]
+     },
+     {
+      "text": "27/05/2026",
+      "conf": 0.995,
+      "box": [
+       447,
+       2191,
+       636,
+       2236
+      ]
+     },
+     {
+      "text": "Boulo",
+      "conf": 0.141,
+      "box": [
+       678,
+       2189,
+       775,
+       2222
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.735,
+      "box": [
+       788,
+       2195,
+       822,
+       2216
+      ]
+     },
+     {
+      "text": "8L848812",
+      "conf": 0.486,
+      "box": [
+       834,
+       2177,
+       986,
+       2219
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.945,
+      "box": [
+       1962,
+       2205,
+       1990,
+       2238
+      ]
+     },
+     {
+      "text": "130 ,00",
+      "conf": 0.475,
+      "box": [
+       2011,
+       2198,
+       2148,
+       2242
+      ]
+     },
+     {
+      "text": "fissa",
+      "conf": 0.999,
+      "box": [
+       995,
+       2241,
+       1110,
+       2279
+      ]
+     },
+     {
+      "text": "SIP",
+      "conf": 1.0,
+      "box": [
+       1125,
+       2236,
+       1201,
+       2276
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1400,
+       2225,
+       1497,
+       2268
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.999,
+      "box": [
+       1516,
+       2226,
+       1608,
+       2257
+      ]
+     },
+     {
+      "text": "130,00",
+      "conf": 0.999,
+      "box": [
+       1648,
+       2209,
+       1794,
+       2260
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       454,
+       2269,
+       482,
+       2302
+      ]
+     },
+     {
+      "text": "TeL-155",
+      "conf": 0.419,
+      "box": [
+       567,
+       2256,
+       732,
+       2299
+      ]
+     },
+     {
+      "text": "Telefonia",
+      "conf": 1.0,
+      "box": [
+       771,
+       2241,
+       981,
+       2293
+      ]
+     },
+     {
+      "text": "trunk",
+      "conf": 1.0,
+      "box": [
+       775,
+       2298,
+       895,
+       2341
+      ]
+     },
+     {
+      "text": "29/05/2026",
+      "conf": 0.979,
+      "box": [
+       455,
+       2364,
+       644,
+       2406
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.613,
+      "box": [
+       685,
+       2358,
+       784,
+       2394
+      ]
+     },
+     {
+      "text": "0,",
+      "conf": 0.505,
+      "box": [
+       796,
+       2368,
+       830,
+       2389
+      ]
+     },
+     {
+      "text": "BL892695",
+      "conf": 0.503,
+      "box": [
+       841,
+       2348,
+       996,
+       2391
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.785,
+      "box": [
+       1970,
+       2375,
+       1998,
+       2409
+      ]
+     },
+     {
+      "text": "780,00",
+      "conf": 0.999,
+      "box": [
+       2015,
+       2363,
+       2159,
+       2416
+      ]
+     },
+     {
+      "text": "SIP",
+      "conf": 1.0,
+      "box": [
+       1133,
+       2406,
+       1209,
+       2447
+      ]
+     },
+     {
+      "text": "6 ,00",
+      "conf": 0.89,
+      "box": [
+       1408,
+       2396,
+       1505,
+       2439
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.933,
+      "box": [
+       1524,
+       2397,
+       1616,
+       2427
+      ]
+     },
+     {
+      "text": "130 ,00",
+      "conf": 0.873,
+      "box": [
+       1659,
+       2382,
+       1801,
+       2426
+      ]
+     },
+     {
+      "text": "TEL-155",
+      "conf": 0.598,
+      "box": [
+       575,
+       2426,
+       740,
+       2471
+      ]
+     },
+     {
+      "text": "Telefonia",
+      "conf": 0.998,
+      "box": [
+       779,
+       2411,
+       989,
+       2463
+      ]
+     },
+     {
+      "text": "fissa",
+      "conf": 0.97,
+      "box": [
+       1003,
+       2412,
+       1118,
+       2450
+      ]
+     },
+     {
+      "text": "trunk",
+      "conf": 1.0,
+      "box": [
+       783,
+       2469,
+       903,
+       2514
+      ]
+     },
+     {
+      "text": "23/05/2026",
+      "conf": 0.998,
+      "box": [
+       462,
+       2536,
+       652,
+       2580
+      ]
+     },
+     {
+      "text": "Bollo",
+      "conf": 0.3,
+      "box": [
+       694,
+       2533,
+       789,
+       2566
+      ]
+     },
+     {
+      "text": "82357432",
+      "conf": 0.633,
+      "box": [
+       850,
+       2521,
+       1002,
+       2563
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.864,
+      "box": [
+       1978,
+       2546,
+       2006,
+       2580
+      ]
+     },
+     {
+      "text": "130 ,00",
+      "conf": 0.917,
+      "box": [
+       2027,
+       2537,
+       2167,
+       2581
+      ]
+     },
+     {
+      "text": "1 ,00",
+      "conf": 0.666,
+      "box": [
+       1416,
+       2567,
+       1513,
+       2610
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.985,
+      "box": [
+       1529,
+       2568,
+       1624,
+       2598
+      ]
+     },
+     {
+      "text": "130,00",
+      "conf": 0.995,
+      "box": [
+       1666,
+       2553,
+       1809,
+       2597
+      ]
+     },
+     {
+      "text": "TEL-155",
+      "conf": 0.885,
+      "box": [
+       582,
+       2597,
+       749,
+       2645
+      ]
+     },
+     {
+      "text": "Telefonia",
+      "conf": 0.999,
+      "box": [
+       787,
+       2584,
+       997,
+       2637
+      ]
+     },
+     {
+      "text": "fissa SIP",
+      "conf": 1.0,
+      "box": [
+       1010,
+       2575,
+       1219,
+       2627
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       470,
+       2613,
+       498,
+       2646
+      ]
+     },
+     {
+      "text": "trunk",
+      "conf": 1.0,
+      "box": [
+       790,
+       2639,
+       912,
+       2687
+      ]
+     },
+     {
+      "text": "22/05/2026",
+      "conf": 0.969,
+      "box": [
+       471,
+       2709,
+       660,
+       2753
+      ]
+     },
+     {
+      "text": "Bollo",
+      "conf": 0.545,
+      "box": [
+       700,
+       2701,
+       799,
+       2742
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.376,
+      "box": [
+       810,
+       2713,
+       846,
+       2733
+      ]
+     },
+     {
+      "text": "81543411",
+      "conf": 0.744,
+      "box": [
+       858,
+       2694,
+       1009,
+       2734
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.498,
+      "box": [
+       1920,
+       2790,
+       1941,
+       2811
+      ]
+     },
+     {
+      "text": "{va",
+      "conf": 0.13,
+      "box": [
+       1962,
+       2784,
+       2014,
+       2812
+      ]
+     },
+     {
+      "text": "Iel .",
+      "conf": 0.092,
+      "box": [
+       830,
+       2834,
+       898,
+       2865
+      ]
+     },
+     {
+      "text": "39*02 97128094",
+      "conf": 0.244,
+      "box": [
+       920,
+       2821,
+       1140,
+       2861
+      ]
+     },
+     {
+      "text": "C08703320287526839284227463",
+      "conf": 0.258,
+      "box": [
+       1415,
+       2800,
+       1835,
+       2876
+      ]
+     },
+     {
+      "text": "11740805091",
+      "conf": 0.501,
+      "box": [
+       1919,
+       2813,
+       2118,
+       2846
+      ]
+     },
+     {
+      "text": "Telecoe Btanchi",
+      "conf": 0.279,
+      "box": [
+       461,
+       2840,
+       698,
+       2882
+      ]
+     },
+     {
+      "text": "5.P.a.",
+      "conf": 0.187,
+      "box": [
+       707,
+       2842,
+       802,
+       2873
+      ]
+     },
+     {
+      "text": "oceinistrazioneotelecos",
+      "conf": 0.115,
+      "box": [
+       937,
+       2845,
+       1296,
+       2897
+      ]
+     },
+     {
+      "text": "PlKLIInP",
+      "conf": 0.064,
+      "box": [
+       1711,
+       2852,
+       1842,
+       2891
+      ]
+     },
+     {
+      "text": "REA AYe648202",
+      "conf": 0.102,
+      "box": [
+       1918,
+       2841,
+       2119,
+       2879
+      ]
+     },
+     {
+      "text": "Via Milono",
+      "conf": 0.112,
+      "box": [
+       465,
+       2880,
+       626,
+       2913
+      ]
+     },
+     {
+      "text": "1s0",
+      "conf": 0.576,
+      "box": [
+       646,
+       2877,
+       701,
+       2905
+      ]
+     },
+     {
+      "text": "E-0811",
+      "conf": 0.433,
+      "box": [
+       831,
+       2861,
+       935,
+       2899
+      ]
+     },
+     {
+      "text": "CodICE BIC/SwIFT:",
+      "conf": 0.201,
+      "box": [
+       1420,
+       2857,
+       1707,
+       2905
+      ]
+     },
+     {
+      "text": "Sc:",
+      "conf": 0.271,
+      "box": [
+       1922,
+       2880,
+       1990,
+       2910
+      ]
+     },
+     {
+      "text": "lecole:",
+      "conf": 0.286,
+      "box": [
+       1991,
+       2870,
+       2107,
+       2915
+      ]
+     },
+     {
+      "text": "bionchiet€",
+      "conf": 0.203,
+      "box": [
+       831,
+       2893,
+       995,
+       2931
+      ]
+     },
+     {
+      "text": "23900 [occo",
+      "conf": 0.18,
+      "box": [
+       465,
+       2914,
+       642,
+       2945
+      ]
+     },
+     {
+      "text": "telecon-bianchi,f",
+      "conf": 0.251,
+      "box": [
+       955,
+       2915,
+       1235,
+       2957
+      ]
+     },
+     {
+      "text": "Lecco",
+      "conf": 0.872,
+      "box": [
+       1922,
+       2917,
+       2006,
+       2945
+      ]
+     },
+     {
+      "text": "meb",
+      "conf": 0.11,
+      "box": [
+       835,
+       2930,
+       890,
+       2961
+      ]
+     },
+     {
+      "text": "n:",
+      "conf": 0.392,
+      "box": [
+       799,
+       2536,
+       841,
+       2564
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina 2 0: }",
+     "Pos , ARTICOLO DESCRIZIONE ARTICOLO QUANTITA Uk P.u. ALIQUOTA Totale",
+     "Eur Iva Eur",
+     "6 TEL-718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 , 00",
+     "23/05/2026 Bolla 0s 81868837",
+     "7 TeLe718 Collegamento sedi VPN 1,00 mese 240,00 A 240 ,00",
+     "27/05/2026 Bolla n, 811373s",
+     "8 TEL-718 Collegamento sedi VPN 3 ,00 mese 240,00 A 720,00",
+     "29705/2026 Bolle n. 8185283 ",
+     "9 TeL718 Collegamento sedi VPN 2 ,00 mese 240,00 A 480 ,00",
+     "29705/2026 Bollo n. 81882629",
+     "10 TeLE718 Collegamento sedi VPN 1,00 mese 240 ,00 A 240,00",
+     "25/05/2026 Bolla 0, 81666550",
+     "11 TeL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+     "Business illimitato",
+     "26/85/2026 Bolla e 81969560",
+     "12 TeLE593 Abbonamento mobile 2 ,00 mese 37,50 A 75 , 00",
+     "Business illimitato",
+     "19/05/2026 Boula n, 81242097",
+     "13 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50",
+     "Business illimitato",
+     "26/05/2026 Bollo n, 81437624",
+     "14 TeL=456 Costi di attivazione 1 ,00 forf. 165,00 A 165,00",
+     "17705/2026 Bolla Oe 8150993 8",
+     "15 TELE456 Costi di attivazione 1 ,00 forf. 165,00 A 165 ,00",
+     "28/05/2026 Bolla 0. 81833402",
+     "16 TeLE 456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+     "23/05/2026 Bollo Oe 81810442",
+     "17 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00",
+     "25/05/2026 Bolla n, 81573453",
+     "18 TeL-456 Costi di attivazione 1,00 forf. 165,00 A 165 ,00",
+     "29/05/2026 Bolla 0. 81102036",
+     "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165,00",
+     "19",
+     "22/05/2026 Bolla 0, 8L743795",
+     "TeL-456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+     "20",
+     "28/05/2026 Bollo 0, 81830886",
+     "TeL=456 Costi di attivazione 1,00 forf. 165 ,00 A 165 ,00",
+     "21",
+     "23/05/ 2026 Bolla e 81887027",
+     "A Iva 8,13",
+     "Cokroe 0 A",
+     "Iclccon Bionchy $.0^ , Iel . 439 82 97/28894 1t37h9320287526839284227463 1717400050914",
+     "Via Milano 150 E-bail aeninistrazioncotelecoa CodICE BIC/SNIFT: PlKliTNP Rea Ay-643292",
+     "23900 Leceo bonchi 1e sede lecale:",
+     "Heb telecoaebfonchi e Lccco"
+    ],
+    "words": [
+     {
+      "text": "Pagina 2 0: }",
+      "conf": 0.12,
+      "box": [
+       1894,
+       241,
+       2099,
+       273
+      ]
+     },
+     {
+      "text": "Pos ,",
+      "conf": 0.409,
+      "box": [
+       326,
+       376,
+       424,
+       417
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.984,
+      "box": [
+       449,
+       378,
+       646,
+       417
+      ]
+     },
+     {
+      "text": "DESCRIZIONE",
+      "conf": 0.818,
+      "box": [
+       662,
+       378,
+       924,
+       419
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.972,
+      "box": [
+       936,
+       378,
+       1130,
+       419
+      ]
+     },
+     {
+      "text": "QUANTITA",
+      "conf": 0.87,
+      "box": [
+       1220,
+       374,
+       1416,
+       429
+      ]
+     },
+     {
+      "text": "Uk",
+      "conf": 0.239,
+      "box": [
+       1431,
+       383,
+       1489,
+       422
+      ]
+     },
+     {
+      "text": "P.u.",
+      "conf": 0.136,
+      "box": [
+       1619,
+       361,
+       1713,
+       397
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 0.679,
+      "box": [
+       1737,
+       358,
+       1924,
+       402
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 0.809,
+      "box": [
+       1943,
+       361,
+       2085,
+       402
+      ]
+     },
+     {
+      "text": "Eur",
+      "conf": 0.287,
+      "box": [
+       1642,
+       411,
+       1718,
+       450
+      ]
+     },
+     {
+      "text": "Iva",
+      "conf": 0.762,
+      "box": [
+       1845,
+       411,
+       1924,
+       450
+      ]
+     },
+     {
+      "text": "Eur",
+      "conf": 0.522,
+      "box": [
+       2008,
+       413,
+       2085,
+       452
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       329,
+       480,
+       356,
+       514
+      ]
+     },
+     {
+      "text": "TEL-718",
+      "conf": 0.439,
+      "box": [
+       449,
+       479,
+       620,
+       520
+      ]
+     },
+     {
+      "text": "Collegamento",
+      "conf": 0.824,
+      "box": [
+       659,
+       474,
+       950,
+       534
+      ]
+     },
+     {
+      "text": "sedi",
+      "conf": 0.995,
+      "box": [
+       961,
+       481,
+       1057,
+       522
+      ]
+     },
+     {
+      "text": "VPN",
+      "conf": 0.969,
+      "box": [
+       1074,
+       484,
+       1153,
+       522
+      ]
+     },
+     {
+      "text": "2 ,00",
+      "conf": 0.382,
+      "box": [
+       1313,
+       484,
+       1414,
+       527
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.995,
+      "box": [
+       1432,
+       490,
+       1529,
+       521
+      ]
+     },
+     {
+      "text": "240,00",
+      "conf": 1.0,
+      "box": [
+       1569,
+       481,
+       1719,
+       530
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.919,
+      "box": [
+       1891,
+       490,
+       1918,
+       521
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.975,
+      "box": [
+       2028,
+       486,
+       2085,
+       527
+      ]
+     },
+     {
+      "text": "23/05/2026",
+      "conf": 0.859,
+      "box": [
+       326,
+       539,
+       520,
+       575
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.905,
+      "box": [
+       567,
+       539,
+       666,
+       575
+      ]
+     },
+     {
+      "text": "0s",
+      "conf": 0.117,
+      "box": [
+       681,
+       550,
+       717,
+       574
+      ]
+     },
+     {
+      "text": "81868837",
+      "conf": 0.298,
+      "box": [
+       733,
+       543,
+       883,
+       574
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       329,
+       610,
+       356,
+       642
+      ]
+     },
+     {
+      "text": "TeLe718",
+      "conf": 0.2,
+      "box": [
+       449,
+       609,
+       618,
+       646
+      ]
+     },
+     {
+      "text": "Collegamento",
+      "conf": 1.0,
+      "box": [
+       661,
+       607,
+       948,
+       662
+      ]
+     },
+     {
+      "text": "sedi",
+      "conf": 0.999,
+      "box": [
+       961,
+       609,
+       1057,
+       651
+      ]
+     },
+     {
+      "text": "VPN",
+      "conf": 0.955,
+      "box": [
+       1074,
+       612,
+       1153,
+       651
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1312,
+       611,
+       1413,
+       659
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.998,
+      "box": [
+       1432,
+       618,
+       1526,
+       650
+      ]
+     },
+     {
+      "text": "240,00",
+      "conf": 0.998,
+      "box": [
+       1570,
+       611,
+       1716,
+       659
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.654,
+      "box": [
+       1891,
+       615,
+       1918,
+       647
+      ]
+     },
+     {
+      "text": "240 ,00",
+      "conf": 0.885,
+      "box": [
+       1937,
+       611,
+       2083,
+       659
+      ]
+     },
+     {
+      "text": "27/05/2026",
+      "conf": 0.672,
+      "box": [
+       326,
+       667,
+       520,
+       703
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.567,
+      "box": [
+       565,
+       668,
+       665,
+       700
+      ]
+     },
+     {
+      "text": "n,",
+      "conf": 0.16,
+      "box": [
+       678,
+       678,
+       717,
+       702
+      ]
+     },
+     {
+      "text": "811373s",
+      "conf": 0.133,
+      "box": [
+       731,
+       671,
+       883,
+       700
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       327,
+       741,
+       356,
+       773
+      ]
+     },
+     {
+      "text": "TEL-718",
+      "conf": 0.618,
+      "box": [
+       449,
+       737,
+       618,
+       779
+      ]
+     },
+     {
+      "text": "Collegamento sedi",
+      "conf": 0.932,
+      "box": [
+       661,
+       735,
+       1056,
+       790
+      ]
+     },
+     {
+      "text": "VPN",
+      "conf": 0.985,
+      "box": [
+       1072,
+       737,
+       1150,
+       779
+      ]
+     },
+     {
+      "text": "3 ,00",
+      "conf": 0.67,
+      "box": [
+       1310,
+       740,
+       1412,
+       781
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.998,
+      "box": [
+       1429,
+       743,
+       1526,
+       775
+      ]
+     },
+     {
+      "text": "240,00",
+      "conf": 1.0,
+      "box": [
+       1566,
+       735,
+       1716,
+       786
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.954,
+      "box": [
+       1889,
+       741,
+       1915,
+       775
+      ]
+     },
+     {
+      "text": "720,00",
+      "conf": 0.997,
+      "box": [
+       1938,
+       740,
+       2082,
+       784
+      ]
+     },
+     {
+      "text": "29705/2026",
+      "conf": 0.48,
+      "box": [
+       324,
+       799,
+       516,
+       830
+      ]
+     },
+     {
+      "text": "Bolle",
+      "conf": 0.493,
+      "box": [
+       563,
+       795,
+       666,
+       832
+      ]
+     },
+     {
+      "text": "n.",
+      "conf": 0.338,
+      "box": [
+       678,
+       806,
+       715,
+       830
+      ]
+     },
+     {
+      "text": "8185283 ",
+      "conf": 0.412,
+      "box": [
+       731,
+       799,
+       883,
+       830
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       327,
+       867,
+       353,
+       901
+      ]
+     },
+     {
+      "text": "TeL718",
+      "conf": 0.619,
+      "box": [
+       449,
+       866,
+       615,
+       902
+      ]
+     },
+     {
+      "text": "Collegamento",
+      "conf": 1.0,
+      "box": [
+       658,
+       861,
+       946,
+       915
+      ]
+     },
+     {
+      "text": "VPN",
+      "conf": 0.991,
+      "box": [
+       1072,
+       863,
+       1148,
+       904
+      ]
+     },
+     {
+      "text": "2 ,00",
+      "conf": 0.917,
+      "box": [
+       1310,
+       863,
+       1409,
+       907
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 1.0,
+      "box": [
+       1429,
+       869,
+       1524,
+       901
+      ]
+     },
+     {
+      "text": "240,00",
+      "conf": 0.996,
+      "box": [
+       1568,
+       862,
+       1714,
+       910
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.992,
+      "box": [
+       1886,
+       864,
+       1915,
+       898
+      ]
+     },
+     {
+      "text": "480 ,00",
+      "conf": 0.839,
+      "box": [
+       1936,
+       863,
+       2077,
+       907
+      ]
+     },
+     {
+      "text": "29705/2026",
+      "conf": 0.479,
+      "box": [
+       324,
+       927,
+       516,
+       958
+      ]
+     },
+     {
+      "text": "Bollo",
+      "conf": 0.871,
+      "box": [
+       563,
+       921,
+       664,
+       960
+      ]
+     },
+     {
+      "text": "n.",
+      "conf": 0.226,
+      "box": [
+       678,
+       934,
+       715,
+       958
+      ]
+     },
+     {
+      "text": "81882629",
+      "conf": 0.417,
+      "box": [
+       728,
+       927,
+       883,
+       956
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.999,
+      "box": [
+       326,
+       994,
+       379,
+       1032
+      ]
+     },
+     {
+      "text": "TeLE718",
+      "conf": 0.303,
+      "box": [
+       446,
+       994,
+       615,
+       1030
+      ]
+     },
+     {
+      "text": "Collegamento sedi",
+      "conf": 0.999,
+      "box": [
+       658,
+       989,
+       1056,
+       1043
+      ]
+     },
+     {
+      "text": "VPN",
+      "conf": 0.979,
+      "box": [
+       1069,
+       991,
+       1148,
+       1030
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1308,
+       991,
+       1409,
+       1035
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.995,
+      "box": [
+       1427,
+       997,
+       1524,
+       1026
+      ]
+     },
+     {
+      "text": "240 ,00",
+      "conf": 0.581,
+      "box": [
+       1566,
+       991,
+       1710,
+       1035
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.454,
+      "box": [
+       1884,
+       992,
+       1913,
+       1024
+      ]
+     },
+     {
+      "text": "240,00",
+      "conf": 0.999,
+      "box": [
+       1932,
+       988,
+       2078,
+       1036
+      ]
+     },
+     {
+      "text": "25/05/2026",
+      "conf": 0.676,
+      "box": [
+       323,
+       1051,
+       517,
+       1088
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.646,
+      "box": [
+       563,
+       1052,
+       662,
+       1084
+      ]
+     },
+     {
+      "text": "0,",
+      "conf": 0.239,
+      "box": [
+       676,
+       1060,
+       712,
+       1084
+      ]
+     },
+     {
+      "text": "81666550",
+      "conf": 0.384,
+      "box": [
+       728,
+       1052,
+       883,
+       1084
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.994,
+      "box": [
+       323,
+       1122,
+       377,
+       1160
+      ]
+     },
+     {
+      "text": "TeL-593",
+      "conf": 0.367,
+      "box": [
+       446,
+       1119,
+       615,
+       1160
+      ]
+     },
+     {
+      "text": "Abbonamento",
+      "conf": 0.871,
+      "box": [
+       660,
+       1119,
+       917,
+       1155
+      ]
+     },
+     {
+      "text": "mobile",
+      "conf": 1.0,
+      "box": [
+       931,
+       1117,
+       1078,
+       1158
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.978,
+      "box": [
+       1308,
+       1117,
+       1407,
+       1158
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.999,
+      "box": [
+       1427,
+       1120,
+       1521,
+       1152
+      ]
+     },
+     {
+      "text": "37,50",
+      "conf": 0.999,
+      "box": [
+       1589,
+       1114,
+       1710,
+       1158
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.886,
+      "box": [
+       1884,
+       1118,
+       1910,
+       1147
+      ]
+     },
+     {
+      "text": "37,50",
+      "conf": 1.0,
+      "box": [
+       1954,
+       1109,
+       2079,
+       1161
+      ]
+     },
+     {
+      "text": "Business",
+      "conf": 0.788,
+      "box": [
+       660,
+       1169,
+       846,
+       1208
+      ]
+     },
+     {
+      "text": "illimitato",
+      "conf": 0.996,
+      "box": [
+       866,
+       1169,
+       1100,
+       1211
+      ]
+     },
+     {
+      "text": "26/85/2026",
+      "conf": 0.387,
+      "box": [
+       322,
+       1233,
+       514,
+       1265
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.493,
+      "box": [
+       563,
+       1231,
+       662,
+       1262
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.799,
+      "box": [
+       676,
+       1238,
+       712,
+       1262
+      ]
+     },
+     {
+      "text": "81969560",
+      "conf": 0.747,
+      "box": [
+       726,
+       1231,
+       881,
+       1262
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       323,
+       1300,
+       377,
+       1341
+      ]
+     },
+     {
+      "text": "TeLE593",
+      "conf": 0.307,
+      "box": [
+       446,
+       1300,
+       613,
+       1336
+      ]
+     },
+     {
+      "text": "Abbonamento",
+      "conf": 0.999,
+      "box": [
+       657,
+       1298,
+       917,
+       1336
+      ]
+     },
+     {
+      "text": "mobile",
+      "conf": 1.0,
+      "box": [
+       931,
+       1293,
+       1078,
+       1336
+      ]
+     },
+     {
+      "text": "2 ,00",
+      "conf": 0.681,
+      "box": [
+       1305,
+       1293,
+       1407,
+       1336
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.996,
+      "box": [
+       1424,
+       1299,
+       1521,
+       1330
+      ]
+     },
+     {
+      "text": "37,50",
+      "conf": 1.0,
+      "box": [
+       1586,
+       1290,
+       1708,
+       1334
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.881,
+      "box": [
+       1881,
+       1291,
+       1910,
+       1323
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.978,
+      "box": [
+       2018,
+       1288,
+       2075,
+       1329
+      ]
+     },
+     {
+      "text": "Business",
+      "conf": 1.0,
+      "box": [
+       657,
+       1348,
+       846,
+       1386
+      ]
+     },
+     {
+      "text": "illimitato",
+      "conf": 0.995,
+      "box": [
+       863,
+       1345,
+       1098,
+       1389
+      ]
+     },
+     {
+      "text": "19/05/2026",
+      "conf": 0.677,
+      "box": [
+       321,
+       1411,
+       515,
+       1447
+      ]
+     },
+     {
+      "text": "Boula",
+      "conf": 0.212,
+      "box": [
+       563,
+       1409,
+       660,
+       1441
+      ]
+     },
+     {
+      "text": "n,",
+      "conf": 0.108,
+      "box": [
+       674,
+       1420,
+       709,
+       1440
+      ]
+     },
+     {
+      "text": "81242097",
+      "conf": 0.572,
+      "box": [
+       726,
+       1409,
+       878,
+       1441
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       323,
+       1481,
+       377,
+       1520
+      ]
+     },
+     {
+      "text": "TEL-593",
+      "conf": 0.924,
+      "box": [
+       444,
+       1478,
+       613,
+       1520
+      ]
+     },
+     {
+      "text": "Abbonamento",
+      "conf": 1.0,
+      "box": [
+       657,
+       1476,
+       914,
+       1512
+      ]
+     },
+     {
+      "text": "mobile",
+      "conf": 1.0,
+      "box": [
+       927,
+       1469,
+       1077,
+       1517
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.998,
+      "box": [
+       1303,
+       1471,
+       1404,
+       1512
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.997,
+      "box": [
+       1422,
+       1474,
+       1519,
+       1506
+      ]
+     },
+     {
+      "text": "37,50",
+      "conf": 0.999,
+      "box": [
+       1584,
+       1466,
+       1705,
+       1510
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.693,
+      "box": [
+       1879,
+       1467,
+       1905,
+       1498
+      ]
+     },
+     {
+      "text": "37,50",
+      "conf": 0.979,
+      "box": [
+       1950,
+       1462,
+       2073,
+       1511
+      ]
+     },
+     {
+      "text": "Business",
+      "conf": 1.0,
+      "box": [
+       657,
+       1524,
+       844,
+       1565
+      ]
+     },
+     {
+      "text": "illimitato",
+      "conf": 1.0,
+      "box": [
+       859,
+       1518,
+       1099,
+       1567
+      ]
+     },
+     {
+      "text": "26/05/2026",
+      "conf": 0.987,
+      "box": [
+       318,
+       1588,
+       513,
+       1627
+      ]
+     },
+     {
+      "text": "Bollo",
+      "conf": 0.749,
+      "box": [
+       560,
+       1587,
+       660,
+       1619
+      ]
+     },
+     {
+      "text": "n,",
+      "conf": 0.405,
+      "box": [
+       673,
+       1595,
+       710,
+       1619
+      ]
+     },
+     {
+      "text": "81437624",
+      "conf": 0.194,
+      "box": [
+       723,
+       1587,
+       876,
+       1619
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.996,
+      "box": [
+       321,
+       1659,
+       377,
+       1698
+      ]
+     },
+     {
+      "text": "TeL=456",
+      "conf": 0.25,
+      "box": [
+       441,
+       1657,
+       610,
+       1695
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       655,
+       1652,
+       776,
+       1693
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.998,
+      "box": [
+       790,
+       1649,
+       844,
+       1693
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 1.0,
+      "box": [
+       859,
+       1645,
+       1122,
+       1695
+      ]
+     },
+     {
+      "text": "1 ,00",
+      "conf": 0.782,
+      "box": [
+       1303,
+       1647,
+       1402,
+       1690
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.828,
+      "box": [
+       1423,
+       1642,
+       1535,
+       1683
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.992,
+      "box": [
+       1558,
+       1641,
+       1706,
+       1689
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.939,
+      "box": [
+       1876,
+       1640,
+       1905,
+       1674
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.998,
+      "box": [
+       1925,
+       1636,
+       2071,
+       1684
+      ]
+     },
+     {
+      "text": "17705/2026",
+      "conf": 0.324,
+      "box": [
+       319,
+       1718,
+       511,
+       1750
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.74,
+      "box": [
+       558,
+       1711,
+       659,
+       1749
+      ]
+     },
+     {
+      "text": "Oe",
+      "conf": 0.106,
+      "box": [
+       671,
+       1721,
+       707,
+       1745
+      ]
+     },
+     {
+      "text": "8150993 8",
+      "conf": 0.258,
+      "box": [
+       723,
+       1713,
+       876,
+       1745
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.999,
+      "box": [
+       321,
+       1787,
+       374,
+       1826
+      ]
+     },
+     {
+      "text": "TELE456",
+      "conf": 0.339,
+      "box": [
+       441,
+       1782,
+       610,
+       1821
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 0.998,
+      "box": [
+       655,
+       1780,
+       774,
+       1821
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.885,
+      "box": [
+       790,
+       1777,
+       844,
+       1818
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 1.0,
+      "box": [
+       858,
+       1775,
+       1118,
+       1818
+      ]
+     },
+     {
+      "text": "1 ,00",
+      "conf": 0.663,
+      "box": [
+       1300,
+       1772,
+       1402,
+       1816
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.858,
+      "box": [
+       1421,
+       1767,
+       1532,
+       1808
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.998,
+      "box": [
+       1558,
+       1766,
+       1704,
+       1814
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.977,
+      "box": [
+       1874,
+       1766,
+       1903,
+       1800
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.785,
+      "box": [
+       1925,
+       1761,
+       2068,
+       1809
+      ]
+     },
+     {
+      "text": "28/05/2026",
+      "conf": 0.996,
+      "box": [
+       318,
+       1842,
+       513,
+       1880
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.265,
+      "box": [
+       558,
+       1841,
+       657,
+       1873
+      ]
+     },
+     {
+      "text": "0.",
+      "conf": 0.489,
+      "box": [
+       671,
+       1849,
+       707,
+       1873
+      ]
+     },
+     {
+      "text": "81833402",
+      "conf": 0.784,
+      "box": [
+       723,
+       1839,
+       873,
+       1870
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       318,
+       1913,
+       374,
+       1952
+      ]
+     },
+     {
+      "text": "TeLE 456",
+      "conf": 0.284,
+      "box": [
+       441,
+       1910,
+       608,
+       1949
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       652,
+       1905,
+       774,
+       1947
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       788,
+       1903,
+       841,
+       1944
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 0.741,
+      "box": [
+       857,
+       1897,
+       1117,
+       1946
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1300,
+       1895,
+       1399,
+       1939
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.949,
+      "box": [
+       1421,
+       1893,
+       1532,
+       1932
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.659,
+      "box": [
+       1559,
+       1893,
+       1700,
+       1937
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.592,
+      "box": [
+       1874,
+       1889,
+       1903,
+       1923
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.998,
+      "box": [
+       1922,
+       1884,
+       2068,
+       1933
+      ]
+     },
+     {
+      "text": "23/05/2026",
+      "conf": 0.992,
+      "box": [
+       318,
+       1970,
+       510,
+       2008
+      ]
+     },
+     {
+      "text": "Bollo",
+      "conf": 0.569,
+      "box": [
+       558,
+       1969,
+       657,
+       2001
+      ]
+     },
+     {
+      "text": "Oe",
+      "conf": 0.116,
+      "box": [
+       671,
+       1977,
+       707,
+       2001
+      ]
+     },
+     {
+      "text": "81810442",
+      "conf": 0.326,
+      "box": [
+       721,
+       1967,
+       873,
+       1998
+      ]
+     },
+     {
+      "text": "TeL-456",
+      "conf": 0.406,
+      "box": [
+       441,
+       2035,
+       608,
+       2076
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       651,
+       2031,
+       772,
+       2074
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.911,
+      "box": [
+       788,
+       2031,
+       841,
+       2072
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 0.751,
+      "box": [
+       856,
+       2023,
+       1117,
+       2074
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.998,
+      "box": [
+       1298,
+       2021,
+       1399,
+       2065
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.947,
+      "box": [
+       1418,
+       2016,
+       1530,
+       2057
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.998,
+      "box": [
+       1555,
+       2015,
+       1701,
+       2063
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.871,
+      "box": [
+       1871,
+       2014,
+       1900,
+       2046
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.999,
+      "box": [
+       1922,
+       2007,
+       2066,
+       2056
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 0.993,
+      "box": [
+       318,
+       2041,
+       374,
+       2080
+      ]
+     },
+     {
+      "text": "25/05/2026",
+      "conf": 0.992,
+      "box": [
+       315,
+       2096,
+       510,
+       2136
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.717,
+      "box": [
+       558,
+       2095,
+       655,
+       2126
+      ]
+     },
+     {
+      "text": "n,",
+      "conf": 0.63,
+      "box": [
+       669,
+       2103,
+       704,
+       2123
+      ]
+     },
+     {
+      "text": "81573453",
+      "conf": 0.692,
+      "box": [
+       719,
+       2088,
+       875,
+       2126
+      ]
+     },
+     {
+      "text": "TeL-456",
+      "conf": 0.386,
+      "box": [
+       439,
+       2162,
+       610,
+       2203
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       650,
+       2155,
+       773,
+       2203
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.999,
+      "box": [
+       788,
+       2154,
+       839,
+       2198
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 1.0,
+      "box": [
+       854,
+       2148,
+       1117,
+       2197
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1298,
+       2147,
+       1397,
+       2188
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.709,
+      "box": [
+       1418,
+       2142,
+       1530,
+       2180
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.757,
+      "box": [
+       1553,
+       2138,
+       1699,
+       2186
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.847,
+      "box": [
+       1869,
+       2137,
+       1898,
+       2169
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.552,
+      "box": [
+       1920,
+       2134,
+       2062,
+       2178
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 0.997,
+      "box": [
+       318,
+       2167,
+       374,
+       2205
+      ]
+     },
+     {
+      "text": "29/05/2026",
+      "conf": 0.993,
+      "box": [
+       315,
+       2221,
+       510,
+       2263
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.608,
+      "box": [
+       555,
+       2223,
+       655,
+       2255
+      ]
+     },
+     {
+      "text": "0.",
+      "conf": 0.287,
+      "box": [
+       668,
+       2228,
+       705,
+       2252
+      ]
+     },
+     {
+      "text": "81102036",
+      "conf": 0.317,
+      "box": [
+       721,
+       2218,
+       873,
+       2249
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 0.999,
+      "box": [
+       650,
+       2285,
+       771,
+       2326
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.996,
+      "box": [
+       785,
+       2282,
+       839,
+       2323
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 1.0,
+      "box": [
+       854,
+       2274,
+       1114,
+       2325
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.998,
+      "box": [
+       1295,
+       2272,
+       1397,
+       2313
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.957,
+      "box": [
+       1416,
+       2267,
+       1527,
+       2306
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.677,
+      "box": [
+       1553,
+       2264,
+       1699,
+       2312
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.932,
+      "box": [
+       1869,
+       2261,
+       1898,
+       2295
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.997,
+      "box": [
+       1917,
+       2256,
+       2063,
+       2304
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       318,
+       2295,
+       372,
+       2333
+      ]
+     },
+     {
+      "text": "TeL-456",
+      "conf": 0.531,
+      "box": [
+       438,
+       2288,
+       606,
+       2330
+      ]
+     },
+     {
+      "text": "22/05/2026",
+      "conf": 0.998,
+      "box": [
+       315,
+       2349,
+       508,
+       2390
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.5,
+      "box": [
+       555,
+       2348,
+       652,
+       2380
+      ]
+     },
+     {
+      "text": "0,",
+      "conf": 0.538,
+      "box": [
+       667,
+       2357,
+       704,
+       2377
+      ]
+     },
+     {
+      "text": "8L743795",
+      "conf": 0.56,
+      "box": [
+       717,
+       2341,
+       872,
+       2379
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 1.0,
+      "box": [
+       851,
+       2399,
+       1112,
+       2448
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1295,
+       2395,
+       1394,
+       2439
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.935,
+      "box": [
+       1416,
+       2393,
+       1527,
+       2431
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.811,
+      "box": [
+       1554,
+       2390,
+       1695,
+       2434
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.956,
+      "box": [
+       1869,
+       2386,
+       1895,
+       2418
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.66,
+      "box": [
+       1917,
+       2379,
+       2061,
+       2427
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       315,
+       2420,
+       372,
+       2461
+      ]
+     },
+     {
+      "text": "TeL-456",
+      "conf": 0.336,
+      "box": [
+       438,
+       2414,
+       606,
+       2455
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 0.999,
+      "box": [
+       650,
+       2410,
+       769,
+       2451
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.997,
+      "box": [
+       785,
+       2408,
+       836,
+       2449
+      ]
+     },
+     {
+      "text": "28/05/2026",
+      "conf": 0.906,
+      "box": [
+       315,
+       2473,
+       508,
+       2516
+      ]
+     },
+     {
+      "text": "Bollo",
+      "conf": 0.864,
+      "box": [
+       551,
+       2471,
+       654,
+       2508
+      ]
+     },
+     {
+      "text": "0,",
+      "conf": 0.399,
+      "box": [
+       666,
+       2479,
+       702,
+       2503
+      ]
+     },
+     {
+      "text": "81830886",
+      "conf": 0.863,
+      "box": [
+       718,
+       2469,
+       871,
+       2501
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 0.778,
+      "box": [
+       851,
+       2522,
+       1112,
+       2575
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.997,
+      "box": [
+       1293,
+       2521,
+       1394,
+       2564
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.933,
+      "box": [
+       1413,
+       2513,
+       1525,
+       2554
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.86,
+      "box": [
+       1550,
+       2512,
+       1696,
+       2560
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.816,
+      "box": [
+       1866,
+       2509,
+       1893,
+       2541
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.64,
+      "box": [
+       1915,
+       2503,
+       2057,
+       2547
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 0.983,
+      "box": [
+       315,
+       2548,
+       369,
+       2587
+      ]
+     },
+     {
+      "text": "TeL=456",
+      "conf": 0.304,
+      "box": [
+       438,
+       2540,
+       606,
+       2581
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 0.994,
+      "box": [
+       650,
+       2536,
+       769,
+       2577
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 0.963,
+      "box": [
+       785,
+       2533,
+       836,
+       2575
+      ]
+     },
+     {
+      "text": "23/05/ 2026",
+      "conf": 0.699,
+      "box": [
+       313,
+       2604,
+       507,
+       2640
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.429,
+      "box": [
+       553,
+       2600,
+       652,
+       2631
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.852,
+      "box": [
+       667,
+       2608,
+       701,
+       2628
+      ]
+     },
+     {
+      "text": "81887027",
+      "conf": 0.724,
+      "box": [
+       717,
+       2592,
+       870,
+       2630
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.647,
+      "box": [
+       299,
+       2690,
+       326,
+       2719
+      ]
+     },
+     {
+      "text": "Iva 8,13",
+      "conf": 0.499,
+      "box": [
+       371,
+       2684,
+       530,
+       2720
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.911,
+      "box": [
+       1791,
+       2723,
+       1815,
+       2747
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.459,
+      "box": [
+       1836,
+       2723,
+       1888,
+       2749
+      ]
+     },
+     {
+      "text": "Cokroe",
+      "conf": 0.109,
+      "box": [
+       1284,
+       2735,
+       1388,
+       2764
+      ]
+     },
+     {
+      "text": "Iclccon Bionchy $.0^ ,",
+      "conf": 0.062,
+      "box": [
+       298,
+       2756,
+       648,
+       2796
+      ]
+     },
+     {
+      "text": "Iel .",
+      "conf": 0.249,
+      "box": [
+       681,
+       2753,
+       747,
+       2782
+      ]
+     },
+     {
+      "text": "439 82 97/28894",
+      "conf": 0.172,
+      "box": [
+       759,
+       2748,
+       996,
+       2779
+      ]
+     },
+     {
+      "text": "1t37h9320287526839284227463",
+      "conf": 0.293,
+      "box": [
+       1281,
+       2754,
+       1702,
+       2802
+      ]
+     },
+     {
+      "text": "1717400050914",
+      "conf": 0.446,
+      "box": [
+       1789,
+       2747,
+       1993,
+       2786
+      ]
+     },
+     {
+      "text": "Via Milano",
+      "conf": 0.275,
+      "box": [
+       299,
+       2796,
+       464,
+       2827
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 0.78,
+      "box": [
+       487,
+       2793,
+       542,
+       2822
+      ]
+     },
+     {
+      "text": "E-bail aeninistrazioncotelecoa",
+      "conf": 0.101,
+      "box": [
+       678,
+       2771,
+       1154,
+       2820
+      ]
+     },
+     {
+      "text": "CodICE BIC/SNIFT: PlKliTNP",
+      "conf": 0.196,
+      "box": [
+       1281,
+       2786,
+       1712,
+       2835
+      ]
+     },
+     {
+      "text": "Rea Ay-643292",
+      "conf": 0.116,
+      "box": [
+       1787,
+       2779,
+       1993,
+       2816
+      ]
+     },
+     {
+      "text": "23900 Leceo",
+      "conf": 0.166,
+      "box": [
+       296,
+       2828,
+       479,
+       2860
+      ]
+     },
+     {
+      "text": "bonchi",
+      "conf": 0.797,
+      "box": [
+       680,
+       2817,
+       796,
+       2850
+      ]
+     },
+     {
+      "text": "1e",
+      "conf": 0.119,
+      "box": [
+       806,
+       2818,
+       843,
+       2845
+      ]
+     },
+     {
+      "text": "sede lecale:",
+      "conf": 0.154,
+      "box": [
+       1787,
+       2815,
+       1974,
+       2851
+      ]
+     },
+     {
+      "text": "Heb",
+      "conf": 0.306,
+      "box": [
+       678,
+       2853,
+       735,
+       2882
+      ]
+     },
+     {
+      "text": "telecoaebfonchi",
+      "conf": 0.341,
+      "box": [
+       803,
+       2841,
+       1043,
+       2878
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.117,
+      "box": [
+       1050,
+       2843,
+       1089,
+       2870
+      ]
+     },
+     {
+      "text": "Lccco",
+      "conf": 0.459,
+      "box": [
+       1788,
+       2853,
+       1873,
+       2882
+      ]
+     },
+     {
+      "text": "480 ,",
+      "conf": 0.998,
+      "box": [
+       1937,
+       481,
+       2038,
+       532
+      ]
+     },
+     {
+      "text": "sedi",
+      "conf": 0.998,
+      "box": [
+       957,
+       862,
+       1056,
+       909
+      ]
+     },
+     {
+      "text": "75 ,",
+      "conf": 0.898,
+      "box": [
+       1949,
+       1282,
+       2029,
+       1334
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pogina 3 01 3",
+     "IMPONIBILE 5.060 ,00",
+     "IVA 8,18 DI 5 . 060,00 409 ,86",
+     "Totale EuR 5.469,86",
+     "Termini di pagamento: 60 giorni netto",
+     "Distinti saluti",
+     "3 [vA",
+     "Jelocon Bianchi $,P.A. Iel. 439 02 97728094 1737h9320287526839284227463 Coxto: 1717400050914",
+     "VM1 ono , 1go {3811 ascinistfazionceteleco Cooice BIC SRiFT: Plklitnp Rea Ay-645292",
+     "23900 lecco bianchi1t Sade lecole:",
+     "Acb telocon-bfanchi,f LoCCo"
+    ],
+    "words": [
+     {
+      "text": "Pogina 3 01 3",
+      "conf": 0.098,
+      "box": [
+       1843,
+       217,
+       2049,
+       256
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 0.983,
+      "box": [
+       1211,
+       333,
+       1443,
+       373
+      ]
+     },
+     {
+      "text": "5.060 ,00",
+      "conf": 0.897,
+      "box": [
+       1866,
+       330,
+       2052,
+       375
+      ]
+     },
+     {
+      "text": "IVA 8,18 DI",
+      "conf": 0.646,
+      "box": [
+       1211,
+       399,
+       1465,
+       442
+      ]
+     },
+     {
+      "text": "5 .",
+      "conf": 0.909,
+      "box": [
+       1477,
+       400,
+       1523,
+       433
+      ]
+     },
+     {
+      "text": "060,00",
+      "conf": 0.999,
+      "box": [
+       1517,
+       391,
+       1665,
+       444
+      ]
+     },
+     {
+      "text": "409 ,86",
+      "conf": 0.69,
+      "box": [
+       1907,
+       392,
+       2053,
+       443
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 0.859,
+      "box": [
+       1231,
+       475,
+       1389,
+       518
+      ]
+     },
+     {
+      "text": "EuR",
+      "conf": 0.429,
+      "box": [
+       1729,
+       473,
+       1813,
+       513
+      ]
+     },
+     {
+      "text": "5.469,86",
+      "conf": 0.89,
+      "box": [
+       1825,
+       464,
+       2034,
+       524
+      ]
+     },
+     {
+      "text": "Termini",
+      "conf": 0.982,
+      "box": [
+       293,
+       606,
+       460,
+       651
+      ]
+     },
+     {
+      "text": "di pagamento:",
+      "conf": 0.733,
+      "box": [
+       474,
+       604,
+       775,
+       659
+      ]
+     },
+     {
+      "text": "60 giorni",
+      "conf": 0.987,
+      "box": [
+       788,
+       601,
+       998,
+       654
+      ]
+     },
+     {
+      "text": "netto",
+      "conf": 0.988,
+      "box": [
+       1015,
+       605,
+       1134,
+       641
+      ]
+     },
+     {
+      "text": "Distinti",
+      "conf": 0.999,
+      "box": [
+       293,
+       696,
+       481,
+       739
+      ]
+     },
+     {
+      "text": "saluti",
+      "conf": 0.982,
+      "box": [
+       496,
+       694,
+       639,
+       739
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.019,
+      "box": [
+       1769,
+       2682,
+       1793,
+       2706
+      ]
+     },
+     {
+      "text": "[vA",
+      "conf": 0.245,
+      "box": [
+       1813,
+       2680,
+       1866,
+       2708
+      ]
+     },
+     {
+      "text": "Coxto:",
+      "conf": 0.283,
+      "box": [
+       1264,
+       2697,
+       1366,
+       2725
+      ]
+     },
+     {
+      "text": "Jelocon Bianchi $,P.A.",
+      "conf": 0.22,
+      "box": [
+       281,
+       2718,
+       629,
+       2758
+      ]
+     },
+     {
+      "text": "Iel.",
+      "conf": 0.51,
+      "box": [
+       663,
+       2716,
+       728,
+       2745
+      ]
+     },
+     {
+      "text": "439 02 97728094",
+      "conf": 0.514,
+      "box": [
+       740,
+       2706,
+       977,
+       2744
+      ]
+     },
+     {
+      "text": "1737h9320287526839284227463",
+      "conf": 0.307,
+      "box": [
+       1261,
+       2713,
+       1683,
+       2762
+      ]
+     },
+     {
+      "text": "1717400050914",
+      "conf": 0.506,
+      "box": [
+       1767,
+       2704,
+       1971,
+       2745
+      ]
+     },
+     {
+      "text": "VM1",
+      "conf": 0.059,
+      "box": [
+       282,
+       2761,
+       382,
+       2792
+      ]
+     },
+     {
+      "text": "1go",
+      "conf": 0.19,
+      "box": [
+       469,
+       2756,
+       524,
+       2784
+      ]
+     },
+     {
+      "text": "{3811 ascinistfazionceteleco",
+      "conf": 0.113,
+      "box": [
+       657,
+       2731,
+       1133,
+       2782
+      ]
+     },
+     {
+      "text": "Cooice",
+      "conf": 0.143,
+      "box": [
+       1264,
+       2761,
+       1368,
+       2792
+      ]
+     },
+     {
+      "text": "BIC SRiFT: Plklitnp",
+      "conf": 0.039,
+      "box": [
+       1378,
+       2746,
+       1689,
+       2788
+      ]
+     },
+     {
+      "text": "Rea Ay-645292",
+      "conf": 0.532,
+      "box": [
+       1768,
+       2738,
+       1971,
+       2775
+      ]
+     },
+     {
+      "text": "23900 lecco",
+      "conf": 0.279,
+      "box": [
+       282,
+       2792,
+       460,
+       2823
+      ]
+     },
+     {
+      "text": "bianchi1t",
+      "conf": 0.407,
+      "box": [
+       658,
+       2778,
+       825,
+       2814
+      ]
+     },
+     {
+      "text": "Sade",
+      "conf": 0.174,
+      "box": [
+       1767,
+       2778,
+       1837,
+       2806
+      ]
+     },
+     {
+      "text": "lecole:",
+      "conf": 0.468,
+      "box": [
+       1841,
+       2770,
+       1957,
+       2812
+      ]
+     },
+     {
+      "text": "Acb",
+      "conf": 0.164,
+      "box": [
+       660,
+       2815,
+       716,
+       2843
+      ]
+     },
+     {
+      "text": "telocon-bfanchi,f",
+      "conf": 0.199,
+      "box": [
+       784,
+       2803,
+       1070,
+       2842
+      ]
+     },
+     {
+      "text": "LoCCo",
+      "conf": 0.112,
+      "box": [
+       1769,
+       2815,
+       1852,
+       2841
+      ]
+     },
+     {
+      "text": "ono ,",
+      "conf": 0.2,
+      "box": [
+       372,
+       2756,
+       460,
+       2795
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

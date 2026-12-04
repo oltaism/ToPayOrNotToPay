@@ -1,0 +1,1319 @@
+{
+ "document": {
+  "id": "doc-fc8a39489f79",
+  "file": "doc-fc8a39489f79.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2400,
+     "height": 3199,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0004",
+  "issue_date": "2025-03-31",
+  "due_date": "2025-05-15",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "TZ Trachsel & Zürcher AG",
+  "address": {
+   "street": null,
+   "postal_code": "3007",
+   "city": "Ueboteld",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-187.581.820",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Rosearch AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "53862.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "8.103",
+  "total_including_tax": "53932.36",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Email otfice@trachsek  +41(013743105 27",
+   "page": 1,
+   "bbox": [
+    1625,
+    466,
+    2081,
+    549
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Irachso 0zuchAa o 412 . 3007 Uobaturd",
+   "page": 1,
+   "bbox": [
+    1270,
+    690,
+    1849,
+    760
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam ,",
+   "page": 1,
+   "bbox": [
+    327,
+    1338,
+    640,
+    1399
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Accouni (iban) Ch46 2106 7708 *08+82783",
+   "page": 1,
+   "bbox": [
+    1093,
+    2748,
+    1663,
+    2788
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-187.581.820 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email otfice@trachsek  +41(013743105 27"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 53862.50 + tax 8.103 = 53870.603, the invoice shows 53932.36",
+    "candidates": [
+     "53932.36",
+     "53870.603"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1267,
+    749,
+    1627,
+    812
+   ],
+   "raw_text": "Elsinore Rosearch AG",
+   "normalized_value": "Elsinore Rosearch AG",
+   "confidence": 0.755,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1265,
+    795,
+    1549,
+    857
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": 0.913,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1264,
+    841,
+    1474,
+    894
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1264,
+    889,
+    1444,
+    934
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.739,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1264,
+    889,
+    1444,
+    934
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.739,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    331,
+    1230,
+    770,
+    1290
+   ],
+   "raw_text": "Invoice no. 2025-0004",
+   "normalized_value": "2025-0004",
+   "confidence": 0.794,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    297,
+    2160,
+    595,
+    2211
+   ],
+   "raw_text": "Due by : 15.05.25",
+   "normalized_value": "2025-05-15",
+   "confidence": 0.274,
+   "extraction_method": "label_value:date_dmy ('due by')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1774,
+    1081,
+    2064,
+    1136
+   ],
+   "raw_text": "Lieboteld, 31.03.25",
+   "normalized_value": "2025-03-31",
+   "confidence": 0.526,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    408,
+    380,
+    1106,
+    493
+   ],
+   "raw_text": "TZ Trachsel & Zürcher AG Nevgasso 112",
+   "normalized_value": "TZ Trachsel & Zürcher AG",
+   "confidence": 0.867,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    584,
+    482,
+    798,
+    532
+   ],
+   "raw_text": "3007 Ueboteld",
+   "normalized_value": "3007",
+   "confidence": 0.32,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    584,
+    482,
+    798,
+    532
+   ],
+   "raw_text": "3007 Ueboteld",
+   "normalized_value": "Ueboteld",
+   "confidence": 0.32,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1733,
+    2760,
+    1999,
+    2792
+   ],
+   "raw_text": "Che187581 820",
+   "normalized_value": "CHE-187.581.820",
+   "confidence": 0.159,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1369,
+    1877,
+    2033,
+    1938
+   ],
+   "raw_text": "Net tOtal 53'862.50",
+   "normalized_value": "53862.50",
+   "confidence": 0.403,
+   "extraction_method": "label_value ('net total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    809,
+    1904,
+    913,
+    1993
+   ],
+   "raw_text": "Vat % 8,103",
+   "normalized_value": "8.103",
+   "confidence": 0.343,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1367,
+    2009,
+    2029,
+    2072
+   ],
+   "raw_text": "Total Fr. 53'932.36",
+   "normalized_value": "53932.36",
+   "confidence": 0.453,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-fc8a39489f79.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 31
+   }
+  ],
+  "unassigned_segments": 50
+ },
+ "raw_ocr": {
+  "id": "doc-fc8a39489f79",
+  "file": "doc-fc8a39489f79.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "TZ Trachsel & Zürcher AG Nevgasso",
+     "112 ehong +41(013743105 27",
+     "3007 Ueboteld Email otfice@trachsek ",
+     "Switzerland Website Wow trachsel-zuerchorch zuerchorch",
+     "Irachso 0zuchAa o 412 . 3007 Uobaturd",
+     "Elsinore Rosearch AG",
+     "Accounts Payable",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Lieboteld, 31.03.25",
+     "Tax Invoice",
+     "Invoice no. 2025-0004",
+     "Dear Sir or Madam ,",
+     "Orderod on 18.02 25 Your releronco ORD-183730 - Service period 01.02 25",
+     "28.02 25",
+     "Item Product Doscription",
+     "code Qty Price Fr. VaT Net",
+     "amount",
+     "TRA-458 Course catering Fr",
+     "2 TRA-722 In-house training 15 pcs 57.50 8.10% 862.50",
+     "day 20 days 2*650.00 0.00% 53'000.",
+     "VAT summary",
+     "Vat % Net tOtal 53'862.50",
+     "Base VAT amount",
+     "8,103 862 50 69.86 VAT amount 69.86",
+     "0.00% 53*000 = 0 Total Fr. 53'932.36",
+     "Net 45 days",
+     "Due by : 15.05.25",
+     "Trached0 ZuchorAo phono *01(01374310627 Accouni (iban) Ch46 2106 7708 *08+82783 Uid Che187581 820",
+     "N0u8asse 112 Emlohontracheckunchorch",
+     "200/ Ucoolola wobsiomatachsci{Uacherch"
+    ],
+    "words": [
+     {
+      "text": "TZ",
+      "conf": 0.959,
+      "box": [
+       408,
+       406,
+       523,
+       493
+      ]
+     },
+     {
+      "text": "Trachsel & Zürcher AG",
+      "conf": 0.996,
+      "box": [
+       583,
+       380,
+       1106,
+       470
+      ]
+     },
+     {
+      "text": "3007",
+      "conf": 0.963,
+      "box": [
+       584,
+       482,
+       665,
+       520
+      ]
+     },
+     {
+      "text": "112",
+      "conf": 0.976,
+      "box": [
+       732,
+       452,
+       793,
+       488
+      ]
+     },
+     {
+      "text": "+41(013743105 27",
+      "conf": 0.385,
+      "box": [
+       1816,
+       466,
+       2081,
+       516
+      ]
+     },
+     {
+      "text": "Ueboteld",
+      "conf": 0.32,
+      "box": [
+       659,
+       484,
+       798,
+       532
+      ]
+     },
+     {
+      "text": "Email otfice@trachsek ",
+      "conf": 0.457,
+      "box": [
+       1625,
+       488,
+       1931,
+       549
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.994,
+      "box": [
+       579,
+       519,
+       755,
+       568
+      ]
+     },
+     {
+      "text": "Website",
+      "conf": 0.541,
+      "box": [
+       1625,
+       532,
+       1742,
+       574
+      ]
+     },
+     {
+      "text": "zuerchorch",
+      "conf": 0.336,
+      "box": [
+       1918,
+       514,
+       2080,
+       555
+      ]
+     },
+     {
+      "text": "Wow trachsel-zuerchorch",
+      "conf": 0.32,
+      "box": [
+       1736,
+       542,
+       2080,
+       598
+      ]
+     },
+     {
+      "text": "0zuchAa",
+      "conf": 0.179,
+      "box": [
+       1364,
+       698,
+       1515,
+       738
+      ]
+     },
+     {
+      "text": "412 . 3007 Uobaturd",
+      "conf": 0.013,
+      "box": [
+       1629,
+       717,
+       1849,
+       760
+      ]
+     },
+     {
+      "text": "Elsinore Rosearch AG",
+      "conf": 0.755,
+      "box": [
+       1267,
+       749,
+       1627,
+       812
+      ]
+     },
+     {
+      "text": "Accounts Payable",
+      "conf": 0.913,
+      "box": [
+       1265,
+       795,
+       1549,
+       857
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.994,
+      "box": [
+       1264,
+       841,
+       1474,
+       894
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.739,
+      "box": [
+       1264,
+       889,
+       1444,
+       934
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.992,
+      "box": [
+       1261,
+       932,
+       1447,
+       982
+      ]
+     },
+     {
+      "text": "Lieboteld, 31.03.25",
+      "conf": 0.526,
+      "box": [
+       1774,
+       1081,
+       2064,
+       1136
+      ]
+     },
+     {
+      "text": "Tax Invoice",
+      "conf": 0.999,
+      "box": [
+       332,
+       1112,
+       703,
+       1199
+      ]
+     },
+     {
+      "text": "Invoice no.",
+      "conf": 0.794,
+      "box": [
+       331,
+       1230,
+       556,
+       1284
+      ]
+     },
+     {
+      "text": "2025-0004",
+      "conf": 0.963,
+      "box": [
+       587,
+       1247,
+       770,
+       1290
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam ,",
+      "conf": 0.869,
+      "box": [
+       327,
+       1338,
+       640,
+       1399
+      ]
+     },
+     {
+      "text": "Orderod on 18.02 25",
+      "conf": 0.841,
+      "box": [
+       327,
+       1415,
+       664,
+       1469
+      ]
+     },
+     {
+      "text": "Your releronco",
+      "conf": 0.888,
+      "box": [
+       674,
+       1434,
+       931,
+       1479
+      ]
+     },
+     {
+      "text": "ORD-183730 - Service period 01.02 25",
+      "conf": 0.482,
+      "box": [
+       923,
+       1441,
+       1513,
+       1509
+      ]
+     },
+     {
+      "text": "28.02 25",
+      "conf": 0.318,
+      "box": [
+       1524,
+       1474,
+       1658,
+       1513
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.979,
+      "box": [
+       335,
+       1551,
+       421,
+       1591
+      ]
+     },
+     {
+      "text": "Product",
+      "conf": 1.0,
+      "box": [
+       449,
+       1532,
+       597,
+       1580
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 0.731,
+      "box": [
+       447,
+       1582,
+       540,
+       1618
+      ]
+     },
+     {
+      "text": "Doscription",
+      "conf": 0.995,
+      "box": [
+       634,
+       1562,
+       840,
+       1614
+      ]
+     },
+     {
+      "text": "VaT",
+      "conf": 0.481,
+      "box": [
+       1774,
+       1589,
+       1848,
+       1630
+      ]
+     },
+     {
+      "text": "Net",
+      "conf": 0.947,
+      "box": [
+       1964,
+       1577,
+       2030,
+       1618
+      ]
+     },
+     {
+      "text": "Price Fr.",
+      "conf": 0.858,
+      "box": [
+       1572,
+       1604,
+       1713,
+       1645
+      ]
+     },
+     {
+      "text": "amount",
+      "conf": 0.995,
+      "box": [
+       1896,
+       1623,
+       2028,
+       1660
+      ]
+     },
+     {
+      "text": "TRA-458",
+      "conf": 0.971,
+      "box": [
+       445,
+       1674,
+       599,
+       1722
+      ]
+     },
+     {
+      "text": "Course catering",
+      "conf": 0.951,
+      "box": [
+       629,
+       1682,
+       887,
+       1739
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 0.863,
+      "box": [
+       1974,
+       1667,
+       2023,
+       1705
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       333,
+       1743,
+       359,
+       1777
+      ]
+     },
+     {
+      "text": "15 pcs",
+      "conf": 0.704,
+      "box": [
+       1432,
+       1717,
+       1543,
+       1760
+      ]
+     },
+     {
+      "text": "57.50",
+      "conf": 0.523,
+      "box": [
+       1615,
+       1721,
+       1714,
+       1766
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.719,
+      "box": [
+       1737,
+       1725,
+       1842,
+       1773
+      ]
+     },
+     {
+      "text": "862.50",
+      "conf": 0.71,
+      "box": [
+       1904,
+       1734,
+       2023,
+       1778
+      ]
+     },
+     {
+      "text": "TRA-722",
+      "conf": 0.682,
+      "box": [
+       439,
+       1744,
+       595,
+       1792
+      ]
+     },
+     {
+      "text": "In-house",
+      "conf": 0.948,
+      "box": [
+       625,
+       1751,
+       771,
+       1796
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.998,
+      "box": [
+       1402,
+       1784,
+       1455,
+       1825
+      ]
+     },
+     {
+      "text": "2*650.00",
+      "conf": 0.834,
+      "box": [
+       1557,
+       1789,
+       1710,
+       1833
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.949,
+      "box": [
+       1724,
+       1792,
+       1842,
+       1842
+      ]
+     },
+     {
+      "text": "53'000.",
+      "conf": 0.967,
+      "box": [
+       1871,
+       1799,
+       2000,
+       1854
+      ]
+     },
+     {
+      "text": "VAT summary",
+      "conf": 0.715,
+      "box": [
+       784,
+       1842,
+       1012,
+       1892
+      ]
+     },
+     {
+      "text": "Net tOtal",
+      "conf": 0.403,
+      "box": [
+       1369,
+       1877,
+       1503,
+       1915
+      ]
+     },
+     {
+      "text": "Vat %",
+      "conf": 0.343,
+      "box": [
+       809,
+       1904,
+       913,
+       1943
+      ]
+     },
+     {
+      "text": "Base",
+      "conf": 0.85,
+      "box": [
+       992,
+       1912,
+       1070,
+       1948
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.797,
+      "box": [
+       1102,
+       1912,
+       1280,
+       1954
+      ]
+     },
+     {
+      "text": "53'862.50",
+      "conf": 0.553,
+      "box": [
+       1863,
+       1893,
+       2033,
+       1938
+      ]
+     },
+     {
+      "text": "8,103",
+      "conf": 0.375,
+      "box": [
+       817,
+       1954,
+       910,
+       1993
+      ]
+     },
+     {
+      "text": "862 50",
+      "conf": 0.524,
+      "box": [
+       962,
+       1959,
+       1070,
+       2000
+      ]
+     },
+     {
+      "text": "69.86",
+      "conf": 0.494,
+      "box": [
+       1192,
+       1967,
+       1278,
+       2003
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.947,
+      "box": [
+       1368,
+       1938,
+       1559,
+       1989
+      ]
+     },
+     {
+      "text": "69.86",
+      "conf": 0.778,
+      "box": [
+       1925,
+       1951,
+       2034,
+       2018
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.271,
+      "box": [
+       806,
+       2001,
+       909,
+       2043
+      ]
+     },
+     {
+      "text": "53*000 =",
+      "conf": 0.685,
+      "box": [
+       937,
+       2007,
+       1065,
+       2045
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.999,
+      "box": [
+       1228,
+       2018,
+       1254,
+       2049
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.999,
+      "box": [
+       1367,
+       2009,
+       1465,
+       2050
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.453,
+      "box": [
+       1777,
+       2022,
+       1830,
+       2063
+      ]
+     },
+     {
+      "text": "53'932.36",
+      "conf": 0.913,
+      "box": [
+       1829,
+       2021,
+       2029,
+       2072
+      ]
+     },
+     {
+      "text": "Net 45 days",
+      "conf": 0.987,
+      "box": [
+       301,
+       2093,
+       498,
+       2147
+      ]
+     },
+     {
+      "text": "Due",
+      "conf": 0.816,
+      "box": [
+       297,
+       2162,
+       378,
+       2198
+      ]
+     },
+     {
+      "text": "15.05.25",
+      "conf": 0.786,
+      "box": [
+       447,
+       2167,
+       595,
+       2208
+      ]
+     },
+     {
+      "text": "Trached0 ZuchorAo",
+      "conf": 0.155,
+      "box": [
+       271,
+       2738,
+       545,
+       2775
+      ]
+     },
+     {
+      "text": "phono *01(01374310627",
+      "conf": 0.158,
+      "box": [
+       617,
+       2742,
+       940,
+       2778
+      ]
+     },
+     {
+      "text": "Accouni (iban) Ch46 2106 7708 *08+82783",
+      "conf": 0.126,
+      "box": [
+       1093,
+       2748,
+       1663,
+       2788
+      ]
+     },
+     {
+      "text": "Uid Che187581 820",
+      "conf": 0.159,
+      "box": [
+       1733,
+       2760,
+       1999,
+       2792
+      ]
+     },
+     {
+      "text": "N0u8asse 112",
+      "conf": 0.045,
+      "box": [
+       268,
+       2773,
+       448,
+       2810
+      ]
+     },
+     {
+      "text": "Emlohontracheckunchorch",
+      "conf": 0.053,
+      "box": [
+       619,
+       2777,
+       1020,
+       2815
+      ]
+     },
+     {
+      "text": "200/ Ucoolola",
+      "conf": 0.034,
+      "box": [
+       267,
+       2805,
+       453,
+       2841
+      ]
+     },
+     {
+      "text": "wobsiomatachsci{Uacherch",
+      "conf": 0.048,
+      "box": [
+       617,
+       2812,
+       1018,
+       2848
+      ]
+     },
+     {
+      "text": "Nevgasso",
+      "conf": 0.867,
+      "box": [
+       583,
+       436,
+       737,
+       491
+      ]
+     },
+     {
+      "text": "ehong",
+      "conf": 0.256,
+      "box": [
+       1720,
+       457,
+       1819,
+       499
+      ]
+     },
+     {
+      "text": "Irachso",
+      "conf": 0.125,
+      "box": [
+       1270,
+       690,
+       1371,
+       730
+      ]
+     },
+     {
+      "text": "o",
+      "conf": 0.065,
+      "box": [
+       1519,
+       707,
+       1638,
+       749
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.625,
+      "box": [
+       1469,
+       1593,
+       1552,
+       1653
+      ]
+     },
+     {
+      "text": "training",
+      "conf": 0.94,
+      "box": [
+       764,
+       1751,
+       899,
+       1810
+      ]
+     },
+     {
+      "text": "day",
+      "conf": 0.994,
+      "box": [
+       883,
+       1759,
+       962,
+       1811
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 0.997,
+      "box": [
+       1446,
+       1781,
+       1544,
+       1839
+      ]
+     },
+     {
+      "text": "by :",
+      "conf": 0.274,
+      "box": [
+       376,
+       2160,
+       451,
+       2211
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

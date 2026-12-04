@@ -1,0 +1,3210 @@
+{
+ "document": {
+  "id": "doc-a79dbd48bc1f",
+  "file": "doc-a79dbd48bc1f.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2393,
+     "height": 3191,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2438,
+     "height": 3251,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2025",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Tognola € Figli Sagl",
+  "address": {
+   "street": "Via& Honch ?4",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "049 848 3412",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Utticio contabilita",
+  "address": {
+   "street": null,
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": "1132.35",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH7724975527099096858",
+  "bic": null,
+  "bank_name": "Banca",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "3160",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel 049 848 3412",
+   "page": 1,
+   "bbox": [
+    707,
+    705,
+    925,
+    743
+   ]
+  },
+  {
+   "category": "other",
+   "text": "0110 2025 310 2025",
+   "page": 1,
+   "bbox": [
+    343,
+    1321,
+    641,
+    1369
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Pagabile EnTRoIL",
+   "page": 1,
+   "bbox": [
+    341,
+    1378,
+    627,
+    1427
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Vi tatturiamo le seguenti prestazioni",
+   "page": 1,
+   "bbox": [
+    345,
+    1501,
+    828,
+    1555
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VIL 906 Supplemento carburante",
+   "page": 1,
+   "bbox": [
+    465,
+    1645,
+    944,
+    1696
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1710 2025 Doamnuntod uosootoLS 626308",
+   "page": 1,
+   "bbox": [
+    365,
+    1691,
+    858,
+    1742
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1710 2025 Docunnatoo taaDorols 50098}",
+   "page": 1,
+   "bbox": [
+    373,
+    2104,
+    863,
+    2147
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2410201 Documonto@ta DotoLS 827806",
+   "page": 1,
+   "bbox": [
+    379,
+    2407,
+    876,
+    2453
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Preamsoeconsegnasu apountamento",
+   "page": 1,
+   "bbox": [
+    627,
+    2453,
+    1157,
+    2504
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1910 2025  Docutntoc tYasootoLS 687022",
+   "page": 1,
+   "bbox": [
+    381,
+    2513,
+    873,
+    2554
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Preawisoe consegna su apountamento",
+   "page": 1,
+   "bbox": [
+    629,
+    2557,
+    1156,
+    2607
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2510 2075 Documanoota DotolS-926271",
+   "page": 1,
+   "bbox": [
+    383,
+    2612,
+    875,
+    2656
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Preawvisoeconsegna su appuntomento",
+   "page": 1,
+   "bbox": [
+    631,
+    2659,
+    1159,
+    2707
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sio ww toonolo figuch",
+   "page": 1,
+   "bbox": [
+    765,
+    2807,
+    1060,
+    2845
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Preowvisoeconsegna suopountamento",
+   "page": 2,
+   "bbox": [
+    588,
+    567,
+    1126,
+    610
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1910 2025 Dounnocuasootols <88n",
+   "page": 2,
+   "bbox": [
+    340,
+    722,
+    840,
+    751
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Preawvisoeconsegna suapountamento",
+   "page": 2,
+   "bbox": [
+    596,
+    773,
+    1134,
+    817
+   ]
+  },
+  {
+   "category": "other",
+   "text": "7010 3075 Doumntoourootols 77s868",
+   "page": 2,
+   "bbox": [
+    346,
+    823,
+    848,
+    855
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Preawvisoeconsegna su appuntamento",
+   "page": 2,
+   "bbox": [
+    599,
+    877,
+    1136,
+    920
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2410 2025 Doamonioovonoontots 242175",
+   "page": 2,
+   "bbox": [
+    346,
+    927,
+    848,
+    959
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Preawmisoeconsegna suappuntamento",
+   "page": 2,
+   "bbox": [
+    601,
+    981,
+    1139,
+    1024
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1710 7025 Docunntoc {a*00tolS 858456",
+   "page": 2,
+   "bbox": [
+    353,
+    1136,
+    853,
+    1168
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1615 7025 Docunntoovoooiols 555511",
+   "page": 2,
+   "bbox": [
+    358,
+    1344,
+    853,
+    1373
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Pagabile entrosOgiorni netto",
+   "page": 2,
+   "bbox": [
+    351,
+    1651,
+    753,
+    1694
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IOMiVA Che 89311 245na",
+   "page": 2,
+   "bbox": [
+    1326,
+    2790,
+    1663,
+    2822
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E~rna l latiuocioonoua iguch",
+   "page": 2,
+   "bbox": [
+    787,
+    2826,
+    1158,
+    2865
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "payment.iban",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "IBAN CH7724975527099096858 fails its mod-97 check"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1225,
+    848,
+    1530,
+    896
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.637,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1226,
+    891,
+    1467,
+    935
+   ],
+   "raw_text": "Utticio contabilita",
+   "normalized_value": "Utticio contabilita",
+   "confidence": 0.84,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1226,
+    972,
+    1434,
+    1012
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.387,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1226,
+    972,
+    1434,
+    1012
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.387,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1226,
+    972,
+    1434,
+    1012
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.387,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    338,
+    1172,
+    805,
+    1247
+   ],
+   "raw_text": "Fattura 0001/2025",
+   "normalized_value": "0001/2025",
+   "confidence": 0.945,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 2,
+   "bbox": [
+    1385,
+    567,
+    1833,
+    604
+   ],
+   "raw_text": "3160 8186",
+   "normalized_value": "3160",
+   "confidence": 0.334,
+   "extraction_method": "label_value ('po')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    994,
+    518,
+    1361,
+    585
+   ],
+   "raw_text": "Tognola € Figli Sagl",
+   "normalized_value": "Tognola € Figli Sagl",
+   "confidence": 0.755,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1081,
+    569,
+    1273,
+    606
+   ],
+   "raw_text": "Via& Honch ?4",
+   "normalized_value": "Via& Honch ?4",
+   "confidence": 0.128,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    707,
+    705,
+    925,
+    743
+   ],
+   "raw_text": "Tel 049 848 3412",
+   "normalized_value": "049 848 3412",
+   "confidence": 0.24,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    355,
+    1752,
+    1004,
+    1791
+   ],
+   "raw_text": "CH7724975527099096858",
+   "normalized_value": "CH7724975527099096858",
+   "confidence": 0.151,
+   "extraction_method": "regex:iban"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 2,
+   "bbox": [
+    355,
+    1709,
+    467,
+    1745
+   ],
+   "raw_text": "Banca",
+   "normalized_value": "Banca",
+   "confidence": 0.645,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1422,
+    1533,
+    2066,
+    1578
+   ],
+   "raw_text": "TotaLE Fattura EUR 1'132.35",
+   "normalized_value": "1132.35",
+   "confidence": 0.132,
+   "extraction_method": "label_value ('totale fattura')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-a79dbd48bc1f.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 53
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 29
+   }
+  ],
+  "unassigned_segments": 174
+ },
+ "raw_ocr": {
+  "id": "doc-a79dbd48bc1f",
+  "file": "doc-a79dbd48bc1f.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Tognola & Figli",
+     "Tognola € Figli Sagl",
+     "Via& Honch ?4",
+     "Ch-6982 Aono",
+     "E-mæltattucotognob Ighch Stomntognola {oucn",
+     "Tel 049 848 3412",
+     "Hoa 6942470",
+     "Elsinore Research AG",
+     "Utticio contabilita",
+     "Austrosse 39",
+     "CH-4052 Basel",
+     "Fattura 0001/2025",
+     "DoCUMENTO Di TRASPORTO DaTA DOCUMENTO",
+     "Periodo Di RifeRIMENTO ConTATTO 04112025",
+     "0110 2025 310 2025 8 Rutton LS 261160",
+     "Pagabile EnTRoIL",
+     "0412 2025",
+     "Vi tatturiamo le seguenti prestazioni",
+     "@TA UM Prezzo IVA imponiBILE",
+     "Pos CodiCE PrestaZiONE 82 00",
+     "100 acorpo 8200 818",
+     "VIL 906 Supplemento carburante",
+     "1710 2025 Doamnuntod uosootoLS 626308 82 00 818 8200",
+     "100 acoipo",
+     "2 VIL-906 Supplemento carburante",
+     "18102025 DocunontoatasootolS-476993 8200 818 8200",
+     "10o acopo",
+     "5 VIL-906 Supplemento carburante",
+     "1610,2025 Documntoo trasoorols 188251 8200 819 82 00",
+     "100 0c0ipo",
+     "VIL-906 Supplemento carburante",
+     "1810 2025 DocunoentootrasportolS-615126 8200 818 82 00",
+     "10o acorpo",
+     "5 VL906 Supplemento carburante",
+     "1710 2025 Docunnatoo taaDorols 50098} 100 acoroo 8200 8196 8200",
+     "VL 906 Supplementocarburante",
+     "2010.2028 Docimnentod trospotols 970284 8200 818 82 00",
+     "10o acooo",
+     "VIL-906 Supplemento carburante",
+     "1310,2025 Doaunnto@ trascotoLS-605565 8200 818 8200",
+     "100 ac0po",
+     "0 Vile906 Supplemento carburante",
+     "2410201 Documonto@ta DotoLS 827806 3150 818 3150",
+     "Preamsoeconsegnasu apountamento 100 acoipo",
+     "VIL921",
+     "1910 2025  Docutntoc tYasootoLS 687022 100 0corpo 3150 818 3150",
+     "0 VL*921 Preawisoe consegna su apountamento",
+     "2510 2075 Documanoota DotolS-926271 10o acopo 3150 818 5150",
+     "VL921 Preawvisoeconsegna su appuntomento",
+     "iDiiiva Chte 693i1245NA Forocompetonte Agro",
+     "Ioonoakfiqn S0g Ic 049848}472",
+     "Vasnoncn 2 E-mnaflottucotoonoo Iqa",
+     "6987 Aono Sio ww toonolo figuch"
+    ],
+    "words": [
+     {
+      "text": "Tognola & Figli",
+      "conf": 0.849,
+      "box": [
+       904,
+       426,
+       1266,
+       511
+      ]
+     },
+     {
+      "text": "Tognola € Figli Sagl",
+      "conf": 0.755,
+      "box": [
+       994,
+       518,
+       1361,
+       585
+      ]
+     },
+     {
+      "text": "Via& Honch ?4",
+      "conf": 0.128,
+      "box": [
+       1081,
+       569,
+       1273,
+       606
+      ]
+     },
+     {
+      "text": "Ch-6982 Aono",
+      "conf": 0.176,
+      "box": [
+       1084,
+       604,
+       1269,
+       643
+      ]
+     },
+     {
+      "text": "Ighch",
+      "conf": 0.114,
+      "box": [
+       1233,
+       687,
+       1322,
+       723
+      ]
+     },
+     {
+      "text": "Stomntognola {oucn",
+      "conf": 0.069,
+      "box": [
+       1348,
+       675,
+       1656,
+       715
+      ]
+     },
+     {
+      "text": "Tel 049 848 3412",
+      "conf": 0.24,
+      "box": [
+       707,
+       705,
+       925,
+       743
+      ]
+     },
+     {
+      "text": "E-mæltattucotognob",
+      "conf": 0.263,
+      "box": [
+       952,
+       692,
+       1235,
+       733
+      ]
+     },
+     {
+      "text": "Hoa",
+      "conf": 0.046,
+      "box": [
+       1459,
+       798,
+       1530,
+       824
+      ]
+     },
+     {
+      "text": "6942470",
+      "conf": 0.164,
+      "box": [
+       1564,
+       793,
+       1672,
+       822
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.637,
+      "box": [
+       1225,
+       848,
+       1530,
+       896
+      ]
+     },
+     {
+      "text": "Utticio contabilita",
+      "conf": 0.84,
+      "box": [
+       1226,
+       891,
+       1467,
+       935
+      ]
+     },
+     {
+      "text": "Austrosse 39",
+      "conf": 0.645,
+      "box": [
+       1226,
+       934,
+       1409,
+       973
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.387,
+      "box": [
+       1226,
+       972,
+       1434,
+       1012
+      ]
+     },
+     {
+      "text": "Fattura 0001/2025",
+      "conf": 0.945,
+      "box": [
+       338,
+       1172,
+       805,
+       1247
+      ]
+     },
+     {
+      "text": "DoCUMENTO Di TRASPORTO",
+      "conf": 0.398,
+      "box": [
+       1015,
+       1249,
+       1441,
+       1303
+      ]
+     },
+     {
+      "text": "DaTA DOCUMENTO",
+      "conf": 0.563,
+      "box": [
+       1503,
+       1234,
+       1792,
+       1283
+      ]
+     },
+     {
+      "text": "Periodo Di RifeRIMENTO",
+      "conf": 0.291,
+      "box": [
+       339,
+       1279,
+       717,
+       1329
+      ]
+     },
+     {
+      "text": "ConTATTO",
+      "conf": 0.366,
+      "box": [
+       779,
+       1268,
+       951,
+       1311
+      ]
+     },
+     {
+      "text": "04112025",
+      "conf": 0.936,
+      "box": [
+       1505,
+       1281,
+       1648,
+       1317
+      ]
+     },
+     {
+      "text": "8 Rutton",
+      "conf": 0.564,
+      "box": [
+       783,
+       1314,
+       912,
+       1346
+      ]
+     },
+     {
+      "text": "LS 261160",
+      "conf": 0.816,
+      "box": [
+       1016,
+       1301,
+       1165,
+       1339
+      ]
+     },
+     {
+      "text": "0110 2025",
+      "conf": 0.902,
+      "box": [
+       343,
+       1326,
+       486,
+       1369
+      ]
+     },
+     {
+      "text": "310 2025",
+      "conf": 0.682,
+      "box": [
+       499,
+       1321,
+       641,
+       1360
+      ]
+     },
+     {
+      "text": "Pagabile EnTRoIL",
+      "conf": 0.265,
+      "box": [
+       341,
+       1378,
+       627,
+       1427
+      ]
+     },
+     {
+      "text": "0412 2025",
+      "conf": 0.969,
+      "box": [
+       343,
+       1421,
+       492,
+       1460
+      ]
+     },
+     {
+      "text": "Vi tatturiamo le seguenti prestazioni",
+      "conf": 0.548,
+      "box": [
+       345,
+       1501,
+       828,
+       1555
+      ]
+     },
+     {
+      "text": "@TA",
+      "conf": 0.36,
+      "box": [
+       1374,
+       1554,
+       1455,
+       1598
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 0.979,
+      "box": [
+       1471,
+       1559,
+       1525,
+       1590
+      ]
+     },
+     {
+      "text": "Prezzo",
+      "conf": 0.662,
+      "box": [
+       1617,
+       1547,
+       1741,
+       1588
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.428,
+      "box": [
+       1786,
+       1546,
+       1834,
+       1575
+      ]
+     },
+     {
+      "text": "imponiBILE",
+      "conf": 0.33,
+      "box": [
+       1868,
+       1534,
+       2041,
+       1577
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 0.396,
+      "box": [
+       364,
+       1598,
+       430,
+       1630
+      ]
+     },
+     {
+      "text": "CodiCE",
+      "conf": 0.442,
+      "box": [
+       465,
+       1591,
+       582,
+       1630
+      ]
+     },
+     {
+      "text": "PrestaZiONE",
+      "conf": 0.232,
+      "box": [
+       609,
+       1581,
+       814,
+       1626
+      ]
+     },
+     {
+      "text": "82 00",
+      "conf": 0.712,
+      "box": [
+       1955,
+       1606,
+       2039,
+       1637
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.989,
+      "box": [
+       1392,
+       1626,
+       1453,
+       1657
+      ]
+     },
+     {
+      "text": "acorpo",
+      "conf": 0.511,
+      "box": [
+       1471,
+       1626,
+       1578,
+       1657
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.994,
+      "box": [
+       1655,
+       1615,
+       1743,
+       1651
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.326,
+      "box": [
+       1766,
+       1613,
+       1837,
+       1645
+      ]
+     },
+     {
+      "text": "VIL 906",
+      "conf": 0.817,
+      "box": [
+       465,
+       1657,
+       579,
+       1696
+      ]
+     },
+     {
+      "text": "Supplemento carburante",
+      "conf": 0.619,
+      "box": [
+       609,
+       1645,
+       944,
+       1695
+      ]
+     },
+     {
+      "text": "1710 2025 Doamnuntod uosootoLS 626308",
+      "conf": 0.061,
+      "box": [
+       365,
+       1691,
+       858,
+       1742
+      ]
+     },
+     {
+      "text": "82 00",
+      "conf": 0.735,
+      "box": [
+       1658,
+       1718,
+       1742,
+       1750
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.182,
+      "box": [
+       1768,
+       1716,
+       1839,
+       1747
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.812,
+      "box": [
+       1956,
+       1704,
+       2043,
+       1742
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.813,
+      "box": [
+       1394,
+       1728,
+       1455,
+       1760
+      ]
+     },
+     {
+      "text": "acoipo",
+      "conf": 0.391,
+      "box": [
+       1474,
+       1728,
+       1580,
+       1760
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.676,
+      "box": [
+       367,
+       1768,
+       391,
+       1797
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.515,
+      "box": [
+       468,
+       1760,
+       579,
+       1798
+      ]
+     },
+     {
+      "text": "Supplemento carburante",
+      "conf": 0.852,
+      "box": [
+       611,
+       1748,
+       947,
+       1797
+      ]
+     },
+     {
+      "text": "18102025 DocunontoatasootolS-476993",
+      "conf": 0.246,
+      "box": [
+       367,
+       1796,
+       861,
+       1845
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.855,
+      "box": [
+       1771,
+       1818,
+       1842,
+       1849
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.996,
+      "box": [
+       1960,
+       1810,
+       2044,
+       1842
+      ]
+     },
+     {
+      "text": "10o",
+      "conf": 0.279,
+      "box": [
+       1396,
+       1830,
+       1455,
+       1862
+      ]
+     },
+     {
+      "text": "acopo",
+      "conf": 0.86,
+      "box": [
+       1476,
+       1833,
+       1583,
+       1862
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.996,
+      "box": [
+       1659,
+       1817,
+       1745,
+       1857
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.709,
+      "box": [
+       375,
+       1874,
+       392,
+       1898
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.632,
+      "box": [
+       470,
+       1862,
+       581,
+       1900
+      ]
+     },
+     {
+      "text": "Supplemento carburante",
+      "conf": 0.901,
+      "box": [
+       614,
+       1849,
+       949,
+       1900
+      ]
+     },
+     {
+      "text": "1610,2025 Documntoo trasoorols 188251",
+      "conf": 0.072,
+      "box": [
+       367,
+       1898,
+       856,
+       1946
+      ]
+     },
+     {
+      "text": "82 00",
+      "conf": 0.741,
+      "box": [
+       1963,
+       1915,
+       2044,
+       1947
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.997,
+      "box": [
+       1399,
+       1935,
+       1458,
+       1967
+      ]
+     },
+     {
+      "text": "0c0ipo",
+      "conf": 0.314,
+      "box": [
+       1481,
+       1935,
+       1583,
+       1964
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.997,
+      "box": [
+       1661,
+       1925,
+       1745,
+       1957
+      ]
+     },
+     {
+      "text": "819",
+      "conf": 0.286,
+      "box": [
+       1769,
+       1918,
+       1846,
+       1956
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.29,
+      "box": [
+       473,
+       1964,
+       584,
+       2002
+      ]
+     },
+     {
+      "text": "Supplemento carburante",
+      "conf": 0.952,
+      "box": [
+       616,
+       1952,
+       952,
+       2002
+      ]
+     },
+     {
+      "text": "1810 2025 DocunoentootrasportolS-615126",
+      "conf": 0.077,
+      "box": [
+       371,
+       2001,
+       855,
+       2045
+      ]
+     },
+     {
+      "text": "82 00",
+      "conf": 0.87,
+      "box": [
+       1963,
+       2017,
+       2046,
+       2049
+      ]
+     },
+     {
+      "text": "10o",
+      "conf": 0.514,
+      "box": [
+       1401,
+       2037,
+       1460,
+       2069
+      ]
+     },
+     {
+      "text": "acorpo",
+      "conf": 0.805,
+      "box": [
+       1479,
+       2037,
+       1585,
+       2069
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.998,
+      "box": [
+       1663,
+       2027,
+       1747,
+       2059
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.375,
+      "box": [
+       1773,
+       2025,
+       1844,
+       2056
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.991,
+      "box": [
+       378,
+       2078,
+       397,
+       2103
+      ]
+     },
+     {
+      "text": "VL906",
+      "conf": 0.56,
+      "box": [
+       475,
+       2066,
+       586,
+       2102
+      ]
+     },
+     {
+      "text": "Supplemento carburante",
+      "conf": 0.648,
+      "box": [
+       616,
+       2053,
+       954,
+       2104
+      ]
+     },
+     {
+      "text": "1710 2025 Docunnatoo taaDorols 50098}",
+      "conf": 0.011,
+      "box": [
+       373,
+       2104,
+       863,
+       2147
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.987,
+      "box": [
+       1965,
+       2120,
+       2049,
+       2151
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.941,
+      "box": [
+       1399,
+       2135,
+       1465,
+       2174
+      ]
+     },
+     {
+      "text": "acoroo",
+      "conf": 0.309,
+      "box": [
+       1481,
+       2140,
+       1588,
+       2169
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.996,
+      "box": [
+       1666,
+       2130,
+       1750,
+       2161
+      ]
+     },
+     {
+      "text": "8196",
+      "conf": 0.299,
+      "box": [
+       1773,
+       2122,
+       1849,
+       2160
+      ]
+     },
+     {
+      "text": "VL 906",
+      "conf": 0.772,
+      "box": [
+       478,
+       2166,
+       589,
+       2204
+      ]
+     },
+     {
+      "text": "Supplementocarburante",
+      "conf": 0.818,
+      "box": [
+       620,
+       2157,
+       956,
+       2202
+      ]
+     },
+     {
+      "text": "2010.2028 Docimnentod trospotols 970284",
+      "conf": 0.113,
+      "box": [
+       373,
+       2205,
+       871,
+       2254
+      ]
+     },
+     {
+      "text": "82 00",
+      "conf": 0.889,
+      "box": [
+       1965,
+       2222,
+       2049,
+       2253
+      ]
+     },
+     {
+      "text": "10o",
+      "conf": 0.497,
+      "box": [
+       1404,
+       2242,
+       1463,
+       2273
+      ]
+     },
+     {
+      "text": "acooo",
+      "conf": 0.216,
+      "box": [
+       1484,
+       2242,
+       1590,
+       2271
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.997,
+      "box": [
+       1668,
+       2232,
+       1750,
+       2263
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.427,
+      "box": [
+       1776,
+       2225,
+       1851,
+       2263
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.598,
+      "box": [
+       480,
+       2268,
+       591,
+       2307
+      ]
+     },
+     {
+      "text": "Supplemento carburante",
+      "conf": 0.602,
+      "box": [
+       622,
+       2260,
+       956,
+       2304
+      ]
+     },
+     {
+      "text": "1310,2025 Doaunnto@ trascotoLS-605565",
+      "conf": 0.206,
+      "box": [
+       377,
+       2302,
+       875,
+       2352
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.998,
+      "box": [
+       1968,
+       2324,
+       2051,
+       2356
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.999,
+      "box": [
+       1406,
+       2344,
+       1465,
+       2376
+      ]
+     },
+     {
+      "text": "ac0po",
+      "conf": 0.235,
+      "box": [
+       1486,
+       2344,
+       1590,
+       2376
+      ]
+     },
+     {
+      "text": "8200",
+      "conf": 0.853,
+      "box": [
+       1668,
+       2334,
+       1752,
+       2366
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.639,
+      "box": [
+       1778,
+       2332,
+       1849,
+       2363
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.412,
+      "box": [
+       385,
+       2383,
+       402,
+       2407
+      ]
+     },
+     {
+      "text": "Vile906",
+      "conf": 0.33,
+      "box": [
+       480,
+       2371,
+       594,
+       2409
+      ]
+     },
+     {
+      "text": "Supplemento carburante",
+      "conf": 0.738,
+      "box": [
+       625,
+       2362,
+       958,
+       2406
+      ]
+     },
+     {
+      "text": "2410201",
+      "conf": 0.437,
+      "box": [
+       379,
+       2421,
+       498,
+       2453
+      ]
+     },
+     {
+      "text": "Documonto@ta DotoLS 827806",
+      "conf": 0.182,
+      "box": [
+       503,
+       2407,
+       876,
+       2449
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.963,
+      "box": [
+       1978,
+       2426,
+       2054,
+       2458
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.99,
+      "box": [
+       1409,
+       2444,
+       1468,
+       2475
+      ]
+     },
+     {
+      "text": "acoipo",
+      "conf": 0.456,
+      "box": [
+       1486,
+       2446,
+       1593,
+       2475
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.974,
+      "box": [
+       1680,
+       2433,
+       1756,
+       2469
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.386,
+      "box": [
+       1781,
+       2434,
+       1852,
+       2465
+      ]
+     },
+     {
+      "text": "VIL921",
+      "conf": 0.666,
+      "box": [
+       484,
+       2474,
+       583,
+       2505
+      ]
+     },
+     {
+      "text": "Preamsoeconsegnasu",
+      "conf": 0.768,
+      "box": [
+       627,
+       2465,
+       955,
+       2504
+      ]
+     },
+     {
+      "text": "apountamento",
+      "conf": 0.711,
+      "box": [
+       947,
+       2453,
+       1157,
+       2501
+      ]
+     },
+     {
+      "text": "1910 2025  Docutntoc tYasootoLS 687022",
+      "conf": 0.051,
+      "box": [
+       381,
+       2513,
+       873,
+       2554
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.952,
+      "box": [
+       1408,
+       2545,
+       1471,
+       2581
+      ]
+     },
+     {
+      "text": "0corpo",
+      "conf": 0.355,
+      "box": [
+       1489,
+       2549,
+       1595,
+       2580
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.906,
+      "box": [
+       1681,
+       2539,
+       1757,
+       2570
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.814,
+      "box": [
+       1783,
+       2536,
+       1854,
+       2568
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.938,
+      "box": [
+       1978,
+       2526,
+       2059,
+       2567
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.858,
+      "box": [
+       384,
+       2581,
+       420,
+       2612
+      ]
+     },
+     {
+      "text": "VL*921",
+      "conf": 0.225,
+      "box": [
+       485,
+       2575,
+       589,
+       2611
+      ]
+     },
+     {
+      "text": "Preawisoe consegna su apountamento",
+      "conf": 0.608,
+      "box": [
+       629,
+       2557,
+       1156,
+       2607
+      ]
+     },
+     {
+      "text": "2510 2075 Documanoota DotolS-926271",
+      "conf": 0.156,
+      "box": [
+       383,
+       2612,
+       875,
+       2656
+      ]
+     },
+     {
+      "text": "10o",
+      "conf": 0.718,
+      "box": [
+       1410,
+       2647,
+       1471,
+       2683
+      ]
+     },
+     {
+      "text": "acopo",
+      "conf": 0.746,
+      "box": [
+       1491,
+       2651,
+       1598,
+       2680
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.946,
+      "box": [
+       1683,
+       2641,
+       1757,
+       2672
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.59,
+      "box": [
+       1783,
+       2638,
+       1854,
+       2670
+      ]
+     },
+     {
+      "text": "5150",
+      "conf": 0.68,
+      "box": [
+       1978,
+       2628,
+       2058,
+       2667
+      ]
+     },
+     {
+      "text": "VL921",
+      "conf": 0.673,
+      "box": [
+       488,
+       2675,
+       589,
+       2711
+      ]
+     },
+     {
+      "text": "Preawvisoeconsegna su appuntomento",
+      "conf": 0.59,
+      "box": [
+       631,
+       2659,
+       1159,
+       2707
+      ]
+     },
+     {
+      "text": "iDiiiva Chte 693i1245NA",
+      "conf": 0.046,
+      "box": [
+       1288,
+       2721,
+       1618,
+       2761
+      ]
+     },
+     {
+      "text": "Forocompetonte Agro",
+      "conf": 0.209,
+      "box": [
+       1785,
+       2710,
+       2067,
+       2749
+      ]
+     },
+     {
+      "text": "Ic 049848}472",
+      "conf": 0.141,
+      "box": [
+       763,
+       2743,
+       974,
+       2775
+      ]
+     },
+     {
+      "text": "Ioonoakfiqn S0g",
+      "conf": 0.044,
+      "box": [
+       373,
+       2755,
+       601,
+       2791
+      ]
+     },
+     {
+      "text": "Vasnoncn 2",
+      "conf": 0.156,
+      "box": [
+       374,
+       2786,
+       558,
+       2819
+      ]
+     },
+     {
+      "text": "E-mnaflottucotoonoo Iqa",
+      "conf": 0.118,
+      "box": [
+       762,
+       2772,
+       1122,
+       2810
+      ]
+     },
+     {
+      "text": "Sio ww toonolo figuch",
+      "conf": 0.121,
+      "box": [
+       765,
+       2807,
+       1060,
+       2845
+      ]
+     },
+     {
+      "text": "6987 Aono",
+      "conf": 0.256,
+      "box": [
+       377,
+       2823,
+       508,
+       2854
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "POS Cooice PrestaZione OTA UM Prezzo IVA imponibile",
+     "71i020,5 Docureoua7ol851",
+     "12 VL921 Preowvisoeconsegna suopountamento 100 ac0po 3160 8186 3150",
+     "1810 2025 Docunaitootrosootols-J95015",
+     "13 VIL921 Preawisoeconsegno su opountamento 100 acoipo 3150 818 3150",
+     "1910 2025 Dounnocuasootols <88n",
+     "14 VIL-921 Preawvisoeconsegna suapountamento 100 acorpo 3150 814 3150",
+     "7010 3075 Doumntoourootols 77s868",
+     "15 VIL-921 Preawvisoeconsegna su appuntamento 10o acoioo 3150 8186 3150",
+     "2410 2025 Doamonioovonoontots 242175",
+     "16 VL921 Preawmisoeconsegna suappuntamento 1oo acopo 3150 818 3150",
+     "34102025 Documnioouasocrols 645710",
+     "17 VIL-943 Supolemento TTPCP 100 acorpo 46.50 818 2650",
+     "1710 7025 Docunntoc {a*00tolS 858456",
+     "18 VIL-945 Supplomento TIPCP 100 acorpo 26 50 8186 L6 50",
+     "2310 7025Documnoniocuoortols 800926",
+     "19 VL: 943 'SupolemontoTTPCP 10o acorpo 46 50 8196 66 50",
+     "1615 7025 Docunntoovoooiols 555511",
+     "Riepilocoiva Imponiile EUR1 04750",
+     "IVa ponibile IVA IVA 84 85",
+     "818 104750 78405",
+     "TotaLE Fattura EUR 1'132.35",
+     "Pagabile entrosOgiorni netto",
+     "Banca",
+     "Coordinate I8AN Ch7724975527099096858",
+     "Oistinti saluu",
+     "Toonou{Fg S09 I 049848 5472 IOMiVA Che 89311 245na fooconpetan:e Aono",
+     "M3 a Roncnz E~rna l latiuocioonoua iguch",
+     "6982 Agno Sowonooien"
+    ],
+    "words": [
+     {
+      "text": "POS",
+      "conf": 0.659,
+      "box": [
+       335,
+       468,
+       405,
+       497
+      ]
+     },
+     {
+      "text": "Cooice",
+      "conf": 0.924,
+      "box": [
+       440,
+       465,
+       555,
+       497
+      ]
+     },
+     {
+      "text": "PrestaZione",
+      "conf": 0.563,
+      "box": [
+       586,
+       461,
+       790,
+       499
+      ]
+     },
+     {
+      "text": "OTA",
+      "conf": 0.626,
+      "box": [
+       1366,
+       456,
+       1443,
+       495
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 0.992,
+      "box": [
+       1461,
+       460,
+       1513,
+       492
+      ]
+     },
+     {
+      "text": "Prezzo",
+      "conf": 0.513,
+      "box": [
+       1608,
+       460,
+       1729,
+       492
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.731,
+      "box": [
+       1776,
+       460,
+       1828,
+       489
+      ]
+     },
+     {
+      "text": "imponibile",
+      "conf": 0.746,
+      "box": [
+       1861,
+       456,
+       2032,
+       493
+      ]
+     },
+     {
+      "text": "71i020,5",
+      "conf": 0.06,
+      "box": [
+       335,
+       516,
+       451,
+       545
+      ]
+     },
+     {
+      "text": "Docureoua7ol851",
+      "conf": 0.01,
+      "box": [
+       457,
+       513,
+       832,
+       545
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 0.47,
+      "box": [
+       338,
+       574,
+       375,
+       604
+      ]
+     },
+     {
+      "text": "VL921",
+      "conf": 0.764,
+      "box": [
+       442,
+       572,
+       545,
+       604
+      ]
+     },
+     {
+      "text": "Preowvisoeconsegna suopountamento",
+      "conf": 0.526,
+      "box": [
+       588,
+       567,
+       1126,
+       610
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.405,
+      "box": [
+       1385,
+       567,
+       1445,
+       599
+      ]
+     },
+     {
+      "text": "ac0po",
+      "conf": 0.349,
+      "box": [
+       1463,
+       572,
+       1572,
+       604
+      ]
+     },
+     {
+      "text": "3160",
+      "conf": 0.525,
+      "box": [
+       1657,
+       567,
+       1734,
+       599
+      ]
+     },
+     {
+      "text": "8186",
+      "conf": 0.334,
+      "box": [
+       1761,
+       567,
+       1833,
+       599
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.91,
+      "box": [
+       1959,
+       564,
+       2034,
+       596
+      ]
+     },
+     {
+      "text": "1810 2025 Docunaitootrosootols-J95015",
+      "conf": 0.155,
+      "box": [
+       337,
+       616,
+       838,
+       652
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 0.974,
+      "box": [
+       340,
+       676,
+       378,
+       708
+      ]
+     },
+     {
+      "text": "VIL921",
+      "conf": 0.55,
+      "box": [
+       447,
+       676,
+       548,
+       708
+      ]
+     },
+     {
+      "text": "Preawisoeconsegno su opountamento",
+      "conf": 0.58,
+      "box": [
+       591,
+       671,
+       1131,
+       711
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.997,
+      "box": [
+       1387,
+       671,
+       1447,
+       703
+      ]
+     },
+     {
+      "text": "acoipo",
+      "conf": 0.375,
+      "box": [
+       1471,
+       673,
+       1574,
+       705
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.541,
+      "box": [
+       1662,
+       668,
+       1737,
+       700
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.468,
+      "box": [
+       1763,
+       668,
+       1836,
+       700
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.853,
+      "box": [
+       1960,
+       665,
+       2038,
+       701
+      ]
+     },
+     {
+      "text": "1910 2025",
+      "conf": 0.147,
+      "box": [
+       340,
+       724,
+       459,
+       751
+      ]
+     },
+     {
+      "text": "Dounnocuasootols <88n",
+      "conf": 0.07,
+      "box": [
+       465,
+       722,
+       840,
+       751
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.223,
+      "box": [
+       343,
+       780,
+       380,
+       809
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.394,
+      "box": [
+       449,
+       776,
+       554,
+       813
+      ]
+     },
+     {
+      "text": "Preawvisoeconsegna suapountamento",
+      "conf": 0.679,
+      "box": [
+       596,
+       773,
+       1134,
+       817
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.361,
+      "box": [
+       1392,
+       775,
+       1452,
+       804
+      ]
+     },
+     {
+      "text": "acorpo",
+      "conf": 0.346,
+      "box": [
+       1471,
+       777,
+       1577,
+       809
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.645,
+      "box": [
+       1664,
+       772,
+       1742,
+       804
+      ]
+     },
+     {
+      "text": "814",
+      "conf": 0.392,
+      "box": [
+       1768,
+       772,
+       1838,
+       804
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.666,
+      "box": [
+       1966,
+       770,
+       2042,
+       802
+      ]
+     },
+     {
+      "text": "7010 3075 Doumntoourootols 77s868",
+      "conf": 0.024,
+      "box": [
+       346,
+       823,
+       848,
+       855
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.688,
+      "box": [
+       346,
+       884,
+       383,
+       914
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.64,
+      "box": [
+       452,
+       882,
+       553,
+       914
+      ]
+     },
+     {
+      "text": "Preawvisoeconsegna su appuntamento",
+      "conf": 0.869,
+      "box": [
+       599,
+       877,
+       1136,
+       920
+      ]
+     },
+     {
+      "text": "10o",
+      "conf": 0.455,
+      "box": [
+       1395,
+       877,
+       1455,
+       909
+      ]
+     },
+     {
+      "text": "acoioo",
+      "conf": 0.269,
+      "box": [
+       1474,
+       882,
+       1582,
+       911
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.903,
+      "box": [
+       1669,
+       877,
+       1744,
+       909
+      ]
+     },
+     {
+      "text": "8186",
+      "conf": 0.342,
+      "box": [
+       1771,
+       877,
+       1841,
+       909
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.924,
+      "box": [
+       1969,
+       874,
+       2044,
+       906
+      ]
+     },
+     {
+      "text": "2410 2025",
+      "conf": 0.685,
+      "box": [
+       346,
+       930,
+       466,
+       959
+      ]
+     },
+     {
+      "text": "Doamonioovonoontots 242175",
+      "conf": 0.076,
+      "box": [
+       475,
+       927,
+       848,
+       959
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 0.988,
+      "box": [
+       348,
+       988,
+       385,
+       1020
+      ]
+     },
+     {
+      "text": "VL921",
+      "conf": 0.774,
+      "box": [
+       455,
+       986,
+       555,
+       1018
+      ]
+     },
+     {
+      "text": "Preawmisoeconsegna suappuntamento",
+      "conf": 0.431,
+      "box": [
+       601,
+       981,
+       1139,
+       1024
+      ]
+     },
+     {
+      "text": "1oo",
+      "conf": 0.394,
+      "box": [
+       1397,
+       981,
+       1457,
+       1013
+      ]
+     },
+     {
+      "text": "acopo",
+      "conf": 0.577,
+      "box": [
+       1479,
+       986,
+       1584,
+       1015
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.906,
+      "box": [
+       1672,
+       981,
+       1747,
+       1013
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.805,
+      "box": [
+       1773,
+       981,
+       1846,
+       1010
+      ]
+     },
+     {
+      "text": "3150",
+      "conf": 0.726,
+      "box": [
+       1972,
+       978,
+       2049,
+       1010
+      ]
+     },
+     {
+      "text": "34102025",
+      "conf": 0.305,
+      "box": [
+       351,
+       1034,
+       472,
+       1063
+      ]
+     },
+     {
+      "text": "Documnioouasocrols 645710",
+      "conf": 0.122,
+      "box": [
+       478,
+       1032,
+       853,
+       1063
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 0.977,
+      "box": [
+       353,
+       1093,
+       385,
+       1119
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.607,
+      "box": [
+       456,
+       1086,
+       567,
+       1125
+      ]
+     },
+     {
+      "text": "Supolemento TTPCP",
+      "conf": 0.686,
+      "box": [
+       604,
+       1086,
+       889,
+       1128
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.918,
+      "box": [
+       1400,
+       1085,
+       1462,
+       1117
+      ]
+     },
+     {
+      "text": "acorpo",
+      "conf": 0.734,
+      "box": [
+       1483,
+       1085,
+       1589,
+       1122
+      ]
+     },
+     {
+      "text": "46.50",
+      "conf": 0.167,
+      "box": [
+       1666,
+       1081,
+       1753,
+       1118
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.621,
+      "box": [
+       1777,
+       1081,
+       1852,
+       1118
+      ]
+     },
+     {
+      "text": "2650",
+      "conf": 0.437,
+      "box": [
+       1965,
+       1079,
+       2055,
+       1118
+      ]
+     },
+     {
+      "text": "1710 7025 Docunntoc {a*00tolS 858456",
+      "conf": 0.031,
+      "box": [
+       353,
+       1136,
+       853,
+       1168
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 0.989,
+      "box": [
+       356,
+       1194,
+       390,
+       1226
+      ]
+     },
+     {
+      "text": "VIL-945",
+      "conf": 0.179,
+      "box": [
+       459,
+       1193,
+       572,
+       1230
+      ]
+     },
+     {
+      "text": "Supplomento TIPCP",
+      "conf": 0.699,
+      "box": [
+       606,
+       1190,
+       892,
+       1232
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.905,
+      "box": [
+       1405,
+       1189,
+       1465,
+       1218
+      ]
+     },
+     {
+      "text": "acorpo",
+      "conf": 0.542,
+      "box": [
+       1484,
+       1192,
+       1592,
+       1224
+      ]
+     },
+     {
+      "text": "26 50",
+      "conf": 0.173,
+      "box": [
+       1668,
+       1186,
+       1758,
+       1222
+      ]
+     },
+     {
+      "text": "8186",
+      "conf": 0.6,
+      "box": [
+       1781,
+       1187,
+       1854,
+       1218
+      ]
+     },
+     {
+      "text": "L6 50",
+      "conf": 0.306,
+      "box": [
+       1971,
+       1183,
+       2058,
+       1219
+      ]
+     },
+     {
+      "text": "2310 7025Documnoniocuoortols 800926",
+      "conf": 0.026,
+      "box": [
+       356,
+       1240,
+       865,
+       1272
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 0.922,
+      "box": [
+       358,
+       1298,
+       395,
+       1330
+      ]
+     },
+     {
+      "text": "943",
+      "conf": 0.714,
+      "box": [
+       511,
+       1298,
+       571,
+       1330
+      ]
+     },
+     {
+      "text": "'SupolemontoTTPCP",
+      "conf": 0.55,
+      "box": [
+       608,
+       1294,
+       897,
+       1339
+      ]
+     },
+     {
+      "text": "10o",
+      "conf": 0.549,
+      "box": [
+       1408,
+       1293,
+       1467,
+       1325
+      ]
+     },
+     {
+      "text": "acorpo",
+      "conf": 0.888,
+      "box": [
+       1486,
+       1296,
+       1594,
+       1328
+      ]
+     },
+     {
+      "text": "46 50",
+      "conf": 0.288,
+      "box": [
+       1673,
+       1290,
+       1761,
+       1326
+      ]
+     },
+     {
+      "text": "8196",
+      "conf": 0.797,
+      "box": [
+       1784,
+       1291,
+       1856,
+       1323
+      ]
+     },
+     {
+      "text": "66 50",
+      "conf": 0.275,
+      "box": [
+       1974,
+       1288,
+       2059,
+       1320
+      ]
+     },
+     {
+      "text": "1615 7025",
+      "conf": 0.319,
+      "box": [
+       358,
+       1347,
+       477,
+       1373
+      ]
+     },
+     {
+      "text": "Docunntoovoooiols 555511",
+      "conf": 0.047,
+      "box": [
+       483,
+       1344,
+       853,
+       1373
+      ]
+     },
+     {
+      "text": "Riepilocoiva",
+      "conf": 0.466,
+      "box": [
+       950,
+       1413,
+       1135,
+       1445
+      ]
+     },
+     {
+      "text": "Imponiile",
+      "conf": 0.144,
+      "box": [
+       1418,
+       1420,
+       1577,
+       1452
+      ]
+     },
+     {
+      "text": "EUR1 04750",
+      "conf": 0.193,
+      "box": [
+       1885,
+       1418,
+       2059,
+       1450
+      ]
+     },
+     {
+      "text": "IVa",
+      "conf": 0.131,
+      "box": [
+       991,
+       1466,
+       1036,
+       1493
+      ]
+     },
+     {
+      "text": "ponibile",
+      "conf": 0.589,
+      "box": [
+       1065,
+       1463,
+       1211,
+       1493
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.113,
+      "box": [
+       1265,
+       1463,
+       1310,
+       1490
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.474,
+      "box": [
+       1420,
+       1476,
+       1470,
+       1506
+      ]
+     },
+     {
+      "text": "84 85",
+      "conf": 0.671,
+      "box": [
+       1976,
+       1470,
+       2065,
+       1512
+      ]
+     },
+     {
+      "text": "818",
+      "conf": 0.283,
+      "box": [
+       976,
+       1507,
+       1038,
+       1536
+      ]
+     },
+     {
+      "text": "104750",
+      "conf": 0.458,
+      "box": [
+       1113,
+       1507,
+       1213,
+       1536
+      ]
+     },
+     {
+      "text": "78405",
+      "conf": 0.16,
+      "box": [
+       1240,
+       1507,
+       1312,
+       1536
+      ]
+     },
+     {
+      "text": "TotaLE Fattura",
+      "conf": 0.132,
+      "box": [
+       1422,
+       1539,
+       1702,
+       1578
+      ]
+     },
+     {
+      "text": "EUR 1'132.35",
+      "conf": 0.486,
+      "box": [
+       1861,
+       1533,
+       2066,
+       1576
+      ]
+     },
+     {
+      "text": "Pagabile entrosOgiorni netto",
+      "conf": 0.492,
+      "box": [
+       351,
+       1651,
+       753,
+       1694
+      ]
+     },
+     {
+      "text": "Banca",
+      "conf": 0.645,
+      "box": [
+       355,
+       1709,
+       467,
+       1745
+      ]
+     },
+     {
+      "text": "Coordinate I8AN Ch7724975527099096858",
+      "conf": 0.151,
+      "box": [
+       355,
+       1752,
+       1004,
+       1791
+      ]
+     },
+     {
+      "text": "Oistinti saluu",
+      "conf": 0.588,
+      "box": [
+       358,
+       1832,
+       540,
+       1864
+      ]
+     },
+     {
+      "text": "Toonou{Fg S09",
+      "conf": 0.086,
+      "box": [
+       382,
+       2795,
+       619,
+       2835
+      ]
+     },
+     {
+      "text": "I 049848 5472",
+      "conf": 0.302,
+      "box": [
+       788,
+       2792,
+       1003,
+       2824
+      ]
+     },
+     {
+      "text": "IOMiVA Che 89311 245na",
+      "conf": 0.038,
+      "box": [
+       1326,
+       2790,
+       1663,
+       2822
+      ]
+     },
+     {
+      "text": "fooconpetan:e Aono",
+      "conf": 0.204,
+      "box": [
+       1834,
+       2787,
+       2120,
+       2819
+      ]
+     },
+     {
+      "text": "a Roncnz",
+      "conf": 0.154,
+      "box": [
+       423,
+       2829,
+       574,
+       2866
+      ]
+     },
+     {
+      "text": "E~rna l latiuocioonoua iguch",
+      "conf": 0.02,
+      "box": [
+       787,
+       2826,
+       1158,
+       2865
+      ]
+     },
+     {
+      "text": "6982 Agno",
+      "conf": 0.208,
+      "box": [
+       385,
+       2862,
+       523,
+       2899
+      ]
+     },
+     {
+      "text": "Sowonooien",
+      "conf": 0.038,
+      "box": [
+       788,
+       2863,
+       1091,
+       2895
+      ]
+     },
+     {
+      "text": "VL:",
+      "conf": 0.293,
+      "box": [
+       459,
+       1295,
+       517,
+       1332
+      ]
+     },
+     {
+      "text": "M3",
+      "conf": 0.149,
+      "box": [
+       380,
+       2828,
+       433,
+       2864
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

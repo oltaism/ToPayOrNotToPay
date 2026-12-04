@@ -1,0 +1,648 @@
+{
+ "document": {
+  "id": "doc-b448b226a0cd",
+  "file": "doc-b448b226a0cd.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0012/2026",
+  "issue_date": "2026-05-13",
+  "due_date": "2026-06-12",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": "S. Reuter"
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+352 64 00 80-7",
+  "email": "verkauf@engineering-uller-s-a.com",
+  "website": "www.engineering-uller-s-a.com",
+  "vat_id": "CHE-763.298.240",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "ENG-575",
+   "description": "Übernachtung Hotel Nächte USt.-Übersicht",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "3175.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "525.00",
+   "currency": null,
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "3.80",
+   "taxable_amount": "525.00",
+   "tax_amount": "19.95"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "525.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "19.95",
+  "total_including_tax": "544.95",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "LU584826734079749107",
+  "bic": "IJVFLURR",
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BL861005",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Seite 1 von 1",
+   "page": 1,
+   "bbox": [
+    1731,
+    94,
+    1879,
+    115
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Engineering uller S.à r.l.",
+   "page": 1,
+   "bbox": [
+    405,
+    228,
+    845,
+    276
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel +352 64 00 80-7",
+   "page": 1,
+   "bbox": [
+    1588,
+    220,
+    1879,
+    247
+   ]
+  },
+  {
+   "category": "other",
+   "text": "16, Rue de la Montagne",
+   "page": 1,
+   "bbox": [
+    404,
+    293,
+    745,
+    328
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Periode 01/04/2026 – 30/04/2026",
+   "page": 1,
+   "bbox": [
+    580,
+    1310,
+    1082,
+    1342
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Kontonummer (IBAN) : LU58 4826 7340 7974 9107",
+   "page": 1,
+   "bbox": [
+    188,
+    1990,
+    1021,
+    2026
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Gesellschaftskapital: 31 000 €",
+   "page": 1,
+   "bbox": [
+    187,
+    2465,
+    558,
+    2493
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country LU"
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1044,
+    586,
+    1406,
+    616
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1043,
+    640,
+    1244,
+    678
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1043,
+    696,
+    1252,
+    724
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1044,
+    748,
+    1221,
+    777
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1044,
+    748,
+    1221,
+    777
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1045,
+    802,
+    1180,
+    831
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1044,
+    864,
+    1487,
+    892
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": null,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    722,
+    1133,
+    1177,
+    1171
+   ],
+   "raw_text": "Rechnung Nr.: 0012/2026",
+   "normalized_value": "0012/2026",
+   "confidence": null,
+   "extraction_method": "label_value ('rechnung nr')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    188,
+    1134,
+    577,
+    1168
+   ],
+   "raw_text": "Datum: 13/05/2026",
+   "normalized_value": "2026-05-13",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('datum')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    188,
+    1194,
+    582,
+    1233
+   ],
+   "raw_text": "Fälligkeit: 12/06/2026",
+   "normalized_value": "2026-06-12",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('falligkeit')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    189,
+    1310,
+    560,
+    1336
+   ],
+   "raw_text": "Sachbearbeiter S. Reuter",
+   "normalized_value": "S. Reuter",
+   "confidence": null,
+   "extraction_method": "label_value ('sachbearbeiter')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1102,
+    1310,
+    1506,
+    1336
+   ],
+   "raw_text": "BL861005",
+   "normalized_value": "BL861005",
+   "confidence": null,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1588,
+    220,
+    1879,
+    247
+   ],
+   "raw_text": "Tel +352 64 00 80-7",
+   "normalized_value": "+352 64 00 80-7",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1230,
+    269,
+    1879,
+    303
+   ],
+   "raw_text": "verkauf@engineering-uller-s-a.com",
+   "normalized_value": "verkauf@engineering-uller-s-a.com",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1265,
+    317,
+    1879,
+    352
+   ],
+   "raw_text": "www.engineering-uller-s-a.com",
+   "normalized_value": "www.engineering-uller-s-a.com",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    404,
+    450,
+    729,
+    476
+   ],
+   "raw_text": "CHE-763.298.240",
+   "normalized_value": "CHE-763.298.240",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    203,
+    1486,
+    1863,
+    1528
+   ],
+   "raw_text": "1 ENG-575 Übernachtung Hotel 3 175,00 / 525,00",
+   "normalized_value": "3175.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    203,
+    1486,
+    1863,
+    1528
+   ],
+   "raw_text": "1 ENG-575 Übernachtung Hotel 3 175,00 / 525,00",
+   "normalized_value": "525.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    203,
+    1486,
+    1863,
+    1528
+   ],
+   "raw_text": "1 ENG-575 Übernachtung Hotel 3 175,00 / 525,00",
+   "normalized_value": "Übernachtung Hotel Nächte USt.-Übersicht",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    541,
+    1765,
+    1090,
+    1794
+   ],
+   "raw_text": "3,8% 525,00 19,95",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "3.80",
+    "taxable_amount": "525.00",
+    "tax_amount": "19.95"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    188,
+    1990,
+    1021,
+    2026
+   ],
+   "raw_text": "LU58 4826 7340 7974 9107",
+   "normalized_value": "LU584826734079749107",
+   "confidence": null,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    189,
+    2047,
+    488,
+    2079
+   ],
+   "raw_text": "SWIFT : IJVFLURR",
+   "normalized_value": "IJVFLURR",
+   "confidence": null,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 1,
+   "bbox": [
+    473,
+    2251,
+    650,
+    2281
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": null,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1193,
+    1657,
+    1878,
+    1692
+   ],
+   "raw_text": "Summe netto 525,00 €",
+   "normalized_value": "525.00",
+   "confidence": null,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1192,
+    1806,
+    1878,
+    1848
+   ],
+   "raw_text": "Rechnungsbetrag 544,95 €",
+   "normalized_value": "544.95",
+   "confidence": null,
+   "extraction_method": "label_value ('rechnungsbetrag')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "19.95",
+   "confidence": null,
+   "extraction_method": "sum of tax_summary"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-b448b226a0cd.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 35
+   }
+  ],
+  "unassigned_segments": 41
+ },
+ "raw_ocr": {
+  "id": "doc-b448b226a0cd",
+  "file": "doc-b448b226a0cd.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Engineering uller S.à r.l.",
+     "16, Rue de la Montagne",
+     "2163 Luxembourg",
+     "Luxemburg",
+     "UID: CHE-763.298.240",
+     "Tel +352 64 00 80-7",
+     "E-Mail verkauf@engineering-uller-s-a.com",
+     "Internet www.engineering-uller-s-a.com",
+     "MwSt.-Nr. LU58244731",
+     "RCS Luxemburg B793132",
+     "Elsinore Research AG",
+     "Buchhaltung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "UID Kunde: CHE-030.006.295",
+     "Faktura",
+     "Datum: 13/05/2026",
+     "Fälligkeit: 12/06/2026",
+     "Rechnung Nr.: 0012/2026",
+     "Sachbearbeiter S. Reuter · Periode 01/04/2026 – 30/04/2026 · Lieferschein-Nr. BL861005 ",
+     "Position Artikel Leistung Anz. Einzelpreis Gesamtpreis",
+     "1 ENG-575 Übernachtung Hotel 3 175,00 /",
+     "Nächte",
+     "525,00",
+     "USt.-Übersicht",
+     "Steuersatz Bemessungsgrundlage USt.",
+     "3,8% 525,00 19,95",
+     "Summe netto 525,00 €",
+     "USt. 19,95",
+     "Rechnungsbetrag 544,95 €",
+     "Kontoverbindung",
+     "Kontonummer (IBAN): LU58 4826 7340 7974 9107",
+     "SWIFT: IJVFLURR",
+     "Bequem bezahlen per",
+     "Banking-App",
+     "Sitz: Luxembourg",
+     "Gesellschaftskapital: 31 000 €",
+     "EU",
+     "Seite 1 von 1"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,1558 @@
+{
+ "document": {
+  "id": "doc-3a195a382ad9",
+  "file": "doc-3a195a382ad9.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2469,
+     "height": 3293,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2433,
+     "height": 3244,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2025",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "719288",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Mittelland Kurse GmbH",
+  "address": {
+   "street": "Bachstrasse 37",
+   "postal_code": "3008",
+   "city": "Bern",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-580.139.854",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "15400.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "580139.854",
+  "total_including_tax": "15400.00",
+  "amount_paid": null,
+  "amount_due": "15400.00"
+ },
+ "payment": {
+  "terms": "Zahlungskonditionen: 10 Tage netto",
+  "iban": "CH1430049932353559105",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Mittelland Kurse GmbH",
+  "reference": "718488649464646027944950225",
+  "additional_information": "Faktura 0001/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1430049932353559105",
+   "creditor": {
+    "name": "Mittelland Kurse GmbH",
+    "street": "Bachstrasse",
+    "house_number": "37",
+    "postal_code": "3008",
+    "city": "Bern",
+    "country": "CH"
+   },
+   "amount": "15400.00",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "718488649464646027944950225",
+   "message": "Faktura 0001/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "delivery",
+   "text": "Lieferung Nr.",
+   "page": 1,
+   "bbox": [
+    457,
+    1501,
+    700,
+    1542
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    459,
+    1681,
+    971,
+    1729
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+   "page": 1,
+   "bbox": [
+    463,
+    1730,
+    1518,
+    1791
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mng: Einh. Einzelpreis MWST- Betrag",
+   "page": 1,
+   "bbox": [
+    1298,
+    1807,
+    1990,
+    1874
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Zahlungskonditionen: 10 Tage netto",
+   "page": 1,
+   "bbox": [
+    473,
+    2290,
+    1028,
+    2344
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 15400.00 + tax 580139.854 = 595539.854, the invoice shows 15400.00 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "15400.00",
+     "595539.854"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1193,
+    951,
+    1534,
+    991
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.889,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1193,
+    988,
+    1403,
+    1030
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": 0.81,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1193,
+    1026,
+    1392,
+    1063
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.993,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1197,
+    1065,
+    1365,
+    1098
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.689,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1197,
+    1065,
+    1365,
+    1098
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.689,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1194,
+    1102,
+    1327,
+    1134
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    460,
+    1580,
+    1030,
+    1626
+   ],
+   "raw_text": "Rechnung Nr. 0001/2025",
+   "normalized_value": "0001/2025",
+   "confidence": 0.928,
+   "extraction_method": "label_value ('rechnung nr')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    457,
+    1537,
+    978,
+    1583
+   ],
+   "raw_text": "Ihre Kundennummer 719288",
+   "normalized_value": "719288",
+   "confidence": 0.839,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    996,
+    603,
+    1432,
+    653
+   ],
+   "raw_text": "Mittelland Kurse GmbH",
+   "normalized_value": "Mittelland Kurse GmbH",
+   "confidence": 0.918,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1109,
+    651,
+    1317,
+    681
+   ],
+   "raw_text": "Bachstrasse 37",
+   "normalized_value": "Bachstrasse 37",
+   "confidence": 0.846,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1138,
+    682,
+    1286,
+    714
+   ],
+   "raw_text": "3008 Bern",
+   "normalized_value": "3008",
+   "confidence": 0.97,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1138,
+    682,
+    1286,
+    714
+   ],
+   "raw_text": "3008 Bern",
+   "normalized_value": "Bern",
+   "confidence": 0.97,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1044,
+    751,
+    1384,
+    790
+   ],
+   "raw_text": "CHE-580.139.854",
+   "normalized_value": "CHE-580.139.854",
+   "confidence": 0.641,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1327,
+    2136,
+    1699,
+    2173
+   ],
+   "raw_text": "CH14 3004 9932 3535 5910 5",
+   "normalized_value": "CH1430049932353559105",
+   "confidence": 0.632,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1325,
+    2331,
+    1777,
+    2368
+   ],
+   "raw_text": "71 84886 49464 64602 79449 50225",
+   "normalized_value": "718488649464646027944950225",
+   "confidence": 0.696,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    473,
+    2290,
+    1028,
+    2344
+   ],
+   "raw_text": "Zahlungskonditionen: 10 Tage netto",
+   "normalized_value": "Zahlungskonditionen: 10 Tage netto",
+   "confidence": 0.913,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1328,
+    2173,
+    1614,
+    2205
+   ],
+   "raw_text": "Mittelland Kurse GmbH",
+   "normalized_value": "Mittelland Kurse GmbH",
+   "confidence": 0.913,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    238,
+    2748,
+    1076,
+    2785
+   ],
+   "raw_text": "CHF 15 400.00 Chf 15 400.00",
+   "normalized_value": "15400.00",
+   "confidence": 0.255,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    836,
+    2191,
+    1284,
+    2634
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1430049932353559105",
+    "amount": "15400.00",
+    "currency": "CHF",
+    "reference": "718488649464646027944950225"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Faktura 0001/2025",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1359,
+    2052,
+    1989,
+    2099
+   ],
+   "raw_text": "Total netto CHF 15400.00",
+   "normalized_value": "15400.00",
+   "confidence": 0.597,
+   "extraction_method": "label_value ('total netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1044,
+    751,
+    1384,
+    790
+   ],
+   "raw_text": "MWST: CHE-580.139.854",
+   "normalized_value": "580139.854",
+   "confidence": 0.641,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1360,
+    2162,
+    1995,
+    2213
+   ],
+   "raw_text": "Total inkl. MWST CHF 15400.00",
+   "normalized_value": "15400.00",
+   "confidence": 0.908,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "15400.00",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-3a195a382ad9.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 32
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 36
+ },
+ "raw_ocr": {
+  "id": "doc-3a195a382ad9",
+  "file": "doc-3a195a382ad9.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "MK",
+     "Mittelland Kurse GmbH",
+     "Bachstrasse 37",
+     "3008 Bern",
+     "Schweiz",
+     "MWST: CHE-580.139.854",
+     "102478 860 . Eintoomittelland-kursech Wwwmittelland-kurse ch",
+     "Elsinore Research AG",
+     "Buchhaltung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Faktura 0001/2025",
+     "Rechnungsdatum 24.04 2025",
+     "Falligkeitsdatum 04.05.2025",
+     "Lieferung Nr. DN 607351",
+     "Ihre Kundennummer 719288",
+     "Rechnung Nr. 0001/2025",
+     "Sehr geehrte Damen und Herren",
+     "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+     "Mng: Einh. Einzelpreis MWST- Betrag",
+     "Position ArtNr. Text Satz",
+     "MIT-688 Kursgebuhr 8 St 160000 026 12800.00",
+     "SPS-Programmierung",
+     "MIT-894 Prufungsgebuhr Zertifikat St 650.00 026 2600.00",
+     "2",
+     "Total netto CHF 15400.00",
+     "MWST 096 von 15400.00 000",
+     "Total inkl. MWST CHF 15400.00",
+     "Zahlungskonditionen: 10 Tage netto",
+     "Mit freundlichen Grussen"
+    ],
+    "words": [
+     {
+      "text": "MK",
+      "conf": 1.0,
+      "box": [
+       1155,
+       468,
+       1268,
+       535
+      ]
+     },
+     {
+      "text": "Mittelland Kurse GmbH",
+      "conf": 0.918,
+      "box": [
+       996,
+       603,
+       1432,
+       653
+      ]
+     },
+     {
+      "text": "Bachstrasse 37",
+      "conf": 0.846,
+      "box": [
+       1109,
+       651,
+       1317,
+       681
+      ]
+     },
+     {
+      "text": "3008 Bern",
+      "conf": 0.97,
+      "box": [
+       1138,
+       682,
+       1286,
+       714
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.717,
+      "box": [
+       1153,
+       715,
+       1273,
+       745
+      ]
+     },
+     {
+      "text": "MWST: CHE-580.139.854",
+      "conf": 0.641,
+      "box": [
+       1044,
+       751,
+       1384,
+       790
+      ]
+     },
+     {
+      "text": "102478 860 .",
+      "conf": 0.131,
+      "box": [
+       697,
+       844,
+       912,
+       874
+      ]
+     },
+     {
+      "text": "Eintoomittelland-kursech",
+      "conf": 0.668,
+      "box": [
+       946,
+       837,
+       1320,
+       876
+      ]
+     },
+     {
+      "text": "Wwwmittelland-kurse ch",
+      "conf": 0.783,
+      "box": [
+       1350,
+       830,
+       1732,
+       869
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.889,
+      "box": [
+       1193,
+       951,
+       1534,
+       991
+      ]
+     },
+     {
+      "text": "Buchhaltung",
+      "conf": 0.81,
+      "box": [
+       1193,
+       988,
+       1403,
+       1030
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.993,
+      "box": [
+       1193,
+       1026,
+       1392,
+       1063
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.689,
+      "box": [
+       1197,
+       1065,
+       1365,
+       1098
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       1194,
+       1102,
+       1327,
+       1134
+      ]
+     },
+     {
+      "text": "Faktura 0001/2025",
+      "conf": 0.978,
+      "box": [
+       450,
+       1305,
+       939,
+       1371
+      ]
+     },
+     {
+      "text": "Rechnungsdatum",
+      "conf": 0.999,
+      "box": [
+       455,
+       1414,
+       775,
+       1454
+      ]
+     },
+     {
+      "text": "24.04 2025",
+      "conf": 0.769,
+      "box": [
+       861,
+       1405,
+       1033,
+       1444
+      ]
+     },
+     {
+      "text": "Falligkeitsdatum",
+      "conf": 0.864,
+      "box": [
+       455,
+       1450,
+       766,
+       1501
+      ]
+     },
+     {
+      "text": "04.05.2025",
+      "conf": 0.302,
+      "box": [
+       865,
+       1454,
+       1033,
+       1486
+      ]
+     },
+     {
+      "text": "Lieferung Nr.",
+      "conf": 0.979,
+      "box": [
+       457,
+       1501,
+       700,
+       1542
+      ]
+     },
+     {
+      "text": "DN 607351",
+      "conf": 0.997,
+      "box": [
+       866,
+       1497,
+       1029,
+       1534
+      ]
+     },
+     {
+      "text": "Ihre Kundennummer",
+      "conf": 0.839,
+      "box": [
+       457,
+       1546,
+       834,
+       1583
+      ]
+     },
+     {
+      "text": "719288",
+      "conf": 0.872,
+      "box": [
+       866,
+       1537,
+       978,
+       1576
+      ]
+     },
+     {
+      "text": "Rechnung Nr.",
+      "conf": 0.949,
+      "box": [
+       460,
+       1589,
+       710,
+       1626
+      ]
+     },
+     {
+      "text": "0001/2025",
+      "conf": 0.928,
+      "box": [
+       866,
+       1580,
+       1030,
+       1622
+      ]
+     },
+     {
+      "text": "Sehr geehrte Damen und Herren",
+      "conf": 0.999,
+      "box": [
+       459,
+       1681,
+       971,
+       1729
+      ]
+     },
+     {
+      "text": "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+      "conf": 0.796,
+      "box": [
+       463,
+       1730,
+       1518,
+       1791
+      ]
+     },
+     {
+      "text": "MWST-",
+      "conf": 0.863,
+      "box": [
+       1714,
+       1807,
+       1831,
+       1839
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 1.0,
+      "box": [
+       477,
+       1842,
+       618,
+       1886
+      ]
+     },
+     {
+      "text": "ArtNr.",
+      "conf": 0.126,
+      "box": [
+       638,
+       1845,
+       750,
+       1878
+      ]
+     },
+     {
+      "text": "Text",
+      "conf": 0.998,
+      "box": [
+       790,
+       1843,
+       866,
+       1875
+      ]
+     },
+     {
+      "text": "Einh.",
+      "conf": 0.392,
+      "box": [
+       1408,
+       1830,
+       1497,
+       1862
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 0.831,
+      "box": [
+       1512,
+       1823,
+       1694,
+       1865
+      ]
+     },
+     {
+      "text": "Satz",
+      "conf": 0.904,
+      "box": [
+       1755,
+       1843,
+       1831,
+       1875
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 0.999,
+      "box": [
+       1874,
+       1819,
+       1990,
+       1859
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       1361,
+       1904,
+       1389,
+       1937
+      ]
+     },
+     {
+      "text": "St",
+      "conf": 0.759,
+      "box": [
+       1408,
+       1904,
+       1453,
+       1937
+      ]
+     },
+     {
+      "text": "160000",
+      "conf": 0.988,
+      "box": [
+       1570,
+       1899,
+       1695,
+       1932
+      ]
+     },
+     {
+      "text": "026",
+      "conf": 0.254,
+      "box": [
+       1778,
+       1897,
+       1831,
+       1929
+      ]
+     },
+     {
+      "text": "12800.00",
+      "conf": 0.737,
+      "box": [
+       1850,
+       1894,
+       1991,
+       1926
+      ]
+     },
+     {
+      "text": "MIT-688",
+      "conf": 0.832,
+      "box": [
+       640,
+       1914,
+       773,
+       1954
+      ]
+     },
+     {
+      "text": "Kursgebuhr",
+      "conf": 0.992,
+      "box": [
+       791,
+       1912,
+       981,
+       1955
+      ]
+     },
+     {
+      "text": "SPS-Programmierung",
+      "conf": 0.998,
+      "box": [
+       792,
+       1945,
+       1135,
+       1990
+      ]
+     },
+     {
+      "text": "Zertifikat",
+      "conf": 0.999,
+      "box": [
+       1051,
+       1989,
+       1197,
+       2029
+      ]
+     },
+     {
+      "text": "St",
+      "conf": 0.835,
+      "box": [
+       1410,
+       1987,
+       1455,
+       2019
+      ]
+     },
+     {
+      "text": "650.00",
+      "conf": 0.711,
+      "box": [
+       1588,
+       1982,
+       1695,
+       2014
+      ]
+     },
+     {
+      "text": "026",
+      "conf": 0.625,
+      "box": [
+       1781,
+       1979,
+       1834,
+       2011
+      ]
+     },
+     {
+      "text": "2600.00",
+      "conf": 0.868,
+      "box": [
+       1866,
+       1976,
+       1991,
+       2009
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       487,
+       2011,
+       507,
+       2039
+      ]
+     },
+     {
+      "text": "MIT-894",
+      "conf": 0.739,
+      "box": [
+       643,
+       2002,
+       771,
+       2035
+      ]
+     },
+     {
+      "text": "Prufungsgebuhr",
+      "conf": 0.787,
+      "box": [
+       794,
+       1993,
+       1053,
+       2038
+      ]
+     },
+     {
+      "text": "Total netto",
+      "conf": 0.767,
+      "box": [
+       1359,
+       2067,
+       1525,
+       2099
+      ]
+     },
+     {
+      "text": "CHF 15400.00",
+      "conf": 0.597,
+      "box": [
+       1776,
+       2052,
+       1989,
+       2092
+      ]
+     },
+     {
+      "text": "MWST 096 von 15400.00",
+      "conf": 0.638,
+      "box": [
+       1358,
+       2109,
+       1719,
+       2151
+      ]
+     },
+     {
+      "text": "000",
+      "conf": 0.932,
+      "box": [
+       1916,
+       2104,
+       1994,
+       2144
+      ]
+     },
+     {
+      "text": "Total inkl. MWST",
+      "conf": 0.908,
+      "box": [
+       1360,
+       2171,
+       1660,
+       2213
+      ]
+     },
+     {
+      "text": "CHF 15400.00",
+      "conf": 0.982,
+      "box": [
+       1749,
+       2162,
+       1995,
+       2206
+      ]
+     },
+     {
+      "text": "Zahlungskonditionen: 10 Tage netto",
+      "conf": 0.913,
+      "box": [
+       473,
+       2290,
+       1028,
+       2344
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grussen",
+      "conf": 0.875,
+      "box": [
+       478,
+       2369,
+       867,
+       2410
+      ]
+     },
+     {
+      "text": "Mng:",
+      "conf": 0.363,
+      "box": [
+       1298,
+       1828,
+       1392,
+       1874
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH14 3004 9932 3535 5910 5",
+     "Konto / Zahlbaran Mittelland Kurse GmbH",
+     "CH14 3004 9932 3535 5910 5 Bachstrasse 37",
+     "Mittelland Kurse GmbH CH-3008 Bern",
+     "Bachsuasse 37",
+     "CH-3008 Bern Relerenz",
+     "Relerenz 71 84886 49464 64602 79449 50225",
+     "71 84886 49464 64602 79449 50225",
+     "Zusauzliche Inlormationen",
+     "Zahlbar durch Faktura 0001/2025",
+     "Elsinore Research AG",
+     "Austrasse 39 Zahlbar durch",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung   Betrag Wahrung Betrag",
+     "CHF 15 400.00 Chf 15 400.00",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 0.98,
+      "box": [
+       241,
+       2107,
+       516,
+       2158
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 0.999,
+      "box": [
+       838,
+       2106,
+       966,
+       2145
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.884,
+      "box": [
+       1328,
+       2109,
+       1550,
+       2139
+      ]
+     },
+     {
+      "text": "CH14 3004 9932 3535 5910 5",
+      "conf": 0.632,
+      "box": [
+       1327,
+       2136,
+       1699,
+       2173
+      ]
+     },
+     {
+      "text": "Konto / Zahlbaran",
+      "conf": 0.772,
+      "box": [
+       243,
+       2168,
+       443,
+       2194
+      ]
+     },
+     {
+      "text": "Mittelland Kurse GmbH",
+      "conf": 0.913,
+      "box": [
+       1328,
+       2173,
+       1614,
+       2205
+      ]
+     },
+     {
+      "text": "CH14 3004 9932 3535 5910 5",
+      "conf": 0.493,
+      "box": [
+       243,
+       2195,
+       615,
+       2227
+      ]
+     },
+     {
+      "text": "Bachstrasse 37",
+      "conf": 0.917,
+      "box": [
+       1328,
+       2208,
+       1520,
+       2240
+      ]
+     },
+     {
+      "text": "Mittelland Kurse GmbH",
+      "conf": 0.681,
+      "box": [
+       243,
+       2228,
+       531,
+       2260
+      ]
+     },
+     {
+      "text": "CH-3008 Bern",
+      "conf": 0.974,
+      "box": [
+       1326,
+       2241,
+       1507,
+       2273
+      ]
+     },
+     {
+      "text": "Bachsuasse 37",
+      "conf": 0.677,
+      "box": [
+       243,
+       2264,
+       435,
+       2296
+      ]
+     },
+     {
+      "text": "CH-3008 Bern",
+      "conf": 0.775,
+      "box": [
+       241,
+       2297,
+       422,
+       2329
+      ]
+     },
+     {
+      "text": "Relerenz",
+      "conf": 0.91,
+      "box": [
+       1326,
+       2304,
+       1436,
+       2334
+      ]
+     },
+     {
+      "text": "Relerenz",
+      "conf": 0.499,
+      "box": [
+       241,
+       2345,
+       341,
+       2372
+      ]
+     },
+     {
+      "text": "71 84886 49464 64602 79449 50225",
+      "conf": 0.696,
+      "box": [
+       1325,
+       2331,
+       1777,
+       2368
+      ]
+     },
+     {
+      "text": "71 84886 49464 64602 79449 50225",
+      "conf": 0.799,
+      "box": [
+       240,
+       2369,
+       695,
+       2406
+      ]
+     },
+     {
+      "text": "Zusauzliche Inlormationen",
+      "conf": 0.511,
+      "box": [
+       1323,
+       2398,
+       1632,
+       2428
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.663,
+      "box": [
+       238,
+       2421,
+       394,
+       2448
+      ]
+     },
+     {
+      "text": "Faktura 0001/2025",
+      "conf": 0.533,
+      "box": [
+       1323,
+       2431,
+       1558,
+       2463
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.991,
+      "box": [
+       241,
+       2449,
+       516,
+       2481
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.941,
+      "box": [
+       241,
+       2484,
+       407,
+       2514
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.842,
+      "box": [
+       1323,
+       2495,
+       1492,
+       2524
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.466,
+      "box": [
+       238,
+       2517,
+       432,
+       2549
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.995,
+      "box": [
+       1322,
+       2524,
+       1597,
+       2560
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.995,
+      "box": [
+       1321,
+       2558,
+       1487,
+       2590
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.96,
+      "box": [
+       1321,
+       2591,
+       1512,
+       2623
+      ]
+     },
+     {
+      "text": "Wahrung   Betrag",
+      "conf": 0.662,
+      "box": [
+       234,
+       2708,
+       432,
+       2744
+      ]
+     },
+     {
+      "text": "Wahrung Betrag",
+      "conf": 0.99,
+      "box": [
+       830,
+       2701,
+       1035,
+       2739
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.255,
+      "box": [
+       238,
+       2753,
+       301,
+       2785
+      ]
+     },
+     {
+      "text": "15 400.00",
+      "conf": 0.656,
+      "box": [
+       352,
+       2753,
+       481,
+       2785
+      ]
+     },
+     {
+      "text": "Chf",
+      "conf": 0.289,
+      "box": [
+       832,
+       2748,
+       896,
+       2780
+      ]
+     },
+     {
+      "text": "15 400.00",
+      "conf": 0.361,
+      "box": [
+       946,
+       2748,
+       1076,
+       2780
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 0.887,
+      "box": [
+       580,
+       2839,
+       745,
+       2869
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3130 @@
+{
+ "document": {
+  "id": "doc-a3a95254d482",
+  "file": "doc-a3a95254d482.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2498,
+     "height": 3331,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2540,
+     "height": 3386,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2415,
+     "height": 3219,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00017",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": "2024-10-27",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Bassi Ferramenta SA",
+  "address": {
+   "street": "Via Generale Guisan 58",
+   "postal_code": "6512",
+   "city": "Glublasco",
+   "country": "CH"
+  },
+  "phone": "441 (0)56571 7 02",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-319.720.109",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Alla C.8 . contabilita fornitor1",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "714.25",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "30.006",
+  "total_including_tax": "146707.10",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH6230000948927858056",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Bassi Ferramenta SA",
+  "reference": "782708900995341234545246059",
+  "additional_information": "Fattura 00017",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH6230000948927858056",
+   "creditor": {
+    "name": "Bassi Ferramenta SA",
+    "street": "Via Generale Guisan",
+    "house_number": "58",
+    "postal_code": "6512",
+    "city": "Giubiasco",
+    "country": "CH"
+   },
+   "amount": "146707.10",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "782708900995341234545246059",
+   "message": "Fattura 00017",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefono 441 (0)56571 7 02 Emo1l omministrazioneebassi-ferramenta con",
+   "page": 1,
+   "bbox": [
+    380,
+    589,
+    1647,
+    653
+   ]
+  },
+  {
+   "category": "other",
+   "text": "6 Mam. b0ss1-ferranenta con",
+   "page": 1,
+   "bbox": [
+    386,
+    658,
+    840,
+    698
+   ]
+  },
+  {
+   "category": "other",
+   "text": "88831 Fefruacauo 5A Y1o Generole Guisan 58 76812",
+   "page": 1,
+   "bbox": [
+    1257,
+    781,
+    1956,
+    829
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Data ConseGNA",
+   "page": 1,
+   "bbox": [
+    667,
+    1359,
+    949,
+    1407
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tassa d1 base contatore",
+   "page": 1,
+   "bbox": [
+    617,
+    1916,
+    1060,
+    1957
+   ]
+  },
+  {
+   "category": "other",
+   "text": "EnE-272 Energia tariffa bassa",
+   "page": 1,
+   "bbox": [
+    442,
+    2092,
+    1022,
+    2137
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ene-274 Energia tariffa alta",
+   "page": 1,
+   "bbox": [
+    445,
+    2308,
+    1010,
+    2359
+   ]
+  },
+  {
+   "category": "other",
+   "text": "80381 Fertomen{o 54 Vie Generale Guison 58 0512 Glubiasco",
+   "page": 1,
+   "bbox": [
+    529,
+    2798,
+    1438,
+    2842
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Talerono o (0156*571 67702",
+   "page": 1,
+   "bbox": [
+    1473,
+    2791,
+    1897,
+    2826
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IvA : Che*310720 109 Foro coopetente:",
+   "page": 1,
+   "bbox": [
+    1478,
+    2818,
+    2070,
+    2858
+   ]
+  },
+  {
+   "category": "other",
+   "text": "ALIQUOTA Iva Base [APOWIBILE Iaporto IVA",
+   "page": 2,
+   "bbox": [
+    381,
+    447,
+    1094,
+    483
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Condizioni d1 pagamento: 10 g1orn1 netto",
+   "page": 2,
+   "bbox": [
+    375,
+    820,
+    1160,
+    867
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ch6230000948 9278 5805*6 .",
+   "page": 2,
+   "bbox": [
+    380,
+    931,
+    910,
+    971
+   ]
+  },
+  {
+   "category": "other",
+   "text": "8a581 feffarenl Sa Via Generole Guiean 58",
+   "page": 2,
+   "bbox": [
+    558,
+    2859,
+    1238,
+    2899
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telerono 341 (0186*671 402",
+   "page": 2,
+   "bbox": [
+    1532,
+    2850,
+    1965,
+    2883
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.address.city",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "Glublasco",
+     "Giubiasco"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 714.25 + tax 30.006 = 744.256, the invoice shows 146707.10 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "146707.10",
+     "744.256"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1258,
+    880,
+    1658,
+    928
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.513,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1259,
+    920,
+    1854,
+    973
+   ],
+   "raw_text": "Alla C.8 . contabilita fornitor1",
+   "normalized_value": "Alla C.8 . contabilita fornitor1",
+   "confidence": 0.295,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1262,
+    973,
+    1505,
+    1015
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.887,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1261,
+    1015,
+    1462,
+    1063
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.941,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1261,
+    1015,
+    1462,
+    1063
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.941,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1263,
+    1103,
+    1832,
+    1150
+   ],
+   "raw_text": "Che-030.006 .295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.194,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1582,
+    1340,
+    1801,
+    1426
+   ],
+   "raw_text": "N FATTURA 00017",
+   "normalized_value": "00017",
+   "confidence": 0.647,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1297,
+    1347,
+    1512,
+    1432
+   ],
+   "raw_text": "ORDINE DEL 27 .10.2024",
+   "normalized_value": "2024-10-27",
+   "confidence": 0.492,
+   "extraction_method": "label_value:date_dmy ('ordine del')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    583,
+    371,
+    1091,
+    435
+   ],
+   "raw_text": "Bassi Ferramenta SA",
+   "normalized_value": "Bassi Ferramenta SA",
+   "confidence": 0.992,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    585,
+    429,
+    981,
+    474
+   ],
+   "raw_text": "Via Generale Guisan 58",
+   "normalized_value": "Via Generale Guisan 58",
+   "confidence": 0.52,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    587,
+    473,
+    841,
+    515
+   ],
+   "raw_text": "6512 Glublasco",
+   "normalized_value": "6512",
+   "confidence": 0.643,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    587,
+    473,
+    841,
+    515
+   ],
+   "raw_text": "6512 Glublasco",
+   "normalized_value": "Glublasco",
+   "confidence": 0.643,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    380,
+    589,
+    1647,
+    653
+   ],
+   "raw_text": "Telefono 441 (0)56571 7 02",
+   "normalized_value": "441 (0)56571 7 02",
+   "confidence": 0.179,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 2,
+   "bbox": [
+    1538,
+    2878,
+    2141,
+    2917
+   ],
+   "raw_text": "Che-319.720, 109",
+   "normalized_value": "CHE-319.720.109",
+   "confidence": 0.241,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 3,
+   "bbox": [
+    1352,
+    2077,
+    1722,
+    2150
+   ],
+   "raw_text": "CH62 3000 0948 9278 5805 6",
+   "normalized_value": "CH6230000948927858056",
+   "confidence": 0.357,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 3,
+   "bbox": [
+    1367,
+    2290,
+    1812,
+    2341
+   ],
+   "raw_text": "78 27089 00995 34123 45452 46059",
+   "normalized_value": "782708900995341234545246059",
+   "confidence": 0.896,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 3,
+   "bbox": [
+    881,
+    2169,
+    1344,
+    2615
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH6230000948927858056",
+    "amount": "146707.10",
+    "currency": "CHF",
+    "reference": "782708900995341234545246059"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Bassi Ferramenta SA",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Fattura 00017",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    364,
+    571,
+    2072,
+    622
+   ],
+   "raw_text": "SuBtotALE 135' 714.25",
+   "normalized_value": "714.25",
+   "confidence": 0.202,
+   "extraction_method": "label_value ('subtotale')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1263,
+    1103,
+    1832,
+    1150
+   ],
+   "raw_text": "N Iva ClIENTE: Che-030.006 .295",
+   "normalized_value": "30.006",
+   "confidence": 0.194,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    372,
+    703,
+    2077,
+    754
+   ],
+   "raw_text": "IHPORTO TotALE 146 707 . 10 CHF",
+   "normalized_value": "146707.10",
+   "confidence": 0.316,
+   "extraction_method": "label_value ('totale')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-a3a95254d482.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 47
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 14
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 106
+ },
+ "raw_ocr": {
+  "id": "doc-a3a95254d482",
+  "file": "doc-a3a95254d482.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "s",
+     "Bassi Ferramenta SA",
+     "Via Generale Guisan 58",
+     "6512 Glublasco",
+     "Svizzera",
+     "Telefono 441 (0)56571 7 02 Emo1l omministrazioneebassi-ferramenta con",
+     "6 Mam. b0ss1-ferranenta con",
+     "5A Y1o Generole Guisan 58 76812",
+     "88831 Fefruacauo",
+     "Giubiasco",
+     "Elsinore Research AG",
+     "Alla C.8 . contabilita fornitor1",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "N Iva ClIENTE: Che-030.006 .295",
+     "Fattura",
+     "Data ConseGNA ClIENTE N ORDINE DEL N FATTURA",
+     "DATA 12, 11.2024 82 . 904 27 .10.2024 00017",
+     "17,11.2024",
+     "Spettabile Ditta,",
+     "PRezzo ALIqUOTA IMPONIBILE",
+     "ARTICOLO DESCRIZIOHE ARTICOLO Q-Ta UNITARIO Iva ChF",
+     "ChF",
+     "d1 origine energia 3' 250.00 kkh 0.012 8 ,11 39 .00",
+     "ene-457 Garanzia",
+     "verde",
+     "112' 400.00 khh 0.17 8.15 19 108.00",
+     "Ene- 503 Teleriscaldamento",
+     "d1 base contatore 12 , 00 nes1 75.50 8.13 906 .00",
+     "Ene- 446 Tassa",
+     "Energia tariffa bassa 48' 250.00 kwh 0.23 8.13 11 '097 .50",
+     "Ene-272",
+     "11, 11.202' Doi e 81638451",
+     "EnE-272 Energia tariffa bassa 210' 500.00 kwh 0 .23 8.13 48' 415.00",
+     "05*1122026 Dor 0e 81612450",
+     "tariffa alta 87 ' 500.00 kwh 0.315 8.13 27 562.50",
+     "Ene-274 Energ1a",
+     "05, 11,2024 Doi 0 81861486",
+     "Ene-274 Energia tariffa alta 87 500 .00 kwh 0,315 8.13 27' 562 . 50",
+     "0221142826 DOI 0, 81625330",
+     "tariffa alta 3' 250.00 kkh 0.315 8.13 1*023 75",
+     "Ene-274 Energla",
+     "01 112824 DOI  e 81637301",
+     "80381 Fertomen{o 54 Vie Generale Guison 58 0512 Glubiasco Talerono o (0156*571 67702 [2,a",
+     "Hinlstrazioneebassisferrasente.coa 663ai-(erfadco{o Cos IvA : Che*310720 109 Foro coopetente:",
+     "01ub1aECo"
+    ],
+    "words": [
+     {
+      "text": "s",
+      "conf": 0.218,
+      "box": [
+       2028,
+       253,
+       2081,
+       280
+      ]
+     },
+     {
+      "text": "Bassi",
+      "conf": 1.0,
+      "box": [
+       583,
+       380,
+       726,
+       435
+      ]
+     },
+     {
+      "text": "Ferramenta",
+      "conf": 0.992,
+      "box": [
+       740,
+       378,
+       1014,
+       428
+      ]
+     },
+     {
+      "text": "SA",
+      "conf": 0.998,
+      "box": [
+       1030,
+       371,
+       1091,
+       416
+      ]
+     },
+     {
+      "text": "Via Generale Guisan 58",
+      "conf": 0.52,
+      "box": [
+       585,
+       429,
+       981,
+       474
+      ]
+     },
+     {
+      "text": "6512 Glublasco",
+      "conf": 0.643,
+      "box": [
+       587,
+       473,
+       841,
+       515
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.98,
+      "box": [
+       587,
+       517,
+       737,
+       554
+      ]
+     },
+     {
+      "text": "Telefono",
+      "conf": 0.629,
+      "box": [
+       380,
+       620,
+       527,
+       652
+      ]
+     },
+     {
+      "text": "441",
+      "conf": 0.442,
+      "box": [
+       539,
+       617,
+       592,
+       647
+      ]
+     },
+     {
+      "text": "(0)56571",
+      "conf": 0.957,
+      "box": [
+       606,
+       611,
+       768,
+       653
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.179,
+      "box": [
+       778,
+       612,
+       819,
+       639
+      ]
+     },
+     {
+      "text": "02",
+      "conf": 0.998,
+      "box": [
+       831,
+       609,
+       874,
+       642
+      ]
+     },
+     {
+      "text": "Emo1l omministrazioneebassi-ferramenta",
+      "conf": 0.355,
+      "box": [
+       901,
+       589,
+       1578,
+       642
+      ]
+     },
+     {
+      "text": "con",
+      "conf": 0.345,
+      "box": [
+       1585,
+       591,
+       1647,
+       621
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.416,
+      "box": [
+       386,
+       673,
+       404,
+       696
+      ]
+     },
+     {
+      "text": "Mam. b0ss1-ferranenta",
+      "conf": 0.071,
+      "box": [
+       416,
+       658,
+       773,
+       698
+      ]
+     },
+     {
+      "text": "con",
+      "conf": 0.261,
+      "box": [
+       781,
+       659,
+       840,
+       686
+      ]
+     },
+     {
+      "text": "5A",
+      "conf": 0.587,
+      "box": [
+       1489,
+       794,
+       1522,
+       821
+      ]
+     },
+     {
+      "text": "Y1o Generole Guisan 58",
+      "conf": 0.222,
+      "box": [
+       1554,
+       786,
+       1863,
+       819
+      ]
+     },
+     {
+      "text": "76812",
+      "conf": 0.186,
+      "box": [
+       1893,
+       781,
+       1956,
+       811
+      ]
+     },
+     {
+      "text": "88831 Fefruacauo",
+      "conf": 0.005,
+      "box": [
+       1257,
+       802,
+       1483,
+       829
+      ]
+     },
+     {
+      "text": "Giubiasco",
+      "conf": 0.529,
+      "box": [
+       1257,
+       831,
+       1389,
+       861
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.998,
+      "box": [
+       1258,
+       880,
+       1598,
+       928
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.513,
+      "box": [
+       1608,
+       882,
+       1658,
+       919
+      ]
+     },
+     {
+      "text": "Alla",
+      "conf": 0.712,
+      "box": [
+       1259,
+       934,
+       1346,
+       973
+      ]
+     },
+     {
+      "text": "C.8 .",
+      "conf": 0.295,
+      "box": [
+       1354,
+       937,
+       1431,
+       967
+      ]
+     },
+     {
+      "text": "contabilita",
+      "conf": 0.558,
+      "box": [
+       1447,
+       922,
+       1665,
+       970
+      ]
+     },
+     {
+      "text": "fornitor1",
+      "conf": 0.723,
+      "box": [
+       1678,
+       920,
+       1854,
+       961
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.887,
+      "box": [
+       1262,
+       973,
+       1505,
+       1015
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.941,
+      "box": [
+       1261,
+       1015,
+       1462,
+       1063
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.552,
+      "box": [
+       1263,
+       1067,
+       1423,
+       1100
+      ]
+     },
+     {
+      "text": "N",
+      "conf": 0.419,
+      "box": [
+       1263,
+       1119,
+       1293,
+       1149
+      ]
+     },
+     {
+      "text": "Iva ClIENTE:",
+      "conf": 0.194,
+      "box": [
+       1319,
+       1110,
+       1549,
+       1150
+      ]
+     },
+     {
+      "text": "Che-030.006 .295",
+      "conf": 0.524,
+      "box": [
+       1558,
+       1103,
+       1832,
+       1143
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 0.962,
+      "box": [
+       401,
+       1262,
+       650,
+       1322
+      ]
+     },
+     {
+      "text": "Data ConseGNA",
+      "conf": 0.232,
+      "box": [
+       667,
+       1359,
+       949,
+       1407
+      ]
+     },
+     {
+      "text": "ClIENTE N",
+      "conf": 0.198,
+      "box": [
+       1014,
+       1354,
+       1216,
+       1399
+      ]
+     },
+     {
+      "text": "ORDINE DEL",
+      "conf": 0.736,
+      "box": [
+       1297,
+       1347,
+       1512,
+       1392
+      ]
+     },
+     {
+      "text": "N",
+      "conf": 0.647,
+      "box": [
+       1583,
+       1346,
+       1613,
+       1379
+      ]
+     },
+     {
+      "text": "FATTURA",
+      "conf": 0.707,
+      "box": [
+       1644,
+       1340,
+       1801,
+       1380
+      ]
+     },
+     {
+      "text": "DATA",
+      "conf": 0.946,
+      "box": [
+       403,
+       1374,
+       494,
+       1413
+      ]
+     },
+     {
+      "text": "12, 11.2024",
+      "conf": 0.533,
+      "box": [
+       671,
+       1405,
+       872,
+       1445
+      ]
+     },
+     {
+      "text": "82 . 904",
+      "conf": 0.784,
+      "box": [
+       1017,
+       1400,
+       1140,
+       1437
+      ]
+     },
+     {
+      "text": "27 .10.2024",
+      "conf": 0.492,
+      "box": [
+       1298,
+       1392,
+       1502,
+       1432
+      ]
+     },
+     {
+      "text": "00017",
+      "conf": 0.967,
+      "box": [
+       1582,
+       1387,
+       1689,
+       1426
+      ]
+     },
+     {
+      "text": "17,11.2024",
+      "conf": 0.826,
+      "box": [
+       405,
+       1413,
+       606,
+       1452
+      ]
+     },
+     {
+      "text": "Spettabile Ditta,",
+      "conf": 0.731,
+      "box": [
+       407,
+       1510,
+       735,
+       1555
+      ]
+     },
+     {
+      "text": "PRezzo",
+      "conf": 0.288,
+      "box": [
+       1547,
+       1569,
+       1677,
+       1614
+      ]
+     },
+     {
+      "text": "ALIqUOTA",
+      "conf": 0.616,
+      "box": [
+       1694,
+       1590,
+       1859,
+       1629
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 0.632,
+      "box": [
+       1874,
+       1580,
+       2081,
+       1628
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.994,
+      "box": [
+       425,
+       1639,
+       591,
+       1682
+      ]
+     },
+     {
+      "text": "DESCRIZIOHE ARTICOLO",
+      "conf": 0.427,
+      "box": [
+       604,
+       1630,
+       1000,
+       1679
+      ]
+     },
+     {
+      "text": "Q-Ta",
+      "conf": 0.191,
+      "box": [
+       1407,
+       1616,
+       1494,
+       1658
+      ]
+     },
+     {
+      "text": "UNITARIO",
+      "conf": 0.807,
+      "box": [
+       1510,
+       1611,
+       1678,
+       1659
+      ]
+     },
+     {
+      "text": "Iva",
+      "conf": 0.543,
+      "box": [
+       1790,
+       1631,
+       1859,
+       1671
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.341,
+      "box": [
+       2009,
+       1626,
+       2080,
+       1666
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.454,
+      "box": [
+       1608,
+       1657,
+       1676,
+       1697
+      ]
+     },
+     {
+      "text": "3' 250.00 kkh",
+      "conf": 0.683,
+      "box": [
+       1254,
+       1730,
+       1494,
+       1773
+      ]
+     },
+     {
+      "text": "0.012",
+      "conf": 0.933,
+      "box": [
+       1571,
+       1728,
+       1676,
+       1765
+      ]
+     },
+     {
+      "text": "8 ,11",
+      "conf": 0.25,
+      "box": [
+       1772,
+       1722,
+       1859,
+       1760
+      ]
+     },
+     {
+      "text": "39 .00",
+      "conf": 0.57,
+      "box": [
+       1972,
+       1715,
+       2080,
+       1754
+      ]
+     },
+     {
+      "text": "ene-457",
+      "conf": 0.31,
+      "box": [
+       429,
+       1751,
+       570,
+       1788
+      ]
+     },
+     {
+      "text": "Garanzia",
+      "conf": 0.531,
+      "box": [
+       608,
+       1748,
+       768,
+       1786
+      ]
+     },
+     {
+      "text": "d1 origine energia",
+      "conf": 0.65,
+      "box": [
+       779,
+       1738,
+       1132,
+       1786
+      ]
+     },
+     {
+      "text": "verde",
+      "conf": 0.999,
+      "box": [
+       609,
+       1788,
+       717,
+       1831
+      ]
+     },
+     {
+      "text": "112' 400.00 khh",
+      "conf": 0.585,
+      "box": [
+       1220,
+       1836,
+       1496,
+       1879
+      ]
+     },
+     {
+      "text": "0.17",
+      "conf": 0.926,
+      "box": [
+       1590,
+       1834,
+       1676,
+       1872
+      ]
+     },
+     {
+      "text": "8.15",
+      "conf": 0.254,
+      "box": [
+       1772,
+       1832,
+       1861,
+       1869
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       1899,
+       1826,
+       1944,
+       1864
+      ]
+     },
+     {
+      "text": "108.00",
+      "conf": 0.934,
+      "box": [
+       1954,
+       1824,
+       2082,
+       1864
+      ]
+     },
+     {
+      "text": "Ene- 503",
+      "conf": 0.349,
+      "box": [
+       434,
+       1858,
+       575,
+       1898
+      ]
+     },
+     {
+      "text": "Teleriscaldamento",
+      "conf": 0.961,
+      "box": [
+       613,
+       1850,
+       945,
+       1893
+      ]
+     },
+     {
+      "text": "12 , 00 nes1",
+      "conf": 0.523,
+      "box": [
+       1298,
+       1907,
+       1494,
+       1944
+      ]
+     },
+     {
+      "text": "75.50",
+      "conf": 0.983,
+      "box": [
+       1574,
+       1899,
+       1679,
+       1937
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.521,
+      "box": [
+       1774,
+       1897,
+       1861,
+       1934
+      ]
+     },
+     {
+      "text": "906 .00",
+      "conf": 0.935,
+      "box": [
+       1954,
+       1892,
+       2082,
+       1929
+      ]
+     },
+     {
+      "text": "Ene- 446",
+      "conf": 0.218,
+      "box": [
+       435,
+       1923,
+       575,
+       1964
+      ]
+     },
+     {
+      "text": "Tassa",
+      "conf": 0.977,
+      "box": [
+       617,
+       1924,
+       717,
+       1956
+      ]
+     },
+     {
+      "text": "d1 base contatore",
+      "conf": 0.717,
+      "box": [
+       728,
+       1916,
+       1060,
+       1957
+      ]
+     },
+     {
+      "text": "bassa",
+      "conf": 0.898,
+      "box": [
+       919,
+       1981,
+       1019,
+       2014
+      ]
+     },
+     {
+      "text": "48' 250.00 kwh",
+      "conf": 0.492,
+      "box": [
+       1243,
+       1970,
+       1497,
+       2010
+      ]
+     },
+     {
+      "text": "0.23",
+      "conf": 0.971,
+      "box": [
+       1592,
+       1964,
+       1676,
+       2002
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.621,
+      "box": [
+       1775,
+       1963,
+       1860,
+       1995
+      ]
+     },
+     {
+      "text": "11 '097 .50",
+      "conf": 0.632,
+      "box": [
+       1899,
+       1957,
+       2082,
+       1996
+      ]
+     },
+     {
+      "text": "Ene-272",
+      "conf": 0.512,
+      "box": [
+       437,
+       1991,
+       577,
+       2024
+      ]
+     },
+     {
+      "text": "Energia tariffa",
+      "conf": 0.833,
+      "box": [
+       615,
+       1978,
+       910,
+       2026
+      ]
+     },
+     {
+      "text": "11, 11.202'",
+      "conf": 0.23,
+      "box": [
+       440,
+       2041,
+       598,
+       2071
+      ]
+     },
+     {
+      "text": "Doi",
+      "conf": 0.521,
+      "box": [
+       635,
+       2041,
+       686,
+       2068
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.162,
+      "box": [
+       699,
+       2047,
+       729,
+       2067
+      ]
+     },
+     {
+      "text": "81638451",
+      "conf": 0.271,
+      "box": [
+       739,
+       2036,
+       868,
+       2066
+      ]
+     },
+     {
+      "text": "210' 500.00 kwh",
+      "conf": 0.491,
+      "box": [
+       1223,
+       2079,
+       1499,
+       2121
+      ]
+     },
+     {
+      "text": "0 .23",
+      "conf": 0.72,
+      "box": [
+       1596,
+       2077,
+       1678,
+       2110
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.225,
+      "box": [
+       1775,
+       2075,
+       1860,
+       2107
+      ]
+     },
+     {
+      "text": "48' 415.00",
+      "conf": 0.826,
+      "box": [
+       1899,
+       2066,
+       2080,
+       2106
+      ]
+     },
+     {
+      "text": "EnE-272",
+      "conf": 0.471,
+      "box": [
+       442,
+       2100,
+       580,
+       2137
+      ]
+     },
+     {
+      "text": "Energia",
+      "conf": 0.69,
+      "box": [
+       619,
+       2097,
+       760,
+       2137
+      ]
+     },
+     {
+      "text": "tariffa",
+      "conf": 0.926,
+      "box": [
+       772,
+       2092,
+       911,
+       2129
+      ]
+     },
+     {
+      "text": "bassa",
+      "conf": 0.983,
+      "box": [
+       922,
+       2093,
+       1022,
+       2126
+      ]
+     },
+     {
+      "text": "05*1122026",
+      "conf": 0.137,
+      "box": [
+       443,
+       2150,
+       600,
+       2183
+      ]
+     },
+     {
+      "text": "Dor",
+      "conf": 0.377,
+      "box": [
+       638,
+       2148,
+       691,
+       2178
+      ]
+     },
+     {
+      "text": "0e",
+      "conf": 0.188,
+      "box": [
+       701,
+       2156,
+       732,
+       2177
+      ]
+     },
+     {
+      "text": "81612450",
+      "conf": 0.732,
+      "box": [
+       745,
+       2145,
+       874,
+       2175
+      ]
+     },
+     {
+      "text": "tariffa alta",
+      "conf": 0.96,
+      "box": [
+       774,
+       2197,
+       1007,
+       2242
+      ]
+     },
+     {
+      "text": "87 ' 500.00 kwh",
+      "conf": 0.4,
+      "box": [
+       1246,
+       2188,
+       1502,
+       2231
+      ]
+     },
+     {
+      "text": "0.315",
+      "conf": 0.845,
+      "box": [
+       1577,
+       2186,
+       1682,
+       2223
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.232,
+      "box": [
+       1778,
+       2184,
+       1863,
+       2217
+      ]
+     },
+     {
+      "text": "27",
+      "conf": 1.0,
+      "box": [
+       1900,
+       2182,
+       1946,
+       2214
+      ]
+     },
+     {
+      "text": "562.50",
+      "conf": 0.979,
+      "box": [
+       1957,
+       2175,
+       2082,
+       2215
+      ]
+     },
+     {
+      "text": "Ene-274",
+      "conf": 0.39,
+      "box": [
+       444,
+       2209,
+       583,
+       2246
+      ]
+     },
+     {
+      "text": "Energ1a",
+      "conf": 0.388,
+      "box": [
+       624,
+       2207,
+       763,
+       2244
+      ]
+     },
+     {
+      "text": "05, 11,2024",
+      "conf": 0.133,
+      "box": [
+       445,
+       2262,
+       603,
+       2292
+      ]
+     },
+     {
+      "text": "Doi",
+      "conf": 0.097,
+      "box": [
+       640,
+       2257,
+       694,
+       2287
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.74,
+      "box": [
+       703,
+       2262,
+       728,
+       2287
+      ]
+     },
+     {
+      "text": "81861486",
+      "conf": 0.495,
+      "box": [
+       747,
+       2254,
+       874,
+       2284
+      ]
+     },
+     {
+      "text": "tariffa alta",
+      "conf": 0.733,
+      "box": [
+       776,
+       2308,
+       1010,
+       2351
+      ]
+     },
+     {
+      "text": "87",
+      "conf": 1.0,
+      "box": [
+       1250,
+       2304,
+       1293,
+       2337
+      ]
+     },
+     {
+      "text": "500 .00 kwh",
+      "conf": 0.398,
+      "box": [
+       1306,
+       2300,
+       1505,
+       2340
+      ]
+     },
+     {
+      "text": "0,315",
+      "conf": 0.694,
+      "box": [
+       1579,
+       2295,
+       1684,
+       2332
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.692,
+      "box": [
+       1778,
+       2293,
+       1863,
+       2326
+      ]
+     },
+     {
+      "text": "27' 562 . 50",
+      "conf": 0.487,
+      "box": [
+       1899,
+       2287,
+       2085,
+       2327
+      ]
+     },
+     {
+      "text": "Ene-274",
+      "conf": 0.484,
+      "box": [
+       445,
+       2317,
+       586,
+       2359
+      ]
+     },
+     {
+      "text": "Energia",
+      "conf": 0.924,
+      "box": [
+       626,
+       2316,
+       765,
+       2356
+      ]
+     },
+     {
+      "text": "0221142826",
+      "conf": 0.097,
+      "box": [
+       448,
+       2369,
+       608,
+       2399
+      ]
+     },
+     {
+      "text": "DOI",
+      "conf": 0.338,
+      "box": [
+       643,
+       2366,
+       697,
+       2396
+      ]
+     },
+     {
+      "text": "0,",
+      "conf": 0.81,
+      "box": [
+       709,
+       2373,
+       737,
+       2393
+      ]
+     },
+     {
+      "text": "81625330",
+      "conf": 0.771,
+      "box": [
+       749,
+       2359,
+       881,
+       2397
+      ]
+     },
+     {
+      "text": "tariffa alta",
+      "conf": 0.905,
+      "box": [
+       779,
+       2416,
+       1013,
+       2458
+      ]
+     },
+     {
+      "text": "3' 250.00 kkh",
+      "conf": 0.581,
+      "box": [
+       1267,
+       2407,
+       1507,
+       2449
+      ]
+     },
+     {
+      "text": "0.315",
+      "conf": 0.985,
+      "box": [
+       1579,
+       2404,
+       1684,
+       2442
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.331,
+      "box": [
+       1781,
+       2403,
+       1865,
+       2435
+      ]
+     },
+     {
+      "text": "1*023",
+      "conf": 0.959,
+      "box": [
+       1920,
+       2397,
+       2025,
+       2434
+      ]
+     },
+     {
+      "text": "75",
+      "conf": 0.995,
+      "box": [
+       2035,
+       2397,
+       2085,
+       2434
+      ]
+     },
+     {
+      "text": "Ene-274",
+      "conf": 0.44,
+      "box": [
+       452,
+       2425,
+       591,
+       2462
+      ]
+     },
+     {
+      "text": "Energla",
+      "conf": 0.408,
+      "box": [
+       629,
+       2425,
+       768,
+       2462
+      ]
+     },
+     {
+      "text": "01",
+      "conf": 0.992,
+      "box": [
+       453,
+       2478,
+       491,
+       2508
+      ]
+     },
+     {
+      "text": "112824",
+      "conf": 0.124,
+      "box": [
+       500,
+       2478,
+       611,
+       2506
+      ]
+     },
+     {
+      "text": "DOI",
+      "conf": 0.283,
+      "box": [
+       646,
+       2473,
+       699,
+       2503
+      ]
+     },
+     {
+      "text": " e",
+      "conf": 0.107,
+      "box": [
+       712,
+       2482,
+       740,
+       2502
+      ]
+     },
+     {
+      "text": "81637301",
+      "conf": 0.479,
+      "box": [
+       752,
+       2470,
+       879,
+       2501
+      ]
+     },
+     {
+      "text": "54",
+      "conf": 0.071,
+      "box": [
+       778,
+       2809,
+       816,
+       2839
+      ]
+     },
+     {
+      "text": "Vie Generale Guison 58",
+      "conf": 0.115,
+      "box": [
+       850,
+       2802,
+       1187,
+       2839
+      ]
+     },
+     {
+      "text": "0512 Glubiasco",
+      "conf": 0.171,
+      "box": [
+       1221,
+       2798,
+       1438,
+       2831
+      ]
+     },
+     {
+      "text": "Talerono",
+      "conf": 0.213,
+      "box": [
+       1473,
+       2796,
+       1600,
+       2826
+      ]
+     },
+     {
+      "text": "o",
+      "conf": 0.133,
+      "box": [
+       1610,
+       2799,
+       1656,
+       2820
+      ]
+     },
+     {
+      "text": "(0156*571",
+      "conf": 0.133,
+      "box": [
+       1666,
+       2793,
+       1805,
+       2823
+      ]
+     },
+     {
+      "text": "67702",
+      "conf": 0.121,
+      "box": [
+       1817,
+       2791,
+       1897,
+       2818
+      ]
+     },
+     {
+      "text": "[2,a",
+      "conf": 0.043,
+      "box": [
+       1934,
+       2788,
+       2016,
+       2818
+      ]
+     },
+     {
+      "text": "80381 Fertomen{o",
+      "conf": 0.081,
+      "box": [
+       529,
+       2811,
+       772,
+       2842
+      ]
+     },
+     {
+      "text": "663ai-(erfadco{o Cos",
+      "conf": 0.015,
+      "box": [
+       1140,
+       2832,
+       1444,
+       2862
+      ]
+     },
+     {
+      "text": "IvA : Che*310720 109",
+      "conf": 0.172,
+      "box": [
+       1478,
+       2821,
+       1788,
+       2858
+      ]
+     },
+     {
+      "text": "Foro coopetente:",
+      "conf": 0.326,
+      "box": [
+       1821,
+       2818,
+       2070,
+       2855
+      ]
+     },
+     {
+      "text": "Hinlstrazioneebassisferrasente.coa",
+      "conf": 0.014,
+      "box": [
+       518,
+       2840,
+       1014,
+       2873
+      ]
+     },
+     {
+      "text": "01ub1aECo",
+      "conf": 0.057,
+      "box": [
+       1192,
+       2866,
+       1337,
+       2894
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/3",
+     "RIEPILOGO IvA",
+     "ALIQUOTA Iva Base [APOWIBILE Iaporto IVA",
+     "8.13 135'714,25 10' 992 .85",
+     "SuBtotALE 135' 714.25",
+     "IMpoRto IVA 10'992.85",
+     "IHPORTO TotALE 146 707 . 10 CHF",
+     "Condizioni d1 pagamento: 10 g1orn1 netto",
+     "V1 preghiamo d1 versare 146 707 . 10 CHF entro 11 27,11.2024 sul conto",
+     "Ch6230000948 9278 5805*6 .",
+     "Distinti saluti",
+     "8a581 feffarenl Sa Via Generole Guiean 58 6512 Grubiasco Telerono 341 (0186*671 402 80011",
+     "Finistrezionesbos81s erraeentacoa bassieferrosente cor A Che-319.720, 109 Foro coroetente;",
+     "Grubiasco"
+    ],
+    "words": [
+     {
+      "text": "2/3",
+      "conf": 0.98,
+      "box": [
+       2001,
+       307,
+       2055,
+       335
+      ]
+     },
+     {
+      "text": "RIEPILOGO IvA",
+      "conf": 0.477,
+      "box": [
+       354,
+       393,
+       595,
+       429
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 0.775,
+      "box": [
+       381,
+       450,
+       520,
+       483
+      ]
+     },
+     {
+      "text": "Iva",
+      "conf": 0.665,
+      "box": [
+       529,
+       453,
+       586,
+       483
+      ]
+     },
+     {
+      "text": "Base [APOWIBILE",
+      "conf": 0.306,
+      "box": [
+       617,
+       450,
+       875,
+       480
+      ]
+     },
+     {
+      "text": "Iaporto IVA",
+      "conf": 0.311,
+      "box": [
+       905,
+       447,
+       1094,
+       480
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.187,
+      "box": [
+       513,
+       500,
+       589,
+       531
+      ]
+     },
+     {
+      "text": "135'714,25",
+      "conf": 0.392,
+      "box": [
+       704,
+       498,
+       875,
+       528
+      ]
+     },
+     {
+      "text": "10' 992 .85",
+      "conf": 0.593,
+      "box": [
+       940,
+       495,
+       1097,
+       528
+      ]
+     },
+     {
+      "text": "SuBtotALE",
+      "conf": 0.202,
+      "box": [
+       364,
+       581,
+       550,
+       622
+      ]
+     },
+     {
+      "text": "135' 714.25",
+      "conf": 0.888,
+      "box": [
+       1867,
+       571,
+       2072,
+       611
+      ]
+     },
+     {
+      "text": "IMpoRto IVA",
+      "conf": 0.228,
+      "box": [
+       366,
+       639,
+       593,
+       683
+      ]
+     },
+     {
+      "text": "10'992.85",
+      "conf": 0.812,
+      "box": [
+       1889,
+       627,
+       2076,
+       687
+      ]
+     },
+     {
+      "text": "IHPORTO TotALE",
+      "conf": 0.316,
+      "box": [
+       372,
+       711,
+       688,
+       754
+      ]
+     },
+     {
+      "text": "146",
+      "conf": 0.883,
+      "box": [
+       1764,
+       703,
+       1839,
+       743
+      ]
+     },
+     {
+      "text": "707 . 10 CHF",
+      "conf": 0.397,
+      "box": [
+       1849,
+       703,
+       2077,
+       743
+      ]
+     },
+     {
+      "text": "Condizioni",
+      "conf": 0.246,
+      "box": [
+       375,
+       825,
+       577,
+       862
+      ]
+     },
+     {
+      "text": "d1 pagamento:",
+      "conf": 0.847,
+      "box": [
+       589,
+       822,
+       850,
+       867
+      ]
+     },
+     {
+      "text": "10 g1orn1",
+      "conf": 0.488,
+      "box": [
+       862,
+       820,
+       1044,
+       863
+      ]
+     },
+     {
+      "text": "netto",
+      "conf": 0.735,
+      "box": [
+       1056,
+       826,
+       1160,
+       856
+      ]
+     },
+     {
+      "text": "V1 preghiamo d1",
+      "conf": 0.845,
+      "box": [
+       377,
+       882,
+       681,
+       934
+      ]
+     },
+     {
+      "text": "versare",
+      "conf": 0.997,
+      "box": [
+       691,
+       892,
+       832,
+       922
+      ]
+     },
+     {
+      "text": "146",
+      "conf": 1.0,
+      "box": [
+       847,
+       887,
+       912,
+       920
+      ]
+     },
+     {
+      "text": "707 . 10 CHF",
+      "conf": 0.357,
+      "box": [
+       923,
+       883,
+       1127,
+       923
+      ]
+     },
+     {
+      "text": "entro 11",
+      "conf": 0.697,
+      "box": [
+       1138,
+       884,
+       1298,
+       917
+      ]
+     },
+     {
+      "text": "27,11.2024 sul",
+      "conf": 0.553,
+      "box": [
+       1309,
+       880,
+       1588,
+       921
+      ]
+     },
+     {
+      "text": "conto",
+      "conf": 0.659,
+      "box": [
+       1601,
+       884,
+       1706,
+       914
+      ]
+     },
+     {
+      "text": "Ch6230000948 9278",
+      "conf": 0.642,
+      "box": [
+       380,
+       931,
+       762,
+       971
+      ]
+     },
+     {
+      "text": "5805*6 .",
+      "conf": 0.724,
+      "box": [
+       772,
+       931,
+       910,
+       968
+      ]
+     },
+     {
+      "text": "Distinti",
+      "conf": 0.686,
+      "box": [
+       384,
+       1016,
+       547,
+       1049
+      ]
+     },
+     {
+      "text": "saluti",
+      "conf": 0.734,
+      "box": [
+       560,
+       1013,
+       685,
+       1050
+      ]
+     },
+     {
+      "text": "8a581 feffarenl Sa",
+      "conf": 0.053,
+      "box": [
+       558,
+       2866,
+       856,
+       2899
+      ]
+     },
+     {
+      "text": "Via Generole Guiean 58",
+      "conf": 0.374,
+      "box": [
+       891,
+       2859,
+       1238,
+       2896
+      ]
+     },
+     {
+      "text": "6512 Grubiasco",
+      "conf": 0.341,
+      "box": [
+       1273,
+       2858,
+       1494,
+       2888
+      ]
+     },
+     {
+      "text": "Telerono",
+      "conf": 0.686,
+      "box": [
+       1532,
+       2853,
+       1663,
+       2883
+      ]
+     },
+     {
+      "text": "341",
+      "conf": 0.195,
+      "box": [
+       1676,
+       2859,
+       1718,
+       2879
+      ]
+     },
+     {
+      "text": "(0186*671",
+      "conf": 0.262,
+      "box": [
+       1731,
+       2850,
+       1872,
+       2883
+      ]
+     },
+     {
+      "text": "402",
+      "conf": 0.127,
+      "box": [
+       1882,
+       2850,
+       1965,
+       2878
+      ]
+     },
+     {
+      "text": "80011",
+      "conf": 0.06,
+      "box": [
+       2001,
+       2847,
+       2084,
+       2878
+      ]
+     },
+     {
+      "text": "erraeentacoa",
+      "conf": 0.105,
+      "box": [
+       839,
+       2898,
+       1063,
+       2928
+      ]
+     },
+     {
+      "text": "bassieferrosente",
+      "conf": 0.136,
+      "box": [
+       1186,
+       2889,
+       1442,
+       2926
+      ]
+     },
+     {
+      "text": "cor",
+      "conf": 0.157,
+      "box": [
+       1448,
+       2892,
+       1502,
+       2917
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.529,
+      "box": [
+       1538,
+       2887,
+       1597,
+       2917
+      ]
+     },
+     {
+      "text": "Che-319.720, 109",
+      "conf": 0.342,
+      "box": [
+       1617,
+       2882,
+       1854,
+       2915
+      ]
+     },
+     {
+      "text": "Foro coroetente;",
+      "conf": 0.241,
+      "box": [
+       1888,
+       2878,
+       2141,
+       2915
+      ]
+     },
+     {
+      "text": "Finistrezionesbos81s",
+      "conf": 0.011,
+      "box": [
+       518,
+       2898,
+       847,
+       2934
+      ]
+     },
+     {
+      "text": "Grubiasco",
+      "conf": 0.414,
+      "box": [
+       1244,
+       2924,
+       1393,
+       2955
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Sezione pagamento Conto / Pagabile Ch62 3000 0948 9278 5805 6",
+     "Ricevuta",
+     "Bassi Ferramenta SA",
+     "Conto / Paoablo Va Gencrale Gusan 58",
+     "Ch62 3000 0948 9278 5805 6 CH 6512 Giubiasco",
+     "Bassi Feramenta SA",
+     "Via Generale Gusan 58 Ricnmento",
+     "CH 6512 Giublasco 78 27089 00995 34123 45452 46059",
+     "7827088 00995 34123 45452 46059 Intormanoni supplementari",
+     "Fattura 00017",
+     "Pegabied",
+     "Elsinore Research AG Paoabile 04",
+     "Austasse 39 Elsinore Research AG",
+     "CH 4052 Basel Ausuasse 39",
+     "CH 4052 Basel",
+     "Valu Impono",
+     "Va Imoono CHF 146 707,10",
+     "Chf 146 707.10",
+     "Punto 0acconurone"
+    ],
+    "words": [
+     {
+      "text": "Conto / Pagabile",
+      "conf": 0.357,
+      "box": [
+       1352,
+       2077,
+       1553,
+       2116
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.805,
+      "box": [
+       871,
+       2089,
+       1185,
+       2137
+      ]
+     },
+     {
+      "text": "Ch62 3000 0948 9278 5805 6",
+      "conf": 0.774,
+      "box": [
+       1353,
+       2101,
+       1722,
+       2150
+      ]
+     },
+     {
+      "text": "Ricevuta",
+      "conf": 0.652,
+      "box": [
+       284,
+       2123,
+       427,
+       2155
+      ]
+     },
+     {
+      "text": "Bassi Ferramenta SA",
+      "conf": 0.744,
+      "box": [
+       1357,
+       2140,
+       1620,
+       2181
+      ]
+     },
+     {
+      "text": "Conto / Paoablo",
+      "conf": 0.221,
+      "box": [
+       287,
+       2174,
+       464,
+       2203
+      ]
+     },
+     {
+      "text": "Va Gencrale Gusan 58",
+      "conf": 0.522,
+      "box": [
+       1360,
+       2173,
+       1653,
+       2214
+      ]
+     },
+     {
+      "text": "Ch62 3000 0948 9278 5805 6",
+      "conf": 0.76,
+      "box": [
+       286,
+       2192,
+       660,
+       2241
+      ]
+     },
+     {
+      "text": "CH 6512 Giubiasco",
+      "conf": 0.692,
+      "box": [
+       1360,
+       2208,
+       1605,
+       2246
+      ]
+     },
+     {
+      "text": "Bassi Feramenta SA",
+      "conf": 0.539,
+      "box": [
+       291,
+       2230,
+       556,
+       2269
+      ]
+     },
+     {
+      "text": "Via Generale Gusan 58",
+      "conf": 0.661,
+      "box": [
+       293,
+       2261,
+       589,
+       2304
+      ]
+     },
+     {
+      "text": "Ricnmento",
+      "conf": 0.33,
+      "box": [
+       1366,
+       2277,
+       1506,
+       2306
+      ]
+     },
+     {
+      "text": "CH 6512 Giublasco",
+      "conf": 0.692,
+      "box": [
+       293,
+       2298,
+       541,
+       2337
+      ]
+     },
+     {
+      "text": "78 27089 00995 34123 45452 46059",
+      "conf": 0.896,
+      "box": [
+       1367,
+       2290,
+       1812,
+       2341
+      ]
+     },
+     {
+      "text": "7827088 00995 34123 45452 46059",
+      "conf": 0.449,
+      "box": [
+       296,
+       2349,
+       752,
+       2414
+      ]
+     },
+     {
+      "text": "Intormanoni",
+      "conf": 0.228,
+      "box": [
+       1370,
+       2368,
+       1522,
+       2400
+      ]
+     },
+     {
+      "text": "supplementari",
+      "conf": 0.507,
+      "box": [
+       1516,
+       2351,
+       1695,
+       2402
+      ]
+     },
+     {
+      "text": "Fattura 00017",
+      "conf": 0.646,
+      "box": [
+       1373,
+       2396,
+       1547,
+       2433
+      ]
+     },
+     {
+      "text": "Pegabied",
+      "conf": 0.052,
+      "box": [
+       301,
+       2423,
+       432,
+       2456
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.937,
+      "box": [
+       306,
+       2444,
+       579,
+       2485
+      ]
+     },
+     {
+      "text": "Paoabile 04",
+      "conf": 0.299,
+      "box": [
+       1374,
+       2459,
+       1519,
+       2498
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.711,
+      "box": [
+       306,
+       2482,
+       473,
+       2518
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.813,
+      "box": [
+       1378,
+       2482,
+       1648,
+       2526
+      ]
+     },
+     {
+      "text": "CH 4052 Basel",
+      "conf": 0.745,
+      "box": [
+       308,
+       2514,
+       504,
+       2553
+      ]
+     },
+     {
+      "text": "Ausuasse 39",
+      "conf": 0.578,
+      "box": [
+       1380,
+       2522,
+       1545,
+       2558
+      ]
+     },
+     {
+      "text": "CH 4052 Basel",
+      "conf": 0.633,
+      "box": [
+       1379,
+       2552,
+       1573,
+       2592
+      ]
+     },
+     {
+      "text": "Valu",
+      "conf": 0.465,
+      "box": [
+       908,
+       2684,
+       990,
+       2713
+      ]
+     },
+     {
+      "text": "Impono",
+      "conf": 0.786,
+      "box": [
+       1021,
+       2679,
+       1119,
+       2710
+      ]
+     },
+     {
+      "text": "Va",
+      "conf": 0.291,
+      "box": [
+       326,
+       2715,
+       395,
+       2735
+      ]
+     },
+     {
+      "text": "Imoono",
+      "conf": 0.474,
+      "box": [
+       437,
+       2708,
+       525,
+       2735
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.28,
+      "box": [
+       911,
+       2727,
+       973,
+       2759
+      ]
+     },
+     {
+      "text": "146 707,10",
+      "conf": 0.397,
+      "box": [
+       1023,
+       2718,
+       1167,
+       2755
+      ]
+     },
+     {
+      "text": "Chf",
+      "conf": 0.243,
+      "box": [
+       327,
+       2752,
+       389,
+       2784
+      ]
+     },
+     {
+      "text": "146 707.10",
+      "conf": 0.744,
+      "box": [
+       439,
+       2744,
+       584,
+       2780
+      ]
+     },
+     {
+      "text": "Punto 0acconurone",
+      "conf": 0.062,
+      "box": [
+       604,
+       2824,
+       830,
+       2857
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

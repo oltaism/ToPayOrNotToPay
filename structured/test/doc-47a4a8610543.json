@@ -1,0 +1,1787 @@
+{
+ "document": {
+  "id": "doc-47a4a8610543",
+  "file": "doc-47a4a8610543.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2498,
+     "height": 3331,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2576,
+     "height": 3435,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0001",
+  "issue_date": "2025-12-03",
+  "due_date": null,
+  "order_date": "2025-11-22",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "W wwwinstitut-blancch"
+ },
+ "supplier": {
+  "name": "Institut Blanc SA",
+  "address": {
+   "street": "Avenue de France 79",
+   "postal_code": "1024",
+   "city": "Ecublens VD",
+   "country": "CH"
+  },
+  "phone": "061 073 06 70",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-116.965.582",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "10125.00",
+  "total_including_tax": "43418.25",
+  "amount_paid": null,
+  "amount_due": "43418.25"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH7717920044039374420",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Institut Blanc SA",
+  "reference": null,
+  "additional_information": "Facture 2025-0001",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7717920044039374420",
+   "creditor": {
+    "name": "Institut Blanc SA",
+    "street": "Avenue de France",
+    "house_number": "79",
+    "postal_code": "1024",
+    "city": "Ecublens VD",
+    "country": "CH"
+   },
+   "amount": "43418.25",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Facture 2025-0001",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "customer_reference",
+   "number": "ORD-707215",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tél 061 073 06 70",
+   "page": 1,
+   "bbox": [
+    1889,
+    543,
+    2114,
+    586
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Institut Blanc SA - Avenuo de France 79 1024 Ecublens VO",
+   "page": 1,
+   "bbox": [
+    438,
+    767,
+    1006,
+    817
+   ]
+  },
+  {
+   "category": "other",
+   "text": "À payer avant le 2 janvier 2026",
+   "page": 1,
+   "bbox": [
+    1354,
+    925,
+    1869,
+    984
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+   "page": 1,
+   "bbox": [
+    414,
+    1238,
+    1600,
+    1336
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Interlocuteur € Votre référence ORD-707215 - Période Rey facturée 1 novembre 2025 30 novembre 2025",
+   "page": 1,
+   "bbox": [
+    407,
+    1313,
+    1531,
+    1411
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Restauration pendant le cours",
+   "page": 1,
+   "bbox": [
+    516,
+    1659,
+    951,
+    1721
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable à 30 jours net",
+   "page": 1,
+   "bbox": [
+    367,
+    2301,
+    686,
+    2354
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Avec nos salutations distinguées",
+   "page": 1,
+   "bbox": [
+    361,
+    2386,
+    833,
+    2455
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Avenue de France 79",
+   "page": 1,
+   "bbox": [
+    346,
+    2739,
+    588,
+    2784
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tei 061 073 06 70",
+   "page": 1,
+   "bbox": [
+    720,
+    2732,
+    924,
+    2772
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "For juridique : Ecublens VD.",
+   "page": 1,
+   "bbox": [
+    1721,
+    2796,
+    2050,
+    2849
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail contact@institut-blancch"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    434,
+    824,
+    751,
+    876
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.984,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    432,
+    875,
+    625,
+    918
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.86,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    430,
+    921,
+    643,
+    966
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.965,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    430,
+    921,
+    643,
+    966
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.965,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    430,
+    921,
+    643,
+    966
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.965,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1362,
+    813,
+    1823,
+    869
+   ],
+   "raw_text": "N\" de facture 2025-0001",
+   "normalized_value": "2025-0001",
+   "confidence": 0.694,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1362,
+    875,
+    1918,
+    934
+   ],
+   "raw_text": "Date 3 décembre 2025",
+   "normalized_value": "2025-12-03",
+   "confidence": 0.984,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1534,
+    1371,
+    2010,
+    1432
+   ],
+   "raw_text": "'Commande du 22 novembre 2025",
+   "normalized_value": "2025-11-22",
+   "confidence": 0.867,
+   "extraction_method": "label_value:date_dmy ('commande du')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    716,
+    2760,
+    1120,
+    2847
+   ],
+   "raw_text": "Ermail contact@institut-blancch W wwwinstitut-blancch",
+   "normalized_value": "W wwwinstitut-blancch",
+   "confidence": 0.77,
+   "extraction_method": "label_value ('contact')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    407,
+    1313,
+    1531,
+    1411
+   ],
+   "raw_text": "ORD-707215 - Période Rey facturée 1 novembre 2025 30 novembre 2025",
+   "normalized_value": "ORD-707215",
+   "confidence": 0.869,
+   "extraction_method": "label_value ('votre reference')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1217,
+    518,
+    1480,
+    579
+   ],
+   "raw_text": "Institut Blanc SA",
+   "normalized_value": "Institut Blanc SA",
+   "confidence": 0.98,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1215,
+    580,
+    1487,
+    628
+   ],
+   "raw_text": "Avenue de France 79",
+   "normalized_value": "Avenue de France 79",
+   "confidence": 0.902,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1215,
+    624,
+    1494,
+    667
+   ],
+   "raw_text": "CH-1024 Ecublens VD",
+   "normalized_value": "1024",
+   "confidence": 0.749,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1215,
+    624,
+    1494,
+    667
+   ],
+   "raw_text": "CH-1024 Ecublens VD",
+   "normalized_value": "Ecublens VD",
+   "confidence": 0.749,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    1215,
+    624,
+    1494,
+    667
+   ],
+   "raw_text": "CH-1024 Ecublens VD",
+   "normalized_value": "CH",
+   "confidence": 0.749,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1889,
+    543,
+    2114,
+    586
+   ],
+   "raw_text": "Tél 061 073 06 70",
+   "normalized_value": "061 073 06 70",
+   "confidence": 0.692,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1250,
+    2765,
+    1591,
+    2817
+   ],
+   "raw_text": "Che-116.965.582",
+   "normalized_value": "CHE-116.965.582",
+   "confidence": 0.25,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1406,
+    2225,
+    1769,
+    2263
+   ],
+   "raw_text": "CH77 1792 0044 0393 74420",
+   "normalized_value": "CH7717920044039374420",
+   "confidence": 0.961,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    349,
+    2808,
+    1169,
+    2847
+   ],
+   "raw_text": "CHF 43 418.25 CHF 43 418.25",
+   "normalized_value": "43418.25",
+   "confidence": 0.635,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    934,
+    2271,
+    1365,
+    2707
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7717920044039374420",
+    "amount": "43418.25",
+    "currency": "CHF",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Institut Blanc SA",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Facture 2025-0001",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1417,
+    2049,
+    1728,
+    2101
+   ],
+   "raw_text": "TVA 2.6% sur 10125.00",
+   "normalized_value": "10125.00",
+   "confidence": 0.982,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "43418.25",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "43418.25",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-47a4a8610543.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 38
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 16
+   }
+  ],
+  "unassigned_segments": 49
+ },
+ "raw_ocr": {
+  "id": "doc-47a4a8610543",
+  "file": "doc-47a4a8610543.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Institut Blanc SA Tél 061 073 06 70",
+     "Avenue de France 79 E-mail contact@institut-blancch",
+     "CH-1024 Ecublens VD Wwww: Linstitut-blancch",
+     "Institut Blanc SA - Avenuo de France 79 1024 Ecublens VO",
+     "Elsinore Research AG N\" de facture 2025-0001",
+     "Austrasse 39 Date 3 décembre 2025",
+     "CH-4052 Basel À payer avant le 2 janvier 2026",
+     "Facture",
+     "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+     "Interlocuteur € Votre référence ORD-707215 - Période Rey facturée 1 novembre 2025 30 novembre 2025 'Commande du 22 novembre 2025",
+     "Pos. Libellé",
+     "Qté . P.u. TVA",
+     "Support de cours Montant",
+     "INS-302 250 .00 40.50",
+     "pce 2 . 6% CHF 10125.00",
+     "Restauration pendant le cours",
+     "NS-446 1000 .00 30 .00",
+     "pce 8 . 1% ChF 30000.00",
+     "Frais dexamen certificat",
+     "INS 273 1.00 600.00",
+     "7 pce 0% ChF 600.00",
+     "Sous-total",
+     "40725 .00",
+     "TVA 2.6% sur 10125.00",
+     "263.25",
+     "TVA 8.1% sur 30000.00",
+     "2430 . 00",
+     "TVA 0% sur 600.00",
+     "0.00",
+     "Total",
+     "CHF 43418.25",
+     "Payable à 30 jours net",
+     "Avec nos salutations distinguées",
+     "Institut Blanc SA",
+     "Avenue de France 79 Tei 061 073 06 70",
+     "1024 Ecublens VD Ermail contact@institut-blancch N'ide:Che-116.965.582 TVA",
+     "W wwwinstitut-blancch For juridique : Ecublens VD."
+    ],
+    "words": [
+     {
+      "text": "Institut Blanc SA",
+      "conf": 0.98,
+      "box": [
+       1217,
+       518,
+       1480,
+       579
+      ]
+     },
+     {
+      "text": "Tél 061 073 06 70",
+      "conf": 0.692,
+      "box": [
+       1889,
+       543,
+       2114,
+       586
+      ]
+     },
+     {
+      "text": "Avenue de France 79",
+      "conf": 0.902,
+      "box": [
+       1215,
+       580,
+       1487,
+       628
+      ]
+     },
+     {
+      "text": "E-mail contact@institut-blancch",
+      "conf": 0.995,
+      "box": [
+       1668,
+       578,
+       2113,
+       631
+      ]
+     },
+     {
+      "text": "CH-1024 Ecublens VD",
+      "conf": 0.749,
+      "box": [
+       1215,
+       624,
+       1494,
+       667
+      ]
+     },
+     {
+      "text": "Wwww:",
+      "conf": 0.659,
+      "box": [
+       1786,
+       630,
+       1891,
+       660
+      ]
+     },
+     {
+      "text": "Linstitut-blancch",
+      "conf": 0.67,
+      "box": [
+       1880,
+       631,
+       2109,
+       674
+      ]
+     },
+     {
+      "text": "Institut Blanc SA - Avenuo de France 79",
+      "conf": 0.675,
+      "box": [
+       438,
+       767,
+       822,
+       811
+      ]
+     },
+     {
+      "text": "1024",
+      "conf": 0.868,
+      "box": [
+       828,
+       786,
+       879,
+       811
+      ]
+     },
+     {
+      "text": "Ecublens VO",
+      "conf": 0.497,
+      "box": [
+       877,
+       787,
+       1006,
+       817
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.984,
+      "box": [
+       434,
+       824,
+       751,
+       876
+      ]
+     },
+     {
+      "text": "N\" de facture",
+      "conf": 0.694,
+      "box": [
+       1362,
+       813,
+       1585,
+       864
+      ]
+     },
+     {
+      "text": "2025-0001",
+      "conf": 0.977,
+      "box": [
+       1662,
+       828,
+       1823,
+       869
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.86,
+      "box": [
+       432,
+       875,
+       625,
+       918
+      ]
+     },
+     {
+      "text": "Date",
+      "conf": 1.0,
+      "box": [
+       1362,
+       875,
+       1441,
+       907
+      ]
+     },
+     {
+      "text": "3 décembre 2025",
+      "conf": 0.984,
+      "box": [
+       1659,
+       884,
+       1918,
+       934
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.965,
+      "box": [
+       430,
+       921,
+       643,
+       966
+      ]
+     },
+     {
+      "text": "À payer avant le",
+      "conf": 0.713,
+      "box": [
+       1354,
+       925,
+       1625,
+       974
+      ]
+     },
+     {
+      "text": "2 janvier 2026",
+      "conf": 0.997,
+      "box": [
+       1657,
+       944,
+       1869,
+       984
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 1.0,
+      "box": [
+       417,
+       1123,
+       579,
+       1190
+      ]
+     },
+     {
+      "text": "Nous vous prions de trouver ci-dessous",
+      "conf": 0.79,
+      "box": [
+       414,
+       1238,
+       977,
+       1307
+      ]
+     },
+     {
+      "text": "notre",
+      "conf": 1.0,
+      "box": [
+       971,
+       1269,
+       1056,
+       1308
+      ]
+     },
+     {
+      "text": "pour les prestations suivantes",
+      "conf": 0.978,
+      "box": [
+       1159,
+       1281,
+       1600,
+       1336
+      ]
+     },
+     {
+      "text": "Votre référence ORD-707215 - Période",
+      "conf": 0.92,
+      "box": [
+       409,
+       1313,
+       920,
+       1378
+      ]
+     },
+     {
+      "text": "Interlocuteur €",
+      "conf": 0.969,
+      "box": [
+       407,
+       1356,
+       635,
+       1401
+      ]
+     },
+     {
+      "text": "facturée 1 novembre 2025",
+      "conf": 0.869,
+      "box": [
+       914,
+       1341,
+       1270,
+       1393
+      ]
+     },
+     {
+      "text": "30 novembre 2025",
+      "conf": 0.976,
+      "box": [
+       1282,
+       1361,
+       1531,
+       1403
+      ]
+     },
+     {
+      "text": "'Commande du 22 novembre 2025",
+      "conf": 0.867,
+      "box": [
+       1534,
+       1371,
+       2010,
+       1432
+      ]
+     },
+     {
+      "text": "Pos.",
+      "conf": 0.89,
+      "box": [
+       421,
+       1445,
+       492,
+       1485
+      ]
+     },
+     {
+      "text": "Libellé",
+      "conf": 0.999,
+      "box": [
+       528,
+       1452,
+       632,
+       1489
+      ]
+     },
+     {
+      "text": "Qté .",
+      "conf": 0.615,
+      "box": [
+       1358,
+       1496,
+       1437,
+       1533
+      ]
+     },
+     {
+      "text": "P.u.",
+      "conf": 0.593,
+      "box": [
+       1630,
+       1511,
+       1712,
+       1551
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.888,
+      "box": [
+       1765,
+       1520,
+       1826,
+       1553
+      ]
+     },
+     {
+      "text": "Support de cours",
+      "conf": 0.998,
+      "box": [
+       522,
+       1533,
+       772,
+       1582
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.999,
+      "box": [
+       1963,
+       1529,
+       2104,
+       1571
+      ]
+     },
+     {
+      "text": "INS-302",
+      "conf": 0.958,
+      "box": [
+       521,
+       1580,
+       626,
+       1613
+      ]
+     },
+     {
+      "text": "250 .00",
+      "conf": 0.91,
+      "box": [
+       1315,
+       1575,
+       1437,
+       1614
+      ]
+     },
+     {
+      "text": "40.50",
+      "conf": 0.996,
+      "box": [
+       1499,
+       1587,
+       1601,
+       1627
+      ]
+     },
+     {
+      "text": "pce",
+      "conf": 1.0,
+      "box": [
+       1648,
+       1601,
+       1709,
+       1631
+      ]
+     },
+     {
+      "text": "2 . 6%",
+      "conf": 0.449,
+      "box": [
+       1741,
+       1600,
+       1827,
+       1637
+      ]
+     },
+     {
+      "text": "CHF 10125.00",
+      "conf": 0.554,
+      "box": [
+       1865,
+       1604,
+       2102,
+       1652
+      ]
+     },
+     {
+      "text": "Restauration pendant le cours",
+      "conf": 0.978,
+      "box": [
+       516,
+       1659,
+       951,
+       1721
+      ]
+     },
+     {
+      "text": "NS-446",
+      "conf": 0.464,
+      "box": [
+       513,
+       1705,
+       621,
+       1742
+      ]
+     },
+     {
+      "text": "1000 .00",
+      "conf": 0.666,
+      "box": [
+       1291,
+       1702,
+       1432,
+       1745
+      ]
+     },
+     {
+      "text": "30 .00",
+      "conf": 0.947,
+      "box": [
+       1491,
+       1715,
+       1593,
+       1752
+      ]
+     },
+     {
+      "text": "pce",
+      "conf": 0.54,
+      "box": [
+       1640,
+       1729,
+       1704,
+       1761
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.716,
+      "box": [
+       1736,
+       1734,
+       1818,
+       1764
+      ]
+     },
+     {
+      "text": "ChF 30000.00",
+      "conf": 0.713,
+      "box": [
+       1859,
+       1734,
+       2094,
+       1783
+      ]
+     },
+     {
+      "text": "Frais dexamen certificat",
+      "conf": 0.999,
+      "box": [
+       509,
+       1784,
+       868,
+       1844
+      ]
+     },
+     {
+      "text": "INS 273",
+      "conf": 0.641,
+      "box": [
+       510,
+       1835,
+       611,
+       1868
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.97,
+      "box": [
+       1343,
+       1838,
+       1423,
+       1871
+      ]
+     },
+     {
+      "text": "600.00",
+      "conf": 0.983,
+      "box": [
+       1466,
+       1841,
+       1588,
+       1882
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.457,
+      "box": [
+       1602,
+       1857,
+       1617,
+       1883
+      ]
+     },
+     {
+      "text": "pce",
+      "conf": 1.0,
+      "box": [
+       1632,
+       1859,
+       1696,
+       1889
+      ]
+     },
+     {
+      "text": "0%",
+      "conf": 0.445,
+      "box": [
+       1765,
+       1861,
+       1811,
+       1894
+      ]
+     },
+     {
+      "text": "ChF 600.00",
+      "conf": 0.489,
+      "box": [
+       1889,
+       1866,
+       2088,
+       1911
+      ]
+     },
+     {
+      "text": "Sous-total",
+      "conf": 1.0,
+      "box": [
+       1419,
+       1984,
+       1579,
+       2029
+      ]
+     },
+     {
+      "text": "40725 .00",
+      "conf": 0.798,
+      "box": [
+       1916,
+       2011,
+       2075,
+       2056
+      ]
+     },
+     {
+      "text": "TVA 2.6% sur 10125.00",
+      "conf": 0.982,
+      "box": [
+       1417,
+       2049,
+       1728,
+       2101
+      ]
+     },
+     {
+      "text": "263.25",
+      "conf": 0.996,
+      "box": [
+       1950,
+       2079,
+       2072,
+       2120
+      ]
+     },
+     {
+      "text": "TVA 8.1% sur 30000.00",
+      "conf": 0.887,
+      "box": [
+       1414,
+       2109,
+       1736,
+       2163
+      ]
+     },
+     {
+      "text": "2430 . 00",
+      "conf": 0.44,
+      "box": [
+       1928,
+       2144,
+       2069,
+       2184
+      ]
+     },
+     {
+      "text": "TVA 0% sur 600.00",
+      "conf": 0.697,
+      "box": [
+       1410,
+       2173,
+       1679,
+       2225
+      ]
+     },
+     {
+      "text": "0.00",
+      "conf": 0.977,
+      "box": [
+       1980,
+       2209,
+       2067,
+       2246
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.999,
+      "box": [
+       1406,
+       2250,
+       1498,
+       2290
+      ]
+     },
+     {
+      "text": "CHF 43418.25",
+      "conf": 0.616,
+      "box": [
+       1802,
+       2273,
+       2063,
+       2328
+      ]
+     },
+     {
+      "text": "Payable à 30 jours net",
+      "conf": 0.744,
+      "box": [
+       367,
+       2301,
+       686,
+       2354
+      ]
+     },
+     {
+      "text": "Avec nos salutations",
+      "conf": 0.994,
+      "box": [
+       361,
+       2386,
+       661,
+       2442
+      ]
+     },
+     {
+      "text": "distinguées",
+      "conf": 1.0,
+      "box": [
+       653,
+       2404,
+       833,
+       2455
+      ]
+     },
+     {
+      "text": "Institut Blanc SA",
+      "conf": 0.989,
+      "box": [
+       346,
+       2705,
+       549,
+       2749
+      ]
+     },
+     {
+      "text": "Avenue de France 79",
+      "conf": 0.749,
+      "box": [
+       346,
+       2739,
+       588,
+       2784
+      ]
+     },
+     {
+      "text": "Tei 061 073 06 70",
+      "conf": 0.347,
+      "box": [
+       720,
+       2732,
+       924,
+       2772
+      ]
+     },
+     {
+      "text": "1024 Ecublens VD",
+      "conf": 0.91,
+      "box": [
+       345,
+       2771,
+       554,
+       2814
+      ]
+     },
+     {
+      "text": "Ermail contact@institut-blancch",
+      "conf": 0.901,
+      "box": [
+       716,
+       2760,
+       1120,
+       2823
+      ]
+     },
+     {
+      "text": "N'ide:Che-116.965.582 TVA",
+      "conf": 0.25,
+      "box": [
+       1250,
+       2765,
+       1591,
+       2817
+      ]
+     },
+     {
+      "text": "W wwwinstitut-blancch",
+      "conf": 0.77,
+      "box": [
+       719,
+       2796,
+       1012,
+       2847
+      ]
+     },
+     {
+      "text": "For juridique : Ecublens VD.",
+      "conf": 0.825,
+      "box": [
+       1721,
+       2796,
+       2050,
+       2849
+      ]
+     },
+     {
+      "text": "facture",
+      "conf": 0.995,
+      "box": [
+       1047,
+       1269,
+       1163,
+       1317
+      ]
+     },
+     {
+      "text": "Rey",
+      "conf": 1.0,
+      "box": [
+       629,
+       1367,
+       693,
+       1411
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Récépissé Section paiement Compte / Payable",
+     "Compte / Payable CH77 1792 0044 0393 74420",
+     "CH77 1792 0044 0393 74420 Insutut Blanc SA",
+     "Institut Blanc SA Avenue de France 79",
+     "Avenue de France 79 CH-1024 Ecublens VD",
+     "CH-1024 Ecublens VD",
+     "Intormations supplementaires",
+     "Payable par Facture 2025-0001",
+     "Elsinore Research AG",
+     "Austrasse 39 Payable par",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Monnaie Montang Monnaie  Montant",
+     "CHF 43 418.25 CHF 43 418.25",
+     "Point de depot"
+    ],
+    "words": [
+     {
+      "text": "Récépissé",
+      "conf": 0.998,
+      "box": [
+       347,
+       2175,
+       519,
+       2223
+      ]
+     },
+     {
+      "text": "Section paiement",
+      "conf": 1.0,
+      "box": [
+       927,
+       2184,
+       1203,
+       2226
+      ]
+     },
+     {
+      "text": "Compte / Payable",
+      "conf": 1.0,
+      "box": [
+       1405,
+       2194,
+       1614,
+       2233
+      ]
+     },
+     {
+      "text": "Compte / Payable",
+      "conf": 0.801,
+      "box": [
+       348,
+       2233,
+       533,
+       2263
+      ]
+     },
+     {
+      "text": "CH77 1792 0044 0393 74420",
+      "conf": 0.961,
+      "box": [
+       1406,
+       2225,
+       1769,
+       2263
+      ]
+     },
+     {
+      "text": "CH77 1792 0044 0393 74420",
+      "conf": 0.858,
+      "box": [
+       345,
+       2259,
+       715,
+       2299
+      ]
+     },
+     {
+      "text": "Insutut Blanc SA",
+      "conf": 0.651,
+      "box": [
+       1404,
+       2260,
+       1607,
+       2291
+      ]
+     },
+     {
+      "text": "Institut Blanc SA",
+      "conf": 0.761,
+      "box": [
+       346,
+       2295,
+       549,
+       2326
+      ]
+     },
+     {
+      "text": "Avenue de France 79",
+      "conf": 0.812,
+      "box": [
+       1406,
+       2290,
+       1667,
+       2332
+      ]
+     },
+     {
+      "text": "Avenue de France 79",
+      "conf": 0.988,
+      "box": [
+       348,
+       2327,
+       612,
+       2363
+      ]
+     },
+     {
+      "text": "CH-1024 Ecublens VD",
+      "conf": 0.934,
+      "box": [
+       1406,
+       2322,
+       1680,
+       2360
+      ]
+     },
+     {
+      "text": "CH-1024 Ecublens VD",
+      "conf": 0.979,
+      "box": [
+       348,
+       2356,
+       623,
+       2394
+      ]
+     },
+     {
+      "text": "Intormations supplementaires",
+      "conf": 0.979,
+      "box": [
+       1405,
+       2385,
+       1755,
+       2421
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.777,
+      "box": [
+       349,
+       2405,
+       477,
+       2436
+      ]
+     },
+     {
+      "text": "Facture 2025-0001",
+      "conf": 0.985,
+      "box": [
+       1407,
+       2419,
+       1636,
+       2450
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.99,
+      "box": [
+       349,
+       2435,
+       619,
+       2466
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.918,
+      "box": [
+       349,
+       2467,
+       512,
+       2498
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.999,
+      "box": [
+       1407,
+       2481,
+       1548,
+       2514
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.706,
+      "box": [
+       348,
+       2498,
+       539,
+       2534
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.792,
+      "box": [
+       1406,
+       2512,
+       1674,
+       2545
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1405,
+       2543,
+       1570,
+       2579
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.953,
+      "box": [
+       1407,
+       2577,
+       1596,
+       2608
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 0.791,
+      "box": [
+       352,
+       2768,
+       444,
+       2793
+      ]
+     },
+     {
+      "text": "Montang",
+      "conf": 0.806,
+      "box": [
+       466,
+       2771,
+       553,
+       2792
+      ]
+     },
+     {
+      "text": "Monnaie  Montant",
+      "conf": 0.723,
+      "box": [
+       932,
+       2770,
+       1145,
+       2799
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.773,
+      "box": [
+       349,
+       2808,
+       412,
+       2839
+      ]
+     },
+     {
+      "text": "43 418.25",
+      "conf": 0.72,
+      "box": [
+       462,
+       2811,
+       589,
+       2842
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.635,
+      "box": [
+       932,
+       2813,
+       995,
+       2844
+      ]
+     },
+     {
+      "text": "43 418.25",
+      "conf": 0.727,
+      "box": [
+       1042,
+       2816,
+       1169,
+       2847
+      ]
+     },
+     {
+      "text": "Point de depot",
+      "conf": 0.856,
+      "box": [
+       690,
+       2899,
+       847,
+       2930
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1640 @@
+{
+ "document": {
+  "id": "doc-2cedcd66db70",
+  "file": "doc-2cedcd66db70.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2466,
+     "height": 3288,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2390,
+     "height": 3186,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0067/2025",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Kunz Waste Management GmbH",
+  "address": {
+   "street": "KW Sagereistrasse 16",
+   "postal_code": "4900",
+   "city": "Langenthal",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": null
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "1.00",
+   "taxable_amount": "2018.25",
+   "tax_amount": "244.56"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "244.56",
+  "total_including_tax": "263.81",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH1931616229688136562",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Kunz Waste Management GmbH",
+  "reference": "790222623277906037782869733",
+  "additional_information": "Invoice 0067/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1931616229688138562",
+   "creditor": {
+    "name": "Kunz Waste Management GmbH",
+    "street": "Sägereistrasse",
+    "house_number": "16",
+    "postal_code": "4900",
+    "city": "Langenthal",
+    "country": "CH"
+   },
+   "amount": "3263.81",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "790222623233908937782869733",
+   "message": "Invoice 0067/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tetephone 070 707 25 69",
+   "page": 1,
+   "bbox": [
+    1739,
+    387,
+    2035,
+    432
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Enad bainga Funz waste-manaremenich",
+   "page": 1,
+   "bbox": [
+    1537,
+    424,
+    2037,
+    479
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Date 0f Issue 18 12 2025",
+   "page": 1,
+   "bbox": [
+    341,
+    1150,
+    717,
+    1202
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Due dato 01 02 2026",
+   "page": 1,
+   "bbox": [
+    402,
+    1199,
+    717,
+    1246
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We are pleased 10 invoice you tor the tolowing",
+   "page": 1,
+   "bbox": [
+    344,
+    1292,
+    960,
+    1357
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Unit cost Vat Fate",
+   "page": 1,
+   "bbox": [
+    1487,
+    1338,
+    1883,
+    1390
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Deep ceaning % production hal Kun1",
+   "page": 1,
+   "bbox": [
+    370,
+    1444,
+    796,
+    1541
+   ]
+  },
+  {
+   "category": "other",
+   "text": "10 m' container rental",
+   "page": 1,
+   "bbox": [
+    378,
+    1629,
+    671,
+    1681
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MingehGaek saeesbanse % CooolajUo Oroms7ao mast PacedHiodsrltes Coraeryuo",
+   "page": 1,
+   "bbox": [
+    551,
+    2844,
+    1629,
+    2914
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.address.street",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "KW Sagereistrasse 16",
+     "Sägereistrasse 16"
+    ]
+   },
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "1.00% of 2018.25 is 20.18, the invoice shows 244.56",
+    "candidates": [
+     "244.56",
+     "20.18"
+    ]
+   },
+   {
+    "field": "payment.iban",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "IBAN CH1931616229688136562 fails its mod-97 check"
+   },
+   {
+    "field": "payment.reference",
+    "type": "check_digit_invalid",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "reference 790222623277906037782869733 fails its check digit"
+   },
+   {
+    "field": "payment.iban",
+    "type": "conflict",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "the printed iban differs from the QR code (the printed reading fails its check digits)",
+    "candidates": [
+     "CH1931616229688136562",
+     "CH1931616229688138562"
+    ]
+   },
+   {
+    "field": "payment.reference",
+    "type": "conflict",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "the printed reference differs from the QR code (the printed reading fails its check digits)",
+    "candidates": [
+     "790222623277906037782869733",
+     "790222623233908937782869733"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1234,
+    656,
+    1540,
+    708
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.936,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1237,
+    706,
+    1413,
+    747
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.794,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1238,
+    749,
+    1390,
+    791
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.622,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1238,
+    749,
+    1390,
+    791
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.622,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    332,
+    1026,
+    907,
+    1119
+   ],
+   "raw_text": "Invoice 0067/2025",
+   "normalized_value": "0067/2025",
+   "confidence": 0.996,
+   "extraction_method": "label_value ('invoice')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 1 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    515,
+    420,
+    1240,
+    501
+   ],
+   "raw_text": "Kunz Waste Management GmbH",
+   "normalized_value": "Kunz Waste Management GmbH",
+   "confidence": 0.981,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    410,
+    495,
+    735,
+    550
+   ],
+   "raw_text": "KW Sagereistrasse 16",
+   "normalized_value": "KW Sagereistrasse 16",
+   "confidence": 0.613,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "4900",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Langenthal",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1403,
+    1740,
+    2108,
+    1815
+   ],
+   "raw_text": "VAT at 8 1 %0n 2018.25 244 .56",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "1.00",
+    "taxable_amount": "2018.25",
+    "tax_amount": "244.56"
+   },
+   "confidence": 0.369,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    208,
+    2101,
+    583,
+    2159
+   ],
+   "raw_text": "CH19 3161 6229 6881 3656 2",
+   "normalized_value": "CH1931616229688136562",
+   "confidence": 0.593,
+   "extraction_method": "regex:iban"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1287,
+    2318,
+    1746,
+    2381
+   ],
+   "raw_text": "79 02226 23277 90603 77828 69733",
+   "normalized_value": "790222623277906037782869733",
+   "confidence": 0.218,
+   "extraction_method": "regex:reference"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    793,
+    2143,
+    1250,
+    2613
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1931616229688138562",
+    "amount": "3263.81",
+    "currency": "CHF",
+    "reference": "790222623233908937782869733"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Kunz Waste Management GmbH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 0067/2025",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1403,
+    1755,
+    1740,
+    1815
+   ],
+   "raw_text": "VAT at 8 1 %0n 2018.25",
+   "normalized_value": "244.56",
+   "confidence": 0.44,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1428,
+    1813,
+    2084,
+    1881
+   ],
+   "raw_text": "Invoice total 3' 263.81 Fr ,",
+   "normalized_value": "263.81",
+   "confidence": 0.304,
+   "extraction_method": "label_value ('invoice total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-2cedcd66db70.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 28
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 18
+   }
+  ],
+  "unassigned_segments": 38
+ },
+ "raw_ocr": {
+  "id": "doc-2cedcd66db70",
+  "file": "doc-2cedcd66db70.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pe4n",
+     "Tetephone 070 707 25 69",
+     "Kunz Waste Management GmbH Enad bainga Funz waste-manaremenich",
+     "a Kunz-aste-managementch",
+     "KW Sagereistrasse 16",
+     "480o Langentha",
+     "Smtzerand",
+     "Elsinore Research AG",
+     "Dato oi supply 17,12 2025 Austrasse 39",
+     "4052 Basel",
+     "Switzerana",
+     "Invoice 0067/2025",
+     "Date 0f Issue 18 12 2025",
+     "Due dato 01 02 2026",
+     "We are pleased 10 invoice you tor the tolowing Total",
+     "Quantity UoM Unit cost Vat Fate",
+     "Service 480 m' 5.80 8.1 2' 784",
+     "Deep ceaning % production hal 95.25",
+     "Kun1 1,5 n 63 . 50 8.1 4",
+     "Window deaning 140",
+     "Kun-7 monihs 140.00 8,1",
+     "10 m' container rental",
+     "Kun8n? 3'019.25 Fr.",
+     "Subrotal",
+     "VAT at 8 1 %0n 2018.25 244 .56",
+     "Invoice total 3' 263.81 Fr ,",
+     "Teehoer82 787788 [Slanaoao",
+     "MingehGaek saeesbanse % CooolajUo Oroms7ao mast PacedHiodsrltes Coraeryuo"
+    ],
+    "words": [
+     {
+      "text": "Pe4n",
+      "conf": 0.034,
+      "box": [
+       1935,
+       285,
+       2026,
+       315
+      ]
+     },
+     {
+      "text": "Tetephone 070 707 25 69",
+      "conf": 0.151,
+      "box": [
+       1739,
+       387,
+       2035,
+       432
+      ]
+     },
+     {
+      "text": "Kunz Waste Management GmbH",
+      "conf": 0.981,
+      "box": [
+       515,
+       420,
+       1240,
+       501
+      ]
+     },
+     {
+      "text": "Enad",
+      "conf": 0.123,
+      "box": [
+       1537,
+       445,
+       1618,
+       477
+      ]
+     },
+     {
+      "text": "bainga Funz waste-manaremenich",
+      "conf": 0.053,
+      "box": [
+       1614,
+       424,
+       2037,
+       479
+      ]
+     },
+     {
+      "text": "a",
+      "conf": 0.101,
+      "box": [
+       1619,
+       481,
+       1715,
+       508
+      ]
+     },
+     {
+      "text": "Kunz-aste-managementch",
+      "conf": 0.311,
+      "box": [
+       1709,
+       460,
+       2040,
+       514
+      ]
+     },
+     {
+      "text": "Sagereistrasse 16",
+      "conf": 0.659,
+      "box": [
+       518,
+       495,
+       735,
+       540
+      ]
+     },
+     {
+      "text": "KW",
+      "conf": 0.613,
+      "box": [
+       410,
+       513,
+       483,
+       550
+      ]
+     },
+     {
+      "text": "480o Langentha",
+      "conf": 0.195,
+      "box": [
+       521,
+       535,
+       723,
+       577
+      ]
+     },
+     {
+      "text": "Smtzerand",
+      "conf": 0.141,
+      "box": [
+       520,
+       574,
+       666,
+       612
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.936,
+      "box": [
+       1234,
+       656,
+       1540,
+       708
+      ]
+     },
+     {
+      "text": "Dato oi supply",
+      "conf": 0.33,
+      "box": [
+       323,
+       707,
+       536,
+       752
+      ]
+     },
+     {
+      "text": "17,12 2025",
+      "conf": 0.745,
+      "box": [
+       557,
+       693,
+       717,
+       744
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.794,
+      "box": [
+       1237,
+       706,
+       1413,
+       747
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.622,
+      "box": [
+       1238,
+       749,
+       1390,
+       791
+      ]
+     },
+     {
+      "text": "Switzerana",
+      "conf": 0.482,
+      "box": [
+       1239,
+       787,
+       1399,
+       831
+      ]
+     },
+     {
+      "text": "Invoice 0067/2025",
+      "conf": 0.996,
+      "box": [
+       332,
+       1026,
+       907,
+       1119
+      ]
+     },
+     {
+      "text": "Date 0f Issue",
+      "conf": 0.246,
+      "box": [
+       341,
+       1160,
+       532,
+       1202
+      ]
+     },
+     {
+      "text": "18 12 2025",
+      "conf": 0.769,
+      "box": [
+       561,
+       1150,
+       717,
+       1194
+      ]
+     },
+     {
+      "text": "Due dato",
+      "conf": 0.704,
+      "box": [
+       402,
+       1209,
+       534,
+       1246
+      ]
+     },
+     {
+      "text": "01 02 2026",
+      "conf": 0.577,
+      "box": [
+       562,
+       1199,
+       717,
+       1244
+      ]
+     },
+     {
+      "text": "We are pleased 10 invoice you tor the tolowing",
+      "conf": 0.558,
+      "box": [
+       344,
+       1292,
+       960,
+       1357
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.94,
+      "box": [
+       1348,
+       1356,
+       1423,
+       1395
+      ]
+     },
+     {
+      "text": "Unit cost",
+      "conf": 0.975,
+      "box": [
+       1487,
+       1345,
+       1681,
+       1390
+      ]
+     },
+     {
+      "text": "Vat",
+      "conf": 0.401,
+      "box": [
+       1710,
+       1340,
+       1783,
+       1380
+      ]
+     },
+     {
+      "text": "Fate",
+      "conf": 0.51,
+      "box": [
+       1795,
+       1338,
+       1883,
+       1375
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.992,
+      "box": [
+       1950,
+       1323,
+       2066,
+       1371
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 0.995,
+      "box": [
+       1151,
+       1359,
+       1332,
+       1409
+      ]
+     },
+     {
+      "text": "Service",
+      "conf": 0.613,
+      "box": [
+       369,
+       1399,
+       483,
+       1441
+      ]
+     },
+     {
+      "text": "5.80",
+      "conf": 0.992,
+      "box": [
+       1595,
+       1405,
+       1688,
+       1447
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.667,
+      "box": [
+       1775,
+       1399,
+       1842,
+       1436
+      ]
+     },
+     {
+      "text": "2' 784",
+      "conf": 0.489,
+      "box": [
+       1913,
+       1389,
+       2032,
+       1431
+      ]
+     },
+     {
+      "text": "480",
+      "conf": 0.992,
+      "box": [
+       1261,
+       1420,
+       1334,
+       1462
+      ]
+     },
+     {
+      "text": "m'",
+      "conf": 0.555,
+      "box": [
+       1351,
+       1417,
+       1393,
+       1454
+      ]
+     },
+     {
+      "text": "Deep ceaning % production hal",
+      "conf": 0.778,
+      "box": [
+       370,
+       1444,
+       796,
+       1505
+      ]
+     },
+     {
+      "text": "Kun1",
+      "conf": 0.204,
+      "box": [
+       370,
+       1496,
+       487,
+       1541
+      ]
+     },
+     {
+      "text": "63 . 50",
+      "conf": 0.858,
+      "box": [
+       1577,
+       1495,
+       1691,
+       1537
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.446,
+      "box": [
+       1780,
+       1489,
+       1847,
+       1526
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.138,
+      "box": [
+       1863,
+       1488,
+       1890,
+       1520
+      ]
+     },
+     {
+      "text": "95.25",
+      "conf": 0.995,
+      "box": [
+       1959,
+       1472,
+       2079,
+       1524
+      ]
+     },
+     {
+      "text": "1,5",
+      "conf": 0.367,
+      "box": [
+       1266,
+       1510,
+       1336,
+       1549
+      ]
+     },
+     {
+      "text": "n",
+      "conf": 0.209,
+      "box": [
+       1360,
+       1515,
+       1380,
+       1540
+      ]
+     },
+     {
+      "text": "Window deaning",
+      "conf": 0.63,
+      "box": [
+       374,
+       1546,
+       609,
+       1590
+      ]
+     },
+     {
+      "text": "Kun-7",
+      "conf": 0.199,
+      "box": [
+       377,
+       1590,
+       491,
+       1629
+      ]
+     },
+     {
+      "text": "monihs",
+      "conf": 0.48,
+      "box": [
+       1357,
+       1593,
+       1463,
+       1635
+      ]
+     },
+     {
+      "text": "140.00",
+      "conf": 0.809,
+      "box": [
+       1560,
+       1582,
+       1696,
+       1624
+      ]
+     },
+     {
+      "text": "8,1",
+      "conf": 0.552,
+      "box": [
+       1785,
+       1577,
+       1853,
+       1614
+      ]
+     },
+     {
+      "text": "140",
+      "conf": 0.997,
+      "box": [
+       1965,
+       1566,
+       2043,
+       1606
+      ]
+     },
+     {
+      "text": "10 m' container rental",
+      "conf": 0.86,
+      "box": [
+       378,
+       1629,
+       671,
+       1681
+      ]
+     },
+     {
+      "text": "Kun8n?",
+      "conf": 0.076,
+      "box": [
+       379,
+       1677,
+       493,
+       1716
+      ]
+     },
+     {
+      "text": "3'019.25 Fr.",
+      "conf": 0.615,
+      "box": [
+       1843,
+       1686,
+       2098,
+       1737
+      ]
+     },
+     {
+      "text": "Subrotal",
+      "conf": 0.564,
+      "box": [
+       1404,
+       1713,
+       1522,
+       1755
+      ]
+     },
+     {
+      "text": "VAT at 8 1 %0n 2018.25",
+      "conf": 0.44,
+      "box": [
+       1403,
+       1755,
+       1740,
+       1815
+      ]
+     },
+     {
+      "text": "244 .56",
+      "conf": 0.369,
+      "box": [
+       1967,
+       1740,
+       2108,
+       1788
+      ]
+     },
+     {
+      "text": "3' 263.81",
+      "conf": 0.601,
+      "box": [
+       1802,
+       1815,
+       1997,
+       1866
+      ]
+     },
+     {
+      "text": "Fr ,",
+      "conf": 0.304,
+      "box": [
+       2011,
+       1813,
+       2084,
+       1853
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 0.997,
+      "box": [
+       1428,
+       1836,
+       1552,
+       1881
+      ]
+     },
+     {
+      "text": "Teehoer82 787788 [Slanaoao",
+      "conf": 0.0,
+      "box": [
+       1113,
+       2815,
+       1631,
+       2871
+      ]
+     },
+     {
+      "text": "MingehGaek",
+      "conf": 0.01,
+      "box": [
+       551,
+       2862,
+       748,
+       2900
+      ]
+     },
+     {
+      "text": "saeesbanse % CooolajUo Oroms7ao mast PacedHiodsrltes",
+      "conf": 0.0,
+      "box": [
+       755,
+       2844,
+       1629,
+       2909
+      ]
+     },
+     {
+      "text": "Coraeryuo",
+      "conf": 0.036,
+      "box": [
+       932,
+       2877,
+       1084,
+       2914
+      ]
+     },
+     {
+      "text": "total",
+      "conf": 0.862,
+      "box": [
+       1544,
+       1829,
+       1630,
+       1878
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Receipt",
+     "Accoun / Perabie to Payment part",
+     "Ch19 3161 6229 6881 3656 2 Ch1o 3161 6229 6881 3856 2 Account / Peyable 1o",
+     "Sunr wasassaiooemen Kunz Waste Gmon Kunz Waste Manaoement Gmbh",
+     "Ch-4900 Langenthv Sagcretstrasse 16 Ch 4600 Langenthal",
+     "Hotorence",
+     "79 02226 23217 808903 77828 69733 Relerence",
+     "Porooby 79 02226 23277 90603 77828 69733",
+     "Elsinore Reseach AG",
+     "Austasse 30 Addutonal Intormanion",
+     "Ch 4052 Basat Invoice 0067/2025",
+     "83 Peyabkeby",
+     "Elsinore Reseach AG",
+     "Austasse 39",
+     "Ch 4052 8a34",
+     "Cunrenoy Anout",
+     "Che 3261 81 Cuncacy Amount",
+     "CHs 326381",
+     "Acceptance poent"
+    ],
+    "words": [
+     {
+      "text": "Receipt",
+      "conf": 0.96,
+      "box": [
+       212,
+       2018,
+       349,
+       2070
+      ]
+     },
+     {
+      "text": "Accoun / Perabie to",
+      "conf": 0.074,
+      "box": [
+       215,
+       2077,
+       436,
+       2117
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.999,
+      "box": [
+       802,
+       2053,
+       1027,
+       2108
+      ]
+     },
+     {
+      "text": "Ch19 3161 6229 6881",
+      "conf": 0.593,
+      "box": [
+       208,
+       2101,
+       493,
+       2155
+      ]
+     },
+     {
+      "text": "Account / Peyable 1o",
+      "conf": 0.315,
+      "box": [
+       1293,
+       2092,
+       1546,
+       2134
+      ]
+     },
+     {
+      "text": "Kunz Waste",
+      "conf": 0.778,
+      "box": [
+       209,
+       2136,
+       367,
+       2180
+      ]
+     },
+     {
+      "text": "3656 2",
+      "conf": 0.606,
+      "box": [
+       489,
+       2123,
+       583,
+       2159
+      ]
+     },
+     {
+      "text": "Ch1o 3161 6229 6881 3856 2",
+      "conf": 0.308,
+      "box": [
+       1290,
+       2117,
+       1672,
+       2180
+      ]
+     },
+     {
+      "text": "Sunr wasassaiooemen",
+      "conf": 0.075,
+      "box": [
+       202,
+       2142,
+       536,
+       2226
+      ]
+     },
+     {
+      "text": "Gmon",
+      "conf": 0.116,
+      "box": [
+       528,
+       2159,
+       616,
+       2190
+      ]
+     },
+     {
+      "text": "Kunz",
+      "conf": 0.45,
+      "box": [
+       1291,
+       2158,
+       1365,
+       2191
+      ]
+     },
+     {
+      "text": "Manaoement Gmbh",
+      "conf": 0.217,
+      "box": [
+       1443,
+       2163,
+       1705,
+       2215
+      ]
+     },
+     {
+      "text": "Ch-4900 Langenthv",
+      "conf": 0.355,
+      "box": [
+       206,
+       2201,
+       470,
+       2257
+      ]
+     },
+     {
+      "text": "Sagcretstrasse 16",
+      "conf": 0.182,
+      "box": [
+       1288,
+       2188,
+       1522,
+       2242
+      ]
+     },
+     {
+      "text": "Ch 4600 Langenthal",
+      "conf": 0.167,
+      "box": [
+       1289,
+       2220,
+       1553,
+       2274
+      ]
+     },
+     {
+      "text": "Hotorence",
+      "conf": 0.027,
+      "box": [
+       205,
+       2250,
+       322,
+       2287
+      ]
+     },
+     {
+      "text": "79 02226 23217 808903 77828 69733",
+      "conf": 0.238,
+      "box": [
+       204,
+       2279,
+       660,
+       2342
+      ]
+     },
+     {
+      "text": "Relerence",
+      "conf": 0.31,
+      "box": [
+       1287,
+       2286,
+       1418,
+       2326
+      ]
+     },
+     {
+      "text": "Porooby",
+      "conf": 0.035,
+      "box": [
+       202,
+       2329,
+       326,
+       2365
+      ]
+     },
+     {
+      "text": "79 02226 23277 90603 77828 69733",
+      "conf": 0.218,
+      "box": [
+       1287,
+       2318,
+       1746,
+       2381
+      ]
+     },
+     {
+      "text": "Elsinore Reseach AG",
+      "conf": 0.544,
+      "box": [
+       198,
+       2357,
+       482,
+       2409
+      ]
+     },
+     {
+      "text": "Austasse 30",
+      "conf": 0.218,
+      "box": [
+       199,
+       2393,
+       369,
+       2433
+      ]
+     },
+     {
+      "text": "Addutonal Intormanion",
+      "conf": 0.182,
+      "box": [
+       1284,
+       2383,
+       1558,
+       2432
+      ]
+     },
+     {
+      "text": "Ch 4052 Basat",
+      "conf": 0.214,
+      "box": [
+       197,
+       2425,
+       395,
+       2470
+      ]
+     },
+     {
+      "text": "Invoice 0067/2025",
+      "conf": 0.387,
+      "box": [
+       1281,
+       2417,
+       1519,
+       2466
+      ]
+     },
+     {
+      "text": "83",
+      "conf": 0.37,
+      "box": [
+       792,
+       2478,
+       865,
+       2533
+      ]
+     },
+     {
+      "text": "Peyabkeby",
+      "conf": 0.241,
+      "box": [
+       1280,
+       2481,
+       1419,
+       2520
+      ]
+     },
+     {
+      "text": "Elsinore Reseach AG",
+      "conf": 0.35,
+      "box": [
+       1278,
+       2509,
+       1560,
+       2561
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.267,
+      "box": [
+       1277,
+       2545,
+       1447,
+       2587
+      ]
+     },
+     {
+      "text": "Ch 4052 8a34",
+      "conf": 0.34,
+      "box": [
+       1275,
+       2577,
+       1472,
+       2619
+      ]
+     },
+     {
+      "text": "Cunrenoy Anout",
+      "conf": 0.049,
+      "box": [
+       189,
+       2619,
+       400,
+       2663
+      ]
+     },
+     {
+      "text": "Che",
+      "conf": 0.214,
+      "box": [
+       189,
+       2667,
+       255,
+       2698
+      ]
+     },
+     {
+      "text": "3261 81",
+      "conf": 0.371,
+      "box": [
+       302,
+       2671,
+       419,
+       2711
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.589,
+      "box": [
+       899,
+       2664,
+       1002,
+       2700
+      ]
+     },
+     {
+      "text": "CHs",
+      "conf": 0.115,
+      "box": [
+       784,
+       2704,
+       848,
+       2735
+      ]
+     },
+     {
+      "text": "326381",
+      "conf": 0.38,
+      "box": [
+       894,
+       2709,
+       1012,
+       2748
+      ]
+     },
+     {
+      "text": "Acceptance poent",
+      "conf": 0.075,
+      "box": [
+       501,
+       2774,
+       692,
+       2816
+      ]
+     },
+     {
+      "text": "Waste",
+      "conf": 0.289,
+      "box": [
+       1359,
+       2158,
+       1450,
+       2198
+      ]
+     },
+     {
+      "text": "Cuncacy",
+      "conf": 0.248,
+      "box": [
+       781,
+       2654,
+       902,
+       2697
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

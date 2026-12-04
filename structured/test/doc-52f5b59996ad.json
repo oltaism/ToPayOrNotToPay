@@ -1,0 +1,4004 @@
+{
+ "document": {
+  "id": "doc-52f5b59996ad",
+  "file": "doc-52f5b59996ad.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00001",
+  "issue_date": null,
+  "due_date": "2026-01-13",
+  "order_date": "2025-11-24",
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "04 047 0720",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-618.624.456",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "FRI-412",
+   "description": "Gruyère cheese 21.50 29 November 2025 Delivery no. 2092381",
+   "quantity": "512.30",
+   "unit": "kg",
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "11014.45",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "FRI-412",
+   "description": "Gruyère cheese 21.50 22 November 2025 Delivery no. 6159377",
+   "quantity": "36.40",
+   "unit": "kg",
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "782.60",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "FRI-412",
+   "description": "Gruyère cheese 29 November 2025 Delivery no. 7954318",
+   "quantity": "0.50",
+   "unit": "kg",
+   "unit_price": "21.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "10.75",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "FRI-536",
+   "description": "Office fruit basket 59.00 1 December 2025 Delivery no. 7966807",
+   "quantity": "1.00",
+   "unit": "pc",
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "59.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "5",
+   "product_code": "FRI-536",
+   "description": "Office fruit basket 59.00 28 November 2025 Delivery no. 1104548",
+   "quantity": "48.00",
+   "unit": "pc",
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2832.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "FRI-536",
+   "description": "Office fruit basket 28 November 2025 Delivery no. 2427972",
+   "quantity": "2.00",
+   "unit": "pc",
+   "unit_price": "59.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "118.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "FRI-198",
+   "description": "Croissants, pack of 50 51.50 27 November 2025 Delivery no. 8371312",
+   "quantity": "40.00",
+   "unit": "pc",
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2060.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "8",
+   "product_code": "FRI-198",
+   "description": "Croissants, pack of 50 27 November 2025 Delivery no. 4921385",
+   "quantity": "2.00",
+   "unit": "pc",
+   "unit_price": "51.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "103.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "FRI-198",
+   "description": "Croissants, pack of 50 20 November 2025 Delivery no. 7065477",
+   "quantity": "30.00",
+   "unit": "pc",
+   "unit_price": "51.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "1545.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "10",
+   "product_code": "FRI-378",
+   "description": "Mineral water 6 x 1.51",
+   "quantity": "3.00",
+   "unit": "pc",
+   "unit_price": "24.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "72.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Europalaan 78 Email finance@friesland- IEO4GSWV46000295076595 CHE 8911 KH Leeuwarden fods ie BIC: GSWVIEGK Web www friesland-fodsie REMITTANCE REFERENCE: RF31 8994 4791 2232 22 November 2025 Delivery no. 2354209",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "618624.456",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "11",
+   "product_code": "FRI-378",
+   "description": "Mineral water 6 x 1.51 27 November 2025 Delivery no. 8013502",
+   "quantity": "120.00",
+   "unit": "pc",
+   "unit_price": "24.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "2880.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "12",
+   "product_code": "FRI-158",
+   "description": "Event service staff 0.25 hr 25 November 2025 Delivery no. 7364854",
+   "quantity": "81.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "20.25",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "13",
+   "product_code": "FRI-158",
+   "description": "Event service staff 5.00 hr 26 November 2025 Delivery no. 4166618",
+   "quantity": "81.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "405.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "14",
+   "product_code": "FRI-158",
+   "description": "Event service staff 4.00 hr 2 December 2025 Delivery no. 4927871",
+   "quantity": "81.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "324.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "15",
+   "product_code": "FRI-158",
+   "description": "Event service staff 24.00 hr 25 November 2025 Delivery no. 5186048",
+   "quantity": "81.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1944.00",
+   "currency": null,
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "21476.80",
+   "tax_amount": "558.40"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "24170.05",
+  "total_including_tax": "24170.05",
+  "amount_paid": null,
+  "amount_due": "24946.60"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "IE04GSWV46000295076595",
+  "bic": "GSWVIEGK",
+  "bank_name": null,
+  "payee": null,
+  "reference": "RF318994",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone 04 047 0720",
+   "page": 1,
+   "bbox": [
+    1577,
+    140,
+    1823,
+    176
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Web www friesland-fods ie",
+   "page": 1,
+   "bbox": [
+    1496,
+    217,
+    1822,
+    248
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1 November 2025 - 30 November",
+   "page": 1,
+   "bbox": [
+    1340,
+    364,
+    1805,
+    402
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "DELIVERY NO.",
+   "page": 1,
+   "bbox": [
+    1045,
+    460,
+    1273,
+    496
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Leeuwarden; 14 December 2025",
+   "page": 1,
+   "bbox": [
+    1379,
+    714,
+    1832,
+    752
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable within 30 days.",
+   "page": 2,
+   "bbox": [
+    245,
+    1278,
+    570,
+    1320
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business",
+   "page": 2,
+   "bbox": [
+    248,
+    1358,
+    649,
+    1401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "REMITTANCE REFERENCE: RF31 8994",
+   "page": 2,
+   "bbox": [
+    903,
+    2713,
+    1410,
+    2751
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email finance@friesland-fods ie"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "512.30 x 2.69 = 1378.087, the line shows 11014.45",
+    "candidates": [
+     "11014.45",
+     "1378.087"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "36.40 x 2.69 = 97.916, the line shows 782.60",
+    "candidates": [
+     "782.60",
+     "97.916"
+    ]
+   },
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 2.69 = 2.69, the line shows 59.00",
+    "candidates": [
+     "59.00",
+     "2.69"
+    ]
+   },
+   {
+    "field": "line_items[4].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "48.00 x 2.69 = 129.12, the line shows 2832.00",
+    "candidates": [
+     "2832.00",
+     "129.12"
+    ]
+   },
+   {
+    "field": "line_items[6].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "40.00 x 2.69 = 107.60, the line shows 2060.00",
+    "candidates": [
+     "2060.00",
+     "107.60"
+    ]
+   },
+   {
+    "field": "line_items[12].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "81.00 x 8.19 = 663.39, the line shows 20.25",
+    "candidates": [
+     "20.25",
+     "663.39"
+    ]
+   },
+   {
+    "field": "line_items[13].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "81.00 x 8.19 = 663.39, the line shows 405.00",
+    "candidates": [
+     "405.00",
+     "663.39"
+    ]
+   },
+   {
+    "field": "line_items[14].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "81.00 x 8.19 = 663.39, the line shows 324.00",
+    "candidates": [
+     "324.00",
+     "663.39"
+    ]
+   },
+   {
+    "field": "line_items[15].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "81.00 x 8.19 = 663.39, the line shows 1944.00",
+    "candidates": [
+     "1944.00",
+     "663.39"
+    ]
+   },
+   {
+    "field": "payment.reference",
+    "type": "check_digit_invalid",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "reference RF318994 fails its check digit"
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country IE"
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 558.40, the tax total shows 24170.05",
+    "candidates": [
+     "24170.05",
+     "558.40"
+    ]
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    222,
+    371,
+    551,
+    409
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    225,
+    413,
+    478,
+    456
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    225,
+    456,
+    411,
+    493
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.771,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    224,
+    496,
+    439,
+    535
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    224,
+    496,
+    439,
+    535
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    224,
+    496,
+    439,
+    535
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    225,
+    542,
+    809,
+    578
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.853,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    231,
+    992,
+    599,
+    1029
+   ],
+   "raw_text": "INVOICE NO 00001",
+   "normalized_value": "00001",
+   "confidence": 0.809,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    230,
+    942,
+    743,
+    982
+   ],
+   "raw_text": "PAYMENT DUE: 13 January 2026",
+   "normalized_value": "2026-01-13",
+   "confidence": 0.851,
+   "extraction_method": "label_value:date_dmy ('payment due')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1045,
+    506,
+    1608,
+    546
+   ],
+   "raw_text": "ORDERED ON: 24 November 2025",
+   "normalized_value": "2025-11-24",
+   "confidence": 0.845,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1577,
+    140,
+    1823,
+    176
+   ],
+   "raw_text": "Phone 04 047 0720",
+   "normalized_value": "04 047 0720",
+   "confidence": 0.96,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1460,
+    2659,
+    1728,
+    2688
+   ],
+   "raw_text": "CHE-618.624.456",
+   "normalized_value": "CHE-618.624.456",
+   "confidence": 0.925,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    254,
+    1168,
+    1819,
+    1222
+   ],
+   "raw_text": "1 Gruyère cheese 512.30 kg 21.50 2.69 11,014,45",
+   "normalized_value": "512.30",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    254,
+    1168,
+    1819,
+    1222
+   ],
+   "raw_text": "1 Gruyère cheese 512.30 kg 21.50 2.69 11,014,45",
+   "normalized_value": "2.69",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    254,
+    1168,
+    1819,
+    1222
+   ],
+   "raw_text": "1 Gruyère cheese 512.30 kg 21.50 2.69 11,014,45",
+   "normalized_value": "11014.45",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    254,
+    1168,
+    1819,
+    1222
+   ],
+   "raw_text": "1 Gruyère cheese 512.30 kg 21.50 2.69 11,014,45",
+   "normalized_value": "Gruyère cheese 21.50 29 November 2025 Delivery no. 2092381",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    254,
+    1316,
+    1820,
+    1369
+   ],
+   "raw_text": "2 Gruyère cheese 36.40 kg 21.50 2.69 782.60",
+   "normalized_value": "36.40",
+   "confidence": 0.502,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    254,
+    1316,
+    1820,
+    1369
+   ],
+   "raw_text": "2 Gruyère cheese 36.40 kg 21.50 2.69 782.60",
+   "normalized_value": "2.69",
+   "confidence": 0.502,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    254,
+    1316,
+    1820,
+    1369
+   ],
+   "raw_text": "2 Gruyère cheese 36.40 kg 21.50 2.69 782.60",
+   "normalized_value": "782.60",
+   "confidence": 0.502,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    254,
+    1316,
+    1820,
+    1369
+   ],
+   "raw_text": "2 Gruyère cheese 36.40 kg 21.50 2.69 782.60",
+   "normalized_value": "Gruyère cheese 21.50 22 November 2025 Delivery no. 6159377",
+   "confidence": 0.502,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    254,
+    1463,
+    1821,
+    1517
+   ],
+   "raw_text": "3 Gruyère cheese 0.50 kg 21.50 2.6% 10.75",
+   "normalized_value": "0.50",
+   "confidence": 0.671,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    254,
+    1463,
+    1821,
+    1517
+   ],
+   "raw_text": "3 Gruyère cheese 0.50 kg 21.50 2.6% 10.75",
+   "normalized_value": "21.50",
+   "confidence": 0.671,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    254,
+    1463,
+    1821,
+    1517
+   ],
+   "raw_text": "3 Gruyère cheese 0.50 kg 21.50 2.6% 10.75",
+   "normalized_value": "10.75",
+   "confidence": 0.671,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    254,
+    1463,
+    1821,
+    1517
+   ],
+   "raw_text": "3 Gruyère cheese 0.50 kg 21.50 2.6% 10.75",
+   "normalized_value": "Gruyère cheese 29 November 2025 Delivery no. 7954318",
+   "confidence": 0.671,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1823,
+    1659
+   ],
+   "raw_text": "Office fruit basket 1.00 pc 59.00 2.69 59.00",
+   "normalized_value": "1.00",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1823,
+    1659
+   ],
+   "raw_text": "Office fruit basket 1.00 pc 59.00 2.69 59.00",
+   "normalized_value": "2.69",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1823,
+    1659
+   ],
+   "raw_text": "Office fruit basket 1.00 pc 59.00 2.69 59.00",
+   "normalized_value": "59.00",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1823,
+    1659
+   ],
+   "raw_text": "Office fruit basket 1.00 pc 59.00 2.69 59.00",
+   "normalized_value": "Office fruit basket 59.00 1 December 2025 Delivery no. 7966807",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    256,
+    1759,
+    1824,
+    1807
+   ],
+   "raw_text": "5 Office fruit basket 48.00 pc 59.00 2.69 2,832.00",
+   "normalized_value": "48.00",
+   "confidence": 0.375,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    256,
+    1759,
+    1824,
+    1807
+   ],
+   "raw_text": "5 Office fruit basket 48.00 pc 59.00 2.69 2,832.00",
+   "normalized_value": "2.69",
+   "confidence": 0.375,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    256,
+    1759,
+    1824,
+    1807
+   ],
+   "raw_text": "5 Office fruit basket 48.00 pc 59.00 2.69 2,832.00",
+   "normalized_value": "2832.00",
+   "confidence": 0.375,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    256,
+    1759,
+    1824,
+    1807
+   ],
+   "raw_text": "5 Office fruit basket 48.00 pc 59.00 2.69 2,832.00",
+   "normalized_value": "Office fruit basket 59.00 28 November 2025 Delivery no. 1104548",
+   "confidence": 0.375,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    367,
+    1904,
+    1828,
+    1953
+   ],
+   "raw_text": "Office fruit basket 2.00 pc 59.00 2.6% 118.00",
+   "normalized_value": "2.00",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    367,
+    1904,
+    1828,
+    1953
+   ],
+   "raw_text": "Office fruit basket 2.00 pc 59.00 2.6% 118.00",
+   "normalized_value": "59.00",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    367,
+    1904,
+    1828,
+    1953
+   ],
+   "raw_text": "Office fruit basket 2.00 pc 59.00 2.6% 118.00",
+   "normalized_value": "118.00",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    367,
+    1904,
+    1828,
+    1953
+   ],
+   "raw_text": "Office fruit basket 2.00 pc 59.00 2.6% 118.00",
+   "normalized_value": "Office fruit basket 28 November 2025 Delivery no. 2427972",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    366,
+    2050,
+    1828,
+    2104
+   ],
+   "raw_text": "Croissants, pack of 50 40.00 pc 51.50 2.69 2,060.00",
+   "normalized_value": "40.00",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    366,
+    2050,
+    1828,
+    2104
+   ],
+   "raw_text": "Croissants, pack of 50 40.00 pc 51.50 2.69 2,060.00",
+   "normalized_value": "2.69",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    366,
+    2050,
+    1828,
+    2104
+   ],
+   "raw_text": "Croissants, pack of 50 40.00 pc 51.50 2.69 2,060.00",
+   "normalized_value": "2060.00",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    366,
+    2050,
+    1828,
+    2104
+   ],
+   "raw_text": "Croissants, pack of 50 40.00 pc 51.50 2.69 2,060.00",
+   "normalized_value": "Croissants, pack of 50 51.50 27 November 2025 Delivery no. 8371312",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    261,
+    2200,
+    1829,
+    2249
+   ],
+   "raw_text": "8 Croissants, pack of 50 2.00 pc 51.50 2.6% 103.00",
+   "normalized_value": "2.00",
+   "confidence": 0.88,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    261,
+    2200,
+    1829,
+    2249
+   ],
+   "raw_text": "8 Croissants, pack of 50 2.00 pc 51.50 2.6% 103.00",
+   "normalized_value": "51.50",
+   "confidence": 0.88,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    261,
+    2200,
+    1829,
+    2249
+   ],
+   "raw_text": "8 Croissants, pack of 50 2.00 pc 51.50 2.6% 103.00",
+   "normalized_value": "103.00",
+   "confidence": 0.88,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    261,
+    2200,
+    1829,
+    2249
+   ],
+   "raw_text": "8 Croissants, pack of 50 2.00 pc 51.50 2.6% 103.00",
+   "normalized_value": "Croissants, pack of 50 27 November 2025 Delivery no. 4921385",
+   "confidence": 0.88,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 1,
+   "bbox": [
+    371,
+    2345,
+    1830,
+    2397
+   ],
+   "raw_text": "Croissants, pack of 50 30.00 pc 51.50 2.6% 1,545.00",
+   "normalized_value": "30.00",
+   "confidence": 0.816,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 1,
+   "bbox": [
+    371,
+    2345,
+    1830,
+    2397
+   ],
+   "raw_text": "Croissants, pack of 50 30.00 pc 51.50 2.6% 1,545.00",
+   "normalized_value": "51.50",
+   "confidence": 0.816,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    371,
+    2345,
+    1830,
+    2397
+   ],
+   "raw_text": "Croissants, pack of 50 30.00 pc 51.50 2.6% 1,545.00",
+   "normalized_value": "1545.00",
+   "confidence": 0.816,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    371,
+    2345,
+    1830,
+    2397
+   ],
+   "raw_text": "Croissants, pack of 50 30.00 pc 51.50 2.6% 1,545.00",
+   "normalized_value": "Croissants, pack of 50 20 November 2025 Delivery no. 7065477",
+   "confidence": 0.816,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 1,
+   "bbox": [
+    264,
+    2493,
+    1831,
+    2543
+   ],
+   "raw_text": "10 Mineral water 6 x 1.51 3.00 pc 24.00 2.6% 72.00",
+   "normalized_value": "3.00",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 1,
+   "bbox": [
+    264,
+    2493,
+    1831,
+    2543
+   ],
+   "raw_text": "10 Mineral water 6 x 1.51 3.00 pc 24.00 2.6% 72.00",
+   "normalized_value": "24.00",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    264,
+    2493,
+    1831,
+    2543
+   ],
+   "raw_text": "10 Mineral water 6 x 1.51 3.00 pc 24.00 2.6% 72.00",
+   "normalized_value": "72.00",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    264,
+    2493,
+    1831,
+    2543
+   ],
+   "raw_text": "10 Mineral water 6 x 1.51 3.00 pc 24.00 2.6% 72.00",
+   "normalized_value": "Mineral water 6 x 1.51",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 1,
+   "bbox": [
+    245,
+    2659,
+    1728,
+    2705
+   ],
+   "raw_text": "Europalaan 78 Email finance@friesland- IEO4GSWV46000295076595 CHE-618.624.456 VAT",
+   "normalized_value": "618624.456",
+   "confidence": 0.727,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 1,
+   "bbox": [
+    245,
+    2659,
+    1728,
+    2705
+   ],
+   "raw_text": "Europalaan 78 Email finance@friesland- IEO4GSWV46000295076595 CHE-618.624.456 VAT",
+   "normalized_value": "Europalaan 78 Email finance@friesland- IEO4GSWV46000295076595 CHE 8911 KH Leeuwarden fods ie BIC: GSWVIEGK Web www friesland-fodsie REMITTANCE REFERENCE: RF31 8994 4791 2232 22 November 2025 Delivery no. 2354209",
+   "confidence": 0.727,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    253,
+    259,
+    1821,
+    310
+   ],
+   "raw_text": "11 Mineral water 6 x 1.51 120.00 pc 24.00 2.6% 2,880.00",
+   "normalized_value": "120.00",
+   "confidence": 0.432,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    253,
+    259,
+    1821,
+    310
+   ],
+   "raw_text": "11 Mineral water 6 x 1.51 120.00 pc 24.00 2.6% 2,880.00",
+   "normalized_value": "24.00",
+   "confidence": 0.432,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    253,
+    259,
+    1821,
+    310
+   ],
+   "raw_text": "11 Mineral water 6 x 1.51 120.00 pc 24.00 2.6% 2,880.00",
+   "normalized_value": "2880.00",
+   "confidence": 0.432,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    253,
+    259,
+    1821,
+    310
+   ],
+   "raw_text": "11 Mineral water 6 x 1.51 120.00 pc 24.00 2.6% 2,880.00",
+   "normalized_value": "Mineral water 6 x 1.51 27 November 2025 Delivery no. 8013502",
+   "confidence": 0.432,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    253,
+    403,
+    1823,
+    456
+   ],
+   "raw_text": "12 Event service staff 0.25 hr 81.00 8.19 20.25",
+   "normalized_value": "81.00",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    253,
+    403,
+    1823,
+    456
+   ],
+   "raw_text": "12 Event service staff 0.25 hr 81.00 8.19 20.25",
+   "normalized_value": "8.19",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    253,
+    403,
+    1823,
+    456
+   ],
+   "raw_text": "12 Event service staff 0.25 hr 81.00 8.19 20.25",
+   "normalized_value": "20.25",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    253,
+    403,
+    1823,
+    456
+   ],
+   "raw_text": "12 Event service staff 0.25 hr 81.00 8.19 20.25",
+   "normalized_value": "Event service staff 0.25 hr 25 November 2025 Delivery no. 7364854",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 2,
+   "bbox": [
+    255,
+    553,
+    1824,
+    606
+   ],
+   "raw_text": "13 Event service staff 5.00 hr 81.00 8.19 405.00",
+   "normalized_value": "81.00",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    255,
+    553,
+    1824,
+    606
+   ],
+   "raw_text": "13 Event service staff 5.00 hr 81.00 8.19 405.00",
+   "normalized_value": "8.19",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    255,
+    553,
+    1824,
+    606
+   ],
+   "raw_text": "13 Event service staff 5.00 hr 81.00 8.19 405.00",
+   "normalized_value": "405.00",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    255,
+    553,
+    1824,
+    606
+   ],
+   "raw_text": "13 Event service staff 5.00 hr 81.00 8.19 405.00",
+   "normalized_value": "Event service staff 5.00 hr 26 November 2025 Delivery no. 4166618",
+   "confidence": 0.605,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 2,
+   "bbox": [
+    258,
+    699,
+    1824,
+    749
+   ],
+   "raw_text": "14 Event service staff 4.00 hr 81.00 8.19 324.00",
+   "normalized_value": "81.00",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    258,
+    699,
+    1824,
+    749
+   ],
+   "raw_text": "14 Event service staff 4.00 hr 81.00 8.19 324.00",
+   "normalized_value": "8.19",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    258,
+    699,
+    1824,
+    749
+   ],
+   "raw_text": "14 Event service staff 4.00 hr 81.00 8.19 324.00",
+   "normalized_value": "324.00",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    258,
+    699,
+    1824,
+    749
+   ],
+   "raw_text": "14 Event service staff 4.00 hr 81.00 8.19 324.00",
+   "normalized_value": "Event service staff 4.00 hr 2 December 2025 Delivery no. 4927871",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].quantity",
+   "page": 2,
+   "bbox": [
+    260,
+    846,
+    1828,
+    899
+   ],
+   "raw_text": "15 Event service staff 24.00 hr 81.00 8.19 1,944.00",
+   "normalized_value": "81.00",
+   "confidence": 0.738,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    260,
+    846,
+    1828,
+    899
+   ],
+   "raw_text": "15 Event service staff 24.00 hr 81.00 8.19 1,944.00",
+   "normalized_value": "8.19",
+   "confidence": 0.738,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    260,
+    846,
+    1828,
+    899
+   ],
+   "raw_text": "15 Event service staff 24.00 hr 81.00 8.19 1,944.00",
+   "normalized_value": "1944.00",
+   "confidence": 0.738,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    260,
+    846,
+    1828,
+    899
+   ],
+   "raw_text": "15 Event service staff 24.00 hr 81.00 8.19 1,944.00",
+   "normalized_value": "Event service staff 24.00 hr 25 November 2025 Delivery no. 5186048",
+   "confidence": 0.738,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1487,
+    1106,
+    1827,
+    1139
+   ],
+   "raw_text": "2.6% 21,476.80 558.40",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "21476.80",
+    "tax_amount": "558.40"
+   },
+   "confidence": 0.793,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    885,
+    2660,
+    1229,
+    2697
+   ],
+   "raw_text": "IEO4GSWV46000295076595",
+   "normalized_value": "IE04GSWV46000295076595",
+   "confidence": 0.923,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 1,
+   "bbox": [
+    886,
+    2730,
+    1393,
+    2761
+   ],
+   "raw_text": "RF31 8994",
+   "normalized_value": "RF318994",
+   "confidence": 0.751,
+   "extraction_method": "regex:reference"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    886,
+    2698,
+    1096,
+    2729
+   ],
+   "raw_text": "BIC: GSWVIEGK",
+   "normalized_value": "GSWVIEGK",
+   "confidence": 0.996,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    680,
+    1023,
+    1378,
+    1067
+   ],
+   "raw_text": "TOTAL BEFORE VAT € 24,170.05",
+   "normalized_value": "24170.05",
+   "confidence": 0.693,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    680,
+    1023,
+    1378,
+    1067
+   ],
+   "raw_text": "TOTAL BEFORE VAT € 24,170.05",
+   "normalized_value": "24170.05",
+   "confidence": 0.693,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    702,
+    1150,
+    1362,
+    1195
+   ],
+   "raw_text": "AMOUNT DUE € 24,946.60",
+   "normalized_value": "24946.60",
+   "confidence": 0.658,
+   "extraction_method": "label_value ('amount due')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-52f5b59996ad.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 48
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 29
+   }
+  ],
+  "unassigned_segments": 63
+ },
+ "raw_ocr": {
+  "id": "doc-52f5b59996ad",
+  "file": "doc-52f5b59996ad.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Friesland Fods NV. Phone 04 047 0720",
+     "Friesland Fods Email finance@friesland-fods ie",
+     "Europalaan 78 Web www friesland-fods ie",
+     "NL-8911 KH Leeuwarden",
+     "Elsinore Research AG BILLING 1 November 2025 - 30 November",
+     "Accounts Payable PERIOD: 2025",
+     "Austrasse 39 DELIVERY NO. 4745270",
+     "CH-4052 Basel ORDERED ON: 24 November 2025",
+     "CUSTOMER VAT NO : CHE-030.006.295 VAT YOUR ORDER: B-76695",
+     "Leeuwarden; 14 December 2025",
+     "Invoice",
+     "PAYMENT DUE: 13 January 2026",
+     "INVOICE NO 00001",
+     "LINE ITEM QTY: UNIT PRICE VAT % TOTAL",
+     "1 Gruyère cheese 512.30 kg 21.50 2.69 11,014,45",
+     "FRI-412",
+     "29 November 2025 Delivery no. 2092381",
+     "2 Gruyère cheese 36.40 kg 21.50 2.69 782.60",
+     "FRI-412",
+     "22 November 2025 Delivery no. 6159377",
+     "3 Gruyère cheese 0.50 kg 21.50 2.6% 10.75",
+     "FRI-412",
+     "29 November 2025 Delivery no. 7954318",
+     "Office fruit basket 1.00 pc 59.00 2.69 59.00",
+     "FRI-536",
+     "1 December 2025 Delivery no. 7966807",
+     "5 Office fruit basket 48.00 pc 59.00 2.69 2,832.00",
+     "FRI-536",
+     "28 November 2025 Delivery no. 1104548",
+     "Office fruit basket 2.00 pc 59.00 2.6% 118.00",
+     "FRI-536",
+     "28 November 2025 Delivery no. 2427972",
+     "Croissants, pack of 50 40.00 pc 51.50 2.69 2,060.00",
+     "FRI-198",
+     "27 November 2025 Delivery no. 8371312",
+     "8 Croissants, pack of 50 2.00 pc 51.50 2.6% 103.00",
+     "FRI-198",
+     "27 November 2025 Delivery no. 4921385",
+     "Croissants, pack of 50 30.00 pc 51.50 2.6% 1,545.00",
+     "FRI-198",
+     "20 November 2025 Delivery no. 7065477",
+     "10 Mineral water 6 x 1.51 3.00 pc 24.00 2.6% 72.00",
+     "FRI-378",
+     "Friesland Fods N.V. Phone 04 047 0720 ACCOUNT (IBAN): VAT NO. (CH):",
+     "Europalaan 78 Email finance@friesland- IEO4GSWV46000295076595 CHE-618.624.456 VAT",
+     "8911 KH Leeuwarden fods ie BIC: GSWVIEGK",
+     "Web www friesland-fodsie REMITTANCE REFERENCE: RF31 8994",
+     "4791 2232"
+    ],
+    "words": [
+     {
+      "text": "Phone 04 047 0720",
+      "conf": 0.96,
+      "box": [
+       1577,
+       140,
+       1823,
+       176
+      ]
+     },
+     {
+      "text": "Friesland Fods NV.",
+      "conf": 0.912,
+      "box": [
+       945,
+       148,
+       1326,
+       198
+      ]
+     },
+     {
+      "text": "Email finance@friesland-fods ie",
+      "conf": 0.727,
+      "box": [
+       1431,
+       177,
+       1823,
+       213
+      ]
+     },
+     {
+      "text": "Friesland Fods",
+      "conf": 0.573,
+      "box": [
+       291,
+       181,
+       681,
+       245
+      ]
+     },
+     {
+      "text": "Europalaan 78",
+      "conf": 0.897,
+      "box": [
+       950,
+       205,
+       1137,
+       237
+      ]
+     },
+     {
+      "text": "Web www friesland-fods ie",
+      "conf": 0.802,
+      "box": [
+       1496,
+       217,
+       1822,
+       248
+      ]
+     },
+     {
+      "text": "NL-8911 KH Leeuwarden",
+      "conf": 0.79,
+      "box": [
+       950,
+       242,
+       1262,
+       273
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       222,
+       371,
+       551,
+       409
+      ]
+     },
+     {
+      "text": "BILLING",
+      "conf": 1.0,
+      "box": [
+       1045,
+       371,
+       1177,
+       407
+      ]
+     },
+     {
+      "text": "1 November 2025 - 30 November",
+      "conf": 0.693,
+      "box": [
+       1340,
+       364,
+       1805,
+       402
+      ]
+     },
+     {
+      "text": "Accounts Payable",
+      "conf": 1.0,
+      "box": [
+       225,
+       413,
+       478,
+       456
+      ]
+     },
+     {
+      "text": "PERIOD:",
+      "conf": 0.736,
+      "box": [
+       1045,
+       412,
+       1188,
+       448
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 1.0,
+      "box": [
+       1338,
+       409,
+       1416,
+       442
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.771,
+      "box": [
+       225,
+       456,
+       411,
+       493
+      ]
+     },
+     {
+      "text": "DELIVERY NO.",
+      "conf": 0.879,
+      "box": [
+       1045,
+       460,
+       1273,
+       496
+      ]
+     },
+     {
+      "text": "4745270",
+      "conf": 1.0,
+      "box": [
+       1337,
+       458,
+       1467,
+       494
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 1.0,
+      "box": [
+       224,
+       496,
+       439,
+       535
+      ]
+     },
+     {
+      "text": "ORDERED ON:",
+      "conf": 0.999,
+      "box": [
+       1045,
+       510,
+       1282,
+       546
+      ]
+     },
+     {
+      "text": "24 November 2025",
+      "conf": 0.845,
+      "box": [
+       1337,
+       506,
+       1608,
+       542
+      ]
+     },
+     {
+      "text": "CUSTOMER VAT NO : CHE-030.006.295 VAT",
+      "conf": 0.853,
+      "box": [
+       225,
+       542,
+       809,
+       578
+      ]
+     },
+     {
+      "text": "YOUR ORDER:",
+      "conf": 0.98,
+      "box": [
+       1047,
+       556,
+       1282,
+       594
+      ]
+     },
+     {
+      "text": "B-76695",
+      "conf": 0.773,
+      "box": [
+       1339,
+       554,
+       1463,
+       590
+      ]
+     },
+     {
+      "text": "Leeuwarden; 14 December 2025",
+      "conf": 0.741,
+      "box": [
+       1379,
+       714,
+       1832,
+       752
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 0.955,
+      "box": [
+       224,
+       832,
+       426,
+       888
+      ]
+     },
+     {
+      "text": "PAYMENT DUE:",
+      "conf": 0.992,
+      "box": [
+       230,
+       945,
+       475,
+       982
+      ]
+     },
+     {
+      "text": "13 January 2026",
+      "conf": 0.851,
+      "box": [
+       506,
+       942,
+       743,
+       981
+      ]
+     },
+     {
+      "text": "INVOICE NO",
+      "conf": 0.978,
+      "box": [
+       231,
+       996,
+       429,
+       1029
+      ]
+     },
+     {
+      "text": "00001",
+      "conf": 0.809,
+      "box": [
+       506,
+       992,
+       599,
+       1028
+      ]
+     },
+     {
+      "text": "LINE",
+      "conf": 0.999,
+      "box": [
+       248,
+       1116,
+       327,
+       1152
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 0.762,
+      "box": [
+       358,
+       1117,
+       438,
+       1148
+      ]
+     },
+     {
+      "text": "QTY:",
+      "conf": 0.438,
+      "box": [
+       1168,
+       1107,
+       1245,
+       1147
+      ]
+     },
+     {
+      "text": "UNIT PRICE",
+      "conf": 0.999,
+      "box": [
+       1301,
+       1104,
+       1483,
+       1140
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.999,
+      "box": [
+       1525,
+       1102,
+       1627,
+       1138
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 1.0,
+      "box": [
+       1707,
+       1100,
+       1816,
+       1136
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       254,
+       1191,
+       270,
+       1214
+      ]
+     },
+     {
+      "text": "Gruyère cheese",
+      "conf": 0.995,
+      "box": [
+       357,
+       1182,
+       583,
+       1222
+      ]
+     },
+     {
+      "text": "512.30 kg",
+      "conf": 0.881,
+      "box": [
+       1102,
+       1175,
+       1247,
+       1216
+      ]
+     },
+     {
+      "text": "21.50",
+      "conf": 0.999,
+      "box": [
+       1397,
+       1173,
+       1485,
+       1209
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.475,
+      "box": [
+       1549,
+       1172,
+       1626,
+       1205
+      ]
+     },
+     {
+      "text": "11,014,45",
+      "conf": 0.445,
+      "box": [
+       1675,
+       1168,
+       1819,
+       1210
+      ]
+     },
+     {
+      "text": "FRI-412",
+      "conf": 0.997,
+      "box": [
+       358,
+       1224,
+       458,
+       1251
+      ]
+     },
+     {
+      "text": "29 November 2025",
+      "conf": 0.996,
+      "box": [
+       249,
+       1270,
+       465,
+       1299
+      ]
+     },
+     {
+      "text": "Delivery no. 2092381",
+      "conf": 0.988,
+      "box": [
+       477,
+       1264,
+       716,
+       1303
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       254,
+       1335,
+       272,
+       1362
+      ]
+     },
+     {
+      "text": "Gruyère cheese",
+      "conf": 0.999,
+      "box": [
+       360,
+       1328,
+       583,
+       1369
+      ]
+     },
+     {
+      "text": "36.40 kg",
+      "conf": 0.995,
+      "box": [
+       1120,
+       1321,
+       1247,
+       1362
+      ]
+     },
+     {
+      "text": "21.50",
+      "conf": 0.809,
+      "box": [
+       1399,
+       1319,
+       1485,
+       1355
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.502,
+      "box": [
+       1548,
+       1317,
+       1629,
+       1353
+      ]
+     },
+     {
+      "text": "782.60",
+      "conf": 0.999,
+      "box": [
+       1718,
+       1316,
+       1820,
+       1349
+      ]
+     },
+     {
+      "text": "FRI-412",
+      "conf": 0.993,
+      "box": [
+       361,
+       1370,
+       461,
+       1397
+      ]
+     },
+     {
+      "text": "22 November 2025",
+      "conf": 0.988,
+      "box": [
+       251,
+       1417,
+       465,
+       1449
+      ]
+     },
+     {
+      "text": "Delivery no. 6159377",
+      "conf": 0.986,
+      "box": [
+       479,
+       1416,
+       714,
+       1448
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       254,
+       1481,
+       275,
+       1508
+      ]
+     },
+     {
+      "text": "Gruyère cheese",
+      "conf": 0.985,
+      "box": [
+       362,
+       1475,
+       586,
+       1517
+      ]
+     },
+     {
+      "text": "0.50 kg",
+      "conf": 0.997,
+      "box": [
+       1139,
+       1468,
+       1250,
+       1510
+      ]
+     },
+     {
+      "text": "21.50",
+      "conf": 0.999,
+      "box": [
+       1402,
+       1469,
+       1486,
+       1502
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.671,
+      "box": [
+       1550,
+       1465,
+       1631,
+       1501
+      ]
+     },
+     {
+      "text": "10.75",
+      "conf": 0.998,
+      "box": [
+       1735,
+       1463,
+       1821,
+       1499
+      ]
+     },
+     {
+      "text": "FRI-412",
+      "conf": 0.79,
+      "box": [
+       363,
+       1517,
+       463,
+       1546
+      ]
+     },
+     {
+      "text": "29 November 2025",
+      "conf": 1.0,
+      "box": [
+       253,
+       1563,
+       468,
+       1595
+      ]
+     },
+     {
+      "text": "Delivery no. 7954318",
+      "conf": 0.909,
+      "box": [
+       481,
+       1562,
+       719,
+       1594
+      ]
+     },
+     {
+      "text": "Office fruit basket",
+      "conf": 0.691,
+      "box": [
+       362,
+       1623,
+       608,
+       1659
+      ]
+     },
+     {
+      "text": "1.00 pc",
+      "conf": 0.612,
+      "box": [
+       1141,
+       1616,
+       1250,
+       1652
+      ]
+     },
+     {
+      "text": "59.00",
+      "conf": 0.996,
+      "box": [
+       1402,
+       1615,
+       1486,
+       1644
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.625,
+      "box": [
+       1553,
+       1613,
+       1630,
+       1646
+      ]
+     },
+     {
+      "text": "59.00",
+      "conf": 0.995,
+      "box": [
+       1737,
+       1609,
+       1823,
+       1645
+      ]
+     },
+     {
+      "text": "FRI-536",
+      "conf": 0.753,
+      "box": [
+       363,
+       1663,
+       465,
+       1694
+      ]
+     },
+     {
+      "text": "1 December 2025",
+      "conf": 0.964,
+      "box": [
+       256,
+       1713,
+       456,
+       1742
+      ]
+     },
+     {
+      "text": "Delivery no. 7966807",
+      "conf": 0.691,
+      "box": [
+       468,
+       1707,
+       704,
+       1744
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       256,
+       1775,
+       280,
+       1804
+      ]
+     },
+     {
+      "text": "Office fruit basket",
+      "conf": 0.99,
+      "box": [
+       364,
+       1769,
+       612,
+       1807
+      ]
+     },
+     {
+      "text": "48.00 pc",
+      "conf": 0.792,
+      "box": [
+       1125,
+       1762,
+       1252,
+       1803
+      ]
+     },
+     {
+      "text": "59.00",
+      "conf": 0.91,
+      "box": [
+       1404,
+       1760,
+       1487,
+       1796
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.375,
+      "box": [
+       1555,
+       1759,
+       1633,
+       1792
+      ]
+     },
+     {
+      "text": "2,832.00",
+      "conf": 0.798,
+      "box": [
+       1697,
+       1759,
+       1824,
+       1792
+      ]
+     },
+     {
+      "text": "FRI-536",
+      "conf": 0.999,
+      "box": [
+       365,
+       1811,
+       465,
+       1840
+      ]
+     },
+     {
+      "text": "28 November 2025",
+      "conf": 0.931,
+      "box": [
+       256,
+       1857,
+       470,
+       1886
+      ]
+     },
+     {
+      "text": "Delivery no. 1104548",
+      "conf": 0.812,
+      "box": [
+       482,
+       1853,
+       720,
+       1890
+      ]
+     },
+     {
+      "text": "Office fruit basket",
+      "conf": 0.932,
+      "box": [
+       367,
+       1915,
+       615,
+       1953
+      ]
+     },
+     {
+      "text": "2.00 pc",
+      "conf": 0.995,
+      "box": [
+       1143,
+       1911,
+       1254,
+       1949
+      ]
+     },
+     {
+      "text": "59.00",
+      "conf": 0.996,
+      "box": [
+       1404,
+       1906,
+       1492,
+       1942
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.56,
+      "box": [
+       1555,
+       1907,
+       1635,
+       1939
+      ]
+     },
+     {
+      "text": "118.00",
+      "conf": 0.998,
+      "box": [
+       1726,
+       1904,
+       1828,
+       1940
+      ]
+     },
+     {
+      "text": "FRI-536",
+      "conf": 0.739,
+      "box": [
+       368,
+       1957,
+       465,
+       1987
+      ]
+     },
+     {
+      "text": "28 November 2025",
+      "conf": 0.99,
+      "box": [
+       258,
+       2004,
+       472,
+       2036
+      ]
+     },
+     {
+      "text": "Delivery no. 2427972",
+      "conf": 0.774,
+      "box": [
+       486,
+       2003,
+       723,
+       2035
+      ]
+     },
+     {
+      "text": "Croissants, pack of 50",
+      "conf": 0.887,
+      "box": [
+       366,
+       2062,
+       679,
+       2104
+      ]
+     },
+     {
+      "text": "40.00 pc",
+      "conf": 0.924,
+      "box": [
+       1127,
+       2057,
+       1254,
+       2093
+      ]
+     },
+     {
+      "text": "51.50",
+      "conf": 0.998,
+      "box": [
+       1407,
+       2056,
+       1491,
+       2089
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.885,
+      "box": [
+       1557,
+       2052,
+       1636,
+       2088
+      ]
+     },
+     {
+      "text": "2,060.00",
+      "conf": 0.637,
+      "box": [
+       1698,
+       2050,
+       1828,
+       2086
+      ]
+     },
+     {
+      "text": "FRI-198",
+      "conf": 0.899,
+      "box": [
+       370,
+       2104,
+       468,
+       2133
+      ]
+     },
+     {
+      "text": "27 November 2025",
+      "conf": 0.879,
+      "box": [
+       258,
+       2152,
+       472,
+       2181
+      ]
+     },
+     {
+      "text": "Delivery no. 8371312",
+      "conf": 0.901,
+      "box": [
+       486,
+       2147,
+       724,
+       2185
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       261,
+       2217,
+       281,
+       2244
+      ]
+     },
+     {
+      "text": "Croissants, pack of 50",
+      "conf": 0.965,
+      "box": [
+       368,
+       2210,
+       681,
+       2249
+      ]
+     },
+     {
+      "text": "2.00 pc",
+      "conf": 0.995,
+      "box": [
+       1146,
+       2205,
+       1257,
+       2243
+      ]
+     },
+     {
+      "text": "51.50",
+      "conf": 1.0,
+      "box": [
+       1408,
+       2201,
+       1494,
+       2237
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.88,
+      "box": [
+       1557,
+       2201,
+       1638,
+       2237
+      ]
+     },
+     {
+      "text": "103.00",
+      "conf": 0.953,
+      "box": [
+       1727,
+       2200,
+       1829,
+       2233
+      ]
+     },
+     {
+      "text": "FRI-198",
+      "conf": 1.0,
+      "box": [
+       370,
+       2252,
+       470,
+       2281
+      ]
+     },
+     {
+      "text": "27 November 2025",
+      "conf": 0.871,
+      "box": [
+       260,
+       2300,
+       474,
+       2327
+      ]
+     },
+     {
+      "text": "Delivery no. 4921385",
+      "conf": 0.779,
+      "box": [
+       487,
+       2295,
+       727,
+       2331
+      ]
+     },
+     {
+      "text": "Croissants, pack of 50",
+      "conf": 0.928,
+      "box": [
+       371,
+       2356,
+       681,
+       2397
+      ]
+     },
+     {
+      "text": "30.00 pc",
+      "conf": 0.922,
+      "box": [
+       1132,
+       2352,
+       1259,
+       2390
+      ]
+     },
+     {
+      "text": "51.50",
+      "conf": 0.869,
+      "box": [
+       1408,
+       2347,
+       1496,
+       2383
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.816,
+      "box": [
+       1559,
+       2347,
+       1640,
+       2383
+      ]
+     },
+     {
+      "text": "1,545.00",
+      "conf": 0.909,
+      "box": [
+       1701,
+       2345,
+       1830,
+       2383
+      ]
+     },
+     {
+      "text": "FRI-198",
+      "conf": 1.0,
+      "box": [
+       372,
+       2398,
+       472,
+       2428
+      ]
+     },
+     {
+      "text": "20 November 2025",
+      "conf": 0.955,
+      "box": [
+       260,
+       2446,
+       474,
+       2475
+      ]
+     },
+     {
+      "text": "Delivery no. 7065477",
+      "conf": 0.752,
+      "box": [
+       489,
+       2441,
+       727,
+       2477
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.607,
+      "box": [
+       264,
+       2507,
+       306,
+       2543
+      ]
+     },
+     {
+      "text": "Mineral water 6 x 1.51",
+      "conf": 0.457,
+      "box": [
+       373,
+       2502,
+       680,
+       2539
+      ]
+     },
+     {
+      "text": "3.00 pc",
+      "conf": 0.887,
+      "box": [
+       1150,
+       2498,
+       1261,
+       2538
+      ]
+     },
+     {
+      "text": "24.00",
+      "conf": 0.793,
+      "box": [
+       1412,
+       2497,
+       1495,
+       2530
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.748,
+      "box": [
+       1561,
+       2493,
+       1640,
+       2529
+      ]
+     },
+     {
+      "text": "72.00",
+      "conf": 0.999,
+      "box": [
+       1747,
+       2494,
+       1831,
+       2526
+      ]
+     },
+     {
+      "text": "FRI-378",
+      "conf": 0.994,
+      "box": [
+       372,
+       2545,
+       472,
+       2574
+      ]
+     },
+     {
+      "text": "Friesland Fods N.V.",
+      "conf": 0.625,
+      "box": [
+       246,
+       2638,
+       479,
+       2667
+      ]
+     },
+     {
+      "text": "Phone 04 047 0720",
+      "conf": 0.997,
+      "box": [
+       536,
+       2634,
+       769,
+       2666
+      ]
+     },
+     {
+      "text": "ACCOUNT (IBAN):",
+      "conf": 0.997,
+      "box": [
+       886,
+       2631,
+       1128,
+       2663
+      ]
+     },
+     {
+      "text": "VAT NO. (CH):",
+      "conf": 0.962,
+      "box": [
+       1460,
+       2625,
+       1646,
+       2656
+      ]
+     },
+     {
+      "text": "Europalaan 78",
+      "conf": 0.727,
+      "box": [
+       245,
+       2669,
+       425,
+       2705
+      ]
+     },
+     {
+      "text": "Email finance@friesland-",
+      "conf": 0.924,
+      "box": [
+       537,
+       2666,
+       831,
+       2699
+      ]
+     },
+     {
+      "text": "IEO4GSWV46000295076595",
+      "conf": 0.923,
+      "box": [
+       885,
+       2660,
+       1229,
+       2697
+      ]
+     },
+     {
+      "text": "CHE-618.624.456 VAT",
+      "conf": 0.925,
+      "box": [
+       1460,
+       2659,
+       1728,
+       2688
+      ]
+     },
+     {
+      "text": "8911 KH Leeuwarden",
+      "conf": 0.817,
+      "box": [
+       246,
+       2704,
+       504,
+       2734
+      ]
+     },
+     {
+      "text": "fods ie",
+      "conf": 0.988,
+      "box": [
+       534,
+       2702,
+       621,
+       2731
+      ]
+     },
+     {
+      "text": "BIC: GSWVIEGK",
+      "conf": 0.996,
+      "box": [
+       886,
+       2698,
+       1096,
+       2729
+      ]
+     },
+     {
+      "text": "Web www friesland-fodsie",
+      "conf": 0.996,
+      "box": [
+       539,
+       2734,
+       849,
+       2766
+      ]
+     },
+     {
+      "text": "REMITTANCE REFERENCE: RF31 8994",
+      "conf": 0.751,
+      "box": [
+       886,
+       2730,
+       1393,
+       2761
+      ]
+     },
+     {
+      "text": "4791 2232",
+      "conf": 0.995,
+      "box": [
+       886,
+       2766,
+       1018,
+       2795
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "LINE ITEM QTY. UNIT PRICE VAT % TOTAL",
+     "22 November 2025 Delivery no. 2354209",
+     "11 Mineral water 6 x 1.51 120.00 pc 24.00 2.6% 2,880.00",
+     "FRI-378",
+     "27 November 2025 Delivery no. 8013502",
+     "12 Event service staff 0.25 hr 81.00 8.19 20.25",
+     "FRI-158",
+     "25 November 2025 Delivery no. 7364854",
+     "13 Event service staff 5.00 hr 81.00 8.19 405.00",
+     "FRI-158",
+     "26 November 2025 Delivery no. 4166618",
+     "14 Event service staff 4.00 hr 81.00 8.19 324.00",
+     "FRI-158",
+     "2 December 2025 Delivery no. 4927871",
+     "15 Event service staff 24.00 hr 81.00 8.19 1,944.00",
+     "FRI-158",
+     "25 November 2025 Delivery no. 5186048",
+     "TOTAL BEFORE VAT € 24,170.05 TAX SUMMARY",
+     "VAT % NET TAX",
+     "TAX 776.55",
+     "2.6% 21,476.80 558.40",
+     "AMOUNT DUE € 24,946.60 8.19 2,693.25 218.15",
+     "Payable within 30 days.",
+     "We appreciate your business",
+     "Friesland Fods N.V. Phone 04 047 0720 ACCOUNT (IBAN): VAT NO (CH):",
+     "Europalaan 78 Email finance@friesland - IEO4GSWV46000295076595 CHE-618.624.456 VAT",
+     "8911 KH Leeuwarden fods ie BIC: GSWVIEGK",
+     "Web www friesland-fodsie REMITTANCE REFERENCE: RF31 8994",
+     "4791 2232"
+    ],
+    "words": [
+     {
+      "text": "LINE",
+      "conf": 0.999,
+      "box": [
+       250,
+       161,
+       329,
+       197
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 1.0,
+      "box": [
+       358,
+       162,
+       440,
+       193
+      ]
+     },
+     {
+      "text": "QTY.",
+      "conf": 0.777,
+      "box": [
+       1169,
+       149,
+       1244,
+       189
+      ]
+     },
+     {
+      "text": "UNIT PRICE",
+      "conf": 0.998,
+      "box": [
+       1303,
+       147,
+       1485,
+       183
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.998,
+      "box": [
+       1527,
+       145,
+       1627,
+       181
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 1.0,
+      "box": [
+       1711,
+       144,
+       1818,
+       177
+      ]
+     },
+     {
+      "text": "22 November 2025",
+      "conf": 0.998,
+      "box": [
+       251,
+       214,
+       465,
+       245
+      ]
+     },
+     {
+      "text": "Delivery no. 2354209",
+      "conf": 0.807,
+      "box": [
+       478,
+       209,
+       718,
+       245
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.999,
+      "box": [
+       253,
+       278,
+       289,
+       310
+      ]
+     },
+     {
+      "text": "Mineral water 6 x 1.51",
+      "conf": 0.432,
+      "box": [
+       362,
+       273,
+       667,
+       309
+      ]
+     },
+     {
+      "text": "120.00 pc",
+      "conf": 0.685,
+      "box": [
+       1104,
+       266,
+       1250,
+       304
+      ]
+     },
+     {
+      "text": "24.00",
+      "conf": 0.986,
+      "box": [
+       1399,
+       261,
+       1487,
+       297
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.527,
+      "box": [
+       1550,
+       259,
+       1631,
+       295
+      ]
+     },
+     {
+      "text": "2,880.00",
+      "conf": 0.987,
+      "box": [
+       1692,
+       259,
+       1821,
+       295
+      ]
+     },
+     {
+      "text": "FRI-378",
+      "conf": 0.633,
+      "box": [
+       363,
+       315,
+       463,
+       344
+      ]
+     },
+     {
+      "text": "27 November 2025",
+      "conf": 0.956,
+      "box": [
+       253,
+       361,
+       468,
+       392
+      ]
+     },
+     {
+      "text": "Delivery no. 8013502",
+      "conf": 0.864,
+      "box": [
+       479,
+       357,
+       720,
+       394
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       253,
+       425,
+       296,
+       456
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.978,
+      "box": [
+       364,
+       418,
+       619,
+       455
+      ]
+     },
+     {
+      "text": "0.25 hr",
+      "conf": 0.849,
+      "box": [
+       1144,
+       413,
+       1249,
+       445
+      ]
+     },
+     {
+      "text": "81.00",
+      "conf": 0.688,
+      "box": [
+       1402,
+       409,
+       1489,
+       442
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.619,
+      "box": [
+       1552,
+       405,
+       1631,
+       441
+      ]
+     },
+     {
+      "text": "20.25",
+      "conf": 0.959,
+      "box": [
+       1737,
+       403,
+       1823,
+       439
+      ]
+     },
+     {
+      "text": "FRI-158",
+      "conf": 0.86,
+      "box": [
+       363,
+       461,
+       465,
+       490
+      ]
+     },
+     {
+      "text": "25 November 2025",
+      "conf": 0.927,
+      "box": [
+       253,
+       509,
+       470,
+       538
+      ]
+     },
+     {
+      "text": "Delivery no. 7364854",
+      "conf": 0.991,
+      "box": [
+       483,
+       507,
+       719,
+       539
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       255,
+       570,
+       299,
+       606
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.952,
+      "box": [
+       364,
+       565,
+       623,
+       603
+      ]
+     },
+     {
+      "text": "5.00 hr",
+      "conf": 0.975,
+      "box": [
+       1149,
+       559,
+       1251,
+       591
+      ]
+     },
+     {
+      "text": "81.00",
+      "conf": 0.605,
+      "box": [
+       1401,
+       556,
+       1490,
+       592
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.924,
+      "box": [
+       1552,
+       554,
+       1634,
+       590
+      ]
+     },
+     {
+      "text": "405.00",
+      "conf": 0.961,
+      "box": [
+       1722,
+       553,
+       1824,
+       586
+      ]
+     },
+     {
+      "text": "FRI-158",
+      "conf": 0.906,
+      "box": [
+       365,
+       607,
+       465,
+       637
+      ]
+     },
+     {
+      "text": "26 November 2025",
+      "conf": 0.976,
+      "box": [
+       256,
+       655,
+       470,
+       685
+      ]
+     },
+     {
+      "text": "Delivery no. 4166618",
+      "conf": 0.897,
+      "box": [
+       483,
+       653,
+       721,
+       685
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       258,
+       717,
+       298,
+       748
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.843,
+      "box": [
+       367,
+       711,
+       625,
+       749
+      ]
+     },
+     {
+      "text": "4.00 hr",
+      "conf": 0.672,
+      "box": [
+       1151,
+       706,
+       1253,
+       739
+      ]
+     },
+     {
+      "text": "81.00",
+      "conf": 0.955,
+      "box": [
+       1404,
+       702,
+       1492,
+       738
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.937,
+      "box": [
+       1555,
+       701,
+       1633,
+       733
+      ]
+     },
+     {
+      "text": "324.00",
+      "conf": 0.992,
+      "box": [
+       1724,
+       699,
+       1824,
+       730
+      ]
+     },
+     {
+      "text": "FRI-158",
+      "conf": 0.999,
+      "box": [
+       368,
+       756,
+       468,
+       783
+      ]
+     },
+     {
+      "text": "2 December 2025",
+      "conf": 0.927,
+      "box": [
+       258,
+       803,
+       458,
+       834
+      ]
+     },
+     {
+      "text": "Delivery no. 4927871",
+      "conf": 0.996,
+      "box": [
+       471,
+       798,
+       708,
+       835
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.998,
+      "box": [
+       260,
+       866,
+       301,
+       899
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.738,
+      "box": [
+       369,
+       860,
+       626,
+       897
+      ]
+     },
+     {
+      "text": "24.00 hr",
+      "conf": 0.914,
+      "box": [
+       1135,
+       854,
+       1256,
+       886
+      ]
+     },
+     {
+      "text": "81.00",
+      "conf": 0.991,
+      "box": [
+       1407,
+       850,
+       1493,
+       883
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.939,
+      "box": [
+       1558,
+       850,
+       1635,
+       881
+      ]
+     },
+     {
+      "text": "1,944.00",
+      "conf": 0.997,
+      "box": [
+       1701,
+       846,
+       1828,
+       884
+      ]
+     },
+     {
+      "text": "FRI-158",
+      "conf": 0.849,
+      "box": [
+       370,
+       902,
+       470,
+       931
+      ]
+     },
+     {
+      "text": "25 November 2025",
+      "conf": 0.745,
+      "box": [
+       260,
+       949,
+       474,
+       981
+      ]
+     },
+     {
+      "text": "Delivery no. 5186048",
+      "conf": 0.955,
+      "box": [
+       487,
+       945,
+       727,
+       981
+      ]
+     },
+     {
+      "text": "TOTAL BEFORE VAT",
+      "conf": 0.93,
+      "box": [
+       680,
+       1029,
+       980,
+       1067
+      ]
+     },
+     {
+      "text": "€ 24,170.05",
+      "conf": 0.693,
+      "box": [
+       1207,
+       1023,
+       1378,
+       1064
+      ]
+     },
+     {
+      "text": "TAX SUMMARY",
+      "conf": 0.996,
+      "box": [
+       1448,
+       1012,
+       1651,
+       1044
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.999,
+      "box": [
+       1469,
+       1064,
+       1553,
+       1093
+      ]
+     },
+     {
+      "text": "NET",
+      "conf": 0.997,
+      "box": [
+       1648,
+       1061,
+       1709,
+       1093
+      ]
+     },
+     {
+      "text": "TAX",
+      "conf": 0.999,
+      "box": [
+       1770,
+       1062,
+       1827,
+       1089
+      ]
+     },
+     {
+      "text": "TAX",
+      "conf": 0.999,
+      "box": [
+       682,
+       1088,
+       747,
+       1124
+      ]
+     },
+     {
+      "text": "776.55",
+      "conf": 0.975,
+      "box": [
+       1277,
+       1083,
+       1379,
+       1116
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.793,
+      "box": [
+       1487,
+       1110,
+       1555,
+       1139
+      ]
+     },
+     {
+      "text": "21,476.80",
+      "conf": 0.893,
+      "box": [
+       1585,
+       1106,
+       1708,
+       1139
+      ]
+     },
+     {
+      "text": "558.40",
+      "conf": 0.889,
+      "box": [
+       1740,
+       1108,
+       1827,
+       1137
+      ]
+     },
+     {
+      "text": "AMOUNT DUE",
+      "conf": 0.695,
+      "box": [
+       702,
+       1154,
+       941,
+       1195
+      ]
+     },
+     {
+      "text": "€ 24,946.60",
+      "conf": 0.658,
+      "box": [
+       1171,
+       1150,
+       1362,
+       1193
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.977,
+      "box": [
+       1487,
+       1156,
+       1555,
+       1185
+      ]
+     },
+     {
+      "text": "2,693.25",
+      "conf": 0.989,
+      "box": [
+       1601,
+       1153,
+       1708,
+       1185
+      ]
+     },
+     {
+      "text": "218.15",
+      "conf": 1.0,
+      "box": [
+       1740,
+       1151,
+       1827,
+       1180
+      ]
+     },
+     {
+      "text": "Payable within 30 days.",
+      "conf": 0.891,
+      "box": [
+       245,
+       1278,
+       570,
+       1320
+      ]
+     },
+     {
+      "text": "We appreciate your business",
+      "conf": 0.98,
+      "box": [
+       248,
+       1358,
+       649,
+       1401
+      ]
+     },
+     {
+      "text": "Friesland Fods N.V.",
+      "conf": 0.74,
+      "box": [
+       262,
+       2625,
+       495,
+       2656
+      ]
+     },
+     {
+      "text": "Phone 04 047 0720",
+      "conf": 0.801,
+      "box": [
+       553,
+       2622,
+       787,
+       2651
+      ]
+     },
+     {
+      "text": "ACCOUNT (IBAN):",
+      "conf": 0.657,
+      "box": [
+       902,
+       2618,
+       1144,
+       2649
+      ]
+     },
+     {
+      "text": "VAT NO",
+      "conf": 0.743,
+      "box": [
+       1475,
+       2611,
+       1580,
+       2640
+      ]
+     },
+     {
+      "text": "(CH):",
+      "conf": 0.98,
+      "box": [
+       1590,
+       2611,
+       1665,
+       2642
+      ]
+     },
+     {
+      "text": "Europalaan 78",
+      "conf": 0.915,
+      "box": [
+       265,
+       2659,
+       440,
+       2692
+      ]
+     },
+     {
+      "text": "Email finance@friesland -",
+      "conf": 0.834,
+      "box": [
+       552,
+       2651,
+       850,
+       2689
+      ]
+     },
+     {
+      "text": "IEO4GSWV46000295076595",
+      "conf": 0.66,
+      "box": [
+       901,
+       2646,
+       1246,
+       2684
+      ]
+     },
+     {
+      "text": "CHE-618.624.456 VAT",
+      "conf": 0.954,
+      "box": [
+       1475,
+       2643,
+       1744,
+       2674
+      ]
+     },
+     {
+      "text": "8911 KH Leeuwarden",
+      "conf": 0.998,
+      "box": [
+       262,
+       2693,
+       520,
+       2722
+      ]
+     },
+     {
+      "text": "fods ie",
+      "conf": 0.591,
+      "box": [
+       553,
+       2691,
+       637,
+       2720
+      ]
+     },
+     {
+      "text": "BIC: GSWVIEGK",
+      "conf": 0.926,
+      "box": [
+       903,
+       2681,
+       1113,
+       2717
+      ]
+     },
+     {
+      "text": "Web www friesland-fodsie",
+      "conf": 0.802,
+      "box": [
+       555,
+       2723,
+       867,
+       2752
+      ]
+     },
+     {
+      "text": "REMITTANCE REFERENCE: RF31 8994",
+      "conf": 0.957,
+      "box": [
+       903,
+       2713,
+       1410,
+       2751
+      ]
+     },
+     {
+      "text": "4791 2232",
+      "conf": 0.699,
+      "box": [
+       904,
+       2755,
+       1034,
+       2782
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

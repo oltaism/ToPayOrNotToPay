@@ -1,0 +1,2932 @@
+{
+ "document": {
+  "id": "doc-de6a04985249",
+  "file": "doc-de6a04985249.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00130",
+  "issue_date": null,
+  "due_date": "2025-12-21",
+  "order_date": "2025-10-24",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "C. Stucki"
+ },
+ "supplier": {
+  "name": "Weber Kunststoffe AG",
+  "address": {
+   "street": "Thurgauerstrasse 77",
+   "postal_code": "8048",
+   "city": "Zürich",
+   "country": "CH"
+  },
+  "phone": "040 459 91 13",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-529.124.137",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "zH. Finanzabteilung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "WEB-545",
+   "description": "Rundstahl S235JR, 0 40 mm",
+   "quantity": "2.5",
+   "unit": "kg",
+   "unit_price": "2.30",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "5.75",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "87571-8",
+     "date": "2025-11-19"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "WEB-545",
+   "description": "Rundstahl S235JR,040 mm",
+   "quantity": "2480",
+   "unit": "kg",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2.30",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "68457-2",
+     "date": "2025-11-20"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "WEB-939",
+   "description": "Messingstange CuZn39Pb3, 0 20 mm 250 Meter",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "14.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "609244",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "WEB-939",
+   "description": "Messingstange CuZn39Pb3,0 20 mm 3 Meter",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "14.50",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "43.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "45017-9",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "WEB-939",
+   "description": "Messingstange CuZn39Pb3, 0 20 mm 250 Meter",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "14.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "WEB-756",
+   "description": "Aluminiumplatte EN AW-5083",
+   "quantity": "236.8",
+   "unit": "kg",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "12.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "WEB-756",
+   "description": "Aluminiumplatte EN AW-5083",
+   "quantity": "12.5",
+   "unit": "kg",
+   "unit_price": "12.50",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "156.25",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "84824-2",
+     "date": "2025-11-20"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "WEB-963",
+   "description": "Zuschnitt auf Mass A = MwSt 8.1 %",
+   "quantity": "1",
+   "unit": "Psch",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "120.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "16239.50",
+   "tax_amount": "1315.40"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "16239.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1315.40",
+  "total_including_tax": "17554.90",
+  "amount_paid": null,
+  "amount_due": "17554.90"
+ },
+ "payment": {
+  "terms": "Zahlbar innert 30 Tagen netto.",
+  "iban": "CH5731967133140805166",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Weber Kunststotte AG",
+  "reference": "025386538100299926883259906",
+  "additional_information": "Rechnung 00130",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH5731967133140805166",
+   "creditor": {
+    "name": "Weber Kunststoffe AG",
+    "street": "Thurgauerstrasse",
+    "house_number": "77",
+    "postal_code": "8048",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "amount": "17554.90",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "025386538100299926883259906",
+   "message": "Rechnung 00130",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "64238-8",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "87571-8",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "68457-2",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T040 459 91 13",
+   "page": 1,
+   "bbox": [
+    195,
+    266,
+    457,
+    304
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag Wir verrechnen Ihnen:",
+   "page": 1,
+   "bbox": [
+    186,
+    1355,
+    1091,
+    1410
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Anzahl Einh. Einzelpreis MwSt.",
+   "page": 1,
+   "bbox": [
+    1100,
+    1461,
+    1727,
+    1529
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 30 Tagen netto.",
+   "page": 2,
+   "bbox": [
+    181,
+    525,
+    699,
+    580
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag.",
+   "page": 2,
+   "bbox": [
+    180,
+    685,
+    703,
+    742
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstandist Zurich.",
+   "page": 2,
+   "bbox": [
+    180,
+    774,
+    493,
+    806
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "document",
+    "message": "UID CHE-529.124.137 fails its mod-11 check digit"
+   },
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-Mail office@weber-kunststoffe ch"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 8 line amounts add up to 369.30, the subtotal shows 16239.50",
+    "candidates": [
+     "16239.50",
+     "369.30"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1070,
+    577,
+    1453,
+    619
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.776,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1065,
+    619,
+    1420,
+    679
+   ],
+   "raw_text": "zH. Finanzabteilung",
+   "normalized_value": "zH. Finanzabteilung",
+   "confidence": 0.743,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1069,
+    679,
+    1298,
+    722
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.934,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1068,
+    730,
+    1334,
+    770
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.875,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1068,
+    730,
+    1334,
+    770
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.875,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1068,
+    730,
+    1334,
+    770
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.875,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1554,
+    1188,
+    1808,
+    1286
+   ],
+   "raw_text": "Rechnung Nr. 00130",
+   "normalized_value": "00130",
+   "confidence": 0.97,
+   "extraction_method": "label_value ('rechnung nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 2,
+   "bbox": [
+    181,
+    595,
+    1831,
+    652
+   ],
+   "raw_text": "Bitte überweisen Sie CHF 17'554.90 bis 21.12.25 auf unser Konto CH57 3196 7133 1408 0516 6.",
+   "normalized_value": "2025-12-21",
+   "confidence": 0.85,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    218,
+    1178,
+    502,
+    1273
+   ],
+   "raw_text": "Auftragsdatum 24.10.25",
+   "normalized_value": "2025-10-24",
+   "confidence": 0.997,
+   "extraction_method": "label_value:date_dmy ('auftragsdatum')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    1050,
+    1184,
+    1434,
+    1279
+   ],
+   "raw_text": "Ihr Ansprechpartner C. Stucki",
+   "normalized_value": "C. Stucki",
+   "confidence": 0.729,
+   "extraction_method": "label_value ('ihr ansprechpartner')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    624,
+    1182,
+    926,
+    1275
+   ],
+   "raw_text": "64238-8",
+   "normalized_value": "64238-8",
+   "confidence": 0.626,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    202,
+    1641,
+    699,
+    1682
+   ],
+   "raw_text": "87571-8",
+   "normalized_value": "87571-8",
+   "confidence": 0.79,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    200,
+    1769,
+    697,
+    1809
+   ],
+   "raw_text": "68457-2",
+   "normalized_value": "68457-2",
+   "confidence": 0.705,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1261,
+    283,
+    1737,
+    332
+   ],
+   "raw_text": "Weber Kunststoffe AG",
+   "normalized_value": "Weber Kunststoffe AG",
+   "confidence": 0.923,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    195,
+    266,
+    457,
+    304
+   ],
+   "raw_text": "T040 459 91 13",
+   "normalized_value": "040 459 91 13",
+   "confidence": 0.606,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1202,
+    442,
+    1736,
+    487
+   ],
+   "raw_text": "CHE-529.124.137",
+   "normalized_value": "CHE-529.124.137",
+   "confidence": 0.94,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Thurgauerstrasse 77",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "8048",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Zürich",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    202,
+    1641,
+    699,
+    1682
+   ],
+   "raw_text": "19.11.25 Lieferschein-Nr. 87571-8",
+   "normalized_value": {
+    "number": "87571-8",
+    "date": "2025-11-19"
+   },
+   "confidence": 0.79,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    200,
+    1769,
+    697,
+    1809
+   ],
+   "raw_text": "20.11.25 Lieferschein-Nr. 68457-2",
+   "normalized_value": {
+    "number": "68457-2",
+    "date": "2025-11-20"
+   },
+   "confidence": 0.705,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    199,
+    1900,
+    694,
+    1936
+   ],
+   "raw_text": "1711.25 Lieferschein-Nr. 609244",
+   "normalized_value": {
+    "number": "609244",
+    "date": null
+   },
+   "confidence": 0.743,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    199,
+    2029,
+    695,
+    2068
+   ],
+   "raw_text": "2111 25 Lieferschein-Nr. 45017-9",
+   "normalized_value": {
+    "number": "45017-9",
+    "date": null
+   },
+   "confidence": 0.495,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    194,
+    2415,
+    691,
+    2456
+   ],
+   "raw_text": "20.11.25 Lieferschein-Nr. 84824-2",
+   "normalized_value": {
+    "number": "84824-2",
+    "date": "2025-11-20"
+   },
+   "confidence": 0.856,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    202,
+    1581,
+    1889,
+    1639
+   ],
+   "raw_text": "WEB-545 Rundstahl S235JR, 0 40 mm 2.5 kg 2.30 A 5.75",
+   "normalized_value": "2.5",
+   "confidence": 0.643,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    202,
+    1581,
+    1889,
+    1639
+   ],
+   "raw_text": "WEB-545 Rundstahl S235JR, 0 40 mm 2.5 kg 2.30 A 5.75",
+   "normalized_value": "2.30",
+   "confidence": 0.643,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    202,
+    1581,
+    1889,
+    1639
+   ],
+   "raw_text": "WEB-545 Rundstahl S235JR, 0 40 mm 2.5 kg 2.30 A 5.75",
+   "normalized_value": "5.75",
+   "confidence": 0.643,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    202,
+    1581,
+    1889,
+    1639
+   ],
+   "raw_text": "WEB-545 Rundstahl S235JR, 0 40 mm 2.5 kg 2.30 A 5.75",
+   "normalized_value": "Rundstahl S235JR, 0 40 mm",
+   "confidence": 0.643,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    202,
+    1709,
+    1881,
+    1769
+   ],
+   "raw_text": "WEB-545 Rundstahl S235JR,040 mm 2'480 kg 2.30 A 5'704 . {",
+   "normalized_value": "2480",
+   "confidence": 0.082,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    202,
+    1709,
+    1881,
+    1769
+   ],
+   "raw_text": "WEB-545 Rundstahl S235JR,040 mm 2'480 kg 2.30 A 5'704 . {",
+   "normalized_value": "2.30",
+   "confidence": 0.082,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    202,
+    1709,
+    1881,
+    1769
+   ],
+   "raw_text": "WEB-545 Rundstahl S235JR,040 mm 2'480 kg 2.30 A 5'704 . {",
+   "normalized_value": "Rundstahl S235JR,040 mm",
+   "confidence": 0.082,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    202,
+    1838,
+    1881,
+    1894
+   ],
+   "raw_text": "WEB-939 Messingstange CuZn39Pb3, 0 20 mm 250 Meter 14.50 A 3'625 's",
+   "normalized_value": "14.50",
+   "confidence": 0.005,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    202,
+    1838,
+    1881,
+    1894
+   ],
+   "raw_text": "WEB-939 Messingstange CuZn39Pb3, 0 20 mm 250 Meter 14.50 A 3'625 's",
+   "normalized_value": "Messingstange CuZn39Pb3, 0 20 mm 250 Meter",
+   "confidence": 0.005,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    200,
+    1966,
+    1885,
+    2024
+   ],
+   "raw_text": "WEB-939 Messingstange CuZn39Pb3,0 20 mm 3 Meter 14.50 A 43.50",
+   "normalized_value": "14.50",
+   "confidence": 0.663,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    200,
+    1966,
+    1885,
+    2024
+   ],
+   "raw_text": "WEB-939 Messingstange CuZn39Pb3,0 20 mm 3 Meter 14.50 A 43.50",
+   "normalized_value": "43.50",
+   "confidence": 0.663,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    200,
+    1966,
+    1885,
+    2024
+   ],
+   "raw_text": "WEB-939 Messingstange CuZn39Pb3,0 20 mm 3 Meter 14.50 A 43.50",
+   "normalized_value": "Messingstange CuZn39Pb3,0 20 mm 3 Meter",
+   "confidence": 0.663,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    200,
+    2095,
+    1864,
+    2153
+   ],
+   "raw_text": "WEB-939 Messingstange CuZn39Pb3, 0 20 mm 250 Meter 14.50 A 3'625.",
+   "normalized_value": "14.50",
+   "confidence": 0.841,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    200,
+    2095,
+    1864,
+    2153
+   ],
+   "raw_text": "WEB-939 Messingstange CuZn39Pb3, 0 20 mm 250 Meter 14.50 A 3'625.",
+   "normalized_value": "Messingstange CuZn39Pb3, 0 20 mm 250 Meter",
+   "confidence": 0.841,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    198,
+    2223,
+    1880,
+    2283
+   ],
+   "raw_text": "WEB-756 Aluminiumplatte EN AW-5083 236.8 kg 12.50 A 2'960.=",
+   "normalized_value": "236.8",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    198,
+    2223,
+    1880,
+    2283
+   ],
+   "raw_text": "WEB-756 Aluminiumplatte EN AW-5083 236.8 kg 12.50 A 2'960.=",
+   "normalized_value": "12.50",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    198,
+    2223,
+    1880,
+    2283
+   ],
+   "raw_text": "WEB-756 Aluminiumplatte EN AW-5083 236.8 kg 12.50 A 2'960.=",
+   "normalized_value": "Aluminiumplatte EN AW-5083",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    198,
+    2352,
+    1880,
+    2411
+   ],
+   "raw_text": "WEB-756 Aluminiumplatte EN AW-5083 12.5 kg 12.50 A 156.25",
+   "normalized_value": "12.5",
+   "confidence": 0.837,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    198,
+    2352,
+    1880,
+    2411
+   ],
+   "raw_text": "WEB-756 Aluminiumplatte EN AW-5083 12.5 kg 12.50 A 156.25",
+   "normalized_value": "12.50",
+   "confidence": 0.837,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    198,
+    2352,
+    1880,
+    2411
+   ],
+   "raw_text": "WEB-756 Aluminiumplatte EN AW-5083 12.5 kg 12.50 A 156.25",
+   "normalized_value": "156.25",
+   "confidence": 0.837,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    198,
+    2352,
+    1880,
+    2411
+   ],
+   "raw_text": "WEB-756 Aluminiumplatte EN AW-5083 12.5 kg 12.50 A 156.25",
+   "normalized_value": "Aluminiumplatte EN AW-5083",
+   "confidence": 0.837,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    195,
+    2484,
+    1851,
+    2538
+   ],
+   "raw_text": "WEB-963 Zuschnitt auf Mass 1 Psch. 120.00 A 120",
+   "normalized_value": "1",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    195,
+    2484,
+    1851,
+    2538
+   ],
+   "raw_text": "WEB-963 Zuschnitt auf Mass 1 Psch. 120.00 A 120",
+   "normalized_value": "120.00",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    195,
+    2484,
+    1851,
+    2538
+   ],
+   "raw_text": "WEB-963 Zuschnitt auf Mass 1 Psch. 120.00 A 120",
+   "normalized_value": "Zuschnitt auf Mass A = MwSt 8.1 %",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    584,
+    364,
+    1113,
+    405
+   ],
+   "raw_text": "8.1 % 16'239.50 1'315.40",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "16239.50",
+    "tax_amount": "1315.40"
+   },
+   "confidence": 0.645,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    181,
+    595,
+    1831,
+    652
+   ],
+   "raw_text": "CH57 3196 7133 1408 0516 6",
+   "normalized_value": "CH5731967133140805166",
+   "confidence": 0.85,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1150,
+    2187,
+    1618,
+    2225
+   ],
+   "raw_text": "02 53865 38100 29992 68832 59906",
+   "normalized_value": "025386538100299926883259906",
+   "confidence": 0.922,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    181,
+    525,
+    699,
+    580
+   ],
+   "raw_text": "Zahlbar innert 30 Tagen netto.",
+   "normalized_value": "Zahlbar innert 30 Tagen netto.",
+   "confidence": 0.961,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1152,
+    2020,
+    1437,
+    2056
+   ],
+   "raw_text": "Weber Kunststotte AG",
+   "normalized_value": "Weber Kunststotte AG",
+   "confidence": 0.826,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    34,
+    2602,
+    897,
+    2640
+   ],
+   "raw_text": "ChF 17 554.90 CHF 17 554.90",
+   "normalized_value": "17554.90",
+   "confidence": 0.464,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    648,
+    2033,
+    1107,
+    2493
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH5731967133140805166",
+    "amount": "17554.90",
+    "currency": "CHF",
+    "reference": "025386538100299926883259906"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Rechnung 00130",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1226,
+    262,
+    1883,
+    317
+   ],
+   "raw_text": "Nettobetrag 16'239.50",
+   "normalized_value": "16239.50",
+   "confidence": 0.858,
+   "extraction_method": "label_value ('nettobetrag')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1226,
+    328,
+    1883,
+    384
+   ],
+   "raw_text": "MwSt.-Betrag 1'315.40",
+   "normalized_value": "1315.40",
+   "confidence": 0.67,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "17554.90",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "17554.90",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-de6a04985249.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 34
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 28
+   }
+  ],
+  "unassigned_segments": 34
+ },
+ "raw_ocr": {
+  "id": "doc-de6a04985249",
+  "file": "doc-de6a04985249.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "T040 459 91 13 Weber Kunststoffe AG",
+     "E-Mail office@weber-kunststoffe ch",
+     "WWw.weber-kunststoffe ch Thurgauerstrasse 77 WK",
+     "CH-8048 Zürich",
+     "UID-Nr : CHE-529.124.137 MWST",
+     "Elsinore Research AG",
+     "zH. Finanzabteilung",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Zürich; 21.11.25",
+     "Rechnung",
+     "Auftragsdatum Lieferschein-Nr. Ihr Ansprechpartner Rechnung Nr.",
+     "24.10.25 64238-8 C. Stucki 00130",
+     "Besten Dank für Ihren Auftrag Wir verrechnen Ihnen:",
+     "Art.Nr. Leistung Anzahl Einh. Einzelpreis MwSt. Total",
+     "CHF % CHF",
+     "WEB-545 Rundstahl S235JR, 0 40 mm 2.5 kg 2.30 A 5.75",
+     "19.11.25 Lieferschein-Nr. 87571-8",
+     "WEB-545 Rundstahl S235JR,040 mm 2'480 kg 2.30 A 5'704 . {",
+     "20.11.25 Lieferschein-Nr. 68457-2",
+     "WEB-939 Messingstange CuZn39Pb3, 0 20 mm 250 Meter 14.50 A 3'625",
+     "'s",
+     "1711.25 Lieferschein-Nr. 609244",
+     "WEB-939 Messingstange CuZn39Pb3,0 20 mm 3 Meter 14.50 A 43.50",
+     "2111 25 Lieferschein-Nr. 45017-9",
+     "WEB-939 Messingstange CuZn39Pb3, 0 20 mm 250 Meter 14.50 A 3'625.",
+     "20.11 25 Lieterschein-Nr. 43406-1",
+     "WEB-756 Aluminiumplatte EN AW-5083 236.8 kg 12.50 A 2'960.=",
+     "17.11.25 Lieterschein-Nr 12708-2",
+     "WEB-756 Aluminiumplatte EN AW-5083 12.5 kg 12.50 A 156.25",
+     "20.11.25 Lieferschein-Nr. 84824-2",
+     "WEB-963 Zuschnitt auf Mass 1 Psch. 120.00 A 120",
+     "18.11.25 Lieterschein-Nr. 32812-9",
+     "A = MwSt 8.1 %"
+    ],
+    "words": [
+     {
+      "text": "T040 459 91 13",
+      "conf": 0.606,
+      "box": [
+       195,
+       266,
+       457,
+       304
+      ]
+     },
+     {
+      "text": "Weber Kunststoffe AG",
+      "conf": 0.923,
+      "box": [
+       1261,
+       283,
+       1737,
+       332
+      ]
+     },
+     {
+      "text": "E-Mail office@weber-kunststoffe ch",
+      "conf": 0.851,
+      "box": [
+       194,
+       308,
+       746,
+       357
+      ]
+     },
+     {
+      "text": "WWw.weber-kunststoffe ch",
+      "conf": 0.561,
+      "box": [
+       195,
+       357,
+       612,
+       395
+      ]
+     },
+     {
+      "text": "Thurgauerstrasse 77",
+      "conf": 0.855,
+      "box": [
+       1413,
+       342,
+       1735,
+       395
+      ]
+     },
+     {
+      "text": "WK",
+      "conf": 1.0,
+      "box": [
+       1789,
+       350,
+       1897,
+       403
+      ]
+     },
+     {
+      "text": "CH-8048 Zürich",
+      "conf": 0.794,
+      "box": [
+       1484,
+       392,
+       1736,
+       430
+      ]
+     },
+     {
+      "text": "UID-Nr : CHE-529.124.137 MWST",
+      "conf": 0.94,
+      "box": [
+       1202,
+       442,
+       1736,
+       487
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.776,
+      "box": [
+       1070,
+       577,
+       1453,
+       619
+      ]
+     },
+     {
+      "text": "zH. Finanzabteilung",
+      "conf": 0.743,
+      "box": [
+       1065,
+       619,
+       1420,
+       679
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.934,
+      "box": [
+       1069,
+       679,
+       1298,
+       722
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.875,
+      "box": [
+       1068,
+       730,
+       1334,
+       770
+      ]
+     },
+     {
+      "text": "Zürich; 21.11.25",
+      "conf": 0.656,
+      "box": [
+       1623,
+       938,
+       1912,
+       982
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 0.929,
+      "box": [
+       182,
+       1033,
+       493,
+       1123
+      ]
+     },
+     {
+      "text": "Auftragsdatum",
+      "conf": 0.999,
+      "box": [
+       219,
+       1178,
+       502,
+       1231
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.",
+      "conf": 0.974,
+      "box": [
+       624,
+       1182,
+       926,
+       1227
+      ]
+     },
+     {
+      "text": "Ihr",
+      "conf": 0.996,
+      "box": [
+       1050,
+       1189,
+       1115,
+       1227
+      ]
+     },
+     {
+      "text": "Ansprechpartner",
+      "conf": 1.0,
+      "box": [
+       1114,
+       1184,
+       1434,
+       1240
+      ]
+     },
+     {
+      "text": "Rechnung Nr.",
+      "conf": 0.97,
+      "box": [
+       1554,
+       1188,
+       1808,
+       1243
+      ]
+     },
+     {
+      "text": "24.10.25",
+      "conf": 0.997,
+      "box": [
+       218,
+       1230,
+       382,
+       1273
+      ]
+     },
+     {
+      "text": "64238-8",
+      "conf": 0.626,
+      "box": [
+       625,
+       1235,
+       784,
+       1275
+      ]
+     },
+     {
+      "text": "C. Stucki",
+      "conf": 0.729,
+      "box": [
+       1050,
+       1237,
+       1204,
+       1279
+      ]
+     },
+     {
+      "text": "00130",
+      "conf": 0.999,
+      "box": [
+       1554,
+       1241,
+       1678,
+       1286
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag Wir verrechnen Ihnen:",
+      "conf": 0.721,
+      "box": [
+       186,
+       1355,
+       1091,
+       1410
+      ]
+     },
+     {
+      "text": "Art.Nr.",
+      "conf": 0.579,
+      "box": [
+       202,
+       1479,
+       329,
+       1517
+      ]
+     },
+     {
+      "text": "Leistung",
+      "conf": 1.0,
+      "box": [
+       391,
+       1474,
+       558,
+       1531
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 0.999,
+      "box": [
+       1100,
+       1486,
+       1231,
+       1526
+      ]
+     },
+     {
+      "text": "Einh.",
+      "conf": 0.993,
+      "box": [
+       1252,
+       1485,
+       1351,
+       1529
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 1.0,
+      "box": [
+       1379,
+       1461,
+       1587,
+       1513
+      ]
+     },
+     {
+      "text": "MwSt.",
+      "conf": 0.994,
+      "box": [
+       1609,
+       1465,
+       1727,
+       1506
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1794,
+       1468,
+       1892,
+       1508
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.812,
+      "box": [
+       1502,
+       1516,
+       1586,
+       1556
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.999,
+      "box": [
+       1680,
+       1518,
+       1727,
+       1558
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.937,
+      "box": [
+       1806,
+       1520,
+       1889,
+       1558
+      ]
+     },
+     {
+      "text": "WEB-545",
+      "conf": 0.985,
+      "box": [
+       202,
+       1582,
+       373,
+       1622
+      ]
+     },
+     {
+      "text": "Rundstahl S235JR, 0 40 mm",
+      "conf": 0.652,
+      "box": [
+       393,
+       1581,
+       885,
+       1630
+      ]
+     },
+     {
+      "text": "2.5",
+      "conf": 0.643,
+      "box": [
+       1166,
+       1591,
+       1229,
+       1631
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1250,
+       1590,
+       1301,
+       1639
+      ]
+     },
+     {
+      "text": "2.30",
+      "conf": 0.995,
+      "box": [
+       1497,
+       1593,
+       1583,
+       1634
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.996,
+      "box": [
+       1695,
+       1597,
+       1722,
+       1630
+      ]
+     },
+     {
+      "text": "5.75",
+      "conf": 0.682,
+      "box": [
+       1803,
+       1596,
+       1889,
+       1636
+      ]
+     },
+     {
+      "text": "19.11.25",
+      "conf": 0.79,
+      "box": [
+       202,
+       1641,
+       336,
+       1677
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. 87571-8",
+      "conf": 0.801,
+      "box": [
+       346,
+       1641,
+       699,
+       1682
+      ]
+     },
+     {
+      "text": "WEB-545",
+      "conf": 0.99,
+      "box": [
+       202,
+       1709,
+       371,
+       1753
+      ]
+     },
+     {
+      "text": "Rundstahl S235JR,040 mm",
+      "conf": 0.75,
+      "box": [
+       394,
+       1712,
+       884,
+       1757
+      ]
+     },
+     {
+      "text": "2'480",
+      "conf": 0.789,
+      "box": [
+       1120,
+       1719,
+       1229,
+       1759
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1247,
+       1718,
+       1301,
+       1769
+      ]
+     },
+     {
+      "text": "2.30",
+      "conf": 0.653,
+      "box": [
+       1497,
+       1723,
+       1583,
+       1764
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.959,
+      "box": [
+       1693,
+       1727,
+       1719,
+       1758
+      ]
+     },
+     {
+      "text": "5'704 .",
+      "conf": 0.671,
+      "box": [
+       1748,
+       1722,
+       1867,
+       1766
+      ]
+     },
+     {
+      "text": "{",
+      "conf": 0.082,
+      "box": [
+       1860,
+       1739,
+       1881,
+       1755
+      ]
+     },
+     {
+      "text": "20.11.25",
+      "conf": 0.705,
+      "box": [
+       200,
+       1769,
+       334,
+       1807
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. 68457-2",
+      "conf": 0.709,
+      "box": [
+       346,
+       1770,
+       697,
+       1809
+      ]
+     },
+     {
+      "text": "WEB-939",
+      "conf": 0.999,
+      "box": [
+       202,
+       1840,
+       370,
+       1880
+      ]
+     },
+     {
+      "text": "Messingstange CuZn39Pb3, 0 20 mm",
+      "conf": 0.655,
+      "box": [
+       392,
+       1838,
+       1031,
+       1894
+      ]
+     },
+     {
+      "text": "250",
+      "conf": 0.998,
+      "box": [
+       1152,
+       1849,
+       1227,
+       1887
+      ]
+     },
+     {
+      "text": "Meter",
+      "conf": 1.0,
+      "box": [
+       1251,
+       1849,
+       1357,
+       1889
+      ]
+     },
+     {
+      "text": "14.50",
+      "conf": 0.78,
+      "box": [
+       1472,
+       1851,
+       1581,
+       1892
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.993,
+      "box": [
+       1693,
+       1855,
+       1719,
+       1888
+      ]
+     },
+     {
+      "text": "3'625",
+      "conf": 0.659,
+      "box": [
+       1744,
+       1851,
+       1857,
+       1894
+      ]
+     },
+     {
+      "text": "'s",
+      "conf": 0.005,
+      "box": [
+       1860,
+       1869,
+       1881,
+       1883
+      ]
+     },
+     {
+      "text": "1711.25",
+      "conf": 0.831,
+      "box": [
+       199,
+       1900,
+       330,
+       1932
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. 609244",
+      "conf": 0.743,
+      "box": [
+       345,
+       1903,
+       694,
+       1936
+      ]
+     },
+     {
+      "text": "WEB-939",
+      "conf": 0.663,
+      "box": [
+       200,
+       1968,
+       370,
+       2008
+      ]
+     },
+     {
+      "text": "Messingstange CuZn39Pb3,0 20 mm",
+      "conf": 0.921,
+      "box": [
+       390,
+       1966,
+       1029,
+       2023
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1197,
+       1978,
+       1221,
+       2014
+      ]
+     },
+     {
+      "text": "Meter",
+      "conf": 1.0,
+      "box": [
+       1248,
+       1977,
+       1357,
+       2017
+      ]
+     },
+     {
+      "text": "14.50",
+      "conf": 0.969,
+      "box": [
+       1472,
+       1979,
+       1581,
+       2020
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.931,
+      "box": [
+       1690,
+       1983,
+       1717,
+       2016
+      ]
+     },
+     {
+      "text": "43.50",
+      "conf": 0.999,
+      "box": [
+       1776,
+       1984,
+       1885,
+       2024
+      ]
+     },
+     {
+      "text": "2111 25",
+      "conf": 0.495,
+      "box": [
+       199,
+       2031,
+       328,
+       2062
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. 45017-9",
+      "conf": 0.643,
+      "box": [
+       343,
+       2029,
+       695,
+       2068
+      ]
+     },
+     {
+      "text": "WEB-939",
+      "conf": 1.0,
+      "box": [
+       200,
+       2095,
+       369,
+       2140
+      ]
+     },
+     {
+      "text": "Messingstange CuZn39Pb3, 0 20 mm",
+      "conf": 0.848,
+      "box": [
+       390,
+       2096,
+       1029,
+       2153
+      ]
+     },
+     {
+      "text": "250",
+      "conf": 1.0,
+      "box": [
+       1150,
+       2105,
+       1225,
+       2145
+      ]
+     },
+     {
+      "text": "Meter",
+      "conf": 1.0,
+      "box": [
+       1248,
+       2107,
+       1355,
+       2148
+      ]
+     },
+     {
+      "text": "14.50",
+      "conf": 0.961,
+      "box": [
+       1470,
+       2110,
+       1581,
+       2150
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.972,
+      "box": [
+       1690,
+       2113,
+       1717,
+       2144
+      ]
+     },
+     {
+      "text": "3'625.",
+      "conf": 0.841,
+      "box": [
+       1744,
+       2112,
+       1864,
+       2152
+      ]
+     },
+     {
+      "text": "20.11 25",
+      "conf": 0.48,
+      "box": [
+       196,
+       2159,
+       328,
+       2190
+      ]
+     },
+     {
+      "text": "Lieterschein-Nr. 43406-1",
+      "conf": 0.805,
+      "box": [
+       341,
+       2160,
+       692,
+       2198
+      ]
+     },
+     {
+      "text": "WEB-756",
+      "conf": 0.912,
+      "box": [
+       198,
+       2226,
+       366,
+       2266
+      ]
+     },
+     {
+      "text": "Aluminiumplatte EN AW-5083",
+      "conf": 0.966,
+      "box": [
+       388,
+       2223,
+       904,
+       2278
+      ]
+     },
+     {
+      "text": "236.8",
+      "conf": 0.995,
+      "box": [
+       1116,
+       2233,
+       1222,
+       2275
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1245,
+       2234,
+       1296,
+       2283
+      ]
+     },
+     {
+      "text": "12.50",
+      "conf": 0.719,
+      "box": [
+       1470,
+       2237,
+       1579,
+       2278
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.986,
+      "box": [
+       1690,
+       2241,
+       1715,
+       2274
+      ]
+     },
+     {
+      "text": "2'960.=",
+      "conf": 0.56,
+      "box": [
+       1742,
+       2240,
+       1880,
+       2280
+      ]
+     },
+     {
+      "text": "17.11.25",
+      "conf": 0.714,
+      "box": [
+       196,
+       2289,
+       328,
+       2322
+      ]
+     },
+     {
+      "text": "Lieterschein-Nr 12708-2",
+      "conf": 0.929,
+      "box": [
+       341,
+       2288,
+       692,
+       2326
+      ]
+     },
+     {
+      "text": "WEB-756",
+      "conf": 0.837,
+      "box": [
+       198,
+       2354,
+       366,
+       2394
+      ]
+     },
+     {
+      "text": "Aluminiumplatte EN AW-5083",
+      "conf": 0.994,
+      "box": [
+       385,
+       2352,
+       904,
+       2407
+      ]
+     },
+     {
+      "text": "12.5",
+      "conf": 0.989,
+      "box": [
+       1136,
+       2363,
+       1220,
+       2403
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1240,
+       2362,
+       1294,
+       2411
+      ]
+     },
+     {
+      "text": "12.50",
+      "conf": 0.987,
+      "box": [
+       1468,
+       2365,
+       1576,
+       2406
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.962,
+      "box": [
+       1688,
+       2369,
+       1715,
+       2402
+      ]
+     },
+     {
+      "text": "156.25",
+      "conf": 0.994,
+      "box": [
+       1751,
+       2368,
+       1880,
+       2410
+      ]
+     },
+     {
+      "text": "20.11.25",
+      "conf": 0.856,
+      "box": [
+       194,
+       2417,
+       326,
+       2448
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. 84824-2",
+      "conf": 0.868,
+      "box": [
+       339,
+       2415,
+       691,
+       2456
+      ]
+     },
+     {
+      "text": "WEB-963",
+      "conf": 0.911,
+      "box": [
+       195,
+       2484,
+       363,
+       2524
+      ]
+     },
+     {
+      "text": "Zuschnitt auf Mass",
+      "conf": 0.962,
+      "box": [
+       384,
+       2485,
+       714,
+       2534
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1190,
+       2497,
+       1217,
+       2528
+      ]
+     },
+     {
+      "text": "Psch.",
+      "conf": 0.616,
+      "box": [
+       1243,
+       2493,
+       1344,
+       2536
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.945,
+      "box": [
+       1445,
+       2496,
+       1576,
+       2538
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.993,
+      "box": [
+       1686,
+       2501,
+       1712,
+       2533
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 1.0,
+      "box": [
+       1771,
+       2498,
+       1851,
+       2538
+      ]
+     },
+     {
+      "text": "18.11.25",
+      "conf": 0.785,
+      "box": [
+       194,
+       2545,
+       326,
+       2578
+      ]
+     },
+     {
+      "text": "Lieterschein-Nr. 32812-9",
+      "conf": 0.491,
+      "box": [
+       339,
+       2546,
+       690,
+       2584
+      ]
+     },
+     {
+      "text": "A = MwSt 8.1 %",
+      "conf": 0.959,
+      "box": [
+       175,
+       2628,
+       405,
+       2666
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "MwSt.-Zusammenstellung Nettobetrag 16'239.50",
+     "MwSt. % Netto MwSt.-Betrag MwSt.-Betrag 1'315.40",
+     "8.1 % 16'239.50 1'315.40",
+     "Totalbetrag CHF 17'554.90",
+     "Zahlbar innert 30 Tagen netto.",
+     "Bitte überweisen Sie CHF 17'554.90 bis 21.12.25 auf unser Konto CH57 3196 7133 1408 0516 6.",
+     "Besten Dank für Ihren Auftrag.",
+     "Gerichtsstandist Zurich.",
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "Konto / Zahlbaran CH57 3196 7133 1408 0516 6",
+     "CH57 3196 7133 1408 0516 6 Weber Kunststotte AG",
+     "Weber Kunststotte AG Thurgauerstrasse 77",
+     "Thurgauerstrasse 77 CH-8048 Zurich",
+     "CH-8048 Zurich",
+     "Relerenz",
+     "Retcrenz 02 53865 38100 29992 68832 59906",
+     "02 53865 38100 29992 68832 59906",
+     "Zahlbar durch Zusatzliche Inlormationen",
+     "Elsinore Research AG Rechnung 00130",
+     "Austrasse 39",
+     "CH-4052 Basel Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung Betrag Wahrung Betrag",
+     "ChF 17 554.90 CHF 17 554.90",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "MwSt.-Zusammenstellung",
+      "conf": 0.995,
+      "box": [
+       511,
+       240,
+       929,
+       294
+      ]
+     },
+     {
+      "text": "Nettobetrag",
+      "conf": 1.0,
+      "box": [
+       1226,
+       262,
+       1442,
+       317
+      ]
+     },
+     {
+      "text": "16'239.50",
+      "conf": 0.858,
+      "box": [
+       1696,
+       271,
+       1883,
+       313
+      ]
+     },
+     {
+      "text": "MwSt. %",
+      "conf": 0.787,
+      "box": [
+       536,
+       309,
+       676,
+       347
+      ]
+     },
+     {
+      "text": "Netto",
+      "conf": 0.971,
+      "box": [
+       774,
+       311,
+       869,
+       353
+      ]
+     },
+     {
+      "text": "MwSt.-Betrag",
+      "conf": 0.98,
+      "box": [
+       899,
+       313,
+       1116,
+       358
+      ]
+     },
+     {
+      "text": "MwSt.-Betrag",
+      "conf": 0.961,
+      "box": [
+       1226,
+       328,
+       1469,
+       384
+      ]
+     },
+     {
+      "text": "1'315.40",
+      "conf": 0.67,
+      "box": [
+       1719,
+       337,
+       1883,
+       379
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.645,
+      "box": [
+       584,
+       364,
+       676,
+       400
+      ]
+     },
+     {
+      "text": "16'239.50",
+      "conf": 0.849,
+      "box": [
+       707,
+       364,
+       868,
+       402
+      ]
+     },
+     {
+      "text": "1'315.40",
+      "conf": 0.97,
+      "box": [
+       970,
+       367,
+       1113,
+       405
+      ]
+     },
+     {
+      "text": "Totalbetrag",
+      "conf": 1.0,
+      "box": [
+       1222,
+       405,
+       1466,
+       467
+      ]
+     },
+     {
+      "text": "CHF 17'554.90",
+      "conf": 0.801,
+      "box": [
+       1579,
+       411,
+       1884,
+       460
+      ]
+     },
+     {
+      "text": "Zahlbar innert 30 Tagen netto.",
+      "conf": 0.961,
+      "box": [
+       181,
+       525,
+       699,
+       580
+      ]
+     },
+     {
+      "text": "Bitte überweisen Sie CHF 17'554.90 bis 21.12.25 auf unser Konto CH57 3196 7133 1408 0516 6.",
+      "conf": 0.85,
+      "box": [
+       181,
+       595,
+       1831,
+       652
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag.",
+      "conf": 0.658,
+      "box": [
+       180,
+       685,
+       703,
+       742
+      ]
+     },
+     {
+      "text": "Gerichtsstandist Zurich.",
+      "conf": 0.519,
+      "box": [
+       180,
+       774,
+       493,
+       806
+      ]
+     },
+     {
+      "text": "Empfangsschein",
+      "conf": 0.741,
+      "box": [
+       40,
+       1938,
+       318,
+       1983
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       650,
+       1943,
+       779,
+       1981
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.763,
+      "box": [
+       1153,
+       1955,
+       1379,
+       1984
+      ]
+     },
+     {
+      "text": "Konto / Zahlbaran",
+      "conf": 0.765,
+      "box": [
+       41,
+       1994,
+       241,
+       2021
+      ]
+     },
+     {
+      "text": "CH57 3196 7133 1408 0516 6",
+      "conf": 0.644,
+      "box": [
+       1152,
+       1984,
+       1533,
+       2022
+      ]
+     },
+     {
+      "text": "CH57 3196 7133 1408 0516 6",
+      "conf": 0.76,
+      "box": [
+       40,
+       2025,
+       421,
+       2061
+      ]
+     },
+     {
+      "text": "Weber Kunststotte AG",
+      "conf": 0.826,
+      "box": [
+       1152,
+       2020,
+       1437,
+       2056
+      ]
+     },
+     {
+      "text": "Weber Kunststotte AG",
+      "conf": 0.68,
+      "box": [
+       40,
+       2059,
+       327,
+       2095
+      ]
+     },
+     {
+      "text": "Thurgauerstrasse 77",
+      "conf": 0.995,
+      "box": [
+       1152,
+       2054,
+       1414,
+       2095
+      ]
+     },
+     {
+      "text": "Thurgauerstrasse 77",
+      "conf": 0.998,
+      "box": [
+       39,
+       2093,
+       302,
+       2136
+      ]
+     },
+     {
+      "text": "CH-8048 Zurich",
+      "conf": 0.71,
+      "box": [
+       1150,
+       2086,
+       1359,
+       2125
+      ]
+     },
+     {
+      "text": "CH-8048 Zurich",
+      "conf": 0.897,
+      "box": [
+       38,
+       2127,
+       243,
+       2164
+      ]
+     },
+     {
+      "text": "Relerenz",
+      "conf": 0.935,
+      "box": [
+       1151,
+       2155,
+       1265,
+       2186
+      ]
+     },
+     {
+      "text": "Retcrenz",
+      "conf": 0.534,
+      "box": [
+       39,
+       2177,
+       141,
+       2204
+      ]
+     },
+     {
+      "text": "02 53865 38100 29992 68832 59906",
+      "conf": 0.922,
+      "box": [
+       1150,
+       2187,
+       1618,
+       2225
+      ]
+     },
+     {
+      "text": "02 53865 38100 29992 68832 59906",
+      "conf": 0.746,
+      "box": [
+       38,
+       2205,
+       503,
+       2243
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.841,
+      "box": [
+       36,
+       2257,
+       193,
+       2284
+      ]
+     },
+     {
+      "text": "Zusatzliche Inlormationen",
+      "conf": 0.736,
+      "box": [
+       1149,
+       2254,
+       1468,
+       2284
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.985,
+      "box": [
+       37,
+       2284,
+       322,
+       2321
+      ]
+     },
+     {
+      "text": "Rechnung 00130",
+      "conf": 0.999,
+      "box": [
+       1149,
+       2282,
+       1373,
+       2324
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.991,
+      "box": [
+       38,
+       2323,
+       209,
+       2354
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.988,
+      "box": [
+       35,
+       2354,
+       236,
+       2390
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.986,
+      "box": [
+       1149,
+       2353,
+       1324,
+       2382
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.716,
+      "box": [
+       1149,
+       2383,
+       1433,
+       2419
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.998,
+      "box": [
+       1148,
+       2421,
+       1320,
+       2453
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.916,
+      "box": [
+       1148,
+       2452,
+       1348,
+       2488
+      ]
+     },
+     {
+      "text": "Wahrung",
+      "conf": 0.985,
+      "box": [
+       32,
+       2551,
+       141,
+       2589
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 0.966,
+      "box": [
+       150,
+       2554,
+       235,
+       2590
+      ]
+     },
+     {
+      "text": "Wahrung Betrag",
+      "conf": 0.995,
+      "box": [
+       644,
+       2557,
+       854,
+       2596
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.464,
+      "box": [
+       34,
+       2602,
+       100,
+       2631
+      ]
+     },
+     {
+      "text": "17 554.90",
+      "conf": 0.683,
+      "box": [
+       153,
+       2602,
+       287,
+       2635
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.627,
+      "box": [
+       646,
+       2606,
+       712,
+       2638
+      ]
+     },
+     {
+      "text": "17 554.90",
+      "conf": 0.651,
+      "box": [
+       763,
+       2609,
+       897,
+       2640
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 0.994,
+      "box": [
+       388,
+       2698,
+       554,
+       2724
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

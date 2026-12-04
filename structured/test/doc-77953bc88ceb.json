@@ -1,0 +1,1792 @@
+{
+ "document": {
+  "id": "doc-77953bc88ceb",
+  "file": "doc-77953bc88ceb.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2026",
+  "issue_date": "2026-03-22",
+  "due_date": "2026-05-01",
+  "order_date": null,
+  "delivery_date": "2026-03-22",
+  "currency": "CHF",
+  "customer_account_number": "K-35986",
+  "handled_by": "S.Ducret"
+ },
+ "supplier": {
+  "name": "Vuilleumier Digital Sàrl",
+  "address": {
+   "street": "Rue Saint-Pierre 102",
+   "postal_code": "2740",
+   "city": "Moutier",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-682.627.757",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "VUI-366",
+   "description": "Online data backup 300.00",
+   "quantity": "3.00",
+   "unit": "months",
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "900.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "BL570623",
+     "date": "2026-03-22"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "VUI-598",
+   "description": "Consultant project day",
+   "quantity": "22.00",
+   "unit": "days",
+   "unit_price": "1350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "29700.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "BL664688",
+     "date": "2026-03-20"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "30600.00",
+   "tax_amount": "2478.60"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "2478.60",
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Payment terms: 30 days net",
+  "iban": "CH3722563962407246372",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Vuilleumier Digital Sàrl",
+  "reference": "RF59950893753131",
+  "additional_information": "Tax Invoice 0001/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH3722563962407246372",
+   "creditor": {
+    "name": "Vuilleumier Digital Sàrl",
+    "street": "Rue Saint-Pierre",
+    "house_number": "102",
+    "postal_code": "2740",
+    "city": "Moutier",
+    "country": "CH"
+   },
+   "amount": null,
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF59950893753131",
+   "message": "Tax Invoice 0001/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BL790469",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL570623",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL664688",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "delivery",
+   "text": "DELIVERY NOTE BL790469",
+   "page": 1,
+   "bbox": [
+    209,
+    547,
+    647,
+    590
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We are pleased to invoice you for the following:",
+   "page": 1,
+   "bbox": [
+    157,
+    1087,
+    824,
+    1147
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 30 days net",
+   "page": 1,
+   "bbox": [
+    159,
+    1744,
+    553,
+    1801
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail finance@vuilleumier-digitaLch"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "3.00 x 8.19 = 24.57, the line shows 900.00",
+    "candidates": [
+     "900.00",
+     "24.57"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1079,
+    453,
+    1380,
+    497
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.703,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1078,
+    497,
+    1336,
+    549
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1079,
+    547,
+    1263,
+    587
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.936,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1079,
+    593,
+    1243,
+    633
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.715,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1079,
+    593,
+    1243,
+    633
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.715,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    255,
+    494,
+    663,
+    535
+   ],
+   "raw_text": "INVOICE NO 0001/2026",
+   "normalized_value": "0001/2026",
+   "confidence": 0.808,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    195,
+    654,
+    665,
+    697
+   ],
+   "raw_text": "DATE OF SUPPLY 22.03.2026",
+   "normalized_value": "2026-03-22",
+   "confidence": 0.887,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    160,
+    1816,
+    498,
+    1861
+   ],
+   "raw_text": "DUE DATE:01.05.2026",
+   "normalized_value": "2026-05-01",
+   "confidence": 0.85,
+   "extraction_method": "label_value:date_dmy ('due date')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    195,
+    654,
+    665,
+    697
+   ],
+   "raw_text": "DATE OF SUPPLY 22.03.2026",
+   "normalized_value": "2026-03-22",
+   "confidence": 0.887,
+   "extraction_method": "label_value:date_dmy ('date of supply')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    213,
+    600,
+    624,
+    645
+   ],
+   "raw_text": "CUSTOMER NO K-35986",
+   "normalized_value": "K-35986",
+   "confidence": 0.711,
+   "extraction_method": "label_value ('customer no')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    211,
+    709,
+    631,
+    749
+   ],
+   "raw_text": "YOUR CONTACT S.Ducret",
+   "normalized_value": "S.Ducret",
+   "confidence": 0.742,
+   "extraction_method": "label_value ('contact')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    209,
+    547,
+    647,
+    590
+   ],
+   "raw_text": "BL790469",
+   "normalized_value": "BL790469",
+   "confidence": 0.869,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    172,
+    1348,
+    590,
+    1388
+   ],
+   "raw_text": "BL570623",
+   "normalized_value": "BL570623",
+   "confidence": 0.738,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    172,
+    1492,
+    592,
+    1536
+   ],
+   "raw_text": "BL664688",
+   "normalized_value": "BL664688",
+   "confidence": 0.894,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    357,
+    328,
+    708,
+    366
+   ],
+   "raw_text": "CHE-682.627.757",
+   "normalized_value": "CHE-682.627.757",
+   "confidence": 0.724,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Vuilleumier Digital Sàrl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Rue Saint-Pierre 102",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "2740",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Moutier",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    172,
+    1348,
+    590,
+    1388
+   ],
+   "raw_text": "22.03.2026 - Delivery note BL570623",
+   "normalized_value": {
+    "number": "BL570623",
+    "date": "2026-03-22"
+   },
+   "confidence": 0.738,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    172,
+    1492,
+    592,
+    1536
+   ],
+   "raw_text": "20.03.2026 - Delivery note BL664688",
+   "normalized_value": {
+    "number": "BL664688",
+    "date": "2026-03-20"
+   },
+   "confidence": 0.894,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    171,
+    1246,
+    1915,
+    1305
+   ],
+   "raw_text": "Online data backup 3.00 months 300.00 8.19 900.00",
+   "normalized_value": "3.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    171,
+    1246,
+    1915,
+    1305
+   ],
+   "raw_text": "Online data backup 3.00 months 300.00 8.19 900.00",
+   "normalized_value": "8.19",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    171,
+    1246,
+    1915,
+    1305
+   ],
+   "raw_text": "Online data backup 3.00 months 300.00 8.19 900.00",
+   "normalized_value": "900.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    171,
+    1246,
+    1915,
+    1305
+   ],
+   "raw_text": "Online data backup 3.00 months 300.00 8.19 900.00",
+   "normalized_value": "Online data backup 300.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    171,
+    1390,
+    1917,
+    1450
+   ],
+   "raw_text": "Consultant project day 22.00 days 1'350.00 8.1% 29'700.00",
+   "normalized_value": "22.00",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    171,
+    1390,
+    1917,
+    1450
+   ],
+   "raw_text": "Consultant project day 22.00 days 1'350.00 8.1% 29'700.00",
+   "normalized_value": "1350.00",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    171,
+    1390,
+    1917,
+    1450
+   ],
+   "raw_text": "Consultant project day 22.00 days 1'350.00 8.1% 29'700.00",
+   "normalized_value": "29700.00",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    171,
+    1390,
+    1917,
+    1450
+   ],
+   "raw_text": "Consultant project day 22.00 days 1'350.00 8.1% 29'700.00",
+   "normalized_value": "Consultant project day",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1232,
+    1630,
+    1933,
+    1672
+   ],
+   "raw_text": "VAT AT 8.1%0N 30'600.00 2'478.60",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "30600.00",
+    "tax_amount": "2478.60"
+   },
+   "confidence": 0.515,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1166,
+    2016,
+    1547,
+    2054
+   ],
+   "raw_text": "CH37 2256 3962 4072 4637 2",
+   "normalized_value": "CH3722563962407246372",
+   "confidence": 0.947,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    49,
+    2226,
+    334,
+    2264
+   ],
+   "raw_text": "RF59 9508 9375 3131",
+   "normalized_value": "RF59950893753131",
+   "confidence": 0.756,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    159,
+    1744,
+    553,
+    1801
+   ],
+   "raw_text": "Payment terms: 30 days net",
+   "normalized_value": "Payment terms: 30 days net",
+   "confidence": 0.634,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1159,
+    2317,
+    1451,
+    2355
+   ],
+   "raw_text": "Tax Invoice 0001/2026",
+   "normalized_value": "Tax Invoice 0001/2026",
+   "confidence": 0.983,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    658,
+    2058,
+    1119,
+    2526
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH3722563962407246372",
+    "amount": null,
+    "currency": "CHF",
+    "reference": "RF59950893753131"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Vuilleumier Digital Sàrl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1232,
+    1630,
+    1599,
+    1672
+   ],
+   "raw_text": "VAT AT 8.1%0N 30'600.00",
+   "normalized_value": "2478.60",
+   "confidence": 0.515,
+   "extraction_method": "label_value ('vat')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-77953bc88ceb.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 29
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 18
+   }
+  ],
+  "unassigned_segments": 26
+ },
+ "raw_ocr": {
+  "id": "doc-77953bc88ceb",
+  "file": "doc-77953bc88ceb.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagelof 2",
+     "Vuilleumier Digital SàrI Telephone 090317 9252",
+     "E-mail finance@vuilleumier-digitaLch",
+     "VD Rue Saint-Pierre 102 Web www.vuilleumier-digitaLch",
+     "2740 Moutier",
+     "Switzerland",
+     "VAT NO.:CHE-682.627.757",
+     "Elsinore Research AG",
+     "INVOICE NO 0001/2026 Accounts Payable",
+     "DELIVERY NOTE BL790469 Austrasse 39",
+     "CUSTOMER NO K-35986 4052 Basel",
+     "DATE OF SUPPLY 22.03.2026 Switzerland",
+     "YOUR CONTACT S.Ducret",
+     "Moutier; 01.04.2026",
+     "Tax Invoice",
+     "We are pleased to invoice you for the following:",
+     "DESCRIPTION QTY. UOM PRICE CHF VAT AMOUNT CHF",
+     "Online data backup 3.00 months 300.00 8.19 900.00",
+     "VUI-366",
+     "22.03.2026 - Delivery note BL570623",
+     "Consultant project day 22.00 days 1'350.00 8.1% 29'700.00",
+     "VUI-598",
+     "20.03.2026 - Delivery note BL664688",
+     "NETTOTAL 30'600.00",
+     "VAT AT 8.1%0N 30'600.00 2'478.60",
+     "Payment terms: 30 days net",
+     "DUE DATE:01.05.2026",
+     "Kind regards",
+     "Place ofjurisdiction: Moutier:"
+    ],
+    "words": [
+     {
+      "text": "Pagelof 2",
+      "conf": 0.486,
+      "box": [
+       1811,
+       36,
+       1920,
+       68
+      ]
+     },
+     {
+      "text": "Vuilleumier Digital SàrI",
+      "conf": 0.887,
+      "box": [
+       355,
+       129,
+       925,
+       194
+      ]
+     },
+     {
+      "text": "Telephone 090317 9252",
+      "conf": 0.606,
+      "box": [
+       1598,
+       124,
+       1924,
+       167
+      ]
+     },
+     {
+      "text": "E-mail finance@vuilleumier-digitaLch",
+      "conf": 0.815,
+      "box": [
+       1431,
+       166,
+       1921,
+       210
+      ]
+     },
+     {
+      "text": "Rue Saint-Pierre 102",
+      "conf": 0.995,
+      "box": [
+       357,
+       193,
+       624,
+       233
+      ]
+     },
+     {
+      "text": "Web www.vuilleumier-digitaLch",
+      "conf": 0.77,
+      "box": [
+       1513,
+       207,
+       1924,
+       251
+      ]
+     },
+     {
+      "text": "VD",
+      "conf": 0.999,
+      "box": [
+       189,
+       207,
+       292,
+       276
+      ]
+     },
+     {
+      "text": "2740 Moutier",
+      "conf": 1.0,
+      "box": [
+       357,
+       236,
+       539,
+       274
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       357,
+       275,
+       517,
+       317
+      ]
+     },
+     {
+      "text": "VAT NO.:CHE-682.627.757",
+      "conf": 0.724,
+      "box": [
+       357,
+       328,
+       708,
+       366
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.703,
+      "box": [
+       1079,
+       453,
+       1380,
+       497
+      ]
+     },
+     {
+      "text": "INVOICE NO",
+      "conf": 0.808,
+      "box": [
+       255,
+       494,
+       457,
+       535
+      ]
+     },
+     {
+      "text": "0001/2026",
+      "conf": 0.993,
+      "box": [
+       494,
+       494,
+       663,
+       535
+      ]
+     },
+     {
+      "text": "Accounts Payable",
+      "conf": 0.999,
+      "box": [
+       1078,
+       497,
+       1336,
+       549
+      ]
+     },
+     {
+      "text": "DELIVERY NOTE",
+      "conf": 0.993,
+      "box": [
+       209,
+       549,
+       466,
+       590
+      ]
+     },
+     {
+      "text": "BL790469",
+      "conf": 0.869,
+      "box": [
+       497,
+       547,
+       647,
+       587
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.936,
+      "box": [
+       1079,
+       547,
+       1263,
+       587
+      ]
+     },
+     {
+      "text": "CUSTOMER NO",
+      "conf": 0.711,
+      "box": [
+       213,
+       600,
+       457,
+       645
+      ]
+     },
+     {
+      "text": "K-35986",
+      "conf": 1.0,
+      "box": [
+       497,
+       602,
+       624,
+       642
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.715,
+      "box": [
+       1079,
+       593,
+       1243,
+       633
+      ]
+     },
+     {
+      "text": "DATE OF SUPPLY",
+      "conf": 0.887,
+      "box": [
+       195,
+       657,
+       466,
+       697
+      ]
+     },
+     {
+      "text": "22.03.2026",
+      "conf": 0.988,
+      "box": [
+       497,
+       654,
+       665,
+       695
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1079,
+       638,
+       1254,
+       679
+      ]
+     },
+     {
+      "text": "YOUR CONTACT",
+      "conf": 0.742,
+      "box": [
+       211,
+       709,
+       466,
+       749
+      ]
+     },
+     {
+      "text": "S.Ducret",
+      "conf": 0.832,
+      "box": [
+       497,
+       709,
+       631,
+       749
+      ]
+     },
+     {
+      "text": "Moutier; 01.04.2026",
+      "conf": 0.578,
+      "box": [
+       1641,
+       860,
+       1928,
+       903
+      ]
+     },
+     {
+      "text": "Tax Invoice",
+      "conf": 0.952,
+      "box": [
+       153,
+       979,
+       538,
+       1051
+      ]
+     },
+     {
+      "text": "We are pleased to invoice you for the following:",
+      "conf": 0.616,
+      "box": [
+       157,
+       1087,
+       824,
+       1147
+      ]
+     },
+     {
+      "text": "DESCRIPTION",
+      "conf": 1.0,
+      "box": [
+       172,
+       1187,
+       373,
+       1227
+      ]
+     },
+     {
+      "text": "QTY.",
+      "conf": 0.745,
+      "box": [
+       1020,
+       1182,
+       1090,
+       1225
+      ]
+     },
+     {
+      "text": "UOM",
+      "conf": 0.99,
+      "box": [
+       1109,
+       1182,
+       1188,
+       1222
+      ]
+     },
+     {
+      "text": "PRICE CHF",
+      "conf": 0.997,
+      "box": [
+       1347,
+       1180,
+       1499,
+       1220
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1564,
+       1180,
+       1627,
+       1218
+      ]
+     },
+     {
+      "text": "AMOUNT CHF",
+      "conf": 0.997,
+      "box": [
+       1717,
+       1178,
+       1915,
+       1218
+      ]
+     },
+     {
+      "text": "Online data backup",
+      "conf": 1.0,
+      "box": [
+       171,
+       1249,
+       460,
+       1305
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.861,
+      "box": [
+       1018,
+       1251,
+       1090,
+       1291
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1109,
+       1248,
+       1227,
+       1291
+      ]
+     },
+     {
+      "text": "300.00",
+      "conf": 0.99,
+      "box": [
+       1392,
+       1248,
+       1499,
+       1289
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.798,
+      "box": [
+       1548,
+       1248,
+       1627,
+       1286
+      ]
+     },
+     {
+      "text": "900.00",
+      "conf": 0.99,
+      "box": [
+       1808,
+       1246,
+       1915,
+       1286
+      ]
+     },
+     {
+      "text": "VUI-366",
+      "conf": 0.927,
+      "box": [
+       172,
+       1301,
+       281,
+       1337
+      ]
+     },
+     {
+      "text": "22.03.2026 - Delivery note BL570623",
+      "conf": 0.738,
+      "box": [
+       172,
+       1348,
+       590,
+       1388
+      ]
+     },
+     {
+      "text": "Consultant project",
+      "conf": 0.893,
+      "box": [
+       171,
+       1397,
+       444,
+       1448
+      ]
+     },
+     {
+      "text": "22.00",
+      "conf": 0.78,
+      "box": [
+       1002,
+       1397,
+       1090,
+       1435
+      ]
+     },
+     {
+      "text": "1'350.00",
+      "conf": 0.816,
+      "box": [
+       1367,
+       1392,
+       1499,
+       1435
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.637,
+      "box": [
+       1550,
+       1392,
+       1627,
+       1433
+      ]
+     },
+     {
+      "text": "29'700.00",
+      "conf": 0.961,
+      "box": [
+       1767,
+       1390,
+       1917,
+       1433
+      ]
+     },
+     {
+      "text": "VUI-598",
+      "conf": 0.997,
+      "box": [
+       172,
+       1445,
+       281,
+       1483
+      ]
+     },
+     {
+      "text": "20.03.2026 - Delivery note BL664688",
+      "conf": 0.894,
+      "box": [
+       172,
+       1492,
+       592,
+       1536
+      ]
+     },
+     {
+      "text": "NETTOTAL",
+      "conf": 1.0,
+      "box": [
+       1235,
+       1570,
+       1389,
+       1611
+      ]
+     },
+     {
+      "text": "30'600.00",
+      "conf": 0.97,
+      "box": [
+       1783,
+       1568,
+       1931,
+       1608
+      ]
+     },
+     {
+      "text": "VAT AT 8.1%0N 30'600.00",
+      "conf": 0.515,
+      "box": [
+       1232,
+       1630,
+       1599,
+       1672
+      ]
+     },
+     {
+      "text": "2'478.60",
+      "conf": 0.587,
+      "box": [
+       1801,
+       1630,
+       1933,
+       1670
+      ]
+     },
+     {
+      "text": "Payment terms: 30",
+      "conf": 0.634,
+      "box": [
+       159,
+       1750,
+       431,
+       1801
+      ]
+     },
+     {
+      "text": "net",
+      "conf": 1.0,
+      "box": [
+       494,
+       1753,
+       553,
+       1791
+      ]
+     },
+     {
+      "text": "DUE DATE:01.05.2026",
+      "conf": 0.85,
+      "box": [
+       160,
+       1816,
+       498,
+       1861
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 0.994,
+      "box": [
+       160,
+       1898,
+       351,
+       1954
+      ]
+     },
+     {
+      "text": "Place ofjurisdiction: Moutier:",
+      "conf": 0.738,
+      "box": [
+       161,
+       1982,
+       473,
+       2022
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 1.0,
+      "box": [
+       1103,
+       1390,
+       1190,
+       1447
+      ]
+     },
+     {
+      "text": "day",
+      "conf": 1.0,
+      "box": [
+       429,
+       1394,
+       504,
+       1450
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 1.0,
+      "box": [
+       418,
+       1744,
+       505,
+       1801
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Receipt Payment part Account / Payable to",
+     "Account / Payable to CH37 2256 3962 4072 4637 2",
+     "CH37 2256 3962 4072 4637 2 Vuilleumier Digital SàrI",
+     "Vuilleumier Digital SàrI Rue Saint-Pierre 102",
+     "Rue Saint-Pierre 102 CH-2740 Moutier",
+     "CH-2740 Moutier",
+     "Reference Reference",
+     "RF59 9508 9375 3131 RF59 9508 9375 3131",
+     "Payable by Additional information",
+     "Elsinore Research AG Tax Invoice 0001/2026",
+     "Austrasse 39",
+     "CH-4052 Basel Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "CHF CHF",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       56,
+       1959,
+       185,
+       2001
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.998,
+      "box": [
+       664,
+       1969,
+       889,
+       2017
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.997,
+      "box": [
+       1166,
+       1983,
+       1421,
+       2020
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.997,
+      "box": [
+       55,
+       2015,
+       280,
+       2046
+      ]
+     },
+     {
+      "text": "CH37 2256 3962 4072 4637 2",
+      "conf": 0.947,
+      "box": [
+       1166,
+       2016,
+       1547,
+       2054
+      ]
+     },
+     {
+      "text": "CH37 2256 3962 4072 4637 2",
+      "conf": 0.95,
+      "box": [
+       54,
+       2046,
+       433,
+       2084
+      ]
+     },
+     {
+      "text": "Vuilleumier Digital SàrI",
+      "conf": 0.681,
+      "box": [
+       1166,
+       2050,
+       1453,
+       2093
+      ]
+     },
+     {
+      "text": "Vuilleumier Digital SàrI",
+      "conf": 0.765,
+      "box": [
+       51,
+       2077,
+       341,
+       2120
+      ]
+     },
+     {
+      "text": "Rue Saint-Pierre 102",
+      "conf": 0.937,
+      "box": [
+       1166,
+       2087,
+       1435,
+       2125
+      ]
+     },
+     {
+      "text": "Rue Saint-Pierre 102",
+      "conf": 0.76,
+      "box": [
+       51,
+       2114,
+       320,
+       2152
+      ]
+     },
+     {
+      "text": "CH-2740 Moutier",
+      "conf": 0.866,
+      "box": [
+       1165,
+       2120,
+       1384,
+       2153
+      ]
+     },
+     {
+      "text": "CH-2740 Moutier",
+      "conf": 0.995,
+      "box": [
+       51,
+       2146,
+       272,
+       2182
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 1.0,
+      "box": [
+       50,
+       2197,
+       164,
+       2224
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 1.0,
+      "box": [
+       1164,
+       2185,
+       1290,
+       2218
+      ]
+     },
+     {
+      "text": "RF59 9508 9375 3131",
+      "conf": 0.756,
+      "box": [
+       49,
+       2226,
+       334,
+       2264
+      ]
+     },
+     {
+      "text": "RF59 9508 9375 3131",
+      "conf": 0.967,
+      "box": [
+       1164,
+       2219,
+       1449,
+       2257
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.993,
+      "box": [
+       47,
+       2274,
+       173,
+       2306
+      ]
+     },
+     {
+      "text": "Additional information",
+      "conf": 1.0,
+      "box": [
+       1161,
+       2284,
+       1435,
+       2320
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.933,
+      "box": [
+       49,
+       2304,
+       331,
+       2342
+      ]
+     },
+     {
+      "text": "Tax Invoice 0001/2026",
+      "conf": 0.983,
+      "box": [
+       1159,
+       2317,
+       1451,
+       2355
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.998,
+      "box": [
+       46,
+       2340,
+       220,
+       2376
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.614,
+      "box": [
+       47,
+       2375,
+       245,
+       2411
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.999,
+      "box": [
+       1159,
+       2384,
+       1300,
+       2422
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.978,
+      "box": [
+       1159,
+       2414,
+       1442,
+       2454
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.535,
+      "box": [
+       1158,
+       2449,
+       1330,
+       2487
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.941,
+      "box": [
+       1158,
+       2485,
+       1354,
+       2517
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       41,
+       2572,
+       150,
+       2608
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       161,
+       2578,
+       253,
+       2607
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.742,
+      "box": [
+       651,
+       2581,
+       876,
+       2621
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       43,
+       2620,
+       107,
+       2649
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       653,
+       2631,
+       717,
+       2661
+      ]
+     },
+     {
+      "text": "Acceptance point",
+      "conf": 0.999,
+      "box": [
+       366,
+       2717,
+       563,
+       2753
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

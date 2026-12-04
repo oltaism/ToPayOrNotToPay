@@ -1,0 +1,2756 @@
+{
+ "document": {
+  "id": "doc-f51c07b75261",
+  "file": "doc-f51c07b75261.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2343,
+     "height": 3125,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2442,
+     "height": 3257,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0028/2025",
+  "issue_date": "2025-07-18",
+  "due_date": "2025-09-01",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Kunz Waste Management GmbH",
+  "address": {
+   "street": "KW Sagereistrasse 16",
+   "postal_code": "4900",
+   "city": "Lagnenthal",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-044.574.950",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "KUN-743",
+   "description": "Window _ cleaning",
+   "quantity": "120",
+   "unit": "h",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "63.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-864011",
+     "date": "2025-07-08"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-743",
+   "description": "10 m' container rental",
+   "quantity": "80",
+   "unit": "h",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "63.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-399782",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-842",
+   "description": "10 m' container rental",
+   "quantity": "12",
+   "unit": "months",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "140.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-728795",
+     "date": "2025-07-05"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-842",
+   "description": "10 m' container rental",
+   "quantity": "2",
+   "unit": "months",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "140.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-793747",
+     "date": "2025-07-05"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-842",
+   "description": "10 m' container rental",
+   "quantity": "12",
+   "unit": "months",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "140.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-744060",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KUN-842",
+   "description": "Deep _ cleaning of production hall",
+   "quantity": "12",
+   "unit": "months",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "140.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "KUN 413 '",
+   "quantity": "8.5",
+   "unit": "m",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "5.80",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "18069.30",
+   "tax_amount": "1463.61"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "69.30",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1463.61",
+  "total_including_tax": "532.91",
+  "amount_paid": null,
+  "amount_due": "19532.91"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH1931616229688138562",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Kunz Waste Management GmbH",
+  "reference": "945220674290071352372583742",
+  "additional_information": "Invoice 0028/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1931616229688138562",
+   "creditor": {
+    "name": "Kunz Waste Management GmbH",
+    "street": "Sägereistrasse",
+    "house_number": "16",
+    "postal_code": "4900",
+    "city": "Lagnenthal",
+    "country": "CH"
+   },
+   "amount": "19532.91",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "945220674290071352372583742",
+   "message": "Invoice 0028/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone 070 797 25 59",
+   "page": 1,
+   "bbox": [
+    1806,
+    349,
+    2110,
+    397
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We are pleased to invoice you for the following:",
+   "page": 1,
+   "bbox": [
+    328,
+    1165,
+    937,
+    1234
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Unit cost VAT rate",
+   "page": 1,
+   "bbox": [
+    1454,
+    1293,
+    1852,
+    1342
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Kunz Waste Management GmbH - Sagareistrasse 16 < 4800 [ Lagnenthal < Teleohone 070 787 25 58 - E-madl",
+   "page": 1,
+   "bbox": [
+    257,
+    2701,
+    1253,
+    2773
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Account / Payable 10",
+   "page": 2,
+   "bbox": [
+    1360,
+    2100,
+    1609,
+    2143
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail billing @kunz-waste-managementch"
+    ]
+   },
+   {
+    "field": "supplier.address.street",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "KW Sagereistrasse 16",
+     "Sägereistrasse 16"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 69.30 + tax 1463.61 = 1532.91, the invoice shows 532.91",
+    "candidates": [
+     "532.91",
+     "1532.91"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 7 line amounts add up to 692.80, the subtotal shows 69.30",
+    "candidates": [
+     "69.30",
+     "692.80"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1269,
+    587,
+    1578,
+    637
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.989,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1266,
+    627,
+    1446,
+    676
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1266,
+    673,
+    1422,
+    717
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.988,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1266,
+    673,
+    1422,
+    717
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.988,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    339,
+    902,
+    915,
+    983
+   ],
+   "raw_text": "Invoice 0028/2025",
+   "normalized_value": "0028/2025",
+   "confidence": 0.829,
+   "extraction_method": "label_value ('invoice')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    338,
+    1017,
+    707,
+    1068
+   ],
+   "raw_text": "Date of issue 18.07.2025",
+   "normalized_value": "2025-07-18",
+   "confidence": 0.83,
+   "extraction_method": "label_value:date_dmy ('date of issue')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    388,
+    1063,
+    703,
+    1113
+   ],
+   "raw_text": "Due date 01.09.2025",
+   "normalized_value": "2025-09-01",
+   "confidence": 0.674,
+   "extraction_method": "label_value:date_dmy ('due date')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    576,
+    315,
+    1300,
+    391
+   ],
+   "raw_text": "Kunz Waste Management GmbH",
+   "normalized_value": "Kunz Waste Management GmbH",
+   "confidence": 0.943,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    468,
+    366,
+    792,
+    418
+   ],
+   "raw_text": "KW Sagereistrasse 16",
+   "normalized_value": "KW Sagereistrasse 16",
+   "confidence": 0.711,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    573,
+    407,
+    772,
+    449
+   ],
+   "raw_text": "4900 Lagnenthal",
+   "normalized_value": "4900",
+   "confidence": 0.807,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    573,
+    407,
+    772,
+    449
+   ],
+   "raw_text": "4900 Lagnenthal",
+   "normalized_value": "Lagnenthal",
+   "confidence": 0.807,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    746,
+    2744,
+    1950,
+    2818
+   ],
+   "raw_text": "Che-044.574 950",
+   "normalized_value": "CHE-044.574.950",
+   "confidence": 0.037,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    331,
+    1400,
+    706,
+    1444
+   ],
+   "raw_text": "08.07.2025 * Delivery no LS-864011",
+   "normalized_value": {
+    "number": "-864011",
+    "date": "2025-07-08"
+   },
+   "confidence": 0.226,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    325,
+    1534,
+    703,
+    1582
+   ],
+   "raw_text": "1107 2025 * Delivery no LS-399782",
+   "normalized_value": {
+    "number": "-399782",
+    "date": null
+   },
+   "confidence": 0.264,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    316,
+    1669,
+    694,
+    1714
+   ],
+   "raw_text": "05.07.2025 - Delivery no LS-728795",
+   "normalized_value": {
+    "number": "-728795",
+    "date": "2025-07-05"
+   },
+   "confidence": 0.43,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    308,
+    1800,
+    688,
+    1849
+   ],
+   "raw_text": "05.07.2025 < Delivery no LS-793747",
+   "normalized_value": {
+    "number": "-793747",
+    "date": "2025-07-05"
+   },
+   "confidence": 0.416,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    302,
+    1937,
+    678,
+    1982
+   ],
+   "raw_text": "10,07,2025 Delivery no LS-744060",
+   "normalized_value": {
+    "number": "-744060",
+    "date": null
+   },
+   "confidence": 0.389,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    333,
+    1347,
+    1997,
+    1411
+   ],
+   "raw_text": "KUN-743 120 h 63 . 50 8.1 8 7' 620",
+   "normalized_value": "120",
+   "confidence": 0.639,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    333,
+    1347,
+    1997,
+    1411
+   ],
+   "raw_text": "KUN-743 120 h 63 . 50 8.1 8 7' 620",
+   "normalized_value": "63.50",
+   "confidence": 0.639,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    333,
+    1347,
+    1997,
+    1411
+   ],
+   "raw_text": "KUN-743 120 h 63 . 50 8.1 8 7' 620",
+   "normalized_value": "Window _ cleaning",
+   "confidence": 0.639,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    328,
+    1481,
+    1993,
+    1549
+   ],
+   "raw_text": "KUN-743 80 h 63 . 50 8.1 8 5' 080",
+   "normalized_value": "80",
+   "confidence": 0.382,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    328,
+    1481,
+    1993,
+    1549
+   ],
+   "raw_text": "KUN-743 80 h 63 . 50 8.1 8 5' 080",
+   "normalized_value": "63.50",
+   "confidence": 0.382,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    328,
+    1481,
+    1993,
+    1549
+   ],
+   "raw_text": "KUN-743 80 h 63 . 50 8.1 8 5' 080",
+   "normalized_value": "10 m' container rental",
+   "confidence": 0.382,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    319,
+    1615,
+    1999,
+    1685
+   ],
+   "raw_text": "KUN- 842 12 months 140.00 8.1 8 1'680.",
+   "normalized_value": "12",
+   "confidence": 0.519,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    319,
+    1615,
+    1999,
+    1685
+   ],
+   "raw_text": "KUN- 842 12 months 140.00 8.1 8 1'680.",
+   "normalized_value": "140.00",
+   "confidence": 0.519,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    319,
+    1615,
+    1999,
+    1685
+   ],
+   "raw_text": "KUN- 842 12 months 140.00 8.1 8 1'680.",
+   "normalized_value": "10 m' container rental",
+   "confidence": 0.519,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    311,
+    1753,
+    1975,
+    1816
+   ],
+   "raw_text": "KUN-842 2 months 140.00 8.1 8 280",
+   "normalized_value": "2",
+   "confidence": 0.597,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    311,
+    1753,
+    1975,
+    1816
+   ],
+   "raw_text": "KUN-842 2 months 140.00 8.1 8 280",
+   "normalized_value": "140.00",
+   "confidence": 0.597,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    311,
+    1753,
+    1975,
+    1816
+   ],
+   "raw_text": "KUN-842 2 months 140.00 8.1 8 280",
+   "normalized_value": "10 m' container rental",
+   "confidence": 0.597,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    303,
+    1886,
+    1982,
+    1953
+   ],
+   "raw_text": "KUN-842 12 months 140.00 8.1 % 1 '680 .",
+   "normalized_value": "12",
+   "confidence": 0.59,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    303,
+    1886,
+    1982,
+    1953
+   ],
+   "raw_text": "KUN-842 12 months 140.00 8.1 % 1 '680 .",
+   "normalized_value": "140.00",
+   "confidence": 0.59,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    303,
+    1886,
+    1982,
+    1953
+   ],
+   "raw_text": "KUN-842 12 months 140.00 8.1 % 1 '680 .",
+   "normalized_value": "10 m' container rental",
+   "confidence": 0.59,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    296,
+    2020,
+    1961,
+    2087
+   ],
+   "raw_text": "KUN-842 12 months 140.00 8.1 8 1'680",
+   "normalized_value": "12",
+   "confidence": 0.548,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    296,
+    2020,
+    1961,
+    2087
+   ],
+   "raw_text": "KUN-842 12 months 140.00 8.1 8 1'680",
+   "normalized_value": "140.00",
+   "confidence": 0.548,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    296,
+    2020,
+    1961,
+    2087
+   ],
+   "raw_text": "KUN-842 12 months 140.00 8.1 8 1'680",
+   "normalized_value": "Deep _ cleaning of production hall",
+   "confidence": 0.548,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    289,
+    2154,
+    1806,
+    2213
+   ],
+   "raw_text": "KUN 413 8.5 m' 5.80 8.1 9",
+   "normalized_value": "8.5",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    289,
+    2154,
+    1806,
+    2213
+   ],
+   "raw_text": "KUN 413 8.5 m' 5.80 8.1 9",
+   "normalized_value": "5.80",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    289,
+    2154,
+    1806,
+    2213
+   ],
+   "raw_text": "KUN 413 8.5 m' 5.80 8.1 9",
+   "normalized_value": "KUN 413 '",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1255,
+    2334,
+    1992,
+    2402
+   ],
+   "raw_text": "VAT at 8.1 % on 18*069.30 1 463.61",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "18069.30",
+    "tax_amount": "1463.61"
+   },
+   "confidence": 0.412,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1358,
+    2121,
+    1771,
+    2205
+   ],
+   "raw_text": "CH19 3161 6229 6881 3856 2 M",
+   "normalized_value": "CH1931616229688138562",
+   "confidence": 0.628,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    288,
+    2773,
+    1138,
+    2821
+   ],
+   "raw_text": "Currency Amount CHF 19 532 91",
+   "normalized_value": "19532.91",
+   "confidence": 0.576,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    876,
+    2198,
+    1341,
+    2670
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1931616229688138562",
+    "amount": "19532.91",
+    "currency": "CHF",
+    "reference": "945220674290071352372583742"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "945220674290071352372583742",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Kunz Waste Management GmbH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 0028/2025",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1258,
+    2276,
+    1982,
+    2344
+   ],
+   "raw_text": "Subtotal 18' 069.30 Fr",
+   "normalized_value": "69.30",
+   "confidence": 0.948,
+   "extraction_method": "label_value ('subtotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1255,
+    2334,
+    1603,
+    2386
+   ],
+   "raw_text": "VAT at 8.1 % on 18*069.30",
+   "normalized_value": "1463.61",
+   "confidence": 0.412,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1269,
+    2400,
+    1971,
+    2474
+   ],
+   "raw_text": "Invoice total 19 ' 532.91 Fr .",
+   "normalized_value": "532.91",
+   "confidence": 0.483,
+   "extraction_method": "label_value ('invoice total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "19532.91",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-f51c07b75261.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 40
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 16
+   }
+  ],
+  "unassigned_segments": 21
+ },
+ "raw_ocr": {
+  "id": "doc-f51c07b75261",
+  "file": "doc-f51c07b75261.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 12",
+     "Kunz Waste Management GmbH Telephone 070 797 25 59",
+     "KW Sagereistrasse 16 E-mail billing @kunz-waste-managementch",
+     "4900 Lagnenthal Wm kunz-waste-management_ch",
+     "Switzerland",
+     "Date of supply 1107.2025 Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Invoice 0028/2025",
+     "Date of issue 18.07.2025",
+     "Due date 01.09.2025",
+     "We are pleased to invoice you for the following:",
+     "Service",
+     "Window_ cleaning Quantity UoM Unit cost VAT rate Total",
+     "KUN-743 120 h 63 . 50 8.1 8 7' 620",
+     "08.07.2025 * Delivery no LS-864011",
+     "Window _ cleaning",
+     "KUN-743 80 h 63 . 50 8.1 8 5' 080",
+     "1107 2025 * Delivery no LS-399782",
+     "10 m' container rental",
+     "KUN- 842 12 months 140.00 8.1 8 1'680.",
+     "05.07.2025 - Delivery no LS-728795",
+     "10 m' container rental",
+     "KUN-842 2 months 140.00 8.1 8 280",
+     "05.07.2025 < Delivery no LS-793747",
+     "10 m' container rental",
+     "KUN-842 12 months 140.00 8.1 % 1 '680 .",
+     "10,07,2025 Delivery no LS-744060",
+     "10 m' container rental",
+     "KUN-842 12 months 140.00 8.1 8 1'680",
+     "1107,2025 * Delivery no [S-318413",
+     "Deep _ cleaning of production hall",
+     "KUN 413 8.5 m' 5.80 8.1 9 49.30",
+     "Subtotal",
+     "18' 069.30 Fr",
+     "VAT at 8.1 % on 18*069.30",
+     "1 463.61",
+     "Invoice total 19 ' 532.91 Fr .",
+     "Kunz Waste Management GmbH - Sagareistrasse 16 < 4800 [ Lagnenthal < Teleohone 070 787 25 58 - E-madl",
+     "Company UiD Che-044.574 950 MWST Pace ot Junsdicton biling @tunz-wasta-management ch Wn kunz-waste-management ch",
+     "Langenthal"
+    ],
+    "words": [
+     {
+      "text": "12",
+      "conf": 0.932,
+      "box": [
+       2075,
+       251,
+       2113,
+       280
+      ]
+     },
+     {
+      "text": "Kunz Waste Management GmbH",
+      "conf": 0.943,
+      "box": [
+       576,
+       315,
+       1300,
+       391
+      ]
+     },
+     {
+      "text": "Telephone 070 797 25 59",
+      "conf": 0.825,
+      "box": [
+       1806,
+       349,
+       2110,
+       397
+      ]
+     },
+     {
+      "text": "KW",
+      "conf": 0.711,
+      "box": [
+       468,
+       370,
+       537,
+       408
+      ]
+     },
+     {
+      "text": "Sagereistrasse 16",
+      "conf": 0.73,
+      "box": [
+       572,
+       366,
+       792,
+       418
+      ]
+     },
+     {
+      "text": "E-mail billing @kunz-waste-managementch",
+      "conf": 0.651,
+      "box": [
+       1598,
+       381,
+       2106,
+       436
+      ]
+     },
+     {
+      "text": "4900 Lagnenthal",
+      "conf": 0.807,
+      "box": [
+       573,
+       407,
+       772,
+       449
+      ]
+     },
+     {
+      "text": "Wm",
+      "conf": 0.186,
+      "box": [
+       1682,
+       425,
+       1776,
+       458
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.95,
+      "box": [
+       570,
+       443,
+       713,
+       481
+      ]
+     },
+     {
+      "text": "kunz-waste-management_ch",
+      "conf": 0.657,
+      "box": [
+       1769,
+       425,
+       2106,
+       473
+      ]
+     },
+     {
+      "text": "Date of supply",
+      "conf": 0.984,
+      "box": [
+       362,
+       562,
+       572,
+       611
+      ]
+     },
+     {
+      "text": "1107.2025",
+      "conf": 0.981,
+      "box": [
+       597,
+       573,
+       747,
+       613
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.989,
+      "box": [
+       1269,
+       587,
+       1578,
+       637
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.996,
+      "box": [
+       1266,
+       627,
+       1446,
+       676
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.988,
+      "box": [
+       1266,
+       673,
+       1422,
+       717
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.998,
+      "box": [
+       1262,
+       710,
+       1425,
+       758
+      ]
+     },
+     {
+      "text": "Invoice 0028/2025",
+      "conf": 0.829,
+      "box": [
+       339,
+       902,
+       915,
+       983
+      ]
+     },
+     {
+      "text": "Date of issue",
+      "conf": 0.964,
+      "box": [
+       338,
+       1017,
+       526,
+       1059
+      ]
+     },
+     {
+      "text": "18.07.2025",
+      "conf": 0.83,
+      "box": [
+       553,
+       1023,
+       707,
+       1068
+      ]
+     },
+     {
+      "text": "date",
+      "conf": 1.0,
+      "box": [
+       452,
+       1067,
+       526,
+       1110
+      ]
+     },
+     {
+      "text": "01.09.2025",
+      "conf": 0.674,
+      "box": [
+       549,
+       1070,
+       703,
+       1113
+      ]
+     },
+     {
+      "text": "We are pleased to invoice you for the",
+      "conf": 0.858,
+      "box": [
+       328,
+       1165,
+       807,
+       1222
+      ]
+     },
+     {
+      "text": "Service",
+      "conf": 0.999,
+      "box": [
+       339,
+       1251,
+       453,
+       1295
+      ]
+     },
+     {
+      "text": "Window_",
+      "conf": 0.444,
+      "box": [
+       336,
+       1310,
+       454,
+       1358
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 1.0,
+      "box": [
+       1116,
+       1273,
+       1300,
+       1334
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.827,
+      "box": [
+       1315,
+       1288,
+       1387,
+       1326
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1454,
+       1293,
+       1545,
+       1333
+      ]
+     },
+     {
+      "text": "cost",
+      "conf": 0.999,
+      "box": [
+       1557,
+       1300,
+       1648,
+       1336
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.484,
+      "box": [
+       1681,
+       1300,
+       1753,
+       1340
+      ]
+     },
+     {
+      "text": "rate",
+      "conf": 1.0,
+      "box": [
+       1765,
+       1309,
+       1852,
+       1342
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.999,
+      "box": [
+       1925,
+       1310,
+       2039,
+       1350
+      ]
+     },
+     {
+      "text": "KUN-743",
+      "conf": 0.801,
+      "box": [
+       333,
+       1351,
+       445,
+       1390
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 0.999,
+      "box": [
+       1220,
+       1347,
+       1292,
+       1387
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.754,
+      "box": [
+       1311,
+       1350,
+       1335,
+       1381
+      ]
+     },
+     {
+      "text": "63 . 50",
+      "conf": 0.639,
+      "box": [
+       1532,
+       1356,
+       1648,
+       1399
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.961,
+      "box": [
+       1737,
+       1364,
+       1807,
+       1401
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.731,
+      "box": [
+       1819,
+       1370,
+       1850,
+       1403
+      ]
+     },
+     {
+      "text": "7' 620",
+      "conf": 0.941,
+      "box": [
+       1881,
+       1369,
+       1997,
+       1411
+      ]
+     },
+     {
+      "text": "08.07.2025 * Delivery no LS-864011",
+      "conf": 0.226,
+      "box": [
+       331,
+       1400,
+       706,
+       1444
+      ]
+     },
+     {
+      "text": "Window _",
+      "conf": 0.434,
+      "box": [
+       329,
+       1445,
+       447,
+       1493
+      ]
+     },
+     {
+      "text": "KUN-743",
+      "conf": 0.936,
+      "box": [
+       328,
+       1485,
+       440,
+       1527
+      ]
+     },
+     {
+      "text": "80",
+      "conf": 1.0,
+      "box": [
+       1232,
+       1481,
+       1287,
+       1521
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.925,
+      "box": [
+       1305,
+       1485,
+       1326,
+       1517
+      ]
+     },
+     {
+      "text": "63 . 50",
+      "conf": 0.607,
+      "box": [
+       1525,
+       1493,
+       1641,
+       1533
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.739,
+      "box": [
+       1730,
+       1500,
+       1799,
+       1538
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.382,
+      "box": [
+       1814,
+       1504,
+       1842,
+       1537
+      ]
+     },
+     {
+      "text": "5' 080",
+      "conf": 0.93,
+      "box": [
+       1873,
+       1504,
+       1993,
+       1549
+      ]
+     },
+     {
+      "text": "1107 2025 * Delivery no LS-399782",
+      "conf": 0.264,
+      "box": [
+       325,
+       1534,
+       703,
+       1582
+      ]
+     },
+     {
+      "text": "10 m' container rental",
+      "conf": 0.969,
+      "box": [
+       321,
+       1581,
+       608,
+       1626
+      ]
+     },
+     {
+      "text": "KUN- 842",
+      "conf": 0.519,
+      "box": [
+       319,
+       1622,
+       432,
+       1660
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1227,
+       1615,
+       1277,
+       1655
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1294,
+       1615,
+       1400,
+       1659
+      ]
+     },
+     {
+      "text": "140.00",
+      "conf": 0.917,
+      "box": [
+       1498,
+       1627,
+       1631,
+       1668
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.699,
+      "box": [
+       1723,
+       1635,
+       1792,
+       1672
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.889,
+      "box": [
+       1807,
+       1638,
+       1835,
+       1674
+      ]
+     },
+     {
+      "text": "1'680.",
+      "conf": 0.991,
+      "box": [
+       1865,
+       1637,
+       1999,
+       1685
+      ]
+     },
+     {
+      "text": "05.07.2025 - Delivery no LS-728795",
+      "conf": 0.43,
+      "box": [
+       316,
+       1669,
+       694,
+       1714
+      ]
+     },
+     {
+      "text": "10 m' container rental",
+      "conf": 0.696,
+      "box": [
+       314,
+       1715,
+       601,
+       1760
+      ]
+     },
+     {
+      "text": "KUN-842",
+      "conf": 0.94,
+      "box": [
+       311,
+       1754,
+       423,
+       1793
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       1240,
+       1753,
+       1266,
+       1786
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1288,
+       1754,
+       1394,
+       1794
+      ]
+     },
+     {
+      "text": "140.00",
+      "conf": 0.996,
+      "box": [
+       1488,
+       1756,
+       1625,
+       1805
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.707,
+      "box": [
+       1715,
+       1771,
+       1787,
+       1807
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.597,
+      "box": [
+       1797,
+       1775,
+       1828,
+       1808
+      ]
+     },
+     {
+      "text": "280",
+      "conf": 1.0,
+      "box": [
+       1898,
+       1776,
+       1975,
+       1816
+      ]
+     },
+     {
+      "text": "05.07.2025 < Delivery no LS-793747",
+      "conf": 0.416,
+      "box": [
+       308,
+       1800,
+       688,
+       1849
+      ]
+     },
+     {
+      "text": "10 m' container rental",
+      "conf": 0.945,
+      "box": [
+       306,
+       1849,
+       594,
+       1898
+      ]
+     },
+     {
+      "text": "KUN-842",
+      "conf": 0.862,
+      "box": [
+       303,
+       1888,
+       416,
+       1929
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1212,
+       1886,
+       1262,
+       1926
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1282,
+       1892,
+       1383,
+       1925
+      ]
+     },
+     {
+      "text": "140.00",
+      "conf": 0.989,
+      "box": [
+       1483,
+       1898,
+       1619,
+       1939
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.815,
+      "box": [
+       1708,
+       1906,
+       1821,
+       1943
+      ]
+     },
+     {
+      "text": "1 '680 .",
+      "conf": 0.59,
+      "box": [
+       1852,
+       1911,
+       1982,
+       1953
+      ]
+     },
+     {
+      "text": "10,07,2025",
+      "conf": 0.389,
+      "box": [
+       302,
+       1937,
+       428,
+       1974
+      ]
+     },
+     {
+      "text": "no LS-744060",
+      "conf": 0.68,
+      "box": [
+       522,
+       1948,
+       678,
+       1981
+      ]
+     },
+     {
+      "text": "10 m' container rental",
+      "conf": 0.946,
+      "box": [
+       298,
+       1983,
+       587,
+       2032
+      ]
+     },
+     {
+      "text": "KUN-842",
+      "conf": 0.85,
+      "box": [
+       296,
+       2022,
+       409,
+       2064
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1205,
+       2020,
+       1255,
+       2061
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1273,
+       2025,
+       1377,
+       2063
+      ]
+     },
+     {
+      "text": "140.00",
+      "conf": 0.637,
+      "box": [
+       1476,
+       2033,
+       1611,
+       2073
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.766,
+      "box": [
+       1785,
+       2046,
+       1813,
+       2079
+      ]
+     },
+     {
+      "text": "1'680",
+      "conf": 0.774,
+      "box": [
+       1845,
+       2045,
+       1961,
+       2087
+      ]
+     },
+     {
+      "text": "1107,2025 * Delivery no [S-318413",
+      "conf": 0.369,
+      "box": [
+       297,
+       2072,
+       672,
+       2117
+      ]
+     },
+     {
+      "text": "Deep _",
+      "conf": 0.292,
+      "box": [
+       291,
+       2115,
+       377,
+       2163
+      ]
+     },
+     {
+      "text": "of production hall",
+      "conf": 0.786,
+      "box": [
+       480,
+       2125,
+       708,
+       2170
+      ]
+     },
+     {
+      "text": "KUN 413",
+      "conf": 0.631,
+      "box": [
+       289,
+       2157,
+       403,
+       2195
+      ]
+     },
+     {
+      "text": "8.5",
+      "conf": 0.995,
+      "box": [
+       1174,
+       2154,
+       1249,
+       2195
+      ]
+     },
+     {
+      "text": "m'",
+      "conf": 0.876,
+      "box": [
+       1267,
+       2158,
+       1310,
+       2191
+      ]
+     },
+     {
+      "text": "5.80",
+      "conf": 1.0,
+      "box": [
+       1510,
+       2169,
+       1602,
+       2210
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.958,
+      "box": [
+       1694,
+       2178,
+       1762,
+       2211
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 0.638,
+      "box": [
+       1777,
+       2180,
+       1806,
+       2213
+      ]
+     },
+     {
+      "text": "49.30",
+      "conf": 0.655,
+      "box": [
+       1875,
+       2181,
+       1995,
+       2229
+      ]
+     },
+     {
+      "text": "Subtotal",
+      "conf": 0.948,
+      "box": [
+       1258,
+       2276,
+       1378,
+       2321
+      ]
+     },
+     {
+      "text": "18' 069.30",
+      "conf": 0.968,
+      "box": [
+       1723,
+       2299,
+       1917,
+       2341
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 1.0,
+      "box": [
+       1930,
+       2306,
+       1982,
+       2344
+      ]
+     },
+     {
+      "text": "VAT at 8.1 % on 18*069.30",
+      "conf": 0.412,
+      "box": [
+       1255,
+       2334,
+       1603,
+       2386
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1824,
+       2361,
+       1852,
+       2394
+      ]
+     },
+     {
+      "text": "463.61",
+      "conf": 0.997,
+      "box": [
+       1864,
+       2362,
+       1992,
+       2402
+      ]
+     },
+     {
+      "text": "Invoice total",
+      "conf": 0.997,
+      "box": [
+       1269,
+       2400,
+       1471,
+       2452
+      ]
+     },
+     {
+      "text": "19 ' 532.91",
+      "conf": 0.829,
+      "box": [
+       1663,
+       2420,
+       1881,
+       2470
+      ]
+     },
+     {
+      "text": "Kunz Waste Management GmbH - Sagareistrasse 16 < 4800 [",
+      "conf": 0.205,
+      "box": [
+       257,
+       2701,
+       820,
+       2762
+      ]
+     },
+     {
+      "text": "Lagnenthal < Teleohone 070 787 25 58 - E-madl",
+      "conf": 0.164,
+      "box": [
+       811,
+       2728,
+       1253,
+       2773
+      ]
+     },
+     {
+      "text": "Company UiD Che-044.574 950 MWST",
+      "conf": 0.158,
+      "box": [
+       746,
+       2755,
+       1144,
+       2805
+      ]
+     },
+     {
+      "text": "Pace ot Junsdicton",
+      "conf": 0.256,
+      "box": [
+       1150,
+       2776,
+       1344,
+       2809
+      ]
+     },
+     {
+      "text": "biling @tunz-wasta-management ch",
+      "conf": 0.257,
+      "box": [
+       1244,
+       2744,
+       1596,
+       2796
+      ]
+     },
+     {
+      "text": "kunz-waste-management ch",
+      "conf": 0.673,
+      "box": [
+       1672,
+       2763,
+       1950,
+       2811
+      ]
+     },
+     {
+      "text": "Langenthal",
+      "conf": 0.925,
+      "box": [
+       1342,
+       2785,
+       1457,
+       2818
+      ]
+     },
+     {
+      "text": "Page",
+      "conf": 0.862,
+      "box": [
+       2017,
+       246,
+       2080,
+       285
+      ]
+     },
+     {
+      "text": "Due",
+      "conf": 1.0,
+      "box": [
+       388,
+       1063,
+       457,
+       1107
+      ]
+     },
+     {
+      "text": "following:",
+      "conf": 0.925,
+      "box": [
+       795,
+       1174,
+       937,
+       1234
+      ]
+     },
+     {
+      "text": "cleaning",
+      "conf": 0.999,
+      "box": [
+       441,
+       1309,
+       568,
+       1368
+      ]
+     },
+     {
+      "text": "cleaning",
+      "conf": 1.0,
+      "box": [
+       434,
+       1443,
+       561,
+       1502
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.493,
+      "box": [
+       430,
+       1937,
+       527,
+       1982
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.548,
+      "box": [
+       1697,
+       2037,
+       1772,
+       2082
+      ]
+     },
+     {
+      "text": "cleaning",
+      "conf": 0.999,
+      "box": [
+       363,
+       2113,
+       490,
+       2171
+      ]
+     },
+     {
+      "text": "Fr .",
+      "conf": 0.483,
+      "box": [
+       1892,
+       2427,
+       1971,
+       2474
+      ]
+     },
+     {
+      "text": "Wn",
+      "conf": 0.037,
+      "box": [
+       1598,
+       2760,
+       1683,
+       2797
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Payment part Ch19 3161 6229 6881 3856 2 Account / Payable 10",
+     "Receipt Kunz Waste Management GmbH",
+     "4cca9n3161/8229 6881 3856 2 Payable 10 Sagereistrasse 16 CH-4900 Lagnenthal",
+     "CH19 Management GmbH",
+     "Sagereistrasse 16 Kunz Waste Relerence {52206 74290 07135 23725 83742",
+     "CH-4900 Lagnenthal 94",
+     "94152206 7429007135 23725 Rclcrcnce 83742 Additional inlormation Invoice 0028/2025",
+     "Payable by Elsinore Research AG Payable by Elsinore Research AG",
+     "Austasse 39 Austrasse 39",
+     "CH-4052 Basel CH- 4052 Basel",
+     "Currency Amount",
+     "Currency Amount CHF 19 532 91",
+     "CHF 19 532 91",
+     "Acccplance point"
+    ],
+    "words": [
+     {
+      "text": "Account / Payable 10",
+      "conf": 0.599,
+      "box": [
+       1360,
+       2100,
+       1609,
+       2143
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.942,
+      "box": [
+       865,
+       2127,
+       1089,
+       2180
+      ]
+     },
+     {
+      "text": "Ch19 3161 6229 6881 3856 2",
+      "conf": 0.628,
+      "box": [
+       1358,
+       2121,
+       1734,
+       2177
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       262,
+       2168,
+       399,
+       2216
+      ]
+     },
+     {
+      "text": "Kunz Waste",
+      "conf": 0.973,
+      "box": [
+       1361,
+       2173,
+       1517,
+       2209
+      ]
+     },
+     {
+      "text": "Management GmbH",
+      "conf": 0.836,
+      "box": [
+       1514,
+       2151,
+       1771,
+       2205
+      ]
+     },
+     {
+      "text": "Payable 10",
+      "conf": 0.532,
+      "box": [
+       370,
+       2219,
+       494,
+       2257
+      ]
+     },
+     {
+      "text": "Sagereistrasse 16",
+      "conf": 0.809,
+      "box": [
+       1361,
+       2197,
+       1594,
+       2248
+      ]
+     },
+     {
+      "text": "4cca9n3161/8229 6881 3856 2",
+      "conf": 0.219,
+      "box": [
+       263,
+       2226,
+       648,
+       2290
+      ]
+     },
+     {
+      "text": "CH-4900 Lagnenthal",
+      "conf": 0.927,
+      "box": [
+       1365,
+       2226,
+       1629,
+       2276
+      ]
+     },
+     {
+      "text": "CH19",
+      "conf": 0.657,
+      "box": [
+       265,
+       2256,
+       350,
+       2295
+      ]
+     },
+     {
+      "text": "GmbH",
+      "conf": 0.681,
+      "box": [
+       591,
+       2270,
+       684,
+       2307
+      ]
+     },
+     {
+      "text": "Kunz Waste",
+      "conf": 1.0,
+      "box": [
+       269,
+       2290,
+       428,
+       2326
+      ]
+     },
+     {
+      "text": "Management",
+      "conf": 1.0,
+      "box": [
+       424,
+       2275,
+       598,
+       2324
+      ]
+     },
+     {
+      "text": "Relerence",
+      "conf": 0.714,
+      "box": [
+       1367,
+       2300,
+       1498,
+       2340
+      ]
+     },
+     {
+      "text": "Sagereistrasse 16",
+      "conf": 0.933,
+      "box": [
+       267,
+       2314,
+       505,
+       2367
+      ]
+     },
+     {
+      "text": "{52206 74290 07135 23725 83742",
+      "conf": 0.6,
+      "box": [
+       1401,
+       2310,
+       1825,
+       2374
+      ]
+     },
+     {
+      "text": "94",
+      "conf": 1.0,
+      "box": [
+       1369,
+       2342,
+       1407,
+       2371
+      ]
+     },
+     {
+      "text": "CH-4900 Lagnenthal",
+      "conf": 0.79,
+      "box": [
+       269,
+       2345,
+       540,
+       2397
+      ]
+     },
+     {
+      "text": "Rclcrcnce",
+      "conf": 0.555,
+      "box": [
+       275,
+       2413,
+       388,
+       2440
+      ]
+     },
+     {
+      "text": "83742",
+      "conf": 0.59,
+      "box": [
+       647,
+       2411,
+       737,
+       2449
+      ]
+     },
+     {
+      "text": "Additional inlormation",
+      "conf": 0.765,
+      "box": [
+       1368,
+       2389,
+       1643,
+       2438
+      ]
+     },
+     {
+      "text": "94152206 7429007135 23725",
+      "conf": 0.828,
+      "box": [
+       272,
+       2414,
+       655,
+       2475
+      ]
+     },
+     {
+      "text": "Invoice 0028/2025",
+      "conf": 0.974,
+      "box": [
+       1369,
+       2420,
+       1606,
+       2471
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.885,
+      "box": [
+       273,
+       2483,
+       402,
+       2522
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.981,
+      "box": [
+       512,
+       2502,
+       559,
+       2534
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.99,
+      "box": [
+       1372,
+       2493,
+       1512,
+       2536
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.971,
+      "box": [
+       276,
+       2505,
+       513,
+       2550
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.994,
+      "box": [
+       1374,
+       2513,
+       1653,
+       2565
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.747,
+      "box": [
+       278,
+       2544,
+       450,
+       2586
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.841,
+      "box": [
+       1377,
+       2557,
+       1545,
+       2599
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.899,
+      "box": [
+       278,
+       2577,
+       480,
+       2621
+      ]
+     },
+     {
+      "text": "CH- 4052 Basel",
+      "conf": 0.603,
+      "box": [
+       1379,
+       2587,
+       1574,
+       2629
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.9,
+      "box": [
+       892,
+       2729,
+       1113,
+       2772
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 0.972,
+      "box": [
+       288,
+       2782,
+       393,
+       2812
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.937,
+      "box": [
+       406,
+       2774,
+       499,
+       2805
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.811,
+      "box": [
+       891,
+       2782,
+       961,
+       2821
+      ]
+     },
+     {
+      "text": "19 532 91",
+      "conf": 0.576,
+      "box": [
+       1010,
+       2773,
+       1138,
+       2813
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.51,
+      "box": [
+       288,
+       2823,
+       358,
+       2862
+      ]
+     },
+     {
+      "text": "19 532 91",
+      "conf": 0.869,
+      "box": [
+       406,
+       2814,
+       537,
+       2853
+      ]
+     },
+     {
+      "text": "Acccplance",
+      "conf": 0.472,
+      "box": [
+       616,
+       2891,
+       752,
+       2929
+      ]
+     },
+     {
+      "text": "point",
+      "conf": 0.899,
+      "box": [
+       744,
+       2885,
+       812,
+       2919
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

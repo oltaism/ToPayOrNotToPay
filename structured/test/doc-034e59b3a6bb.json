@@ -1,0 +1,3331 @@
+{
+ "document": {
+  "id": "doc-034e59b3a6bb",
+  "file": "doc-034e59b3a6bb.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0053/2025",
+  "issue_date": "2025-08-02",
+  "due_date": "2025-10-11",
+  "order_date": "2025-08-02",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Baselbiet Food Service AG",
+  "address": {
+   "street": null,
+   "postal_code": "4133",
+   "city": "Pratteln",
+   "country": "CH"
+  },
+  "phone": "+41 (0)45 816 85 71",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "BAS-293",
+   "description": "Sandwich platter; 150 units",
+   "quantity": "20",
+   "unit": "pieces",
+   "unit_price": "62.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "9375.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-565",
+   "description": "Delivery flat fee 1 lump sum",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "20.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-565",
+   "description": "Delivery flat fee 1 lump sum",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "20.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "1",
+   "product_code": "BAS-565",
+   "description": "lump sum Delivery flat fee",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "20.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-565",
+   "description": "Delivery flat fee 1 lump sum",
+   "quantity": "20.00",
+   "unit": null,
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-330",
+   "description": "Event service staff 15 hr",
+   "quantity": "49.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "74.25",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-330",
+   "description": "Event service staff 0.75 hr Alpenstrasse 4 E invoices@baselbiet-food-servicech 4133 Pratteln Wwwwbaselbiet-food-servicech 2/2",
+   "quantity": "49.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "37.13",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-330",
+   "description": "Event service staff 8 hr",
+   "quantity": "49.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "396.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-330",
+   "description": "Event service staff 20 hr",
+   "quantity": "49.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "990.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-207",
+   "description": "Croissants, pack of 50",
+   "quantity": "6",
+   "unit": "units",
+   "unit_price": "38.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "228.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-207",
+   "description": "Croissants, pack of 50",
+   "quantity": "25",
+   "unit": "units",
+   "unit_price": "38.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "950.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-249",
+   "description": "Gruyère cheese 24.50",
+   "quantity": "1250",
+   "unit": "kg",
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "30625.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BAS-640",
+   "description": "Freshly squeezed orange juice 5.10",
+   "quantity": "200",
+   "unit": "L",
+   "unit_price": "2.69",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1020.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "42278.00",
+   "tax_amount": "1099.23"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "1497.38",
+   "tax_amount": "121.29"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "43775.38",
+  "total_including_tax": "43775.38",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH8228469938636794421",
+  "bic": null,
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T +41 (0)45 816 85 71",
+   "page": 1,
+   "bbox": [
+    1530,
+    98,
+    1863,
+    146
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Baselbiet Food Service AG - Alpenstrasse 4-4133 Pratteln",
+   "page": 1,
+   "bbox": [
+    1020,
+    391,
+    1733,
+    440
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order. We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    150,
+    1233,
+    1096,
+    1297
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Baselbiet Food Service AG",
+   "page": 1,
+   "bbox": [
+    176,
+    2634,
+    509,
+    2670
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of jurisdiction: Pratteln",
+   "page": 1,
+   "bbox": [
+    1529,
+    2607,
+    1906,
+    2648
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Bank account: CH82 2846 9938 6367 94421",
+   "page": 2,
+   "bbox": [
+    159,
+    1781,
+    962,
+    1825
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "20 x 62.50 = 1250.00, the line shows 9375.00",
+    "candidates": [
+     "9375.00",
+     "1250.00"
+    ]
+   },
+   {
+    "field": "line_items[4].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "20.00 x 2.69 = 53.80, the line shows 20.00",
+    "candidates": [
+     "20.00",
+     "53.80"
+    ]
+   },
+   {
+    "field": "line_items[5].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "49.50 x 8.19 = 405.405, the line shows 74.25",
+    "candidates": [
+     "74.25",
+     "405.405"
+    ]
+   },
+   {
+    "field": "line_items[6].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "49.50 x 8.19 = 405.405, the line shows 37.13",
+    "candidates": [
+     "37.13",
+     "405.405"
+    ]
+   },
+   {
+    "field": "line_items[7].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "49.50 x 8.19 = 405.405, the line shows 396.00",
+    "candidates": [
+     "396.00",
+     "405.405"
+    ]
+   },
+   {
+    "field": "line_items[8].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "49.50 x 8.19 = 405.405, the line shows 990.00",
+    "candidates": [
+     "990.00",
+     "405.405"
+    ]
+   },
+   {
+    "field": "line_items[11].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1250 x 2.69 = 3362.50, the line shows 30625.00",
+    "candidates": [
+     "30625.00",
+     "3362.50"
+    ]
+   },
+   {
+    "field": "line_items[12].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "200 x 2.69 = 538.00, the line shows 1020.00",
+    "candidates": [
+     "1020.00",
+     "538.00"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 1220.52, the tax total shows 43775.38",
+    "candidates": [
+     "43775.38",
+     "1220.52"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1021,
+    460,
+    1427,
+    511
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.96,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1023,
+    516,
+    1384,
+    568
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": 0.86,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1027,
+    568,
+    1261,
+    610
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.725,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1027,
+    618,
+    1229,
+    660
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1027,
+    618,
+    1229,
+    660
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    177,
+    1070,
+    379,
+    1168
+   ],
+   "raw_text": "Invoice # 0053/2025",
+   "normalized_value": "0053/2025",
+   "confidence": 0.995,
+   "extraction_method": "label_value ('invoice #')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    148,
+    1308,
+    1242,
+    1376
+   ],
+   "raw_text": "Billing period 2025-07-01 ' 2025-07-31-Order date 2025-08-02",
+   "normalized_value": "2025-08-02",
+   "confidence": 0.121,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 2,
+   "bbox": [
+    156,
+    1654,
+    552,
+    1702
+   ],
+   "raw_text": "Due date: 2025-10-11",
+   "normalized_value": "2025-10-11",
+   "confidence": 0.694,
+   "extraction_method": "label_value:date_dmy ('due date')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    148,
+    1308,
+    1242,
+    1376
+   ],
+   "raw_text": "Billing period 2025-07-01 ' 2025-07-31-Order date 2025-08-02",
+   "normalized_value": "2025-08-02",
+   "confidence": 0.121,
+   "extraction_method": "label_value:date_dmy ('order date')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    300,
+    117,
+    957,
+    186
+   ],
+   "raw_text": "Baselbiet Food Service AG",
+   "normalized_value": "Baselbiet Food Service AG",
+   "confidence": 0.908,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    307,
+    238,
+    524,
+    280
+   ],
+   "raw_text": "4133 Pratteln",
+   "normalized_value": "4133",
+   "confidence": 0.866,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    307,
+    238,
+    524,
+    280
+   ],
+   "raw_text": "4133 Pratteln",
+   "normalized_value": "Pratteln",
+   "confidence": 0.866,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1530,
+    98,
+    1863,
+    146
+   ],
+   "raw_text": "T +41 (0)45 816 85 71",
+   "normalized_value": "+41 (0)45 816 85 71",
+   "confidence": 0.584,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    169,
+    1468,
+    1873,
+    1547
+   ],
+   "raw_text": "Sandwich platter; 20 pieces 150 units 62.50 2.6% 9'375.00",
+   "normalized_value": "20",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    169,
+    1468,
+    1873,
+    1547
+   ],
+   "raw_text": "Sandwich platter; 20 pieces 150 units 62.50 2.6% 9'375.00",
+   "normalized_value": "62.50",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    169,
+    1468,
+    1873,
+    1547
+   ],
+   "raw_text": "Sandwich platter; 20 pieces 150 units 62.50 2.6% 9'375.00",
+   "normalized_value": "9375.00",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    169,
+    1468,
+    1873,
+    1547
+   ],
+   "raw_text": "Sandwich platter; 20 pieces 150 units 62.50 2.6% 9'375.00",
+   "normalized_value": "Sandwich platter; 150 units",
+   "confidence": 0.619,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    172,
+    1637,
+    1876,
+    1716
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.636,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    172,
+    1637,
+    1876,
+    1716
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.636,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    172,
+    1637,
+    1876,
+    1716
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "Delivery flat fee 1 lump sum",
+   "confidence": 0.636,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    175,
+    1806,
+    1880,
+    1882
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.602,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    175,
+    1806,
+    1880,
+    1882
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.602,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    175,
+    1806,
+    1880,
+    1882
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "Delivery flat fee 1 lump sum",
+   "confidence": 0.602,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    1048,
+    1975,
+    1883,
+    2038
+   ],
+   "raw_text": "1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    1048,
+    1975,
+    1883,
+    2038
+   ],
+   "raw_text": "1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    1048,
+    1975,
+    1883,
+    2038
+   ],
+   "raw_text": "1 lump sum 20.00 2.6% 20.00",
+   "normalized_value": "lump sum Delivery flat fee",
+   "confidence": 0.56,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    181,
+    2144,
+    1885,
+    2223
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.69 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    181,
+    2144,
+    1885,
+    2223
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.69 20.00",
+   "normalized_value": "2.69",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    181,
+    2144,
+    1885,
+    2223
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.69 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    181,
+    2144,
+    1885,
+    2223
+   ],
+   "raw_text": "Delivery flat fee 1 lump sum 20.00 2.69 20.00",
+   "normalized_value": "Delivery flat fee 1 lump sum",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    185,
+    2311,
+    1887,
+    2384
+   ],
+   "raw_text": "Event service staff 15 hr 49.50 8.19 74.25",
+   "normalized_value": "49.50",
+   "confidence": 0.663,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    185,
+    2311,
+    1887,
+    2384
+   ],
+   "raw_text": "Event service staff 15 hr 49.50 8.19 74.25",
+   "normalized_value": "8.19",
+   "confidence": 0.663,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    185,
+    2311,
+    1887,
+    2384
+   ],
+   "raw_text": "Event service staff 15 hr 49.50 8.19 74.25",
+   "normalized_value": "74.25",
+   "confidence": 0.663,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    185,
+    2311,
+    1887,
+    2384
+   ],
+   "raw_text": "Event service staff 15 hr 49.50 8.19 74.25",
+   "normalized_value": "Event service staff 15 hr",
+   "confidence": 0.663,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    187,
+    2480,
+    1892,
+    2553
+   ],
+   "raw_text": "Event service staff 0.75 hr 49.50 8.19 37.13",
+   "normalized_value": "49.50",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    187,
+    2480,
+    1892,
+    2553
+   ],
+   "raw_text": "Event service staff 0.75 hr 49.50 8.19 37.13",
+   "normalized_value": "8.19",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    187,
+    2480,
+    1892,
+    2553
+   ],
+   "raw_text": "Event service staff 0.75 hr 49.50 8.19 37.13",
+   "normalized_value": "37.13",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    187,
+    2480,
+    1892,
+    2553
+   ],
+   "raw_text": "Event service staff 0.75 hr 49.50 8.19 37.13",
+   "normalized_value": "Event service staff 0.75 hr Alpenstrasse 4 E invoices@baselbiet-food-servicech 4133 Pratteln Wwwwbaselbiet-food-servicech 2/2",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 2,
+   "bbox": [
+    181,
+    280,
+    1885,
+    334
+   ],
+   "raw_text": "Event service staff 8 hr 49.50 8.19 396.00",
+   "normalized_value": "49.50",
+   "confidence": 0.957,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 2,
+   "bbox": [
+    181,
+    280,
+    1885,
+    334
+   ],
+   "raw_text": "Event service staff 8 hr 49.50 8.19 396.00",
+   "normalized_value": "8.19",
+   "confidence": 0.957,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 2,
+   "bbox": [
+    181,
+    280,
+    1885,
+    334
+   ],
+   "raw_text": "Event service staff 8 hr 49.50 8.19 396.00",
+   "normalized_value": "396.00",
+   "confidence": 0.957,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 2,
+   "bbox": [
+    181,
+    280,
+    1885,
+    334
+   ],
+   "raw_text": "Event service staff 8 hr 49.50 8.19 396.00",
+   "normalized_value": "Event service staff 8 hr",
+   "confidence": 0.957,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 2,
+   "bbox": [
+    181,
+    449,
+    1885,
+    503
+   ],
+   "raw_text": "Event service staff 20 hr 49.50 8.19 990.00",
+   "normalized_value": "49.50",
+   "confidence": 0.727,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 2,
+   "bbox": [
+    181,
+    449,
+    1885,
+    503
+   ],
+   "raw_text": "Event service staff 20 hr 49.50 8.19 990.00",
+   "normalized_value": "8.19",
+   "confidence": 0.727,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 2,
+   "bbox": [
+    181,
+    449,
+    1885,
+    503
+   ],
+   "raw_text": "Event service staff 20 hr 49.50 8.19 990.00",
+   "normalized_value": "990.00",
+   "confidence": 0.727,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 2,
+   "bbox": [
+    181,
+    449,
+    1885,
+    503
+   ],
+   "raw_text": "Event service staff 20 hr 49.50 8.19 990.00",
+   "normalized_value": "Event service staff 20 hr",
+   "confidence": 0.727,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 2,
+   "bbox": [
+    179,
+    616,
+    1883,
+    673
+   ],
+   "raw_text": "Croissants, pack of 50 6 units 38.00 2.6% 228.00",
+   "normalized_value": "6",
+   "confidence": 0.559,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 2,
+   "bbox": [
+    179,
+    616,
+    1883,
+    673
+   ],
+   "raw_text": "Croissants, pack of 50 6 units 38.00 2.6% 228.00",
+   "normalized_value": "38.00",
+   "confidence": 0.559,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 2,
+   "bbox": [
+    179,
+    616,
+    1883,
+    673
+   ],
+   "raw_text": "Croissants, pack of 50 6 units 38.00 2.6% 228.00",
+   "normalized_value": "228.00",
+   "confidence": 0.559,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 2,
+   "bbox": [
+    179,
+    616,
+    1883,
+    673
+   ],
+   "raw_text": "Croissants, pack of 50 6 units 38.00 2.6% 228.00",
+   "normalized_value": "Croissants, pack of 50",
+   "confidence": 0.559,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].quantity",
+   "page": 2,
+   "bbox": [
+    177,
+    786,
+    1883,
+    843
+   ],
+   "raw_text": "Croissants, pack of 50 25 units 38.00 2.6% 950.00",
+   "normalized_value": "25",
+   "confidence": 0.625,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 2,
+   "bbox": [
+    177,
+    786,
+    1883,
+    843
+   ],
+   "raw_text": "Croissants, pack of 50 25 units 38.00 2.6% 950.00",
+   "normalized_value": "38.00",
+   "confidence": 0.625,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 2,
+   "bbox": [
+    177,
+    786,
+    1883,
+    843
+   ],
+   "raw_text": "Croissants, pack of 50 25 units 38.00 2.6% 950.00",
+   "normalized_value": "950.00",
+   "confidence": 0.625,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 2,
+   "bbox": [
+    177,
+    786,
+    1883,
+    843
+   ],
+   "raw_text": "Croissants, pack of 50 25 units 38.00 2.6% 950.00",
+   "normalized_value": "Croissants, pack of 50",
+   "confidence": 0.625,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    176,
+    959,
+    1883,
+    1015
+   ],
+   "raw_text": "Gruyère cheese 1250   kg 24.50 2.69 30'625.00",
+   "normalized_value": "1250",
+   "confidence": 0.347,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    176,
+    959,
+    1883,
+    1015
+   ],
+   "raw_text": "Gruyère cheese 1250   kg 24.50 2.69 30'625.00",
+   "normalized_value": "2.69",
+   "confidence": 0.347,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    176,
+    959,
+    1883,
+    1015
+   ],
+   "raw_text": "Gruyère cheese 1250   kg 24.50 2.69 30'625.00",
+   "normalized_value": "30625.00",
+   "confidence": 0.347,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    176,
+    959,
+    1883,
+    1015
+   ],
+   "raw_text": "Gruyère cheese 1250   kg 24.50 2.69 30'625.00",
+   "normalized_value": "Gruyère cheese 24.50",
+   "confidence": 0.347,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    176,
+    1125,
+    1880,
+    1182
+   ],
+   "raw_text": "Freshly squeezed orange juice 200 L 5.10 2.69 1020.00",
+   "normalized_value": "200",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    176,
+    1125,
+    1880,
+    1182
+   ],
+   "raw_text": "Freshly squeezed orange juice 200 L 5.10 2.69 1020.00",
+   "normalized_value": "2.69",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    176,
+    1125,
+    1880,
+    1182
+   ],
+   "raw_text": "Freshly squeezed orange juice 200 L 5.10 2.69 1020.00",
+   "normalized_value": "1020.00",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    176,
+    1125,
+    1880,
+    1182
+   ],
+   "raw_text": "Freshly squeezed orange juice 200 L 5.10 2.69 1020.00",
+   "normalized_value": "Freshly squeezed orange juice 5.10",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1034,
+    1395,
+    1874,
+    1443
+   ],
+   "raw_text": "Plus VAT 2.6% on 42'278.00 1099.23",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "42278.00",
+    "tax_amount": "1099.23"
+   },
+   "confidence": 0.739,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 2,
+   "bbox": [
+    1034,
+    1461,
+    1873,
+    1508
+   ],
+   "raw_text": "Plus VAT 8.1% on 1497.38 121.29",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "1497.38",
+    "tax_amount": "121.29"
+   },
+   "confidence": 0.672,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    159,
+    1781,
+    962,
+    1825
+   ],
+   "raw_text": "CH82 2846 9938 6367 94421",
+   "normalized_value": "CH8228469938636794421",
+   "confidence": 0.577,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 2,
+   "bbox": [
+    155,
+    1715,
+    343,
+    1781
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1034,
+    1328,
+    1875,
+    1378
+   ],
+   "raw_text": "Total before VAT CHF 43'775.38",
+   "normalized_value": "43775.38",
+   "confidence": 0.937,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1034,
+    1328,
+    1875,
+    1378
+   ],
+   "raw_text": "Total before VAT CHF 43'775.38",
+   "normalized_value": "43775.38",
+   "confidence": 0.937,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-034e59b3a6bb.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 43
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 31
+   }
+  ],
+  "unassigned_segments": 39
+ },
+ "raw_ocr": {
+  "id": "doc-034e59b3a6bb",
+  "file": "doc-034e59b3a6bb.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Baselbiet Food Service AG T +41 (0)45 816 85 71",
+     "E invoices@baselbiet-food-servicech",
+     "BF Alpenstrasse 4 Wwwwbaselbiet-food-service ch",
+     "4133 Pratteln",
+     "Switzerland",
+     "Baselbiet Food Service AG - Alpenstrasse 4-4133 Pratteln",
+     "Elsinore Research AG",
+     "Finance Department",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Pratteln, 2025-08-12",
+     "Tax Invoice",
+     "Invoice #",
+     "0053/2025",
+     "Thank you for your order. We invoice you as follows:",
+     "Billing period 2025-07-01 ' 2025-07-31-Order date 2025-08-02",
+     "Details Qty: UoM Rate VAT % Amount",
+     "Sandwich platter; 20 pieces 150 units 62.50 2.6% 9'375.00",
+     "BAS-293",
+     "2025-07-30.Delivery no. 69886-2",
+     "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+     "BAS-565",
+     "2025-07-27 - Delivery no. 91578-5",
+     "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+     "BAS-565",
+     "2025-07-26 - Delivery no 94841-1",
+     "Delivery flat fee 1 lump sum 20.00 2.6% 20.00",
+     "BAS-565",
+     "2025-07-22 - Delivery no. 97205-8",
+     "Delivery flat fee 1 lump sum 20.00 2.69 20.00",
+     "BAS-565",
+     "2025-07-29. Delivery no. 99245-7",
+     "Event service staff 15 hr 49.50 8.19 74.25",
+     "BAS-330",
+     "2025-07-28-Delivery no. 31690-4",
+     "Event service staff 0.75 hr 49.50 8.19 37.13",
+     "BAS-330",
+     "Baselbiet Food Service AG T +41 (0)45 816 85 71 Place of jurisdiction: Pratteln",
+     "Alpenstrasse 4 E invoices@baselbiet-food-servicech",
+     "4133 Pratteln Wwwwbaselbiet-food-servicech"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 1.0,
+      "box": [
+       1817,
+       19,
+       1862,
+       55
+      ]
+     },
+     {
+      "text": "T +41 (0)45 816 85 71",
+      "conf": 0.584,
+      "box": [
+       1530,
+       98,
+       1863,
+       146
+      ]
+     },
+     {
+      "text": "Baselbiet Food Service AG",
+      "conf": 0.908,
+      "box": [
+       300,
+       117,
+       957,
+       186
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.981,
+      "box": [
+       1254,
+       157,
+       1283,
+       191
+      ]
+     },
+     {
+      "text": "invoices@baselbiet-food-servicech",
+      "conf": 1.0,
+      "box": [
+       1281,
+       143,
+       1865,
+       200
+      ]
+     },
+     {
+      "text": "BF",
+      "conf": 0.995,
+      "box": [
+       157,
+       186,
+       251,
+       249
+      ]
+     },
+     {
+      "text": "Alpenstrasse 4",
+      "conf": 0.993,
+      "box": [
+       306,
+       192,
+       552,
+       241
+      ]
+     },
+     {
+      "text": "Wwwwbaselbiet-food-service ch",
+      "conf": 0.813,
+      "box": [
+       1316,
+       190,
+       1865,
+       240
+      ]
+     },
+     {
+      "text": "4133 Pratteln",
+      "conf": 0.866,
+      "box": [
+       307,
+       238,
+       524,
+       280
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       306,
+       279,
+       511,
+       327
+      ]
+     },
+     {
+      "text": "Baselbiet Food Service AG - Alpenstrasse 4-4133 Pratteln",
+      "conf": 0.66,
+      "box": [
+       1020,
+       391,
+       1733,
+       440
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.96,
+      "box": [
+       1021,
+       460,
+       1427,
+       511
+      ]
+     },
+     {
+      "text": "Finance Department",
+      "conf": 0.86,
+      "box": [
+       1023,
+       516,
+       1384,
+       568
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.725,
+      "box": [
+       1027,
+       568,
+       1261,
+       610
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.996,
+      "box": [
+       1027,
+       618,
+       1229,
+       660
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1027,
+       664,
+       1252,
+       717
+      ]
+     },
+     {
+      "text": "Pratteln, 2025-08-12",
+      "conf": 0.755,
+      "box": [
+       1496,
+       783,
+       1877,
+       838
+      ]
+     },
+     {
+      "text": "Tax Invoice",
+      "conf": 1.0,
+      "box": [
+       147,
+       921,
+       546,
+       1001
+      ]
+     },
+     {
+      "text": "Invoice #",
+      "conf": 0.995,
+      "box": [
+       177,
+       1070,
+       373,
+       1113
+      ]
+     },
+     {
+      "text": "0053/2025",
+      "conf": 1.0,
+      "box": [
+       178,
+       1115,
+       379,
+       1168
+      ]
+     },
+     {
+      "text": "Thank you for your order. We invoice you as follows:",
+      "conf": 0.8,
+      "box": [
+       150,
+       1233,
+       1096,
+       1297
+      ]
+     },
+     {
+      "text": "Billing period 2025-07-01",
+      "conf": 0.996,
+      "box": [
+       148,
+       1316,
+       610,
+       1376
+      ]
+     },
+     {
+      "text": "'",
+      "conf": 0.121,
+      "box": [
+       613,
+       1333,
+       636,
+       1348
+      ]
+     },
+     {
+      "text": "2025-07-31-Order date 2025-08-02",
+      "conf": 0.892,
+      "box": [
+       637,
+       1308,
+       1242,
+       1359
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 1.0,
+      "box": [
+       1085,
+       1398,
+       1185,
+       1443
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 1.0,
+      "box": [
+       1369,
+       1397,
+       1462,
+       1437
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.954,
+      "box": [
+       1506,
+       1392,
+       1638,
+       1433
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       1714,
+       1390,
+       1873,
+       1430
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       170,
+       1415,
+       309,
+       1458
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.991,
+      "box": [
+       490,
+       1488,
+       546,
+       1533
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 0.999,
+      "box": [
+       995,
+       1481,
+       1067,
+       1522
+      ]
+     },
+     {
+      "text": "units",
+      "conf": 1.0,
+      "box": [
+       1086,
+       1479,
+       1190,
+       1522
+      ]
+     },
+     {
+      "text": "62.50",
+      "conf": 0.805,
+      "box": [
+       1358,
+       1474,
+       1462,
+       1517
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.619,
+      "box": [
+       1538,
+       1472,
+       1638,
+       1512
+      ]
+     },
+     {
+      "text": "9'375.00",
+      "conf": 0.886,
+      "box": [
+       1714,
+       1468,
+       1873,
+       1510
+      ]
+     },
+     {
+      "text": "Sandwich platter;",
+      "conf": 0.986,
+      "box": [
+       169,
+       1486,
+       496,
+       1547
+      ]
+     },
+     {
+      "text": "BAS-293",
+      "conf": 0.996,
+      "box": [
+       172,
+       1545,
+       309,
+       1583
+      ]
+     },
+     {
+      "text": "2025-07-30.Delivery no. 69886-2",
+      "conf": 0.658,
+      "box": [
+       168,
+       1590,
+       666,
+       1640
+      ]
+     },
+     {
+      "text": "flat fee",
+      "conf": 0.992,
+      "box": [
+       332,
+       1660,
+       469,
+       1704
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1044,
+       1654,
+       1068,
+       1685
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.992,
+      "box": [
+       1083,
+       1646,
+       1282,
+       1700
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.934,
+      "box": [
+       1356,
+       1644,
+       1467,
+       1686
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.636,
+      "box": [
+       1541,
+       1641,
+       1643,
+       1682
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.997,
+      "box": [
+       1765,
+       1637,
+       1876,
+       1677
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.817,
+      "box": [
+       172,
+       1659,
+       339,
+       1716
+      ]
+     },
+     {
+      "text": "BAS-565",
+      "conf": 0.999,
+      "box": [
+       174,
+       1712,
+       316,
+       1753
+      ]
+     },
+     {
+      "text": "2025-07-27 - Delivery no. 91578-5",
+      "conf": 0.49,
+      "box": [
+       173,
+       1759,
+       657,
+       1807
+      ]
+     },
+     {
+      "text": "Delivery flat fee",
+      "conf": 0.808,
+      "box": [
+       175,
+       1828,
+       472,
+       1882
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1046,
+       1823,
+       1071,
+       1856
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.994,
+      "box": [
+       1086,
+       1815,
+       1284,
+       1869
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.995,
+      "box": [
+       1358,
+       1813,
+       1469,
+       1855
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.602,
+      "box": [
+       1545,
+       1808,
+       1645,
+       1851
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.997,
+      "box": [
+       1769,
+       1806,
+       1880,
+       1848
+      ]
+     },
+     {
+      "text": "BAS-565",
+      "conf": 0.999,
+      "box": [
+       176,
+       1881,
+       320,
+       1922
+      ]
+     },
+     {
+      "text": "2025-07-26 - Delivery no 94841-1",
+      "conf": 0.621,
+      "box": [
+       176,
+       1928,
+       659,
+       1976
+      ]
+     },
+     {
+      "text": "Delivery flat fee",
+      "conf": 0.995,
+      "box": [
+       177,
+       1997,
+       474,
+       2054
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1048,
+       1992,
+       1073,
+       2025
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.644,
+      "box": [
+       1090,
+       1985,
+       1288,
+       2038
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.992,
+      "box": [
+       1360,
+       1982,
+       1471,
+       2024
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.56,
+      "box": [
+       1548,
+       1979,
+       1647,
+       2020
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.995,
+      "box": [
+       1771,
+       1975,
+       1883,
+       2017
+      ]
+     },
+     {
+      "text": "BAS-565",
+      "conf": 0.983,
+      "box": [
+       182,
+       2050,
+       322,
+       2088
+      ]
+     },
+     {
+      "text": "2025-07-22 - Delivery no. 97205-8",
+      "conf": 0.618,
+      "box": [
+       180,
+       2096,
+       676,
+       2145
+      ]
+     },
+     {
+      "text": "flat fee",
+      "conf": 0.993,
+      "box": [
+       341,
+       2167,
+       478,
+       2211
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1053,
+       2161,
+       1077,
+       2195
+      ]
+     },
+     {
+      "text": "lump sum",
+      "conf": 0.972,
+      "box": [
+       1092,
+       2154,
+       1290,
+       2207
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.966,
+      "box": [
+       1365,
+       2151,
+       1476,
+       2193
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.497,
+      "box": [
+       1550,
+       2148,
+       1652,
+       2189
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.996,
+      "box": [
+       1774,
+       2144,
+       1885,
+       2186
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.744,
+      "box": [
+       181,
+       2166,
+       348,
+       2223
+      ]
+     },
+     {
+      "text": "BAS-565",
+      "conf": 0.999,
+      "box": [
+       184,
+       2219,
+       325,
+       2257
+      ]
+     },
+     {
+      "text": "2025-07-29. Delivery no. 99245-7",
+      "conf": 0.832,
+      "box": [
+       183,
+       2265,
+       671,
+       2314
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       1024,
+       2327,
+       1083,
+       2367
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1102,
+       2327,
+       1154,
+       2367
+      ]
+     },
+     {
+      "text": "49.50",
+      "conf": 0.667,
+      "box": [
+       1374,
+       2320,
+       1478,
+       2362
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.663,
+      "box": [
+       1561,
+       2317,
+       1654,
+       2358
+      ]
+     },
+     {
+      "text": "74.25",
+      "conf": 0.936,
+      "box": [
+       1787,
+       2311,
+       1887,
+       2353
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.705,
+      "box": [
+       185,
+       2331,
+       529,
+       2384
+      ]
+     },
+     {
+      "text": "BAS-330",
+      "conf": 0.677,
+      "box": [
+       186,
+       2391,
+       327,
+       2429
+      ]
+     },
+     {
+      "text": "2025-07-28-Delivery no. 31690-4",
+      "conf": 0.774,
+      "box": [
+       184,
+       2435,
+       675,
+       2483
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.971,
+      "box": [
+       187,
+       2500,
+       533,
+       2553
+      ]
+     },
+     {
+      "text": "0.75",
+      "conf": 0.948,
+      "box": [
+       1006,
+       2496,
+       1085,
+       2536
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1107,
+       2493,
+       1158,
+       2536
+      ]
+     },
+     {
+      "text": "49.50",
+      "conf": 0.989,
+      "box": [
+       1379,
+       2489,
+       1480,
+       2531
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.919,
+      "box": [
+       1564,
+       2484,
+       1656,
+       2527
+      ]
+     },
+     {
+      "text": "37.13",
+      "conf": 0.811,
+      "box": [
+       1799,
+       2480,
+       1892,
+       2522
+      ]
+     },
+     {
+      "text": "BAS-330",
+      "conf": 0.999,
+      "box": [
+       191,
+       2557,
+       329,
+       2598
+      ]
+     },
+     {
+      "text": "Food Service AG",
+      "conf": 0.991,
+      "box": [
+       297,
+       2634,
+       509,
+       2667
+      ]
+     },
+     {
+      "text": "T +41 (0)45 816 85 71",
+      "conf": 0.751,
+      "box": [
+       780,
+       2624,
+       1040,
+       2662
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Pratteln",
+      "conf": 0.824,
+      "box": [
+       1529,
+       2607,
+       1906,
+       2648
+      ]
+     },
+     {
+      "text": "Baselbiet",
+      "conf": 0.992,
+      "box": [
+       176,
+       2638,
+       298,
+       2670
+      ]
+     },
+     {
+      "text": "Alpenstrasse 4",
+      "conf": 0.851,
+      "box": [
+       178,
+       2673,
+       367,
+       2706
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.98,
+      "box": [
+       783,
+       2663,
+       808,
+       2692
+      ]
+     },
+     {
+      "text": "invoices@baselbiet-food-servicech",
+      "conf": 1.0,
+      "box": [
+       801,
+       2651,
+       1259,
+       2700
+      ]
+     },
+     {
+      "text": "4133 Pratteln",
+      "conf": 0.995,
+      "box": [
+       177,
+       2703,
+       346,
+       2739
+      ]
+     },
+     {
+      "text": "Wwwwbaselbiet-food-servicech",
+      "conf": 0.961,
+      "box": [
+       785,
+       2689,
+       1211,
+       2730
+      ]
+     },
+     {
+      "text": "Qty:",
+      "conf": 0.328,
+      "box": [
+       980,
+       1399,
+       1069,
+       1454
+      ]
+     },
+     {
+      "text": "pieces",
+      "conf": 1.0,
+      "box": [
+       541,
+       1482,
+       668,
+       1541
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/2",
+     "Details Qty. UoM Rate VAT % Amount",
+     "2025-07-29* Delivery no. 69699-2]",
+     "Event service staff 8 hr 49.50 8.19 396.00",
+     "BAS-330",
+     "2025-07 22 Delivery no. 82885-3",
+     "Event service staff 20 hr 49.50 8.19 990.00",
+     "BAS-330",
+     "2025-07-25 Delivery no. 58870-6",
+     "Croissants, pack of 50 6 units 38.00 2.6% 228.00",
+     "BAS-207",
+     "2025-07-22 Delivery no. 45399-4",
+     "Croissants, pack of 50 25 units 38.00 2.6% 950.00",
+     "BAS-207",
+     "2025-07-29- Delivery no. 31295-5",
+     "Gruyère cheese 1250   kg 24.50 2.69 30'625.00",
+     "BAS-249",
+     "2025-07-29 Delivery no. 48213-1",
+     "Freshly squeezed orange juice 200 L 5.10 2.69 1020.00",
+     "BAS-640",
+     "2025-07-21-Delivery no. 32233-3",
+     "Total before VAT CHF 43'775.38",
+     "Plus VAT 2.6% on 42'278.00 1099.23",
+     "Plus VAT 8.1% on 1497.38 121.29",
+     "Invoice total CHF 44995.90",
+     "Due date: 2025-10-11",
+     "Banking",
+     "Bank account: CH82 2846 9938 6367 94421",
+     "Baselbiet Food Service AG T +41 (0)45 816 85 71 Place of jurisdiction: Pratteln",
+     "Alpenstrasse 4 Einvoices@baselbiet-food-servicech",
+     "4133 Pratteln Wwwwbaselbiet-food-servicech"
+    ],
+    "words": [
+     {
+      "text": "2/2",
+      "conf": 0.999,
+      "box": [
+       1851,
+       67,
+       1901,
+       103
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       182,
+       152,
+       322,
+       194
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 1.0,
+      "box": [
+       1100,
+       159,
+       1197,
+       199
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 1.0,
+      "box": [
+       1383,
+       161,
+       1476,
+       201
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 1.0,
+      "box": [
+       1522,
+       161,
+       1652,
+       201
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       1727,
+       162,
+       1889,
+       210
+      ]
+     },
+     {
+      "text": "2025-07-29* Delivery no. 69699-2]",
+      "conf": 0.399,
+      "box": [
+       181,
+       213,
+       673,
+       263
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.998,
+      "box": [
+       181,
+       280,
+       526,
+       332
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       1048,
+       290,
+       1077,
+       326
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1098,
+       289,
+       1152,
+       329
+      ]
+     },
+     {
+      "text": "49.50",
+      "conf": 0.998,
+      "box": [
+       1372,
+       291,
+       1474,
+       331
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.969,
+      "box": [
+       1559,
+       291,
+       1650,
+       331
+      ]
+     },
+     {
+      "text": "396.00",
+      "conf": 0.957,
+      "box": [
+       1755,
+       293,
+       1885,
+       334
+      ]
+     },
+     {
+      "text": "BAS-330",
+      "conf": 0.999,
+      "box": [
+       181,
+       331,
+       323,
+       371
+      ]
+     },
+     {
+      "text": "2025-07 22",
+      "conf": 0.738,
+      "box": [
+       183,
+       388,
+       356,
+       420
+      ]
+     },
+     {
+      "text": "Delivery no. 82885-3",
+      "conf": 0.971,
+      "box": [
+       362,
+       382,
+       671,
+       432
+      ]
+     },
+     {
+      "text": "Event service staff",
+      "conf": 0.727,
+      "box": [
+       181,
+       449,
+       524,
+       500
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       1022,
+       458,
+       1078,
+       498
+      ]
+     },
+     {
+      "text": "hr",
+      "conf": 1.0,
+      "box": [
+       1098,
+       458,
+       1149,
+       498
+      ]
+     },
+     {
+      "text": "49.50",
+      "conf": 0.963,
+      "box": [
+       1369,
+       458,
+       1474,
+       500
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.922,
+      "box": [
+       1557,
+       460,
+       1650,
+       500
+      ]
+     },
+     {
+      "text": "990.00",
+      "conf": 0.797,
+      "box": [
+       1751,
+       460,
+       1885,
+       503
+      ]
+     },
+     {
+      "text": "BAS-330",
+      "conf": 0.889,
+      "box": [
+       182,
+       501,
+       322,
+       539
+      ]
+     },
+     {
+      "text": "2025-07-25",
+      "conf": 0.861,
+      "box": [
+       179,
+       556,
+       354,
+       592
+      ]
+     },
+     {
+      "text": "Delivery no. 58870-6",
+      "conf": 0.871,
+      "box": [
+       359,
+       551,
+       673,
+       601
+      ]
+     },
+     {
+      "text": "Croissants,",
+      "conf": 0.889,
+      "box": [
+       179,
+       616,
+       391,
+       673
+      ]
+     },
+     {
+      "text": "of 50",
+      "conf": 0.899,
+      "box": [
+       481,
+       622,
+       580,
+       665
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       1046,
+       628,
+       1075,
+       664
+      ]
+     },
+     {
+      "text": "units",
+      "conf": 0.905,
+      "box": [
+       1095,
+       627,
+       1200,
+       670
+      ]
+     },
+     {
+      "text": "38.00",
+      "conf": 0.872,
+      "box": [
+       1363,
+       629,
+       1471,
+       670
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.559,
+      "box": [
+       1548,
+       632,
+       1650,
+       672
+      ]
+     },
+     {
+      "text": "228.00",
+      "conf": 0.994,
+      "box": [
+       1751,
+       632,
+       1883,
+       672
+      ]
+     },
+     {
+      "text": "BAS-207",
+      "conf": 0.911,
+      "box": [
+       182,
+       670,
+       320,
+       706
+      ]
+     },
+     {
+      "text": "2025-07-22",
+      "conf": 0.622,
+      "box": [
+       178,
+       726,
+       353,
+       758
+      ]
+     },
+     {
+      "text": "Delivery no. 45399-4",
+      "conf": 0.977,
+      "box": [
+       359,
+       720,
+       668,
+       770
+      ]
+     },
+     {
+      "text": "Croissants, pack of 50",
+      "conf": 0.968,
+      "box": [
+       177,
+       786,
+       579,
+       843
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1022,
+       796,
+       1076,
+       836
+      ]
+     },
+     {
+      "text": "units",
+      "conf": 1.0,
+      "box": [
+       1095,
+       796,
+       1200,
+       839
+      ]
+     },
+     {
+      "text": "38.00",
+      "conf": 0.999,
+      "box": [
+       1363,
+       798,
+       1471,
+       839
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.625,
+      "box": [
+       1548,
+       798,
+       1647,
+       841
+      ]
+     },
+     {
+      "text": "950.00",
+      "conf": 0.997,
+      "box": [
+       1751,
+       801,
+       1883,
+       841
+      ]
+     },
+     {
+      "text": "BAS-207",
+      "conf": 0.947,
+      "box": [
+       179,
+       839,
+       318,
+       875
+      ]
+     },
+     {
+      "text": "2025-07-29- Delivery no. 31295-5",
+      "conf": 0.554,
+      "box": [
+       176,
+       889,
+       664,
+       940
+      ]
+     },
+     {
+      "text": "Gruyère cheese",
+      "conf": 0.987,
+      "box": [
+       176,
+       959,
+       463,
+       1011
+      ]
+     },
+     {
+      "text": "1250   kg",
+      "conf": 0.347,
+      "box": [
+       971,
+       962,
+       1150,
+       1015
+      ]
+     },
+     {
+      "text": "24.50",
+      "conf": 0.955,
+      "box": [
+       1363,
+       967,
+       1471,
+       1008
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.565,
+      "box": [
+       1545,
+       967,
+       1647,
+       1010
+      ]
+     },
+     {
+      "text": "30'625.00",
+      "conf": 0.996,
+      "box": [
+       1698,
+       965,
+       1883,
+       1010
+      ]
+     },
+     {
+      "text": "BAS-249",
+      "conf": 0.889,
+      "box": [
+       177,
+       1008,
+       315,
+       1046
+      ]
+     },
+     {
+      "text": "2025-07-29",
+      "conf": 0.895,
+      "box": [
+       178,
+       1064,
+       351,
+       1096
+      ]
+     },
+     {
+      "text": "Delivery no. 48213-1",
+      "conf": 0.812,
+      "box": [
+       357,
+       1058,
+       659,
+       1108
+      ]
+     },
+     {
+      "text": "Freshly squeezed orange juice",
+      "conf": 0.897,
+      "box": [
+       176,
+       1125,
+       725,
+       1182
+      ]
+     },
+     {
+      "text": "200",
+      "conf": 0.996,
+      "box": [
+       992,
+       1134,
+       1074,
+       1174
+      ]
+     },
+     {
+      "text": "L",
+      "conf": 0.996,
+      "box": [
+       1094,
+       1135,
+       1123,
+       1171
+      ]
+     },
+     {
+      "text": "5.10",
+      "conf": 0.938,
+      "box": [
+       1392,
+       1136,
+       1469,
+       1177
+      ]
+     },
+     {
+      "text": "2.69",
+      "conf": 0.434,
+      "box": [
+       1545,
+       1136,
+       1645,
+       1179
+      ]
+     },
+     {
+      "text": "1020.00",
+      "conf": 0.993,
+      "box": [
+       1721,
+       1136,
+       1880,
+       1179
+      ]
+     },
+     {
+      "text": "BAS-640",
+      "conf": 1.0,
+      "box": [
+       177,
+       1178,
+       325,
+       1216
+      ]
+     },
+     {
+      "text": "2025-07-21-Delivery no. 32233-3",
+      "conf": 0.819,
+      "box": [
+       173,
+       1227,
+       657,
+       1277
+      ]
+     },
+     {
+      "text": "Total before VAT",
+      "conf": 0.98,
+      "box": [
+       1034,
+       1328,
+       1341,
+       1371
+      ]
+     },
+     {
+      "text": "CHF 43'775.38",
+      "conf": 0.937,
+      "box": [
+       1613,
+       1328,
+       1875,
+       1378
+      ]
+     },
+     {
+      "text": "Plus VAT 2.6% on 42'278.00",
+      "conf": 0.739,
+      "box": [
+       1034,
+       1395,
+       1538,
+       1439
+      ]
+     },
+     {
+      "text": "1099.23",
+      "conf": 0.992,
+      "box": [
+       1717,
+       1395,
+       1874,
+       1443
+      ]
+     },
+     {
+      "text": "Plus VAT 8.1% on 1497.38",
+      "conf": 0.672,
+      "box": [
+       1034,
+       1461,
+       1492,
+       1506
+      ]
+     },
+     {
+      "text": "121.29",
+      "conf": 0.966,
+      "box": [
+       1755,
+       1465,
+       1873,
+       1508
+      ]
+     },
+     {
+      "text": "Invoice total",
+      "conf": 0.784,
+      "box": [
+       1033,
+       1537,
+       1299,
+       1587
+      ]
+     },
+     {
+      "text": "CHF 44995.90",
+      "conf": 0.977,
+      "box": [
+       1563,
+       1536,
+       1873,
+       1592
+      ]
+     },
+     {
+      "text": "Due date: 2025-10-11",
+      "conf": 0.694,
+      "box": [
+       156,
+       1654,
+       552,
+       1702
+      ]
+     },
+     {
+      "text": "Banking",
+      "conf": 1.0,
+      "box": [
+       155,
+       1715,
+       343,
+       1781
+      ]
+     },
+     {
+      "text": "Bank account: CH82 2846 9938 6367 94421",
+      "conf": 0.577,
+      "box": [
+       159,
+       1781,
+       962,
+       1825
+      ]
+     },
+     {
+      "text": "Baselbiet Food Service AG",
+      "conf": 0.984,
+      "box": [
+       152,
+       2646,
+       487,
+       2682
+      ]
+     },
+     {
+      "text": "T +41 (0)45 816 85 71",
+      "conf": 0.803,
+      "box": [
+       757,
+       2651,
+       1017,
+       2689
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Pratteln",
+      "conf": 0.68,
+      "box": [
+       1507,
+       2657,
+       1879,
+       2690
+      ]
+     },
+     {
+      "text": "Alpenstrasse 4",
+      "conf": 0.72,
+      "box": [
+       153,
+       2682,
+       344,
+       2715
+      ]
+     },
+     {
+      "text": "Einvoices@baselbiet-food-servicech",
+      "conf": 0.812,
+      "box": [
+       757,
+       2685,
+       1231,
+       2721
+      ]
+     },
+     {
+      "text": "4133 Pratteln",
+      "conf": 0.762,
+      "box": [
+       153,
+       2716,
+       321,
+       2747
+      ]
+     },
+     {
+      "text": "Wwwwbaselbiet-food-servicech",
+      "conf": 0.995,
+      "box": [
+       759,
+       2717,
+       1188,
+       2755
+      ]
+     },
+     {
+      "text": "Qty.",
+      "conf": 0.695,
+      "box": [
+       990,
+       151,
+       1084,
+       213
+      ]
+     },
+     {
+      "text": "pack",
+      "conf": 1.0,
+      "box": [
+       383,
+       622,
+       485,
+       673
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

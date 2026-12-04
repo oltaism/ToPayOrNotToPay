@@ -1,0 +1,1690 @@
+{
+ "document": {
+  "id": "doc-3d41e299b5b7",
+  "file": "doc-3d41e299b5b7.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0006",
+  "issue_date": "2025-09-29",
+  "due_date": "2025-11-13",
+  "order_date": "2025-08-28",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Trachsel & Zürcher AG",
+  "address": {
+   "street": null,
+   "postal_code": "3097",
+   "city": "Liebefeld",
+   "country": "CH"
+  },
+  "phone": "+41 (0)37 43105 27",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-157.551.829",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "TRA-722",
+   "description": "In-house training day",
+   "quantity": "1",
+   "unit": "days",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "2650.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "TRA-458",
+   "description": "Course catering",
+   "quantity": "1",
+   "unit": "pcs",
+   "unit_price": "57.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "57.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "TRA-971",
+   "description": "MAG welding course fee",
+   "quantity": "10",
+   "unit": "pcs",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "970.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "TRA-747",
+   "description": "Forklift operator training",
+   "quantity": "100",
+   "unit": "pcs",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "415.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "53907.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "53850.00",
+  "total_including_tax": "53912.16",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH4621057798496482793",
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "customer_reference",
+   "number": "ORD-932457",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone +41 (0)37 43105 27",
+   "page": 1,
+   "bbox": [
+    1524,
+    245,
+    1905,
+    288
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Website www trachsel-zuercher ch",
+   "page": 1,
+   "bbox": [
+    1427,
+    331,
+    1906,
+    373
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Trachsel & Zürcher AG . Neugasse 112 3097 Liebeteld",
+   "page": 1,
+   "bbox": [
+    1066,
+    527,
+    1667,
+    574
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    154,
+    1267,
+    460,
+    1309
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Trachsel & Zürcher AG",
+   "page": 1,
+   "bbox": [
+    178,
+    2675,
+    445,
+    2706
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Account (IBAN): CH46 2105 7798 4964 8279 3",
+   "page": 1,
+   "bbox": [
+    1002,
+    2653,
+    1590,
+    2693
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email office@trachsel-zuercher ch"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 53907.50 + tax 53850.00 = 107757.50, the invoice shows 53912.16",
+    "candidates": [
+     "53912.16",
+     "107757.50"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 4 line amounts add up to 4092.50, the subtotal shows 53907.50",
+    "candidates": [
+     "53907.50",
+     "4092.50"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1066,
+    592,
+    1438,
+    640
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.972,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1067,
+    642,
+    1358,
+    685
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1070,
+    691,
+    1282,
+    730
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.978,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1070,
+    739,
+    1254,
+    777
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.956,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1070,
+    739,
+    1254,
+    777
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.956,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    149,
+    1153,
+    586,
+    1201
+   ],
+   "raw_text": "Invoice no. 2025-0006",
+   "normalized_value": "2025-0006",
+   "confidence": 0.87,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    172,
+    2235,
+    462,
+    2287
+   ],
+   "raw_text": "Due by: 13.11.25",
+   "normalized_value": "2025-11-13",
+   "confidence": 0.486,
+   "extraction_method": "label_value:date_dmy ('due by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    154,
+    1323,
+    1511,
+    1380
+   ],
+   "raw_text": "Ordered on 28.08.25 Your reference ORD-932457 Service period 01.08.25 -31.08.25",
+   "normalized_value": "2025-08-28",
+   "confidence": 0.773,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1614,
+    899,
+    1919,
+    941
+   ],
+   "raw_text": "Liebefeld, 29.09.25",
+   "normalized_value": "2025-09-29",
+   "confidence": 0.869,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    154,
+    1323,
+    1511,
+    1380
+   ],
+   "raw_text": "ORD-932457 Service period 01.08.25 -31.08.25",
+   "normalized_value": "ORD-932457",
+   "confidence": 0.773,
+   "extraction_method": "label_value ('your reference')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    349,
+    266,
+    873,
+    327
+   ],
+   "raw_text": "Trachsel & Zürcher AG",
+   "normalized_value": "Trachsel & Zürcher AG",
+   "confidence": 0.591,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    355,
+    374,
+    570,
+    415
+   ],
+   "raw_text": "3097 Liebefeld",
+   "normalized_value": "3097",
+   "confidence": 0.985,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    355,
+    374,
+    570,
+    415
+   ],
+   "raw_text": "3097 Liebefeld",
+   "normalized_value": "Liebefeld",
+   "confidence": 0.985,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1524,
+    245,
+    1905,
+    288
+   ],
+   "raw_text": "Phone +41 (0)37 43105 27",
+   "normalized_value": "+41 (0)37 43105 27",
+   "confidence": 0.837,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1667,
+    2647,
+    1946,
+    2679
+   ],
+   "raw_text": "CHE-157.551.829",
+   "normalized_value": "CHE-157.551.829",
+   "confidence": 0.882,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    179,
+    1573,
+    1892,
+    1638
+   ],
+   "raw_text": "1 TRA-722 In-house training day 1 days 2'650.00 0.00% 2'650.",
+   "normalized_value": "1",
+   "confidence": 0.698,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    179,
+    1573,
+    1892,
+    1638
+   ],
+   "raw_text": "1 TRA-722 In-house training day 1 days 2'650.00 0.00% 2'650.",
+   "normalized_value": "2650.00",
+   "confidence": 0.698,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    179,
+    1573,
+    1892,
+    1638
+   ],
+   "raw_text": "1 TRA-722 In-house training day 1 days 2'650.00 0.00% 2'650.",
+   "normalized_value": "In-house training day",
+   "confidence": 0.698,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    176,
+    1644,
+    1917,
+    1711
+   ],
+   "raw_text": "2 TRA-458 Course catering 1 pcs 57.50 8.10% 57.50",
+   "normalized_value": "1",
+   "confidence": 0.72,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    176,
+    1644,
+    1917,
+    1711
+   ],
+   "raw_text": "2 TRA-458 Course catering 1 pcs 57.50 8.10% 57.50",
+   "normalized_value": "57.50",
+   "confidence": 0.72,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    176,
+    1644,
+    1917,
+    1711
+   ],
+   "raw_text": "2 TRA-458 Course catering 1 pcs 57.50 8.10% 57.50",
+   "normalized_value": "57.50",
+   "confidence": 0.72,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    176,
+    1644,
+    1917,
+    1711
+   ],
+   "raw_text": "2 TRA-458 Course catering 1 pcs 57.50 8.10% 57.50",
+   "normalized_value": "Course catering",
+   "confidence": 0.72,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    178,
+    1717,
+    1892,
+    1784
+   ],
+   "raw_text": "3 TRA-971 MAG welding course fee 10 pcs 970.00 0.00% 9'700",
+   "normalized_value": "10",
+   "confidence": 0.766,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    178,
+    1717,
+    1892,
+    1784
+   ],
+   "raw_text": "3 TRA-971 MAG welding course fee 10 pcs 970.00 0.00% 9'700",
+   "normalized_value": "970.00",
+   "confidence": 0.766,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    178,
+    1717,
+    1892,
+    1784
+   ],
+   "raw_text": "3 TRA-971 MAG welding course fee 10 pcs 970.00 0.00% 9'700",
+   "normalized_value": "MAG welding course fee",
+   "confidence": 0.766,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    288,
+    1787,
+    1901,
+    1856
+   ],
+   "raw_text": "TRA-747 Forklift operator training 100 pcs 415.00 0.00% 41'500.",
+   "normalized_value": "100",
+   "confidence": 0.467,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    288,
+    1787,
+    1901,
+    1856
+   ],
+   "raw_text": "TRA-747 Forklift operator training 100 pcs 415.00 0.00% 41'500.",
+   "normalized_value": "415.00",
+   "confidence": 0.467,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    288,
+    1787,
+    1901,
+    1856
+   ],
+   "raw_text": "TRA-747 Forklift operator training 100 pcs 415.00 0.00% 41'500.",
+   "normalized_value": "Forklift operator training",
+   "confidence": 0.467,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    1002,
+    2653,
+    1590,
+    2693
+   ],
+   "raw_text": "CH46 2105 7798 4964 8279 3",
+   "normalized_value": "CH4621057798496482793",
+   "confidence": 0.675,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1239,
+    1886,
+    1935,
+    1933
+   ],
+   "raw_text": "Net total 53'907.50",
+   "normalized_value": "53907.50",
+   "confidence": 0.961,
+   "extraction_method": "label_value ('net total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    666,
+    1954,
+    912,
+    2040
+   ],
+   "raw_text": "VAT % 0.00% 53'850.",
+   "normalized_value": "53850.00",
+   "confidence": 0.571,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1241,
+    2023,
+    1937,
+    2074
+   ],
+   "raw_text": "Total Fr. 53'912.16",
+   "normalized_value": "53912.16",
+   "confidence": 0.762,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-3d41e299b5b7.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 33
+   }
+  ],
+  "unassigned_segments": 40
+ },
+ "raw_ocr": {
+  "id": "doc-3d41e299b5b7",
+  "file": "doc-3d41e299b5b7.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Trachsel & Zürcher AG Phone +41 (0)37 43105 27",
+     "Email office@trachsel-zuercher ch",
+     "TZ Neugasse 112 Website www trachsel-zuercher ch",
+     "3097 Liebefeld",
+     "Switzerland",
+     "Trachsel & Zürcher AG . Neugasse 112 3097 Liebeteld",
+     "Elsinore Research AG",
+     "Accounts Payable",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Liebefeld, 29.09.25",
+     "Tax Invoice",
+     "Invoice no. 2025-0006",
+     "Dear Sir or Madam,",
+     "Ordered on 28.08.25 Your reference ORD-932457 Service period 01.08.25 -31.08.25",
+     "Net",
+     "VAT",
+     "Item Product Description Qty Price Fr. % amount",
+     "code Fr.",
+     "TRA-722 In-house training day 1 days 2'650.00 0.00% 2'650.",
+     "1",
+     "TRA-458 Course catering 1 pcs 57.50 8.10% 57.50",
+     "2",
+     "3 TRA-971 MAG welding course fee 10 pcs 970.00 0.00% 9'700",
+     "TRA-747 Forklift operator training 100 pcs 415.00 0.00% 41'500.",
+     "VAT summary Net total 53'907.50",
+     "VAT % Base VAT amount VAT amount 4.66",
+     "0.00% 53'850. 0",
+     "8.10% 57.50 4.66 Total Fr. 53'912.16",
+     "Net 45 days",
+     "Due by: 13.11.25",
+     "Account (IBAN): CH46 2105 7798 4964 8279 3 UID: CHE-157.551.829",
+     "Trachsel & Zürcher AG Phone +41 (0)37 43105 27",
+     "Neugasse 112 Email office@trachsel-zuercher ch",
+     "3097 Liebefeld Website www trachsel-zuercher ch"
+    ],
+    "words": [
+     {
+      "text": "Phone +41 (0)37 43105 27",
+      "conf": 0.837,
+      "box": [
+       1524,
+       245,
+       1905,
+       288
+      ]
+     },
+     {
+      "text": "Trachsel & Zürcher AG",
+      "conf": 0.591,
+      "box": [
+       349,
+       266,
+       873,
+       327
+      ]
+     },
+     {
+      "text": "Email office@trachsel-zuercher ch",
+      "conf": 0.925,
+      "box": [
+       1424,
+       287,
+       1906,
+       332
+      ]
+     },
+     {
+      "text": "TZ",
+      "conf": 0.882,
+      "box": [
+       176,
+       316,
+       284,
+       396
+      ]
+     },
+     {
+      "text": "Neugasse 112",
+      "conf": 0.969,
+      "box": [
+       355,
+       335,
+       562,
+       379
+      ]
+     },
+     {
+      "text": "Website www trachsel-zuercher ch",
+      "conf": 0.519,
+      "box": [
+       1427,
+       331,
+       1906,
+       373
+      ]
+     },
+     {
+      "text": "3097 Liebefeld",
+      "conf": 0.985,
+      "box": [
+       355,
+       374,
+       570,
+       415
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       355,
+       416,
+       524,
+       455
+      ]
+     },
+     {
+      "text": "Trachsel & Zürcher AG . Neugasse 112",
+      "conf": 0.812,
+      "box": [
+       1066,
+       529,
+       1490,
+       574
+      ]
+     },
+     {
+      "text": "3097 Liebeteld",
+      "conf": 0.947,
+      "box": [
+       1498,
+       527,
+       1667,
+       557
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.972,
+      "box": [
+       1066,
+       592,
+       1438,
+       640
+      ]
+     },
+     {
+      "text": "Accounts Payable",
+      "conf": 0.995,
+      "box": [
+       1067,
+       642,
+       1358,
+       685
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.978,
+      "box": [
+       1070,
+       691,
+       1282,
+       730
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.956,
+      "box": [
+       1070,
+       739,
+       1254,
+       777
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1070,
+       783,
+       1260,
+       826
+      ]
+     },
+     {
+      "text": "Liebefeld, 29.09.25",
+      "conf": 0.869,
+      "box": [
+       1614,
+       899,
+       1919,
+       941
+      ]
+     },
+     {
+      "text": "Tax Invoice",
+      "conf": 1.0,
+      "box": [
+       147,
+       1033,
+       511,
+       1108
+      ]
+     },
+     {
+      "text": "Invoice no.",
+      "conf": 0.87,
+      "box": [
+       149,
+       1158,
+       368,
+       1201
+      ]
+     },
+     {
+      "text": "2025-0006",
+      "conf": 1.0,
+      "box": [
+       400,
+       1153,
+       586,
+       1196
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam,",
+      "conf": 0.903,
+      "box": [
+       154,
+       1267,
+       460,
+       1309
+      ]
+     },
+     {
+      "text": "Ordered on 28.08.25",
+      "conf": 0.861,
+      "box": [
+       154,
+       1342,
+       489,
+       1380
+      ]
+     },
+     {
+      "text": "Your reference ORD-932457",
+      "conf": 0.956,
+      "box": [
+       498,
+       1332,
+       956,
+       1377
+      ]
+     },
+     {
+      "text": "Service period 01.08.25 -31.08.25",
+      "conf": 0.773,
+      "box": [
+       969,
+       1323,
+       1511,
+       1373
+      ]
+     },
+     {
+      "text": "Net",
+      "conf": 1.0,
+      "box": [
+       1842,
+       1406,
+       1912,
+       1444
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.999,
+      "box": [
+       1644,
+       1431,
+       1720,
+       1469
+      ]
+     },
+     {
+      "text": "Product",
+      "conf": 0.987,
+      "box": [
+       282,
+       1456,
+       425,
+       1494
+      ]
+     },
+     {
+      "text": "Price Fr.",
+      "conf": 0.756,
+      "box": [
+       1430,
+       1457,
+       1579,
+       1499
+      ]
+     },
+     {
+      "text": "amount",
+      "conf": 1.0,
+      "box": [
+       1773,
+       1453,
+       1913,
+       1493
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.998,
+      "box": [
+       172,
+       1481,
+       256,
+       1519
+      ]
+     },
+     {
+      "text": "Description",
+      "conf": 0.987,
+      "box": [
+       474,
+       1474,
+       674,
+       1517
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 1.0,
+      "box": [
+       1678,
+       1479,
+       1720,
+       1517
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 1.0,
+      "box": [
+       282,
+       1504,
+       375,
+       1540
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.866,
+      "box": [
+       1862,
+       1503,
+       1909,
+       1534
+      ]
+     },
+     {
+      "text": "1 days",
+      "conf": 0.961,
+      "box": [
+       1292,
+       1583,
+       1406,
+       1628
+      ]
+     },
+     {
+      "text": "2'650.00",
+      "conf": 0.841,
+      "box": [
+       1427,
+       1580,
+       1581,
+       1620
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.698,
+      "box": [
+       1605,
+       1577,
+       1720,
+       1615
+      ]
+     },
+     {
+      "text": "2'650.",
+      "conf": 0.781,
+      "box": [
+       1783,
+       1573,
+       1892,
+       1613
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       179,
+       1609,
+       197,
+       1634
+      ]
+     },
+     {
+      "text": "TRA-722",
+      "conf": 0.989,
+      "box": [
+       284,
+       1600,
+       434,
+       1638
+      ]
+     },
+     {
+      "text": "In-house training day",
+      "conf": 0.852,
+      "box": [
+       473,
+       1590,
+       807,
+       1638
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       176,
+       1677,
+       203,
+       1708
+      ]
+     },
+     {
+      "text": "TRA-458",
+      "conf": 0.967,
+      "box": [
+       287,
+       1671,
+       439,
+       1709
+      ]
+     },
+     {
+      "text": "Course catering",
+      "conf": 0.795,
+      "box": [
+       475,
+       1659,
+       734,
+       1711
+      ]
+     },
+     {
+      "text": "1 pcs",
+      "conf": 0.95,
+      "box": [
+       1315,
+       1657,
+       1405,
+       1698
+      ]
+     },
+     {
+      "text": "57.50",
+      "conf": 0.72,
+      "box": [
+       1486,
+       1650,
+       1583,
+       1691
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.911,
+      "box": [
+       1616,
+       1648,
+       1723,
+       1686
+      ]
+     },
+     {
+      "text": "57.50",
+      "conf": 0.973,
+      "box": [
+       1819,
+       1644,
+       1917,
+       1684
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       178,
+       1747,
+       205,
+       1781
+      ]
+     },
+     {
+      "text": "TRA-971",
+      "conf": 0.932,
+      "box": [
+       287,
+       1744,
+       434,
+       1782
+      ]
+     },
+     {
+      "text": "MAG welding course fee",
+      "conf": 0.766,
+      "box": [
+       478,
+       1732,
+       860,
+       1784
+      ]
+     },
+     {
+      "text": "10 pcs",
+      "conf": 0.999,
+      "box": [
+       1292,
+       1728,
+       1409,
+       1772
+      ]
+     },
+     {
+      "text": "970.00",
+      "conf": 0.947,
+      "box": [
+       1461,
+       1723,
+       1586,
+       1761
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.924,
+      "box": [
+       1607,
+       1721,
+       1723,
+       1761
+      ]
+     },
+     {
+      "text": "9'700",
+      "conf": 0.994,
+      "box": [
+       1785,
+       1717,
+       1892,
+       1757
+      ]
+     },
+     {
+      "text": "TRA-747",
+      "conf": 0.974,
+      "box": [
+       288,
+       1815,
+       437,
+       1855
+      ]
+     },
+     {
+      "text": "Forklift operator training",
+      "conf": 0.996,
+      "box": [
+       478,
+       1803,
+       855,
+       1856
+      ]
+     },
+     {
+      "text": "100 pcs",
+      "conf": 0.467,
+      "box": [
+       1271,
+       1799,
+       1407,
+       1841
+      ]
+     },
+     {
+      "text": "415.00",
+      "conf": 0.986,
+      "box": [
+       1470,
+       1794,
+       1586,
+       1832
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 1.0,
+      "box": [
+       1609,
+       1792,
+       1725,
+       1832
+      ]
+     },
+     {
+      "text": "41'500.",
+      "conf": 0.998,
+      "box": [
+       1771,
+       1787,
+       1901,
+       1828
+      ]
+     },
+     {
+      "text": "VAT summary",
+      "conf": 0.981,
+      "box": [
+       643,
+       1896,
+       869,
+       1933
+      ]
+     },
+     {
+      "text": "Net total",
+      "conf": 0.961,
+      "box": [
+       1239,
+       1897,
+       1378,
+       1933
+      ]
+     },
+     {
+      "text": "53'907.50",
+      "conf": 0.999,
+      "box": [
+       1765,
+       1886,
+       1935,
+       1926
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.987,
+      "box": [
+       666,
+       1954,
+       770,
+       1990
+      ]
+     },
+     {
+      "text": "Base",
+      "conf": 0.999,
+      "box": [
+       852,
+       1953,
+       929,
+       1984
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.993,
+      "box": [
+       963,
+       1949,
+       1145,
+       1985
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.79,
+      "box": [
+       1238,
+       1958,
+       1438,
+       2001
+      ]
+     },
+     {
+      "text": "4.66",
+      "conf": 0.914,
+      "box": [
+       1856,
+       1945,
+       1937,
+       1990
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.571,
+      "box": [
+       670,
+       2004,
+       770,
+       2040
+      ]
+     },
+     {
+      "text": "53'850.",
+      "conf": 0.999,
+      "box": [
+       803,
+       2002,
+       912,
+       2038
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 1.0,
+      "box": [
+       1099,
+       1999,
+       1123,
+       2030
+      ]
+     },
+     {
+      "text": "4.66",
+      "conf": 0.955,
+      "box": [
+       1078,
+       2049,
+       1146,
+       2080
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1241,
+       2034,
+       1341,
+       2074
+      ]
+     },
+     {
+      "text": "Fr. 53'912.16",
+      "conf": 0.762,
+      "box": [
+       1692,
+       2023,
+       1937,
+       2068
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.985,
+      "box": [
+       679,
+       2053,
+       771,
+       2093
+      ]
+     },
+     {
+      "text": "57.50",
+      "conf": 0.998,
+      "box": [
+       849,
+       2052,
+       935,
+       2088
+      ]
+     },
+     {
+      "text": "Net 45 days",
+      "conf": 0.626,
+      "box": [
+       170,
+       2173,
+       362,
+       2215
+      ]
+     },
+     {
+      "text": "Due",
+      "conf": 1.0,
+      "box": [
+       172,
+       2242,
+       251,
+       2278
+      ]
+     },
+     {
+      "text": "13.11.25",
+      "conf": 0.486,
+      "box": [
+       316,
+       2235,
+       462,
+       2275
+      ]
+     },
+     {
+      "text": "(0)37 43105 27",
+      "conf": 0.659,
+      "box": [
+       653,
+       2668,
+       840,
+       2699
+      ]
+     },
+     {
+      "text": "Account (IBAN): CH46 2105 7798 4964 8279 3",
+      "conf": 0.675,
+      "box": [
+       1002,
+       2653,
+       1590,
+       2693
+      ]
+     },
+     {
+      "text": "UID: CHE-157.551.829",
+      "conf": 0.882,
+      "box": [
+       1667,
+       2647,
+       1946,
+       2679
+      ]
+     },
+     {
+      "text": "Trachsel & Zürcher AG",
+      "conf": 0.822,
+      "box": [
+       178,
+       2675,
+       445,
+       2706
+      ]
+     },
+     {
+      "text": "Phone +41",
+      "conf": 0.962,
+      "box": [
+       523,
+       2673,
+       655,
+       2699
+      ]
+     },
+     {
+      "text": "Neugasse 112",
+      "conf": 0.998,
+      "box": [
+       179,
+       2710,
+       352,
+       2746
+      ]
+     },
+     {
+      "text": "Email office@trachsel-zuercher ch",
+      "conf": 0.831,
+      "box": [
+       524,
+       2699,
+       926,
+       2738
+      ]
+     },
+     {
+      "text": "3097 Liebefeld",
+      "conf": 0.991,
+      "box": [
+       177,
+       2741,
+       357,
+       2777
+      ]
+     },
+     {
+      "text": "Website www trachsel-zuercher ch",
+      "conf": 0.795,
+      "box": [
+       524,
+       2733,
+       926,
+       2769
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.994,
+      "box": [
+       1326,
+       1457,
+       1405,
+       1509
+      ]
+     },
+     {
+      "text": "by:",
+      "conf": 0.999,
+      "box": [
+       249,
+       2236,
+       326,
+       2287
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

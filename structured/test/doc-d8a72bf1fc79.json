@@ -1,0 +1,5265 @@
+{
+ "document": {
+  "id": "doc-d8a72bf1fc79",
+  "file": "doc-d8a72bf1fc79.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2357,
+     "height": 3143,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2556,
+     "height": 3408,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2471,
+     "height": 3295,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2025",
+  "issue_date": "2025-10-26",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "913292",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Kaufmann & Sons AG",
+  "address": {
+   "street": "Mühlestrasse 40",
+   "postal_code": "3014",
+   "city": "Bern",
+   "country": "CH"
+  },
+  "phone": "098 771 86 95",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-312.049.345",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R16 € 60 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "11100.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "3339262",
+     "date": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R € 500 ea",
+   "quantity": "1",
+   "unit": "G",
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "92500.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "5343377",
+     "date": "2025-10-17"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R16 € 500 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "92500.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "4333122",
+     "date": "2025-10-20"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R16 C 25 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "4625.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "5920070",
+     "date": "2025-10-17"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R16 € 120 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "22200.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1473024",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R16 € 15 ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2775.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "8231367",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R € 25 ea",
+   "quantity": "1",
+   "unit": "G",
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "4625.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1835344",
+     "date": "2025-10-19"
+    }
+   ]
+  },
+  {
+   "line_number": "8",
+   "product_code": "KAU-288",
+   "description": "Winter tyre 215/65 R € 3 ea",
+   "quantity": "1",
+   "unit": "G",
+   "unit_price": "185.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "555.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1893893",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "9",
+   "product_code": "KAU-212",
+   "description": "Engine oil 5W-30 25 litres",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "17.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "425.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "2232731",
+     "date": "2025-10-14"
+    }
+   ]
+  },
+  {
+   "line_number": "10",
+   "product_code": "KAU-212",
+   "description": "Engine oil 5W-30 500 litres",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "17.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8500.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "9397892",
+     "date": "2025-10-15"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Kaufmann & Sons AG Phone 098 771 86 95 VAT NO :: CHE Muhlestrasse 40 Email sales@kaufmann-sons ch 3014 Bern WW kaufmann-sons ch Page 2 0/ 3 ITEM PARTICULARS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "312049.345",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "500",
+   "product_code": "KAU-212",
+   "description": "litres 11 Engine oil 5W-30",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "17.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8500.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "2614703",
+     "date": "2025-10-17"
+    }
+   ]
+  },
+  {
+   "line_number": "20",
+   "product_code": "KAU-212",
+   "description": "litres 12 Engine oil 5W-30",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "17.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "340.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "4695907",
+     "date": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "line_number": "20",
+   "product_code": "KAU-212",
+   "description": "litres 13 Engine oil 5W-30",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "17.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "340.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1190171",
+     "date": "2025-10-21"
+    }
+   ]
+  },
+  {
+   "line_number": "500",
+   "product_code": "KAU-212",
+   "description": "litres 14 Engine oil 5W-30",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "17.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8500.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "9449511",
+     "date": "2025-10-17"
+    }
+   ]
+  },
+  {
+   "line_number": "15",
+   "product_code": "KAU-772",
+   "description": "Tyre change and storage 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "135.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1864598",
+     "date": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "line_number": "16",
+   "product_code": "KAU-772",
+   "description": "Tyre change and storage 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "135.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "4449381",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "17",
+   "product_code": "KAU-772",
+   "description": "Tyre change and storage 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "135.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1169419",
+     "date": "2025-10-15"
+    }
+   ]
+  },
+  {
+   "line_number": "18",
+   "product_code": "KAU-414",
+   "description": "Roadworthiness test presentation 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "86.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "86.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "7148437",
+     "date": "2025-10-17"
+    }
+   ]
+  },
+  {
+   "line_number": "19",
+   "product_code": "KAU-414",
+   "description": "Roadworthiness test presentation 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "86.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "86.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "3036442",
+     "date": "2025-10-20"
+    }
+   ]
+  },
+  {
+   "line_number": "20",
+   "product_code": "KAU-414",
+   "description": "Roadworthiness test presentation 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "86.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "86.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "5877036",
+     "date": "2025-10-12"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "258149.50",
+   "tax_amount": "20910.11"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "20910.11",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "258149.50",
+  "total_including_tax": "258149.50",
+  "amount_paid": null,
+  "amount_due": "279059.61"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH6230756199729671133",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Kaufmann & Sons AG",
+  "reference": "969714080166123818884675989",
+  "additional_information": "VAT Invoice 0001/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH6230756199729671133",
+   "creditor": {
+    "name": "Kaufmann & Sons AG",
+    "street": "Mühlestrasse",
+    "house_number": "40",
+    "postal_code": "3014",
+    "city": "Bern",
+    "country": "CH"
+   },
+   "amount": "279059.61",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "969714080166123818884675989",
+   "message": "VAT Invoice 0001/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "B-24607",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "3339262",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "5343377",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "4333122",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone 098 771 86 95",
+   "page": 1,
+   "bbox": [
+    386,
+    371,
+    652,
+    402
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 2,
+   "bbox": [
+    481,
+    2398,
+    871,
+    2438
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Kaufmann & Sons AG",
+   "page": 2,
+   "bbox": [
+    480,
+    2791,
+    726,
+    2819
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email sales@kaufmann-sons ch"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1 x 185.00 = 185.00, the line shows 92500.00",
+    "candidates": [
+     "92500.00",
+     "185.00"
+    ]
+   },
+   {
+    "field": "line_items[6].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1 x 185.00 = 185.00, the line shows 4625.00",
+    "candidates": [
+     "4625.00",
+     "185.00"
+    ]
+   },
+   {
+    "field": "line_items[7].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1 x 185.00 = 185.00, the line shows 555.00",
+    "candidates": [
+     "555.00",
+     "185.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 20910.11 + tax 258149.50 = 279059.61, the invoice shows 258149.50",
+    "candidates": [
+     "258149.50",
+     "279059.61"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 21 line amounts add up to 570198.845, the subtotal shows 20910.11",
+    "candidates": [
+     "20910.11",
+     "570198.845"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 20910.11, the tax total shows 258149.50",
+    "candidates": [
+     "258149.50",
+     "20910.11"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1184,
+    624,
+    1507,
+    655
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.811,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1184,
+    666,
+    1370,
+    699
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.94,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1184,
+    705,
+    1343,
+    738
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.978,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1184,
+    705,
+    1343,
+    738
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.978,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    421,
+    657,
+    850,
+    695
+   ],
+   "raw_text": "DOCUMENT NO 0001/2025",
+   "normalized_value": "0001/2025",
+   "confidence": 0.796,
+   "extraction_method": "label_value ('document no')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    429,
+    706,
+    857,
+    744
+   ],
+   "raw_text": "DATE OF ISSUE 26.10.2025",
+   "normalized_value": "2025-10-26",
+   "confidence": 0.967,
+   "extraction_method": "label_value:date_dmy ('date of issue')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    376,
+    1078,
+    1050,
+    1109
+   ],
+   "raw_text": "ORDER NO. B-24607 CUSTOMER NUMBER 913292",
+   "normalized_value": "913292",
+   "confidence": 0.61,
+   "extraction_method": "label_value ('customer number')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    376,
+    1078,
+    1050,
+    1109
+   ],
+   "raw_text": "B-24607 CUSTOMER NUMBER 913292",
+   "normalized_value": "B-24607",
+   "confidence": 0.61,
+   "extraction_method": "label_value ('order no')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    386,
+    1309,
+    785,
+    1340
+   ],
+   "raw_text": "3339262",
+   "normalized_value": "3339262",
+   "confidence": 0.6,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    383,
+    1452,
+    783,
+    1483
+   ],
+   "raw_text": "5343377",
+   "normalized_value": "5343377",
+   "confidence": 0.978,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    381,
+    1597,
+    780,
+    1625
+   ],
+   "raw_text": "4333122",
+   "normalized_value": "4333122",
+   "confidence": 0.671,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1397,
+    375,
+    1827,
+    418
+   ],
+   "raw_text": "Kaufmann & Sons AG",
+   "normalized_value": "Kaufmann & Sons AG",
+   "confidence": 0.995,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    386,
+    371,
+    652,
+    402
+   ],
+   "raw_text": "Phone 098 771 86 95",
+   "normalized_value": "098 771 86 95",
+   "confidence": 0.914,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1651,
+    2682,
+    1971,
+    2711
+   ],
+   "raw_text": "CHE-312.049.345",
+   "normalized_value": "CHE-312.049.345",
+   "confidence": 0.281,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Mühlestrasse 40",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "3014",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Bern",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    386,
+    1309,
+    785,
+    1340
+   ],
+   "raw_text": "10.10.2025 Dispatch note 3339262",
+   "normalized_value": {
+    "number": "3339262",
+    "date": "2025-10-10"
+   },
+   "confidence": 0.6,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    383,
+    1452,
+    783,
+    1483
+   ],
+   "raw_text": "17.10.2025 Dispatch note 5343377",
+   "normalized_value": {
+    "number": "5343377",
+    "date": "2025-10-17"
+   },
+   "confidence": 0.978,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    381,
+    1597,
+    780,
+    1625
+   ],
+   "raw_text": "20.10.2025 Dispatch note 4333122",
+   "normalized_value": {
+    "number": "4333122",
+    "date": "2025-10-20"
+   },
+   "confidence": 0.671,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    378,
+    1739,
+    780,
+    1772
+   ],
+   "raw_text": "17.10.2025 Dispatch note 5920070",
+   "normalized_value": {
+    "number": "5920070",
+    "date": "2025-10-17"
+   },
+   "confidence": 0.818,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    376,
+    1881,
+    775,
+    1910
+   ],
+   "raw_text": "2210.2025 Dispatch note 1473024",
+   "normalized_value": {
+    "number": "1473024",
+    "date": null
+   },
+   "confidence": 0.764,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    373,
+    2024,
+    773,
+    2052
+   ],
+   "raw_text": "22.10 2025 Dispatch note 8231367",
+   "normalized_value": {
+    "number": "8231367",
+    "date": null
+   },
+   "confidence": 0.702,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    373,
+    2166,
+    770,
+    2199
+   ],
+   "raw_text": "19.10.2025 Dispatch note 1835344",
+   "normalized_value": {
+    "number": "1835344",
+    "date": "2025-10-19"
+   },
+   "confidence": 0.719,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    371,
+    2307,
+    771,
+    2343
+   ],
+   "raw_text": "16.10,2025 Dispatch note 1893893",
+   "normalized_value": {
+    "number": "1893893",
+    "date": null
+   },
+   "confidence": 0.516,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    368,
+    2451,
+    765,
+    2482
+   ],
+   "raw_text": "14.10.2025 Dispatch note 2232731",
+   "normalized_value": {
+    "number": "2232731",
+    "date": "2025-10-14"
+   },
+   "confidence": 0.679,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    366,
+    2594,
+    765,
+    2625
+   ],
+   "raw_text": "15.10.2025 Dispatch note 9397892",
+   "normalized_value": {
+    "number": "9397892",
+    "date": "2025-10-15"
+   },
+   "confidence": 0.575,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    490,
+    669,
+    890,
+    708
+   ],
+   "raw_text": "17.10.2025 Dispatch note 2614703",
+   "normalized_value": {
+    "number": "2614703",
+    "date": "2025-10-17"
+   },
+   "confidence": 0.548,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[12].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    490,
+    818,
+    886,
+    851
+   ],
+   "raw_text": "10.10.2025 Dispatch note 4695907",
+   "normalized_value": {
+    "number": "4695907",
+    "date": "2025-10-10"
+   },
+   "confidence": 0.795,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    489,
+    959,
+    886,
+    996
+   ],
+   "raw_text": "21.10.2025 Dispatch note 1190171",
+   "normalized_value": {
+    "number": "1190171",
+    "date": "2025-10-21"
+   },
+   "confidence": 0.875,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    490,
+    1100,
+    885,
+    1139
+   ],
+   "raw_text": "17.10.2025 Dispatch note 9449511",
+   "normalized_value": {
+    "number": "9449511",
+    "date": "2025-10-17"
+   },
+   "confidence": 0.792,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[15].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    493,
+    1246,
+    889,
+    1283
+   ],
+   "raw_text": "10.10.2025 Dispatch note 1864598",
+   "normalized_value": {
+    "number": "1864598",
+    "date": "2025-10-10"
+   },
+   "confidence": 0.984,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    490,
+    1390,
+    886,
+    1421
+   ],
+   "raw_text": "21.10 2025 Dispatch note 4449381",
+   "normalized_value": {
+    "number": "4449381",
+    "date": null
+   },
+   "confidence": 0.534,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[17].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    493,
+    1532,
+    883,
+    1565
+   ],
+   "raw_text": "15.10.2025 Dispatch note 1169419",
+   "normalized_value": {
+    "number": "1169419",
+    "date": "2025-10-15"
+   },
+   "confidence": 0.592,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[18].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    493,
+    1673,
+    886,
+    1703
+   ],
+   "raw_text": "17.10.2025 Dispatch note 7148437",
+   "normalized_value": {
+    "number": "7148437",
+    "date": "2025-10-17"
+   },
+   "confidence": 0.668,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[19].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    493,
+    1814,
+    886,
+    1847
+   ],
+   "raw_text": "20.10.2025 Dispatch note 3036442",
+   "normalized_value": {
+    "number": "3036442",
+    "date": "2025-10-20"
+   },
+   "confidence": 0.866,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[20].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    493,
+    1955,
+    886,
+    1986
+   ],
+   "raw_text": "12.10.2025 Dispatch note 5877036",
+   "normalized_value": {
+    "number": "5877036",
+    "date": "2025-10-12"
+   },
+   "confidence": 0.818,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    392,
+    1222,
+    1981,
+    1260
+   ],
+   "raw_text": "1 Winter tyre 215/65 R16 € 60 ea 185.00 11'100.00",
+   "normalized_value": "185.00",
+   "confidence": 0.649,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    392,
+    1222,
+    1981,
+    1260
+   ],
+   "raw_text": "1 Winter tyre 215/65 R16 € 60 ea 185.00 11'100.00",
+   "normalized_value": "11100.00",
+   "confidence": 0.649,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    392,
+    1222,
+    1981,
+    1260
+   ],
+   "raw_text": "1 Winter tyre 215/65 R16 € 60 ea 185.00 11'100.00",
+   "normalized_value": "Winter tyre 215/65 R16 € 60 ea",
+   "confidence": 0.649,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    389,
+    1365,
+    1979,
+    1405
+   ],
+   "raw_text": "2 Winter tyre 215/65 R1G € 500 ea 185.00 92'500.00",
+   "normalized_value": "1",
+   "confidence": 0.729,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    389,
+    1365,
+    1979,
+    1405
+   ],
+   "raw_text": "2 Winter tyre 215/65 R1G € 500 ea 185.00 92'500.00",
+   "normalized_value": "185.00",
+   "confidence": 0.729,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    389,
+    1365,
+    1979,
+    1405
+   ],
+   "raw_text": "2 Winter tyre 215/65 R1G € 500 ea 185.00 92'500.00",
+   "normalized_value": "92500.00",
+   "confidence": 0.729,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    389,
+    1365,
+    1979,
+    1405
+   ],
+   "raw_text": "2 Winter tyre 215/65 R1G € 500 ea 185.00 92'500.00",
+   "normalized_value": "Winter tyre 215/65 R € 500 ea",
+   "confidence": 0.729,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    389,
+    1510,
+    1976,
+    1547
+   ],
+   "raw_text": "3 Winter tyre 215/65 R16 € 500 ea 185.00 92'500.00",
+   "normalized_value": "185.00",
+   "confidence": 0.712,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    389,
+    1510,
+    1976,
+    1547
+   ],
+   "raw_text": "3 Winter tyre 215/65 R16 € 500 ea 185.00 92'500.00",
+   "normalized_value": "92500.00",
+   "confidence": 0.712,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    389,
+    1510,
+    1976,
+    1547
+   ],
+   "raw_text": "3 Winter tyre 215/65 R16 € 500 ea 185.00 92'500.00",
+   "normalized_value": "Winter tyre 215/65 R16 € 500 ea",
+   "confidence": 0.712,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    485,
+    1652,
+    1974,
+    1690
+   ],
+   "raw_text": "Winter tyre 215/65 R16 C 25 ea 185.00 4'625.00",
+   "normalized_value": "185.00",
+   "confidence": 0.594,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    485,
+    1652,
+    1974,
+    1690
+   ],
+   "raw_text": "Winter tyre 215/65 R16 C 25 ea 185.00 4'625.00",
+   "normalized_value": "4625.00",
+   "confidence": 0.594,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    485,
+    1652,
+    1974,
+    1690
+   ],
+   "raw_text": "Winter tyre 215/65 R16 C 25 ea 185.00 4'625.00",
+   "normalized_value": "Winter tyre 215/65 R16 C 25 ea",
+   "confidence": 0.594,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    384,
+    1794,
+    1972,
+    1832
+   ],
+   "raw_text": "5 Winter tyre 215/65 R16 € 120 ea 185.00 22'200.00",
+   "normalized_value": "185.00",
+   "confidence": 0.465,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    384,
+    1794,
+    1972,
+    1832
+   ],
+   "raw_text": "5 Winter tyre 215/65 R16 € 120 ea 185.00 22'200.00",
+   "normalized_value": "22200.00",
+   "confidence": 0.465,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    384,
+    1794,
+    1972,
+    1832
+   ],
+   "raw_text": "5 Winter tyre 215/65 R16 € 120 ea 185.00 22'200.00",
+   "normalized_value": "Winter tyre 215/65 R16 € 120 ea",
+   "confidence": 0.465,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    483,
+    1937,
+    1969,
+    1975
+   ],
+   "raw_text": "Winter tyre 215/65 R16 € 15 ea 185.00 2'775.00",
+   "normalized_value": "185.00",
+   "confidence": 0.475,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    483,
+    1937,
+    1969,
+    1975
+   ],
+   "raw_text": "Winter tyre 215/65 R16 € 15 ea 185.00 2'775.00",
+   "normalized_value": "2775.00",
+   "confidence": 0.475,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    483,
+    1937,
+    1969,
+    1975
+   ],
+   "raw_text": "Winter tyre 215/65 R16 € 15 ea 185.00 2'775.00",
+   "normalized_value": "Winter tyre 215/65 R16 € 15 ea",
+   "confidence": 0.475,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    479,
+    2079,
+    1968,
+    2117
+   ],
+   "raw_text": "Winter tyre 215/65 R1G € 25 ea 185.00 4'625.00",
+   "normalized_value": "1",
+   "confidence": 0.513,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    479,
+    2079,
+    1968,
+    2117
+   ],
+   "raw_text": "Winter tyre 215/65 R1G € 25 ea 185.00 4'625.00",
+   "normalized_value": "185.00",
+   "confidence": 0.513,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    479,
+    2079,
+    1968,
+    2117
+   ],
+   "raw_text": "Winter tyre 215/65 R1G € 25 ea 185.00 4'625.00",
+   "normalized_value": "4625.00",
+   "confidence": 0.513,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    479,
+    2079,
+    1968,
+    2117
+   ],
+   "raw_text": "Winter tyre 215/65 R1G € 25 ea 185.00 4'625.00",
+   "normalized_value": "Winter tyre 215/65 R € 25 ea",
+   "confidence": 0.513,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    374,
+    2222,
+    1968,
+    2260
+   ],
+   "raw_text": "8 Winter tyre 215/65 R1G € 3 ea 185.00 555.00",
+   "normalized_value": "1",
+   "confidence": 0.712,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    374,
+    2222,
+    1968,
+    2260
+   ],
+   "raw_text": "8 Winter tyre 215/65 R1G € 3 ea 185.00 555.00",
+   "normalized_value": "185.00",
+   "confidence": 0.712,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    374,
+    2222,
+    1968,
+    2260
+   ],
+   "raw_text": "8 Winter tyre 215/65 R1G € 3 ea 185.00 555.00",
+   "normalized_value": "555.00",
+   "confidence": 0.712,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    374,
+    2222,
+    1968,
+    2260
+   ],
+   "raw_text": "8 Winter tyre 215/65 R1G € 3 ea 185.00 555.00",
+   "normalized_value": "Winter tyre 215/65 R € 3 ea",
+   "confidence": 0.712,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 1,
+   "bbox": [
+    374,
+    2366,
+    1964,
+    2407
+   ],
+   "raw_text": "9 Engine oil 5W-30 25 litres 17.00 425.00",
+   "normalized_value": "17.00",
+   "confidence": 0.465,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    374,
+    2366,
+    1964,
+    2407
+   ],
+   "raw_text": "9 Engine oil 5W-30 25 litres 17.00 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.465,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    374,
+    2366,
+    1964,
+    2407
+   ],
+   "raw_text": "9 Engine oil 5W-30 25 litres 17.00 425.00",
+   "normalized_value": "Engine oil 5W-30 25 litres",
+   "confidence": 0.465,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 1,
+   "bbox": [
+    368,
+    2509,
+    1960,
+    2549
+   ],
+   "raw_text": "10 Engine oil 5W-30 500 litres 17.00 8'500.00",
+   "normalized_value": "17.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    368,
+    2509,
+    1960,
+    2549
+   ],
+   "raw_text": "10 Engine oil 5W-30 500 litres 17.00 8'500.00",
+   "normalized_value": "8500.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    368,
+    2509,
+    1960,
+    2549
+   ],
+   "raw_text": "10 Engine oil 5W-30 500 litres 17.00 8'500.00",
+   "normalized_value": "Engine oil 5W-30 500 litres",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 1,
+   "bbox": [
+    351,
+    2682,
+    1971,
+    2711
+   ],
+   "raw_text": "Kaufmann & Sons AG Phone 098 771 86 95 VAT NO :: CHE-312.049.345",
+   "normalized_value": "312049.345",
+   "confidence": 0.281,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 1,
+   "bbox": [
+    351,
+    2682,
+    1971,
+    2711
+   ],
+   "raw_text": "Kaufmann & Sons AG Phone 098 771 86 95 VAT NO :: CHE-312.049.345",
+   "normalized_value": "Kaufmann & Sons AG Phone 098 771 86 95 VAT NO :: CHE Muhlestrasse 40 Email sales@kaufmann-sons ch 3014 Bern WW kaufmann-sons ch Page 2 0/ 3 ITEM PARTICULARS",
+   "confidence": 0.281,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    1489,
+    562,
+    2095,
+    603
+   ],
+   "raw_text": "500 litres 17.00 8'500.00",
+   "normalized_value": "17.00",
+   "confidence": 0.819,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    1489,
+    562,
+    2095,
+    603
+   ],
+   "raw_text": "500 litres 17.00 8'500.00",
+   "normalized_value": "8500.00",
+   "confidence": 0.819,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    1489,
+    562,
+    2095,
+    603
+   ],
+   "raw_text": "500 litres 17.00 8'500.00",
+   "normalized_value": "litres 11 Engine oil 5W-30",
+   "confidence": 0.819,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    1502,
+    709,
+    2092,
+    750
+   ],
+   "raw_text": "20 litres 17.00 340.00",
+   "normalized_value": "17.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    1502,
+    709,
+    2092,
+    750
+   ],
+   "raw_text": "20 litres 17.00 340.00",
+   "normalized_value": "340.00",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    1502,
+    709,
+    2092,
+    750
+   ],
+   "raw_text": "20 litres 17.00 340.00",
+   "normalized_value": "litres 12 Engine oil 5W-30",
+   "confidence": 0.798,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    1502,
+    851,
+    2091,
+    896
+   ],
+   "raw_text": "20 litres 17.00 340.00",
+   "normalized_value": "17.00",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    1502,
+    851,
+    2091,
+    896
+   ],
+   "raw_text": "20 litres 17.00 340.00",
+   "normalized_value": "340.00",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    1502,
+    851,
+    2091,
+    896
+   ],
+   "raw_text": "20 litres 17.00 340.00",
+   "normalized_value": "litres 13 Engine oil 5W-30",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    1484,
+    999,
+    2087,
+    1040
+   ],
+   "raw_text": "500 litres 17.00 8'500.00",
+   "normalized_value": "17.00",
+   "confidence": 0.88,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    1484,
+    999,
+    2087,
+    1040
+   ],
+   "raw_text": "500 litres 17.00 8'500.00",
+   "normalized_value": "8500.00",
+   "confidence": 0.88,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    1484,
+    999,
+    2087,
+    1040
+   ],
+   "raw_text": "500 litres 17.00 8'500.00",
+   "normalized_value": "litres 14 Engine oil 5W-30",
+   "confidence": 0.88,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    493,
+    1143,
+    2084,
+    1202
+   ],
+   "raw_text": "15 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.915,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    493,
+    1143,
+    2084,
+    1202
+   ],
+   "raw_text": "15 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.915,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    493,
+    1143,
+    2084,
+    1202
+   ],
+   "raw_text": "15 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "Tyre change and storage 1 LS",
+   "confidence": 0.915,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 2,
+   "bbox": [
+    493,
+    1289,
+    2082,
+    1346
+   ],
+   "raw_text": "16 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.977,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    493,
+    1289,
+    2082,
+    1346
+   ],
+   "raw_text": "16 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.977,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    493,
+    1289,
+    2082,
+    1346
+   ],
+   "raw_text": "16 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "Tyre change and storage 1 LS",
+   "confidence": 0.977,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].unit_price",
+   "page": 2,
+   "bbox": [
+    493,
+    1433,
+    2079,
+    1486
+   ],
+   "raw_text": "17 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.801,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].net_amount",
+   "page": 2,
+   "bbox": [
+    493,
+    1433,
+    2079,
+    1486
+   ],
+   "raw_text": "17 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "135.00",
+   "confidence": 0.801,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].description",
+   "page": 2,
+   "bbox": [
+    493,
+    1433,
+    2079,
+    1486
+   ],
+   "raw_text": "17 Tyre change and storage 1 LS 135.00 135.00",
+   "normalized_value": "Tyre change and storage 1 LS",
+   "confidence": 0.801,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].unit_price",
+   "page": 2,
+   "bbox": [
+    493,
+    1577,
+    2076,
+    1628
+   ],
+   "raw_text": "18 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "86.50",
+   "confidence": 0.732,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].net_amount",
+   "page": 2,
+   "bbox": [
+    493,
+    1577,
+    2076,
+    1628
+   ],
+   "raw_text": "18 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "86.50",
+   "confidence": 0.732,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].description",
+   "page": 2,
+   "bbox": [
+    493,
+    1577,
+    2076,
+    1628
+   ],
+   "raw_text": "18 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "Roadworthiness test presentation 1 LS",
+   "confidence": 0.732,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].unit_price",
+   "page": 2,
+   "bbox": [
+    493,
+    1718,
+    2074,
+    1767
+   ],
+   "raw_text": "19 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "86.50",
+   "confidence": 0.831,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].net_amount",
+   "page": 2,
+   "bbox": [
+    493,
+    1718,
+    2074,
+    1767
+   ],
+   "raw_text": "19 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "86.50",
+   "confidence": 0.831,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].description",
+   "page": 2,
+   "bbox": [
+    493,
+    1718,
+    2074,
+    1767
+   ],
+   "raw_text": "19 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "Roadworthiness test presentation 1 LS",
+   "confidence": 0.831,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].unit_price",
+   "page": 2,
+   "bbox": [
+    493,
+    1862,
+    2071,
+    1908
+   ],
+   "raw_text": "20 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "86.50",
+   "confidence": 0.953,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].net_amount",
+   "page": 2,
+   "bbox": [
+    493,
+    1862,
+    2071,
+    1908
+   ],
+   "raw_text": "20 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "86.50",
+   "confidence": 0.953,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].description",
+   "page": 2,
+   "bbox": [
+    493,
+    1862,
+    2071,
+    1908
+   ],
+   "raw_text": "20 Roadworthiness test presentation 1 LS 86.50 86.50",
+   "normalized_value": "Roadworthiness test presentation 1 LS",
+   "confidence": 0.953,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    892,
+    2120,
+    1317,
+    2151
+   ],
+   "raw_text": "8.1 % 258*149.50 20910.11",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "258149.50",
+    "tax_amount": "20910.11"
+   },
+   "confidence": 0.779,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    479,
+    2319,
+    1473,
+    2360
+   ],
+   "raw_text": "CH62 3075 6199 7296 7113 3",
+   "normalized_value": "CH6230756199729671133",
+   "confidence": 0.748,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 3,
+   "bbox": [
+    282,
+    2366,
+    721,
+    2405
+   ],
+   "raw_text": "96 97140 80166 12381 88846 75989",
+   "normalized_value": "969714080166123818884675989",
+   "confidence": 0.755,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 3,
+   "bbox": [
+    1342,
+    2196,
+    1617,
+    2236
+   ],
+   "raw_text": "Kaufmann & Sons AG",
+   "normalized_value": "Kaufmann & Sons AG",
+   "confidence": 0.999,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 3,
+   "bbox": [
+    1338,
+    2455,
+    1627,
+    2493
+   ],
+   "raw_text": "VAT Invoice 0001/2025",
+   "normalized_value": "VAT Invoice 0001/2025",
+   "confidence": 0.837,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 3,
+   "bbox": [
+    278,
+    2737,
+    1105,
+    2791
+   ],
+   "raw_text": "CHF 279 059.61 CHF 279 059.61",
+   "normalized_value": "279059.61",
+   "confidence": 0.993,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 3,
+   "bbox": [
+    856,
+    2208,
+    1299,
+    2650
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH6230756199729671133",
+    "amount": "279059.61",
+    "currency": "CHF",
+    "reference": "969714080166123818884675989"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    996,
+    2075,
+    1317,
+    2151
+   ],
+   "raw_text": "NET AMOUNT 258*149.50 20910.11",
+   "normalized_value": "20910.11",
+   "confidence": 0.779,
+   "extraction_method": "label_value ('net amount')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1427,
+    2030,
+    2063,
+    2067
+   ],
+   "raw_text": "TOTAL BEFORE VAT 258'149.50 Fr:",
+   "normalized_value": "258149.50",
+   "confidence": 0.654,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1427,
+    2030,
+    2063,
+    2067
+   ],
+   "raw_text": "TOTAL BEFORE VAT 258'149.50 Fr:",
+   "normalized_value": "258149.50",
+   "confidence": 0.654,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "279059.61",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-d8a72bf1fc79.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 46
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 47
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 18
+   }
+  ],
+  "unassigned_segments": 38
+ },
+ "raw_ocr": {
+  "id": "doc-d8a72bf1fc79",
+  "file": "doc-d8a72bf1fc79.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1of 3",
+     "Phone 098 771 86 95 Kaufmann & Sons AG",
+     "Email sales@kaufmann-sons ch Mühlestrasse 40 KS",
+     "W kaulmann-sons ch",
+     "3014 Bern",
+     "Switzerland",
+     "Elsinore Research AG",
+     "DOCUMENT NO 0001/2025 Austrasse 39",
+     "DATE OF ISSUE 26.10.2025 4052 Basel",
+     "Switzerland",
+     "VAT Invoice",
+     "ORDER NO. B-24607 CUSTOMER NUMBER 913292",
+     "ITEM PARTICULARS QUANTITY UNITS PRICE AMOUNT",
+     "1 Winter tyre 215/65 R16 € 60 ea 185.00 11'100.00",
+     "KAU-288",
+     "10.10.2025 Dispatch note 3339262",
+     "2 Winter tyre 215/65 R1G € 500 ea 185.00 92'500.00",
+     "KAU-288",
+     "17.10.2025 Dispatch note 5343377",
+     "3 Winter tyre 215/65 R16 € 500 ea 185.00 92'500.00",
+     "KAU-288",
+     "20.10.2025 Dispatch note 4333122",
+     "Winter tyre 215/65 R16 C 25 ea 185.00 4'625.00",
+     "KAU-288",
+     "17.10.2025 Dispatch note 5920070",
+     "5 Winter tyre 215/65 R16 € 120 ea 185.00 22'200.00",
+     "KAU-288",
+     "2210.2025 Dispatch note 1473024",
+     "Winter tyre 215/65 R16 € 15 ea 185.00 2'775.00",
+     "KAU-288",
+     "22.10 2025 Dispatch note 8231367",
+     "Winter tyre 215/65 R1G € 25 ea 185.00 4'625.00",
+     "KAU-288",
+     "19.10.2025 Dispatch note 1835344",
+     "8 Winter tyre 215/65 R1G € 3 ea 185.00 555.00",
+     "KAU-288",
+     "16.10,2025 Dispatch note 1893893",
+     "9 Engine oil 5W-30 25 litres 17.00 425.00",
+     "KAU-212",
+     "14.10.2025 Dispatch note 2232731",
+     "10 Engine oil 5W-30 500 litres 17.00 8'500.00",
+     "KAU-212",
+     "15.10.2025 Dispatch note 9397892",
+     "Kaufmann & Sons AG Phone 098 771 86 95 VAT NO :: CHE-312.049.345",
+     "Muhlestrasse 40 Email sales@kaufmann-sons ch",
+     "3014 Bern WW kaufmann-sons ch"
+    ],
+    "words": [
+     {
+      "text": "1of 3",
+      "conf": 0.692,
+      "box": [
+       1938,
+       243,
+       2011,
+       272
+      ]
+     },
+     {
+      "text": "Phone 098 771 86 95",
+      "conf": 0.914,
+      "box": [
+       386,
+       371,
+       652,
+       402
+      ]
+     },
+     {
+      "text": "Kaufmann & Sons AG",
+      "conf": 0.995,
+      "box": [
+       1397,
+       375,
+       1827,
+       418
+      ]
+     },
+     {
+      "text": "Email sales@kaufmann-sons ch",
+      "conf": 0.92,
+      "box": [
+       386,
+       410,
+       783,
+       441
+      ]
+     },
+     {
+      "text": "Mühlestrasse 40",
+      "conf": 0.958,
+      "box": [
+       1619,
+       425,
+       1824,
+       456
+      ]
+     },
+     {
+      "text": "KS",
+      "conf": 0.995,
+      "box": [
+       1886,
+       407,
+       1982,
+       474
+      ]
+     },
+     {
+      "text": "W kaulmann-sons ch",
+      "conf": 0.852,
+      "box": [
+       383,
+       447,
+       679,
+       476
+      ]
+     },
+     {
+      "text": "3014 Bern",
+      "conf": 1.0,
+      "box": [
+       1692,
+       462,
+       1824,
+       493
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.997,
+      "box": [
+       1675,
+       499,
+       1824,
+       530
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.811,
+      "box": [
+       1184,
+       624,
+       1507,
+       655
+      ]
+     },
+     {
+      "text": "DOCUMENT NO",
+      "conf": 0.796,
+      "box": [
+       421,
+       657,
+       658,
+       695
+      ]
+     },
+     {
+      "text": "0001/2025",
+      "conf": 0.998,
+      "box": [
+       697,
+       657,
+       850,
+       695
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.94,
+      "box": [
+       1184,
+       666,
+       1370,
+       699
+      ]
+     },
+     {
+      "text": "DATE OF ISSUE",
+      "conf": 0.967,
+      "box": [
+       429,
+       706,
+       668,
+       744
+      ]
+     },
+     {
+      "text": "26.10.2025",
+      "conf": 0.981,
+      "box": [
+       694,
+       706,
+       857,
+       742
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.978,
+      "box": [
+       1184,
+       705,
+       1343,
+       738
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.818,
+      "box": [
+       1181,
+       747,
+       1345,
+       778
+      ]
+     },
+     {
+      "text": "VAT Invoice",
+      "conf": 0.979,
+      "box": [
+       376,
+       976,
+       689,
+       1030
+      ]
+     },
+     {
+      "text": "ORDER NO. B-24607",
+      "conf": 0.7,
+      "box": [
+       376,
+       1078,
+       645,
+       1109
+      ]
+     },
+     {
+      "text": "CUSTOMER NUMBER 913292",
+      "conf": 0.61,
+      "box": [
+       666,
+       1078,
+       1050,
+       1109
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 0.998,
+      "box": [
+       386,
+       1159,
+       468,
+       1190
+      ]
+     },
+     {
+      "text": "PARTICULARS",
+      "conf": 1.0,
+      "box": [
+       494,
+       1159,
+       709,
+       1190
+      ]
+     },
+     {
+      "text": "QUANTITY",
+      "conf": 0.844,
+      "box": [
+       1281,
+       1158,
+       1444,
+       1196
+      ]
+     },
+     {
+      "text": "UNITS",
+      "conf": 0.999,
+      "box": [
+       1464,
+       1159,
+       1561,
+       1190
+      ]
+     },
+     {
+      "text": "PRICE",
+      "conf": 0.759,
+      "box": [
+       1665,
+       1159,
+       1763,
+       1190
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 0.999,
+      "box": [
+       1845,
+       1157,
+       1981,
+       1188
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       392,
+       1232,
+       408,
+       1253
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R16 €",
+      "conf": 0.649,
+      "box": [
+       493,
+       1222,
+       840,
+       1260
+      ]
+     },
+     {
+      "text": "60",
+      "conf": 1.0,
+      "box": [
+       1399,
+       1222,
+       1444,
+       1258
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 1.0,
+      "box": [
+       1461,
+       1228,
+       1502,
+       1257
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.947,
+      "box": [
+       1665,
+       1223,
+       1765,
+       1254
+      ]
+     },
+     {
+      "text": "11'100.00",
+      "conf": 0.982,
+      "box": [
+       1842,
+       1223,
+       1981,
+       1254
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.821,
+      "box": [
+       491,
+       1265,
+       603,
+       1293
+      ]
+     },
+     {
+      "text": "10.10.2025",
+      "conf": 0.6,
+      "box": [
+       386,
+       1309,
+       515,
+       1338
+      ]
+     },
+     {
+      "text": "Dispatch note 3339262",
+      "conf": 0.744,
+      "box": [
+       528,
+       1309,
+       785,
+       1340
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       389,
+       1372,
+       406,
+       1398
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R1G €",
+      "conf": 0.729,
+      "box": [
+       490,
+       1365,
+       840,
+       1405
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.991,
+      "box": [
+       1380,
+       1366,
+       1438,
+       1397
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 1.0,
+      "box": [
+       1459,
+       1371,
+       1500,
+       1399
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.991,
+      "box": [
+       1662,
+       1365,
+       1764,
+       1403
+      ]
+     },
+     {
+      "text": "92'500.00",
+      "conf": 0.958,
+      "box": [
+       1837,
+       1366,
+       1979,
+       1397
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.998,
+      "box": [
+       489,
+       1407,
+       601,
+       1436
+      ]
+     },
+     {
+      "text": "17.10.2025",
+      "conf": 0.978,
+      "box": [
+       383,
+       1452,
+       512,
+       1480
+      ]
+     },
+     {
+      "text": "Dispatch note 5343377",
+      "conf": 0.999,
+      "box": [
+       526,
+       1452,
+       783,
+       1483
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       389,
+       1516,
+       406,
+       1541
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R16 €",
+      "conf": 0.712,
+      "box": [
+       488,
+       1510,
+       838,
+       1547
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.996,
+      "box": [
+       1378,
+       1511,
+       1436,
+       1542
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 0.999,
+      "box": [
+       1457,
+       1515,
+       1497,
+       1542
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.982,
+      "box": [
+       1660,
+       1511,
+       1760,
+       1544
+      ]
+     },
+     {
+      "text": "92'500.00",
+      "conf": 0.826,
+      "box": [
+       1835,
+       1511,
+       1976,
+       1542
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.98,
+      "box": [
+       486,
+       1550,
+       598,
+       1578
+      ]
+     },
+     {
+      "text": "20.10.2025",
+      "conf": 0.671,
+      "box": [
+       381,
+       1597,
+       510,
+       1623
+      ]
+     },
+     {
+      "text": "Dispatch note 4333122",
+      "conf": 0.884,
+      "box": [
+       523,
+       1597,
+       780,
+       1625
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R16 C",
+      "conf": 0.594,
+      "box": [
+       485,
+       1652,
+       835,
+       1690
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1393,
+       1653,
+       1436,
+       1686
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 1.0,
+      "box": [
+       1457,
+       1658,
+       1495,
+       1684
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.975,
+      "box": [
+       1658,
+       1653,
+       1758,
+       1686
+      ]
+     },
+     {
+      "text": "4'625.00",
+      "conf": 0.691,
+      "box": [
+       1850,
+       1653,
+       1974,
+       1684
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.97,
+      "box": [
+       484,
+       1692,
+       596,
+       1721
+      ]
+     },
+     {
+      "text": "17.10.2025",
+      "conf": 0.818,
+      "box": [
+       378,
+       1739,
+       507,
+       1768
+      ]
+     },
+     {
+      "text": "Dispatch note 5920070",
+      "conf": 0.904,
+      "box": [
+       522,
+       1739,
+       780,
+       1772
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       384,
+       1801,
+       401,
+       1825
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R16 €",
+      "conf": 0.465,
+      "box": [
+       483,
+       1794,
+       833,
+       1832
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 0.998,
+      "box": [
+       1374,
+       1794,
+       1434,
+       1832
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 1.0,
+      "box": [
+       1454,
+       1800,
+       1492,
+       1829
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.994,
+      "box": [
+       1654,
+       1794,
+       1756,
+       1832
+      ]
+     },
+     {
+      "text": "22'200.00",
+      "conf": 0.812,
+      "box": [
+       1831,
+       1794,
+       1972,
+       1830
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.969,
+      "box": [
+       484,
+       1835,
+       596,
+       1863
+      ]
+     },
+     {
+      "text": "2210.2025",
+      "conf": 0.764,
+      "box": [
+       376,
+       1881,
+       505,
+       1908
+      ]
+     },
+     {
+      "text": "Dispatch note 1473024",
+      "conf": 0.975,
+      "box": [
+       521,
+       1881,
+       775,
+       1910
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R16 €",
+      "conf": 0.692,
+      "box": [
+       483,
+       1937,
+       830,
+       1975
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       1388,
+       1938,
+       1431,
+       1971
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 1.0,
+      "box": [
+       1452,
+       1943,
+       1490,
+       1969
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.908,
+      "box": [
+       1653,
+       1938,
+       1755,
+       1971
+      ]
+     },
+     {
+      "text": "2'775.00",
+      "conf": 0.475,
+      "box": [
+       1845,
+       1938,
+       1969,
+       1969
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.989,
+      "box": [
+       481,
+       1977,
+       593,
+       2006
+      ]
+     },
+     {
+      "text": "22.10 2025",
+      "conf": 0.761,
+      "box": [
+       373,
+       2024,
+       505,
+       2050
+      ]
+     },
+     {
+      "text": "Dispatch note 8231367",
+      "conf": 0.702,
+      "box": [
+       518,
+       2024,
+       773,
+       2052
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R1G €",
+      "conf": 0.513,
+      "box": [
+       479,
+       2079,
+       830,
+       2117
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1388,
+       2083,
+       1429,
+       2116
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 0.992,
+      "box": [
+       1449,
+       2085,
+       1488,
+       2114
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.952,
+      "box": [
+       1650,
+       2079,
+       1751,
+       2117
+      ]
+     },
+     {
+      "text": "4'625.00",
+      "conf": 0.72,
+      "box": [
+       1844,
+       2079,
+       1968,
+       2115
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.622,
+      "box": [
+       479,
+       2120,
+       591,
+       2148
+      ]
+     },
+     {
+      "text": "19.10.2025",
+      "conf": 0.719,
+      "box": [
+       373,
+       2166,
+       503,
+       2195
+      ]
+     },
+     {
+      "text": "Dispatch note 1835344",
+      "conf": 0.98,
+      "box": [
+       515,
+       2166,
+       770,
+       2199
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       374,
+       2229,
+       394,
+       2253
+      ]
+     },
+     {
+      "text": "Winter tyre 215/65 R1G €",
+      "conf": 0.712,
+      "box": [
+       478,
+       2222,
+       825,
+       2260
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1400,
+       2225,
+       1426,
+       2256
+      ]
+     },
+     {
+      "text": "ea",
+      "conf": 0.999,
+      "box": [
+       1447,
+       2230,
+       1488,
+       2256
+      ]
+     },
+     {
+      "text": "185.00",
+      "conf": 0.995,
+      "box": [
+       1648,
+       2225,
+       1748,
+       2256
+      ]
+     },
+     {
+      "text": "555.00",
+      "conf": 0.948,
+      "box": [
+       1863,
+       2224,
+       1968,
+       2260
+      ]
+     },
+     {
+      "text": "KAU-288",
+      "conf": 0.717,
+      "box": [
+       476,
+       2265,
+       589,
+       2293
+      ]
+     },
+     {
+      "text": "16.10,2025",
+      "conf": 0.516,
+      "box": [
+       371,
+       2309,
+       500,
+       2337
+      ]
+     },
+     {
+      "text": "Dispatch note 1893893",
+      "conf": 0.997,
+      "box": [
+       512,
+       2307,
+       771,
+       2343
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       374,
+       2374,
+       391,
+       2395
+      ]
+     },
+     {
+      "text": "Engine oil 5W-30",
+      "conf": 0.962,
+      "box": [
+       475,
+       2366,
+       715,
+       2407
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 0.465,
+      "box": [
+       1383,
+       2368,
+       1424,
+       2401
+      ]
+     },
+     {
+      "text": "litres",
+      "conf": 0.921,
+      "box": [
+       1442,
+       2368,
+       1515,
+       2399
+      ]
+     },
+     {
+      "text": "17.00",
+      "conf": 0.864,
+      "box": [
+       1663,
+       2368,
+       1745,
+       2399
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.734,
+      "box": [
+       1862,
+       2368,
+       1964,
+       2401
+      ]
+     },
+     {
+      "text": "KAU-212",
+      "conf": 1.0,
+      "box": [
+       474,
+       2407,
+       586,
+       2436
+      ]
+     },
+     {
+      "text": "14.10.2025",
+      "conf": 0.775,
+      "box": [
+       368,
+       2451,
+       498,
+       2480
+      ]
+     },
+     {
+      "text": "Dispatch note 2232731",
+      "conf": 0.679,
+      "box": [
+       511,
+       2451,
+       765,
+       2482
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.806,
+      "box": [
+       368,
+       2510,
+       409,
+       2541
+      ]
+     },
+     {
+      "text": "Engine oil 5W-30",
+      "conf": 0.686,
+      "box": [
+       472,
+       2509,
+       710,
+       2549
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.986,
+      "box": [
+       1362,
+       2509,
+       1425,
+       2545
+      ]
+     },
+     {
+      "text": "litres",
+      "conf": 0.965,
+      "box": [
+       1439,
+       2510,
+       1512,
+       2541
+      ]
+     },
+     {
+      "text": "17.00",
+      "conf": 0.817,
+      "box": [
+       1660,
+       2510,
+       1743,
+       2541
+      ]
+     },
+     {
+      "text": "8'500.00",
+      "conf": 0.965,
+      "box": [
+       1834,
+       2509,
+       1960,
+       2545
+      ]
+     },
+     {
+      "text": "KAU-212",
+      "conf": 1.0,
+      "box": [
+       472,
+       2550,
+       584,
+       2578
+      ]
+     },
+     {
+      "text": "15.10.2025",
+      "conf": 0.575,
+      "box": [
+       366,
+       2594,
+       495,
+       2622
+      ]
+     },
+     {
+      "text": "Dispatch note 9397892",
+      "conf": 0.924,
+      "box": [
+       508,
+       2594,
+       765,
+       2625
+      ]
+     },
+     {
+      "text": "Kaufmann & Sons AG",
+      "conf": 0.833,
+      "box": [
+       351,
+       2682,
+       603,
+       2711
+      ]
+     },
+     {
+      "text": "Phone 098 771 86 95",
+      "conf": 0.787,
+      "box": [
+       943,
+       2682,
+       1190,
+       2711
+      ]
+     },
+     {
+      "text": "VAT NO :: CHE-312.049.345",
+      "conf": 0.281,
+      "box": [
+       1651,
+       2682,
+       1971,
+       2711
+      ]
+     },
+     {
+      "text": "Muhlestrasse 40",
+      "conf": 0.843,
+      "box": [
+       351,
+       2714,
+       544,
+       2743
+      ]
+     },
+     {
+      "text": "Email sales@kaufmann-sons ch",
+      "conf": 0.925,
+      "box": [
+       940,
+       2712,
+       1312,
+       2749
+      ]
+     },
+     {
+      "text": "3014 Bern",
+      "conf": 0.721,
+      "box": [
+       349,
+       2746,
+       473,
+       2775
+      ]
+     },
+     {
+      "text": "WW kaufmann-sons ch",
+      "conf": 0.645,
+      "box": [
+       941,
+       2747,
+       1215,
+       2778
+      ]
+     },
+     {
+      "text": "Page",
+      "conf": 1.0,
+      "box": [
+       1871,
+       241,
+       1942,
+       280
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 2 0/ 3",
+     "QUANTITY UNITS PRICE AMOUNT",
+     "ITEM PARTICULARS",
+     "500 litres 17.00 8'500.00",
+     "11 Engine oil 5W-30",
+     "KAU-212",
+     "17.10.2025 Dispatch note 2614703",
+     "20 litres 17.00 340.00",
+     "12 Engine oil 5W-30",
+     "KAU-212",
+     "10.10.2025 Dispatch note 4695907",
+     "Engine oil 5W-30 20 litres 17.00 340.00",
+     "13",
+     "KAU-212",
+     "21.10.2025 Dispatch note 1190171",
+     "Engine oil 5W-30 500 litres 17.00 8'500.00",
+     "14",
+     "KAU-212",
+     "17.10.2025 Dispatch note 9449511",
+     "15 Tyre change and storage 1 LS 135.00 135.00",
+     "KAU-772",
+     "10.10.2025 Dispatch note 1864598",
+     "16 Tyre change and storage 1 LS 135.00 135.00",
+     "KAU-772",
+     "21.10 2025 Dispatch note 4449381",
+     "17 Tyre change and storage 1 LS 135.00 135.00",
+     "KAU-772",
+     "15.10.2025 Dispatch note 1169419",
+     "18 Roadworthiness test presentation 1 LS 86.50 86.50",
+     "KAU-414",
+     "17.10.2025 Dispatch note 7148437",
+     "19 Roadworthiness test presentation 1 LS 86.50 86.50",
+     "KAU-414",
+     "20.10.2025 Dispatch note 3036442",
+     "20 Roadworthiness test presentation 1 LS 86.50 86.50",
+     "KAU-414",
+     "12.10.2025 Dispatch note 5877036",
+     "VAT BREAKDOWN TOTAL BEFORE VAT 258'149.50 Fr:",
+     "VAT RATE NET AMOUNT VAT VAT 20910.11",
+     "8.1 % 258*149.50 20910.11",
+     "INVOICE TOTAL 279'059.61 Fr.",
+     "Net 14 days",
+     "Kindly remit 279'059.61 Fr. to CH62 3075 6199 7296 7113 3 by 09.11.2025",
+     "We appreciate your business.",
+     "Kaufmann & Sons AG Phone 098 771 86 95 VAT NO CHE-312.049.345",
+     "Muhlestrasse 40 Email sales@kaufmann-sons ch",
+     "3014 Bern WW kaufmann-sons ch"
+    ],
+    "words": [
+     {
+      "text": "Page 2 0/ 3",
+      "conf": 0.389,
+      "box": [
+       1974,
+       349,
+       2113,
+       382
+      ]
+     },
+     {
+      "text": "QUANTITY",
+      "conf": 1.0,
+      "box": [
+       1383,
+       501,
+       1548,
+       544
+      ]
+     },
+     {
+      "text": "UNITS",
+      "conf": 0.998,
+      "box": [
+       1569,
+       501,
+       1669,
+       534
+      ]
+     },
+     {
+      "text": "PRICE",
+      "conf": 1.0,
+      "box": [
+       1772,
+       495,
+       1876,
+       534
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 1.0,
+      "box": [
+       1955,
+       493,
+       2095,
+       526
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 0.996,
+      "box": [
+       490,
+       525,
+       569,
+       558
+      ]
+     },
+     {
+      "text": "PARTICULARS",
+      "conf": 1.0,
+      "box": [
+       593,
+       518,
+       813,
+       559
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.994,
+      "box": [
+       1489,
+       573,
+       1546,
+       603
+      ]
+     },
+     {
+      "text": "litres",
+      "conf": 0.959,
+      "box": [
+       1566,
+       570,
+       1639,
+       603
+      ]
+     },
+     {
+      "text": "17.00",
+      "conf": 0.997,
+      "box": [
+       1790,
+       565,
+       1874,
+       598
+      ]
+     },
+     {
+      "text": "8'500.00",
+      "conf": 0.819,
+      "box": [
+       1968,
+       562,
+       2095,
+       595
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.949,
+      "box": [
+       493,
+       594,
+       526,
+       625
+      ]
+     },
+     {
+      "text": "Engine oil 5W-30",
+      "conf": 0.962,
+      "box": [
+       596,
+       585,
+       833,
+       628
+      ]
+     },
+     {
+      "text": "KAU-212",
+      "conf": 0.802,
+      "box": [
+       594,
+       629,
+       707,
+       659
+      ]
+     },
+     {
+      "text": "17.10.2025",
+      "conf": 0.548,
+      "box": [
+       490,
+       677,
+       619,
+       707
+      ]
+     },
+     {
+      "text": "Dispatch note 2614703",
+      "conf": 0.886,
+      "box": [
+       630,
+       669,
+       890,
+       708
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       1502,
+       719,
+       1546,
+       750
+      ]
+     },
+     {
+      "text": "litres",
+      "conf": 0.798,
+      "box": [
+       1564,
+       717,
+       1639,
+       747
+      ]
+     },
+     {
+      "text": "17.00",
+      "conf": 0.996,
+      "box": [
+       1786,
+       710,
+       1872,
+       746
+      ]
+     },
+     {
+      "text": "340.00",
+      "conf": 0.994,
+      "box": [
+       1990,
+       709,
+       2092,
+       742
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 0.624,
+      "box": [
+       490,
+       738,
+       531,
+       769
+      ]
+     },
+     {
+      "text": "Engine oil 5W-30",
+      "conf": 0.977,
+      "box": [
+       595,
+       732,
+       833,
+       774
+      ]
+     },
+     {
+      "text": "KAU-212",
+      "conf": 0.767,
+      "box": [
+       594,
+       773,
+       707,
+       803
+      ]
+     },
+     {
+      "text": "10.10.2025",
+      "conf": 0.965,
+      "box": [
+       490,
+       820,
+       619,
+       851
+      ]
+     },
+     {
+      "text": "Dispatch note 4695907",
+      "conf": 0.795,
+      "box": [
+       631,
+       818,
+       886,
+       851
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       1502,
+       863,
+       1544,
+       896
+      ]
+     },
+     {
+      "text": "litres",
+      "conf": 0.951,
+      "box": [
+       1564,
+       863,
+       1637,
+       894
+      ]
+     },
+     {
+      "text": "17.00",
+      "conf": 0.706,
+      "box": [
+       1785,
+       858,
+       1871,
+       891
+      ]
+     },
+     {
+      "text": "340.00",
+      "conf": 0.99,
+      "box": [
+       1986,
+       851,
+       2091,
+       887
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       493,
+       882,
+       531,
+       912
+      ]
+     },
+     {
+      "text": "Engine oil 5W-30",
+      "conf": 0.985,
+      "box": [
+       596,
+       875,
+       831,
+       916
+      ]
+     },
+     {
+      "text": "KAU-212",
+      "conf": 0.744,
+      "box": [
+       594,
+       919,
+       707,
+       947
+      ]
+     },
+     {
+      "text": "21.10.2025",
+      "conf": 0.875,
+      "box": [
+       489,
+       963,
+       619,
+       996
+      ]
+     },
+     {
+      "text": "Dispatch note 1190171",
+      "conf": 0.954,
+      "box": [
+       634,
+       959,
+       886,
+       992
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.991,
+      "box": [
+       1484,
+       1007,
+       1541,
+       1040
+      ]
+     },
+     {
+      "text": "litres",
+      "conf": 0.959,
+      "box": [
+       1561,
+       1007,
+       1634,
+       1038
+      ]
+     },
+     {
+      "text": "17.00",
+      "conf": 0.997,
+      "box": [
+       1782,
+       1002,
+       1868,
+       1035
+      ]
+     },
+     {
+      "text": "8'500.00",
+      "conf": 0.88,
+      "box": [
+       1960,
+       999,
+       2087,
+       1032
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       493,
+       1026,
+       531,
+       1056
+      ]
+     },
+     {
+      "text": "Engine oil 5W-30",
+      "conf": 0.981,
+      "box": [
+       596,
+       1019,
+       831,
+       1060
+      ]
+     },
+     {
+      "text": "KAU-212",
+      "conf": 1.0,
+      "box": [
+       594,
+       1060,
+       707,
+       1091
+      ]
+     },
+     {
+      "text": "17.10.2025",
+      "conf": 0.902,
+      "box": [
+       490,
+       1108,
+       619,
+       1136
+      ]
+     },
+     {
+      "text": "Dispatch note 9449511",
+      "conf": 0.792,
+      "box": [
+       630,
+       1100,
+       885,
+       1139
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1519,
+       1157,
+       1537,
+       1183
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.986,
+      "box": [
+       1560,
+       1150,
+       1608,
+       1188
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.915,
+      "box": [
+       1766,
+       1148,
+       1866,
+       1181
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.996,
+      "box": [
+       1982,
+       1143,
+       2084,
+       1176
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       493,
+       1167,
+       531,
+       1200
+      ]
+     },
+     {
+      "text": "Tyre change and storage",
+      "conf": 1.0,
+      "box": [
+       596,
+       1162,
+       935,
+       1202
+      ]
+     },
+     {
+      "text": "KAU-772",
+      "conf": 1.0,
+      "box": [
+       594,
+       1204,
+       705,
+       1235
+      ]
+     },
+     {
+      "text": "10.10.2025",
+      "conf": 0.984,
+      "box": [
+       493,
+       1249,
+       619,
+       1280
+      ]
+     },
+     {
+      "text": "Dispatch note 1864598",
+      "conf": 0.998,
+      "box": [
+       630,
+       1246,
+       889,
+       1283
+      ]
+     },
+     {
+      "text": "and",
+      "conf": 1.0,
+      "box": [
+       767,
+       1305,
+       827,
+       1338
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1517,
+       1301,
+       1537,
+       1327
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.979,
+      "box": [
+       1558,
+       1295,
+       1605,
+       1328
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.992,
+      "box": [
+       1763,
+       1292,
+       1863,
+       1325
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.988,
+      "box": [
+       1979,
+       1289,
+       2082,
+       1322
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       493,
+       1310,
+       531,
+       1341
+      ]
+     },
+     {
+      "text": "Tyre change",
+      "conf": 0.977,
+      "box": [
+       596,
+       1305,
+       768,
+       1346
+      ]
+     },
+     {
+      "text": "storage",
+      "conf": 0.999,
+      "box": [
+       826,
+       1308,
+       934,
+       1341
+      ]
+     },
+     {
+      "text": "KAU-772",
+      "conf": 0.999,
+      "box": [
+       594,
+       1348,
+       705,
+       1376
+      ]
+     },
+     {
+      "text": "21.10 2025",
+      "conf": 0.534,
+      "box": [
+       490,
+       1393,
+       619,
+       1421
+      ]
+     },
+     {
+      "text": "Dispatch note 4449381",
+      "conf": 0.688,
+      "box": [
+       634,
+       1390,
+       886,
+       1421
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 0.995,
+      "box": [
+       493,
+       1454,
+       531,
+       1482
+      ]
+     },
+     {
+      "text": "Tyre change and storage",
+      "conf": 0.904,
+      "box": [
+       596,
+       1448,
+       935,
+       1486
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1514,
+       1445,
+       1535,
+       1471
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.987,
+      "box": [
+       1557,
+       1437,
+       1603,
+       1473
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.801,
+      "box": [
+       1761,
+       1436,
+       1860,
+       1469
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.994,
+      "box": [
+       1979,
+       1433,
+       2079,
+       1466
+      ]
+     },
+     {
+      "text": "KAU-772",
+      "conf": 1.0,
+      "box": [
+       594,
+       1489,
+       705,
+       1520
+      ]
+     },
+     {
+      "text": "15.10.2025",
+      "conf": 0.592,
+      "box": [
+       493,
+       1534,
+       619,
+       1565
+      ]
+     },
+     {
+      "text": "Dispatch note 1169419",
+      "conf": 0.597,
+      "box": [
+       631,
+       1532,
+       883,
+       1565
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       493,
+       1593,
+       534,
+       1626
+      ]
+     },
+     {
+      "text": "Roadworthiness test presentation",
+      "conf": 0.946,
+      "box": [
+       596,
+       1587,
+       1047,
+       1628
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1510,
+       1585,
+       1536,
+       1613
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.981,
+      "box": [
+       1556,
+       1582,
+       1599,
+       1613
+      ]
+     },
+     {
+      "text": "86.50",
+      "conf": 0.984,
+      "box": [
+       1774,
+       1579,
+       1858,
+       1610
+      ]
+     },
+     {
+      "text": "86.50",
+      "conf": 0.732,
+      "box": [
+       1992,
+       1577,
+       2076,
+       1610
+      ]
+     },
+     {
+      "text": "KAU-414",
+      "conf": 0.993,
+      "box": [
+       594,
+       1630,
+       705,
+       1661
+      ]
+     },
+     {
+      "text": "17.10.2025",
+      "conf": 0.668,
+      "box": [
+       493,
+       1675,
+       619,
+       1703
+      ]
+     },
+     {
+      "text": "Dispatch note 7148437",
+      "conf": 0.999,
+      "box": [
+       634,
+       1673,
+       886,
+       1703
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       493,
+       1734,
+       534,
+       1765
+      ]
+     },
+     {
+      "text": "Roadworthiness test presentation",
+      "conf": 0.831,
+      "box": [
+       595,
+       1728,
+       1047,
+       1767
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.973,
+      "box": [
+       1514,
+       1730,
+       1532,
+       1753
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.973,
+      "box": [
+       1553,
+       1723,
+       1599,
+       1754
+      ]
+     },
+     {
+      "text": "86.50",
+      "conf": 0.978,
+      "box": [
+       1774,
+       1721,
+       1858,
+       1754
+      ]
+     },
+     {
+      "text": "86.50",
+      "conf": 0.97,
+      "box": [
+       1990,
+       1718,
+       2074,
+       1751
+      ]
+     },
+     {
+      "text": "KAU-414",
+      "conf": 0.903,
+      "box": [
+       594,
+       1771,
+       705,
+       1799
+      ]
+     },
+     {
+      "text": "20.10.2025",
+      "conf": 0.906,
+      "box": [
+       493,
+       1817,
+       619,
+       1844
+      ]
+     },
+     {
+      "text": "Dispatch note 3036442",
+      "conf": 0.866,
+      "box": [
+       634,
+       1814,
+       886,
+       1847
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       493,
+       1875,
+       534,
+       1906
+      ]
+     },
+     {
+      "text": "Roadworthiness test presentation",
+      "conf": 0.99,
+      "box": [
+       595,
+       1869,
+       1047,
+       1908
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1511,
+       1871,
+       1529,
+       1897
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.988,
+      "box": [
+       1552,
+       1863,
+       1598,
+       1899
+      ]
+     },
+     {
+      "text": "86.50",
+      "conf": 0.953,
+      "box": [
+       1771,
+       1864,
+       1855,
+       1895
+      ]
+     },
+     {
+      "text": "86.50",
+      "conf": 0.999,
+      "box": [
+       1987,
+       1862,
+       2071,
+       1892
+      ]
+     },
+     {
+      "text": "KAU-414",
+      "conf": 1.0,
+      "box": [
+       594,
+       1912,
+       705,
+       1940
+      ]
+     },
+     {
+      "text": "12.10.2025",
+      "conf": 0.993,
+      "box": [
+       493,
+       1955,
+       619,
+       1986
+      ]
+     },
+     {
+      "text": "Dispatch note 5877036",
+      "conf": 0.818,
+      "box": [
+       634,
+       1955,
+       886,
+       1986
+      ]
+     },
+     {
+      "text": "VAT BREAKDOWN",
+      "conf": 0.8,
+      "box": [
+       815,
+       2024,
+       1043,
+       2055
+      ]
+     },
+     {
+      "text": "TOTAL BEFORE VAT",
+      "conf": 0.931,
+      "box": [
+       1427,
+       2031,
+       1723,
+       2067
+      ]
+     },
+     {
+      "text": "258'149.50 Fr:",
+      "conf": 0.654,
+      "box": [
+       1862,
+       2030,
+       2063,
+       2063
+      ]
+     },
+     {
+      "text": "VAT RATE",
+      "conf": 0.929,
+      "box": [
+       836,
+       2078,
+       966,
+       2105
+      ]
+     },
+     {
+      "text": "NET AMOUNT",
+      "conf": 0.999,
+      "box": [
+       996,
+       2075,
+       1171,
+       2105
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.983,
+      "box": [
+       1265,
+       2075,
+       1317,
+       2103
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.999,
+      "box": [
+       1428,
+       2088,
+       1488,
+       2119
+      ]
+     },
+     {
+      "text": "20910.11",
+      "conf": 0.96,
+      "box": [
+       1926,
+       2083,
+       2060,
+       2116
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.905,
+      "box": [
+       892,
+       2123,
+       966,
+       2151
+      ]
+     },
+     {
+      "text": "258*149.50",
+      "conf": 0.779,
+      "box": [
+       1039,
+       2120,
+       1171,
+       2151
+      ]
+     },
+     {
+      "text": "20910.11",
+      "conf": 0.98,
+      "box": [
+       1201,
+       2120,
+       1317,
+       2151
+      ]
+     },
+     {
+      "text": "INVOICE TOTAL",
+      "conf": 0.994,
+      "box": [
+       1424,
+       2151,
+       1688,
+       2192
+      ]
+     },
+     {
+      "text": "279'059.61 Fr.",
+      "conf": 0.687,
+      "box": [
+       1834,
+       2151,
+       2061,
+       2189
+      ]
+     },
+     {
+      "text": "Net 14 days",
+      "conf": 0.857,
+      "box": [
+       479,
+       2265,
+       648,
+       2303
+      ]
+     },
+     {
+      "text": "Kindly remit 279'059.61 Fr. to CH62 3075 6199 7296 7113 3 by 09.11.2025",
+      "conf": 0.748,
+      "box": [
+       479,
+       2319,
+       1473,
+       2360
+      ]
+     },
+     {
+      "text": "We appreciate your business.",
+      "conf": 0.772,
+      "box": [
+       481,
+       2398,
+       871,
+       2438
+      ]
+     },
+     {
+      "text": "Kaufmann & Sons AG",
+      "conf": 0.721,
+      "box": [
+       480,
+       2791,
+       726,
+       2819
+      ]
+     },
+     {
+      "text": "Phone 098 771 86 95",
+      "conf": 0.701,
+      "box": [
+       1055,
+       2791,
+       1299,
+       2819
+      ]
+     },
+     {
+      "text": "VAT NO",
+      "conf": 0.548,
+      "box": [
+       1750,
+       2791,
+       1847,
+       2819
+      ]
+     },
+     {
+      "text": "CHE-312.049.345",
+      "conf": 0.95,
+      "box": [
+       1859,
+       2791,
+       2068,
+       2822
+      ]
+     },
+     {
+      "text": "Muhlestrasse 40",
+      "conf": 0.959,
+      "box": [
+       482,
+       2821,
+       667,
+       2851
+      ]
+     },
+     {
+      "text": "Email sales@kaufmann-sons ch",
+      "conf": 0.98,
+      "box": [
+       1055,
+       2823,
+       1416,
+       2854
+      ]
+     },
+     {
+      "text": "3014 Bern",
+      "conf": 0.991,
+      "box": [
+       480,
+       2853,
+       601,
+       2881
+      ]
+     },
+     {
+      "text": "WW kaufmann-sons ch",
+      "conf": 0.902,
+      "box": [
+       1057,
+       2855,
+       1322,
+       2883
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Receipt Payment part Account / Payable to",
+     "Account / Payable to CH62 3075 6199 7296 7113 3",
+     "CH62 3075 6199 7296 7113 3 Kaufmann & Sons AG",
+     "Kaufmann & Sons AG Mühlestrasse 40",
+     "Mühlestrasse 40 CH-3014 Bern",
+     "CH-3014 Bern",
+     "Reterence Reference",
+     "96 97140 80166 12381 88846 75989 96 97140 80166 12381 88846 75989",
+     "Payable by Additional information",
+     "Elsinore Research AG VAT Invoice 0001/2025",
+     "Austrasse 39",
+     "CH-4052 Basel Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "CHF 279 059.61 CHF 279 059.61",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "Receipt",
+      "conf": 0.934,
+      "box": [
+       290,
+       2113,
+       412,
+       2153
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.968,
+      "box": [
+       861,
+       2120,
+       1075,
+       2165
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.975,
+      "box": [
+       1346,
+       2134,
+       1594,
+       2171
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.968,
+      "box": [
+       288,
+       2166,
+       501,
+       2195
+      ]
+     },
+     {
+      "text": "CH62 3075 6199 7296 7113 3",
+      "conf": 0.816,
+      "box": [
+       1343,
+       2165,
+       1717,
+       2202
+      ]
+     },
+     {
+      "text": "CH62 3075 6199 7296 7113 3",
+      "conf": 0.608,
+      "box": [
+       285,
+       2193,
+       646,
+       2232
+      ]
+     },
+     {
+      "text": "Kaufmann & Sons AG",
+      "conf": 0.999,
+      "box": [
+       1342,
+       2196,
+       1617,
+       2236
+      ]
+     },
+     {
+      "text": "Kaufmann & Sons AG",
+      "conf": 0.745,
+      "box": [
+       284,
+       2225,
+       548,
+       2263
+      ]
+     },
+     {
+      "text": "Mühlestrasse 40",
+      "conf": 0.793,
+      "box": [
+       1344,
+       2233,
+       1549,
+       2265
+      ]
+     },
+     {
+      "text": "Mühlestrasse 40",
+      "conf": 0.999,
+      "box": [
+       287,
+       2258,
+       487,
+       2296
+      ]
+     },
+     {
+      "text": "CH-3014 Bern",
+      "conf": 0.976,
+      "box": [
+       1344,
+       2266,
+       1523,
+       2298
+      ]
+     },
+     {
+      "text": "CH-3014 Bern",
+      "conf": 0.758,
+      "box": [
+       286,
+       2292,
+       460,
+       2324
+      ]
+     },
+     {
+      "text": "Reterence",
+      "conf": 0.843,
+      "box": [
+       286,
+       2341,
+       393,
+       2365
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 0.998,
+      "box": [
+       1340,
+       2326,
+       1468,
+       2362
+      ]
+     },
+     {
+      "text": "96 97140 80166 12381 88846 75989",
+      "conf": 0.755,
+      "box": [
+       282,
+       2366,
+       721,
+       2405
+      ]
+     },
+     {
+      "text": "96 97140 80166 12381 88846 75989",
+      "conf": 0.689,
+      "box": [
+       1341,
+       2358,
+       1795,
+       2400
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.817,
+      "box": [
+       283,
+       2413,
+       401,
+       2443
+      ]
+     },
+     {
+      "text": "Additional information",
+      "conf": 0.938,
+      "box": [
+       1338,
+       2422,
+       1607,
+       2459
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.992,
+      "box": [
+       282,
+       2439,
+       548,
+       2477
+      ]
+     },
+     {
+      "text": "VAT Invoice 0001/2025",
+      "conf": 0.837,
+      "box": [
+       1338,
+       2455,
+       1627,
+       2493
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.806,
+      "box": [
+       283,
+       2474,
+       442,
+       2507
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.806,
+      "box": [
+       282,
+       2505,
+       469,
+       2541
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.789,
+      "box": [
+       1336,
+       2517,
+       1473,
+       2554
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.933,
+      "box": [
+       1337,
+       2547,
+       1612,
+       2585
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.994,
+      "box": [
+       1334,
+       2581,
+       1504,
+       2621
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.996,
+      "box": [
+       1337,
+       2616,
+       1528,
+       2649
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       280,
+       2696,
+       379,
+       2727
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       391,
+       2701,
+       478,
+       2726
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.736,
+      "box": [
+       850,
+       2707,
+       1066,
+       2746
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.993,
+      "box": [
+       278,
+       2737,
+       339,
+       2767
+      ]
+     },
+     {
+      "text": "279 059.61",
+      "conf": 0.997,
+      "box": [
+       386,
+       2738,
+       525,
+       2776
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.995,
+      "box": [
+       852,
+       2753,
+       913,
+       2783
+      ]
+     },
+     {
+      "text": "279 059.61",
+      "conf": 0.998,
+      "box": [
+       962,
+       2754,
+       1105,
+       2791
+      ]
+     },
+     {
+      "text": "Acceptance point",
+      "conf": 0.783,
+      "box": [
+       580,
+       2833,
+       769,
+       2869
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

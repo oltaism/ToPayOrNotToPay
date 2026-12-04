@@ -1,0 +1,2337 @@
+{
+ "document": {
+  "id": "doc-f6fb635cfe7f",
+  "file": "doc-f6fb635cfe7f.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00045",
+  "issue_date": "2025-05-18",
+  "due_date": "2025-06-17",
+  "order_date": "2025-04-25",
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": "C. Bachmann"
+ },
+ "supplier": {
+  "name": "Wittenberg Academy AG",
+  "address": {
+   "street": "Ahornweg 150",
+   "postal_code": "3014",
+   "city": "Bern",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-449.930.385",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "2152.00",
+   "tax_amount": "174.31"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "2152.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "174.31",
+  "total_including_tax": "2326.31",
+  "amount_paid": null,
+  "amount_due": "2326.31"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH7631133225722491286",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Wittenberg Academy AG",
+  "reference": "448598924453858388265117842",
+  "additional_information": "Invoice 00045",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7631133225722491286",
+   "creditor": {
+    "name": "Wittenberg Academy AG",
+    "street": "Ahornweg",
+    "house_number": "150",
+    "postal_code": "3014",
+    "city": "Bern",
+    "country": "CH"
+   },
+   "amount": "2326.31",
+   "currency": "EUR",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "448598924453858388265117842",
+   "message": "Invoice 00045",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "SHA-441",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +41 73 579 19 05",
+   "page": 1,
+   "bbox": [
+    1479,
+    175,
+    1917,
+    217
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Please find below our invoice for the following:",
+   "page": 1,
+   "bbox": [
+    153,
+    1129,
+    966,
+    1192
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Machine IoT data SIM",
+   "page": 1,
+   "bbox": [
+    410,
+    1326,
+    788,
+    1371
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wittenberg Academy AG . Ahornweg 150 3014 Bern Telephone +41 73 579 19 05 E sales@wittenberg-academy ch W www.wittenberg-",
+   "page": 1,
+   "bbox": [
+    186,
+    2640,
+    1874,
+    2706
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your business.",
+   "page": 2,
+   "bbox": [
+    135,
+    921,
+    639,
+    972
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wittenberg Academy AG Ahornweg 150 3014 Bern Telephone +41 73 579 19 05 E sales@wittenberg-academy ch Wwww: wittenberg-",
+   "page": 2,
+   "bbox": [
+    204,
+    1743,
+    1890,
+    1808
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1117,
+    474,
+    1507,
+    522
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.943,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1114,
+    531,
+    1344,
+    580
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1116,
+    590,
+    1371,
+    633
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.866,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1116,
+    590,
+    1371,
+    633
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.866,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1116,
+    590,
+    1371,
+    633
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.866,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    150,
+    824,
+    611,
+    899
+   ],
+   "raw_text": "Invoice 00045",
+   "normalized_value": "00045",
+   "confidence": 0.988,
+   "extraction_method": "label_value ('invoice')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    154,
+    958,
+    1809,
+    1021
+   ],
+   "raw_text": "INVOICE DATE 18.05.2025 PAY BY 17.06.2025 INVOICE NO 00045 ORDER DATE 25.04.2025",
+   "normalized_value": "2025-05-18",
+   "confidence": 0.805,
+   "extraction_method": "label_value:date_dmy ('invoice date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    154,
+    958,
+    1809,
+    1021
+   ],
+   "raw_text": "INVOICE DATE 18.05.2025 PAY BY 17.06.2025 INVOICE NO 00045 ORDER DATE 25.04.2025",
+   "normalized_value": "2025-06-17",
+   "confidence": 0.805,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    154,
+    958,
+    1809,
+    1021
+   ],
+   "raw_text": "INVOICE DATE 18.05.2025 PAY BY 17.06.2025 INVOICE NO 00045 ORDER DATE 25.04.2025",
+   "normalized_value": "2025-04-25",
+   "confidence": 0.805,
+   "extraction_method": "label_value:date_dmy ('order date')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    154,
+    1015,
+    1020,
+    1066
+   ],
+   "raw_text": "CLIENT ID D553737 HANDLED BY C. Bachmann",
+   "normalized_value": "C. Bachmann",
+   "confidence": 0.677,
+   "extraction_method": "label_value ('handled by')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    161,
+    1512,
+    683,
+    1638
+   ],
+   "raw_text": "SHA-441",
+   "normalized_value": "SHA-441",
+   "confidence": 0.754,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    356,
+    151,
+    973,
+    237
+   ],
+   "raw_text": "Wittenberg Academy AG",
+   "normalized_value": "Wittenberg Academy AG",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    360,
+    229,
+    597,
+    281
+   ],
+   "raw_text": "Ahornweg 150",
+   "normalized_value": "Ahornweg 150",
+   "confidence": 0.929,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    362,
+    284,
+    583,
+    325
+   ],
+   "raw_text": "CH-3014 Bern",
+   "normalized_value": "3014",
+   "confidence": 0.973,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    362,
+    284,
+    583,
+    325
+   ],
+   "raw_text": "CH-3014 Bern",
+   "normalized_value": "Bern",
+   "confidence": 0.973,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    362,
+    284,
+    583,
+    325
+   ],
+   "raw_text": "CH-3014 Bern",
+   "normalized_value": "CH",
+   "confidence": 0.973,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    565,
+    2684,
+    1492,
+    2730
+   ],
+   "raw_text": "CHE-449.930.385",
+   "normalized_value": "CHE-449.930.385",
+   "confidence": 0.75,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1107,
+    586,
+    1926,
+    635
+   ],
+   "raw_text": "PLUS VAT 8.1% ON 2'152.00 174.31",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "2152.00",
+    "tax_amount": "174.31"
+   },
+   "confidence": 0.861,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    130,
+    809,
+    1378,
+    878
+   ],
+   "raw_text": "CH76 3113 3225 7224 9128 6",
+   "normalized_value": "CH7631133225722491286",
+   "confidence": 0.594,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1178,
+    2185,
+    1643,
+    2223
+   ],
+   "raw_text": "44 85989 24453 85838 82651 17842",
+   "normalized_value": "448598924453858388265117842",
+   "confidence": 0.637,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1174,
+    2017,
+    1487,
+    2059
+   ],
+   "raw_text": "Wittenberg Academy AG",
+   "normalized_value": "Wittenberg Academy AG",
+   "confidence": 0.928,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1179,
+    2289,
+    1361,
+    2320
+   ],
+   "raw_text": "Invoice 00045",
+   "normalized_value": "Invoice 00045",
+   "confidence": 0.994,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    72,
+    2618,
+    913,
+    2664
+   ],
+   "raw_text": "EUR 2 326.31 EUR 2 326.31",
+   "normalized_value": "2326.31",
+   "confidence": 0.996,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    676,
+    2040,
+    1135,
+    2500
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7631133225722491286",
+    "amount": "2326.31",
+    "currency": "EUR",
+    "reference": "448598924453858388265117842"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1103,
+    513,
+    1931,
+    566
+   ],
+   "raw_text": "SUBTOTAL EUR 2'152.00",
+   "normalized_value": "2152.00",
+   "confidence": 0.907,
+   "extraction_method": "label_value ('subtotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1107,
+    590,
+    1581,
+    635
+   ],
+   "raw_text": "PLUS VAT 8.1% ON 2'152.00",
+   "normalized_value": "174.31",
+   "confidence": 0.979,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    1126,
+    670,
+    1910,
+    725
+   ],
+   "raw_text": "AMOUNT DUE EUR 2'326.31",
+   "normalized_value": "2326.31",
+   "confidence": 0.561,
+   "extraction_method": "label_value ('amount due')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "2326.31",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-f6fb635cfe7f.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 28
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 31
+   }
+  ],
+  "unassigned_segments": 83
+ },
+ "raw_ocr": {
+  "id": "doc-f6fb635cfe7f",
+  "file": "doc-f6fb635cfe7f.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 of 2",
+     "Wittenberg Academy AG Telephone +41 73 579 19 05",
+     "Ahornweg 150 E sales@wittenberg-academy ch",
+     "CH-3014 Bern W www.wittenberg-academy ch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Invoice 00045",
+     "INVOICE DATE 18.05.2025 PAY BY 17.06.2025 INVOICE NO 00045 ORDER DATE 25.04.2025",
+     "CLIENT ID D553737 HANDLED BY C. Bachmann",
+     "Please find below our invoice for the following:",
+     "ITEM CODE SERVICE QTY. UNIT UNIT COST AMOUNT",
+     "SHA-671 Machine IoT data SIM 12 months 6.00 72.00",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "01.05.2025 Delivery note DN 436818",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "04.05.2025 . Delivery note DN 665668",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "07.05.2025 . Delivery note DN 557662",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "07.05.2025 . Delivery note DN 357567",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "09.05.2025 . Delivery note DN 671008",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "04.05.2025 Delivery note DN 373249",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "Wittenberg Academy AG . Ahornweg 150 3014 Bern Telephone +41 73 579 19 05 E sales@wittenberg-academy ch W www.wittenberg-",
+     "academy ch COMPANY UID: CHE-449.930.385 Place of jurisdiction: Bern."
+    ],
+    "words": [
+     {
+      "text": "Page 1 of 2",
+      "conf": 0.772,
+      "box": [
+       1823,
+       48,
+       1967,
+       86
+      ]
+     },
+     {
+      "text": "Wittenberg Academy AG",
+      "conf": 0.999,
+      "box": [
+       356,
+       151,
+       973,
+       237
+      ]
+     },
+     {
+      "text": "Telephone +41 73 579 19 05",
+      "conf": 0.72,
+      "box": [
+       1479,
+       175,
+       1917,
+       217
+      ]
+     },
+     {
+      "text": "Ahornweg 150",
+      "conf": 0.929,
+      "box": [
+       360,
+       229,
+       597,
+       281
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.998,
+      "box": [
+       1414,
+       226,
+       1438,
+       257
+      ]
+     },
+     {
+      "text": "sales@wittenberg-academy ch",
+      "conf": 0.944,
+      "box": [
+       1437,
+       222,
+       1918,
+       275
+      ]
+     },
+     {
+      "text": "CH-3014 Bern",
+      "conf": 0.973,
+      "box": [
+       362,
+       284,
+       583,
+       325
+      ]
+     },
+     {
+      "text": "W www.wittenberg-academy ch",
+      "conf": 0.612,
+      "box": [
+       1421,
+       274,
+       1918,
+       326
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.943,
+      "box": [
+       1117,
+       474,
+       1507,
+       522
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1114,
+       531,
+       1344,
+       580
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.866,
+      "box": [
+       1116,
+       590,
+       1371,
+       633
+      ]
+     },
+     {
+      "text": "Invoice 00045",
+      "conf": 0.988,
+      "box": [
+       150,
+       824,
+       611,
+       899
+      ]
+     },
+     {
+      "text": "INVOICE DATE 18.05.2025",
+      "conf": 0.91,
+      "box": [
+       154,
+       958,
+       624,
+       1003
+      ]
+     },
+     {
+      "text": "PAY BY 17.06.2025",
+      "conf": 0.936,
+      "box": [
+       645,
+       965,
+       976,
+       1008
+      ]
+     },
+     {
+      "text": "INVOICE NO 00045",
+      "conf": 0.993,
+      "box": [
+       992,
+       969,
+       1350,
+       1014
+      ]
+     },
+     {
+      "text": "ORDER DATE 25.04.2025",
+      "conf": 0.805,
+      "box": [
+       1367,
+       976,
+       1809,
+       1021
+      ]
+     },
+     {
+      "text": "CLIENT ID D553737",
+      "conf": 0.984,
+      "box": [
+       154,
+       1015,
+       512,
+       1058
+      ]
+     },
+     {
+      "text": "HANDLED BY C. Bachmann",
+      "conf": 0.677,
+      "box": [
+       532,
+       1016,
+       1020,
+       1066
+      ]
+     },
+     {
+      "text": "Please find below our invoice for the",
+      "conf": 0.925,
+      "box": [
+       153,
+       1129,
+       785,
+       1180
+      ]
+     },
+     {
+      "text": "following:",
+      "conf": 1.0,
+      "box": [
+       778,
+       1131,
+       966,
+       1192
+      ]
+     },
+     {
+      "text": "ITEM CODE",
+      "conf": 1.0,
+      "box": [
+       163,
+       1232,
+       373,
+       1273
+      ]
+     },
+     {
+      "text": "SERVICE",
+      "conf": 1.0,
+      "box": [
+       410,
+       1235,
+       564,
+       1275
+      ]
+     },
+     {
+      "text": "QTY.",
+      "conf": 0.991,
+      "box": [
+       1225,
+       1246,
+       1309,
+       1286
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.999,
+      "box": [
+       1335,
+       1248,
+       1435,
+       1286
+      ]
+     },
+     {
+      "text": "UNIT COST",
+      "conf": 0.981,
+      "box": [
+       1525,
+       1251,
+       1727,
+       1291
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 1.0,
+      "box": [
+       1762,
+       1253,
+       1938,
+       1296
+      ]
+     },
+     {
+      "text": "SHA-671",
+      "conf": 1.0,
+      "box": [
+       166,
+       1324,
+       313,
+       1364
+      ]
+     },
+     {
+      "text": "Machine IoT data SIM",
+      "conf": 0.689,
+      "box": [
+       410,
+       1326,
+       788,
+       1371
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1262,
+       1340,
+       1311,
+       1378
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1332,
+       1340,
+       1474,
+       1383
+      ]
+     },
+     {
+      "text": "6.00",
+      "conf": 0.993,
+      "box": [
+       1644,
+       1344,
+       1725,
+       1385
+      ]
+     },
+     {
+      "text": "72.00",
+      "conf": 0.966,
+      "box": [
+       1833,
+       1347,
+       1935,
+       1387
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.925,
+      "box": [
+       163,
+       1420,
+       313,
+       1460
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 0.874,
+      "box": [
+       408,
+       1423,
+       651,
+       1468
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1287,
+       1442,
+       1303,
+       1467
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.866,
+      "box": [
+       1328,
+       1436,
+       1423,
+       1476
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.929,
+      "box": [
+       1600,
+       1440,
+       1723,
+       1480
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.999,
+      "box": [
+       1810,
+       1443,
+       1935,
+       1483
+      ]
+     },
+     {
+      "text": "01.05.2025",
+      "conf": 0.994,
+      "box": [
+       162,
+       1514,
+       319,
+       1546
+      ]
+     },
+     {
+      "text": "Delivery note DN 436818",
+      "conf": 0.754,
+      "box": [
+       333,
+       1512,
+       683,
+       1555
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.999,
+      "box": [
+       161,
+       1600,
+       311,
+       1638
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 0.706,
+      "box": [
+       405,
+       1605,
+       647,
+       1645
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.993,
+      "box": [
+       1282,
+       1623,
+       1298,
+       1648
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.855,
+      "box": [
+       1326,
+       1616,
+       1421,
+       1656
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.977,
+      "box": [
+       1598,
+       1621,
+       1720,
+       1661
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.999,
+      "box": [
+       1808,
+       1623,
+       1931,
+       1663
+      ]
+     },
+     {
+      "text": "04.05.2025 . Delivery note DN 665668",
+      "conf": 0.581,
+      "box": [
+       158,
+       1689,
+       682,
+       1739
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.99,
+      "box": [
+       159,
+       1781,
+       309,
+       1821
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 0.961,
+      "box": [
+       403,
+       1785,
+       644,
+       1828
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1280,
+       1803,
+       1296,
+       1830
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1324,
+       1797,
+       1417,
+       1837
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.997,
+      "box": [
+       1596,
+       1801,
+       1718,
+       1841
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.98,
+      "box": [
+       1805,
+       1802,
+       1929,
+       1847
+      ]
+     },
+     {
+      "text": "07.05.2025 . Delivery note DN 557662",
+      "conf": 0.915,
+      "box": [
+       156,
+       1872,
+       679,
+       1916
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.726,
+      "box": [
+       156,
+       1961,
+       304,
+       2001
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 0.761,
+      "box": [
+       401,
+       1965,
+       644,
+       2009
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.974,
+      "box": [
+       1278,
+       1984,
+       1293,
+       2008
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1321,
+       1977,
+       1417,
+       2017
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.997,
+      "box": [
+       1593,
+       1982,
+       1716,
+       2022
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.999,
+      "box": [
+       1803,
+       1984,
+       1926,
+       2024
+      ]
+     },
+     {
+      "text": "07.05.2025 . Delivery note DN 357567",
+      "conf": 0.797,
+      "box": [
+       153,
+       2051,
+       677,
+       2100
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.839,
+      "box": [
+       154,
+       2142,
+       302,
+       2182
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 1.0,
+      "box": [
+       399,
+       2146,
+       638,
+       2189
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.99,
+      "box": [
+       1275,
+       2166,
+       1291,
+       2191
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.642,
+      "box": [
+       1319,
+       2158,
+       1412,
+       2198
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.999,
+      "box": [
+       1589,
+       2162,
+       1713,
+       2202
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.82,
+      "box": [
+       1801,
+       2164,
+       1924,
+       2207
+      ]
+     },
+     {
+      "text": "09.05.2025 . Delivery note DN 671008",
+      "conf": 0.931,
+      "box": [
+       151,
+       2232,
+       675,
+       2280
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.997,
+      "box": [
+       150,
+       2322,
+       299,
+       2362
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 0.941,
+      "box": [
+       396,
+       2327,
+       635,
+       2369
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.93,
+      "box": [
+       1273,
+       2345,
+       1289,
+       2369
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1317,
+       2338,
+       1410,
+       2378
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.999,
+      "box": [
+       1589,
+       2343,
+       1711,
+       2383
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.947,
+      "box": [
+       1798,
+       2344,
+       1922,
+       2389
+      ]
+     },
+     {
+      "text": "04.05.2025",
+      "conf": 0.973,
+      "box": [
+       148,
+       2417,
+       308,
+       2450
+      ]
+     },
+     {
+      "text": "Delivery note DN 373249",
+      "conf": 0.991,
+      "box": [
+       318,
+       2413,
+       673,
+       2461
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 0.985,
+      "box": [
+       147,
+       2502,
+       297,
+       2543
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 0.976,
+      "box": [
+       394,
+       2506,
+       635,
+       2550
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.999,
+      "box": [
+       1271,
+       2525,
+       1287,
+       2550
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.998,
+      "box": [
+       1315,
+       2518,
+       1407,
+       2559
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.999,
+      "box": [
+       1584,
+       2523,
+       1709,
+       2563
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.617,
+      "box": [
+       1797,
+       2525,
+       1919,
+       2566
+      ]
+     },
+     {
+      "text": "Wittenberg Academy AG . Ahornweg 150",
+      "conf": 0.819,
+      "box": [
+       186,
+       2640,
+       696,
+       2691
+      ]
+     },
+     {
+      "text": "3014 Bern",
+      "conf": 0.646,
+      "box": [
+       706,
+       2654,
+       838,
+       2686
+      ]
+     },
+     {
+      "text": "Telephone +41 73 579 19 05",
+      "conf": 0.87,
+      "box": [
+       852,
+       2657,
+       1199,
+       2690
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.999,
+      "box": [
+       1214,
+       2664,
+       1232,
+       2689
+      ]
+     },
+     {
+      "text": "sales@wittenberg-academy ch",
+      "conf": 0.82,
+      "box": [
+       1230,
+       2660,
+       1611,
+       2703
+      ]
+     },
+     {
+      "text": "W www.wittenberg-",
+      "conf": 0.888,
+      "box": [
+       1625,
+       2663,
+       1874,
+       2706
+      ]
+     },
+     {
+      "text": "academy ch",
+      "conf": 0.759,
+      "box": [
+       565,
+       2684,
+       720,
+       2722
+      ]
+     },
+     {
+      "text": "COMPANY UID: CHE-449.930.385",
+      "conf": 0.78,
+      "box": [
+       732,
+       2687,
+       1156,
+       2723
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Bern.",
+      "conf": 0.75,
+      "box": [
+       1166,
+       2694,
+       1492,
+       2730
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 2 of 2",
+     "ITEM CODE SERVICE QTY. UNIT UNIT COST AMOUNT",
+     "05.05.2025 Delivery note DN 458940",
+     "SHA-441 Activation fee 1 fixed 260.00 260.00",
+     "27.04.2025 Delivery note DN 412324",
+     "SUBTOTAL EUR 2'152.00",
+     "PLUS VAT 8.1% ON 2'152.00 174.31",
+     "AMOUNT DUE EUR 2'326.31",
+     "Kindly remit EUR 2'326.31 to CH76 3113 3225 7224 9128 6 by 17.06.2025.",
+     "Thank you for your business.",
+     "Wittenberg Academy AG Ahornweg 150 3014 Bern Telephone +41 73 579 19 05 E sales@wittenberg-academy ch Wwww: wittenberg-",
+     "academy ch COMPANY UID: CHE-449.930.385 Place of jurisdiction: Bern.",
+     "Receipt Payment part Account / Payable to",
+     "CH76 3113 3225 7224 9128 6",
+     "Account Payable to Wittenberg Academy AG",
+     "CH76 3113 3225 7224 9128 6 Ahornweg 150",
+     "Wittenberg Academy AG CH-3014 Bern",
+     "Ahornweg 150",
+     "CH-3014 Bern Reference",
+     "44 85989 24453 85838 82651 17842",
+     "Reference",
+     "44 85989 24453 85838 82651 17842",
+     "Additional information",
+     "Payable by Invoice 00045",
+     "Elsinore Research AG",
+     "Austrasse 39 Payable by",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "EUR 2 326.31 EUR 2 326.31",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "Page 2 of 2",
+      "conf": 0.941,
+      "box": [
+       1775,
+       29,
+       1922,
+       70
+      ]
+     },
+     {
+      "text": "ITEM CODE",
+      "conf": 0.679,
+      "box": [
+       136,
+       161,
+       345,
+       201
+      ]
+     },
+     {
+      "text": "SERVICE",
+      "conf": 1.0,
+      "box": [
+       382,
+       156,
+       538,
+       200
+      ]
+     },
+     {
+      "text": "QTY.",
+      "conf": 0.99,
+      "box": [
+       1198,
+       147,
+       1286,
+       190
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 1.0,
+      "box": [
+       1308,
+       145,
+       1407,
+       185
+      ]
+     },
+     {
+      "text": "UNIT COST",
+      "conf": 0.966,
+      "box": [
+       1497,
+       140,
+       1700,
+       181
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 1.0,
+      "box": [
+       1735,
+       138,
+       1910,
+       178
+      ]
+     },
+     {
+      "text": "05.05.2025",
+      "conf": 0.825,
+      "box": [
+       139,
+       251,
+       296,
+       282
+      ]
+     },
+     {
+      "text": "Delivery note DN 458940",
+      "conf": 1.0,
+      "box": [
+       309,
+       241,
+       662,
+       290
+      ]
+     },
+     {
+      "text": "Activation fee",
+      "conf": 1.0,
+      "box": [
+       387,
+       332,
+       626,
+       375
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.997,
+      "box": [
+       1264,
+       330,
+       1277,
+       355
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.596,
+      "box": [
+       1308,
+       321,
+       1401,
+       361
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.971,
+      "box": [
+       1577,
+       316,
+       1702,
+       357
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.999,
+      "box": [
+       1790,
+       314,
+       1912,
+       354
+      ]
+     },
+     {
+      "text": "SHA-441",
+      "conf": 1.0,
+      "box": [
+       140,
+       339,
+       290,
+       379
+      ]
+     },
+     {
+      "text": "27.04.2025",
+      "conf": 0.412,
+      "box": [
+       144,
+       432,
+       298,
+       463
+      ]
+     },
+     {
+      "text": "Delivery note DN 412324",
+      "conf": 0.985,
+      "box": [
+       312,
+       423,
+       666,
+       471
+      ]
+     },
+     {
+      "text": "SUBTOTAL",
+      "conf": 1.0,
+      "box": [
+       1103,
+       518,
+       1292,
+       566
+      ]
+     },
+     {
+      "text": "EUR 2'152.00",
+      "conf": 0.907,
+      "box": [
+       1703,
+       513,
+       1931,
+       555
+      ]
+     },
+     {
+      "text": "PLUS VAT 8.1% ON 2'152.00",
+      "conf": 0.979,
+      "box": [
+       1107,
+       590,
+       1581,
+       635
+      ]
+     },
+     {
+      "text": "174.31",
+      "conf": 0.861,
+      "box": [
+       1808,
+       586,
+       1926,
+       624
+      ]
+     },
+     {
+      "text": "AMOUNT DUE",
+      "conf": 0.75,
+      "box": [
+       1126,
+       674,
+       1418,
+       725
+      ]
+     },
+     {
+      "text": "EUR 2'326.31",
+      "conf": 0.561,
+      "box": [
+       1650,
+       670,
+       1910,
+       715
+      ]
+     },
+     {
+      "text": "Kindly remit EUR 2'326.31 to CH76 3113 3225 7224 9128 6 by 17.06.2025.",
+      "conf": 0.594,
+      "box": [
+       130,
+       809,
+       1378,
+       878
+      ]
+     },
+     {
+      "text": "Thank you for your business.",
+      "conf": 0.951,
+      "box": [
+       135,
+       921,
+       639,
+       972
+      ]
+     },
+     {
+      "text": "Wittenberg Academy AG",
+      "conf": 0.942,
+      "box": [
+       204,
+       1766,
+       510,
+       1808
+      ]
+     },
+     {
+      "text": "Ahornweg 150",
+      "conf": 0.604,
+      "box": [
+       522,
+       1765,
+       711,
+       1801
+      ]
+     },
+     {
+      "text": "3014 Bern",
+      "conf": 0.63,
+      "box": [
+       722,
+       1766,
+       854,
+       1792
+      ]
+     },
+     {
+      "text": "Telephone +41 73 579 19 05",
+      "conf": 0.829,
+      "box": [
+       866,
+       1755,
+       1216,
+       1798
+      ]
+     },
+     {
+      "text": "E sales@wittenberg-academy ch",
+      "conf": 0.695,
+      "box": [
+       1228,
+       1751,
+       1629,
+       1791
+      ]
+     },
+     {
+      "text": "Wwww:",
+      "conf": 0.586,
+      "box": [
+       1640,
+       1752,
+       1744,
+       1781
+      ]
+     },
+     {
+      "text": "wittenberg-",
+      "conf": 0.963,
+      "box": [
+       1736,
+       1743,
+       1890,
+       1785
+      ]
+     },
+     {
+      "text": "academy ch",
+      "conf": 0.874,
+      "box": [
+       583,
+       1796,
+       738,
+       1835
+      ]
+     },
+     {
+      "text": "COMPANY UID: CHE-449.930.385",
+      "conf": 0.834,
+      "box": [
+       748,
+       1792,
+       1172,
+       1830
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Bern.",
+      "conf": 0.896,
+      "box": [
+       1182,
+       1785,
+       1510,
+       1824
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.993,
+      "box": [
+       673,
+       1957,
+       895,
+       2000
+      ]
+     },
+     {
+      "text": "Account /",
+      "conf": 0.999,
+      "box": [
+       1176,
+       1957,
+       1292,
+       1984
+      ]
+     },
+     {
+      "text": "Payable to",
+      "conf": 0.997,
+      "box": [
+       1293,
+       1951,
+       1428,
+       1989
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       63,
+       1966,
+       192,
+       2008
+      ]
+     },
+     {
+      "text": "CH76 3113 3225 7224 9128 6",
+      "conf": 0.879,
+      "box": [
+       1173,
+       1982,
+       1554,
+       2022
+      ]
+     },
+     {
+      "text": "Account",
+      "conf": 1.0,
+      "box": [
+       64,
+       2024,
+       159,
+       2051
+      ]
+     },
+     {
+      "text": "Payable to",
+      "conf": 0.999,
+      "box": [
+       170,
+       2020,
+       289,
+       2052
+      ]
+     },
+     {
+      "text": "Wittenberg Academy AG",
+      "conf": 0.928,
+      "box": [
+       1174,
+       2017,
+       1487,
+       2059
+      ]
+     },
+     {
+      "text": "CH76 3113 3225 7224 9128 6",
+      "conf": 0.828,
+      "box": [
+       63,
+       2050,
+       443,
+       2088
+      ]
+     },
+     {
+      "text": "Ahornweg 150",
+      "conf": 0.79,
+      "box": [
+       1175,
+       2056,
+       1364,
+       2093
+      ]
+     },
+     {
+      "text": "Wittenberg Academy AG",
+      "conf": 1.0,
+      "box": [
+       62,
+       2083,
+       377,
+       2123
+      ]
+     },
+     {
+      "text": "CH-3014 Bern",
+      "conf": 0.702,
+      "box": [
+       1176,
+       2092,
+       1361,
+       2121
+      ]
+     },
+     {
+      "text": "Ahornweg 150",
+      "conf": 1.0,
+      "box": [
+       64,
+       2121,
+       251,
+       2159
+      ]
+     },
+     {
+      "text": "CH-3014 Bern",
+      "conf": 0.852,
+      "box": [
+       64,
+       2156,
+       248,
+       2188
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 1.0,
+      "box": [
+       1179,
+       2159,
+       1304,
+       2185
+      ]
+     },
+     {
+      "text": "44 85989 24453 85838 82651 17842",
+      "conf": 0.637,
+      "box": [
+       1178,
+       2185,
+       1643,
+       2223
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 1.0,
+      "box": [
+       66,
+       2206,
+       180,
+       2233
+      ]
+     },
+     {
+      "text": "44 85989 24453 85838 82651 17842",
+      "conf": 0.566,
+      "box": [
+       65,
+       2228,
+       528,
+       2269
+      ]
+     },
+     {
+      "text": "Additional information",
+      "conf": 0.948,
+      "box": [
+       1181,
+       2254,
+       1452,
+       2284
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.999,
+      "box": [
+       65,
+       2283,
+       189,
+       2315
+      ]
+     },
+     {
+      "text": "Invoice 00045",
+      "conf": 0.994,
+      "box": [
+       1179,
+       2289,
+       1361,
+       2320
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.875,
+      "box": [
+       67,
+       2310,
+       350,
+       2346
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.986,
+      "box": [
+       68,
+       2348,
+       239,
+       2380
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.977,
+      "box": [
+       1179,
+       2353,
+       1321,
+       2390
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       67,
+       2381,
+       265,
+       2417
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.87,
+      "box": [
+       1180,
+       2381,
+       1465,
+       2419
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.993,
+      "box": [
+       1183,
+       2421,
+       1352,
+       2453
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.842,
+      "box": [
+       1183,
+       2455,
+       1377,
+       2487
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       70,
+       2583,
+       176,
+       2615
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       189,
+       2583,
+       280,
+       2610
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.975,
+      "box": [
+       679,
+       2571,
+       903,
+       2607
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       72,
+       2628,
+       140,
+       2664
+      ]
+     },
+     {
+      "text": "2 326.31",
+      "conf": 0.996,
+      "box": [
+       189,
+       2627,
+       305,
+       2658
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       683,
+       2622,
+       748,
+       2654
+      ]
+     },
+     {
+      "text": "2 326.31",
+      "conf": 0.998,
+      "box": [
+       799,
+       2618,
+       913,
+       2649
+      ]
+     },
+     {
+      "text": "Acceptance",
+      "conf": 0.713,
+      "box": [
+       400,
+       2718,
+       531,
+       2747
+      ]
+     },
+     {
+      "text": "point",
+      "conf": 1.0,
+      "box": [
+       528,
+       2713,
+       594,
+       2745
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

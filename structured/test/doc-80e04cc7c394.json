@@ -1,0 +1,2087 @@
+{
+ "document": {
+  "id": "doc-80e04cc7c394",
+  "file": "doc-80e04cc7c394.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0009/2026",
+  "issue_date": null,
+  "due_date": "2026-03-09",
+  "order_date": null,
+  "delivery_date": "2026-02-04",
+  "currency": "CHF",
+  "customer_account_number": "48441",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Marti AG",
+  "address": {
+   "street": "Badenerstrasse 76",
+   "postal_code": "8005",
+   "city": "Zürich",
+   "country": "CH"
+  },
+  "phone": "+41 (0)19 223 39 79",
+  "email": "verkauf@marti.ch",
+  "website": null,
+  "vat_id": "CHE-606.157.778",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "9450.00",
+   "tax_amount": "765.45"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "765.45",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "606157.778",
+  "total_including_tax": "10215.45",
+  "amount_paid": null,
+  "amount_due": "10215.45"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2531916623386023055",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Marti AG",
+  "reference": "320560073321623692119714155",
+  "additional_information": "Rechnung 0009/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH2531916623386023055",
+   "creditor": {
+    "name": "Marti AG",
+    "street": "Badenerstrasse",
+    "house_number": "76",
+    "postal_code": "8005",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "amount": "10215.45",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "320560073321623692119714155",
+   "message": "Rechnung 0009/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "579041",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-194987",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-328493",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-511220",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel. +41 (0)19 223 39 79",
+   "page": 1,
+   "bbox": [
+    1490,
+    153,
+    1839,
+    197
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Marti AG Badenerstrasse 76 8005 Zürich",
+   "page": 1,
+   "bbox": [
+    1000,
+    374,
+    1518,
+    404
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    217,
+    845,
+    803,
+    895
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mng. Einh. Einzelpreis Betrag",
+   "page": 1,
+   "bbox": [
+    1202,
+    927,
+    1830,
+    980
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MAR-214 Winterreifen 215/65 RIG €",
+   "page": 1,
+   "bbox": [
+    332,
+    992,
+    953,
+    1035
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MAR-214 Winterreifen 215/65 RI6 €",
+   "page": 1,
+   "bbox": [
+    332,
+    1091,
+    953,
+    1133
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MAR-214 Winterreifen 215/65 RI6 C",
+   "page": 1,
+   "bbox": [
+    332,
+    1191,
+    953,
+    1231
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag.",
+   "page": 1,
+   "bbox": [
+    221,
+    1736,
+    756,
+    1786
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel. +41 (0119 223 39 79",
+   "page": 1,
+   "bbox": [
+    557,
+    2618,
+    847,
+    2651
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Zürich",
+   "page": 1,
+   "bbox": [
+    1523,
+    2615,
+    1840,
+    2645
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 765.45 + tax 606157.778 = 606923.228, the invoice shows 10215.45 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "10215.45",
+     "606923.228"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 765.45, the tax total shows 606157.778",
+    "candidates": [
+     "606157.778",
+     "765.45"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    999,
+    433,
+    1396,
+    473
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1001,
+    475,
+    1225,
+    519
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.991,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1002,
+    517,
+    1263,
+    555
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1002,
+    517,
+    1263,
+    555
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1002,
+    517,
+    1263,
+    555
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    275,
+    433,
+    727,
+    473
+   ],
+   "raw_text": "Faktura-Nr. 0009/2026",
+   "normalized_value": "0009/2026",
+   "confidence": 0.968,
+   "extraction_method": "label_value ('faktura-nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    223,
+    1657,
+    1803,
+    1700
+   ],
+   "raw_text": "Bitte überweisen Sie 10'215.45 CHF bis 09.03.2026 auf unser Konto CH2531916623386023055.",
+   "normalized_value": "2026-03-09",
+   "confidence": 0.644,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    257,
+    533,
+    731,
+    574
+   ],
+   "raw_text": "Lieferdatum 04.02.2026",
+   "normalized_value": "2026-02-04",
+   "confidence": 0.735,
+   "extraction_method": "label_value:date_dmy ('lieferdatum')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    273,
+    481,
+    647,
+    524
+   ],
+   "raw_text": "Kunden-Nr. 48441",
+   "normalized_value": "48441",
+   "confidence": 0.96,
+   "extraction_method": "label_value ('kunden-nr')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    258,
+    579,
+    660,
+    629
+   ],
+   "raw_text": "579041",
+   "normalized_value": "579041",
+   "confidence": 0.953,
+   "extraction_method": "label_value ('auftrags-nr')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    233,
+    1046,
+    717,
+    1077
+   ],
+   "raw_text": "LS-194987",
+   "normalized_value": "LS-194987",
+   "confidence": 0.844,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    233,
+    1147,
+    723,
+    1176
+   ],
+   "raw_text": "LS-328493",
+   "normalized_value": "LS-328493",
+   "confidence": 0.818,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    233,
+    1244,
+    707,
+    1276
+   ],
+   "raw_text": "LS-511220",
+   "normalized_value": "LS-511220",
+   "confidence": 0.748,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    304,
+    162,
+    504,
+    211
+   ],
+   "raw_text": "Marti AG",
+   "normalized_value": "Marti AG",
+   "confidence": 0.984,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    308,
+    217,
+    600,
+    250
+   ],
+   "raw_text": "Badenerstrasse 76",
+   "normalized_value": "Badenerstrasse 76",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    305,
+    252,
+    562,
+    290
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "8005",
+   "confidence": 0.782,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    305,
+    252,
+    562,
+    290
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "Zürich",
+   "confidence": 0.782,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    305,
+    252,
+    562,
+    290
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "CH",
+   "confidence": 0.782,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1490,
+    153,
+    1839,
+    197
+   ],
+   "raw_text": "Tel. +41 (0)19 223 39 79",
+   "normalized_value": "+41 (0)19 223 39 79",
+   "confidence": 0.482,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1447,
+    193,
+    1839,
+    233
+   ],
+   "raw_text": "verkauf@marti.ch",
+   "normalized_value": "verkauf@marti.ch",
+   "confidence": 0.569,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    975,
+    2615,
+    1436,
+    2645
+   ],
+   "raw_text": "CHE-606.157.778",
+   "normalized_value": "CHE-606.157.778",
+   "confidence": 0.932,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    676,
+    1506,
+    1058,
+    1544
+   ],
+   "raw_text": "8.1 % 9'450.00 765.45",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "9450.00",
+    "tax_amount": "765.45"
+   },
+   "confidence": 0.745,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    223,
+    1657,
+    1803,
+    1700
+   ],
+   "raw_text": "CH2531916623386023055",
+   "normalized_value": "CH2531916623386023055",
+   "confidence": 0.644,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1172,
+    2193,
+    1637,
+    2226
+   ],
+   "raw_text": "32 05600 73321 62369 21197 14155",
+   "normalized_value": "320560073321623692119714155",
+   "confidence": 0.808,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1174,
+    2026,
+    1290,
+    2057
+   ],
+   "raw_text": "Marti AG",
+   "normalized_value": "Marti AG",
+   "confidence": 0.966,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1172,
+    2290,
+    1449,
+    2329
+   ],
+   "raw_text": "Rechnung 0009/2026",
+   "normalized_value": "Rechnung 0009/2026",
+   "confidence": 0.86,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    61,
+    2614,
+    921,
+    2650
+   ],
+   "raw_text": "CHF 10 215.45 CHF 10 215.45",
+   "normalized_value": "10215.45",
+   "confidence": 0.615,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    674,
+    2043,
+    1141,
+    2496
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH2531916623386023055",
+    "amount": "10215.45",
+    "currency": "CHF",
+    "reference": "320560073321623692119714155"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    822,
+    1460,
+    1058,
+    1544
+   ],
+   "raw_text": "Netto Steuer 765.45",
+   "normalized_value": "765.45",
+   "confidence": 0.998,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    975,
+    2615,
+    1840,
+    2645
+   ],
+   "raw_text": "MWST-Nr : CHE-606.157.778 MWST Gerichtsstand ist Zürich",
+   "normalized_value": "606157.778",
+   "confidence": 0.932,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1166,
+    1543,
+    1825,
+    1586
+   ],
+   "raw_text": "Zu bezahlen 10'215.45 CHF",
+   "normalized_value": "10215.45",
+   "confidence": 0.91,
+   "extraction_method": "label_value ('zu bezahlen')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "10215.45",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-80e04cc7c394.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 30
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 23
+   }
+  ],
+  "unassigned_segments": 52
+ },
+ "raw_ocr": {
+  "id": "doc-80e04cc7c394",
+  "file": "doc-80e04cc7c394.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1/2",
+     "Marti AG Tel. +41 (0)19 223 39 79",
+     "E-Mail verkauf@marti.ch",
+     "Badenerstrasse 76 Web wwwmartich",
+     "CH-8005 Zürich",
+     "Fakturadatum 07.02.2026 Marti AG Badenerstrasse 76 8005 Zürich",
+     "Faktura-Nr. 0009/2026 Elsinore Research AG",
+     "Kunden-Nr. 48441 Austrasse 39",
+     "Lieferdatum 04.02.2026 CH-4052 Basel",
+     "Auftrags-Nr. 579041",
+     "Rechnung 00o9/2026",
+     "Sehr geehrte Damen und Herren",
+     "Pos Art.-Nr. Artikelbezeichnung Mng. Einh. Einzelpreis Betrag",
+     "1 MAR-214 Winterreifen 215/65 RIG € 4 Stk 210.00 840.00",
+     "25.01.2026 Lieferschein LS-194987",
+     "2 MAR-214 Winterreifen 215/65 RI6 € 10 Stk 210.00 2'100.00",
+     "24.01.2026 Lieferschein LS-328493",
+     "3 MAR-214 Winterreifen 215/65 RI6 C 30 Stk 210.00 6'300.00",
+     "25.01.2026 Lieferschein LS-511220",
+     "4 MAR-214 Winterreifen 215/65 RI6 € 1 Stk 210.00 210.00",
+     "29.01.2026 Lieferschein LS-388162",
+     "Mehrwertsteuer Zwischensumme 9'450.00 CHF",
+     "MWST-Satz Netto Steuer Steuer 765.45",
+     "8.1 % 9'450.00 765.45",
+     "Zu bezahlen 10'215.45 CHF",
+     "Bitte überweisen Sie 10'215.45 CHF bis 09.03.2026 auf unser Konto CH2531916623386023055.",
+     "Besten Dank für Ihren Auftrag.",
+     "Marti AG Tel. +41 (0119 223 39 79 MWST-Nr : CHE-606.157.778 MWST Gerichtsstand ist Zürich",
+     "Badenerstrasse 76 E-Mail verkauf@martich",
+     "8005 Zürich Web wwwmartich"
+    ],
+    "words": [
+     {
+      "text": "Seite 1/2",
+      "conf": 0.984,
+      "box": [
+       1727,
+       71,
+       1838,
+       100
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.984,
+      "box": [
+       304,
+       162,
+       504,
+       211
+      ]
+     },
+     {
+      "text": "Tel. +41 (0)19 223 39 79",
+      "conf": 0.482,
+      "box": [
+       1490,
+       153,
+       1839,
+       197
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@marti.ch",
+      "conf": 0.569,
+      "box": [
+       1447,
+       193,
+       1839,
+       233
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 1.0,
+      "box": [
+       308,
+       217,
+       600,
+       250
+      ]
+     },
+     {
+      "text": "Web wwwmartich",
+      "conf": 0.771,
+      "box": [
+       1534,
+       228,
+       1838,
+       269
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.782,
+      "box": [
+       305,
+       252,
+       562,
+       290
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.989,
+      "box": [
+       1000,
+       377,
+       1112,
+       404
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.854,
+      "box": [
+       1126,
+       377,
+       1356,
+       404
+      ]
+     },
+     {
+      "text": "8005 Zürich",
+      "conf": 0.678,
+      "box": [
+       1366,
+       374,
+       1518,
+       404
+      ]
+     },
+     {
+      "text": "Fakturadatum",
+      "conf": 0.843,
+      "box": [
+       218,
+       385,
+       498,
+       425
+      ]
+     },
+     {
+      "text": "07.02.2026",
+      "conf": 0.507,
+      "box": [
+       533,
+       385,
+       724,
+       423
+      ]
+     },
+     {
+      "text": "Faktura-Nr.",
+      "conf": 0.986,
+      "box": [
+       275,
+       435,
+       500,
+       473
+      ]
+     },
+     {
+      "text": "0009/2026",
+      "conf": 0.968,
+      "box": [
+       533,
+       433,
+       727,
+       473
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.995,
+      "box": [
+       999,
+       433,
+       1396,
+       473
+      ]
+     },
+     {
+      "text": "Kunden-Nr.",
+      "conf": 0.96,
+      "box": [
+       273,
+       481,
+       501,
+       524
+      ]
+     },
+     {
+      "text": "48441",
+      "conf": 0.998,
+      "box": [
+       533,
+       483,
+       647,
+       521
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.991,
+      "box": [
+       1001,
+       475,
+       1225,
+       519
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.994,
+      "box": [
+       1002,
+       517,
+       1263,
+       555
+      ]
+     },
+     {
+      "text": "Lieferdatum",
+      "conf": 1.0,
+      "box": [
+       257,
+       533,
+       498,
+       574
+      ]
+     },
+     {
+      "text": "04.02.2026",
+      "conf": 0.735,
+      "box": [
+       533,
+       533,
+       731,
+       571
+      ]
+     },
+     {
+      "text": "Auftrags-Nr.",
+      "conf": 0.999,
+      "box": [
+       258,
+       579,
+       504,
+       629
+      ]
+     },
+     {
+      "text": "579041",
+      "conf": 0.953,
+      "box": [
+       533,
+       581,
+       660,
+       619
+      ]
+     },
+     {
+      "text": "Rechnung 00o9/2026",
+      "conf": 0.608,
+      "box": [
+       212,
+       732,
+       826,
+       816
+      ]
+     },
+     {
+      "text": "Sehr geehrte Damen und Herren",
+      "conf": 0.876,
+      "box": [
+       217,
+       845,
+       803,
+       895
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 0.999,
+      "box": [
+       235,
+       939,
+       310,
+       972
+      ]
+     },
+     {
+      "text": "Art.-Nr.",
+      "conf": 0.826,
+      "box": [
+       329,
+       934,
+       471,
+       974
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 1.0,
+      "box": [
+       509,
+       927,
+       879,
+       979
+      ]
+     },
+     {
+      "text": "Mng.",
+      "conf": 0.929,
+      "box": [
+       1202,
+       930,
+       1308,
+       980
+      ]
+     },
+     {
+      "text": "Einh.",
+      "conf": 0.55,
+      "box": [
+       1323,
+       930,
+       1424,
+       971
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 1.0,
+      "box": [
+       1441,
+       927,
+       1653,
+       976
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       1694,
+       929,
+       1830,
+       977
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.436,
+      "box": [
+       234,
+       1004,
+       252,
+       1026
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 0.998,
+      "box": [
+       332,
+       997,
+       489,
+       1033
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RIG €",
+      "conf": 0.694,
+      "box": [
+       513,
+       992,
+       953,
+       1035
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.997,
+      "box": [
+       1272,
+       996,
+       1299,
+       1025
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1325,
+       996,
+       1393,
+       1029
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.982,
+      "box": [
+       1534,
+       992,
+       1652,
+       1030
+      ]
+     },
+     {
+      "text": "840.00",
+      "conf": 0.998,
+      "box": [
+       1698,
+       992,
+       1828,
+       1030
+      ]
+     },
+     {
+      "text": "25.01.2026",
+      "conf": 0.844,
+      "box": [
+       233,
+       1048,
+       381,
+       1077
+      ]
+     },
+     {
+      "text": "Lieferschein LS-194987",
+      "conf": 0.97,
+      "box": [
+       393,
+       1046,
+       717,
+       1077
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.434,
+      "box": [
+       233,
+       1099,
+       260,
+       1130
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 1.0,
+      "box": [
+       332,
+       1095,
+       489,
+       1133
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 €",
+      "conf": 0.509,
+      "box": [
+       513,
+       1091,
+       953,
+       1133
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.968,
+      "box": [
+       1255,
+       1093,
+       1305,
+       1129
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1324,
+       1093,
+       1394,
+       1131
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.875,
+      "box": [
+       1534,
+       1091,
+       1652,
+       1129
+      ]
+     },
+     {
+      "text": "2'100.00",
+      "conf": 0.794,
+      "box": [
+       1678,
+       1091,
+       1828,
+       1129
+      ]
+     },
+     {
+      "text": "24.01.2026",
+      "conf": 0.967,
+      "box": [
+       233,
+       1147,
+       383,
+       1176
+      ]
+     },
+     {
+      "text": "Lieferschein LS-328493",
+      "conf": 0.818,
+      "box": [
+       397,
+       1147,
+       723,
+       1176
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       235,
+       1197,
+       262,
+       1228
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 1.0,
+      "box": [
+       332,
+       1194,
+       491,
+       1231
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 C",
+      "conf": 0.641,
+      "box": [
+       513,
+       1191,
+       953,
+       1231
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 0.998,
+      "box": [
+       1253,
+       1191,
+       1305,
+       1229
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1324,
+       1191,
+       1394,
+       1229
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.983,
+      "box": [
+       1534,
+       1191,
+       1652,
+       1227
+      ]
+     },
+     {
+      "text": "6'300.00",
+      "conf": 0.977,
+      "box": [
+       1671,
+       1189,
+       1828,
+       1227
+      ]
+     },
+     {
+      "text": "25.01.2026",
+      "conf": 0.999,
+      "box": [
+       233,
+       1244,
+       381,
+       1276
+      ]
+     },
+     {
+      "text": "Lieferschein LS-511220",
+      "conf": 0.748,
+      "box": [
+       395,
+       1245,
+       707,
+       1274
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       237,
+       1297,
+       262,
+       1324
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 0.999,
+      "box": [
+       332,
+       1292,
+       489,
+       1330
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 €",
+      "conf": 0.759,
+      "box": [
+       513,
+       1288,
+       953,
+       1331
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.987,
+      "box": [
+       1285,
+       1296,
+       1300,
+       1319
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1324,
+       1289,
+       1394,
+       1327
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.992,
+      "box": [
+       1534,
+       1289,
+       1652,
+       1327
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.726,
+      "box": [
+       1710,
+       1289,
+       1828,
+       1325
+      ]
+     },
+     {
+      "text": "29.01.2026",
+      "conf": 0.998,
+      "box": [
+       233,
+       1345,
+       383,
+       1374
+      ]
+     },
+     {
+      "text": "Lieferschein LS-388162",
+      "conf": 0.979,
+      "box": [
+       397,
+       1343,
+       717,
+       1374
+      ]
+     },
+     {
+      "text": "Mehrwertsteuer",
+      "conf": 0.863,
+      "box": [
+       553,
+       1412,
+       819,
+       1443
+      ]
+     },
+     {
+      "text": "Zwischensumme",
+      "conf": 0.82,
+      "box": [
+       1164,
+       1420,
+       1476,
+       1458
+      ]
+     },
+     {
+      "text": "9'450.00 CHF",
+      "conf": 0.641,
+      "box": [
+       1586,
+       1417,
+       1825,
+       1455
+      ]
+     },
+     {
+      "text": "MWST-Satz",
+      "conf": 1.0,
+      "box": [
+       570,
+       1461,
+       752,
+       1497
+      ]
+     },
+     {
+      "text": "Netto",
+      "conf": 1.0,
+      "box": [
+       822,
+       1464,
+       913,
+       1493
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       944,
+       1460,
+       1056,
+       1498
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       1166,
+       1477,
+       1289,
+       1515
+      ]
+     },
+     {
+      "text": "765.45",
+      "conf": 1.0,
+      "box": [
+       1705,
+       1474,
+       1825,
+       1515
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.745,
+      "box": [
+       676,
+       1510,
+       753,
+       1543
+      ]
+     },
+     {
+      "text": "9'450.00",
+      "conf": 0.894,
+      "box": [
+       783,
+       1510,
+       915,
+       1543
+      ]
+     },
+     {
+      "text": "765.45",
+      "conf": 0.998,
+      "box": [
+       954,
+       1506,
+       1058,
+       1544
+      ]
+     },
+     {
+      "text": "Zu bezahlen",
+      "conf": 1.0,
+      "box": [
+       1166,
+       1545,
+       1423,
+       1586
+      ]
+     },
+     {
+      "text": "10'215.45 CHF",
+      "conf": 0.91,
+      "box": [
+       1545,
+       1543,
+       1825,
+       1586
+      ]
+     },
+     {
+      "text": "Bitte überweisen Sie 10'215.45 CHF bis 09.03.2026 auf unser Konto CH2531916623386023055.",
+      "conf": 0.644,
+      "box": [
+       223,
+       1657,
+       1803,
+       1700
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag.",
+      "conf": 0.958,
+      "box": [
+       221,
+       1736,
+       756,
+       1786
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.664,
+      "box": [
+       226,
+       2620,
+       344,
+       2649
+      ]
+     },
+     {
+      "text": "Tel. +41 (0119 223 39 79",
+      "conf": 0.671,
+      "box": [
+       557,
+       2618,
+       847,
+       2651
+      ]
+     },
+     {
+      "text": "MWST-Nr : CHE-606.157.778 MWST",
+      "conf": 0.932,
+      "box": [
+       975,
+       2615,
+       1436,
+       2645
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Zürich",
+      "conf": 0.97,
+      "box": [
+       1523,
+       2615,
+       1840,
+       2645
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.919,
+      "box": [
+       226,
+       2652,
+       470,
+       2683
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@martich",
+      "conf": 0.997,
+      "box": [
+       559,
+       2652,
+       883,
+       2683
+      ]
+     },
+     {
+      "text": "8005 Zürich",
+      "conf": 0.789,
+      "box": [
+       224,
+       2686,
+       388,
+       2715
+      ]
+     },
+     {
+      "text": "Web wwwmartich",
+      "conf": 0.989,
+      "box": [
+       558,
+       2681,
+       814,
+       2720
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH25 3191 6623 3860 2305 5",
+     "Konto / Zahlbar an",
+     "CH25 3191 6623 3860 2305 5 Marti AG",
+     "Badenerstrasse 76",
+     "Marti AG",
+     "Badenerstrasse 76 CH-8005 Zürich",
+     "CH-8005 Zürich",
+     "Referenz",
+     "Referenz 32 05600 73321 62369 21197 14155",
+     "32 05600 73321 62369 21197 14155",
+     "Zahlbar durch Zusätzliche Informationen",
+     "Elsinore Research AG Rechnung 0009/2026",
+     "Austrasse 39",
+     "Zahlbar durch",
+     "CH-4052 Basel",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 10 215.45 CHF 10 215.45",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       60,
+       1954,
+       336,
+       1997
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       668,
+       1952,
+       797,
+       1990
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.734,
+      "box": [
+       1172,
+       1960,
+       1397,
+       1987
+      ]
+     },
+     {
+      "text": "CH25 3191 6623 3860 2305 5",
+      "conf": 0.612,
+      "box": [
+       1171,
+       1988,
+       1551,
+       2024
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.709,
+      "box": [
+       59,
+       2012,
+       262,
+       2037
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.966,
+      "box": [
+       1174,
+       2026,
+       1290,
+       2057
+      ]
+     },
+     {
+      "text": "CH25 3191 6623 3860 2305 5",
+      "conf": 0.723,
+      "box": [
+       60,
+       2041,
+       441,
+       2077
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.999,
+      "box": [
+       1174,
+       2060,
+       1413,
+       2092
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.791,
+      "box": [
+       61,
+       2076,
+       177,
+       2108
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.657,
+      "box": [
+       1174,
+       2095,
+       1374,
+       2128
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.824,
+      "box": [
+       61,
+       2111,
+       301,
+       2142
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.978,
+      "box": [
+       61,
+       2145,
+       264,
+       2176
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.935,
+      "box": [
+       1174,
+       2161,
+       1285,
+       2190
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.726,
+      "box": [
+       59,
+       2195,
+       161,
+       2220
+      ]
+     },
+     {
+      "text": "32 05600 73321 62369 21197 14155",
+      "conf": 0.808,
+      "box": [
+       1172,
+       2193,
+       1637,
+       2226
+      ]
+     },
+     {
+      "text": "32 05600 73321 62369 21197 14155",
+      "conf": 0.683,
+      "box": [
+       59,
+       2225,
+       525,
+       2256
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.979,
+      "box": [
+       1172,
+       2259,
+       1489,
+       2288
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.696,
+      "box": [
+       59,
+       2273,
+       216,
+       2300
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.807,
+      "box": [
+       61,
+       2302,
+       342,
+       2334
+      ]
+     },
+     {
+      "text": "Rechnung 0009/2026",
+      "conf": 0.86,
+      "box": [
+       1172,
+       2290,
+       1449,
+       2329
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.691,
+      "box": [
+       61,
+       2339,
+       230,
+       2370
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.669,
+      "box": [
+       1172,
+       2357,
+       1347,
+       2386
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.99,
+      "box": [
+       61,
+       2373,
+       257,
+       2405
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.883,
+      "box": [
+       1174,
+       2389,
+       1457,
+       2422
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.996,
+      "box": [
+       1174,
+       2426,
+       1345,
+       2457
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.61,
+      "box": [
+       1174,
+       2458,
+       1370,
+       2489
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 0.999,
+      "box": [
+       59,
+       2568,
+       166,
+       2605
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       176,
+       2569,
+       260,
+       2606
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.764,
+      "box": [
+       670,
+       2567,
+       878,
+       2603
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       61,
+       2618,
+       125,
+       2647
+      ]
+     },
+     {
+      "text": "10 215.45",
+      "conf": 0.984,
+      "box": [
+       178,
+       2618,
+       310,
+       2649
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       671,
+       2618,
+       735,
+       2647
+      ]
+     },
+     {
+      "text": "10 215.45",
+      "conf": 0.615,
+      "box": [
+       789,
+       2614,
+       921,
+       2650
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       416,
+       2709,
+       579,
+       2736
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

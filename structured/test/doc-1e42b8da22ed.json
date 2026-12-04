@@ -1,0 +1,2565 @@
+{
+ "document": {
+  "id": "doc-1e42b8da22ed",
+  "file": "doc-1e42b8da22ed.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00004",
+  "issue_date": "2025-06-05",
+  "due_date": "2025-07-26",
+  "order_date": "2025-06-05",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "K. Petralli"
+ },
+ "supplier": {
+  "name": "Bianchi Locanda Sagl",
+  "address": {
+   "street": "Via Vignola 62",
+   "postal_code": "6743",
+   "city": "Bodio TI",
+   "country": "CH"
+  },
+  "phone": "038 775 26 81",
+  "email": "ufficio@bianchi-locanda.ch",
+  "website": null,
+  "vat_id": "CHE-006.160.300",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Alla c.a. contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "BIA-289",
+   "description": "Tassa di soggiorno",
+   "quantity": "1",
+   "unit": "pz",
+   "unit_price": "3.80",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "3.80",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN199906",
+     "date": "2025-06-13"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "BIA-553",
+   "description": "Camera doppia con colazione 1 pernott.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "265.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "3.80",
+   "net_amount": "265.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN932744",
+     "date": "2025-06-14"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "BIA-358",
+   "description": "Cena menù",
+   "quantity": "5",
+   "unit": "pz",
+   "unit_price": "79.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "397.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN707802",
+     "date": "2025-06-16"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "BIA-332",
+   "description": "Noleggio sala seminari",
+   "quantity": "2",
+   "unit": "giorni",
+   "unit_price": "360.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "720.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN527958",
+     "date": "2025-06-15"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "taxable_amount": "3.80",
+   "tax_amount": "3.80"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "taxable_amount": "3.80",
+   "tax_amount": "0.00"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "3.80",
+   "taxable_amount": "265.00",
+   "tax_amount": "10.07"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "1117.50",
+   "tax_amount": "90.52"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "1386.30",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "3.80",
+  "total_including_tax": "1486.89",
+  "amount_paid": null,
+  "amount_due": "1486.89"
+ },
+ "payment": {
+  "terms": "Condizioni di pagamento: 30 giorni netto",
+  "iban": "CH7016026114227463924",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Bianchi Locanda Sagl",
+  "reference": "RF87568096748528",
+  "additional_information": "Fattura 00004",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7016026114227463924",
+   "creditor": {
+    "name": "Bianchi Locanda Sagl",
+    "street": "Via Vignola",
+    "house_number": "62",
+    "postal_code": "6743",
+    "city": "Bodio TI",
+    "country": "CH"
+   },
+   "amount": "1486.89",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF87568096748528",
+   "message": "Fattura 00004",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BIA-553",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BIA-358",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BIA-332",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Pagina 1 di 3",
+   "page": 1,
+   "bbox": [
+    1788,
+    105,
+    1949,
+    146
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T038 775 26 81",
+   "page": 1,
+   "bbox": [
+    1704,
+    238,
+    1949,
+    279
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Web www bianchi-locanda ch",
+   "page": 1,
+   "bbox": [
+    1522,
+    334,
+    1947,
+    375
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Condizioni di pagamento: 30 giorni netto",
+   "page": 1,
+   "bbox": [
+    155,
+    2529,
+    796,
+    2580
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Bianchi Locanda Sagl Via Vignola 62 6743 Bodio TI T038 775 26 81 E-mail ufficio@bianchi-locanda ch Web www bianchi-locanda ch IDI",
+   "page": 1,
+   "bbox": [
+    179,
+    2681,
+    1886,
+    2736
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pagina 2 di 3",
+   "page": 2,
+   "bbox": [
+    1731,
+    87,
+    1888,
+    120
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Via Vignola 62 6743 Bodio TI T038 775 26 81 E-mail ufficio@bianchi-locanda ch Web www bianchi-locanda ch IDI:",
+   "page": 2,
+   "bbox": [
+    477,
+    2682,
+    1916,
+    2740
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "0.00% of 3.80 is 0.00, the invoice shows 3.80 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "3.80",
+     "0.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 1386.30 + tax 3.80 = 1390.10, the invoice shows 1486.89 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "1486.89",
+     "1390.10"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 104.39, the tax total shows 3.80",
+    "candidates": [
+     "3.80",
+     "104.39"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    183,
+    525,
+    539,
+    570
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    182,
+    581,
+    622,
+    626
+   ],
+   "raw_text": "Alla c.a. contabilità fornitori",
+   "normalized_value": "Alla c.a. contabilità fornitori",
+   "confidence": 0.842,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    181,
+    636,
+    395,
+    676
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.933,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    182,
+    691,
+    368,
+    729
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    182,
+    691,
+    368,
+    729
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    177,
+    805,
+    631,
+    845
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.972,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    176,
+    943,
+    605,
+    1012
+   ],
+   "raw_text": "Fattura 00004",
+   "normalized_value": "00004",
+   "confidence": 0.937,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    207,
+    1087,
+    417,
+    1181
+   ],
+   "raw_text": "Data ordine 05.06.2025",
+   "normalized_value": "2025-06-05",
+   "confidence": 0.744,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    153,
+    2601,
+    739,
+    2651
+   ],
+   "raw_text": "Scadenza pagamento: 26.07.2025",
+   "normalized_value": "2025-07-26",
+   "confidence": 0.833,
+   "extraction_method": "label_value:date_dmy ('scadenza')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    207,
+    1087,
+    417,
+    1181
+   ],
+   "raw_text": "Data ordine 05.06.2025",
+   "normalized_value": "2025-06-05",
+   "confidence": 0.744,
+   "extraction_method": "label_value:date_dmy ('data ordine')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    779,
+    1094,
+    958,
+    1188
+   ],
+   "raw_text": "Referente K. Petralli",
+   "normalized_value": "K. Petralli",
+   "confidence": 0.79,
+   "extraction_method": "label_value ('referente')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    184,
+    1465,
+    828,
+    1605
+   ],
+   "raw_text": "BIA-553 Camera doppia con colazione",
+   "normalized_value": "BIA-553",
+   "confidence": 0.659,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    182,
+    1645,
+    606,
+    1773
+   ],
+   "raw_text": "BIA-358 Cena menù",
+   "normalized_value": "BIA-358",
+   "confidence": 0.689,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    179,
+    1823,
+    719,
+    1961
+   ],
+   "raw_text": "BIA-332 Noleggio sala seminari",
+   "normalized_value": "BIA-332",
+   "confidence": 0.682,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    332,
+    222,
+    815,
+    290
+   ],
+   "raw_text": "Bianchi Locanda Sagl",
+   "normalized_value": "Bianchi Locanda Sagl",
+   "confidence": 0.967,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    332,
+    293,
+    542,
+    338
+   ],
+   "raw_text": "Via Vignola 62",
+   "normalized_value": "Via Vignola 62",
+   "confidence": 0.749,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    333,
+    345,
+    543,
+    378
+   ],
+   "raw_text": "6743 Bodio TI",
+   "normalized_value": "6743",
+   "confidence": 0.99,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    333,
+    345,
+    543,
+    378
+   ],
+   "raw_text": "6743 Bodio TI",
+   "normalized_value": "Bodio TI",
+   "confidence": 0.99,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1704,
+    238,
+    1949,
+    279
+   ],
+   "raw_text": "T038 775 26 81",
+   "normalized_value": "038 775 26 81",
+   "confidence": 0.657,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1457,
+    282,
+    1948,
+    332
+   ],
+   "raw_text": "E-mail ufficio@bianchi-locanda.ch",
+   "normalized_value": "ufficio@bianchi-locanda.ch",
+   "confidence": 0.683,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    920,
+    2725,
+    1144,
+    2756
+   ],
+   "raw_text": "CHE-006.160.300",
+   "normalized_value": "CHE-006.160.300",
+   "confidence": 0.958,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    184,
+    1465,
+    610,
+    1506
+   ],
+   "raw_text": "13.06.2025 Bolla n. DN 199906",
+   "normalized_value": {
+    "number": "DN199906",
+    "date": "2025-06-13"
+   },
+   "confidence": 0.659,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    183,
+    1645,
+    606,
+    1682
+   ],
+   "raw_text": "14.06.2025 Bolla n. DN 932744",
+   "normalized_value": {
+    "number": "DN932744",
+    "date": "2025-06-14"
+   },
+   "confidence": 0.689,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    180,
+    1823,
+    606,
+    1862
+   ],
+   "raw_text": "16.06.2025 Bolla n. DN 707802",
+   "normalized_value": {
+    "number": "DN707802",
+    "date": "2025-06-16"
+   },
+   "confidence": 0.682,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    177,
+    2002,
+    603,
+    2040
+   ],
+   "raw_text": "15.06.2025 Bolla n. DN 527958",
+   "normalized_value": {
+    "number": "DN527958",
+    "date": "2025-06-15"
+   },
+   "confidence": 0.777,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    186,
+    1374,
+    1919,
+    1435
+   ],
+   "raw_text": "BIA-289 Tassa di soggiorno 1 pz. 3.80 0 % 3.80",
+   "normalized_value": "1",
+   "confidence": 0.422,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    186,
+    1374,
+    1919,
+    1435
+   ],
+   "raw_text": "BIA-289 Tassa di soggiorno 1 pz. 3.80 0 % 3.80",
+   "normalized_value": "3.80",
+   "confidence": 0.422,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    186,
+    1374,
+    1919,
+    1435
+   ],
+   "raw_text": "BIA-289 Tassa di soggiorno 1 pz. 3.80 0 % 3.80",
+   "normalized_value": "3.80",
+   "confidence": 0.422,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    186,
+    1374,
+    1919,
+    1435
+   ],
+   "raw_text": "BIA-289 Tassa di soggiorno 1 pz. 3.80 0 % 3.80",
+   "normalized_value": "Tassa di soggiorno",
+   "confidence": 0.422,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    184,
+    1554,
+    1915,
+    1615
+   ],
+   "raw_text": "BIA-553 Camera doppia con colazione 1 pernott. 265.00 3.8 % 265.00",
+   "normalized_value": "265.00",
+   "confidence": 0.782,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    184,
+    1554,
+    1915,
+    1615
+   ],
+   "raw_text": "BIA-553 Camera doppia con colazione 1 pernott. 265.00 3.8 % 265.00",
+   "normalized_value": "265.00",
+   "confidence": 0.782,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    184,
+    1554,
+    1915,
+    1615
+   ],
+   "raw_text": "BIA-553 Camera doppia con colazione 1 pernott. 265.00 3.8 % 265.00",
+   "normalized_value": "Camera doppia con colazione 1 pernott.",
+   "confidence": 0.782,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    182,
+    1733,
+    1912,
+    1793
+   ],
+   "raw_text": "BIA-358 Cena menù 5 pz. 79.50 8.1 % 397.50",
+   "normalized_value": "5",
+   "confidence": 0.678,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    182,
+    1733,
+    1912,
+    1793
+   ],
+   "raw_text": "BIA-358 Cena menù 5 pz. 79.50 8.1 % 397.50",
+   "normalized_value": "79.50",
+   "confidence": 0.678,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    182,
+    1733,
+    1912,
+    1793
+   ],
+   "raw_text": "BIA-358 Cena menù 5 pz. 79.50 8.1 % 397.50",
+   "normalized_value": "397.50",
+   "confidence": 0.678,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    182,
+    1733,
+    1912,
+    1793
+   ],
+   "raw_text": "BIA-358 Cena menù 5 pz. 79.50 8.1 % 397.50",
+   "normalized_value": "Cena menù",
+   "confidence": 0.678,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    179,
+    1909,
+    1910,
+    1972
+   ],
+   "raw_text": "BIA-332 Noleggio sala seminari 2 giorni 360.00 8.1 % 720.00",
+   "normalized_value": "2",
+   "confidence": 0.499,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    179,
+    1909,
+    1910,
+    1972
+   ],
+   "raw_text": "BIA-332 Noleggio sala seminari 2 giorni 360.00 8.1 % 720.00",
+   "normalized_value": "360.00",
+   "confidence": 0.499,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    179,
+    1909,
+    1910,
+    1972
+   ],
+   "raw_text": "BIA-332 Noleggio sala seminari 2 giorni 360.00 8.1 % 720.00",
+   "normalized_value": "720.00",
+   "confidence": 0.499,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    179,
+    1909,
+    1910,
+    1972
+   ],
+   "raw_text": "BIA-332 Noleggio sala seminari 2 giorni 360.00 8.1 % 720.00",
+   "normalized_value": "Noleggio sala seminari",
+   "confidence": 0.499,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    186,
+    1374,
+    1919,
+    1435
+   ],
+   "raw_text": "BIA-289 Tassa di soggiorno 1 pz. 3.80 0 % 3.80",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "0.00",
+    "taxable_amount": "3.80",
+    "tax_amount": "3.80"
+   },
+   "confidence": 0.422,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 1,
+   "bbox": [
+    1212,
+    2190,
+    1921,
+    2237
+   ],
+   "raw_text": "IVA 0 % su 3.80 0.00",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "0.00",
+    "taxable_amount": "3.80",
+    "tax_amount": "0.00"
+   },
+   "confidence": 0.799,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[2]",
+   "page": 1,
+   "bbox": [
+    1210,
+    2260,
+    1919,
+    2307
+   ],
+   "raw_text": "IVA 3.8 % su 265.00 10.07",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "3.80",
+    "taxable_amount": "265.00",
+    "tax_amount": "10.07"
+   },
+   "confidence": 0.657,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[3]",
+   "page": 1,
+   "bbox": [
+    1210,
+    2329,
+    1919,
+    2378
+   ],
+   "raw_text": "IVA 8.1 % su 1'117.50 90.52",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "1117.50",
+    "tax_amount": "90.52"
+   },
+   "confidence": 0.617,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 3,
+   "bbox": [
+    1165,
+    1999,
+    1543,
+    2032
+   ],
+   "raw_text": "CH70 1602 6114 2274 6392 4",
+   "normalized_value": "CH7016026114227463924",
+   "confidence": 0.556,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 3,
+   "bbox": [
+    1164,
+    2201,
+    1451,
+    2237
+   ],
+   "raw_text": "RF87 5680 9674 8528",
+   "normalized_value": "RF87568096748528",
+   "confidence": 0.953,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    155,
+    2529,
+    796,
+    2580
+   ],
+   "raw_text": "Condizioni di pagamento: 30 giorni netto",
+   "normalized_value": "Condizioni di pagamento: 30 giorni netto",
+   "confidence": 0.836,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 3,
+   "bbox": [
+    1166,
+    2032,
+    1447,
+    2076
+   ],
+   "raw_text": "Bianchi Locanda Sagl",
+   "normalized_value": "Bianchi Locanda Sagl",
+   "confidence": 0.743,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 3,
+   "bbox": [
+    1161,
+    2299,
+    1346,
+    2335
+   ],
+   "raw_text": "Fattura 00004",
+   "normalized_value": "Fattura 00004",
+   "confidence": 0.746,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 3,
+   "bbox": [
+    48,
+    2613,
+    892,
+    2651
+   ],
+   "raw_text": "CHF 1 486.89 CHF 1 486.89",
+   "normalized_value": "1486.89",
+   "confidence": 0.774,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 3,
+   "bbox": [
+    663,
+    2046,
+    1119,
+    2506
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7016026114227463924",
+    "amount": "1486.89",
+    "currency": "CHF",
+    "reference": "RF87568096748528"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1210,
+    2120,
+    1924,
+    2170
+   ],
+   "raw_text": "Imponibile 1'386.30",
+   "normalized_value": "1386.30",
+   "confidence": 0.959,
+   "extraction_method": "label_value ('imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1212,
+    2190,
+    1921,
+    2237
+   ],
+   "raw_text": "IVA 0 % su 3.80 0.00",
+   "normalized_value": "3.80",
+   "confidence": 0.799,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1230,
+    2411,
+    1899,
+    2460
+   ],
+   "raw_text": "Totale fattura CHF 1'486.89",
+   "normalized_value": "1486.89",
+   "confidence": 0.925,
+   "extraction_method": "label_value ('totale fattura')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "1486.89",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-1e42b8da22ed.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 32
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 5
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 28
+ },
+ "raw_ocr": {
+  "id": "doc-1e42b8da22ed",
+  "file": "doc-1e42b8da22ed.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina 1 di 3",
+     "Bianchi Locanda Sagl T038 775 26 81",
+     "Via Vignola 62 E-mail ufficio@bianchi-locanda.ch",
+     "6743 Bodio TI Web www bianchi-locanda ch",
+     "Svizzera",
+     "Elsinore Research AG",
+     "Alla c.a. contabilità fornitori",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "IDI cliente: CHE-030.006.295",
+     "Fattura 00004",
+     "Data ordine Referente Data emissione",
+     "05.06.2025 K. Petralli 26.06.2025",
+     "Articolo Descrizione articolo Qtà Prezzo CHF IVA Totale CHF",
+     "BIA-289 Tassa di soggiorno 1 pz. 3.80 0 % 3.80",
+     "13.06.2025 Bolla n. DN 199906",
+     "BIA-553 Camera doppia con colazione 1 pernott. 265.00 3.8 % 265.00",
+     "14.06.2025 Bolla n. DN 932744",
+     "BIA-358 Cena menù 5 pz. 79.50 8.1 % 397.50",
+     "16.06.2025 Bolla n. DN 707802",
+     "BIA-332 Noleggio sala seminari 2 giorni 360.00 8.1 % 720.00",
+     "15.06.2025 Bolla n. DN 527958",
+     "Imponibile 1'386.30",
+     "IVA 0 % su 3.80 0.00",
+     "IVA 3.8 % su 265.00 10.07",
+     "IVA 8.1 % su 1'117.50 90.52",
+     "Totale fattura CHF 1'486.89",
+     "Condizioni di pagamento: 30 giorni netto",
+     "Scadenza pagamento: 26.07.2025",
+     "Bianchi Locanda Sagl Via Vignola 62 6743 Bodio TI T038 775 26 81 E-mail ufficio@bianchi-locanda ch Web www bianchi-locanda ch IDI",
+     "CHE-006.160.300"
+    ],
+    "words": [
+     {
+      "text": "Pagina 1 di 3",
+      "conf": 0.459,
+      "box": [
+       1788,
+       105,
+       1949,
+       146
+      ]
+     },
+     {
+      "text": "Bianchi Locanda Sagl",
+      "conf": 0.967,
+      "box": [
+       332,
+       222,
+       815,
+       290
+      ]
+     },
+     {
+      "text": "T038 775 26 81",
+      "conf": 0.657,
+      "box": [
+       1704,
+       238,
+       1949,
+       279
+      ]
+     },
+     {
+      "text": "Via Vignola 62",
+      "conf": 0.749,
+      "box": [
+       332,
+       293,
+       542,
+       338
+      ]
+     },
+     {
+      "text": "E-mail ufficio@bianchi-locanda.ch",
+      "conf": 0.683,
+      "box": [
+       1457,
+       282,
+       1948,
+       332
+      ]
+     },
+     {
+      "text": "6743 Bodio TI",
+      "conf": 0.99,
+      "box": [
+       333,
+       345,
+       543,
+       378
+      ]
+     },
+     {
+      "text": "Web www bianchi-locanda ch",
+      "conf": 0.936,
+      "box": [
+       1522,
+       334,
+       1947,
+       375
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       332,
+       391,
+       455,
+       428
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.997,
+      "box": [
+       183,
+       525,
+       539,
+       570
+      ]
+     },
+     {
+      "text": "Alla c.a. contabilità fornitori",
+      "conf": 0.842,
+      "box": [
+       182,
+       581,
+       622,
+       626
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.933,
+      "box": [
+       181,
+       636,
+       395,
+       676
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.997,
+      "box": [
+       182,
+       691,
+       368,
+       729
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       179,
+       742,
+       318,
+       784
+      ]
+     },
+     {
+      "text": "IDI cliente: CHE-030.006.295",
+      "conf": 0.972,
+      "box": [
+       177,
+       805,
+       631,
+       845
+      ]
+     },
+     {
+      "text": "Fattura 00004",
+      "conf": 0.937,
+      "box": [
+       176,
+       943,
+       605,
+       1012
+      ]
+     },
+     {
+      "text": "Data ordine",
+      "conf": 0.999,
+      "box": [
+       207,
+       1087,
+       417,
+       1129
+      ]
+     },
+     {
+      "text": "Referente",
+      "conf": 1.0,
+      "box": [
+       779,
+       1094,
+       958,
+       1137
+      ]
+     },
+     {
+      "text": "Data emissione",
+      "conf": 0.996,
+      "box": [
+       1323,
+       1101,
+       1595,
+       1145
+      ]
+     },
+     {
+      "text": "05.06.2025",
+      "conf": 0.744,
+      "box": [
+       207,
+       1141,
+       400,
+       1181
+      ]
+     },
+     {
+      "text": "K. Petralli",
+      "conf": 0.79,
+      "box": [
+       780,
+       1150,
+       939,
+       1188
+      ]
+     },
+     {
+      "text": "26.06.2025",
+      "conf": 0.573,
+      "box": [
+       1321,
+       1155,
+       1515,
+       1198
+      ]
+     },
+     {
+      "text": "Articolo",
+      "conf": 1.0,
+      "box": [
+       188,
+       1285,
+       327,
+       1325
+      ]
+     },
+     {
+      "text": "Descrizione articolo",
+      "conf": 0.957,
+      "box": [
+       367,
+       1287,
+       699,
+       1330
+      ]
+     },
+     {
+      "text": "Prezzo CHF",
+      "conf": 0.892,
+      "box": [
+       1369,
+       1301,
+       1565,
+       1339
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 1.0,
+      "box": [
+       1625,
+       1305,
+       1695,
+       1341
+      ]
+     },
+     {
+      "text": "Totale CHF",
+      "conf": 0.999,
+      "box": [
+       1733,
+       1305,
+       1919,
+       1346
+      ]
+     },
+     {
+      "text": "BIA-289",
+      "conf": 0.983,
+      "box": [
+       186,
+       1374,
+       331,
+       1414
+      ]
+     },
+     {
+      "text": "Tassa di soggiorno",
+      "conf": 1.0,
+      "box": [
+       363,
+       1375,
+       661,
+       1424
+      ]
+     },
+     {
+      "text": "1 pz.",
+      "conf": 0.422,
+      "box": [
+       1246,
+       1390,
+       1327,
+       1430
+      ]
+     },
+     {
+      "text": "3.80",
+      "conf": 0.997,
+      "box": [
+       1484,
+       1392,
+       1565,
+       1430
+      ]
+     },
+     {
+      "text": "0 %",
+      "conf": 0.452,
+      "box": [
+       1625,
+       1395,
+       1695,
+       1433
+      ]
+     },
+     {
+      "text": "3.80",
+      "conf": 0.544,
+      "box": [
+       1838,
+       1397,
+       1919,
+       1435
+      ]
+     },
+     {
+      "text": "13.06.2025",
+      "conf": 0.659,
+      "box": [
+       184,
+       1465,
+       343,
+       1501
+      ]
+     },
+     {
+      "text": "Bolla n. DN 199906",
+      "conf": 0.964,
+      "box": [
+       355,
+       1470,
+       610,
+       1506
+      ]
+     },
+     {
+      "text": "BIA-553",
+      "conf": 1.0,
+      "box": [
+       184,
+       1554,
+       327,
+       1592
+      ]
+     },
+     {
+      "text": "Camera doppia con colazione",
+      "conf": 1.0,
+      "box": [
+       361,
+       1555,
+       828,
+       1605
+      ]
+     },
+     {
+      "text": "1 pernott.",
+      "conf": 0.987,
+      "box": [
+       1164,
+       1568,
+       1328,
+       1611
+      ]
+     },
+     {
+      "text": "265.00",
+      "conf": 0.98,
+      "box": [
+       1440,
+       1570,
+       1563,
+       1608
+      ]
+     },
+     {
+      "text": "3.8 %",
+      "conf": 0.782,
+      "box": [
+       1591,
+       1573,
+       1693,
+       1611
+      ]
+     },
+     {
+      "text": "265.00",
+      "conf": 0.995,
+      "box": [
+       1792,
+       1575,
+       1915,
+       1615
+      ]
+     },
+     {
+      "text": "14.06.2025",
+      "conf": 0.989,
+      "box": [
+       183,
+       1645,
+       342,
+       1678
+      ]
+     },
+     {
+      "text": "Bolla n. DN 932744",
+      "conf": 0.689,
+      "box": [
+       353,
+       1646,
+       606,
+       1682
+      ]
+     },
+     {
+      "text": "BIA-358",
+      "conf": 0.992,
+      "box": [
+       182,
+       1733,
+       325,
+       1771
+      ]
+     },
+     {
+      "text": "Cena menù",
+      "conf": 0.874,
+      "box": [
+       360,
+       1735,
+       544,
+       1773
+      ]
+     },
+     {
+      "text": "5 pz.",
+      "conf": 0.762,
+      "box": [
+       1241,
+       1746,
+       1323,
+       1787
+      ]
+     },
+     {
+      "text": "79.50",
+      "conf": 0.678,
+      "box": [
+       1459,
+       1749,
+       1560,
+       1789
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.915,
+      "box": [
+       1589,
+       1751,
+       1691,
+       1791
+      ]
+     },
+     {
+      "text": "397.50",
+      "conf": 0.999,
+      "box": [
+       1790,
+       1753,
+       1912,
+       1793
+      ]
+     },
+     {
+      "text": "16.06.2025",
+      "conf": 0.999,
+      "box": [
+       180,
+       1823,
+       337,
+       1856
+      ]
+     },
+     {
+      "text": "Bolla n. DN 707802",
+      "conf": 0.682,
+      "box": [
+       351,
+       1826,
+       606,
+       1862
+      ]
+     },
+     {
+      "text": "BIA-332",
+      "conf": 0.995,
+      "box": [
+       179,
+       1909,
+       323,
+       1951
+      ]
+     },
+     {
+      "text": "Noleggio sala seminari",
+      "conf": 0.822,
+      "box": [
+       355,
+       1910,
+       719,
+       1961
+      ]
+     },
+     {
+      "text": "2 giorni",
+      "conf": 0.976,
+      "box": [
+       1196,
+       1925,
+       1323,
+       1969
+      ]
+     },
+     {
+      "text": "360.00",
+      "conf": 0.992,
+      "box": [
+       1433,
+       1926,
+       1557,
+       1968
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.499,
+      "box": [
+       1586,
+       1931,
+       1686,
+       1969
+      ]
+     },
+     {
+      "text": "720.00",
+      "conf": 0.995,
+      "box": [
+       1787,
+       1934,
+       1910,
+       1972
+      ]
+     },
+     {
+      "text": "15.06.2025",
+      "conf": 0.969,
+      "box": [
+       177,
+       2002,
+       336,
+       2038
+      ]
+     },
+     {
+      "text": "Bolla n. DN 527958",
+      "conf": 0.777,
+      "box": [
+       348,
+       2004,
+       603,
+       2040
+      ]
+     },
+     {
+      "text": "Imponibile",
+      "conf": 1.0,
+      "box": [
+       1210,
+       2120,
+       1393,
+       2169
+      ]
+     },
+     {
+      "text": "1'386.30",
+      "conf": 0.959,
+      "box": [
+       1768,
+       2127,
+       1924,
+       2170
+      ]
+     },
+     {
+      "text": "IVA 0 % su 3.80",
+      "conf": 0.93,
+      "box": [
+       1212,
+       2190,
+       1471,
+       2230
+      ]
+     },
+     {
+      "text": "0.00",
+      "conf": 0.799,
+      "box": [
+       1840,
+       2199,
+       1921,
+       2237
+      ]
+     },
+     {
+      "text": "IVA 3.8 % su 265.00",
+      "conf": 0.657,
+      "box": [
+       1210,
+       2260,
+       1542,
+       2303
+      ]
+     },
+     {
+      "text": "10.07",
+      "conf": 0.998,
+      "box": [
+       1819,
+       2269,
+       1919,
+       2307
+      ]
+     },
+     {
+      "text": "IVA 8.1 % su 1'117.50",
+      "conf": 0.687,
+      "box": [
+       1210,
+       2329,
+       1572,
+       2371
+      ]
+     },
+     {
+      "text": "90.52",
+      "conf": 0.617,
+      "box": [
+       1817,
+       2338,
+       1919,
+       2378
+      ]
+     },
+     {
+      "text": "Totale fattura",
+      "conf": 0.925,
+      "box": [
+       1230,
+       2411,
+       1488,
+       2456
+      ]
+     },
+     {
+      "text": "CHF 1'486.89",
+      "conf": 0.955,
+      "box": [
+       1641,
+       2418,
+       1899,
+       2460
+      ]
+     },
+     {
+      "text": "Condizioni di pagamento: 30 giorni netto",
+      "conf": 0.836,
+      "box": [
+       155,
+       2529,
+       796,
+       2580
+      ]
+     },
+     {
+      "text": "Scadenza pagamento: 26.07.2025",
+      "conf": 0.833,
+      "box": [
+       153,
+       2601,
+       739,
+       2651
+      ]
+     },
+     {
+      "text": "Bianchi Locanda Sagl",
+      "conf": 0.895,
+      "box": [
+       179,
+       2681,
+       438,
+       2720
+      ]
+     },
+     {
+      "text": "Vignola 62",
+      "conf": 0.98,
+      "box": [
+       489,
+       2685,
+       624,
+       2723
+      ]
+     },
+     {
+      "text": "6743 Bodio TI",
+      "conf": 0.991,
+      "box": [
+       635,
+       2688,
+       812,
+       2720
+      ]
+     },
+     {
+      "text": "T038 775 26 81",
+      "conf": 0.885,
+      "box": [
+       821,
+       2689,
+       1026,
+       2725
+      ]
+     },
+     {
+      "text": "E-mail ufficio@bianchi-locanda ch",
+      "conf": 0.933,
+      "box": [
+       1038,
+       2692,
+       1449,
+       2728
+      ]
+     },
+     {
+      "text": "Web www bianchi-locanda ch",
+      "conf": 0.964,
+      "box": [
+       1459,
+       2699,
+       1816,
+       2736
+      ]
+     },
+     {
+      "text": "IDI",
+      "conf": 0.999,
+      "box": [
+       1827,
+       2704,
+       1886,
+       2734
+      ]
+     },
+     {
+      "text": "CHE-006.160.300",
+      "conf": 0.958,
+      "box": [
+       920,
+       2725,
+       1144,
+       2756
+      ]
+     },
+     {
+      "text": "Qtà",
+      "conf": 1.0,
+      "box": [
+       1262,
+       1293,
+       1331,
+       1344
+      ]
+     },
+     {
+      "text": "Via",
+      "conf": 0.997,
+      "box": [
+       445,
+       2684,
+       492,
+       2717
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina 2 di 3",
+     "Distinti saluti",
+     "Bianchi Locanda Sagl Via Vignola 62 6743 Bodio TI T038 775 26 81 E-mail ufficio@bianchi-locanda ch Web www bianchi-locanda ch IDI:",
+     "CHE-006.160.300"
+    ],
+    "words": [
+     {
+      "text": "Pagina 2 di 3",
+      "conf": 0.648,
+      "box": [
+       1731,
+       87,
+       1888,
+       120
+      ]
+     },
+     {
+      "text": "Distinti saluti",
+      "conf": 0.733,
+      "box": [
+       134,
+       249,
+       349,
+       294
+      ]
+     },
+     {
+      "text": "62",
+      "conf": 1.0,
+      "box": [
+       612,
+       2707,
+       650,
+       2736
+      ]
+     },
+     {
+      "text": "6743 Bodio TI",
+      "conf": 0.992,
+      "box": [
+       665,
+       2704,
+       840,
+       2734
+      ]
+     },
+     {
+      "text": "T038 775 26 81",
+      "conf": 0.792,
+      "box": [
+       852,
+       2700,
+       1055,
+       2731
+      ]
+     },
+     {
+      "text": "E-mail ufficio@bianchi-locanda ch",
+      "conf": 0.756,
+      "box": [
+       1068,
+       2688,
+       1476,
+       2728
+      ]
+     },
+     {
+      "text": "Web www bianchi-locanda ch",
+      "conf": 0.95,
+      "box": [
+       1488,
+       2682,
+       1844,
+       2719
+      ]
+     },
+     {
+      "text": "IDI:",
+      "conf": 0.646,
+      "box": [
+       1855,
+       2682,
+       1916,
+       2711
+      ]
+     },
+     {
+      "text": "Bianchi Locanda Sagl",
+      "conf": 0.898,
+      "box": [
+       208,
+       2710,
+       464,
+       2747
+      ]
+     },
+     {
+      "text": "Via Vignola",
+      "conf": 0.851,
+      "box": [
+       477,
+       2709,
+       611,
+       2740
+      ]
+     },
+     {
+      "text": "CHE-006.160.300",
+      "conf": 0.714,
+      "box": [
+       950,
+       2730,
+       1176,
+       2763
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Ricevuta Sezione pagamento Conto / Pagabile a",
+     "Conto / Pagabile a CH70 1602 6114 2274 6392 4",
+     "CH70 1602 6114 2274 6392 4 Bianchi Locanda Sagl",
+     "Bianchi Locanda Sagl Via Vignola 62",
+     "Via Vignola 62 CH-6743 Bodio TI",
+     "CH-6743 Bodio TI",
+     "Riferimento",
+     "Riferimento RF87 5680 9674 8528",
+     "RF87 5680 9674 8528",
+     "Pagabile da Informazioni supplementari",
+     "Elsinore Research AG Fattura 00004",
+     "Austrasse 39",
+     "CH-4052 Basel Pagabile da",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Valuta Importo Valuta Importo",
+     "CHF 1 486.89 CHF 1 486.89",
+     "Punto di accettazione"
+    ],
+    "words": [
+     {
+      "text": "Ricevuta",
+      "conf": 0.664,
+      "box": [
+       54,
+       1950,
+       204,
+       1988
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.829,
+      "box": [
+       664,
+       1954,
+       987,
+       1999
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.923,
+      "box": [
+       1167,
+       1967,
+       1390,
+       2000
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.89,
+      "box": [
+       52,
+       2005,
+       253,
+       2037
+      ]
+     },
+     {
+      "text": "CH70 1602 6114 2274 6392 4",
+      "conf": 0.556,
+      "box": [
+       1165,
+       1999,
+       1543,
+       2032
+      ]
+     },
+     {
+      "text": "CH70 1602 6114 2274 6392 4",
+      "conf": 0.77,
+      "box": [
+       51,
+       2036,
+       432,
+       2072
+      ]
+     },
+     {
+      "text": "Bianchi Locanda Sagl",
+      "conf": 0.743,
+      "box": [
+       1166,
+       2032,
+       1447,
+       2076
+      ]
+     },
+     {
+      "text": "Bianchi Locanda Sagl",
+      "conf": 0.99,
+      "box": [
+       54,
+       2071,
+       333,
+       2110
+      ]
+     },
+     {
+      "text": "Via Vignola 62",
+      "conf": 0.903,
+      "box": [
+       1164,
+       2068,
+       1355,
+       2104
+      ]
+     },
+     {
+      "text": "Vignola 62",
+      "conf": 0.982,
+      "box": [
+       99,
+       2107,
+       242,
+       2143
+      ]
+     },
+     {
+      "text": "CH-6743 Bodio TI",
+      "conf": 0.97,
+      "box": [
+       1164,
+       2100,
+       1396,
+       2136
+      ]
+     },
+     {
+      "text": "CH-6743 Bodio TI",
+      "conf": 0.69,
+      "box": [
+       52,
+       2140,
+       280,
+       2172
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.999,
+      "box": [
+       1165,
+       2168,
+       1310,
+       2197
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.946,
+      "box": [
+       52,
+       2187,
+       183,
+       2219
+      ]
+     },
+     {
+      "text": "RF87 5680 9674 8528",
+      "conf": 0.953,
+      "box": [
+       1164,
+       2201,
+       1451,
+       2237
+      ]
+     },
+     {
+      "text": "RF87 5680 9674 8528",
+      "conf": 0.655,
+      "box": [
+       52,
+       2220,
+       335,
+       2252
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.996,
+      "box": [
+       50,
+       2268,
+       182,
+       2297
+      ]
+     },
+     {
+      "text": "Informazioni supplementari",
+      "conf": 0.992,
+      "box": [
+       1162,
+       2265,
+       1499,
+       2304
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.979,
+      "box": [
+       48,
+       2295,
+       331,
+       2332
+      ]
+     },
+     {
+      "text": "Fattura 00004",
+      "conf": 0.746,
+      "box": [
+       1161,
+       2299,
+       1346,
+       2335
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.96,
+      "box": [
+       50,
+       2334,
+       221,
+       2366
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.995,
+      "box": [
+       50,
+       2369,
+       246,
+       2402
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.991,
+      "box": [
+       1163,
+       2366,
+       1308,
+       2398
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.978,
+      "box": [
+       1161,
+       2396,
+       1446,
+       2433
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.996,
+      "box": [
+       1163,
+       2435,
+       1333,
+       2466
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.707,
+      "box": [
+       1160,
+       2467,
+       1358,
+       2498
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 0.861,
+      "box": [
+       48,
+       2567,
+       123,
+       2594
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.999,
+      "box": [
+       164,
+       2569,
+       256,
+       2601
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       658,
+       2572,
+       742,
+       2601
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       774,
+       2574,
+       877,
+       2607
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.997,
+      "box": [
+       48,
+       2613,
+       113,
+       2645
+      ]
+     },
+     {
+      "text": "1 486.89",
+      "conf": 0.81,
+      "box": [
+       164,
+       2615,
+       280,
+       2645
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       658,
+       2620,
+       721,
+       2649
+      ]
+     },
+     {
+      "text": "1 486.89",
+      "conf": 0.774,
+      "box": [
+       776,
+       2620,
+       892,
+       2651
+      ]
+     },
+     {
+      "text": "Punto di accettazione",
+      "conf": 0.786,
+      "box": [
+       329,
+       2709,
+       566,
+       2738
+      ]
+     },
+     {
+      "text": "Via",
+      "conf": 0.603,
+      "box": [
+       49,
+       2103,
+       102,
+       2139
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

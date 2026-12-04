@@ -1,0 +1,1780 @@
+{
+ "document": {
+  "id": "doc-800385402ea8",
+  "file": "doc-800385402ea8.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2477,
+     "height": 3302,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2331,
+     "height": 3108,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2026",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": "2025-12-13",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Bodensee Strom AG",
+  "address": {
+   "street": "Dorfstrasse 96",
+   "postal_code": "8590",
+   "city": "Romanshorn",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-835.818.541",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research Ag",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "1350.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Zahlbar innert 14 Tagen netto.",
+  "iban": "CH7811234077076015456",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Bodensee Strom AG",
+  "reference": null,
+  "additional_information": "Faktura 0001/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7811234077076015456",
+   "creditor": {
+    "name": "Bodensee Strom AG",
+    "street": "Dorfstrasse",
+    "house_number": "96",
+    "postal_code": "8590",
+    "city": "Romanshorn",
+    "country": "CH"
+   },
+   "amount": "1459.35",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Faktura 0001/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefon 841 25*383*55 91",
+   "page": 1,
+   "bbox": [
+    398,
+    377,
+    851,
+    431
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rechnungsbetrag 1' 459 35 CHF",
+   "page": 1,
+   "bbox": [
+    1423,
+    1956,
+    2108,
+    2021
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 14 Tagen netto.",
+   "page": 1,
+   "bbox": [
+    320,
+    2050,
+    949,
+    2117
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir danken Ihnen fur Ihr Vertrauen.",
+   "page": 1,
+   "bbox": [
+    314,
+    2144,
+    1048,
+    2206
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Jelefon 241 28 38} 55 91",
+   "page": 1,
+   "bbox": [
+    609,
+    2769,
+    987,
+    2806
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Roranshorn",
+   "page": 1,
+   "bbox": [
+    1619,
+    2788,
+    2057,
+    2829
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Inrerner era , bodensce-Sfos Ch",
+   "page": 1,
+   "bbox": [
+    606,
+    2836,
+    1078,
+    2874
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-835.818.541 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1334,
+    712,
+    1755,
+    771
+   ],
+   "raw_text": "Elsinore Research Ag",
+   "normalized_value": "Elsinore Research Ag",
+   "confidence": 0.886,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1331,
+    769,
+    1589,
+    820
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1333,
+    825,
+    1544,
+    868
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.89,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1333,
+    825,
+    1544,
+    868
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.89,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1327,
+    874,
+    1480,
+    919
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    407,
+    1081,
+    1003,
+    1145
+   ],
+   "raw_text": "Rechnungs-Nr . 2 0001/2026",
+   "normalized_value": "0001/2026",
+   "confidence": 0.796,
+   "extraction_method": "label_value ('rechnungs-nr')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    415,
+    899,
+    1030,
+    960
+   ],
+   "raw_text": "Bestelldatum: 13.12.2025",
+   "normalized_value": "2025-12-13",
+   "confidence": 0.549,
+   "extraction_method": "label_value:date_dmy ('bestelldatum')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1505,
+    429,
+    1963,
+    497
+   ],
+   "raw_text": "Bodensee Strom AG",
+   "normalized_value": "Bodensee Strom AG",
+   "confidence": 0.769,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1692,
+    498,
+    1962,
+    548
+   ],
+   "raw_text": "Dorfstrasse 96",
+   "normalized_value": "Dorfstrasse 96",
+   "confidence": 0.978,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1672,
+    545,
+    1958,
+    595
+   ],
+   "raw_text": "8590 Romanshorn",
+   "normalized_value": "8590",
+   "confidence": 0.956,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1672,
+    545,
+    1958,
+    595
+   ],
+   "raw_text": "8590 Romanshorn",
+   "normalized_value": "Romanshorn",
+   "confidence": 0.956,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1122,
+    2778,
+    1577,
+    2819
+   ],
+   "raw_text": "Che-835.818,541",
+   "normalized_value": "CHE-835.818.541",
+   "confidence": 0.06,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    199,
+    2074,
+    569,
+    2122
+   ],
+   "raw_text": "CH78 1123 4077 0760 1545 6",
+   "normalized_value": "CH7811234077076015456",
+   "confidence": 0.797,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    320,
+    2050,
+    949,
+    2117
+   ],
+   "raw_text": "Zahlbar innert 14 Tagen netto.",
+   "normalized_value": "Zahlbar innert 14 Tagen netto.",
+   "confidence": 0.444,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    780,
+    2102,
+    1225,
+    2547
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7811234077076015456",
+    "amount": "1459.35",
+    "currency": "CHF",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Bodensee Strom AG",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Faktura 0001/2026",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1432,
+    1809,
+    2110,
+    1863
+   ],
+   "raw_text": "Total netto 1'350 .00 CHF",
+   "normalized_value": "1350.00",
+   "confidence": 0.609,
+   "extraction_method": "label_value ('total netto')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-800385402ea8.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 30
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 17
+   }
+  ],
+  "unassigned_segments": 49
+ },
+ "raw_ocr": {
+  "id": "doc-800385402ea8",
+  "file": "doc-800385402ea8.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Telefon 841 25*383*55 91",
+     "€ verkaufabodensee-strom.ch Bodensee Strom AG",
+     "Internet M bodensee-stron.ch Dorfstrasse 96",
+     "8590 Romanshorn",
+     "Schweiz",
+     "Belegdatun: 05.01.2026 Elsinore Research Ag",
+     "Falligkeitsdatum: 19.01.2026 Austrasse 39",
+     "Geliefert am: 24 . 12.2025 4052 Basel",
+     "Schweiz",
+     "Bestelldatum: 13.12.2025",
+     "Kundennumner : 619451",
+     "Ihre Bestellung: 4558729298",
+     "Rechnungs-Nr . 2 0001/2026",
+     "Faktura",
+     "Nr . Artikelbezeichnung",
+     "Anzahl Me Ansatz Mxst . Sumn",
+     "Cloud-Abonnement pro Benutzer 12 Lic . 50 .00",
+     "Tane211 8, 18 600 .00",
+     "Support Level 2",
+     "Tan-620 6 h 125 . 00 8 . 18 750.00",
+     "Mehrwertsteuer",
+     "Total netto 1'350 .00 CHF",
+     "Must . Nocto stcucr",
+     "841 1*950.00 109.33 Steuer 109.35",
+     "Rechnungsbetrag 1' 459 35 CHF",
+     "Zahlbar innert 14 Tagen netto.",
+     "Wir danken Ihnen fur Ihr Vertrauen.",
+     "Bodenste Stfoe 4g Jelefon 241 28 38} 55 91 UID-Kf.: Che-835.818,541 Mast Gerichtsstand ist Roranshorn",
+     "Dorfsteasse 26 6 verkaufobodensee-stfos,Ch",
+     "8580 Ronanshorn Inrerner era , bodensce-Sfos Ch"
+    ],
+    "words": [
+     {
+      "text": "Telefon",
+      "conf": 0.819,
+      "box": [
+       398,
+       377,
+       540,
+       419
+      ]
+     },
+     {
+      "text": "841 25*383*55 91",
+      "conf": 0.122,
+      "box": [
+       551,
+       386,
+       851,
+       431
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.367,
+      "box": [
+       397,
+       428,
+       422,
+       458
+      ]
+     },
+     {
+      "text": "verkaufabodensee-strom.ch",
+      "conf": 0.708,
+      "box": [
+       433,
+       426,
+       907,
+       482
+      ]
+     },
+     {
+      "text": "Bodensee Strom AG",
+      "conf": 0.769,
+      "box": [
+       1505,
+       429,
+       1963,
+       497
+      ]
+     },
+     {
+      "text": "Internet",
+      "conf": 0.802,
+      "box": [
+       393,
+       473,
+       553,
+       517
+      ]
+     },
+     {
+      "text": "M",
+      "conf": 0.049,
+      "box": [
+       561,
+       487,
+       627,
+       517
+      ]
+     },
+     {
+      "text": "bodensee-stron.ch",
+      "conf": 0.66,
+      "box": [
+       634,
+       482,
+       961,
+       532
+      ]
+     },
+     {
+      "text": "Dorfstrasse 96",
+      "conf": 0.978,
+      "box": [
+       1692,
+       498,
+       1962,
+       548
+      ]
+     },
+     {
+      "text": "8590 Romanshorn",
+      "conf": 0.956,
+      "box": [
+       1672,
+       545,
+       1958,
+       595
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.991,
+      "box": [
+       1818,
+       600,
+       1954,
+       641
+      ]
+     },
+     {
+      "text": "Belegdatun:",
+      "conf": 0.951,
+      "box": [
+       423,
+       716,
+       660,
+       770
+      ]
+     },
+     {
+      "text": "05.01.2026",
+      "conf": 0.991,
+      "box": [
+       818,
+       732,
+       1039,
+       782
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.998,
+      "box": [
+       1334,
+       712,
+       1692,
+       769
+      ]
+     },
+     {
+      "text": "Ag",
+      "conf": 0.886,
+      "box": [
+       1702,
+       732,
+       1755,
+       771
+      ]
+     },
+     {
+      "text": "Falligkeitsdatum:",
+      "conf": 0.955,
+      "box": [
+       419,
+       774,
+       788,
+       843
+      ]
+     },
+     {
+      "text": "19.01.2026",
+      "conf": 0.847,
+      "box": [
+       816,
+       794,
+       1037,
+       843
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 1.0,
+      "box": [
+       1331,
+       769,
+       1527,
+       820
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 0.999,
+      "box": [
+       1537,
+       778,
+       1589,
+       818
+      ]
+     },
+     {
+      "text": "Geliefert",
+      "conf": 0.997,
+      "box": [
+       418,
+       837,
+       621,
+       888
+      ]
+     },
+     {
+      "text": "am:",
+      "conf": 0.813,
+      "box": [
+       630,
+       854,
+       696,
+       884
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.89,
+      "box": [
+       1333,
+       825,
+       1544,
+       868
+      ]
+     },
+     {
+      "text": "24 . 12.2025",
+      "conf": 0.71,
+      "box": [
+       812,
+       854,
+       1033,
+       902
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.999,
+      "box": [
+       1327,
+       874,
+       1480,
+       919
+      ]
+     },
+     {
+      "text": "Bestelldatum:",
+      "conf": 0.964,
+      "box": [
+       415,
+       899,
+       696,
+       948
+      ]
+     },
+     {
+      "text": "13.12.2025",
+      "conf": 0.549,
+      "box": [
+       812,
+       915,
+       1030,
+       960
+      ]
+     },
+     {
+      "text": "Kundennumner :",
+      "conf": 0.767,
+      "box": [
+       412,
+       960,
+       694,
+       1011
+      ]
+     },
+     {
+      "text": "619451",
+      "conf": 0.997,
+      "box": [
+       808,
+       975,
+       943,
+       1020
+      ]
+     },
+     {
+      "text": "Ihre Bestellung:",
+      "conf": 0.997,
+      "box": [
+       408,
+       1019,
+       755,
+       1080
+      ]
+     },
+     {
+      "text": "4558729298",
+      "conf": 0.999,
+      "box": [
+       805,
+       1034,
+       1026,
+       1085
+      ]
+     },
+     {
+      "text": "Rechnungs-Nr .",
+      "conf": 0.894,
+      "box": [
+       407,
+       1081,
+       688,
+       1136
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.796,
+      "box": [
+       687,
+       1103,
+       705,
+       1126
+      ]
+     },
+     {
+      "text": "0001/2026",
+      "conf": 0.999,
+      "box": [
+       802,
+       1094,
+       1003,
+       1145
+      ]
+     },
+     {
+      "text": "Faktura",
+      "conf": 0.689,
+      "box": [
+       356,
+       1254,
+       611,
+       1328
+      ]
+     },
+     {
+      "text": "Nr .",
+      "conf": 0.736,
+      "box": [
+       368,
+       1398,
+       433,
+       1435
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 1.0,
+      "box": [
+       470,
+       1390,
+       864,
+       1462
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 0.998,
+      "box": [
+       1309,
+       1426,
+       1440,
+       1464
+      ]
+     },
+     {
+      "text": "Me",
+      "conf": 0.595,
+      "box": [
+       1462,
+       1431,
+       1515,
+       1471
+      ]
+     },
+     {
+      "text": "Ansatz",
+      "conf": 0.955,
+      "box": [
+       1634,
+       1435,
+       1769,
+       1477
+      ]
+     },
+     {
+      "text": "Mxst .",
+      "conf": 0.184,
+      "box": [
+       1815,
+       1441,
+       1923,
+       1480
+      ]
+     },
+     {
+      "text": "Sumn",
+      "conf": 0.646,
+      "box": [
+       2002,
+       1448,
+       2094,
+       1487
+      ]
+     },
+     {
+      "text": "Cloud-Abonnement",
+      "conf": 0.999,
+      "box": [
+       469,
+       1486,
+       810,
+       1538
+      ]
+     },
+     {
+      "text": "pro Benutzer",
+      "conf": 0.893,
+      "box": [
+       822,
+       1503,
+       1077,
+       1546
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 0.682,
+      "box": [
+       1391,
+       1517,
+       1436,
+       1550
+      ]
+     },
+     {
+      "text": "Lic .",
+      "conf": 0.549,
+      "box": [
+       1460,
+       1519,
+       1546,
+       1559
+      ]
+     },
+     {
+      "text": "50 .00",
+      "conf": 0.527,
+      "box": [
+       1652,
+       1523,
+       1765,
+       1564
+      ]
+     },
+     {
+      "text": "Tane211",
+      "conf": 0.117,
+      "box": [
+       469,
+       1540,
+       599,
+       1577
+      ]
+     },
+     {
+      "text": "8, 18",
+      "conf": 0.328,
+      "box": [
+       1837,
+       1533,
+       1924,
+       1565
+      ]
+     },
+     {
+      "text": "600 .00",
+      "conf": 0.903,
+      "box": [
+       1980,
+       1533,
+       2111,
+       1572
+      ]
+     },
+     {
+      "text": "Support Level",
+      "conf": 0.984,
+      "box": [
+       461,
+       1625,
+       745,
+       1682
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       754,
+       1639,
+       781,
+       1671
+      ]
+     },
+     {
+      "text": "Tan-620",
+      "conf": 0.211,
+      "box": [
+       460,
+       1674,
+       597,
+       1717
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       1410,
+       1660,
+       1430,
+       1688
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.866,
+      "box": [
+       1453,
+       1659,
+       1480,
+       1692
+      ]
+     },
+     {
+      "text": "125 . 00",
+      "conf": 0.652,
+      "box": [
+       1628,
+       1664,
+       1756,
+       1697
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.125,
+      "box": [
+       1830,
+       1670,
+       1919,
+       1702
+      ]
+     },
+     {
+      "text": "750.00",
+      "conf": 0.952,
+      "box": [
+       1974,
+       1670,
+       2103,
+       1710
+      ]
+     },
+     {
+      "text": "Mehrwertsteuer",
+      "conf": 0.932,
+      "box": [
+       900,
+       1783,
+       1163,
+       1832
+      ]
+     },
+     {
+      "text": "Total netto",
+      "conf": 0.986,
+      "box": [
+       1432,
+       1809,
+       1666,
+       1857
+      ]
+     },
+     {
+      "text": "1'350 .00",
+      "conf": 0.736,
+      "box": [
+       1861,
+       1821,
+       2033,
+       1863
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.609,
+      "box": [
+       2044,
+       1830,
+       2110,
+       1862
+      ]
+     },
+     {
+      "text": "Must .",
+      "conf": 0.297,
+      "box": [
+       924,
+       1850,
+       1016,
+       1880
+      ]
+     },
+     {
+      "text": "Nocto",
+      "conf": 0.177,
+      "box": [
+       1102,
+       1855,
+       1196,
+       1885
+      ]
+     },
+     {
+      "text": "stcucr",
+      "conf": 0.221,
+      "box": [
+       1227,
+       1856,
+       1342,
+       1892
+      ]
+     },
+     {
+      "text": "841",
+      "conf": 0.369,
+      "box": [
+       939,
+       1907,
+       1018,
+       1937
+      ]
+     },
+     {
+      "text": "1*950.00",
+      "conf": 0.225,
+      "box": [
+       1046,
+       1907,
+       1195,
+       1943
+      ]
+     },
+     {
+      "text": "109.33",
+      "conf": 0.151,
+      "box": [
+       1224,
+       1912,
+       1337,
+       1949
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       1430,
+       1880,
+       1562,
+       1922
+      ]
+     },
+     {
+      "text": "109.35",
+      "conf": 0.91,
+      "box": [
+       1977,
+       1890,
+       2113,
+       1950
+      ]
+     },
+     {
+      "text": "Rechnungsbetrag",
+      "conf": 1.0,
+      "box": [
+       1423,
+       1956,
+       1784,
+       2021
+      ]
+     },
+     {
+      "text": "1' 459",
+      "conf": 0.478,
+      "box": [
+       1825,
+       1969,
+       1949,
+       2010
+      ]
+     },
+     {
+      "text": "35",
+      "conf": 0.995,
+      "box": [
+       1961,
+       1977,
+       2014,
+       2009
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.818,
+      "box": [
+       2030,
+       1976,
+       2108,
+       2013
+      ]
+     },
+     {
+      "text": "Zahlbar innert",
+      "conf": 0.956,
+      "box": [
+       320,
+       2050,
+       624,
+       2104
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.444,
+      "box": [
+       634,
+       2063,
+       684,
+       2100
+      ]
+     },
+     {
+      "text": "Tagen netto.",
+      "conf": 0.936,
+      "box": [
+       692,
+       2061,
+       949,
+       2117
+      ]
+     },
+     {
+      "text": "Wir danken Ihnen fur Ihr Vertrauen.",
+      "conf": 0.769,
+      "box": [
+       314,
+       2144,
+       1048,
+       2206
+      ]
+     },
+     {
+      "text": "Bodenste Stfoe 4g",
+      "conf": 0.1,
+      "box": [
+       290,
+       2761,
+       565,
+       2798
+      ]
+     },
+     {
+      "text": "Jelefon",
+      "conf": 0.656,
+      "box": [
+       609,
+       2769,
+       724,
+       2801
+      ]
+     },
+     {
+      "text": "241 28",
+      "conf": 0.209,
+      "box": [
+       733,
+       2772,
+       832,
+       2804
+      ]
+     },
+     {
+      "text": "38} 55 91",
+      "conf": 0.184,
+      "box": [
+       841,
+       2774,
+       987,
+       2806
+      ]
+     },
+     {
+      "text": "UID-Kf.: Che-835.818,541 Mast",
+      "conf": 0.06,
+      "box": [
+       1122,
+       2778,
+       1577,
+       2819
+      ]
+     },
+     {
+      "text": "Dorfsteasse 26",
+      "conf": 0.118,
+      "box": [
+       288,
+       2795,
+       516,
+       2831
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.962,
+      "box": [
+       610,
+       2809,
+       628,
+       2831
+      ]
+     },
+     {
+      "text": "verkaufobodensee-stfos,Ch",
+      "conf": 0.174,
+      "box": [
+       636,
+       2802,
+       1032,
+       2841
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Roranshorn",
+      "conf": 0.188,
+      "box": [
+       1619,
+       2788,
+       2057,
+       2829
+      ]
+     },
+     {
+      "text": "8580 Ronanshorn",
+      "conf": 0.143,
+      "box": [
+       286,
+       2827,
+       532,
+       2865
+      ]
+     },
+     {
+      "text": "Inrerner",
+      "conf": 0.146,
+      "box": [
+       606,
+       2836,
+       738,
+       2869
+      ]
+     },
+     {
+      "text": "era , bodensce-Sfos Ch",
+      "conf": 0.016,
+      "box": [
+       748,
+       2841,
+       1078,
+       2874
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Emplangsschein Zahlteil",
+     "ono an Konto / Zahibaran",
+     "n",
+     "Ch78 1123 4077 0760 1545 6 Ch78 1123 4077 0760 1545 6",
+     "Bodensce Stom AG Bodensee Stom AG",
+     "Dortstrasse 96 Oortstrasse 96",
+     "Ch-8590 Romanshorn Ch 8590 Romanshorn",
+     "uo Quch Zusaurhche Intormationen",
+     "Elsinore Resench AG Faktrra 00012026",
+     "Austasse 39",
+     "CH4052 Basei Zhiba Ouch",
+     "Elsinore Reseaich AG",
+     "Ausuasse )9",
+     "CH 4052 Base",
+     "wanung Bcuco Wanuno Bcuao",
+     "Chf 1459 35",
+     "ChF 145o 35",
+     "Annahmcsteuo"
+    ],
+    "words": [
+     {
+      "text": "Emplangsschein",
+      "conf": 0.924,
+      "box": [
+       201,
+       1991,
+       473,
+       2047
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 0.989,
+      "box": [
+       787,
+       2014,
+       914,
+       2059
+      ]
+     },
+     {
+      "text": "an",
+      "conf": 0.329,
+      "box": [
+       281,
+       2050,
+       367,
+       2080
+      ]
+     },
+     {
+      "text": "n",
+      "conf": 0.144,
+      "box": [
+       370,
+       2063,
+       396,
+       2077
+      ]
+     },
+     {
+      "text": "Konto / Zahibaran",
+      "conf": 0.33,
+      "box": [
+       1268,
+       2041,
+       1489,
+       2077
+      ]
+     },
+     {
+      "text": "Ch78 1123 4077 0760 1545 6",
+      "conf": 0.797,
+      "box": [
+       199,
+       2074,
+       569,
+       2122
+      ]
+     },
+     {
+      "text": "Ch78 1123 4077 0760 1545 6",
+      "conf": 0.736,
+      "box": [
+       1268,
+       2070,
+       1637,
+       2119
+      ]
+     },
+     {
+      "text": "Bodensce Stom AG",
+      "conf": 0.565,
+      "box": [
+       200,
+       2108,
+       454,
+       2150
+      ]
+     },
+     {
+      "text": "Bodensee Stom AG",
+      "conf": 0.444,
+      "box": [
+       1266,
+       2103,
+       1521,
+       2145
+      ]
+     },
+     {
+      "text": "Dortstrasse 96",
+      "conf": 0.427,
+      "box": [
+       200,
+       2141,
+       386,
+       2179
+      ]
+     },
+     {
+      "text": "Oortstrasse 96",
+      "conf": 0.364,
+      "box": [
+       1266,
+       2136,
+       1450,
+       2175
+      ]
+     },
+     {
+      "text": "Ch-8590 Romanshorn",
+      "conf": 0.674,
+      "box": [
+       201,
+       2173,
+       477,
+       2217
+      ]
+     },
+     {
+      "text": "Ch 8590 Romanshorn",
+      "conf": 0.63,
+      "box": [
+       1264,
+       2168,
+       1543,
+       2211
+      ]
+     },
+     {
+      "text": "uo Quch",
+      "conf": 0.064,
+      "box": [
+       199,
+       2222,
+       351,
+       2251
+      ]
+     },
+     {
+      "text": "Zusaurhche Intormationen",
+      "conf": 0.247,
+      "box": [
+       1261,
+       2230,
+       1570,
+       2272
+      ]
+     },
+     {
+      "text": "Elsinore Resench AG",
+      "conf": 0.573,
+      "box": [
+       197,
+       2249,
+       471,
+       2291
+      ]
+     },
+     {
+      "text": "Faktrra 00012026",
+      "conf": 0.491,
+      "box": [
+       1261,
+       2262,
+       1497,
+       2304
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.611,
+      "box": [
+       197,
+       2281,
+       364,
+       2321
+      ]
+     },
+     {
+      "text": "CH4052 Basei",
+      "conf": 0.225,
+      "box": [
+       198,
+       2314,
+       389,
+       2351
+      ]
+     },
+     {
+      "text": "Zhiba Ouch",
+      "conf": 0.204,
+      "box": [
+       1259,
+       2323,
+       1431,
+       2359
+      ]
+     },
+     {
+      "text": "Elsinore Reseaich AG",
+      "conf": 0.543,
+      "box": [
+       1258,
+       2355,
+       1530,
+       2398
+      ]
+     },
+     {
+      "text": "Ausuasse )9",
+      "conf": 0.205,
+      "box": [
+       1258,
+       2388,
+       1423,
+       2425
+      ]
+     },
+     {
+      "text": "CH 4052 Base",
+      "conf": 0.253,
+      "box": [
+       1256,
+       2419,
+       1449,
+       2459
+      ]
+     },
+     {
+      "text": "wanung",
+      "conf": 0.422,
+      "box": [
+       194,
+       2574,
+       298,
+       2613
+      ]
+     },
+     {
+      "text": "Chf",
+      "conf": 0.111,
+      "box": [
+       194,
+       2621,
+       257,
+       2649
+      ]
+     },
+     {
+      "text": "1459 35",
+      "conf": 0.682,
+      "box": [
+       306,
+       2626,
+       419,
+       2659
+      ]
+     },
+     {
+      "text": "Bcuao",
+      "conf": 0.23,
+      "box": [
+       884,
+       2601,
+       976,
+       2639
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.263,
+      "box": [
+       775,
+       2643,
+       837,
+       2673
+      ]
+     },
+     {
+      "text": "145o 35",
+      "conf": 0.124,
+      "box": [
+       886,
+       2650,
+       1000,
+       2678
+      ]
+     },
+     {
+      "text": "Annahmcsteuo",
+      "conf": 0.094,
+      "box": [
+       531,
+       2722,
+       687,
+       2751
+      ]
+     },
+     {
+      "text": "ono",
+      "conf": 0.399,
+      "box": [
+       199,
+       2045,
+       273,
+       2080
+      ]
+     },
+     {
+      "text": "Bcuco",
+      "conf": 0.398,
+      "box": [
+       303,
+       2579,
+       385,
+       2617
+      ]
+     },
+     {
+      "text": "Wanuno",
+      "conf": 0.341,
+      "box": [
+       772,
+       2595,
+       890,
+       2636
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

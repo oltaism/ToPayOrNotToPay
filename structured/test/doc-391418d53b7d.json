@@ -1,0 +1,2678 @@
+{
+ "document": {
+  "id": "doc-391418d53b7d",
+  "file": "doc-391418d53b7d.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0020/2025",
+  "issue_date": null,
+  "due_date": "2025-10-01",
+  "order_date": null,
+  "delivery_date": "2025-08-30",
+  "currency": "CHF",
+  "customer_account_number": "48441",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Marti AG",
+  "address": {
+   "street": "Badenerstrasse 76",
+   "postal_code": "8005",
+   "city": "Zürich",
+   "country": "CH"
+  },
+  "phone": "+41 (0/19 223 39 79",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "14698.00",
+   "tax_amount": "1190.54"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1190.54",
+  "total_including_tax": "15888.54",
+  "amount_paid": null,
+  "amount_due": "15888.54"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2531916623386023055",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Marti AG",
+  "reference": "681383237772880720048397216",
+  "additional_information": "Rechnung 0020/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH2531916623386023055",
+   "creditor": {
+    "name": "Marti AG",
+    "street": "Badenerstrasse",
+    "house_number": "76",
+    "postal_code": "8005",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "amount": "15888.54",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "681383237772880720048397216",
+   "message": "Rechnung 0020/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "277384",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-138554",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-360690",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-238972",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel. +41 (0/19 223 39 79",
+   "page": 1,
+   "bbox": [
+    1520,
+    124,
+    1871,
+    165
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MartuAG Badenerstrasse 76 8005 Zurich",
+   "page": 1,
+   "bbox": [
+    1030,
+    342,
+    1548,
+    372
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    242,
+    806,
+    829,
+    856
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mng: Einh. Einzelpreis Betrag",
+   "page": 1,
+   "bbox": [
+    1212,
+    895,
+    1853,
+    949
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag.",
+   "page": 1,
+   "bbox": [
+    235,
+    2486,
+    777,
+    2539
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel +41/0/19 223 39 79",
+   "page": 1,
+   "bbox": [
+    565,
+    2578,
+    859,
+    2614
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Zurich",
+   "page": 1,
+   "bbox": [
+    1532,
+    2583,
+    1852,
+    2616
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-Mail verkauf@martich"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1029,
+    397,
+    1423,
+    439
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1029,
+    442,
+    1254,
+    480
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.964,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1027,
+    483,
+    1291,
+    521
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.914,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1027,
+    483,
+    1291,
+    521
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.914,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1027,
+    483,
+    1291,
+    521
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.914,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    303,
+    394,
+    752,
+    434
+   ],
+   "raw_text": "Faktura-Nr. 0020/2025",
+   "normalized_value": "0020/2025",
+   "confidence": 0.7,
+   "extraction_method": "label_value ('faktura-nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    236,
+    2409,
+    1809,
+    2454
+   ],
+   "raw_text": "Bitte überweisen Sie 15'888.54 CHF bis 01.10.2025 auf unser Konto CH2531916623386023055",
+   "normalized_value": "2025-10-01",
+   "confidence": 0.812,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    280,
+    489,
+    754,
+    538
+   ],
+   "raw_text": "Lieferdatum 30.08.2025",
+   "normalized_value": "2025-08-30",
+   "confidence": 0.997,
+   "extraction_method": "label_value:date_dmy ('lieferdatum')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    300,
+    440,
+    674,
+    485
+   ],
+   "raw_text": "Kunden-Nr. 48441",
+   "normalized_value": "48441",
+   "confidence": 0.989,
+   "extraction_method": "label_value ('kunden-nr')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    283,
+    538,
+    695,
+    590
+   ],
+   "raw_text": "277384",
+   "normalized_value": "277384",
+   "confidence": 0.993,
+   "extraction_method": "label_value ('auftrags-nr')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    256,
+    1007,
+    744,
+    1039
+   ],
+   "raw_text": "LS-138554",
+   "normalized_value": "LS-138554",
+   "confidence": 0.509,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    256,
+    1105,
+    755,
+    1137
+   ],
+   "raw_text": "LS-360690",
+   "normalized_value": "LS-360690",
+   "confidence": 0.627,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    253,
+    1302,
+    749,
+    1337
+   ],
+   "raw_text": "LS-238972",
+   "normalized_value": "LS-238972",
+   "confidence": 0.756,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    335,
+    124,
+    532,
+    169
+   ],
+   "raw_text": "Marti AG",
+   "normalized_value": "Marti AG",
+   "confidence": 0.8,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    336,
+    173,
+    631,
+    215
+   ],
+   "raw_text": "Badenerstrasse 76",
+   "normalized_value": "Badenerstrasse 76",
+   "confidence": 0.925,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    336,
+    215,
+    589,
+    248
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "8005",
+   "confidence": 0.673,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    336,
+    215,
+    589,
+    248
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "Zürich",
+   "confidence": 0.673,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    336,
+    215,
+    589,
+    248
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "CH",
+   "confidence": 0.673,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1520,
+    124,
+    1871,
+    165
+   ],
+   "raw_text": "Tel. +41 (0/19 223 39 79",
+   "normalized_value": "+41 (0/19 223 39 79",
+   "confidence": 0.567,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    670,
+    2260,
+    1072,
+    2298
+   ],
+   "raw_text": "8.1% 14'698.00 1'190.54",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "14698.00",
+    "tax_amount": "1190.54"
+   },
+   "confidence": 0.55,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    236,
+    2409,
+    1809,
+    2454
+   ],
+   "raw_text": "CH2531916623386023055",
+   "normalized_value": "CH2531916623386023055",
+   "confidence": 0.812,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    33,
+    2208,
+    500,
+    2248
+   ],
+   "raw_text": "68 13832 37772 88072 00483 97216",
+   "normalized_value": "681383237772880720048397216",
+   "confidence": 0.925,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1151,
+    2028,
+    1267,
+    2060
+   ],
+   "raw_text": "Marti AG",
+   "normalized_value": "Marti AG",
+   "confidence": 0.629,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1144,
+    2288,
+    1423,
+    2331
+   ],
+   "raw_text": "Rechnung 0020/2025",
+   "normalized_value": "Rechnung 0020/2025",
+   "confidence": 1.0,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    29,
+    2603,
+    890,
+    2645
+   ],
+   "raw_text": "CHF 15 888.54 CHF 15 888.54",
+   "normalized_value": "15888.54",
+   "confidence": 0.84,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    644,
+    2036,
+    1103,
+    2505
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH2531916623386023055",
+    "amount": "15888.54",
+    "currency": "CHF",
+    "reference": "681383237772880720048397216"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1180,
+    2301,
+    1839,
+    2344
+   ],
+   "raw_text": "Zu bezahlen 15'888.54 CHF",
+   "normalized_value": "15888.54",
+   "confidence": 0.743,
+   "extraction_method": "label_value ('zu bezahlen')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "1190.54",
+   "confidence": null,
+   "extraction_method": "sum of tax_summary"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "15888.54",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-391418d53b7d.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 46
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 101
+ },
+ "raw_ocr": {
+  "id": "doc-391418d53b7d",
+  "file": "doc-391418d53b7d.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1/2",
+     "Marti AG Tel. +41 (0/19 223 39 79",
+     "Badenerstrasse 76 E-Mail verkauf@martich",
+     "CH-8005 Zürich Web wwmartich",
+     "Fakturadatum 01.09.2025 MartuAG Badenerstrasse 76 8005 Zurich",
+     "Faktura-Nr. 0020/2025 Elsinore Research AG",
+     "Kunden-Nr. 48441 Austrasse 39",
+     "Lieferdatum 30.08.2025 CH-4052 Basel",
+     "Auftrags-Nr. 277384",
+     "Rechnung 0020/2025",
+     "Sehr geehrte Damen und Herren",
+     "Pos Art.-Nr: Artikelbezeichnung Mng: Einh. Einzelpreis Betrag",
+     "1 MAR-364 Motorenöl SW-30 500 Liter 20.50 10'250.00",
+     "30.08.2025 Lieferschein LS-138554",
+     "2 MAR-364 Motorenöl SW-30 30 Liter 20.50 615.00",
+     "2008.2025 Lieferschein LS-360690",
+     "3 MAR-364 Motorenol SW-30 120 Liter 20.50 2'460.00",
+     "2708.2025 Lieferschein LS 723388",
+     "4 MAR-364 Motorenöl SW-30 25 Liter 20.50 512.50",
+     "28.08.2025 Lieferschein LS-238972",
+     "5 MAR-950 Vorführung Motorfahrzeugkontrolle PA 89.50 89.50",
+     "25.08.2025 Lieferschein LS-670148",
+     "6 MAR-950 Vorführung Motorfahrzeugkontrolle 1 PA 89.50 89.50",
+     "18.08.2025 Lieferschein LS183420",
+     "7 MAR-950 Vorführung Motorfahrzeugkontrolle PA 89.50 89.50",
+     "2308.2025 Lieferschein LS-135296",
+     "8 MAR-950 Vorführung Motorfahrzeugkontrolle PA 89.50 89.50",
+     "19.08.2025 Lieferschein LS 748078",
+     "9 MAR-950 Vorführung Motorfahrzeugkontrolle PA 89.50 89.50",
+     "24.08 2025 Lieferschein LS-618847",
+     "10 MAR-950 Vorführung Motorfahrzeugkontrolle PA 89.50 89.50",
+     "2208.2025 Lieferschein LS-680352",
+     "77 MAR-950 Vorführung Motorfahrzeugkontrolle 1 PA 89.50 89.50",
+     "23.08.2025 Lieferschein LS-470122",
+     "12 MAR-366 Diesel 120 Liter 1.95 234.00",
+     "3008.2025 Lieferschein LS-311940",
+     "Mehrwertsteuer Zwischensumme 14'698.00 CHF",
+     "MWST-Satz Netto Steuer",
+     "Steuer 1'190.54",
+     "8.1% 14'698.00 1'190.54",
+     "Zu bezahlen 15'888.54 CHF",
+     "Bitte überweisen Sie 15'888.54 CHF bis 01.10.2025 auf unser Konto CH2531916623386023055",
+     "Besten Dank für Ihren Auftrag.",
+     "Marti AG Tel +41/0/19 223 39 79 MWST Gerichtsstand ist Zurich",
+     "Badenerstrasse 76 E-Mail verkauf@martich",
+     "8005 Zurich Web wwwmartich"
+    ],
+    "words": [
+     {
+      "text": "Seite 1/2",
+      "conf": 0.983,
+      "box": [
+       1756,
+       41,
+       1868,
+       72
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.8,
+      "box": [
+       335,
+       124,
+       532,
+       169
+      ]
+     },
+     {
+      "text": "Tel. +41 (0/19 223 39 79",
+      "conf": 0.567,
+      "box": [
+       1520,
+       124,
+       1871,
+       165
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.925,
+      "box": [
+       336,
+       173,
+       631,
+       215
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@martich",
+      "conf": 0.876,
+      "box": [
+       1477,
+       161,
+       1869,
+       204
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.673,
+      "box": [
+       336,
+       215,
+       589,
+       248
+      ]
+     },
+     {
+      "text": "Web wwmartich",
+      "conf": 0.928,
+      "box": [
+       1564,
+       200,
+       1867,
+       236
+      ]
+     },
+     {
+      "text": "Fakturadatum",
+      "conf": 1.0,
+      "box": [
+       245,
+       342,
+       528,
+       385
+      ]
+     },
+     {
+      "text": "01.09.2025",
+      "conf": 0.811,
+      "box": [
+       561,
+       346,
+       747,
+       384
+      ]
+     },
+     {
+      "text": "MartuAG",
+      "conf": 0.5,
+      "box": [
+       1030,
+       342,
+       1141,
+       369
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.996,
+      "box": [
+       1153,
+       342,
+       1384,
+       372
+      ]
+     },
+     {
+      "text": "8005 Zurich",
+      "conf": 0.719,
+      "box": [
+       1396,
+       342,
+       1548,
+       372
+      ]
+     },
+     {
+      "text": "Faktura-Nr.",
+      "conf": 0.7,
+      "box": [
+       303,
+       394,
+       528,
+       430
+      ]
+     },
+     {
+      "text": "0020/2025",
+      "conf": 0.998,
+      "box": [
+       561,
+       394,
+       752,
+       434
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1029,
+       397,
+       1423,
+       439
+      ]
+     },
+     {
+      "text": "Kunden-Nr.",
+      "conf": 0.989,
+      "box": [
+       300,
+       440,
+       529,
+       485
+      ]
+     },
+     {
+      "text": "48441",
+      "conf": 0.998,
+      "box": [
+       563,
+       444,
+       674,
+       482
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.964,
+      "box": [
+       1029,
+       442,
+       1254,
+       480
+      ]
+     },
+     {
+      "text": "Lieferdatum",
+      "conf": 1.0,
+      "box": [
+       280,
+       489,
+       527,
+       538
+      ]
+     },
+     {
+      "text": "30.08.2025",
+      "conf": 0.997,
+      "box": [
+       561,
+       494,
+       754,
+       532
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.914,
+      "box": [
+       1027,
+       483,
+       1291,
+       521
+      ]
+     },
+     {
+      "text": "Auftrags-Nr.",
+      "conf": 0.993,
+      "box": [
+       283,
+       538,
+       529,
+       590
+      ]
+     },
+     {
+      "text": "277384",
+      "conf": 1.0,
+      "box": [
+       558,
+       542,
+       695,
+       580
+      ]
+     },
+     {
+      "text": "Rechnung 0020/2025",
+      "conf": 0.881,
+      "box": [
+       235,
+       691,
+       851,
+       776
+      ]
+     },
+     {
+      "text": "Sehr geehrte Damen und Herren",
+      "conf": 0.97,
+      "box": [
+       242,
+       806,
+       829,
+       856
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 1.0,
+      "box": [
+       255,
+       892,
+       336,
+       935
+      ]
+     },
+     {
+      "text": "Art.-Nr:",
+      "conf": 0.635,
+      "box": [
+       353,
+       894,
+       494,
+       930
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 1.0,
+      "box": [
+       541,
+       887,
+       914,
+       943
+      ]
+     },
+     {
+      "text": "Einh.",
+      "conf": 0.98,
+      "box": [
+       1334,
+       895,
+       1438,
+       939
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 1.0,
+      "box": [
+       1456,
+       899,
+       1666,
+       944
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       1716,
+       898,
+       1853,
+       949
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.729,
+      "box": [
+       257,
+       960,
+       275,
+       985
+      ]
+     },
+     {
+      "text": "MAR-364",
+      "conf": 0.988,
+      "box": [
+       355,
+       956,
+       521,
+       994
+      ]
+     },
+     {
+      "text": "Motorenöl SW-30",
+      "conf": 0.562,
+      "box": [
+       544,
+       956,
+       852,
+       997
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.639,
+      "box": [
+       1239,
+       961,
+       1316,
+       998
+      ]
+     },
+     {
+      "text": "Liter",
+      "conf": 1.0,
+      "box": [
+       1335,
+       961,
+       1423,
+       998
+      ]
+     },
+     {
+      "text": "20.50",
+      "conf": 0.9,
+      "box": [
+       1561,
+       963,
+       1663,
+       1001
+      ]
+     },
+     {
+      "text": "10'250.00",
+      "conf": 0.985,
+      "box": [
+       1682,
+       963,
+       1851,
+       1001
+      ]
+     },
+     {
+      "text": "30.08.2025",
+      "conf": 0.509,
+      "box": [
+       256,
+       1007,
+       413,
+       1036
+      ]
+     },
+     {
+      "text": "Lieferschein LS-138554",
+      "conf": 0.88,
+      "box": [
+       425,
+       1007,
+       744,
+       1039
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       256,
+       1055,
+       282,
+       1089
+      ]
+     },
+     {
+      "text": "MAR-364",
+      "conf": 1.0,
+      "box": [
+       355,
+       1054,
+       521,
+       1092
+      ]
+     },
+     {
+      "text": "Motorenöl SW-30",
+      "conf": 0.839,
+      "box": [
+       545,
+       1054,
+       852,
+       1094
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 0.999,
+      "box": [
+       1262,
+       1059,
+       1316,
+       1097
+      ]
+     },
+     {
+      "text": "Liter",
+      "conf": 1.0,
+      "box": [
+       1335,
+       1059,
+       1423,
+       1097
+      ]
+     },
+     {
+      "text": "20.50",
+      "conf": 0.993,
+      "box": [
+       1559,
+       1061,
+       1663,
+       1099
+      ]
+     },
+     {
+      "text": "615.00",
+      "conf": 0.968,
+      "box": [
+       1735,
+       1061,
+       1851,
+       1099
+      ]
+     },
+     {
+      "text": "2008.2025",
+      "conf": 0.817,
+      "box": [
+       256,
+       1105,
+       413,
+       1135
+      ]
+     },
+     {
+      "text": "Lieferschein LS-360690",
+      "conf": 0.627,
+      "box": [
+       425,
+       1105,
+       755,
+       1137
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       256,
+       1156,
+       282,
+       1187
+      ]
+     },
+     {
+      "text": "MAR-364",
+      "conf": 0.993,
+      "box": [
+       353,
+       1155,
+       519,
+       1193
+      ]
+     },
+     {
+      "text": "Motorenol SW-30",
+      "conf": 0.91,
+      "box": [
+       542,
+       1155,
+       852,
+       1193
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 0.992,
+      "box": [
+       1246,
+       1157,
+       1314,
+       1195
+      ]
+     },
+     {
+      "text": "Liter",
+      "conf": 1.0,
+      "box": [
+       1334,
+       1155,
+       1422,
+       1199
+      ]
+     },
+     {
+      "text": "20.50",
+      "conf": 0.999,
+      "box": [
+       1559,
+       1159,
+       1663,
+       1197
+      ]
+     },
+     {
+      "text": "2'460.00",
+      "conf": 0.979,
+      "box": [
+       1693,
+       1158,
+       1851,
+       1200
+      ]
+     },
+     {
+      "text": "2708.2025",
+      "conf": 0.919,
+      "box": [
+       256,
+       1204,
+       408,
+       1235
+      ]
+     },
+     {
+      "text": "Lieferschein LS 723388",
+      "conf": 0.712,
+      "box": [
+       422,
+       1206,
+       746,
+       1235
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       258,
+       1254,
+       282,
+       1283
+      ]
+     },
+     {
+      "text": "MAR-364",
+      "conf": 0.973,
+      "box": [
+       353,
+       1253,
+       519,
+       1291
+      ]
+     },
+     {
+      "text": "Motorenöl SW-30",
+      "conf": 0.651,
+      "box": [
+       542,
+       1253,
+       850,
+       1293
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 0.326,
+      "box": [
+       1264,
+       1257,
+       1314,
+       1295
+      ]
+     },
+     {
+      "text": "Liter",
+      "conf": 1.0,
+      "box": [
+       1333,
+       1257,
+       1421,
+       1295
+      ]
+     },
+     {
+      "text": "20.50",
+      "conf": 0.573,
+      "box": [
+       1559,
+       1257,
+       1661,
+       1295
+      ]
+     },
+     {
+      "text": "512.50",
+      "conf": 0.993,
+      "box": [
+       1737,
+       1260,
+       1851,
+       1298
+      ]
+     },
+     {
+      "text": "28.08.2025",
+      "conf": 0.855,
+      "box": [
+       253,
+       1302,
+       411,
+       1335
+      ]
+     },
+     {
+      "text": "Lieferschein LS-238972",
+      "conf": 0.756,
+      "box": [
+       425,
+       1304,
+       749,
+       1337
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       256,
+       1352,
+       282,
+       1386
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.994,
+      "box": [
+       353,
+       1351,
+       521,
+       1389
+      ]
+     },
+     {
+      "text": "Vorführung Motorfahrzeugkontrolle",
+      "conf": 1.0,
+      "box": [
+       540,
+       1346,
+       1173,
+       1401
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1335,
+       1356,
+       1389,
+       1394
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.958,
+      "box": [
+       1559,
+       1356,
+       1661,
+       1396
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.997,
+      "box": [
+       1746,
+       1358,
+       1848,
+       1396
+      ]
+     },
+     {
+      "text": "25.08.2025",
+      "conf": 0.514,
+      "box": [
+       253,
+       1402,
+       408,
+       1432
+      ]
+     },
+     {
+      "text": "Lieferschein LS-670148",
+      "conf": 0.792,
+      "box": [
+       422,
+       1401,
+       746,
+       1434
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.648,
+      "box": [
+       256,
+       1450,
+       282,
+       1482
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.999,
+      "box": [
+       353,
+       1449,
+       521,
+       1487
+      ]
+     },
+     {
+      "text": "Vorführung Motorfahrzeugkontrolle",
+      "conf": 1.0,
+      "box": [
+       538,
+       1443,
+       1173,
+       1497
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.433,
+      "box": [
+       1294,
+       1461,
+       1307,
+       1483
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1335,
+       1454,
+       1387,
+       1490
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.772,
+      "box": [
+       1557,
+       1454,
+       1661,
+       1492
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.477,
+      "box": [
+       1746,
+       1454,
+       1848,
+       1494
+      ]
+     },
+     {
+      "text": "18.08.2025",
+      "conf": 0.703,
+      "box": [
+       253,
+       1501,
+       404,
+       1530
+      ]
+     },
+     {
+      "text": "Lieferschein LS183420",
+      "conf": 0.831,
+      "box": [
+       418,
+       1501,
+       739,
+       1532
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       253,
+       1549,
+       280,
+       1578
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.999,
+      "box": [
+       353,
+       1548,
+       519,
+       1586
+      ]
+     },
+     {
+      "text": "Vorführung Motorfahrzeugkontrolle",
+      "conf": 1.0,
+      "box": [
+       538,
+       1542,
+       1173,
+       1596
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1333,
+       1552,
+       1387,
+       1590
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.997,
+      "box": [
+       1557,
+       1554,
+       1661,
+       1590
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.941,
+      "box": [
+       1746,
+       1554,
+       1848,
+       1592
+      ]
+     },
+     {
+      "text": "2308.2025",
+      "conf": 0.847,
+      "box": [
+       253,
+       1599,
+       406,
+       1628
+      ]
+     },
+     {
+      "text": "Lieferschein LS-135296",
+      "conf": 0.727,
+      "box": [
+       420,
+       1601,
+       737,
+       1633
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       253,
+       1647,
+       282,
+       1678
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.998,
+      "box": [
+       351,
+       1646,
+       519,
+       1684
+      ]
+     },
+     {
+      "text": "Vorführung Motorfahrzeugkontrolle",
+      "conf": 0.999,
+      "box": [
+       538,
+       1639,
+       1173,
+       1696
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1333,
+       1650,
+       1387,
+       1688
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.961,
+      "box": [
+       1557,
+       1653,
+       1659,
+       1691
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.996,
+      "box": [
+       1746,
+       1653,
+       1848,
+       1691
+      ]
+     },
+     {
+      "text": "19.08.2025",
+      "conf": 0.607,
+      "box": [
+       251,
+       1696,
+       402,
+       1729
+      ]
+     },
+     {
+      "text": "Lieferschein LS 748078",
+      "conf": 0.807,
+      "box": [
+       415,
+       1696,
+       745,
+       1732
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       253,
+       1745,
+       280,
+       1776
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.996,
+      "box": [
+       351,
+       1744,
+       519,
+       1782
+      ]
+     },
+     {
+      "text": "Vorführung Motorfahrzeugkontrolle",
+      "conf": 0.997,
+      "box": [
+       538,
+       1740,
+       1171,
+       1794
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1333,
+       1749,
+       1387,
+       1787
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.92,
+      "box": [
+       1557,
+       1751,
+       1659,
+       1789
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.996,
+      "box": [
+       1744,
+       1751,
+       1846,
+       1789
+      ]
+     },
+     {
+      "text": "24.08 2025",
+      "conf": 0.487,
+      "box": [
+       251,
+       1795,
+       408,
+       1827
+      ]
+     },
+     {
+      "text": "Lieferschein LS-618847",
+      "conf": 0.913,
+      "box": [
+       422,
+       1796,
+       744,
+       1829
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.944,
+      "box": [
+       250,
+       1842,
+       297,
+       1880
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.984,
+      "box": [
+       352,
+       1846,
+       518,
+       1879
+      ]
+     },
+     {
+      "text": "Vorführung Motorfahrzeugkontrolle",
+      "conf": 0.957,
+      "box": [
+       538,
+       1839,
+       1171,
+       1894
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1333,
+       1849,
+       1385,
+       1887
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.912,
+      "box": [
+       1554,
+       1849,
+       1659,
+       1887
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.738,
+      "box": [
+       1744,
+       1849,
+       1846,
+       1889
+      ]
+     },
+     {
+      "text": "2208.2025",
+      "conf": 0.658,
+      "box": [
+       251,
+       1896,
+       406,
+       1925
+      ]
+     },
+     {
+      "text": "Lieferschein LS-680352",
+      "conf": 0.858,
+      "box": [
+       419,
+       1895,
+       749,
+       1931
+      ]
+     },
+     {
+      "text": "77",
+      "conf": 0.826,
+      "box": [
+       251,
+       1944,
+       285,
+       1977
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.855,
+      "box": [
+       351,
+       1943,
+       516,
+       1981
+      ]
+     },
+     {
+      "text": "Vorführung Motorfahrzeugkontrolle",
+      "conf": 0.997,
+      "box": [
+       536,
+       1937,
+       1171,
+       1993
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.771,
+      "box": [
+       1289,
+       1952,
+       1305,
+       1976
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1331,
+       1947,
+       1385,
+       1985
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.996,
+      "box": [
+       1554,
+       1947,
+       1659,
+       1985
+      ]
+     },
+     {
+      "text": "89.50",
+      "conf": 0.996,
+      "box": [
+       1744,
+       1947,
+       1846,
+       1988
+      ]
+     },
+     {
+      "text": "23.08.2025",
+      "conf": 0.889,
+      "box": [
+       251,
+       1994,
+       404,
+       2023
+      ]
+     },
+     {
+      "text": "Lieferschein LS-470122",
+      "conf": 0.768,
+      "box": [
+       418,
+       1994,
+       737,
+       2025
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       250,
+       2041,
+       293,
+       2077
+      ]
+     },
+     {
+      "text": "MAR-366",
+      "conf": 0.931,
+      "box": [
+       348,
+       2041,
+       514,
+       2079
+      ]
+     },
+     {
+      "text": "Diesel",
+      "conf": 1.0,
+      "box": [
+       538,
+       2041,
+       651,
+       2079
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 0.939,
+      "box": [
+       1241,
+       2046,
+       1309,
+       2084
+      ]
+     },
+     {
+      "text": "Liter",
+      "conf": 1.0,
+      "box": [
+       1331,
+       2046,
+       1417,
+       2084
+      ]
+     },
+     {
+      "text": "1.95",
+      "conf": 0.964,
+      "box": [
+       1586,
+       2048,
+       1659,
+       2086
+      ]
+     },
+     {
+      "text": "234.00",
+      "conf": 0.987,
+      "box": [
+       1719,
+       2048,
+       1846,
+       2086
+      ]
+     },
+     {
+      "text": "3008.2025",
+      "conf": 0.988,
+      "box": [
+       251,
+       2090,
+       406,
+       2121
+      ]
+     },
+     {
+      "text": "Lieferschein LS-311940",
+      "conf": 0.798,
+      "box": [
+       420,
+       2092,
+       735,
+       2124
+      ]
+     },
+     {
+      "text": "Mehrwertsteuer",
+      "conf": 0.999,
+      "box": [
+       546,
+       2163,
+       815,
+       2195
+      ]
+     },
+     {
+      "text": "Zwischensumme",
+      "conf": 1.0,
+      "box": [
+       1180,
+       2174,
+       1492,
+       2214
+      ]
+     },
+     {
+      "text": "14'698.00 CHF",
+      "conf": 0.978,
+      "box": [
+       1584,
+       2176,
+       1839,
+       2216
+      ]
+     },
+     {
+      "text": "MWST-Satz",
+      "conf": 0.88,
+      "box": [
+       566,
+       2213,
+       746,
+       2245
+      ]
+     },
+     {
+      "text": "Netto",
+      "conf": 1.0,
+      "box": [
+       831,
+       2216,
+       922,
+       2247
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       962,
+       2216,
+       1068,
+       2247
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 0.992,
+      "box": [
+       1180,
+       2233,
+       1305,
+       2271
+      ]
+     },
+     {
+      "text": "1'190.54",
+      "conf": 0.868,
+      "box": [
+       1698,
+       2235,
+       1839,
+       2273
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.626,
+      "box": [
+       670,
+       2260,
+       749,
+       2296
+      ]
+     },
+     {
+      "text": "14'698.00",
+      "conf": 0.636,
+      "box": [
+       775,
+       2260,
+       925,
+       2296
+      ]
+     },
+     {
+      "text": "1'190.54",
+      "conf": 0.55,
+      "box": [
+       951,
+       2260,
+       1072,
+       2298
+      ]
+     },
+     {
+      "text": "Zu bezahlen",
+      "conf": 0.743,
+      "box": [
+       1180,
+       2301,
+       1439,
+       2342
+      ]
+     },
+     {
+      "text": "15'888.54 CHF",
+      "conf": 0.799,
+      "box": [
+       1545,
+       2304,
+       1839,
+       2344
+      ]
+     },
+     {
+      "text": "Bitte überweisen Sie 15'888.54 CHF bis 01.10.2025 auf unser Konto CH2531916623386023055",
+      "conf": 0.812,
+      "box": [
+       236,
+       2409,
+       1809,
+       2454
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag.",
+      "conf": 0.966,
+      "box": [
+       235,
+       2486,
+       777,
+       2539
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.48,
+      "box": [
+       235,
+       2577,
+       353,
+       2606
+      ]
+     },
+     {
+      "text": "Tel +41/0/19 223 39 79",
+      "conf": 0.446,
+      "box": [
+       565,
+       2578,
+       859,
+       2614
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.993,
+      "box": [
+       982,
+       2581,
+       1077,
+       2610
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Zurich",
+      "conf": 0.961,
+      "box": [
+       1532,
+       2583,
+       1852,
+       2616
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.999,
+      "box": [
+       234,
+       2609,
+       480,
+       2646
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@martich",
+      "conf": 0.988,
+      "box": [
+       565,
+       2610,
+       894,
+       2650
+      ]
+     },
+     {
+      "text": "8005 Zurich",
+      "conf": 0.879,
+      "box": [
+       233,
+       2645,
+       397,
+       2677
+      ]
+     },
+     {
+      "text": "Web wwwmartich",
+      "conf": 0.777,
+      "box": [
+       569,
+       2647,
+       822,
+       2677
+      ]
+     },
+     {
+      "text": "Mng:",
+      "conf": 0.62,
+      "box": [
+       1212,
+       895,
+       1319,
+       947
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "Konto / Zahlbar an CH25 3191 6623 3860 2305 5",
+     "CH25 3191 6623 3860 2305 5 Marti AG",
+     "Marti AG Badenerstrasse 76",
+     "Badenerstrasse 76 CH-8005 Zürich",
+     "CH-8005 Zurich",
+     "Referenz",
+     "Reterenz",
+     "68 13832 37772 88072 00483 97216 68 13832 37772 88072 00483 97216",
+     "Zahlbar durch Zusatzliche Informationen",
+     "Elsinore Research AG Rechnung 0020/2025",
+     "Austrasse 39",
+     "CH-4052 Basel Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung Betrag Währung Betrag",
+     "CHF 15 888.54 CHF 15 888.54",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       36,
+       1938,
+       315,
+       1988
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 0.944,
+      "box": [
+       648,
+       1947,
+       775,
+       1985
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.998,
+      "box": [
+       1149,
+       1960,
+       1377,
+       1991
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.841,
+      "box": [
+       36,
+       1996,
+       239,
+       2025
+      ]
+     },
+     {
+      "text": "CH25 3191 6623 3860 2305 5",
+      "conf": 0.799,
+      "box": [
+       1148,
+       1991,
+       1531,
+       2029
+      ]
+     },
+     {
+      "text": "CH25 3191 6623 3860 2305 5",
+      "conf": 0.852,
+      "box": [
+       35,
+       2027,
+       418,
+       2065
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.629,
+      "box": [
+       1151,
+       2028,
+       1267,
+       2060
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.912,
+      "box": [
+       39,
+       2063,
+       155,
+       2094
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.999,
+      "box": [
+       1149,
+       2063,
+       1393,
+       2096
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.829,
+      "box": [
+       35,
+       2095,
+       279,
+       2135
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.619,
+      "box": [
+       1148,
+       2096,
+       1355,
+       2132
+      ]
+     },
+     {
+      "text": "CH-8005 Zurich",
+      "conf": 0.814,
+      "box": [
+       35,
+       2130,
+       242,
+       2166
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       1149,
+       2161,
+       1260,
+       2190
+      ]
+     },
+     {
+      "text": "Reterenz",
+      "conf": 0.78,
+      "box": [
+       34,
+       2179,
+       136,
+       2206
+      ]
+     },
+     {
+      "text": "68 13832 37772 88072 00483 97216",
+      "conf": 0.925,
+      "box": [
+       33,
+       2208,
+       500,
+       2248
+      ]
+     },
+     {
+      "text": "68 13832 37772 88072 00483 97216",
+      "conf": 0.858,
+      "box": [
+       1146,
+       2194,
+       1613,
+       2232
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.995,
+      "box": [
+       34,
+       2259,
+       189,
+       2286
+      ]
+     },
+     {
+      "text": "Zusatzliche Informationen",
+      "conf": 0.868,
+      "box": [
+       1147,
+       2261,
+       1464,
+       2293
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.979,
+      "box": [
+       32,
+       2286,
+       318,
+       2323
+      ]
+     },
+     {
+      "text": "Rechnung 0020/2025",
+      "conf": 1.0,
+      "box": [
+       1144,
+       2288,
+       1423,
+       2331
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.872,
+      "box": [
+       34,
+       2325,
+       205,
+       2357
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.982,
+      "box": [
+       31,
+       2356,
+       231,
+       2392
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 1.0,
+      "box": [
+       1143,
+       2355,
+       1321,
+       2391
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1142,
+       2389,
+       1428,
+       2426
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.608,
+      "box": [
+       1142,
+       2424,
+       1316,
+       2462
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.996,
+      "box": [
+       1143,
+       2459,
+       1341,
+       2495
+      ]
+     },
+     {
+      "text": "Wahrung",
+      "conf": 1.0,
+      "box": [
+       27,
+       2555,
+       136,
+       2591
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       147,
+       2558,
+       227,
+       2591
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.871,
+      "box": [
+       640,
+       2559,
+       847,
+       2601
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.973,
+      "box": [
+       29,
+       2604,
+       95,
+       2635
+      ]
+     },
+     {
+      "text": "15 888.54",
+      "conf": 0.989,
+      "box": [
+       145,
+       2603,
+       281,
+       2639
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.991,
+      "box": [
+       639,
+       2611,
+       705,
+       2640
+      ]
+     },
+     {
+      "text": "15 888.54",
+      "conf": 0.84,
+      "box": [
+       758,
+       2613,
+       890,
+       2645
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 0.999,
+      "box": [
+       381,
+       2698,
+       548,
+       2730
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

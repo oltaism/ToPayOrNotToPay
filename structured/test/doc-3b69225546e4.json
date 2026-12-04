@@ -1,0 +1,1716 @@
+{
+ "document": {
+  "id": "doc-3b69225546e4",
+  "file": "doc-3b69225546e4.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2478,
+     "height": 3305,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2587,
+     "height": 3449,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0012/2025",
+  "issue_date": null,
+  "due_date": "2025-05-20",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "D157935",
+  "handled_by": "W. Solari"
+ },
+ "supplier": {
+  "name": "Beffa & Nessi SA",
+  "address": {
+   "street": "Via ai Ronchi 43",
+   "postal_code": "6963",
+   "city": "Pregassona",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-392.800.406",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "BEF-765",
+   "description": "Brown PP packing tape, 36 rolls 3 45.50 / ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "136.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BEF-526",
+   "description": "VCI anti-corrosion bags, pack of 250 1000 180.00 / ea",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "180000.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "180136.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "14591.06",
+  "total_including_tax": "136.50",
+  "amount_paid": null,
+  "amount_due": "194727.56"
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": "Betla & Nessi SA",
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +41 99 122 94 12",
+   "page": 1,
+   "bbox": [
+    1522,
+    474,
+    1953,
+    519
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Befta & Nessi SA Via ai Ronchi 43 6963 Pregassona",
+   "page": 1,
+   "bbox": [
+    1204,
+    826,
+    1810,
+    859
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order. We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    429,
+    1528,
+    1255,
+    1573
+   ]
+  },
+  {
+   "category": "other",
+   "text": "RATE FR. VAT % LINE TOTAL FR.",
+   "page": 1,
+   "bbox": [
+    1433,
+    1613,
+    2035,
+    1653
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VAT % NET AMOUNT VAT AMOUNT",
+   "page": 1,
+   "bbox": [
+    723,
+    1924,
+    1298,
+    1957
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of jurisdiction: Pregassona.",
+   "page": 1,
+   "bbox": [
+    452,
+    2194,
+    840,
+    2238
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Account / Payable to",
+   "page": 2,
+   "bbox": [
+    1432,
+    2187,
+    1679,
+    2235
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email sales@beffa-nessich"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 180136.50 + tax 14591.06 = 194727.56, the invoice shows 136.50",
+    "candidates": [
+     "136.50",
+     "194727.56"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1208,
+    885,
+    1568,
+    922
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.891,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1210,
+    926,
+    1428,
+    966
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.727,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1213,
+    968,
+    1400,
+    1010
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.992,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1213,
+    968,
+    1400,
+    1010
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.992,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1213,
+    1058,
+    1798,
+    1098
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.867,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    417,
+    1277,
+    974,
+    1349
+   ],
+   "raw_text": "Invoice 0012/2025",
+   "normalized_value": "0012/2025",
+   "confidence": 0.721,
+   "extraction_method": "label_value ('invoice')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    1425,
+    1389,
+    1622,
+    1470
+   ],
+   "raw_text": "PAY BY 20.05.2025",
+   "normalized_value": "2025-05-20",
+   "confidence": 0.903,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    735,
+    1389,
+    1111,
+    1472
+   ],
+   "raw_text": "CUSTOMER NUMBER D157935",
+   "normalized_value": "D157935",
+   "confidence": 0.804,
+   "extraction_method": "label_value ('customer number')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    1177,
+    1389,
+    1358,
+    1470
+   ],
+   "raw_text": "CONTACT W. Solari",
+   "normalized_value": "W. Solari",
+   "confidence": 0.949,
+   "extraction_method": "label_value ('contact')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    450,
+    486,
+    827,
+    543
+   ],
+   "raw_text": "Beffa & Nessi SA",
+   "normalized_value": "Beffa & Nessi SA",
+   "confidence": 0.955,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    451,
+    544,
+    687,
+    581
+   ],
+   "raw_text": "Via ai Ronchi 43",
+   "normalized_value": "Via ai Ronchi 43",
+   "confidence": 0.738,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    451,
+    580,
+    708,
+    624
+   ],
+   "raw_text": "6963 Pregassona",
+   "normalized_value": "6963",
+   "confidence": 0.851,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    451,
+    580,
+    708,
+    624
+   ],
+   "raw_text": "6963 Pregassona",
+   "normalized_value": "Pregassona",
+   "confidence": 0.851,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    451,
+    544,
+    687,
+    581
+   ],
+   "raw_text": "Via ai Ronchi 43",
+   "normalized_value": "CH",
+   "confidence": 0.738,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    454,
+    663,
+    940,
+    702
+   ],
+   "raw_text": "CHE-392.800.406",
+   "normalized_value": "CHE-392.800.406",
+   "confidence": 0.626,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    447,
+    1672,
+    2043,
+    1722
+   ],
+   "raw_text": "Brown PP packing tape, 36 rolls 3 45.50 / ea 8.19 136.50",
+   "normalized_value": "8.19",
+   "confidence": 0.718,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    447,
+    1672,
+    2043,
+    1722
+   ],
+   "raw_text": "Brown PP packing tape, 36 rolls 3 45.50 / ea 8.19 136.50",
+   "normalized_value": "136.50",
+   "confidence": 0.718,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    447,
+    1672,
+    2043,
+    1722
+   ],
+   "raw_text": "Brown PP packing tape, 36 rolls 3 45.50 / ea 8.19 136.50",
+   "normalized_value": "Brown PP packing tape, 36 rolls 3 45.50 / ea",
+   "confidence": 0.718,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    453,
+    1762,
+    2046,
+    1810
+   ],
+   "raw_text": "VCI anti-corrosion bags, pack of 250 1000 180.00 / ea 8.19 180000.00",
+   "normalized_value": "8.19",
+   "confidence": 0.582,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    453,
+    1762,
+    2046,
+    1810
+   ],
+   "raw_text": "VCI anti-corrosion bags, pack of 250 1000 180.00 / ea 8.19 180000.00",
+   "normalized_value": "180000.00",
+   "confidence": 0.582,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    453,
+    1762,
+    2046,
+    1810
+   ],
+   "raw_text": "VCI anti-corrosion bags, pack of 250 1000 180.00 / ea 8.19 180000.00",
+   "normalized_value": "VCI anti-corrosion bags, pack of 250 1000 180.00 / ea",
+   "confidence": 0.582,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    344,
+    2376,
+    566,
+    2420
+   ],
+   "raw_text": "Betla & Nessi SA",
+   "normalized_value": "Betla & Nessi SA",
+   "confidence": 0.615,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    366,
+    2856,
+    1232,
+    2905
+   ],
+   "raw_text": "Currency Amount CHhF 194 727.56",
+   "normalized_value": "194727.56",
+   "confidence": 0.301,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1386,
+    1882,
+    2066,
+    1924
+   ],
+   "raw_text": "SUBTOTAL 180136.50",
+   "normalized_value": "180136.50",
+   "confidence": 0.994,
+   "extraction_method": "label_value ('subtotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1389,
+    1941,
+    2069,
+    1984
+   ],
+   "raw_text": "VAT AMOUNT 14591.06",
+   "normalized_value": "14591.06",
+   "confidence": 0.889,
+   "extraction_method": "label_value ('vat amount')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1433,
+    1613,
+    2043,
+    1715
+   ],
+   "raw_text": "RATE FR. VAT % LINE TOTAL FR. 136.50",
+   "normalized_value": "136.50",
+   "confidence": 0.387,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1394,
+    2009,
+    2071,
+    2053
+   ],
+   "raw_text": "AMOUNT DUE Fr. 194727.56",
+   "normalized_value": "194727.56",
+   "confidence": 0.87,
+   "extraction_method": "label_value ('amount due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-3b69225546e4.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 29
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 18
+   }
+  ],
+  "unassigned_segments": 26
+ },
+ "raw_ocr": {
+  "id": "doc-3b69225546e4",
+  "file": "doc-3b69225546e4.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Beffa & Nessi SA Telephone +41 99 122 94 12",
+     "Email sales@beffa-nessich",
+     "Via ai Ronchi 43 Website wwwbeffa-nessi ch",
+     "6963 Pregassona",
+     "Switzerland",
+     "UIDIVAT: CHE-392.800.406 VAT",
+     "Befta & Nessi SA Via ai Ronchi 43 6963 Pregassona",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "YOUR VAT NO: CHE-030.006.295 VAT",
+     "Pregassona; 21.03.2025",
+     "Invoice 0012/2025",
+     "YOUR ORDER CUSTOMER NUMBER CONTACT PAY BY",
+     "28888/33 D157935 W. Solari 20.05.2025",
+     "Thank you for your order. We invoice you as follows:",
+     "ITEM QUANTITY RATE FR. VAT % LINE TOTAL FR.",
+     "Brown PP packing tape, 36 rolls 3 45.50 / ea 8.19 136.50",
+     "BEF-765",
+     "VCI anti-corrosion bags, pack of 250 1000 180.00 / ea 8.19 180000.00",
+     "BEF-526",
+     "TAX SUMMARY SUBTOTAL 180136.50",
+     "VAT % NET AMOUNT VAT AMOUNT",
+     "VAT AMOUNT 14591.06",
+     "8.19 180136.50 14591.06",
+     "AMOUNT DUE Fr. 194727.56",
+     "Kind regards",
+     "Place of jurisdiction: Pregassona."
+    ],
+    "words": [
+     {
+      "text": "Telephone +41 99 122 94 12",
+      "conf": 0.626,
+      "box": [
+       1522,
+       474,
+       1953,
+       519
+      ]
+     },
+     {
+      "text": "Beffa & Nessi SA",
+      "conf": 0.955,
+      "box": [
+       450,
+       486,
+       827,
+       543
+      ]
+     },
+     {
+      "text": "Email sales@beffa-nessich",
+      "conf": 0.996,
+      "box": [
+       1553,
+       515,
+       1950,
+       555
+      ]
+     },
+     {
+      "text": "Via ai Ronchi 43",
+      "conf": 0.738,
+      "box": [
+       451,
+       544,
+       687,
+       581
+      ]
+     },
+     {
+      "text": "Website wwwbeffa-nessi ch",
+      "conf": 0.812,
+      "box": [
+       1533,
+       552,
+       1953,
+       589
+      ]
+     },
+     {
+      "text": "6963 Pregassona",
+      "conf": 0.851,
+      "box": [
+       451,
+       580,
+       708,
+       624
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.905,
+      "box": [
+       455,
+       620,
+       629,
+       652
+      ]
+     },
+     {
+      "text": "UIDIVAT: CHE-392.800.406 VAT",
+      "conf": 0.626,
+      "box": [
+       454,
+       663,
+       940,
+       702
+      ]
+     },
+     {
+      "text": "Befta & Nessi SA",
+      "conf": 0.729,
+      "box": [
+       1204,
+       827,
+       1399,
+       856
+      ]
+     },
+     {
+      "text": "Via ai Ronchi 43",
+      "conf": 0.713,
+      "box": [
+       1410,
+       826,
+       1598,
+       859
+      ]
+     },
+     {
+      "text": "6963 Pregassona",
+      "conf": 0.897,
+      "box": [
+       1607,
+       827,
+       1810,
+       858
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.891,
+      "box": [
+       1208,
+       885,
+       1568,
+       922
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.727,
+      "box": [
+       1210,
+       926,
+       1428,
+       966
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.992,
+      "box": [
+       1213,
+       968,
+       1400,
+       1010
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.85,
+      "box": [
+       1210,
+       1012,
+       1408,
+       1049
+      ]
+     },
+     {
+      "text": "YOUR VAT NO: CHE-030.006.295 VAT",
+      "conf": 0.867,
+      "box": [
+       1213,
+       1058,
+       1798,
+       1098
+      ]
+     },
+     {
+      "text": "Pregassona; 21.03.2025",
+      "conf": 0.656,
+      "box": [
+       1637,
+       1173,
+       2039,
+       1222
+      ]
+     },
+     {
+      "text": "Invoice 0012/2025",
+      "conf": 0.721,
+      "box": [
+       417,
+       1277,
+       974,
+       1349
+      ]
+     },
+     {
+      "text": "YOUR ORDER",
+      "conf": 0.82,
+      "box": [
+       423,
+       1386,
+       670,
+       1434
+      ]
+     },
+     {
+      "text": "CUSTOMER NUMBER",
+      "conf": 0.881,
+      "box": [
+       735,
+       1389,
+       1111,
+       1428
+      ]
+     },
+     {
+      "text": "CONTACT",
+      "conf": 1.0,
+      "box": [
+       1177,
+       1389,
+       1358,
+       1428
+      ]
+     },
+     {
+      "text": "PAY BY",
+      "conf": 0.903,
+      "box": [
+       1425,
+       1389,
+       1557,
+       1428
+      ]
+     },
+     {
+      "text": "28888/33",
+      "conf": 0.997,
+      "box": [
+       425,
+       1430,
+       591,
+       1472
+      ]
+     },
+     {
+      "text": "D157935",
+      "conf": 0.804,
+      "box": [
+       738,
+       1430,
+       899,
+       1472
+      ]
+     },
+     {
+      "text": "W. Solari",
+      "conf": 0.949,
+      "box": [
+       1179,
+       1430,
+       1333,
+       1470
+      ]
+     },
+     {
+      "text": "20.05.2025",
+      "conf": 0.915,
+      "box": [
+       1425,
+       1430,
+       1622,
+       1470
+      ]
+     },
+     {
+      "text": "Thank you for your order. We invoice you as follows:",
+      "conf": 0.809,
+      "box": [
+       429,
+       1528,
+       1255,
+       1573
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 0.999,
+      "box": [
+       446,
+       1613,
+       537,
+       1653
+      ]
+     },
+     {
+      "text": "QUANTITY",
+      "conf": 1.0,
+      "box": [
+       1182,
+       1613,
+       1369,
+       1656
+      ]
+     },
+     {
+      "text": "RATE FR.",
+      "conf": 0.387,
+      "box": [
+       1433,
+       1613,
+       1586,
+       1653
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.999,
+      "box": [
+       1619,
+       1613,
+       1736,
+       1653
+      ]
+     },
+     {
+      "text": "LINE TOTAL FR.",
+      "conf": 0.803,
+      "box": [
+       1776,
+       1613,
+       2035,
+       1653
+      ]
+     },
+     {
+      "text": "Brown PP packing tape, 36 rolls",
+      "conf": 0.827,
+      "box": [
+       447,
+       1672,
+       959,
+       1722
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1341,
+       1676,
+       1368,
+       1709
+      ]
+     },
+     {
+      "text": "45.50 / ea",
+      "conf": 0.718,
+      "box": [
+       1425,
+       1675,
+       1591,
+       1712
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.927,
+      "box": [
+       1647,
+       1675,
+       1741,
+       1715
+      ]
+     },
+     {
+      "text": "136.50",
+      "conf": 0.871,
+      "box": [
+       1918,
+       1675,
+       2043,
+       1715
+      ]
+     },
+     {
+      "text": "BEF-765",
+      "conf": 0.642,
+      "box": [
+       449,
+       1715,
+       575,
+       1747
+      ]
+     },
+     {
+      "text": "VCI anti-corrosion bags, pack of 250",
+      "conf": 0.719,
+      "box": [
+       453,
+       1762,
+       1031,
+       1810
+      ]
+     },
+     {
+      "text": "1000",
+      "conf": 0.992,
+      "box": [
+       1280,
+       1766,
+       1374,
+       1803
+      ]
+     },
+     {
+      "text": "180.00 / ea",
+      "conf": 0.582,
+      "box": [
+       1407,
+       1763,
+       1594,
+       1803
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.984,
+      "box": [
+       1650,
+       1763,
+       1743,
+       1803
+      ]
+     },
+     {
+      "text": "180000.00",
+      "conf": 0.729,
+      "box": [
+       1859,
+       1763,
+       2046,
+       1803
+      ]
+     },
+     {
+      "text": "BEF-526",
+      "conf": 0.947,
+      "box": [
+       454,
+       1804,
+       581,
+       1841
+      ]
+     },
+     {
+      "text": "TAX SUMMARY",
+      "conf": 0.953,
+      "box": [
+       703,
+       1875,
+       934,
+       1908
+      ]
+     },
+     {
+      "text": "SUBTOTAL",
+      "conf": 0.994,
+      "box": [
+       1386,
+       1882,
+       1575,
+       1924
+      ]
+     },
+     {
+      "text": "180136.50",
+      "conf": 1.0,
+      "box": [
+       1877,
+       1885,
+       2066,
+       1924
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.998,
+      "box": [
+       723,
+       1924,
+       823,
+       1957
+      ]
+     },
+     {
+      "text": "NET AMOUNT",
+      "conf": 0.86,
+      "box": [
+       855,
+       1924,
+       1060,
+       1957
+      ]
+     },
+     {
+      "text": "VAT AMOUNT",
+      "conf": 0.883,
+      "box": [
+       1093,
+       1924,
+       1298,
+       1957
+      ]
+     },
+     {
+      "text": "VAT AMOUNT",
+      "conf": 0.976,
+      "box": [
+       1389,
+       1941,
+       1630,
+       1981
+      ]
+     },
+     {
+      "text": "14591.06",
+      "conf": 0.889,
+      "box": [
+       1900,
+       1941,
+       2069,
+       1984
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.991,
+      "box": [
+       747,
+       1971,
+       825,
+       2003
+      ]
+     },
+     {
+      "text": "180136.50",
+      "conf": 0.985,
+      "box": [
+       907,
+       1971,
+       1063,
+       2003
+      ]
+     },
+     {
+      "text": "14591.06",
+      "conf": 0.999,
+      "box": [
+       1161,
+       1970,
+       1302,
+       2007
+      ]
+     },
+     {
+      "text": "AMOUNT DUE",
+      "conf": 0.87,
+      "box": [
+       1394,
+       2009,
+       1674,
+       2053
+      ]
+     },
+     {
+      "text": "Fr. 194727.56",
+      "conf": 0.942,
+      "box": [
+       1802,
+       2011,
+       2071,
+       2053
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 0.929,
+      "box": [
+       448,
+       2120,
+       657,
+       2163
+      ]
+     },
+     {
+      "text": "Place of jurisdiction:",
+      "conf": 0.936,
+      "box": [
+       452,
+       2195,
+       694,
+       2228
+      ]
+     },
+     {
+      "text": "Pregassona.",
+      "conf": 0.933,
+      "box": [
+       690,
+       2194,
+       840,
+       2238
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Payment part Account / C6c72 3125 5012 0901 2398 9 Payable to",
+     "Receipt Betfa & Nessi SA",
+     "Via ai Ronchi 43",
+     "Account / Payable to 3125 5012 0901 2398 9 CH- 6963 Pregassona",
+     "CH72",
+     "Betla & Nessi SA Via ai Ronchi 43 Ref6re8s2 21685 15130 15876 04984 Reterence",
+     "CH-6963 Pregassona",
+     "Reterence t64892 21685 15130 15876 04984 Additional intormation Invoice 0012/2025",
+     "89",
+     "Payable by Elsinore Research AG Payable by Elsinore Research AG",
+     "Austrasse 39 Austrasse 39",
+     "CH-4052 Basel CH-4052 Basel",
+     "Currency Amount",
+     "Currency Amount CHhF 194 727.56",
+     "CHF 194 727.56",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "Account /",
+      "conf": 0.996,
+      "box": [
+       1432,
+       2198,
+       1550,
+       2235
+      ]
+     },
+     {
+      "text": "Payable to",
+      "conf": 0.901,
+      "box": [
+       1547,
+       2187,
+       1679,
+       2230
+      ]
+     },
+     {
+      "text": "Payment",
+      "conf": 1.0,
+      "box": [
+       942,
+       2225,
+       1092,
+       2268
+      ]
+     },
+     {
+      "text": "C6c72 3125 5012 0901 2398 9",
+      "conf": 0.396,
+      "box": [
+       1432,
+       2209,
+       1801,
+       2265
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 0.619,
+      "box": [
+       339,
+       2263,
+       469,
+       2304
+      ]
+     },
+     {
+      "text": "Betfa & Nessi SA",
+      "conf": 0.491,
+      "box": [
+       1436,
+       2255,
+       1649,
+       2299
+      ]
+     },
+     {
+      "text": "Via ai Ronchi 43",
+      "conf": 0.872,
+      "box": [
+       1436,
+       2290,
+       1641,
+       2331
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.945,
+      "box": [
+       343,
+       2313,
+       569,
+       2355
+      ]
+     },
+     {
+      "text": "6963 Pregassona",
+      "conf": 0.744,
+      "box": [
+       1484,
+       2319,
+       1704,
+       2363
+      ]
+     },
+     {
+      "text": "3125 5012 0901 2398 9",
+      "conf": 0.997,
+      "box": [
+       419,
+       2330,
+       723,
+       2383
+      ]
+     },
+     {
+      "text": "CH-",
+      "conf": 0.686,
+      "box": [
+       1439,
+       2334,
+       1492,
+       2365
+      ]
+     },
+     {
+      "text": "CH72",
+      "conf": 0.772,
+      "box": [
+       340,
+       2350,
+       424,
+       2389
+      ]
+     },
+     {
+      "text": "Betla & Nessi SA",
+      "conf": 0.615,
+      "box": [
+       344,
+       2376,
+       566,
+       2420
+      ]
+     },
+     {
+      "text": "Reterence",
+      "conf": 0.954,
+      "box": [
+       1440,
+       2389,
+       1567,
+       2429
+      ]
+     },
+     {
+      "text": "Via ai Ronchi 43",
+      "conf": 0.888,
+      "box": [
+       344,
+       2412,
+       558,
+       2455
+      ]
+     },
+     {
+      "text": "Ref6re8s2 21685 15130 15876 04984",
+      "conf": 0.567,
+      "box": [
+       1439,
+       2399,
+       1889,
+       2463
+      ]
+     },
+     {
+      "text": "CH-6963 Pregassona",
+      "conf": 0.902,
+      "box": [
+       342,
+       2439,
+       625,
+       2492
+      ]
+     },
+     {
+      "text": "Additional intormation",
+      "conf": 0.815,
+      "box": [
+       1442,
+       2474,
+       1711,
+       2525
+      ]
+     },
+     {
+      "text": "Reterence",
+      "conf": 0.78,
+      "box": [
+       350,
+       2504,
+       466,
+       2533
+      ]
+     },
+     {
+      "text": "t64892 21685 15130 15876 04984",
+      "conf": 0.443,
+      "box": [
+       382,
+       2498,
+       818,
+       2570
+      ]
+     },
+     {
+      "text": "Invoice 0012/2025",
+      "conf": 0.995,
+      "box": [
+       1443,
+       2505,
+       1676,
+       2556
+      ]
+     },
+     {
+      "text": "89",
+      "conf": 1.0,
+      "box": [
+       348,
+       2534,
+       390,
+       2565
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.962,
+      "box": [
+       348,
+       2576,
+       477,
+       2614
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.988,
+      "box": [
+       587,
+       2592,
+       636,
+       2628
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.96,
+      "box": [
+       1446,
+       2581,
+       1585,
+       2622
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.759,
+      "box": [
+       350,
+       2595,
+       592,
+       2646
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.995,
+      "box": [
+       1447,
+       2599,
+       1723,
+       2652
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.954,
+      "box": [
+       354,
+       2635,
+       525,
+       2680
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.79,
+      "box": [
+       1451,
+       2641,
+       1617,
+       2685
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.951,
+      "box": [
+       354,
+       2665,
+       558,
+       2715
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.987,
+      "box": [
+       1452,
+       2672,
+       1645,
+       2717
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.906,
+      "box": [
+       969,
+       2815,
+       1189,
+       2860
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       366,
+       2876,
+       471,
+       2905
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.999,
+      "box": [
+       484,
+       2867,
+       577,
+       2897
+      ]
+     },
+     {
+      "text": "CHhF",
+      "conf": 0.301,
+      "box": [
+       971,
+       2871,
+       1037,
+       2904
+      ]
+     },
+     {
+      "text": "194 727.56",
+      "conf": 0.912,
+      "box": [
+       1085,
+       2856,
+       1232,
+       2897
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.959,
+      "box": [
+       364,
+       2917,
+       433,
+       2955
+      ]
+     },
+     {
+      "text": "194 727.56",
+      "conf": 0.847,
+      "box": [
+       484,
+       2902,
+       633,
+       2946
+      ]
+     },
+     {
+      "text": "Acceptance",
+      "conf": 0.997,
+      "box": [
+       696,
+       2981,
+       829,
+       3021
+      ]
+     },
+     {
+      "text": "part",
+      "conf": 0.987,
+      "box": [
+       1086,
+       2217,
+       1163,
+       2262
+      ]
+     },
+     {
+      "text": "point",
+      "conf": 0.998,
+      "box": [
+       822,
+       2972,
+       889,
+       3008
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

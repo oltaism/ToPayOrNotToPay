@@ -1,0 +1,1941 @@
+{
+ "document": {
+  "id": "doc-cdecc71c223c",
+  "file": "doc-cdecc71c223c.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2026-0001",
+  "issue_date": null,
+  "due_date": "2026-03-15",
+  "order_date": "2026-01-18",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "654269",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Personaldieenstleistungen Schnyder AG",
+  "address": {
+   "street": "Luzernerstrasse 108",
+   "postal_code": "8902",
+   "city": "Urdorf",
+   "country": "CH"
+  },
+  "phone": "+41 (0)29 577 92 96",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-552.764.283",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": null
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "2011.50",
+  "total_including_tax": "2011.50",
+  "amount_paid": null,
+  "amount_due": "2174.43"
+ },
+ "payment": {
+  "terms": "Zahlbar innert 45 Tagen netto",
+  "iban": "CH9329500363451255252",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Personaldieenstleistungen Schnyder AG",
+  "reference": null,
+  "additional_information": "Rechnung 2026-0001",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9329500363451255252",
+   "creditor": {
+    "name": "Personaldieenstleistungen Schnyder AG",
+    "street": "Luzernerstrasse",
+    "house_number": "108",
+    "postal_code": "8902",
+    "city": "Urdorf",
+    "country": "CH"
+   },
+   "amount": "2174.43",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Rechnung 2026-0001",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Seite 1 von 2",
+   "page": 1,
+   "bbox": [
+    1683,
+    100,
+    1843,
+    132
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T+41 (0)29 577 92 96",
+   "page": 1,
+   "bbox": [
+    1481,
+    472,
+    1800,
+    515
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+   "page": 1,
+   "bbox": [
+    176,
+    1413,
+    1190,
+    1463
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-01-10 Lieferung Nr. 9856819",
+   "page": 1,
+   "bbox": [
+    194,
+    1650,
+    642,
+    1687
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-01 1 Lieferung Nr. 7627003",
+   "page": 1,
+   "bbox": [
+    194,
+    1744,
+    642,
+    1780
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-01-15 - Lieferung Nr. 2755046",
+   "page": 1,
+   "bbox": [
+    193,
+    1839,
+    642,
+    1876
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-01219 Lieferung Nr. 1491130",
+   "page": 1,
+   "bbox": [
+    194,
+    1934,
+    642,
+    1970
+   ]
+  },
+  {
+   "category": "other",
+   "text": "PER-218 Überstundenzuschlag 25 %",
+   "page": 1,
+   "bbox": [
+    303,
+    1977,
+    889,
+    2017
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 45 Tagen netto",
+   "page": 1,
+   "bbox": [
+    181,
+    2299,
+    639,
+    2350
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Personaldieenstleistungen Schnyder AG T*41(oi29 5779296",
+   "page": 1,
+   "bbox": [
+    181,
+    2559,
+    970,
+    2597
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1002,
+    712,
+    1341,
+    752
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.967,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1004,
+    753,
+    1209,
+    791
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1004,
+    794,
+    1184,
+    832
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1004,
+    794,
+    1184,
+    832
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1000,
+    882,
+    1395,
+    915
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.612,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    172,
+    1166,
+    732,
+    1245
+   ],
+   "raw_text": "Rechnung 2026-0001",
+   "normalized_value": "2026-0001",
+   "confidence": 1.0,
+   "extraction_method": "label_value ('rechnung')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    568,
+    1280,
+    765,
+    1355
+   ],
+   "raw_text": "Fallig am 2026-03-15",
+   "normalized_value": "2026-03-15",
+   "confidence": 0.839,
+   "extraction_method": "label_value:date_dmy ('fallig am')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    176,
+    770,
+    639,
+    803
+   ],
+   "raw_text": "Bestelldatum: 2026-01-18",
+   "normalized_value": "2026-01-18",
+   "confidence": 0.726,
+   "extraction_method": "label_value:date_dmy ('bestelldatum')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    176,
+    818,
+    570,
+    851
+   ],
+   "raw_text": "Kunden-Nr : 654269",
+   "normalized_value": "654269",
+   "confidence": 0.675,
+   "extraction_method": "label_value ('kunden-nr')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    348,
+    286,
+    1142,
+    348
+   ],
+   "raw_text": "Personaldieenstleistungen Schnyder AG",
+   "normalized_value": "Personaldieenstleistungen Schnyder AG",
+   "confidence": 0.833,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    349,
+    345,
+    632,
+    378
+   ],
+   "raw_text": "Luzernerstrasse 108",
+   "normalized_value": "Luzernerstrasse 108",
+   "confidence": 0.971,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    351,
+    380,
+    526,
+    416
+   ],
+   "raw_text": "8902 Urdorf",
+   "normalized_value": "8902",
+   "confidence": 0.952,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    351,
+    380,
+    526,
+    416
+   ],
+   "raw_text": "8902 Urdorf",
+   "normalized_value": "Urdorf",
+   "confidence": 0.952,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    352,
+    416,
+    472,
+    449
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1481,
+    472,
+    1800,
+    515
+   ],
+   "raw_text": "T+41 (0)29 577 92 96",
+   "normalized_value": "+41 (0)29 577 92 96",
+   "confidence": 0.679,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1258,
+    2593,
+    1482,
+    2624
+   ],
+   "raw_text": "ChE 552.764.283",
+   "normalized_value": "CHE-552.764.283",
+   "confidence": 0.289,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1157,
+    1998,
+    1540,
+    2036
+   ],
+   "raw_text": "CH93 2950 0363 4512 5525 2",
+   "normalized_value": "CH9329500363451255252",
+   "confidence": 0.85,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    181,
+    2299,
+    639,
+    2350
+   ],
+   "raw_text": "Zahlbar innert 45 Tagen netto",
+   "normalized_value": "Zahlbar innert 45 Tagen netto",
+   "confidence": 0.988,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1157,
+    2032,
+    1666,
+    2070
+   ],
+   "raw_text": "Personaldieenstleistungen Schnyder AG",
+   "normalized_value": "Personaldieenstleistungen Schnyder AG",
+   "confidence": 0.753,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    49,
+    2626,
+    896,
+    2671
+   ],
+   "raw_text": "CHF 2 174,43 CHF 2 174,43",
+   "normalized_value": "2174.43",
+   "confidence": 0.603,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    660,
+    2053,
+    1127,
+    2510
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9329500363451255252",
+    "amount": "2174.43",
+    "currency": "CHF",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Rechnung 2026-0001",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1102,
+    2057,
+    1855,
+    2097
+   ],
+   "raw_text": "Total exkl MWST 2'011.50",
+   "normalized_value": "2011.50",
+   "confidence": 0.708,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1102,
+    2057,
+    1855,
+    2097
+   ],
+   "raw_text": "Total exkl MWST 2'011.50",
+   "normalized_value": "2011.50",
+   "confidence": 0.708,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "2174.43",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-cdecc71c223c.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 40
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 16
+   }
+  ],
+  "unassigned_segments": 68
+ },
+ "raw_ocr": {
+  "id": "doc-cdecc71c223c",
+  "file": "doc-cdecc71c223c.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1 von 2",
+     "Personaldieenstleistungen Schnyder AG",
+     "Luzernerstrasse 108",
+     "8902 Urdorf",
+     "Schweiz",
+     "T+41 (0)29 577 92 96",
+     "Mail verkauf@personaldieenstleistungen-schnyder ch",
+     "Wwww personaldieenstleistungen-schnyder ch",
+     "Periode: 2025-12-01 2025-12-31 Elsinore Research AG",
+     "Bestelldatum: 2026-01-18 Austrasse 39",
+     "4052 Basel",
+     "Kunden-Nr : 654269 Schweiz",
+     "Ihre UID: CHE-030.006.295",
+     "Urdorf; 2026-01-29",
+     "Rechnung 2026-0001",
+     "Rechnungsnummer Fallig am",
+     "2026-0001 2026-03-15",
+     "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+     "Pos. Art-Nr. Leistung Mng Ansatz Gesamtpreis",
+     "CHF CHF",
+     "1 PER-126 Spesenpauschale Montage 1 Tage 38.50 38.50",
+     "2026-01-10 Lieferung Nr. 9856819",
+     "2 PER-126 Spesenpauschale Montage 10 Tage 38.50 385.00",
+     "2026-01 1 Lieferung Nr. 7627003",
+     "3 PER-126 Spesenpauschale Montage 20 Tage 38.50 770.00",
+     "2026-01-15 - Lieferung Nr. 2755046",
+     "4 PER-126 Spesenpauschale Montage 20 Tage 38.50 770.00",
+     "2026-01219 Lieferung Nr. 1491130",
+     "5 PER-218 Überstundenzuschlag 25 % 3h 16.00 48.00",
+     "Total exkl MWST 2'011.50",
+     "MWST 8.109 auf 2'011.50 162.93",
+     "Totalbetrag CHF 2'174.43",
+     "Zahlbar innert 45 Tagen netto",
+     "Mit freundlichen Grüssen",
+     "Personaldieenstleistungen Schnyder AG T*41(oi29 5779296 MWSTNe s Genchtsstandist",
+     "Luzernerstrasse 108 Mail verkautopersonaldicenstleistungen ChE 552.764.283 Urdort.",
+     "8902 Urdort schnyder ch",
+     "Wwwwpersonaldieenstleistungen-",
+     "schnyder ch"
+    ],
+    "words": [
+     {
+      "text": "Seite 1 von 2",
+      "conf": 0.445,
+      "box": [
+       1683,
+       100,
+       1843,
+       132
+      ]
+     },
+     {
+      "text": "Personaldieenstleistungen Schnyder AG",
+      "conf": 0.833,
+      "box": [
+       348,
+       286,
+       1142,
+       348
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.971,
+      "box": [
+       349,
+       345,
+       632,
+       378
+      ]
+     },
+     {
+      "text": "8902 Urdorf",
+      "conf": 0.952,
+      "box": [
+       351,
+       380,
+       526,
+       416
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       352,
+       416,
+       472,
+       449
+      ]
+     },
+     {
+      "text": "T+41 (0)29 577 92 96",
+      "conf": 0.679,
+      "box": [
+       1481,
+       472,
+       1800,
+       515
+      ]
+     },
+     {
+      "text": "Mail verkauf@personaldieenstleistungen-schnyder ch",
+      "conf": 0.76,
+      "box": [
+       1077,
+       513,
+       1796,
+       551
+      ]
+     },
+     {
+      "text": "Wwww personaldieenstleistungen-schnyder ch",
+      "conf": 0.817,
+      "box": [
+       1146,
+       547,
+       1798,
+       585
+      ]
+     },
+     {
+      "text": "Periode:",
+      "conf": 0.999,
+      "box": [
+       175,
+       721,
+       318,
+       759
+      ]
+     },
+     {
+      "text": "2025-12-01",
+      "conf": 0.999,
+      "box": [
+       442,
+       721,
+       638,
+       759
+      ]
+     },
+     {
+      "text": "2025-12-31",
+      "conf": 0.999,
+      "box": [
+       661,
+       718,
+       857,
+       756
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.967,
+      "box": [
+       1002,
+       712,
+       1341,
+       752
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.996,
+      "box": [
+       1004,
+       753,
+       1209,
+       791
+      ]
+     },
+     {
+      "text": "Bestelldatum:",
+      "conf": 0.979,
+      "box": [
+       176,
+       770,
+       410,
+       803
+      ]
+     },
+     {
+      "text": "2026-01-18",
+      "conf": 0.726,
+      "box": [
+       443,
+       770,
+       639,
+       803
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1004,
+       794,
+       1184,
+       832
+      ]
+     },
+     {
+      "text": "Kunden-Nr :",
+      "conf": 0.675,
+      "box": [
+       176,
+       818,
+       378,
+       851
+      ]
+     },
+     {
+      "text": "654269",
+      "conf": 1.0,
+      "box": [
+       443,
+       818,
+       570,
+       851
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       1002,
+       833,
+       1136,
+       871
+      ]
+     },
+     {
+      "text": "Ihre UID: CHE-030.006.295",
+      "conf": 0.612,
+      "box": [
+       1000,
+       882,
+       1395,
+       915
+      ]
+     },
+     {
+      "text": "Urdorf; 2026-01-29",
+      "conf": 0.844,
+      "box": [
+       1543,
+       1063,
+       1851,
+       1104
+      ]
+     },
+     {
+      "text": "Rechnung 2026-0001",
+      "conf": 1.0,
+      "box": [
+       172,
+       1166,
+       732,
+       1245
+      ]
+     },
+     {
+      "text": "Rechnungsnummer",
+      "conf": 1.0,
+      "box": [
+       176,
+       1281,
+       499,
+       1324
+      ]
+     },
+     {
+      "text": "Fallig am",
+      "conf": 0.839,
+      "box": [
+       568,
+       1280,
+       725,
+       1323
+      ]
+     },
+     {
+      "text": "2026-0001",
+      "conf": 0.629,
+      "box": [
+       177,
+       1319,
+       359,
+       1357
+      ]
+     },
+     {
+      "text": "2026-03-15",
+      "conf": 1.0,
+      "box": [
+       568,
+       1319,
+       765,
+       1355
+      ]
+     },
+     {
+      "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+      "conf": 0.824,
+      "box": [
+       176,
+       1413,
+       1190,
+       1463
+      ]
+     },
+     {
+      "text": "Ansatz",
+      "conf": 1.0,
+      "box": [
+       1435,
+       1496,
+       1548,
+       1536
+      ]
+     },
+     {
+      "text": "Gesamtpreis",
+      "conf": 0.995,
+      "box": [
+       1641,
+       1495,
+       1837,
+       1534
+      ]
+     },
+     {
+      "text": "Pos.",
+      "conf": 0.928,
+      "box": [
+       194,
+       1523,
+       262,
+       1555
+      ]
+     },
+     {
+      "text": "Art-Nr.",
+      "conf": 0.143,
+      "box": [
+       304,
+       1523,
+       420,
+       1555
+      ]
+     },
+     {
+      "text": "Leistung",
+      "conf": 1.0,
+      "box": [
+       463,
+       1517,
+       603,
+       1565
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.935,
+      "box": [
+       1474,
+       1536,
+       1549,
+       1574
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.961,
+      "box": [
+       1762,
+       1536,
+       1837,
+       1572
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       194,
+       1606,
+       219,
+       1635
+      ]
+     },
+     {
+      "text": "PER-126",
+      "conf": 0.78,
+      "box": [
+       300,
+       1600,
+       448,
+       1638
+      ]
+     },
+     {
+      "text": "Spesenpauschale Montage",
+      "conf": 0.916,
+      "box": [
+       465,
+       1599,
+       876,
+       1642
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1236,
+       1599,
+       1262,
+       1630
+      ]
+     },
+     {
+      "text": "38.50",
+      "conf": 0.825,
+      "box": [
+       1452,
+       1596,
+       1549,
+       1634
+      ]
+     },
+     {
+      "text": "38.50",
+      "conf": 0.997,
+      "box": [
+       1740,
+       1597,
+       1836,
+       1630
+      ]
+     },
+     {
+      "text": "2026-01-10",
+      "conf": 0.832,
+      "box": [
+       194,
+       1651,
+       351,
+       1681
+      ]
+     },
+     {
+      "text": "Lieferung Nr. 9856819",
+      "conf": 0.558,
+      "box": [
+       361,
+       1650,
+       642,
+       1687
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       194,
+       1697,
+       221,
+       1728
+      ]
+     },
+     {
+      "text": "PER-126",
+      "conf": 0.802,
+      "box": [
+       303,
+       1694,
+       448,
+       1732
+      ]
+     },
+     {
+      "text": "Spesenpauschale Montage",
+      "conf": 0.994,
+      "box": [
+       467,
+       1693,
+       876,
+       1736
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 1.0,
+      "box": [
+       1216,
+       1692,
+       1266,
+       1729
+      ]
+     },
+     {
+      "text": "38.50",
+      "conf": 0.998,
+      "box": [
+       1454,
+       1689,
+       1551,
+       1727
+      ]
+     },
+     {
+      "text": "385.00",
+      "conf": 0.998,
+      "box": [
+       1721,
+       1689,
+       1839,
+       1727
+      ]
+     },
+     {
+      "text": "2026-01 1",
+      "conf": 0.359,
+      "box": [
+       194,
+       1747,
+       351,
+       1776
+      ]
+     },
+     {
+      "text": "Lieferung Nr. 7627003",
+      "conf": 0.679,
+      "box": [
+       361,
+       1744,
+       642,
+       1780
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       194,
+       1793,
+       221,
+       1824
+      ]
+     },
+     {
+      "text": "PER-126",
+      "conf": 0.682,
+      "box": [
+       303,
+       1790,
+       448,
+       1828
+      ]
+     },
+     {
+      "text": "Spesenpauschale Montage",
+      "conf": 0.998,
+      "box": [
+       467,
+       1789,
+       876,
+       1829
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       1216,
+       1785,
+       1266,
+       1823
+      ]
+     },
+     {
+      "text": "38.50",
+      "conf": 0.994,
+      "box": [
+       1454,
+       1785,
+       1551,
+       1823
+      ]
+     },
+     {
+      "text": "770.00",
+      "conf": 0.993,
+      "box": [
+       1721,
+       1785,
+       1839,
+       1821
+      ]
+     },
+     {
+      "text": "2026-01-15 - Lieferung Nr. 2755046",
+      "conf": 0.426,
+      "box": [
+       193,
+       1839,
+       642,
+       1876
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.999,
+      "box": [
+       196,
+       1889,
+       221,
+       1916
+      ]
+     },
+     {
+      "text": "PER-126",
+      "conf": 0.998,
+      "box": [
+       304,
+       1887,
+       447,
+       1920
+      ]
+     },
+     {
+      "text": "Spesenpauschale Montage",
+      "conf": 1.0,
+      "box": [
+       467,
+       1882,
+       876,
+       1925
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       1214,
+       1881,
+       1266,
+       1919
+      ]
+     },
+     {
+      "text": "38.50",
+      "conf": 0.753,
+      "box": [
+       1454,
+       1879,
+       1551,
+       1917
+      ]
+     },
+     {
+      "text": "770.00",
+      "conf": 0.994,
+      "box": [
+       1721,
+       1879,
+       1839,
+       1917
+      ]
+     },
+     {
+      "text": "2026-01219",
+      "conf": 0.332,
+      "box": [
+       194,
+       1935,
+       351,
+       1964
+      ]
+     },
+     {
+      "text": "Lieferung Nr. 1491130",
+      "conf": 0.907,
+      "box": [
+       361,
+       1934,
+       642,
+       1970
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       196,
+       1983,
+       223,
+       2014
+      ]
+     },
+     {
+      "text": "PER-218",
+      "conf": 0.918,
+      "box": [
+       303,
+       1979,
+       448,
+       2017
+      ]
+     },
+     {
+      "text": "Überstundenzuschlag 25 %",
+      "conf": 0.823,
+      "box": [
+       467,
+       1977,
+       889,
+       2017
+      ]
+     },
+     {
+      "text": "3h",
+      "conf": 0.998,
+      "box": [
+       1287,
+       1977,
+       1346,
+       2013
+      ]
+     },
+     {
+      "text": "16.00",
+      "conf": 0.99,
+      "box": [
+       1456,
+       1975,
+       1551,
+       2013
+      ]
+     },
+     {
+      "text": "48.00",
+      "conf": 0.811,
+      "box": [
+       1745,
+       1976,
+       1838,
+       2009
+      ]
+     },
+     {
+      "text": "Total exkl MWST",
+      "conf": 0.738,
+      "box": [
+       1102,
+       2059,
+       1378,
+       2097
+      ]
+     },
+     {
+      "text": "2'011.50",
+      "conf": 0.708,
+      "box": [
+       1710,
+       2057,
+       1855,
+       2095
+      ]
+     },
+     {
+      "text": "MWST 8.109 auf 2'011.50",
+      "conf": 0.948,
+      "box": [
+       1104,
+       2114,
+       1519,
+       2152
+      ]
+     },
+     {
+      "text": "162.93",
+      "conf": 0.937,
+      "box": [
+       1737,
+       2112,
+       1855,
+       2150
+      ]
+     },
+     {
+      "text": "Totalbetrag",
+      "conf": 1.0,
+      "box": [
+       1121,
+       2176,
+       1336,
+       2229
+      ]
+     },
+     {
+      "text": "CHF 2'174.43",
+      "conf": 0.642,
+      "box": [
+       1589,
+       2178,
+       1835,
+       2218
+      ]
+     },
+     {
+      "text": "Zahlbar innert 45 Tagen netto",
+      "conf": 0.988,
+      "box": [
+       181,
+       2299,
+       639,
+       2350
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüssen",
+      "conf": 0.84,
+      "box": [
+       182,
+       2381,
+       562,
+       2419
+      ]
+     },
+     {
+      "text": "Personaldieenstleistungen Schnyder AG",
+      "conf": 0.965,
+      "box": [
+       181,
+       2559,
+       660,
+       2597
+      ]
+     },
+     {
+      "text": "T*41(oi29 5779296",
+      "conf": 0.293,
+      "box": [
+       690,
+       2561,
+       970,
+       2594
+      ]
+     },
+     {
+      "text": "MWSTNe s",
+      "conf": 0.167,
+      "box": [
+       1258,
+       2558,
+       1409,
+       2587
+      ]
+     },
+     {
+      "text": "Genchtsstandist",
+      "conf": 0.746,
+      "box": [
+       1606,
+       2558,
+       1811,
+       2587
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.889,
+      "box": [
+       183,
+       2595,
+       429,
+       2626
+      ]
+     },
+     {
+      "text": "Mail verkautopersonaldicenstleistungen",
+      "conf": 0.461,
+      "box": [
+       692,
+       2595,
+       1185,
+       2626
+      ]
+     },
+     {
+      "text": "ChE 552.764.283",
+      "conf": 0.289,
+      "box": [
+       1258,
+       2593,
+       1482,
+       2624
+      ]
+     },
+     {
+      "text": "Urdort.",
+      "conf": 0.917,
+      "box": [
+       1604,
+       2589,
+       1696,
+       2625
+      ]
+     },
+     {
+      "text": "8902 Urdort",
+      "conf": 0.953,
+      "box": [
+       183,
+       2631,
+       337,
+       2661
+      ]
+     },
+     {
+      "text": "schnyder ch",
+      "conf": 0.542,
+      "box": [
+       690,
+       2631,
+       835,
+       2663
+      ]
+     },
+     {
+      "text": "Wwwwpersonaldieenstleistungen-",
+      "conf": 0.88,
+      "box": [
+       692,
+       2663,
+       1125,
+       2695
+      ]
+     },
+     {
+      "text": "schnyder ch",
+      "conf": 0.986,
+      "box": [
+       688,
+       2696,
+       839,
+       2732
+      ]
+     },
+     {
+      "text": "Mng",
+      "conf": 0.998,
+      "box": [
+       1258,
+       1514,
+       1346,
+       1562
+      ]
+     },
+     {
+      "text": "Tage",
+      "conf": 0.999,
+      "box": [
+       1258,
+       1595,
+       1348,
+       1644
+      ]
+     },
+     {
+      "text": "Tage",
+      "conf": 0.754,
+      "box": [
+       1258,
+       1688,
+       1348,
+       1736
+      ]
+     },
+     {
+      "text": "Tage",
+      "conf": 1.0,
+      "box": [
+       1258,
+       1782,
+       1348,
+       1832
+      ]
+     },
+     {
+      "text": "Tage",
+      "conf": 1.0,
+      "box": [
+       1258,
+       1878,
+       1348,
+       1928
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH93 2950 0363 4512 5525 2",
+     "Konto / Zahlbar an Personaldieenstleistungen Schnyder AG",
+     "CH93 2950 0363 4512 5525 2 Luzernerstrasse 108",
+     "Personaldieenstleistungen Schnyder AG CH-8902 Urdort",
+     "Luzernerstrasse 108",
+     "CH-8902 Urdort Zusatzliche Intormationen",
+     "Zahlbar durch Rechnung 2026-0001",
+     "Elsinore Research AG",
+     "Austrasse 39 Zahlbar durch",
+     "CH- 4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung Betrag Wahrung Betrag",
+     "CHF 2 174,43 CHF 2 174,43",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 0.998,
+      "box": [
+       43,
+       1968,
+       324,
+       2019
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       654,
+       1968,
+       781,
+       2006
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.974,
+      "box": [
+       1156,
+       1969,
+       1384,
+       1998
+      ]
+     },
+     {
+      "text": "CH93 2950 0363 4512 5525 2",
+      "conf": 0.85,
+      "box": [
+       1157,
+       1998,
+       1540,
+       2036
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.869,
+      "box": [
+       45,
+       2031,
+       248,
+       2057
+      ]
+     },
+     {
+      "text": "Personaldieenstleistungen Schnyder AG",
+      "conf": 0.753,
+      "box": [
+       1157,
+       2032,
+       1666,
+       2070
+      ]
+     },
+     {
+      "text": "CH93 2950 0363 4512 5525 2",
+      "conf": 0.945,
+      "box": [
+       44,
+       2057,
+       427,
+       2095
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.996,
+      "box": [
+       1157,
+       2068,
+       1423,
+       2104
+      ]
+     },
+     {
+      "text": "Personaldieenstleistungen Schnyder AG",
+      "conf": 0.999,
+      "box": [
+       44,
+       2091,
+       555,
+       2130
+      ]
+     },
+     {
+      "text": "CH-8902 Urdort",
+      "conf": 0.886,
+      "box": [
+       1157,
+       2102,
+       1365,
+       2138
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.785,
+      "box": [
+       45,
+       2129,
+       310,
+       2160
+      ]
+     },
+     {
+      "text": "CH-8902 Urdort",
+      "conf": 0.985,
+      "box": [
+       47,
+       2162,
+       251,
+       2198
+      ]
+     },
+     {
+      "text": "Zusatzliche Intormationen",
+      "conf": 0.768,
+      "box": [
+       1158,
+       2170,
+       1477,
+       2199
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.978,
+      "box": [
+       45,
+       2211,
+       203,
+       2240
+      ]
+     },
+     {
+      "text": "Rechnung 2026-0001",
+      "conf": 0.736,
+      "box": [
+       1159,
+       2201,
+       1435,
+       2239
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       47,
+       2237,
+       331,
+       2273
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.706,
+      "box": [
+       48,
+       2277,
+       219,
+       2309
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.544,
+      "box": [
+       1158,
+       2268,
+       1333,
+       2297
+      ]
+     },
+     {
+      "text": "CH- 4052 Basel",
+      "conf": 0.718,
+      "box": [
+       48,
+       2312,
+       246,
+       2345
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.902,
+      "box": [
+       1159,
+       2299,
+       1444,
+       2336
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.847,
+      "box": [
+       1159,
+       2333,
+       1332,
+       2371
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.966,
+      "box": [
+       1160,
+       2371,
+       1358,
+       2402
+      ]
+     },
+     {
+      "text": "Wahrung",
+      "conf": 0.988,
+      "box": [
+       48,
+       2587,
+       157,
+       2623
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 0.937,
+      "box": [
+       168,
+       2590,
+       247,
+       2620
+      ]
+     },
+     {
+      "text": "Wahrung Betrag",
+      "conf": 0.951,
+      "box": [
+       658,
+       2580,
+       867,
+       2619
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.956,
+      "box": [
+       49,
+       2635,
+       119,
+       2671
+      ]
+     },
+     {
+      "text": "2 174,43",
+      "conf": 0.603,
+      "box": [
+       167,
+       2636,
+       285,
+       2665
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.856,
+      "box": [
+       660,
+       2631,
+       728,
+       2663
+      ]
+     },
+     {
+      "text": "2 174,43",
+      "conf": 0.932,
+      "box": [
+       777,
+       2626,
+       896,
+       2663
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 0.898,
+      "box": [
+       406,
+       2725,
+       573,
+       2752
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1022 @@
+{
+ "document": {
+  "id": "doc-ff91f7865999",
+  "file": "doc-ff91f7865999.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0057/2025",
+  "issue_date": "2025-09-18",
+  "due_date": "2025-09-28",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Mousetrap Software GmbH",
+  "address": {
+   "street": "Baslerstrasse 99",
+   "postal_code": "6343",
+   "city": "Rotkreuz",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": "accounts@mousetrap-software.ch",
+  "website": "www.mousetrap-software.ch",
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "MOU-837",
+   "description": "ERP base module licence lic.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "50115.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "MOU-639",
+   "description": "Consultant project day d",
+   "quantity": "4",
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1800.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "MOU-593",
+   "description": "MES production control module licence lic.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "30270.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "21050.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "21050.00",
+  "total_including_tax": "22755.05",
+  "amount_paid": null,
+  "amount_due": "22755.05"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH4213715931898757280",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Mousetrap Software GmbH",
+  "reference": "RF11863112340861",
+  "additional_information": "Invoice 0057/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH4213715931898757280",
+   "creditor": {
+    "name": "Mousetrap Software GmbH",
+    "street": "Baslerstrasse",
+    "house_number": "99",
+    "postal_code": "6343",
+    "city": "Rotkreuz",
+    "country": "CH"
+   },
+   "amount": "22755.05",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF11863112340861",
+   "message": "Invoice 0057/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "M o u s e t r a p S o ft ft w a r e",
+   "page": 1,
+   "bbox": [
+    168,
+    212,
+    571,
+    259
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telephone +41 (0)91 353 11 20",
+   "page": 1,
+   "bbox": [
+    168,
+    379,
+    551,
+    411
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    168,
+    1162,
+    451,
+    1192
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Please find below our invoice for the following:",
+   "page": 1,
+   "bbox": [
+    168,
+    1235,
+    853,
+    1268
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VAT 8.1 % on 21'050.–",
+   "page": 1,
+   "bbox": [
+    1210,
+    1893,
+    1516,
+    1919
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of jurisdiction: Rotkreuz.",
+   "page": 1,
+   "bbox": [
+    168,
+    2166,
+    501,
+    2191
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e c e i p t",
+   "page": 2,
+   "bbox": [
+    51,
+    1963,
+    169,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a y m e n t p a r t",
+   "page": 2,
+   "bbox": [
+    661,
+    1964,
+    870,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A c c o u n t / P a y a b l e t o",
+   "page": 2,
+   "bbox": [
+    1162,
+    1969,
+    1406,
+    1993
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H 4 2 1 3 7 1 5 9 3 1 8 9 8 7 5 7 2 8 0",
+   "page": 2,
+   "bbox": [
+    1162,
+    2002,
+    1532,
+    2022
+   ]
+  },
+  {
+   "category": "other",
+   "text": "M o u s e t r a p S o f t w a r e G m b H",
+   "page": 2,
+   "bbox": [
+    1163,
+    2036,
+    1495,
+    2062
+   ]
+  },
+  {
+   "category": "other",
+   "text": "B a s l e r s t r a s s e 9 9",
+   "page": 2,
+   "bbox": [
+    1163,
+    2071,
+    1366,
+    2091
+   ]
+  },
+  {
+   "category": "other",
+   "text": "6 3 4 3 R o t k r e u z",
+   "page": 2,
+   "bbox": [
+    1212,
+    2105,
+    1390,
+    2126
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 6 3 4 3 R o t k r e u z",
+   "page": 2,
+   "bbox": [
+    90,
+    2154,
+    277,
+    2175
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e f e r e n c e",
+   "page": 2,
+   "bbox": [
+    1163,
+    2171,
+    1281,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R F 1 1 8 6 3 1 1 2 3 4 0 8 6 1",
+   "page": 2,
+   "bbox": [
+    1163,
+    2204,
+    1436,
+    2224
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A d d i t i o n a l i n f o r m a t i o n",
+   "page": 2,
+   "bbox": [
+    1162,
+    2269,
+    1426,
+    2288
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a y a b l e b y",
+   "page": 2,
+   "bbox": [
+    50,
+    2281,
+    165,
+    2302
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E l s i n o r e R e s e a r c h A G",
+   "page": 2,
+   "bbox": [
+    51,
+    2312,
+    321,
+    2332
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I n v o i c e 0 0 5 7 / 2 0 2 5",
+   "page": 2,
+   "bbox": [
+    1163,
+    2302,
+    1387,
+    2323
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A u s t r a s s e 3 9",
+   "page": 2,
+   "bbox": [
+    49,
+    2347,
+    210,
+    2367
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H - 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    50,
+    2381,
+    235,
+    2401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    1202,
+    2469,
+    1347,
+    2490
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C u r r e n c y",
+   "page": 2,
+   "bbox": [
+    50,
+    2582,
+    146,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C u r r e n c y A m o u n t",
+   "page": 2,
+   "bbox": [
+    660,
+    2580,
+    871,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2 2 7 5 5 . 0 5",
+   "page": 2,
+   "bbox": [
+    168,
+    2627,
+    289,
+    2647
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A c c e p t a n c e p o i n t",
+   "page": 2,
+   "bbox": [
+    376,
+    2719,
+    560,
+    2740
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 21050.00 + tax 21050.00 = 42100.00, the invoice shows 22755.05 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "22755.05",
+     "42100.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 3 line amounts add up to 82185.00, the subtotal shows 21050.00",
+    "candidates": [
+     "21050.00",
+     "82185.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    168,
+    545,
+    491,
+    570
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    167,
+    589,
+    466,
+    621
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    167,
+    634,
+    356,
+    657
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    167,
+    675,
+    326,
+    700
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    167,
+    675,
+    326,
+    700
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    169,
+    909,
+    587,
+    957
+   ],
+   "raw_text": "Invoice 0057/2025",
+   "normalized_value": "0057/2025",
+   "confidence": null,
+   "extraction_method": "label_value ('invoice')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    863,
+    1016,
+    1060,
+    1085
+   ],
+   "raw_text": "Date of issue 2025-09-18",
+   "normalized_value": "2025-09-18",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('date of issue')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    1143,
+    1017,
+    1318,
+    1085
+   ],
+   "raw_text": "Pay by 2025-09-28",
+   "normalized_value": "2025-09-28",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    896,
+    158,
+    1386,
+    201
+   ],
+   "raw_text": "Mousetrap Software GmbH",
+   "normalized_value": "Mousetrap Software GmbH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    897,
+    212,
+    1113,
+    235
+   ],
+   "raw_text": "Baslerstrasse 99",
+   "normalized_value": "Baslerstrasse 99",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    897,
+    251,
+    1087,
+    274
+   ],
+   "raw_text": "6343 Rotkreuz",
+   "normalized_value": "6343",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    897,
+    251,
+    1087,
+    274
+   ],
+   "raw_text": "6343 Rotkreuz",
+   "normalized_value": "Rotkreuz",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    593,
+    382,
+    1077,
+    411
+   ],
+   "raw_text": "E accounts@mousetrap-software.ch",
+   "normalized_value": "accounts@mousetrap-software.ch",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1117,
+    382,
+    1506,
+    411
+   ],
+   "raw_text": "www.mousetrap-software.ch",
+   "normalized_value": "www.mousetrap-software.ch",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    182,
+    1477,
+    1882,
+    1505
+   ],
+   "raw_text": "1 MOU-837 ERP base module licence 50 115.00 / 8.1 % 5'750.–",
+   "normalized_value": "50115.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    182,
+    1477,
+    1882,
+    1505
+   ],
+   "raw_text": "1 MOU-837 ERP base module licence 50 115.00 / 8.1 % 5'750.–",
+   "normalized_value": "ERP base module licence lic.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    183,
+    1587,
+    1882,
+    1621
+   ],
+   "raw_text": "2 MOU-639 Consultant project day 4 1'800.00 / 8.1 % 7'200.–",
+   "normalized_value": "4",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    183,
+    1587,
+    1882,
+    1621
+   ],
+   "raw_text": "2 MOU-639 Consultant project day 4 1'800.00 / 8.1 % 7'200.–",
+   "normalized_value": "1800.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    183,
+    1587,
+    1882,
+    1621
+   ],
+   "raw_text": "2 MOU-639 Consultant project day 4 1'800.00 / 8.1 % 7'200.–",
+   "normalized_value": "Consultant project day d",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    183,
+    1697,
+    1882,
+    1731
+   ],
+   "raw_text": "3 MOU-593 MES production control module licence 30 270.00 / 8.1 % 8'100.–",
+   "normalized_value": "30270.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    183,
+    1697,
+    1882,
+    1731
+   ],
+   "raw_text": "3 MOU-593 MES production control module licence 30 270.00 / 8.1 % 8'100.–",
+   "normalized_value": "MES production control module licence lic.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    659,
+    2050,
+    1110,
+    2500
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH4213715931898757280",
+    "amount": "22755.05",
+    "currency": "CHF",
+    "reference": "RF11863112340861"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH4213715931898757280",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "RF11863112340861",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Mousetrap Software GmbH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 0057/2025",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1211,
+    1834,
+    1897,
+    1860
+   ],
+   "raw_text": "Total excl. VAT 21'050.–",
+   "normalized_value": "21050.00",
+   "confidence": null,
+   "extraction_method": "label_value ('total excl')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1211,
+    1834,
+    1897,
+    1860
+   ],
+   "raw_text": "Total excl. VAT 21'050.–",
+   "normalized_value": "21050.00",
+   "confidence": null,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1231,
+    1963,
+    1879,
+    1992
+   ],
+   "raw_text": "Total due 22'755.05 CHF",
+   "normalized_value": "22755.05",
+   "confidence": null,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1231,
+    1963,
+    1879,
+    1992
+   ],
+   "raw_text": "Total due 22'755.05 CHF",
+   "normalized_value": "22755.05",
+   "confidence": null,
+   "extraction_method": "label_value ('total due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ff91f7865999.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 32
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 25
+   }
+  ],
+  "unassigned_segments": 69
+ },
+ "raw_ocr": {
+  "id": "doc-ff91f7865999",
+  "file": "doc-ff91f7865999.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Mousetrap Software GmbH",
+     "Baslerstrasse 99",
+     "6343 Rotkreuz",
+     "Switzerland",
+     "Telephone +41 (0)91 353 11 20 E accounts@mousetrap-software.ch www.mousetrap-software.ch",
+     "Elsinore Research AG",
+     "Finance Department",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Invoice 0057/2025",
+     "Invoice #",
+     "0057/2025",
+     "Period",
+     "2025-08-01 – 2025-08-31",
+     "Date of issue",
+     "2025-09-18",
+     "Pay by",
+     "2025-09-28",
+     "Dear Sir or Madam,",
+     "Please find below our invoice for the following:",
+     "No. Code Service Quantity Price CHF VAT",
+     "rate",
+     "Net",
+     "amount",
+     "CHF",
+     "1 MOU-837 ERP base module licence 50 115.00 /",
+     "lic.",
+     "8.1 % 5'750.–",
+     "2 MOU-639 Consultant project day 4 1'800.00 /",
+     "d",
+     "8.1 % 7'200.–",
+     "3 MOU-593 MES production control module licence 30 270.00 /",
+     "lic.",
+     "8.1 % 8'100.–",
+     "Total excl. VAT 21'050.–",
+     "VAT 8.1 % on 21'050.– 1'705.05",
+     "Total due 22'755.05 CHF",
+     "Kind regards",
+     "Place of jurisdiction: Rotkreuz.",
+     "Mousetrap Software",
+     "Page 1 of 2"
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "R",
+     "eceipt",
+     "Account/Payableto",
+     "CH4213715931898757280",
+     "MousetrapSoftwareGmbH",
+     "Baslerstrasse99",
+     "CH-6343Rotkreuz",
+     "Reference",
+     "RF11863112340861",
+     "Payableby",
+     "ElsinoreResearchAG",
+     "Austrasse39",
+     "CH-4052Basel Currency Amoun",
+     "t",
+     "CHF22755.05",
+     "Acceptancepoint",
+     "Paymentpart",
+     "CurrencyAmount",
+     "CHF22755.05",
+     "Account/Payableto",
+     "CH4213715931898757280",
+     "MousetrapSoftwareGmbH",
+     "Baslerstrasse99",
+     "CH-6343Rotkreuz",
+     "Reference",
+     "RF11863112340861",
+     "Additionalinformation Invoice 0057/2025 Payable by Elsinore Research AG Austrasse 39 CH-4052 Basel"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

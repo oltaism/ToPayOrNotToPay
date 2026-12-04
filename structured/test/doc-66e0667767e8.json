@@ -1,0 +1,4294 @@
+{
+ "document": {
+  "id": "doc-66e0667767e8",
+  "file": "doc-66e0667767e8.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2026",
+  "issue_date": "2026-01-21",
+  "due_date": "2026-02-20",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Vogel Befestiugngstechnik GmbH",
+  "address": {
+   "street": "Moosstrasse 71",
+   "postal_code": "4600",
+   "city": "Olten",
+   "country": "CH"
+  },
+  "phone": "058 014 37 18",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-041.081.622",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Z . Hd Kreditorenbuchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "VOG-369",
+   "description": "Gehörschutzstöpsel , 200 Paar",
+   "quantity": "48",
+   "unit": "Stk",
+   "unit_price": "36.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1728.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-100224",
+     "date": "2026-01-04"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "VOG-369",
+   "description": "Gehörschutzstöpsel, 200 Paar",
+   "quantity": "4",
+   "unit": "Stk",
+   "unit_price": "36.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "144.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-289523",
+     "date": "2026-01-10"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "VOG-369",
+   "description": "Gehörschutzstöpsel, 1 200 Paar",
+   "quantity": "000",
+   "unit": "Stk",
+   "unit_price": "36.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "36000.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-651843",
+     "date": "2026-01-01"
+    }
+   ]
+  },
+  {
+   "line_number": "4",
+   "product_code": "VOG-324",
+   "description": "Trennscheiben 125 mm Inox , 25 Stück",
+   "quantity": "25",
+   "unit": "Stk",
+   "unit_price": "60.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1512.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-160030",
+     "date": "2026-01-09"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "VOG-324",
+   "description": "Trennscheiben 125 . 60 50 A Fr mm Inox, 25 Stück",
+   "quantity": "100",
+   "unit": "Stk",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "6050.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-917582",
+     "date": "2026-01-13"
+    }
+   ]
+  },
+  {
+   "line_number": "6",
+   "product_code": "VOG-324",
+   "description": "Trennscheiben 125 mm Inox , 25 Stück",
+   "quantity": "3",
+   "unit": "Stk",
+   "unit_price": "60.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "181.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "befestiugngstechnik.ch W WWW vogel-befestiugngstechnik.ch MWST - Nr . CHE Gerichtsstand ist Mels .",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "41081.622",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-240763",
+     "date": "2026-01-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "A MwSt MwSt ~Zusammenstellung",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.109",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "45616.00",
+   "tax_amount": "3694.90"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "3694.90",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "3694.90",
+  "total_including_tax": "49310.90",
+  "amount_paid": null,
+  "amount_due": "49310.90"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH5331441108150204528",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Vogel Befestiugngstechnik GmbH",
+  "reference": "426702717785516496628324458",
+  "additional_information": "Rechnung 0001/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH5331441108150204528",
+   "creditor": {
+    "name": "Vogel Befestiugngstechnik GmbH",
+    "street": "Moosstrasse",
+    "house_number": "71",
+    "postal_code": "4600",
+    "city": "Olten",
+    "country": "CH"
+   },
+   "amount": "49310.90",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "426702717785516496628324458",
+   "message": "Rechnung 0001/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T 058 014 37 18",
+   "page": 1,
+   "bbox": [
+    1487,
+    367,
+    1789,
+    407
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Lieferung Nr",
+   "page": 1,
+   "bbox": [
+    200,
+    761,
+    498,
+    813
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    206,
+    1378,
+    850,
+    1432
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir erlauben uns Ihnen folgende Leistungen in Rechnung zu stellen:",
+   "page": 1,
+   "bbox": [
+    206,
+    1444,
+    1681,
+    1508
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Art.Nr . Menge Einheit Ansatz Steuersatz",
+   "page": 1,
+   "bbox": [
+    787,
+    1543,
+    1679,
+    1594
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CH53 3144 1108 1502 0452 8 zu überweisen.",
+   "page": 2,
+   "bbox": [
+    202,
+    910,
+    1103,
+    967
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir danken Ihnen für Ihr Vertrauen.",
+   "page": 2,
+   "bbox": [
+    202,
+    1006,
+    973,
+    1054
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Mels",
+   "page": 2,
+   "bbox": [
+    856,
+    1848,
+    1210,
+    1882
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "000 x 36.00 = 0.00, the line shows 36000.00",
+    "candidates": [
+     "36000.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 3694.90 + tax 3694.90 = 7389.80, the invoice shows 49310.90 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "49310.90",
+     "7389.80"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 8 line amounts add up to 86705.731, the subtotal shows 3694.90",
+    "candidates": [
+     "3694.90",
+     "86705.731"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1007,
+    735,
+    1453,
+    785
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.919,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1009,
+    785,
+    1629,
+    829
+   ],
+   "raw_text": "Z . Hd Kreditorenbuchhaltung",
+   "normalized_value": "Z . Hd Kreditorenbuchhaltung",
+   "confidence": 0.638,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1008,
+    839,
+    1279,
+    883
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1008,
+    887,
+    1300,
+    930
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.984,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1008,
+    887,
+    1300,
+    930
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.984,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1008,
+    887,
+    1300,
+    930
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.984,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    203,
+    1155,
+    738,
+    1206
+   ],
+   "raw_text": "Rechnung Nr 0001/2026",
+   "normalized_value": "0001/2026",
+   "confidence": 0.992,
+   "extraction_method": "label_value ('rechnung nr')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    207,
+    1212,
+    761,
+    1257
+   ],
+   "raw_text": "Datum 21.01.2026",
+   "normalized_value": "2026-01-21",
+   "confidence": 0.422,
+   "extraction_method": "label_value:date_dmy ('datum')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 2,
+   "bbox": [
+    196,
+    855,
+    1586,
+    918
+   ],
+   "raw_text": "Wir bitten Sie, den Betrag von Fr. 49 310.90 bis 20.02.2026 auf",
+   "normalized_value": "2026-02-20",
+   "confidence": 0.709,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 9 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    977,
+    185,
+    1760,
+    259
+   ],
+   "raw_text": "Vogel Befestiugngstechnik GmbH",
+   "normalized_value": "Vogel Befestiugngstechnik GmbH",
+   "confidence": 0.856,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    982,
+    256,
+    1265,
+    292
+   ],
+   "raw_text": "Moosstrasse 71",
+   "normalized_value": "Moosstrasse 71",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    982,
+    300,
+    1247,
+    338
+   ],
+   "raw_text": "CH - 4600 Olten",
+   "normalized_value": "4600",
+   "confidence": 0.573,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    982,
+    300,
+    1247,
+    338
+   ],
+   "raw_text": "CH - 4600 Olten",
+   "normalized_value": "Olten",
+   "confidence": 0.573,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    982,
+    300,
+    1247,
+    338
+   ],
+   "raw_text": "CH - 4600 Olten",
+   "normalized_value": "CH",
+   "confidence": 0.573,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1487,
+    367,
+    1789,
+    407
+   ],
+   "raw_text": "T 058 014 37 18",
+   "normalized_value": "058 014 37 18",
+   "confidence": 0.916,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1272,
+    2673,
+    1760,
+    2709
+   ],
+   "raw_text": "CHE-041.081.622",
+   "normalized_value": "CHE-041.081.622",
+   "confidence": 0.435,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    226,
+    1734,
+    860,
+    1773
+   ],
+   "raw_text": "04 .01 .2026 Lieferung Nr . LS-100224",
+   "normalized_value": {
+    "number": "-100224",
+    "date": "2026-01-04"
+   },
+   "confidence": 0.575,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    227,
+    1906,
+    866,
+    1947
+   ],
+   "raw_text": "10.01.2026 Lieferung Nr LS-289523",
+   "normalized_value": {
+    "number": "-289523",
+    "date": "2026-01-10"
+   },
+   "confidence": 0.998,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    230,
+    2080,
+    868,
+    2121
+   ],
+   "raw_text": "01.01.2026 Lieferung Nr LS-651843",
+   "normalized_value": {
+    "number": "-651843",
+    "date": "2026-01-01"
+   },
+   "confidence": 0.972,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    232,
+    2250,
+    869,
+    2294
+   ],
+   "raw_text": "09 .01.2026 Lieferung Nr . LS-160030",
+   "normalized_value": {
+    "number": "-160030",
+    "date": "2026-01-09"
+   },
+   "confidence": 0.791,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    235,
+    2425,
+    871,
+    2468
+   ],
+   "raw_text": "13.01.2026 Lieferung Nr LS-917582",
+   "normalized_value": {
+    "number": "-917582",
+    "date": "2026-01-13"
+   },
+   "confidence": 0.998,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    204,
+    253,
+    840,
+    295
+   ],
+   "raw_text": "03 .01.2026 Lieferung Nr LS-240763",
+   "normalized_value": {
+    "number": "-240763",
+    "date": "2026-01-03"
+   },
+   "confidence": 0.67,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    226,
+    1612,
+    1992,
+    1673
+   ],
+   "raw_text": "1 Gehörschutzstöpsel , VOG-369 48 Stk . 36 .00 A Fr. 1 728.00",
+   "normalized_value": "48",
+   "confidence": 0.791,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    226,
+    1612,
+    1992,
+    1673
+   ],
+   "raw_text": "1 Gehörschutzstöpsel , VOG-369 48 Stk . 36 .00 A Fr. 1 728.00",
+   "normalized_value": "36.00",
+   "confidence": 0.791,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    226,
+    1612,
+    1992,
+    1673
+   ],
+   "raw_text": "1 Gehörschutzstöpsel , VOG-369 48 Stk . 36 .00 A Fr. 1 728.00",
+   "normalized_value": "1728.00",
+   "confidence": 0.791,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    226,
+    1612,
+    1992,
+    1673
+   ],
+   "raw_text": "1 Gehörschutzstöpsel , VOG-369 48 Stk . 36 .00 A Fr. 1 728.00",
+   "normalized_value": "Gehörschutzstöpsel , 200 Paar",
+   "confidence": 0.791,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    228,
+    1785,
+    1994,
+    1847
+   ],
+   "raw_text": "2 Gehörschutzstöpsel, VOG-369 4 Stk . 36 .00 A Fr. 144 .00",
+   "normalized_value": "4",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    228,
+    1785,
+    1994,
+    1847
+   ],
+   "raw_text": "2 Gehörschutzstöpsel, VOG-369 4 Stk . 36 .00 A Fr. 144 .00",
+   "normalized_value": "36.00",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    228,
+    1785,
+    1994,
+    1847
+   ],
+   "raw_text": "2 Gehörschutzstöpsel, VOG-369 4 Stk . 36 .00 A Fr. 144 .00",
+   "normalized_value": "144.00",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    228,
+    1785,
+    1994,
+    1847
+   ],
+   "raw_text": "2 Gehörschutzstöpsel, VOG-369 4 Stk . 36 .00 A Fr. 144 .00",
+   "normalized_value": "Gehörschutzstöpsel, 200 Paar",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    231,
+    1959,
+    1997,
+    2017
+   ],
+   "raw_text": "3 Gehörschutzstöpsel, VOG-369 1 000 Stk . 36 .00 A Fr. 36 000.00",
+   "normalized_value": "000",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    231,
+    1959,
+    1997,
+    2017
+   ],
+   "raw_text": "3 Gehörschutzstöpsel, VOG-369 1 000 Stk . 36 .00 A Fr. 36 000.00",
+   "normalized_value": "36.00",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    231,
+    1959,
+    1997,
+    2017
+   ],
+   "raw_text": "3 Gehörschutzstöpsel, VOG-369 1 000 Stk . 36 .00 A Fr. 36 000.00",
+   "normalized_value": "36000.00",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    231,
+    1959,
+    1997,
+    2017
+   ],
+   "raw_text": "3 Gehörschutzstöpsel, VOG-369 1 000 Stk . 36 .00 A Fr. 36 000.00",
+   "normalized_value": "Gehörschutzstöpsel, 1 200 Paar",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    236,
+    2132,
+    1999,
+    2189
+   ],
+   "raw_text": "4 Trennscheiben 125 VOG-324 25 Stk. 60.50 A Fr. 1 512.50",
+   "normalized_value": "25",
+   "confidence": 0.651,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    236,
+    2132,
+    1999,
+    2189
+   ],
+   "raw_text": "4 Trennscheiben 125 VOG-324 25 Stk. 60.50 A Fr. 1 512.50",
+   "normalized_value": "60.50",
+   "confidence": 0.651,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    236,
+    2132,
+    1999,
+    2189
+   ],
+   "raw_text": "4 Trennscheiben 125 VOG-324 25 Stk. 60.50 A Fr. 1 512.50",
+   "normalized_value": "1512.50",
+   "confidence": 0.651,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    236,
+    2132,
+    1999,
+    2189
+   ],
+   "raw_text": "4 Trennscheiben 125 VOG-324 25 Stk. 60.50 A Fr. 1 512.50",
+   "normalized_value": "Trennscheiben 125 mm Inox , 25 Stück",
+   "confidence": 0.651,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    235,
+    2306,
+    2001,
+    2365
+   ],
+   "raw_text": "5 Trennscheiben 125 VOG-324 100 Stk. 60 50 A Fr . 6 050.00",
+   "normalized_value": "100",
+   "confidence": 0.51,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    235,
+    2306,
+    2001,
+    2365
+   ],
+   "raw_text": "5 Trennscheiben 125 VOG-324 100 Stk. 60 50 A Fr . 6 050.00",
+   "normalized_value": "6050.00",
+   "confidence": 0.51,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    235,
+    2306,
+    2001,
+    2365
+   ],
+   "raw_text": "5 Trennscheiben 125 VOG-324 100 Stk. 60 50 A Fr . 6 050.00",
+   "normalized_value": "Trennscheiben 125 . 60 50 A Fr mm Inox, 25 Stück",
+   "confidence": 0.51,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    237,
+    2477,
+    2004,
+    2540
+   ],
+   "raw_text": "6 Trennscheiben 125 VOG-324 3 Stk . 60.50 A Fr. 181.50",
+   "normalized_value": "3",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    237,
+    2477,
+    2004,
+    2540
+   ],
+   "raw_text": "6 Trennscheiben 125 VOG-324 3 Stk . 60.50 A Fr. 181.50",
+   "normalized_value": "60.50",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    237,
+    2477,
+    2004,
+    2540
+   ],
+   "raw_text": "6 Trennscheiben 125 VOG-324 3 Stk . 60.50 A Fr. 181.50",
+   "normalized_value": "181.50",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    237,
+    2477,
+    2004,
+    2540
+   ],
+   "raw_text": "6 Trennscheiben 125 VOG-324 3 Stk . 60.50 A Fr. 181.50",
+   "normalized_value": "Trennscheiben 125 mm Inox , 25 Stück",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    302,
+    2673,
+    1760,
+    2725
+   ],
+   "raw_text": "befestiugngstechnik.ch W WWW vogel-befestiugngstechnik.ch MWST - Nr . CHE-041.081.622 MWST",
+   "normalized_value": "41081.622",
+   "confidence": 0.435,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    302,
+    2673,
+    1760,
+    2725
+   ],
+   "raw_text": "befestiugngstechnik.ch W WWW vogel-befestiugngstechnik.ch MWST - Nr . CHE-041.081.622 MWST",
+   "normalized_value": "befestiugngstechnik.ch W WWW vogel-befestiugngstechnik.ch MWST - Nr . CHE Gerichtsstand ist Mels .",
+   "confidence": 0.435,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 2,
+   "bbox": [
+    197,
+    339,
+    464,
+    375
+   ],
+   "raw_text": "A MwSt . 8.109",
+   "normalized_value": "8.109",
+   "confidence": 0.756,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 2,
+   "bbox": [
+    197,
+    339,
+    464,
+    375
+   ],
+   "raw_text": "A MwSt . 8.109",
+   "normalized_value": "A MwSt MwSt ~Zusammenstellung",
+   "confidence": 0.756,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    308,
+    514,
+    840,
+    554
+   ],
+   "raw_text": "8 .10% 45 616.00 3 694 .90",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "45616.00",
+    "tax_amount": "3694.90"
+   },
+   "confidence": 0.635,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    202,
+    910,
+    1103,
+    967
+   ],
+   "raw_text": "CH53 3144 1108 1502 0452 8",
+   "normalized_value": "CH5331441108150204528",
+   "confidence": 0.534,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1171,
+    2205,
+    1636,
+    2248
+   ],
+   "raw_text": "42 67027 17785 51649 66283 24458",
+   "normalized_value": "426702717785516496628324458",
+   "confidence": 0.963,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1168,
+    2040,
+    1592,
+    2084
+   ],
+   "raw_text": "Vogel Befestiugngstechnik GmbH",
+   "normalized_value": "Vogel Befestiugngstechnik GmbH",
+   "confidence": 0.947,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1172,
+    2308,
+    1449,
+    2347
+   ],
+   "raw_text": "Rechnung 0001/2026",
+   "normalized_value": "Rechnung 0001/2026",
+   "confidence": 0.998,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    64,
+    2641,
+    927,
+    2686
+   ],
+   "raw_text": "CHF 49 310.90 CHF 49 310.90",
+   "normalized_value": "49310.90",
+   "confidence": 0.918,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    670,
+    2064,
+    1130,
+    2523
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH5331441108150204528",
+    "amount": "49310.90",
+    "currency": "CHF",
+    "reference": "426702717785516496628324458"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    211,
+    461,
+    840,
+    553
+   ],
+   "raw_text": "Steuersatz Nettobetrag 45 616.00 3 694 .90",
+   "normalized_value": "3694.90",
+   "confidence": 0.635,
+   "extraction_method": "label_value ('nettobetrag')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    476,
+    461,
+    840,
+    553
+   ],
+   "raw_text": "MwSt . 45 616.00 3 694 .90",
+   "normalized_value": "3694.90",
+   "confidence": 0.635,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    218,
+    726,
+    1829,
+    801
+   ],
+   "raw_text": "Total Fr. 49 310.90",
+   "normalized_value": "49310.90",
+   "confidence": 0.74,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "49310.90",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-66e0667767e8.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 41
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 35
+   }
+  ],
+  "unassigned_segments": 50
+ },
+ "raw_ocr": {
+  "id": "doc-66e0667767e8",
+  "file": "doc-66e0667767e8.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Vogel Befestiugngstechnik GmbH",
+     "Moosstrasse 71",
+     "CH - 4600 Olten",
+     "T 058 014 37 18",
+     "E officedvogel-befestiugngstechnik.ch",
+     "W WWW vogel-befestiugngstechnik.ch",
+     "Vogel Befestiugngstechnik GmbH Moosstrasse 71 4600",
+     "01.12.2025",
+     "Abrechnungsperiode Olten",
+     "31.12.2025",
+     "Lieferung Nr LS-982494 Elsinore Research AG",
+     "Z . Hd Kreditorenbuchhaltung",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Rechnung",
+     "Rechnung Nr 0001/2026",
+     "Datum 21.01.2026",
+     "Fällig am 20 02.2026",
+     "Sehr geehrte Damen und Herren",
+     "Wir erlauben uns Ihnen folgende Leistungen in Rechnung zu stellen:",
+     "Pos Beschreibung Art.Nr . Menge Einheit Ansatz Steuersatz Summe",
+     "1 Gehörschutzstöpsel , VOG-369 48 Stk . 36 .00 A Fr. 1 728.00",
+     "200 Paar",
+     "04 .01 .2026 Lieferung Nr . LS-100224",
+     "2 Gehörschutzstöpsel, VOG-369 4 Stk . 36 .00 A Fr. 144 .00",
+     "200 Paar",
+     "10.01.2026 Lieferung Nr LS-289523",
+     "3 Gehörschutzstöpsel, VOG-369 1 000 Stk . 36 .00 A Fr. 36 000.00",
+     "200 Paar",
+     "01.01.2026 Lieferung Nr LS-651843",
+     "Trennscheiben 125 VOG-324 25 Stk. 60.50 A Fr. 1 512.50",
+     "4",
+     "mm Inox , 25 Stück",
+     "09 .01.2026 Lieferung Nr . LS-160030",
+     "5 Trennscheiben 125 VOG-324 100 Stk. 60 50 A Fr . 6 050.00",
+     "mm Inox, 25 Stück",
+     "13.01.2026 Lieferung Nr LS-917582",
+     "6 Trennscheiben 125 VOG-324 3 Stk . 60.50 A Fr. 181.50",
+     "mm Inox , 25 Stück",
+     "Vogel Befestiugngstechnik GmbH Moosstrasse 71 4600 Olten T 058 014 37 18 E officeavogel -",
+     "befestiugngstechnik.ch W WWW vogel-befestiugngstechnik.ch MWST - Nr . CHE-041.081.622 MWST",
+     "Gerichtsstand ist Mels ."
+    ],
+    "words": [
+     {
+      "text": "Vogel Befestiugngstechnik GmbH",
+      "conf": 0.856,
+      "box": [
+       977,
+       185,
+       1760,
+       259
+      ]
+     },
+     {
+      "text": "Moosstrasse",
+      "conf": 1.0,
+      "box": [
+       982,
+       260,
+       1203,
+       292
+      ]
+     },
+     {
+      "text": "71",
+      "conf": 1.0,
+      "box": [
+       1220,
+       256,
+       1265,
+       289
+      ]
+     },
+     {
+      "text": "CH - 4600",
+      "conf": 0.573,
+      "box": [
+       982,
+       304,
+       1128,
+       337
+      ]
+     },
+     {
+      "text": "Olten",
+      "conf": 0.994,
+      "box": [
+       1139,
+       300,
+       1247,
+       338
+      ]
+     },
+     {
+      "text": "T",
+      "conf": 0.916,
+      "box": [
+       1487,
+       372,
+       1511,
+       404
+      ]
+     },
+     {
+      "text": "058",
+      "conf": 1.0,
+      "box": [
+       1525,
+       369,
+       1592,
+       407
+      ]
+     },
+     {
+      "text": "014",
+      "conf": 1.0,
+      "box": [
+       1602,
+       369,
+       1670,
+       407
+      ]
+     },
+     {
+      "text": "37",
+      "conf": 0.995,
+      "box": [
+       1682,
+       369,
+       1729,
+       407
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       1739,
+       367,
+       1789,
+       405
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.997,
+      "box": [
+       1053,
+       422,
+       1084,
+       454
+      ]
+     },
+     {
+      "text": "officedvogel-befestiugngstechnik.ch",
+      "conf": 0.888,
+      "box": [
+       1089,
+       409,
+       1790,
+       462
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.986,
+      "box": [
+       1110,
+       466,
+       1139,
+       497
+      ]
+     },
+     {
+      "text": "WWW",
+      "conf": 0.893,
+      "box": [
+       1151,
+       470,
+       1219,
+       497
+      ]
+     },
+     {
+      "text": "vogel-befestiugngstechnik.ch",
+      "conf": 0.797,
+      "box": [
+       1229,
+       453,
+       1790,
+       508
+      ]
+     },
+     {
+      "text": "Vogel Befestiugngstechnik GmbH",
+      "conf": 0.881,
+      "box": [
+       1003,
+       638,
+       1474,
+       680
+      ]
+     },
+     {
+      "text": "Moosstrasse",
+      "conf": 1.0,
+      "box": [
+       1510,
+       639,
+       1685,
+       666
+      ]
+     },
+     {
+      "text": "71",
+      "conf": 1.0,
+      "box": [
+       1695,
+       637,
+       1731,
+       664
+      ]
+     },
+     {
+      "text": "4600",
+      "conf": 0.999,
+      "box": [
+       1770,
+       635,
+       1838,
+       664
+      ]
+     },
+     {
+      "text": "01.12.2025",
+      "conf": 1.0,
+      "box": [
+       670,
+       654,
+       898,
+       695
+      ]
+     },
+     {
+      "text": "Abrechnungsperiode",
+      "conf": 0.999,
+      "box": [
+       197,
+       676,
+       640,
+       737
+      ]
+     },
+     {
+      "text": "Olten",
+      "conf": 0.954,
+      "box": [
+       1005,
+       681,
+       1089,
+       710
+      ]
+     },
+     {
+      "text": "31.12.2025",
+      "conf": 1.0,
+      "box": [
+       672,
+       704,
+       898,
+       747
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.924,
+      "box": [
+       1007,
+       735,
+       1389,
+       785
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.919,
+      "box": [
+       1399,
+       737,
+       1453,
+       777
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 1.0,
+      "box": [
+       200,
+       761,
+       425,
+       813
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 0.969,
+      "box": [
+       440,
+       766,
+       498,
+       804
+      ]
+     },
+     {
+      "text": "LS-982494",
+      "conf": 0.992,
+      "box": [
+       675,
+       758,
+       878,
+       802
+      ]
+     },
+     {
+      "text": "Z .",
+      "conf": 0.638,
+      "box": [
+       1009,
+       799,
+       1052,
+       828
+      ]
+     },
+     {
+      "text": "Hd",
+      "conf": 1.0,
+      "box": [
+       1072,
+       789,
+       1129,
+       829
+      ]
+     },
+     {
+      "text": "Kreditorenbuchhaltung",
+      "conf": 1.0,
+      "box": [
+       1162,
+       785,
+       1629,
+       829
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 1.0,
+      "box": [
+       1008,
+       840,
+       1214,
+       883
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       1228,
+       839,
+       1279,
+       877
+      ]
+     },
+     {
+      "text": "CH-4052",
+      "conf": 0.984,
+      "box": [
+       1008,
+       888,
+       1170,
+       930
+      ]
+     },
+     {
+      "text": "Basel",
+      "conf": 1.0,
+      "box": [
+       1184,
+       887,
+       1300,
+       928
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 0.777,
+      "box": [
+       203,
+       1031,
+       525,
+       1112
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       203,
+       1156,
+       406,
+       1206
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 0.999,
+      "box": [
+       421,
+       1159,
+       478,
+       1197
+      ]
+     },
+     {
+      "text": "0001/2026",
+      "conf": 0.992,
+      "box": [
+       531,
+       1155,
+       738,
+       1195
+      ]
+     },
+     {
+      "text": "Datum",
+      "conf": 0.999,
+      "box": [
+       207,
+       1219,
+       334,
+       1257
+      ]
+     },
+     {
+      "text": "21.01.2026",
+      "conf": 0.422,
+      "box": [
+       533,
+       1212,
+       761,
+       1252
+      ]
+     },
+     {
+      "text": "Fällig",
+      "conf": 0.999,
+      "box": [
+       205,
+       1266,
+       359,
+       1320
+      ]
+     },
+     {
+      "text": "am",
+      "conf": 1.0,
+      "box": [
+       377,
+       1279,
+       429,
+       1310
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       533,
+       1271,
+       590,
+       1309
+      ]
+     },
+     {
+      "text": "02.2026",
+      "conf": 1.0,
+      "box": [
+       600,
+       1269,
+       761,
+       1309
+      ]
+     },
+     {
+      "text": "Sehr geehrte",
+      "conf": 0.885,
+      "box": [
+       206,
+       1378,
+       480,
+       1432
+      ]
+     },
+     {
+      "text": "Damen",
+      "conf": 1.0,
+      "box": [
+       492,
+       1383,
+       610,
+       1421
+      ]
+     },
+     {
+      "text": "und",
+      "conf": 1.0,
+      "box": [
+       623,
+       1378,
+       696,
+       1422
+      ]
+     },
+     {
+      "text": "Herren",
+      "conf": 0.986,
+      "box": [
+       709,
+       1381,
+       850,
+       1419
+      ]
+     },
+     {
+      "text": "Wir erlauben",
+      "conf": 0.963,
+      "box": [
+       206,
+       1458,
+       482,
+       1508
+      ]
+     },
+     {
+      "text": "uns",
+      "conf": 1.0,
+      "box": [
+       492,
+       1465,
+       569,
+       1501
+      ]
+     },
+     {
+      "text": "Ihnen folgende Leistungen",
+      "conf": 0.997,
+      "box": [
+       601,
+       1452,
+       1160,
+       1506
+      ]
+     },
+     {
+      "text": "in Rechnung",
+      "conf": 0.997,
+      "box": [
+       1172,
+       1448,
+       1423,
+       1498
+      ]
+     },
+     {
+      "text": "zu",
+      "conf": 0.759,
+      "box": [
+       1437,
+       1457,
+       1484,
+       1489
+      ]
+     },
+     {
+      "text": "stellen:",
+      "conf": 1.0,
+      "box": [
+       1498,
+       1444,
+       1681,
+       1492
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 1.0,
+      "box": [
+       225,
+       1559,
+       299,
+       1597
+      ]
+     },
+     {
+      "text": "Beschreibung",
+      "conf": 0.967,
+      "box": [
+       340,
+       1548,
+       614,
+       1601
+      ]
+     },
+     {
+      "text": "Art.Nr .",
+      "conf": 0.771,
+      "box": [
+       787,
+       1550,
+       941,
+       1588
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 1.0,
+      "box": [
+       967,
+       1549,
+       1088,
+       1594
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1109,
+       1543,
+       1268,
+       1586
+      ]
+     },
+     {
+      "text": "Ansatz",
+      "conf": 1.0,
+      "box": [
+       1292,
+       1545,
+       1430,
+       1583
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 1.0,
+      "box": [
+       1452,
+       1543,
+       1679,
+       1581
+      ]
+     },
+     {
+      "text": "Summe",
+      "conf": 0.95,
+      "box": [
+       1874,
+       1538,
+       1992,
+       1576
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       226,
+       1635,
+       250,
+       1667
+      ]
+     },
+     {
+      "text": "Gehörschutzstöpsel ,",
+      "conf": 0.901,
+      "box": [
+       340,
+       1624,
+       762,
+       1673
+      ]
+     },
+     {
+      "text": "VOG-369",
+      "conf": 0.873,
+      "box": [
+       789,
+       1625,
+       948,
+       1666
+      ]
+     },
+     {
+      "text": "48",
+      "conf": 1.0,
+      "box": [
+       1036,
+       1623,
+       1088,
+       1661
+      ]
+     },
+     {
+      "text": "Stk .",
+      "conf": 0.898,
+      "box": [
+       1109,
+       1621,
+       1200,
+       1661
+      ]
+     },
+     {
+      "text": "36 .00",
+      "conf": 0.791,
+      "box": [
+       1315,
+       1618,
+       1433,
+       1659
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.992,
+      "box": [
+       1649,
+       1617,
+       1676,
+       1649
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.99,
+      "box": [
+       1723,
+       1616,
+       1791,
+       1652
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1811,
+       1617,
+       1836,
+       1649
+      ]
+     },
+     {
+      "text": "728.00",
+      "conf": 1.0,
+      "box": [
+       1854,
+       1612,
+       1992,
+       1652
+      ]
+     },
+     {
+      "text": "200",
+      "conf": 1.0,
+      "box": [
+       341,
+       1680,
+       416,
+       1720
+      ]
+     },
+     {
+      "text": "Paar",
+      "conf": 1.0,
+      "box": [
+       431,
+       1682,
+       526,
+       1718
+      ]
+     },
+     {
+      "text": "04 .01 .2026",
+      "conf": 0.575,
+      "box": [
+       226,
+       1740,
+       408,
+       1772
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 1.0,
+      "box": [
+       453,
+       1734,
+       620,
+       1773
+      ]
+     },
+     {
+      "text": "Nr .",
+      "conf": 0.783,
+      "box": [
+       628,
+       1738,
+       682,
+       1767
+      ]
+     },
+     {
+      "text": "LS-100224",
+      "conf": 0.709,
+      "box": [
+       699,
+       1736,
+       860,
+       1767
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       228,
+       1809,
+       253,
+       1840
+      ]
+     },
+     {
+      "text": "Gehörschutzstöpsel,",
+      "conf": 0.874,
+      "box": [
+       343,
+       1798,
+       764,
+       1847
+      ]
+     },
+     {
+      "text": "VOG-369",
+      "conf": 0.612,
+      "box": [
+       791,
+       1799,
+       951,
+       1839
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       1060,
+       1800,
+       1087,
+       1829
+      ]
+     },
+     {
+      "text": "Stk .",
+      "conf": 0.878,
+      "box": [
+       1111,
+       1794,
+       1202,
+       1835
+      ]
+     },
+     {
+      "text": "36 .00",
+      "conf": 0.926,
+      "box": [
+       1317,
+       1792,
+       1433,
+       1832
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1651,
+       1793,
+       1678,
+       1824
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.989,
+      "box": [
+       1770,
+       1791,
+       1836,
+       1824
+      ]
+     },
+     {
+      "text": "144 .00",
+      "conf": 0.616,
+      "box": [
+       1856,
+       1785,
+       1994,
+       1825
+      ]
+     },
+     {
+      "text": "200",
+      "conf": 1.0,
+      "box": [
+       344,
+       1854,
+       418,
+       1892
+      ]
+     },
+     {
+      "text": "Paar",
+      "conf": 1.0,
+      "box": [
+       433,
+       1854,
+       528,
+       1892
+      ]
+     },
+     {
+      "text": "10.01.2026",
+      "conf": 0.999,
+      "box": [
+       227,
+       1911,
+       409,
+       1947
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 1.0,
+      "box": [
+       455,
+       1906,
+       622,
+       1947
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 1.0,
+      "box": [
+       630,
+       1910,
+       675,
+       1939
+      ]
+     },
+     {
+      "text": "LS-289523",
+      "conf": 0.998,
+      "box": [
+       700,
+       1906,
+       866,
+       1942
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       231,
+       1980,
+       255,
+       2014
+      ]
+     },
+     {
+      "text": "Gehörschutzstöpsel,",
+      "conf": 0.999,
+      "box": [
+       346,
+       1972,
+       765,
+       2017
+      ]
+     },
+     {
+      "text": "VOG-369",
+      "conf": 0.978,
+      "box": [
+       791,
+       1970,
+       953,
+       2010
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       975,
+       1973,
+       1000,
+       2005
+      ]
+     },
+     {
+      "text": "000",
+      "conf": 0.996,
+      "box": [
+       1018,
+       1968,
+       1092,
+       2008
+      ]
+     },
+     {
+      "text": "Stk .",
+      "conf": 0.386,
+      "box": [
+       1111,
+       1968,
+       1204,
+       2008
+      ]
+     },
+     {
+      "text": "36 .00",
+      "conf": 0.787,
+      "box": [
+       1319,
+       1966,
+       1435,
+       2006
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1654,
+       1964,
+       1681,
+       1996
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.993,
+      "box": [
+       1705,
+       1961,
+       1773,
+       1997
+      ]
+     },
+     {
+      "text": "36 000.00",
+      "conf": 0.665,
+      "box": [
+       1792,
+       1959,
+       1997,
+       1999
+      ]
+     },
+     {
+      "text": "200",
+      "conf": 1.0,
+      "box": [
+       346,
+       2027,
+       421,
+       2065
+      ]
+     },
+     {
+      "text": "Paar",
+      "conf": 1.0,
+      "box": [
+       435,
+       2027,
+       530,
+       2065
+      ]
+     },
+     {
+      "text": "01.01.2026",
+      "conf": 0.972,
+      "box": [
+       230,
+       2084,
+       414,
+       2120
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 1.0,
+      "box": [
+       457,
+       2080,
+       622,
+       2121
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 0.999,
+      "box": [
+       633,
+       2085,
+       678,
+       2112
+      ]
+     },
+     {
+      "text": "LS-651843",
+      "conf": 0.997,
+      "box": [
+       702,
+       2080,
+       868,
+       2116
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       236,
+       2160,
+       254,
+       2184
+      ]
+     },
+     {
+      "text": "Trennscheiben",
+      "conf": 0.997,
+      "box": [
+       348,
+       2146,
+       640,
+       2189
+      ]
+     },
+     {
+      "text": "125",
+      "conf": 1.0,
+      "box": [
+       654,
+       2148,
+       729,
+       2186
+      ]
+     },
+     {
+      "text": "VOG-324",
+      "conf": 0.974,
+      "box": [
+       794,
+       2144,
+       955,
+       2184
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1043,
+       2144,
+       1094,
+       2182
+      ]
+     },
+     {
+      "text": "Stk.",
+      "conf": 0.999,
+      "box": [
+       1116,
+       2142,
+       1206,
+       2182
+      ]
+     },
+     {
+      "text": "60.50",
+      "conf": 0.651,
+      "box": [
+       1321,
+       2139,
+       1437,
+       2177
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.991,
+      "box": [
+       1656,
+       2138,
+       1683,
+       2169
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.891,
+      "box": [
+       1731,
+       2136,
+       1795,
+       2169
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1818,
+       2136,
+       1843,
+       2167
+      ]
+     },
+     {
+      "text": "512.50",
+      "conf": 1.0,
+      "box": [
+       1861,
+       2132,
+       1999,
+       2173
+      ]
+     },
+     {
+      "text": "mm",
+      "conf": 0.995,
+      "box": [
+       349,
+       2206,
+       399,
+       2233
+      ]
+     },
+     {
+      "text": "Inox ,",
+      "conf": 0.676,
+      "box": [
+       414,
+       2198,
+       529,
+       2242
+      ]
+     },
+     {
+      "text": "25 Stück",
+      "conf": 0.654,
+      "box": [
+       545,
+       2194,
+       729,
+       2237
+      ]
+     },
+     {
+      "text": "09 .01.2026",
+      "conf": 0.845,
+      "box": [
+       232,
+       2258,
+       416,
+       2294
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 1.0,
+      "box": [
+       457,
+       2254,
+       627,
+       2294
+      ]
+     },
+     {
+      "text": "Nr .",
+      "conf": 0.791,
+      "box": [
+       635,
+       2257,
+       689,
+       2286
+      ]
+     },
+     {
+      "text": "LS-160030",
+      "conf": 0.975,
+      "box": [
+       704,
+       2250,
+       869,
+       2287
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       235,
+       2328,
+       260,
+       2361
+      ]
+     },
+     {
+      "text": "Trennscheiben",
+      "conf": 1.0,
+      "box": [
+       350,
+       2320,
+       642,
+       2365
+      ]
+     },
+     {
+      "text": "125",
+      "conf": 0.975,
+      "box": [
+       657,
+       2322,
+       731,
+       2360
+      ]
+     },
+     {
+      "text": "VOG-324",
+      "conf": 0.758,
+      "box": [
+       796,
+       2317,
+       955,
+       2358
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 1.0,
+      "box": [
+       1022,
+       2317,
+       1097,
+       2355
+      ]
+     },
+     {
+      "text": "Stk.",
+      "conf": 0.998,
+      "box": [
+       1118,
+       2315,
+       1209,
+       2355
+      ]
+     },
+     {
+      "text": "60",
+      "conf": 1.0,
+      "box": [
+       1321,
+       2313,
+       1378,
+       2353
+      ]
+     },
+     {
+      "text": "50",
+      "conf": 1.0,
+      "box": [
+       1388,
+       2313,
+       1439,
+       2351
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.996,
+      "box": [
+       1658,
+       2312,
+       1685,
+       2343
+      ]
+     },
+     {
+      "text": "Fr .",
+      "conf": 0.51,
+      "box": [
+       1733,
+       2308,
+       1798,
+       2344
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.717,
+      "box": [
+       1818,
+       2309,
+       1847,
+       2343
+      ]
+     },
+     {
+      "text": "050.00",
+      "conf": 0.996,
+      "box": [
+       1861,
+       2306,
+       2001,
+       2346
+      ]
+     },
+     {
+      "text": "mm Inox,",
+      "conf": 0.598,
+      "box": [
+       351,
+       2374,
+       531,
+       2415
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       549,
+       2372,
+       599,
+       2410
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 0.963,
+      "box": [
+       613,
+       2368,
+       731,
+       2410
+      ]
+     },
+     {
+      "text": "13.01.2026",
+      "conf": 0.998,
+      "box": [
+       235,
+       2433,
+       417,
+       2466
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 1.0,
+      "box": [
+       462,
+       2427,
+       627,
+       2468
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 0.999,
+      "box": [
+       637,
+       2430,
+       680,
+       2459
+      ]
+     },
+     {
+      "text": "LS-917582",
+      "conf": 0.999,
+      "box": [
+       707,
+       2425,
+       871,
+       2461
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       237,
+       2501,
+       262,
+       2533
+      ]
+     },
+     {
+      "text": "Trennscheiben",
+      "conf": 1.0,
+      "box": [
+       351,
+       2491,
+       646,
+       2540
+      ]
+     },
+     {
+      "text": "125",
+      "conf": 1.0,
+      "box": [
+       659,
+       2493,
+       731,
+       2534
+      ]
+     },
+     {
+      "text": "VOG-324",
+      "conf": 0.898,
+      "box": [
+       798,
+       2491,
+       957,
+       2531
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1069,
+       2490,
+       1096,
+       2523
+      ]
+     },
+     {
+      "text": "Stk .",
+      "conf": 0.83,
+      "box": [
+       1118,
+       2489,
+       1211,
+       2527
+      ]
+     },
+     {
+      "text": "60.50",
+      "conf": 0.829,
+      "box": [
+       1324,
+       2484,
+       1439,
+       2524
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1661,
+       2485,
+       1685,
+       2517
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.987,
+      "box": [
+       1778,
+       2482,
+       1844,
+       2518
+      ]
+     },
+     {
+      "text": "181.50",
+      "conf": 1.0,
+      "box": [
+       1865,
+       2477,
+       2004,
+       2518
+      ]
+     },
+     {
+      "text": "mm",
+      "conf": 0.98,
+      "box": [
+       354,
+       2554,
+       404,
+       2585
+      ]
+     },
+     {
+      "text": "Inox ,",
+      "conf": 0.851,
+      "box": [
+       418,
+       2547,
+       534,
+       2591
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       549,
+       2546,
+       601,
+       2584
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 0.961,
+      "box": [
+       616,
+       2541,
+       734,
+       2584
+      ]
+     },
+     {
+      "text": "Vogel Befestiugngstechnik GmbH",
+      "conf": 0.822,
+      "box": [
+       293,
+       2648,
+       770,
+       2691
+      ]
+     },
+     {
+      "text": "Moosstrasse",
+      "conf": 1.0,
+      "box": [
+       808,
+       2650,
+       988,
+       2679
+      ]
+     },
+     {
+      "text": "71",
+      "conf": 1.0,
+      "box": [
+       998,
+       2647,
+       1034,
+       2674
+      ]
+     },
+     {
+      "text": "4600",
+      "conf": 0.767,
+      "box": [
+       1076,
+       2645,
+       1144,
+       2674
+      ]
+     },
+     {
+      "text": "Olten",
+      "conf": 0.94,
+      "box": [
+       1153,
+       2645,
+       1237,
+       2674
+      ]
+     },
+     {
+      "text": "T 058 014",
+      "conf": 0.83,
+      "box": [
+       1279,
+       2643,
+       1425,
+       2674
+      ]
+     },
+     {
+      "text": "37",
+      "conf": 0.536,
+      "box": [
+       1434,
+       2643,
+       1470,
+       2670
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       1482,
+       2641,
+       1518,
+       2670
+      ]
+     },
+     {
+      "text": "E officeavogel -",
+      "conf": 0.732,
+      "box": [
+       1561,
+       2637,
+       1798,
+       2673
+      ]
+     },
+     {
+      "text": "befestiugngstechnik.ch",
+      "conf": 0.999,
+      "box": [
+       302,
+       2682,
+       654,
+       2725
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.98,
+      "box": [
+       695,
+       2687,
+       716,
+       2712
+      ]
+     },
+     {
+      "text": "WWW",
+      "conf": 0.972,
+      "box": [
+       724,
+       2688,
+       783,
+       2713
+      ]
+     },
+     {
+      "text": "vogel-befestiugngstechnik.ch",
+      "conf": 0.998,
+      "box": [
+       787,
+       2675,
+       1231,
+       2719
+      ]
+     },
+     {
+      "text": "MWST -",
+      "conf": 0.435,
+      "box": [
+       1272,
+       2677,
+       1363,
+       2706
+      ]
+     },
+     {
+      "text": "CHE-041.081.622",
+      "conf": 0.952,
+      "box": [
+       1441,
+       2673,
+       1681,
+       2704
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.869,
+      "box": [
+       1690,
+       2673,
+       1760,
+       2702
+      ]
+     },
+     {
+      "text": "Gerichtsstand",
+      "conf": 1.0,
+      "box": [
+       866,
+       2714,
+       1075,
+       2745
+      ]
+     },
+     {
+      "text": "ist",
+      "conf": 0.999,
+      "box": [
+       1085,
+       2714,
+       1137,
+       2743
+      ]
+     },
+     {
+      "text": "Mels .",
+      "conf": 0.874,
+      "box": [
+       1147,
+       2711,
+       1228,
+       2740
+      ]
+     },
+     {
+      "text": "Nr .",
+      "conf": 0.749,
+      "box": [
+       1354,
+       2674,
+       1415,
+       2709
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pos Beschreibung Art.Nr . Menge Einheit Ansatz Steuersatz Summe",
+     "03 .01.2026 Lieferung Nr LS-240763",
+     "A MwSt . 8.109",
+     "MwSt ~Zusammenstellung",
+     "Steuersatz Nettobetrag MwSt .",
+     "8 .10% 45 616.00 3 694 .90",
+     "Total netto 45 616.00",
+     "3 694.90",
+     "MwSt",
+     "Total Fr. 49 310.90",
+     "Wir bitten Sie, den Betrag von Fr. 49 310.90 bis 20.02.2026 auf",
+     "CH53 3144 1108 1502 0452 8 zu überweisen.",
+     "Wir danken Ihnen für Ihr Vertrauen.",
+     "Vogel Befestiugngstechnik GmbH Moosstrasse 71 4600 Olten T 058 014 37 18 E officedvogel -",
+     "befestiugngstechnik.ch W WwW vogel-befestiugngstechnik.ch MWST-Nr CHE-041.081.622 MWST",
+     "Gerichtsstand ist Mels",
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH53 3144 1108 1502 0452 8",
+     "Konto / Zahlbar an Vogel Befestiugngstechnik GmbH",
+     "CH53 3144 1108 1502 0452 8 Moosstrasse 71",
+     "Vogel Befestiugngstechnik GmbH CH-4600 Olten",
+     "Moosstrasse 71",
+     "CH-4600 Olten Referenz",
+     "42 67027 17785 51649 66283 24458",
+     "Referenz",
+     "42 67027 17785 51649 66283 24458",
+     "Zusätzliche Informationen",
+     "Zahlbar durch Rechnung 0001/2026",
+     "Elsinore Research AG",
+     "Austrasse 39 Zahlbar durch",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung Betrag Währung Betrag",
+     "CHF 49 310.90 CHF 49 310.90",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Pos",
+      "conf": 0.903,
+      "box": [
+       207,
+       202,
+       283,
+       240
+      ]
+     },
+     {
+      "text": "Beschreibung",
+      "conf": 0.905,
+      "box": [
+       322,
+       191,
+       594,
+       244
+      ]
+     },
+     {
+      "text": "Art.Nr .",
+      "conf": 0.769,
+      "box": [
+       766,
+       192,
+       922,
+       229
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 1.0,
+      "box": [
+       948,
+       190,
+       1068,
+       234
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1087,
+       182,
+       1251,
+       230
+      ]
+     },
+     {
+      "text": "Ansatz",
+      "conf": 1.0,
+      "box": [
+       1271,
+       186,
+       1410,
+       224
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 0.998,
+      "box": [
+       1431,
+       181,
+       1659,
+       223
+      ]
+     },
+     {
+      "text": "Summe",
+      "conf": 1.0,
+      "box": [
+       1856,
+       175,
+       1972,
+       215
+      ]
+     },
+     {
+      "text": "03 .01.2026",
+      "conf": 0.67,
+      "box": [
+       204,
+       259,
+       389,
+       295
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 0.69,
+      "box": [
+       432,
+       254,
+       597,
+       293
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 0.999,
+      "box": [
+       607,
+       258,
+       653,
+       285
+      ]
+     },
+     {
+      "text": "LS-240763",
+      "conf": 0.999,
+      "box": [
+       678,
+       253,
+       840,
+       285
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.992,
+      "box": [
+       197,
+       348,
+       215,
+       373
+      ]
+     },
+     {
+      "text": "MwSt .",
+      "conf": 0.944,
+      "box": [
+       260,
+       342,
+       351,
+       372
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.756,
+      "box": [
+       367,
+       339,
+       464,
+       375
+      ]
+     },
+     {
+      "text": "MwSt",
+      "conf": 0.999,
+      "box": [
+       193,
+       410,
+       283,
+       446
+      ]
+     },
+     {
+      "text": "~Zusammenstellung",
+      "conf": 0.967,
+      "box": [
+       296,
+       405,
+       647,
+       443
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 1.0,
+      "box": [
+       211,
+       467,
+       405,
+       503
+      ]
+     },
+     {
+      "text": "Nettobetrag",
+      "conf": 0.709,
+      "box": [
+       437,
+       461,
+       654,
+       503
+      ]
+     },
+     {
+      "text": "MwSt .",
+      "conf": 0.769,
+      "box": [
+       738,
+       461,
+       833,
+       493
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.651,
+      "box": [
+       308,
+       521,
+       410,
+       554
+      ]
+     },
+     {
+      "text": "45 616.00",
+      "conf": 0.973,
+      "box": [
+       476,
+       515,
+       654,
+       553
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       683,
+       516,
+       707,
+       545
+      ]
+     },
+     {
+      "text": "694 .90",
+      "conf": 0.635,
+      "box": [
+       722,
+       514,
+       840,
+       547
+      ]
+     },
+     {
+      "text": "45",
+      "conf": 1.0,
+      "box": [
+       1621,
+       590,
+       1672,
+       628
+      ]
+     },
+     {
+      "text": "616.00",
+      "conf": 0.999,
+      "box": [
+       1685,
+       586,
+       1825,
+       628
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.998,
+      "box": [
+       218,
+       609,
+       334,
+       649
+      ]
+     },
+     {
+      "text": "netto",
+      "conf": 1.0,
+      "box": [
+       350,
+       607,
+       467,
+       650
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1645,
+       655,
+       1669,
+       689
+      ]
+     },
+     {
+      "text": "694.90",
+      "conf": 0.838,
+      "box": [
+       1687,
+       652,
+       1825,
+       692
+      ]
+     },
+     {
+      "text": "MwSt",
+      "conf": 1.0,
+      "box": [
+       218,
+       675,
+       318,
+       715
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.975,
+      "box": [
+       1502,
+       734,
+       1579,
+       775
+      ]
+     },
+     {
+      "text": "49 310.90",
+      "conf": 0.74,
+      "box": [
+       1599,
+       726,
+       1829,
+       776
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       218,
+       748,
+       352,
+       801
+      ]
+     },
+     {
+      "text": "Wir",
+      "conf": 1.0,
+      "box": [
+       196,
+       872,
+       275,
+       917
+      ]
+     },
+     {
+      "text": "bitten Sie,",
+      "conf": 0.999,
+      "box": [
+       286,
+       865,
+       536,
+       918
+      ]
+     },
+     {
+      "text": "den Betrag",
+      "conf": 0.709,
+      "box": [
+       548,
+       866,
+       779,
+       916
+      ]
+     },
+     {
+      "text": "von",
+      "conf": 0.995,
+      "box": [
+       791,
+       871,
+       864,
+       907
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.982,
+      "box": [
+       881,
+       867,
+       946,
+       903
+      ]
+     },
+     {
+      "text": "49",
+      "conf": 1.0,
+      "box": [
+       965,
+       865,
+       1017,
+       903
+      ]
+     },
+     {
+      "text": "310.90",
+      "conf": 1.0,
+      "box": [
+       1031,
+       862,
+       1170,
+       903
+      ]
+     },
+     {
+      "text": "bis",
+      "conf": 1.0,
+      "box": [
+       1184,
+       860,
+       1257,
+       900
+      ]
+     },
+     {
+      "text": "20.02.2026",
+      "conf": 0.999,
+      "box": [
+       1271,
+       858,
+       1499,
+       898
+      ]
+     },
+     {
+      "text": "auf",
+      "conf": 1.0,
+      "box": [
+       1513,
+       855,
+       1586,
+       896
+      ]
+     },
+     {
+      "text": "CH53",
+      "conf": 0.738,
+      "box": [
+       202,
+       926,
+       295,
+       967
+      ]
+     },
+     {
+      "text": "3144",
+      "conf": 1.0,
+      "box": [
+       309,
+       924,
+       405,
+       964
+      ]
+     },
+     {
+      "text": "1108",
+      "conf": 1.0,
+      "box": [
+       421,
+       922,
+       516,
+       962
+      ]
+     },
+     {
+      "text": "1502",
+      "conf": 1.0,
+      "box": [
+       529,
+       919,
+       624,
+       960
+      ]
+     },
+     {
+      "text": "0452",
+      "conf": 0.996,
+      "box": [
+       638,
+       919,
+       734,
+       960
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.534,
+      "box": [
+       747,
+       920,
+       774,
+       954
+      ]
+     },
+     {
+      "text": "zu",
+      "conf": 0.725,
+      "box": [
+       792,
+       923,
+       842,
+       956
+      ]
+     },
+     {
+      "text": "überweisen.",
+      "conf": 1.0,
+      "box": [
+       856,
+       910,
+       1103,
+       958
+      ]
+     },
+     {
+      "text": "Wir danken",
+      "conf": 0.706,
+      "box": [
+       202,
+       1009,
+       430,
+       1054
+      ]
+     },
+     {
+      "text": "Ihnen",
+      "conf": 0.909,
+      "box": [
+       444,
+       1011,
+       560,
+       1051
+      ]
+     },
+     {
+      "text": "für",
+      "conf": 1.0,
+      "box": [
+       577,
+       1008,
+       647,
+       1049
+      ]
+     },
+     {
+      "text": "Ihr",
+      "conf": 0.999,
+      "box": [
+       661,
+       1008,
+       736,
+       1046
+      ]
+     },
+     {
+      "text": "Vertrauen.",
+      "conf": 0.948,
+      "box": [
+       748,
+       1006,
+       973,
+       1046
+      ]
+     },
+     {
+      "text": "GmbH",
+      "conf": 0.599,
+      "box": [
+       691,
+       1785,
+       763,
+       1818
+      ]
+     },
+     {
+      "text": "Moosstrasse",
+      "conf": 1.0,
+      "box": [
+       802,
+       1786,
+       979,
+       1815
+      ]
+     },
+     {
+      "text": "71",
+      "conf": 1.0,
+      "box": [
+       989,
+       1784,
+       1025,
+       1811
+      ]
+     },
+     {
+      "text": "4600 Olten",
+      "conf": 0.966,
+      "box": [
+       1067,
+       1779,
+       1228,
+       1811
+      ]
+     },
+     {
+      "text": "T",
+      "conf": 0.901,
+      "box": [
+       1268,
+       1779,
+       1292,
+       1806
+      ]
+     },
+     {
+      "text": "058 014",
+      "conf": 0.702,
+      "box": [
+       1302,
+       1777,
+       1416,
+       1806
+      ]
+     },
+     {
+      "text": "37",
+      "conf": 1.0,
+      "box": [
+       1425,
+       1777,
+       1464,
+       1804
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       1473,
+       1777,
+       1511,
+       1804
+      ]
+     },
+     {
+      "text": "E officedvogel -",
+      "conf": 0.712,
+      "box": [
+       1552,
+       1771,
+       1791,
+       1807
+      ]
+     },
+     {
+      "text": "Vogel Befestiugngstechnik",
+      "conf": 0.995,
+      "box": [
+       284,
+       1785,
+       684,
+       1829
+      ]
+     },
+     {
+      "text": "vogel-befestiugngstechnik.ch",
+      "conf": 0.999,
+      "box": [
+       780,
+       1811,
+       1225,
+       1855
+      ]
+     },
+     {
+      "text": "MWST-Nr",
+      "conf": 0.544,
+      "box": [
+       1263,
+       1811,
+       1393,
+       1840
+      ]
+     },
+     {
+      "text": "CHE-041.081.622",
+      "conf": 0.998,
+      "box": [
+       1432,
+       1807,
+       1671,
+       1838
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.959,
+      "box": [
+       1681,
+       1804,
+       1751,
+       1834
+      ]
+     },
+     {
+      "text": "befestiugngstechnik.ch",
+      "conf": 0.999,
+      "box": [
+       295,
+       1821,
+       647,
+       1862
+      ]
+     },
+     {
+      "text": "W WwW",
+      "conf": 0.269,
+      "box": [
+       685,
+       1823,
+       774,
+       1850
+      ]
+     },
+     {
+      "text": "Gerichtsstand",
+      "conf": 0.992,
+      "box": [
+       856,
+       1850,
+       1066,
+       1882
+      ]
+     },
+     {
+      "text": "ist",
+      "conf": 1.0,
+      "box": [
+       1076,
+       1848,
+       1128,
+       1877
+      ]
+     },
+     {
+      "text": "Mels",
+      "conf": 1.0,
+      "box": [
+       1137,
+       1848,
+       1210,
+       1877
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       664,
+       1979,
+       791,
+       2017
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 1.0,
+      "box": [
+       1167,
+       1978,
+       1393,
+       2007
+      ]
+     },
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       54,
+       1981,
+       331,
+       2036
+      ]
+     },
+     {
+      "text": "CH53 3144 1108 1502 0452 8",
+      "conf": 0.619,
+      "box": [
+       1166,
+       2004,
+       1547,
+       2045
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.996,
+      "box": [
+       55,
+       2047,
+       257,
+       2073
+      ]
+     },
+     {
+      "text": "Vogel Befestiugngstechnik GmbH",
+      "conf": 0.947,
+      "box": [
+       1168,
+       2040,
+       1592,
+       2084
+      ]
+     },
+     {
+      "text": "CH53 3144 1108 1502 0452 8",
+      "conf": 0.85,
+      "box": [
+       56,
+       2073,
+       437,
+       2112
+      ]
+     },
+     {
+      "text": "Moosstrasse 71",
+      "conf": 0.997,
+      "box": [
+       1169,
+       2079,
+       1372,
+       2112
+      ]
+     },
+     {
+      "text": "Vogel Befestiugngstechnik GmbH",
+      "conf": 0.969,
+      "box": [
+       56,
+       2103,
+       479,
+       2148
+      ]
+     },
+     {
+      "text": "CH-4600 Olten",
+      "conf": 0.695,
+      "box": [
+       1169,
+       2113,
+       1361,
+       2144
+      ]
+     },
+     {
+      "text": "Moosstrasse 71",
+      "conf": 0.94,
+      "box": [
+       59,
+       2145,
+       260,
+       2176
+      ]
+     },
+     {
+      "text": "CH-4600 Olten",
+      "conf": 0.961,
+      "box": [
+       56,
+       2178,
+       249,
+       2214
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       1169,
+       2181,
+       1283,
+       2208
+      ]
+     },
+     {
+      "text": "42 67027 17785 51649 66283 24458",
+      "conf": 0.963,
+      "box": [
+       1171,
+       2205,
+       1636,
+       2248
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       57,
+       2229,
+       159,
+       2256
+      ]
+     },
+     {
+      "text": "42 67027 17785 51649 66283 24458",
+      "conf": 0.84,
+      "box": [
+       58,
+       2253,
+       523,
+       2294
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.999,
+      "box": [
+       1172,
+       2277,
+       1489,
+       2309
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.997,
+      "box": [
+       59,
+       2307,
+       214,
+       2334
+      ]
+     },
+     {
+      "text": "Rechnung 0001/2026",
+      "conf": 0.998,
+      "box": [
+       1172,
+       2308,
+       1449,
+       2347
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.88,
+      "box": [
+       60,
+       2333,
+       343,
+       2369
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       61,
+       2373,
+       230,
+       2405
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.974,
+      "box": [
+       1172,
+       2378,
+       1347,
+       2407
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       61,
+       2408,
+       257,
+       2439
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1173,
+       2404,
+       1458,
+       2442
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.975,
+      "box": [
+       1176,
+       2444,
+       1345,
+       2475
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.779,
+      "box": [
+       1174,
+       2478,
+       1370,
+       2510
+      ]
+     },
+     {
+      "text": "Wahrung",
+      "conf": 0.813,
+      "box": [
+       63,
+       2607,
+       169,
+       2638
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       183,
+       2609,
+       260,
+       2638
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.838,
+      "box": [
+       672,
+       2594,
+       880,
+       2630
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       64,
+       2654,
+       129,
+       2686
+      ]
+     },
+     {
+      "text": "49 310.90",
+      "conf": 0.918,
+      "box": [
+       183,
+       2650,
+       314,
+       2683
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       676,
+       2645,
+       739,
+       2674
+      ]
+     },
+     {
+      "text": "49 310.90",
+      "conf": 0.944,
+      "box": [
+       792,
+       2641,
+       927,
+       2674
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 0.728,
+      "box": [
+       420,
+       2738,
+       587,
+       2768
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1821 @@
+{
+ "document": {
+  "id": "doc-b9ebfd79a097",
+  "file": "doc-b9ebfd79a097.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2026-0001",
+  "issue_date": null,
+  "due_date": "2026-04-08",
+  "order_date": null,
+  "delivery_date": "2026-03-03",
+  "currency": "CHF",
+  "customer_account_number": "D754119",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Wyss GmbH",
+  "address": {
+   "street": "Schützenstrasse 130",
+   "postal_code": "3900",
+   "city": "Brig",
+   "country": "CH"
+  },
+  "phone": "+41 63 807 47 02",
+  "email": null,
+  "website": "www.wyss.ch",
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "WYS-206",
+   "description": "Spesen und Auslagen 1 PA",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "150.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-791029",
+     "date": "2026-02-24"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "8.04",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "12.15",
+  "total_including_tax": "162.15",
+  "amount_paid": null,
+  "amount_due": "162.15"
+ },
+ "payment": {
+  "terms": "Zahlungsfrist: 30 Tage netto",
+  "iban": "CH0831774793850429350",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Wyss GmbH",
+  "reference": "131451341568564843141091607",
+  "additional_information": "Faktura 2026-0001",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH0831774793850429350",
+   "creditor": {
+    "name": "Wyss GmbH",
+    "street": "Schützenstrasse",
+    "house_number": "130",
+    "postal_code": "3900",
+    "city": "Brig",
+    "country": "CH"
+   },
+   "amount": "162.15",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "131451341568564843141091607",
+   "message": "Faktura 2026-0001",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "customer_reference",
+   "number": "4587794467",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T +41 63 807 47 02 Mail finanzen@wyss ch Internet www.wyss.ch",
+   "page": 1,
+   "bbox": [
+    479,
+    399,
+    1560,
+    443
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wyss GmbH Schutzenstrasse 130 3900 Brig",
+   "page": 1,
+   "bbox": [
+    1014,
+    535,
+    1580,
+    573
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Lieferung Nr.",
+   "page": 1,
+   "bbox": [
+    189,
+    1176,
+    442,
+    1226
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag:. Wir verrechnen Ihnen:",
+   "page": 1,
+   "bbox": [
+    192,
+    1540,
+    1125,
+    1595
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Anzahl ME Preis/ Einheit Fr. Total Fr.",
+   "page": 1,
+   "bbox": [
+    1147,
+    1639,
+    1851,
+    1683
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MWST % Bemessungsgrundlage MWST",
+   "page": 1,
+   "bbox": [
+    429,
+    1983,
+    1080,
+    2027
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlungsfrist: 30 Tage netto",
+   "page": 1,
+   "bbox": [
+    197,
+    2221,
+    693,
+    2272
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T +41 63 807 47 02",
+   "page": 1,
+   "bbox": [
+    601,
+    2641,
+    847,
+    2670
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Brig:",
+   "page": 1,
+   "bbox": [
+    1581,
+    2634,
+    1872,
+    2665
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 8.04 + tax 12.15 = 20.19, the invoice shows 162.15 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "162.15",
+     "20.19"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 1 line amounts add up to 150.00, the subtotal shows 8.04",
+    "candidates": [
+     "8.04",
+     "150.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1013,
+    608,
+    1396,
+    647
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.772,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1015,
+    664,
+    1247,
+    706
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.715,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1013,
+    718,
+    1216,
+    759
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.98,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1013,
+    718,
+    1216,
+    759
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.98,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1013,
+    775,
+    1168,
+    813
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1015,
+    834,
+    1602,
+    875
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.97,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    193,
+    1431,
+    754,
+    1476
+   ],
+   "raw_text": "Rechnungs-Nr. 2026-0001",
+   "normalized_value": "2026-0001",
+   "confidence": 0.81,
+   "extraction_method": "label_value ('rechnungs-nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    198,
+    2297,
+    635,
+    2337
+   ],
+   "raw_text": "Zahlbar bis: 08.04.2026",
+   "normalized_value": "2026-04-08",
+   "confidence": 0.933,
+   "extraction_method": "label_value:date_dmy ('zahlbar bis')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    188,
+    1114,
+    752,
+    1161
+   ],
+   "raw_text": "Leistungsdatum 03.03.2026",
+   "normalized_value": "2026-03-03",
+   "confidence": 0.568,
+   "extraction_method": "label_value:date_dmy ('leistungsdatum')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    192,
+    1303,
+    752,
+    1342
+   ],
+   "raw_text": "Kundennummer D754119",
+   "normalized_value": "D754119",
+   "confidence": 0.929,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    188,
+    1239,
+    752,
+    1282
+   ],
+   "raw_text": "4587794467",
+   "normalized_value": "4587794467",
+   "confidence": 0.991,
+   "extraction_method": "label_value ('ihre referenz')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    869,
+    129,
+    1167,
+    198
+   ],
+   "raw_text": "Wyss GmbH",
+   "normalized_value": "Wyss GmbH",
+   "confidence": 0.711,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    853,
+    200,
+    1186,
+    238
+   ],
+   "raw_text": "Schützenstrasse 130",
+   "normalized_value": "Schützenstrasse 130",
+   "confidence": 0.916,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    940,
+    250,
+    1101,
+    293
+   ],
+   "raw_text": "3900 Brig",
+   "normalized_value": "3900",
+   "confidence": 0.968,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    940,
+    250,
+    1101,
+    293
+   ],
+   "raw_text": "3900 Brig",
+   "normalized_value": "Brig",
+   "confidence": 0.968,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    853,
+    200,
+    1186,
+    238
+   ],
+   "raw_text": "Schützenstrasse 130",
+   "normalized_value": "CH",
+   "confidence": 0.916,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    479,
+    399,
+    1560,
+    443
+   ],
+   "raw_text": "T +41 63 807 47 02",
+   "normalized_value": "+41 63 807 47 02",
+   "confidence": 0.709,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    479,
+    399,
+    1560,
+    443
+   ],
+   "raw_text": "www.wyss.ch",
+   "normalized_value": "www.wyss.ch",
+   "confidence": 0.709,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    210,
+    1829,
+    724,
+    1867
+   ],
+   "raw_text": "24.02.2026 Lieferung Nr. LS-791029",
+   "normalized_value": {
+    "number": "-791029",
+    "date": "2026-02-24"
+   },
+   "confidence": 0.632,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    211,
+    1730,
+    1848,
+    1785
+   ],
+   "raw_text": "WYS-206 Spesen und Auslagen 1 PA 150.00 150.=",
+   "normalized_value": "150.00",
+   "confidence": 0.416,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    211,
+    1730,
+    1848,
+    1785
+   ],
+   "raw_text": "WYS-206 Spesen und Auslagen 1 PA 150.00 150.=",
+   "normalized_value": "Spesen und Auslagen 1 PA",
+   "confidence": 0.416,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1150,
+    1979,
+    1531,
+    2015
+   ],
+   "raw_text": "CHO8 3177 4793 8504 2935 0",
+   "normalized_value": "CH0831774793850429350",
+   "confidence": 0.684,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1150,
+    2180,
+    1615,
+    2218
+   ],
+   "raw_text": "13 14513 41568 56484 31410 91607",
+   "normalized_value": "131451341568564843141091607",
+   "confidence": 0.848,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    197,
+    2221,
+    693,
+    2272
+   ],
+   "raw_text": "Zahlungsfrist: 30 Tage netto",
+   "normalized_value": "Zahlungsfrist: 30 Tage netto",
+   "confidence": 0.781,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1152,
+    2016,
+    1316,
+    2052
+   ],
+   "raw_text": "Wyss GmbH",
+   "normalized_value": "Wyss GmbH",
+   "confidence": 0.836,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1152,
+    2281,
+    1396,
+    2317
+   ],
+   "raw_text": "Faktura 2026-0001",
+   "normalized_value": "Faktura 2026-0001",
+   "confidence": 0.994,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    43,
+    2610,
+    866,
+    2649
+   ],
+   "raw_text": "CHF 162.15 CHF 162.15",
+   "normalized_value": "162.15",
+   "confidence": 0.946,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    651,
+    2035,
+    1120,
+    2491
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH0831774793850429350",
+    "amount": "162.15",
+    "currency": "CHF",
+    "reference": "131451341568564843141091607"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    197,
+    2221,
+    693,
+    2337
+   ],
+   "raw_text": "Zahlungsfrist: 30 Tage netto Zahlbar bis: 08.04.2026",
+   "normalized_value": "8.04",
+   "confidence": 0.781,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    429,
+    1983,
+    1080,
+    2073
+   ],
+   "raw_text": "MWST % Bemessungsgrundlage MWST 12.15",
+   "normalized_value": "12.15",
+   "confidence": 0.961,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1190,
+    2079,
+    1852,
+    2135
+   ],
+   "raw_text": "Rechnungsbetrag 162.15 Fr:",
+   "normalized_value": "162.15",
+   "confidence": 0.527,
+   "extraction_method": "label_value ('rechnungsbetrag')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "162.15",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-b9ebfd79a097.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 32
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 35
+ },
+ "raw_ocr": {
+  "id": "doc-b9ebfd79a097",
+  "file": "doc-b9ebfd79a097.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Wyss GmbH",
+     "Schützenstrasse 130",
+     "3900 Brig",
+     "Schweiz",
+     "T +41 63 807 47 02 Mail finanzen@wyss ch Internet www.wyss.ch",
+     "Wyss GmbH Schutzenstrasse 130 3900 Brig",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "UID Kunde: CHE-030.006.295 MWST",
+     "Faktura",
+     "Leistungsdatum 03.03.2026",
+     "Lieferung Nr. LS-863715",
+     "Ihre Referenz 4587794467",
+     "Kundennummer D754119",
+     "Belegdatum 09.03.2026",
+     "Rechnungs-Nr. 2026-0001",
+     "Besten Dank für Ihren Auftrag:. Wir verrechnen Ihnen:",
+     "Artikel Bezeichnung Anzahl ME Preis/ Einheit Fr. Total Fr.",
+     "WYS-206 Spesen und Auslagen 1 PA 150.00 150.=",
+     "24.02.2026 Lieferung Nr. LS-791029",
+     "Steuerbeträge Nettobetrag 150",
+     "MWST % Bemessungsgrundlage MWST MWST 12.15",
+     "8.109 150. 12.15",
+     "Rechnungsbetrag 162.15 Fr:",
+     "Zahlungsfrist: 30 Tage netto",
+     "Zahlbar bis: 08.04.2026",
+     "Wyss GmbH T +41 63 807 47 02 MW Gerichtsstand ist Brig:",
+     "Schutzenstrasse 130 Mail finanzen@wyss ch",
+     "3900 Brig Internet wwwwyss ch"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 0.996,
+      "box": [
+       1807,
+       36,
+       1852,
+       65
+      ]
+     },
+     {
+      "text": "Wyss GmbH",
+      "conf": 0.711,
+      "box": [
+       869,
+       129,
+       1167,
+       198
+      ]
+     },
+     {
+      "text": "Schützenstrasse 130",
+      "conf": 0.916,
+      "box": [
+       853,
+       200,
+       1186,
+       238
+      ]
+     },
+     {
+      "text": "3900 Brig",
+      "conf": 0.968,
+      "box": [
+       940,
+       250,
+       1101,
+       293
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       949,
+       300,
+       1088,
+       336
+      ]
+     },
+     {
+      "text": "T +41 63 807 47 02",
+      "conf": 0.709,
+      "box": [
+       479,
+       405,
+       781,
+       441
+      ]
+     },
+     {
+      "text": "Mail finanzen@wyss ch",
+      "conf": 0.814,
+      "box": [
+       811,
+       402,
+       1179,
+       443
+      ]
+     },
+     {
+      "text": "Internet www.wyss.ch",
+      "conf": 0.787,
+      "box": [
+       1210,
+       399,
+       1560,
+       439
+      ]
+     },
+     {
+      "text": "Wyss GmbH",
+      "conf": 0.644,
+      "box": [
+       1014,
+       541,
+       1164,
+       573
+      ]
+     },
+     {
+      "text": "Schutzenstrasse 130",
+      "conf": 0.923,
+      "box": [
+       1181,
+       539,
+       1438,
+       568
+      ]
+     },
+     {
+      "text": "3900 Brig",
+      "conf": 0.711,
+      "box": [
+       1454,
+       535,
+       1580,
+       572
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.772,
+      "box": [
+       1013,
+       608,
+       1396,
+       647
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.715,
+      "box": [
+       1015,
+       664,
+       1247,
+       706
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.98,
+      "box": [
+       1013,
+       718,
+       1216,
+       759
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       1013,
+       775,
+       1168,
+       813
+      ]
+     },
+     {
+      "text": "UID Kunde: CHE-030.006.295 MWST",
+      "conf": 0.97,
+      "box": [
+       1015,
+       834,
+       1602,
+       875
+      ]
+     },
+     {
+      "text": "Faktura",
+      "conf": 1.0,
+      "box": [
+       189,
+       984,
+       445,
+       1046
+      ]
+     },
+     {
+      "text": "Leistungsdatum",
+      "conf": 1.0,
+      "box": [
+       188,
+       1116,
+       498,
+       1161
+      ]
+     },
+     {
+      "text": "03.03.2026",
+      "conf": 0.568,
+      "box": [
+       554,
+       1114,
+       752,
+       1152
+      ]
+     },
+     {
+      "text": "Lieferung Nr.",
+      "conf": 0.993,
+      "box": [
+       189,
+       1176,
+       442,
+       1226
+      ]
+     },
+     {
+      "text": "LS-863715",
+      "conf": 0.999,
+      "box": [
+       563,
+       1178,
+       752,
+       1216
+      ]
+     },
+     {
+      "text": "Ihre Referenz",
+      "conf": 0.991,
+      "box": [
+       188,
+       1239,
+       451,
+       1282
+      ]
+     },
+     {
+      "text": "4587794467",
+      "conf": 0.998,
+      "box": [
+       533,
+       1241,
+       752,
+       1277
+      ]
+     },
+     {
+      "text": "Kundennummer",
+      "conf": 0.929,
+      "box": [
+       192,
+       1309,
+       497,
+       1342
+      ]
+     },
+     {
+      "text": "D754119",
+      "conf": 0.992,
+      "box": [
+       609,
+       1303,
+       752,
+       1341
+      ]
+     },
+     {
+      "text": "Belegdatum",
+      "conf": 0.821,
+      "box": [
+       193,
+       1369,
+       423,
+       1414
+      ]
+     },
+     {
+      "text": "09.03.2026",
+      "conf": 0.985,
+      "box": [
+       554,
+       1367,
+       754,
+       1405
+      ]
+     },
+     {
+      "text": "Rechnungs-Nr.",
+      "conf": 0.81,
+      "box": [
+       193,
+       1433,
+       478,
+       1476
+      ]
+     },
+     {
+      "text": "2026-0001",
+      "conf": 0.992,
+      "box": [
+       561,
+       1431,
+       754,
+       1469
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag:. Wir verrechnen Ihnen:",
+      "conf": 0.779,
+      "box": [
+       192,
+       1540,
+       1125,
+       1595
+      ]
+     },
+     {
+      "text": "Artikel",
+      "conf": 1.0,
+      "box": [
+       209,
+       1650,
+       336,
+       1688
+      ]
+     },
+     {
+      "text": "Bezeichnung",
+      "conf": 0.705,
+      "box": [
+       397,
+       1644,
+       632,
+       1692
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 1.0,
+      "box": [
+       1147,
+       1641,
+       1278,
+       1683
+      ]
+     },
+     {
+      "text": "ME",
+      "conf": 1.0,
+      "box": [
+       1299,
+       1641,
+       1362,
+       1679
+      ]
+     },
+     {
+      "text": "Preis/ Einheit Fr.",
+      "conf": 0.711,
+      "box": [
+       1385,
+       1639,
+       1677,
+       1679
+      ]
+     },
+     {
+      "text": "Total Fr.",
+      "conf": 0.698,
+      "box": [
+       1698,
+       1639,
+       1851,
+       1677
+      ]
+     },
+     {
+      "text": "WYS-206",
+      "conf": 0.845,
+      "box": [
+       211,
+       1742,
+       377,
+       1780
+      ]
+     },
+     {
+      "text": "Spesen und Auslagen",
+      "conf": 0.947,
+      "box": [
+       398,
+       1736,
+       781,
+       1785
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1257,
+       1741,
+       1273,
+       1766
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1299,
+       1735,
+       1348,
+       1771
+      ]
+     },
+     {
+      "text": "150.00",
+      "conf": 0.913,
+      "box": [
+       1559,
+       1733,
+       1677,
+       1771
+      ]
+     },
+     {
+      "text": "150.=",
+      "conf": 0.416,
+      "box": [
+       1755,
+       1730,
+       1848,
+       1766
+      ]
+     },
+     {
+      "text": "24.02.2026",
+      "conf": 0.819,
+      "box": [
+       210,
+       1834,
+       367,
+       1863
+      ]
+     },
+     {
+      "text": "Lieferung Nr. LS-791029",
+      "conf": 0.632,
+      "box": [
+       382,
+       1829,
+       724,
+       1867
+      ]
+     },
+     {
+      "text": "Steuerbeträge",
+      "conf": 1.0,
+      "box": [
+       407,
+       1922,
+       642,
+       1961
+      ]
+     },
+     {
+      "text": "Nettobetrag",
+      "conf": 1.0,
+      "box": [
+       1169,
+       1924,
+       1389,
+       1976
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 0.999,
+      "box": [
+       1772,
+       1928,
+       1840,
+       1961
+      ]
+     },
+     {
+      "text": "MWST %",
+      "conf": 0.998,
+      "box": [
+       429,
+       1989,
+       570,
+       2021
+      ]
+     },
+     {
+      "text": "Bemessungsgrundlage",
+      "conf": 1.0,
+      "box": [
+       602,
+       1983,
+       944,
+       2027
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.996,
+      "box": [
+       977,
+       1985,
+       1080,
+       2016
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.999,
+      "box": [
+       1173,
+       2002,
+       1289,
+       2038
+      ]
+     },
+     {
+      "text": "12.15",
+      "conf": 0.998,
+      "box": [
+       1783,
+       1998,
+       1869,
+       2036
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.803,
+      "box": [
+       481,
+       2043,
+       571,
+       2079
+      ]
+     },
+     {
+      "text": "150.",
+      "conf": 0.999,
+      "box": [
+       863,
+       2044,
+       927,
+       2073
+      ]
+     },
+     {
+      "text": "12.15",
+      "conf": 0.961,
+      "box": [
+       1009,
+       2042,
+       1080,
+       2073
+      ]
+     },
+     {
+      "text": "Rechnungsbetrag",
+      "conf": 1.0,
+      "box": [
+       1190,
+       2079,
+       1546,
+       2135
+      ]
+     },
+     {
+      "text": "162.15 Fr:",
+      "conf": 0.527,
+      "box": [
+       1664,
+       2081,
+       1852,
+       2123
+      ]
+     },
+     {
+      "text": "Zahlungsfrist: 30 Tage netto",
+      "conf": 0.781,
+      "box": [
+       197,
+       2221,
+       693,
+       2272
+      ]
+     },
+     {
+      "text": "Zahlbar bis: 08.04.2026",
+      "conf": 0.933,
+      "box": [
+       198,
+       2297,
+       635,
+       2337
+      ]
+     },
+     {
+      "text": "Wyss GmbH",
+      "conf": 0.71,
+      "box": [
+       201,
+       2645,
+       360,
+       2677
+      ]
+     },
+     {
+      "text": "T +41 63 807 47 02",
+      "conf": 0.539,
+      "box": [
+       601,
+       2641,
+       847,
+       2670
+      ]
+     },
+     {
+      "text": "MW",
+      "conf": 0.989,
+      "box": [
+       1037,
+       2641,
+       1091,
+       2667
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Brig:",
+      "conf": 0.637,
+      "box": [
+       1581,
+       2634,
+       1872,
+       2665
+      ]
+     },
+     {
+      "text": "Schutzenstrasse 130",
+      "conf": 0.993,
+      "box": [
+       201,
+       2677,
+       470,
+       2708
+      ]
+     },
+     {
+      "text": "Mail finanzen@wyss ch",
+      "conf": 0.964,
+      "box": [
+       603,
+       2675,
+       902,
+       2706
+      ]
+     },
+     {
+      "text": "3900 Brig",
+      "conf": 0.969,
+      "box": [
+       200,
+       2710,
+       334,
+       2748
+      ]
+     },
+     {
+      "text": "Internet wwwwyss ch",
+      "conf": 0.766,
+      "box": [
+       600,
+       2708,
+       887,
+       2744
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CHO8 3177 4793 8504 2935 0",
+     "Konto / Zahlbar an Wyss GmbH",
+     "CHO8 3177 4793 8504 2935 0 Schutzenstrasse 130",
+     "Wyss GmbH CH-3900 Brig",
+     "Schützenstrasse 130",
+     "CH-3900 Brig Referenz",
+     "Referenz 13 14513 41568 56484 31410 91607",
+     "13 14513 41568 56484 31410 91607",
+     "Zusatzliche Informationen",
+     "Zahlbar durch Faktura 2026-0001",
+     "Elsinore Research AG",
+     "Austrasse 39 Zahlbar durch",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung   Betrag Währung Betrag",
+     "CHF 162.15 CHF 162.15",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       36,
+       1950,
+       317,
+       1999
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       648,
+       1947,
+       775,
+       1985
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.998,
+      "box": [
+       1151,
+       1951,
+       1377,
+       1980
+      ]
+     },
+     {
+      "text": "CHO8 3177 4793 8504 2935 0",
+      "conf": 0.684,
+      "box": [
+       1150,
+       1979,
+       1531,
+       2015
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.946,
+      "box": [
+       39,
+       2010,
+       241,
+       2037
+      ]
+     },
+     {
+      "text": "Wyss GmbH",
+      "conf": 0.836,
+      "box": [
+       1152,
+       2016,
+       1316,
+       2052
+      ]
+     },
+     {
+      "text": "CHO8 3177 4793 8504 2935 0",
+      "conf": 0.768,
+      "box": [
+       39,
+       2040,
+       417,
+       2073
+      ]
+     },
+     {
+      "text": "Schutzenstrasse 130",
+      "conf": 0.73,
+      "box": [
+       1151,
+       2051,
+       1420,
+       2083
+      ]
+     },
+     {
+      "text": "Wyss GmbH",
+      "conf": 0.888,
+      "box": [
+       40,
+       2075,
+       204,
+       2111
+      ]
+     },
+     {
+      "text": "CH-3900 Brig",
+      "conf": 0.993,
+      "box": [
+       1150,
+       2084,
+       1330,
+       2122
+      ]
+     },
+     {
+      "text": "Schützenstrasse 130",
+      "conf": 0.74,
+      "box": [
+       38,
+       2106,
+       310,
+       2142
+      ]
+     },
+     {
+      "text": "CH-3900 Brig",
+      "conf": 0.981,
+      "box": [
+       38,
+       2142,
+       220,
+       2182
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.997,
+      "box": [
+       1151,
+       2152,
+       1265,
+       2181
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.948,
+      "box": [
+       39,
+       2193,
+       141,
+       2220
+      ]
+     },
+     {
+      "text": "13 14513 41568 56484 31410 91607",
+      "conf": 0.848,
+      "box": [
+       1150,
+       2180,
+       1615,
+       2218
+      ]
+     },
+     {
+      "text": "13 14513 41568 56484 31410 91607",
+      "conf": 0.787,
+      "box": [
+       40,
+       2219,
+       503,
+       2257
+      ]
+     },
+     {
+      "text": "Zusatzliche Informationen",
+      "conf": 0.879,
+      "box": [
+       1153,
+       2250,
+       1470,
+       2279
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 1.0,
+      "box": [
+       41,
+       2270,
+       196,
+       2297
+      ]
+     },
+     {
+      "text": "Faktura 2026-0001",
+      "conf": 0.994,
+      "box": [
+       1152,
+       2281,
+       1396,
+       2317
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.963,
+      "box": [
+       41,
+       2300,
+       324,
+       2333
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       42,
+       2335,
+       213,
+       2371
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.981,
+      "box": [
+       1153,
+       2348,
+       1326,
+       2377
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       40,
+       2370,
+       238,
+       2406
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1156,
+       2380,
+       1436,
+       2413
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1152,
+       2413,
+       1327,
+       2449
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.98,
+      "box": [
+       1153,
+       2449,
+       1352,
+       2480
+      ]
+     },
+     {
+      "text": "Wahrung   Betrag",
+      "conf": 0.773,
+      "box": [
+       42,
+       2569,
+       240,
+       2602
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.997,
+      "box": [
+       651,
+       2559,
+       860,
+       2598
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.995,
+      "box": [
+       43,
+       2618,
+       109,
+       2649
+      ]
+     },
+     {
+      "text": "162.15",
+      "conf": 0.976,
+      "box": [
+       162,
+       2615,
+       253,
+       2647
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.997,
+      "box": [
+       652,
+       2610,
+       720,
+       2643
+      ]
+     },
+     {
+      "text": "162.15",
+      "conf": 0.946,
+      "box": [
+       771,
+       2610,
+       866,
+       2646
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       399,
+       2704,
+       564,
+       2735
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

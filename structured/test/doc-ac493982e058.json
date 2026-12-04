@@ -1,0 +1,1997 @@
+{
+ "document": {
+  "id": "doc-ac493982e058",
+  "file": "doc-ac493982e058.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0014",
+  "issue_date": "2025-03-07",
+  "due_date": "2025-04-26",
+  "order_date": "2025-03-07",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Bugnon Sarl",
+  "address": {
+   "street": "Cheemin des Prés 117",
+   "postal_code": "1920",
+   "city": "Martigny",
+   "country": "CH"
+  },
+  "phone": "+41 (0/11 141 25 59",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-626.912.325",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "BUG-750",
+   "description": "Huile moteur SW-30 1' 2025 0403 Bon delivraison 4883338",
+   "quantity": "000",
+   "unit": null,
+   "unit_price": "16.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "16500.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG-750",
+   "description": "Huile moteur SW-30 2025 03 30 Bon delivraison 9202181",
+   "quantity": "60",
+   "unit": null,
+   "unit_price": "16.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "990.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG-750",
+   "description": "Huile moteur SW-30",
+   "quantity": "25",
+   "unit": null,
+   "unit_price": "16.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "412.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1209851",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "BUG-750",
+   "description": "Huile moteur SW-30 202504 04 Bon delivraison 9756197",
+   "quantity": "30",
+   "unit": null,
+   "unit_price": "16.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "495.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "18397.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "18397.50",
+  "total_including_tax": "19887.70",
+  "amount_paid": null,
+  "amount_due": "19887.70"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH7331452388400116635",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Bugnon Sàrl",
+  "reference": "443270186134934545729905503",
+  "additional_information": "Facture 2025-0014",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7331452388400116635",
+   "creditor": {
+    "name": "Bugnon Sàrl",
+    "street": "Cheemin des Prés",
+    "house_number": "117",
+    "postal_code": "1920",
+    "city": "Martigny",
+    "country": "CH"
+   },
+   "amount": "19887.70",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "443270186134934545729905503",
+   "message": "Facture 2025-0014",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "1209851",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel +41 (0/11 141 25 59",
+   "page": 1,
+   "bbox": [
+    1552,
+    227,
+    1819,
+    264
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Cheemin des Prés 117",
+   "page": 1,
+   "bbox": [
+    973,
+    292,
+    1228,
+    324
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Site www bugnon ch",
+   "page": 1,
+   "bbox": [
+    1573,
+    302,
+    1817,
+    342
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel+41(0/11 141 25 59",
+   "page": 1,
+   "bbox": [
+    927,
+    2551,
+    1178,
+    2583
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email info@bugnon ch"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "000 x 16.50 = 0.00, the line shows 16500.00",
+    "candidates": [
+     "16500.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 18397.50 + tax 18397.50 = 36795.00, the invoice shows 19887.70 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "19887.70",
+     "36795.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    198,
+    540,
+    489,
+    576
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.957,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    199,
+    585,
+    365,
+    616
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.697,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    199,
+    626,
+    342,
+    659
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.84,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    199,
+    626,
+    342,
+    659
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.84,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    201,
+    713,
+    570,
+    746
+   ],
+   "raw_text": "CHE 030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.552,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    204,
+    1002,
+    914,
+    1044
+   ],
+   "raw_text": "Facture n 2025-0014 Date de facturation 2025-04-12",
+   "normalized_value": "2025-0014",
+   "confidence": 0.769,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1075,
+    532,
+    1521,
+    571
+   ],
+   "raw_text": "Date de commande 2025-03-07",
+   "normalized_value": "2025-03-07",
+   "confidence": 0.993,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    214,
+    1899,
+    505,
+    1935
+   ],
+   "raw_text": "Échéance: 2025-04-26",
+   "normalized_value": "2025-04-26",
+   "confidence": 0.975,
+   "extraction_method": "label_value:date_dmy ('echeance')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1075,
+    532,
+    1521,
+    571
+   ],
+   "raw_text": "Date de commande 2025-03-07",
+   "normalized_value": "2025-03-07",
+   "confidence": 0.993,
+   "extraction_method": "label_value:date_dmy ('date de commande')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 6 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    224,
+    1469,
+    611,
+    1498
+   ],
+   "raw_text": "1209851",
+   "normalized_value": "1209851",
+   "confidence": 0.546,
+   "extraction_method": "label_value ('bon de livraison')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    222,
+    2561,
+    365,
+    2599
+   ],
+   "raw_text": "Bugnon Sarl",
+   "normalized_value": "Bugnon Sarl",
+   "confidence": 0.822,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    223,
+    2627,
+    387,
+    2666
+   ],
+   "raw_text": "1920 Martigny",
+   "normalized_value": "1920",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    223,
+    2627,
+    387,
+    2666
+   ],
+   "raw_text": "1920 Martigny",
+   "normalized_value": "Martigny",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1552,
+    227,
+    1819,
+    264
+   ],
+   "raw_text": "Tel +41 (0/11 141 25 59",
+   "normalized_value": "+41 (0/11 141 25 59",
+   "confidence": 0.33,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1651,
+    2542,
+    1896,
+    2575
+   ],
+   "raw_text": "Che-626.912,325",
+   "normalized_value": "CHE-626.912.325",
+   "confidence": 0.359,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Cheemin des Prés 117",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    224,
+    1469,
+    611,
+    1498
+   ],
+   "raw_text": "2025 03 31 Bon de livraison 1209851",
+   "normalized_value": {
+    "number": "1209851",
+    "date": null
+   },
+   "confidence": 0.546,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    224,
+    1175,
+    1862,
+    1228
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 1'000 16.50/1 Fr. 16'500.00",
+   "normalized_value": "000",
+   "confidence": 0.534,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    224,
+    1175,
+    1862,
+    1228
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 1'000 16.50/1 Fr. 16'500.00",
+   "normalized_value": "16.50",
+   "confidence": 0.534,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    224,
+    1175,
+    1862,
+    1228
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 1'000 16.50/1 Fr. 16'500.00",
+   "normalized_value": "16500.00",
+   "confidence": 0.534,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    224,
+    1175,
+    1862,
+    1228
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 1'000 16.50/1 Fr. 16'500.00",
+   "normalized_value": "Huile moteur SW-30 1' 2025 0403 Bon delivraison 4883338",
+   "confidence": 0.534,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    223,
+    1287,
+    1864,
+    1341
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 60 16.50/ Fr. 990.00",
+   "normalized_value": "60",
+   "confidence": 0.694,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    223,
+    1287,
+    1864,
+    1341
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 60 16.50/ Fr. 990.00",
+   "normalized_value": "16.50",
+   "confidence": 0.694,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    223,
+    1287,
+    1864,
+    1341
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 60 16.50/ Fr. 990.00",
+   "normalized_value": "990.00",
+   "confidence": 0.694,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    223,
+    1287,
+    1864,
+    1341
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 60 16.50/ Fr. 990.00",
+   "normalized_value": "Huile moteur SW-30 2025 03 30 Bon delivraison 9202181",
+   "confidence": 0.694,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    225,
+    1400,
+    1863,
+    1453
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 25 16.50/1 Fr 412.50",
+   "normalized_value": "25",
+   "confidence": 0.562,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    225,
+    1400,
+    1863,
+    1453
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 25 16.50/1 Fr 412.50",
+   "normalized_value": "16.50",
+   "confidence": 0.562,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    225,
+    1400,
+    1863,
+    1453
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 25 16.50/1 Fr 412.50",
+   "normalized_value": "412.50",
+   "confidence": 0.562,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    225,
+    1400,
+    1863,
+    1453
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 25 16.50/1 Fr 412.50",
+   "normalized_value": "Huile moteur SW-30",
+   "confidence": 0.562,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    227,
+    1511,
+    1867,
+    1565
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 30 16.50/1 Fr. 495.00",
+   "normalized_value": "30",
+   "confidence": 0.739,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    227,
+    1511,
+    1867,
+    1565
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 30 16.50/1 Fr. 495.00",
+   "normalized_value": "16.50",
+   "confidence": 0.739,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    227,
+    1511,
+    1867,
+    1565
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 30 16.50/1 Fr. 495.00",
+   "normalized_value": "495.00",
+   "confidence": 0.739,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    227,
+    1511,
+    1867,
+    1565
+   ],
+   "raw_text": "BUG-750 Huile moteur SW-30 30 16.50/1 Fr. 495.00",
+   "normalized_value": "Huile moteur SW-30 202504 04 Bon delivraison 9756197",
+   "confidence": 0.739,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1142,
+    1983,
+    1523,
+    2016
+   ],
+   "raw_text": "CH73 3145 2388 4001 1663 5",
+   "normalized_value": "CH7331452388400116635",
+   "confidence": 0.794,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1142,
+    2186,
+    1607,
+    2217
+   ],
+   "raw_text": "44 32701 86134 93454 57299 05503",
+   "normalized_value": "443270186134934545729905503",
+   "confidence": 0.881,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1142,
+    2284,
+    1384,
+    2316
+   ],
+   "raw_text": "Facture 2025-0014",
+   "normalized_value": "Facture 2025-0014",
+   "confidence": 0.994,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    29,
+    2609,
+    892,
+    2640
+   ],
+   "raw_text": "CHF 19 887.70 CHF 19 887.70",
+   "normalized_value": "19887.70",
+   "confidence": 0.732,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    644,
+    2035,
+    1097,
+    2488
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7331452388400116635",
+    "amount": "19887.70",
+    "currency": "CHF",
+    "reference": "443270186134934545729905503"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Bugnon Sàrl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1188,
+    1649,
+    1884,
+    1687
+   ],
+   "raw_text": "Total HT 18'397.50",
+   "normalized_value": "18397.50",
+   "confidence": 0.839,
+   "extraction_method": "label_value ('total ht')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1187,
+    1705,
+    1887,
+    1748
+   ],
+   "raw_text": "TVA 8.196 sur 18'397.50 1'490.20",
+   "normalized_value": "18397.50",
+   "confidence": 0.877,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1188,
+    1774,
+    1887,
+    1820
+   ],
+   "raw_text": "Montant dû Fr. 19'887.70",
+   "normalized_value": "19887.70",
+   "confidence": 0.738,
+   "extraction_method": "label_value ('montant du')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "19887.70",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ac493982e058.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 29
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 26
+ },
+ "raw_ocr": {
+  "id": "doc-ac493982e058",
+  "file": "doc-ac493982e058.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Bugnon SàrI Tel +41 (0/11 141 25 59",
+     "Bugnon Cheemin des Prés 117 Email info@bugnon ch Site www bugnon ch",
+     "1920 Martigny",
+     "Suisse",
+     "Elsinore Research AG Date de commande 2025-03-07",
+     "Austrasse 39",
+     "4052 Basel",
+     "Suisse",
+     "N' TVA client: CHE 030.006.295",
+     "Facture",
+     "Facture n 2025-0014 Date de facturation 2025-04-12",
+     "Référence Prestation Qté Prix unit. Montant",
+     "BUG-750 Huile moteur SW-30 1'000 16.50/1 Fr. 16'500.00",
+     "2025 0403 Bon delivraison 4883338",
+     "BUG-750 Huile moteur SW-30 60 16.50/ Fr. 990.00",
+     "2025 03 30 Bon delivraison 9202181",
+     "BUG-750 Huile moteur SW-30 25 16.50/1 Fr 412.50",
+     "2025 03 31 Bon de livraison 1209851",
+     "BUG-750 Huile moteur SW-30 30 16.50/1 Fr. 495.00",
+     "202504 04 Bon delivraison 9756197",
+     "Total HT 18'397.50",
+     "TVA 8.196 sur 18'397.50 1'490.20",
+     "Montant dû Fr. 19'887.70",
+     "Échéance: 2025-04-26",
+     "Meilleures salutations",
+     "Bugnon Sarl Tel+41(0/11 141 25 59 ide Che-626.912,325",
+     "Cheemin des Pres 1L7 Email info@bugnon ch",
+     "1920 Martigny Site www bugnon ch"
+    ],
+    "words": [
+     {
+      "text": "Tel +41 (0/11 141 25 59",
+      "conf": 0.33,
+      "box": [
+       1552,
+       227,
+       1819,
+       264
+      ]
+     },
+     {
+      "text": "Bugnon SàrI",
+      "conf": 0.83,
+      "box": [
+       971,
+       239,
+       1224,
+       303
+      ]
+     },
+     {
+      "text": "Email info@bugnon ch",
+      "conf": 0.98,
+      "box": [
+       1541,
+       266,
+       1816,
+       302
+      ]
+     },
+     {
+      "text": "Cheemin des Prés 117",
+      "conf": 0.788,
+      "box": [
+       973,
+       292,
+       1228,
+       324
+      ]
+     },
+     {
+      "text": "Site www bugnon ch",
+      "conf": 0.758,
+      "box": [
+       1573,
+       302,
+       1817,
+       342
+      ]
+     },
+     {
+      "text": "Bugnon",
+      "conf": 0.99,
+      "box": [
+       394,
+       269,
+       829,
+       409
+      ]
+     },
+     {
+      "text": "1920 Martigny",
+      "conf": 0.977,
+      "box": [
+       972,
+       330,
+       1142,
+       366
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       973,
+       368,
+       1055,
+       399
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.957,
+      "box": [
+       198,
+       540,
+       489,
+       576
+      ]
+     },
+     {
+      "text": "Date de commande",
+      "conf": 0.993,
+      "box": [
+       1075,
+       532,
+       1344,
+       571
+      ]
+     },
+     {
+      "text": "2025-03-07",
+      "conf": 0.994,
+      "box": [
+       1375,
+       534,
+       1521,
+       563
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.697,
+      "box": [
+       199,
+       585,
+       365,
+       616
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.84,
+      "box": [
+       199,
+       626,
+       342,
+       659
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 0.883,
+      "box": [
+       201,
+       667,
+       289,
+       698
+      ]
+     },
+     {
+      "text": "N' TVA client: CHE 030.006.295",
+      "conf": 0.552,
+      "box": [
+       201,
+       713,
+       570,
+       746
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 1.0,
+      "box": [
+       201,
+       905,
+       415,
+       961
+      ]
+     },
+     {
+      "text": "Facture n 2025-0014",
+      "conf": 0.769,
+      "box": [
+       204,
+       1008,
+       489,
+       1044
+      ]
+     },
+     {
+      "text": "Date de facturation 2025-04-12",
+      "conf": 0.939,
+      "box": [
+       499,
+       1002,
+       914,
+       1040
+      ]
+     },
+     {
+      "text": "Référence",
+      "conf": 1.0,
+      "box": [
+       221,
+       1124,
+       362,
+       1157
+      ]
+     },
+     {
+      "text": "Prestation",
+      "conf": 1.0,
+      "box": [
+       470,
+       1121,
+       616,
+       1153
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 1.0,
+      "box": [
+       1287,
+       1111,
+       1346,
+       1149
+      ]
+     },
+     {
+      "text": "Prix unit.",
+      "conf": 0.863,
+      "box": [
+       1445,
+       1109,
+       1576,
+       1145
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 1.0,
+      "box": [
+       1740,
+       1108,
+       1861,
+       1137
+      ]
+     },
+     {
+      "text": "BUG-750",
+      "conf": 0.996,
+      "box": [
+       224,
+       1195,
+       344,
+       1228
+      ]
+     },
+     {
+      "text": "Huile moteur SW-30",
+      "conf": 0.742,
+      "box": [
+       469,
+       1189,
+       731,
+       1227
+      ]
+     },
+     {
+      "text": "1'000",
+      "conf": 0.646,
+      "box": [
+       1268,
+       1183,
+       1347,
+       1215
+      ]
+     },
+     {
+      "text": "16.50/1",
+      "conf": 0.898,
+      "box": [
+       1470,
+       1180,
+       1581,
+       1216
+      ]
+     },
+     {
+      "text": "Fr. 16'500.00",
+      "conf": 0.534,
+      "box": [
+       1696,
+       1175,
+       1862,
+       1211
+      ]
+     },
+     {
+      "text": "2025 0403",
+      "conf": 0.687,
+      "box": [
+       221,
+       1247,
+       344,
+       1274
+      ]
+     },
+     {
+      "text": "Bon delivraison 4883338",
+      "conf": 0.536,
+      "box": [
+       352,
+       1242,
+       611,
+       1272
+      ]
+     },
+     {
+      "text": "BUG-750",
+      "conf": 0.995,
+      "box": [
+       223,
+       1305,
+       345,
+       1341
+      ]
+     },
+     {
+      "text": "Huile moteur SW-30",
+      "conf": 0.694,
+      "box": [
+       472,
+       1301,
+       734,
+       1339
+      ]
+     },
+     {
+      "text": "60",
+      "conf": 0.902,
+      "box": [
+       1309,
+       1295,
+       1347,
+       1326
+      ]
+     },
+     {
+      "text": "16.50/",
+      "conf": 0.969,
+      "box": [
+       1473,
+       1293,
+       1582,
+       1326
+      ]
+     },
+     {
+      "text": "Fr. 990.00",
+      "conf": 0.83,
+      "box": [
+       1735,
+       1287,
+       1864,
+       1323
+      ]
+     },
+     {
+      "text": "2025 03 30",
+      "conf": 0.569,
+      "box": [
+       224,
+       1359,
+       344,
+       1386
+      ]
+     },
+     {
+      "text": "Bon delivraison 9202181",
+      "conf": 0.703,
+      "box": [
+       352,
+       1354,
+       611,
+       1384
+      ]
+     },
+     {
+      "text": "BUG-750",
+      "conf": 0.655,
+      "box": [
+       225,
+       1415,
+       347,
+       1453
+      ]
+     },
+     {
+      "text": "Huile moteur SW-30",
+      "conf": 0.867,
+      "box": [
+       472,
+       1413,
+       734,
+       1449
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1309,
+       1407,
+       1349,
+       1438
+      ]
+     },
+     {
+      "text": "16.50/1",
+      "conf": 0.562,
+      "box": [
+       1473,
+       1405,
+       1580,
+       1436
+      ]
+     },
+     {
+      "text": "Fr 412.50",
+      "conf": 0.806,
+      "box": [
+       1736,
+       1400,
+       1863,
+       1432
+      ]
+     },
+     {
+      "text": "2025 03 31",
+      "conf": 0.546,
+      "box": [
+       224,
+       1471,
+       344,
+       1498
+      ]
+     },
+     {
+      "text": "Bon de livraison 1209851",
+      "conf": 0.803,
+      "box": [
+       354,
+       1469,
+       611,
+       1498
+      ]
+     },
+     {
+      "text": "BUG-750",
+      "conf": 0.739,
+      "box": [
+       227,
+       1529,
+       350,
+       1565
+      ]
+     },
+     {
+      "text": "Huile moteur SW-30",
+      "conf": 0.943,
+      "box": [
+       474,
+       1525,
+       734,
+       1563
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 0.999,
+      "box": [
+       1311,
+       1519,
+       1352,
+       1550
+      ]
+     },
+     {
+      "text": "16.50/1",
+      "conf": 0.748,
+      "box": [
+       1475,
+       1517,
+       1582,
+       1548
+      ]
+     },
+     {
+      "text": "Fr. 495.00",
+      "conf": 0.849,
+      "box": [
+       1737,
+       1511,
+       1867,
+       1547
+      ]
+     },
+     {
+      "text": "202504 04",
+      "conf": 0.239,
+      "box": [
+       226,
+       1583,
+       346,
+       1610
+      ]
+     },
+     {
+      "text": "Bon delivraison 9756197",
+      "conf": 0.816,
+      "box": [
+       354,
+       1578,
+       614,
+       1607
+      ]
+     },
+     {
+      "text": "Total HT",
+      "conf": 0.97,
+      "box": [
+       1188,
+       1656,
+       1299,
+       1687
+      ]
+     },
+     {
+      "text": "18'397.50",
+      "conf": 0.839,
+      "box": [
+       1754,
+       1649,
+       1884,
+       1681
+      ]
+     },
+     {
+      "text": "TVA 8.196 sur 18'397.50",
+      "conf": 0.894,
+      "box": [
+       1187,
+       1710,
+       1487,
+       1748
+      ]
+     },
+     {
+      "text": "1'490.20",
+      "conf": 0.877,
+      "box": [
+       1769,
+       1705,
+       1887,
+       1743
+      ]
+     },
+     {
+      "text": "Montant dû",
+      "conf": 0.988,
+      "box": [
+       1188,
+       1776,
+       1371,
+       1820
+      ]
+     },
+     {
+      "text": "Fr. 19'887.70",
+      "conf": 0.738,
+      "box": [
+       1685,
+       1774,
+       1887,
+       1812
+      ]
+     },
+     {
+      "text": "Échéance: 2025-04-26",
+      "conf": 0.975,
+      "box": [
+       214,
+       1899,
+       505,
+       1935
+      ]
+     },
+     {
+      "text": "Meilleures salutations",
+      "conf": 0.911,
+      "box": [
+       217,
+       1985,
+       499,
+       2016
+      ]
+     },
+     {
+      "text": "Sarl",
+      "conf": 0.822,
+      "box": [
+       313,
+       2561,
+       365,
+       2590
+      ]
+     },
+     {
+      "text": "Tel+41(0/11 141 25 59",
+      "conf": 0.239,
+      "box": [
+       927,
+       2551,
+       1178,
+       2583
+      ]
+     },
+     {
+      "text": "ide Che-626.912,325",
+      "conf": 0.359,
+      "box": [
+       1651,
+       2542,
+       1896,
+       2575
+      ]
+     },
+     {
+      "text": "Bugnon",
+      "conf": 0.999,
+      "box": [
+       222,
+       2561,
+       316,
+       2599
+      ]
+     },
+     {
+      "text": "Cheemin des Pres 1L7",
+      "conf": 0.399,
+      "box": [
+       224,
+       2595,
+       468,
+       2624
+      ]
+     },
+     {
+      "text": "Email info@bugnon ch",
+      "conf": 0.939,
+      "box": [
+       927,
+       2586,
+       1192,
+       2619
+      ]
+     },
+     {
+      "text": "1920 Martigny",
+      "conf": 0.998,
+      "box": [
+       223,
+       2627,
+       387,
+       2666
+      ]
+     },
+     {
+      "text": "Site www bugnon ch",
+      "conf": 0.728,
+      "box": [
+       926,
+       2619,
+       1163,
+       2655
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Récépissé Section paiement Compte / Payable à",
+     "CH73 3145 2388 4001 1663 5",
+     "Compte / Payable ^",
+     "CH73 3145 2388 4001 1663 5 Bugnon Sarl",
+     "Bugnon Sarl Cheemin des Prés 117",
+     "Cheemin des Pres 117 CH-1920 Martigny",
+     "CH-1920 Martigny",
+     "Relerence",
+     "Relerence 44 32701 86134 93454 57299 05503",
+     "44 32701 86134 93454 57299 05503",
+     "Payable par Informations supplémentaires",
+     "Elsinore Research AG Facture 2025-0014",
+     "Austrasse 39",
+     "CH-4052 Basel Payable par",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Monnaie Montant Monnaie Montant",
+     "CHF 19 887.70 CHF 19 887.70",
+     "Point de depot"
+    ],
+    "words": [
+     {
+      "text": "Récépissé",
+      "conf": 0.823,
+      "box": [
+       31,
+       1943,
+       206,
+       1988
+      ]
+     },
+     {
+      "text": "Section paiement",
+      "conf": 0.924,
+      "box": [
+       640,
+       1940,
+       930,
+       1989
+      ]
+     },
+     {
+      "text": "Compte / Payable à",
+      "conf": 0.805,
+      "box": [
+       1140,
+       1949,
+       1380,
+       1985
+      ]
+     },
+     {
+      "text": "CH73 3145 2388 4001 1663 5",
+      "conf": 0.794,
+      "box": [
+       1142,
+       1983,
+       1523,
+       2016
+      ]
+     },
+     {
+      "text": "Compte / Payable ^",
+      "conf": 0.631,
+      "box": [
+       29,
+       2000,
+       241,
+       2031
+      ]
+     },
+     {
+      "text": "CH73 3145 2388 4001 1663 5",
+      "conf": 0.669,
+      "box": [
+       29,
+       2033,
+       410,
+       2064
+      ]
+     },
+     {
+      "text": "Bugnon Sarl",
+      "conf": 0.946,
+      "box": [
+       1140,
+       2018,
+       1307,
+       2056
+      ]
+     },
+     {
+      "text": "Bugnon Sarl",
+      "conf": 0.747,
+      "box": [
+       30,
+       2066,
+       192,
+       2104
+      ]
+     },
+     {
+      "text": "Cheemin des Prés 117",
+      "conf": 0.996,
+      "box": [
+       1140,
+       2051,
+       1433,
+       2088
+      ]
+     },
+     {
+      "text": "Cheemin des Pres 117",
+      "conf": 0.731,
+      "box": [
+       29,
+       2101,
+       319,
+       2131
+      ]
+     },
+     {
+      "text": "CH-1920 Martigny",
+      "conf": 0.965,
+      "box": [
+       1141,
+       2086,
+       1378,
+       2124
+      ]
+     },
+     {
+      "text": "CH-1920 Martigny",
+      "conf": 0.984,
+      "box": [
+       28,
+       2132,
+       264,
+       2172
+      ]
+     },
+     {
+      "text": "Relerence",
+      "conf": 0.569,
+      "box": [
+       1142,
+       2152,
+       1272,
+       2181
+      ]
+     },
+     {
+      "text": "Relerence",
+      "conf": 0.937,
+      "box": [
+       29,
+       2184,
+       145,
+       2210
+      ]
+     },
+     {
+      "text": "44 32701 86134 93454 57299 05503",
+      "conf": 0.881,
+      "box": [
+       1142,
+       2186,
+       1607,
+       2217
+      ]
+     },
+     {
+      "text": "44 32701 86134 93454 57299 05503",
+      "conf": 0.779,
+      "box": [
+       28,
+       2212,
+       496,
+       2248
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.973,
+      "box": [
+       29,
+       2264,
+       161,
+       2293
+      ]
+     },
+     {
+      "text": "Informations supplémentaires",
+      "conf": 0.843,
+      "box": [
+       1138,
+       2249,
+       1508,
+       2286
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       29,
+       2293,
+       312,
+       2325
+      ]
+     },
+     {
+      "text": "Facture 2025-0014",
+      "conf": 0.994,
+      "box": [
+       1142,
+       2284,
+       1384,
+       2316
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.776,
+      "box": [
+       28,
+       2326,
+       204,
+       2362
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.886,
+      "box": [
+       29,
+       2362,
+       228,
+       2393
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.904,
+      "box": [
+       1142,
+       2350,
+       1290,
+       2382
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.801,
+      "box": [
+       1140,
+       2380,
+       1428,
+       2416
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.982,
+      "box": [
+       1142,
+       2417,
+       1313,
+       2448
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.74,
+      "box": [
+       1141,
+       2450,
+       1341,
+       2486
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 0.959,
+      "box": [
+       29,
+       2562,
+       128,
+       2590
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.99,
+      "box": [
+       148,
+       2563,
+       244,
+       2590
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 0.817,
+      "box": [
+       641,
+       2560,
+       749,
+       2592
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.98,
+      "box": [
+       758,
+       2563,
+       865,
+       2590
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.922,
+      "box": [
+       29,
+       2609,
+       95,
+       2640
+      ]
+     },
+     {
+      "text": "19 887.70",
+      "conf": 0.907,
+      "box": [
+       146,
+       2609,
+       282,
+       2640
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.764,
+      "box": [
+       639,
+       2609,
+       705,
+       2638
+      ]
+     },
+     {
+      "text": "19 887.70",
+      "conf": 0.732,
+      "box": [
+       758,
+       2609,
+       892,
+       2640
+      ]
+     },
+     {
+      "text": "Point de depot",
+      "conf": 0.536,
+      "box": [
+       386,
+       2700,
+       552,
+       2729
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

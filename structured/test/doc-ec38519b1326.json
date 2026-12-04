@@ -1,0 +1,4016 @@
+{
+ "document": {
+  "id": "doc-ec38519b1326",
+  "file": "doc-ec38519b1326.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00019",
+  "issue_date": "2026-05-18",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "M. Egli"
+ },
+ "supplier": {
+  "name": "Kronbogr Energie AG",
+  "address": {
+   "street": "Hauptstrasse 28",
+   "postal_code": "8580",
+   "city": "Amriswil",
+   "country": "CH"
+  },
+  "phone": "+41 41 439 50 32",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-676.848.037",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Z. Hd. Kreditorenbuchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "KRO-593",
+   "description": "Netzzuschlag 11. Mai 2026 . Lieferung Nr. BL360228",
+   "quantity": "48250",
+   "unit": "kWh",
+   "unit_price": "0.023",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1109.75",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "KRO-593",
+   "description": "Netzzuschlag 15. Mai 2026 . Lieferung Nr. BL803410",
+   "quantity": "1840",
+   "unit": "kWh",
+   "unit_price": "0.023",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "42.32",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "KRO-754",
+   "description": "Netznutzung",
+   "quantity": "156000",
+   "unit": "kWh",
+   "unit_price": "0.096",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "14976.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "4",
+   "product_code": "KRO-220",
+   "description": "Erdgas 4. Mai 2026 . Lieferung Nr. BL192570",
+   "quantity": "48250",
+   "unit": "kWh",
+   "unit_price": "0.16",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "7720.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "5",
+   "product_code": "KRO-220",
+   "description": "Erdgas 15. Mai 2026 . Lieferung Nr. BL320462",
+   "quantity": "87500",
+   "unit": "kWh",
+   "unit_price": "0.16",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "14000.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Kronbogr Energie AG Tel +41 41 439 50 32 Unternehmens-Nr : CHE Hauptstrasse 28 E-Mail verkauf@kronbogr-energie ch 8580 Amriswil Web wwwkronbogr-energie ch MWST %",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "676848.037",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "KRO-220",
+   "description": "Erdgas 9. Mai 2026 Lieferung Nr. BL928201",
+   "quantity": "5600",
+   "unit": "kWh",
+   "unit_price": "0.16",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "896.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "7",
+   "product_code": "KRO-220",
+   "description": "Erdgas 12 Mai 2026 . Lieferung Nr. BL561281",
+   "quantity": "24300",
+   "unit": "kWh",
+   "unit_price": "0.16",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "3888.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "8",
+   "product_code": "KRO-780",
+   "description": "Energie Niedertarif 9. Mai 2026 . Lieferung Nr. BL665997",
+   "quantity": "48250",
+   "unit": "kWh",
+   "unit_price": "0.14",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "6755.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "9",
+   "product_code": "KRO-780",
+   "description": "Energie Niedertarif 9. Mai 2026 Lieferung Nr. BL841295",
+   "quantity": "64100",
+   "unit": "kWh",
+   "unit_price": "0.14",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "8974.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "10",
+   "product_code": "KRO-780",
+   "description": "Energie Niedertarif 14 Mai 2026 . Lieferung Nr. BL642850",
+   "quantity": "12500",
+   "unit": "kWh",
+   "unit_price": "0.14",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1750.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "11",
+   "product_code": "KRO-863",
+   "description": "Trinkwasser",
+   "quantity": "18.6",
+   "unit": "m3",
+   "unit_price": "2.15",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "39.99",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "12",
+   "product_code": "KRO-336",
+   "description": "Fernwärme 8. Mai 2026 . Lieferung Nr. BL126564",
+   "quantity": "1840",
+   "unit": "kWh",
+   "unit_price": "0.135",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "248.40",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "13",
+   "product_code": "KRO-336",
+   "description": "Fernwärme 4 Mai 2026 Lieferung Nr. BL190165",
+   "quantity": "210500",
+   "unit": "kWh",
+   "unit_price": "0.135",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "28417.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Zwischensumme",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "88816.96",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "MWST von",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "88776.97",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "7190.93",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "MWST 2.69 von",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "39.99",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1.04",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "88776.97",
+   "tax_amount": "7190.93"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "96008.93",
+  "total_including_tax": "96008.93",
+  "amount_paid": null,
+  "amount_due": "96008.93"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH6631856854723892907",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Kronbogr Energie AG",
+  "reference": "492728220221888304517356453",
+  "additional_information": "Rechnung 00019",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH6631856854723892907",
+   "creditor": {
+    "name": "Kronbogr Energie AG",
+    "street": "Hauptstrasse",
+    "house_number": "28",
+    "postal_code": "8580",
+    "city": "Amriswil",
+    "country": "CH"
+   },
+   "amount": "96008.93",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "492728220221888304517356453",
+   "message": "Rechnung 00019",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "46731/98",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel +41 41 439 50 32",
+   "page": 1,
+   "bbox": [
+    1568,
+    166,
+    1908,
+    206
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag: Wir verrechnen Ihnen:",
+   "page": 1,
+   "bbox": [
+    149,
+    1193,
+    1049,
+    1246
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mng. Einheit Einzelpreis MWST",
+   "page": 1,
+   "bbox": [
+    1108,
+    1310,
+    1736,
+    1387
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar bis: 17.Juni 2026",
+   "page": 2,
+   "bbox": [
+    126,
+    2454,
+    596,
+    2503
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Amriswil",
+   "page": 2,
+   "bbox": [
+    1606,
+    2615,
+    1923,
+    2647
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-Mail verkauf@kronbogr-energie ch"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 7190.93, the tax total shows 96008.93",
+    "candidates": [
+     "96008.93",
+     "7190.93"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    154,
+    531,
+    535,
+    574
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    152,
+    584,
+    651,
+    641
+   ],
+   "raw_text": "Z. Hd. Kreditorenbuchhaltung",
+   "normalized_value": "Z. Hd. Kreditorenbuchhaltung",
+   "confidence": 0.386,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    152,
+    646,
+    383,
+    695
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.682,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    152,
+    705,
+    424,
+    749
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.987,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    152,
+    705,
+    424,
+    749
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.987,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    152,
+    705,
+    424,
+    749
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.987,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    179,
+    1001,
+    555,
+    1099
+   ],
+   "raw_text": "Rechnungsnummer 00019",
+   "normalized_value": "00019",
+   "confidence": 0.999,
+   "extraction_method": "label_value ('rechnungsnummer')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1093,
+    1008,
+    1429,
+    1108
+   ],
+   "raw_text": "Rechnungsdatum 18. Mai 2026",
+   "normalized_value": "2026-05-18",
+   "confidence": 0.687,
+   "extraction_method": "label_value:date_dmy ('rechnungsdatum')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    1159,
+    479,
+    1611,
+    526
+   ],
+   "raw_text": "Auskunft M. Egli",
+   "normalized_value": "M. Egli",
+   "confidence": 0.768,
+   "extraction_method": "label_value ('auskunft')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1157,
+    545,
+    1663,
+    587
+   ],
+   "raw_text": "46731/98",
+   "normalized_value": "46731/98",
+   "confidence": 0.999,
+   "extraction_method": "label_value ('bestellnummer')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    338,
+    149,
+    851,
+    226
+   ],
+   "raw_text": "Kronbogr Energie AG",
+   "normalized_value": "Kronbogr Energie AG",
+   "confidence": 0.995,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    343,
+    233,
+    603,
+    278
+   ],
+   "raw_text": "Hauptstrasse 28",
+   "normalized_value": "Hauptstrasse 28",
+   "confidence": 0.958,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    341,
+    284,
+    640,
+    325
+   ],
+   "raw_text": "CH-8580 Amriswil",
+   "normalized_value": "8580",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    341,
+    284,
+    640,
+    325
+   ],
+   "raw_text": "CH-8580 Amriswil",
+   "normalized_value": "Amriswil",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    341,
+    284,
+    640,
+    325
+   ],
+   "raw_text": "CH-8580 Amriswil",
+   "normalized_value": "CH",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1568,
+    166,
+    1908,
+    206
+   ],
+   "raw_text": "Tel +41 41 439 50 32",
+   "normalized_value": "+41 41 439 50 32",
+   "confidence": 0.51,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1030,
+    2609,
+    1509,
+    2640
+   ],
+   "raw_text": "CHE-676.848.037",
+   "normalized_value": "CHE-676.848.037",
+   "confidence": 0.977,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    328,
+    1440,
+    1931,
+    1501
+   ],
+   "raw_text": "Netzzuschlag 48'250 kWh 0.023 8.1% 1'109.75",
+   "normalized_value": "48250",
+   "confidence": 0.854,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    328,
+    1440,
+    1931,
+    1501
+   ],
+   "raw_text": "Netzzuschlag 48'250 kWh 0.023 8.1% 1'109.75",
+   "normalized_value": "0.023",
+   "confidence": 0.854,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    328,
+    1440,
+    1931,
+    1501
+   ],
+   "raw_text": "Netzzuschlag 48'250 kWh 0.023 8.1% 1'109.75",
+   "normalized_value": "1109.75",
+   "confidence": 0.854,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    328,
+    1440,
+    1931,
+    1501
+   ],
+   "raw_text": "Netzzuschlag 48'250 kWh 0.023 8.1% 1'109.75",
+   "normalized_value": "Netzzuschlag 11. Mai 2026 . Lieferung Nr. BL360228",
+   "confidence": 0.854,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    160,
+    1672,
+    1928,
+    1734
+   ],
+   "raw_text": "2 Netzzuschlag 1'840 kWh 0.023 8.1% 42.32",
+   "normalized_value": "1840",
+   "confidence": 0.623,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    160,
+    1672,
+    1928,
+    1734
+   ],
+   "raw_text": "2 Netzzuschlag 1'840 kWh 0.023 8.1% 42.32",
+   "normalized_value": "0.023",
+   "confidence": 0.623,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    160,
+    1672,
+    1928,
+    1734
+   ],
+   "raw_text": "2 Netzzuschlag 1'840 kWh 0.023 8.1% 42.32",
+   "normalized_value": "42.32",
+   "confidence": 0.623,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    160,
+    1672,
+    1928,
+    1734
+   ],
+   "raw_text": "2 Netzzuschlag 1'840 kWh 0.023 8.1% 42.32",
+   "normalized_value": "Netzzuschlag 15. Mai 2026 . Lieferung Nr. BL803410",
+   "confidence": 0.623,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    157,
+    1907,
+    1930,
+    1969
+   ],
+   "raw_text": "3 Netznutzung 156'000 kWh 0.096 8.1% 14'976.00",
+   "normalized_value": "156000",
+   "confidence": 0.699,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    157,
+    1907,
+    1930,
+    1969
+   ],
+   "raw_text": "3 Netznutzung 156'000 kWh 0.096 8.1% 14'976.00",
+   "normalized_value": "0.096",
+   "confidence": 0.699,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    157,
+    1907,
+    1930,
+    1969
+   ],
+   "raw_text": "3 Netznutzung 156'000 kWh 0.096 8.1% 14'976.00",
+   "normalized_value": "14976.00",
+   "confidence": 0.699,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    157,
+    1907,
+    1930,
+    1969
+   ],
+   "raw_text": "3 Netznutzung 156'000 kWh 0.096 8.1% 14'976.00",
+   "normalized_value": "Netznutzung",
+   "confidence": 0.699,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    157,
+    2049,
+    1927,
+    2114
+   ],
+   "raw_text": "4 Erdgas 48'250 kWh 0.16 8.1% 7'720.00",
+   "normalized_value": "48250",
+   "confidence": 0.834,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    157,
+    2049,
+    1927,
+    2114
+   ],
+   "raw_text": "4 Erdgas 48'250 kWh 0.16 8.1% 7'720.00",
+   "normalized_value": "0.16",
+   "confidence": 0.834,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    157,
+    2049,
+    1927,
+    2114
+   ],
+   "raw_text": "4 Erdgas 48'250 kWh 0.16 8.1% 7'720.00",
+   "normalized_value": "7720.00",
+   "confidence": 0.834,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    157,
+    2049,
+    1927,
+    2114
+   ],
+   "raw_text": "4 Erdgas 48'250 kWh 0.16 8.1% 7'720.00",
+   "normalized_value": "Erdgas 4. Mai 2026 . Lieferung Nr. BL192570",
+   "confidence": 0.834,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    155,
+    2282,
+    1924,
+    2345
+   ],
+   "raw_text": "5 Erdgas 87'500 kWh 0.16 8.1% 14'000.00",
+   "normalized_value": "87500",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    155,
+    2282,
+    1924,
+    2345
+   ],
+   "raw_text": "5 Erdgas 87'500 kWh 0.16 8.1% 14'000.00",
+   "normalized_value": "0.16",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    155,
+    2282,
+    1924,
+    2345
+   ],
+   "raw_text": "5 Erdgas 87'500 kWh 0.16 8.1% 14'000.00",
+   "normalized_value": "14000.00",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    155,
+    2282,
+    1924,
+    2345
+   ],
+   "raw_text": "5 Erdgas 87'500 kWh 0.16 8.1% 14'000.00",
+   "normalized_value": "Erdgas 15. Mai 2026 . Lieferung Nr. BL320462",
+   "confidence": 0.811,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    132,
+    2597,
+    1932,
+    2645
+   ],
+   "raw_text": "Kronbogr Energie AG Tel +41 41 439 50 32 Unternehmens-Nr : CHE-676.848.037 Gerichtsstand ist Amriswil",
+   "normalized_value": "676848.037",
+   "confidence": 0.664,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    132,
+    2597,
+    1932,
+    2645
+   ],
+   "raw_text": "Kronbogr Energie AG Tel +41 41 439 50 32 Unternehmens-Nr : CHE-676.848.037 Gerichtsstand ist Amriswil",
+   "normalized_value": "Kronbogr Energie AG Tel +41 41 439 50 32 Unternehmens-Nr : CHE Hauptstrasse 28 E-Mail verkauf@kronbogr-energie ch 8580 Amriswil Web wwwkronbogr-energie ch MWST %",
+   "confidence": 0.664,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 2,
+   "bbox": [
+    285,
+    296,
+    1889,
+    360
+   ],
+   "raw_text": "Erdgas 5'600 kWh 0.16 8.1% 896.00",
+   "normalized_value": "5600",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 2,
+   "bbox": [
+    285,
+    296,
+    1889,
+    360
+   ],
+   "raw_text": "Erdgas 5'600 kWh 0.16 8.1% 896.00",
+   "normalized_value": "0.16",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 2,
+   "bbox": [
+    285,
+    296,
+    1889,
+    360
+   ],
+   "raw_text": "Erdgas 5'600 kWh 0.16 8.1% 896.00",
+   "normalized_value": "896.00",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 2,
+   "bbox": [
+    285,
+    296,
+    1889,
+    360
+   ],
+   "raw_text": "Erdgas 5'600 kWh 0.16 8.1% 896.00",
+   "normalized_value": "Erdgas 9. Mai 2026 Lieferung Nr. BL928201",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 2,
+   "bbox": [
+    124,
+    526,
+    1892,
+    585
+   ],
+   "raw_text": "7 Erdgas 24'300 kWh 0.16 8.1% 3'888.00",
+   "normalized_value": "24300",
+   "confidence": 0.899,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 2,
+   "bbox": [
+    124,
+    526,
+    1892,
+    585
+   ],
+   "raw_text": "7 Erdgas 24'300 kWh 0.16 8.1% 3'888.00",
+   "normalized_value": "0.16",
+   "confidence": 0.899,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 2,
+   "bbox": [
+    124,
+    526,
+    1892,
+    585
+   ],
+   "raw_text": "7 Erdgas 24'300 kWh 0.16 8.1% 3'888.00",
+   "normalized_value": "3888.00",
+   "confidence": 0.899,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 2,
+   "bbox": [
+    124,
+    526,
+    1892,
+    585
+   ],
+   "raw_text": "7 Erdgas 24'300 kWh 0.16 8.1% 3'888.00",
+   "normalized_value": "Erdgas 12 Mai 2026 . Lieferung Nr. BL561281",
+   "confidence": 0.899,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 2,
+   "bbox": [
+    123,
+    759,
+    1894,
+    819
+   ],
+   "raw_text": "8 Energie Niedertarif 48'250 kWh 0.14 8.1% 6'755.00",
+   "normalized_value": "48250",
+   "confidence": 0.301,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 2,
+   "bbox": [
+    123,
+    759,
+    1894,
+    819
+   ],
+   "raw_text": "8 Energie Niedertarif 48'250 kWh 0.14 8.1% 6'755.00",
+   "normalized_value": "0.14",
+   "confidence": 0.301,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 2,
+   "bbox": [
+    123,
+    759,
+    1894,
+    819
+   ],
+   "raw_text": "8 Energie Niedertarif 48'250 kWh 0.14 8.1% 6'755.00",
+   "normalized_value": "6755.00",
+   "confidence": 0.301,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 2,
+   "bbox": [
+    123,
+    759,
+    1894,
+    819
+   ],
+   "raw_text": "8 Energie Niedertarif 48'250 kWh 0.14 8.1% 6'755.00",
+   "normalized_value": "Energie Niedertarif 9. Mai 2026 . Lieferung Nr. BL665997",
+   "confidence": 0.301,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 2,
+   "bbox": [
+    125,
+    990,
+    1896,
+    1052
+   ],
+   "raw_text": "9 Energie Niedertarif 64'100 kWh 0.14 8.1% 8'974.00",
+   "normalized_value": "64100",
+   "confidence": 0.493,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 2,
+   "bbox": [
+    125,
+    990,
+    1896,
+    1052
+   ],
+   "raw_text": "9 Energie Niedertarif 64'100 kWh 0.14 8.1% 8'974.00",
+   "normalized_value": "0.14",
+   "confidence": 0.493,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 2,
+   "bbox": [
+    125,
+    990,
+    1896,
+    1052
+   ],
+   "raw_text": "9 Energie Niedertarif 64'100 kWh 0.14 8.1% 8'974.00",
+   "normalized_value": "8974.00",
+   "confidence": 0.493,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 2,
+   "bbox": [
+    125,
+    990,
+    1896,
+    1052
+   ],
+   "raw_text": "9 Energie Niedertarif 64'100 kWh 0.14 8.1% 8'974.00",
+   "normalized_value": "Energie Niedertarif 9. Mai 2026 Lieferung Nr. BL841295",
+   "confidence": 0.493,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].quantity",
+   "page": 2,
+   "bbox": [
+    131,
+    1223,
+    1899,
+    1285
+   ],
+   "raw_text": "10 Energie Niedertarif 12'500 kWh 0.14 8.1% 1'750.00",
+   "normalized_value": "12500",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 2,
+   "bbox": [
+    131,
+    1223,
+    1899,
+    1285
+   ],
+   "raw_text": "10 Energie Niedertarif 12'500 kWh 0.14 8.1% 1'750.00",
+   "normalized_value": "0.14",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 2,
+   "bbox": [
+    131,
+    1223,
+    1899,
+    1285
+   ],
+   "raw_text": "10 Energie Niedertarif 12'500 kWh 0.14 8.1% 1'750.00",
+   "normalized_value": "1750.00",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 2,
+   "bbox": [
+    131,
+    1223,
+    1899,
+    1285
+   ],
+   "raw_text": "10 Energie Niedertarif 12'500 kWh 0.14 8.1% 1'750.00",
+   "normalized_value": "Energie Niedertarif 14 Mai 2026 . Lieferung Nr. BL642850",
+   "confidence": 0.583,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    134,
+    1456,
+    1901,
+    1510
+   ],
+   "raw_text": "11 Trinkwasser 18.6 m3 2.15 2.6% 39.99",
+   "normalized_value": "18.6",
+   "confidence": 0.607,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    134,
+    1456,
+    1901,
+    1510
+   ],
+   "raw_text": "11 Trinkwasser 18.6 m3 2.15 2.6% 39.99",
+   "normalized_value": "2.15",
+   "confidence": 0.607,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    134,
+    1456,
+    1901,
+    1510
+   ],
+   "raw_text": "11 Trinkwasser 18.6 m3 2.15 2.6% 39.99",
+   "normalized_value": "39.99",
+   "confidence": 0.607,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    134,
+    1456,
+    1901,
+    1510
+   ],
+   "raw_text": "11 Trinkwasser 18.6 m3 2.15 2.6% 39.99",
+   "normalized_value": "Trinkwasser",
+   "confidence": 0.607,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    134,
+    1602,
+    1903,
+    1660
+   ],
+   "raw_text": "12 Fernwärme 1'840 kWh 0.135 8.1% 248.40",
+   "normalized_value": "1840",
+   "confidence": 0.628,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    134,
+    1602,
+    1903,
+    1660
+   ],
+   "raw_text": "12 Fernwärme 1'840 kWh 0.135 8.1% 248.40",
+   "normalized_value": "0.135",
+   "confidence": 0.628,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    134,
+    1602,
+    1903,
+    1660
+   ],
+   "raw_text": "12 Fernwärme 1'840 kWh 0.135 8.1% 248.40",
+   "normalized_value": "248.40",
+   "confidence": 0.628,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    134,
+    1602,
+    1903,
+    1660
+   ],
+   "raw_text": "12 Fernwärme 1'840 kWh 0.135 8.1% 248.40",
+   "normalized_value": "Fernwärme 8. Mai 2026 . Lieferung Nr. BL126564",
+   "confidence": 0.628,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 2,
+   "bbox": [
+    136,
+    1832,
+    1906,
+    1889
+   ],
+   "raw_text": "13 Fernwärme 210'500 kWh 0.135 8.1% 28'417.50",
+   "normalized_value": "210500",
+   "confidence": 0.89,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    136,
+    1832,
+    1906,
+    1889
+   ],
+   "raw_text": "13 Fernwärme 210'500 kWh 0.135 8.1% 28'417.50",
+   "normalized_value": "0.135",
+   "confidence": 0.89,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    136,
+    1832,
+    1906,
+    1889
+   ],
+   "raw_text": "13 Fernwärme 210'500 kWh 0.135 8.1% 28'417.50",
+   "normalized_value": "28417.50",
+   "confidence": 0.89,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    136,
+    1832,
+    1906,
+    1889
+   ],
+   "raw_text": "13 Fernwärme 210'500 kWh 0.135 8.1% 28'417.50",
+   "normalized_value": "Fernwärme 4 Mai 2026 Lieferung Nr. BL190165",
+   "confidence": 0.89,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    1104,
+    2082,
+    1924,
+    2129
+   ],
+   "raw_text": "Zwischensumme CHF 88'816.96",
+   "normalized_value": "88816.96",
+   "confidence": 0.943,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    1104,
+    2082,
+    1924,
+    2129
+   ],
+   "raw_text": "Zwischensumme CHF 88'816.96",
+   "normalized_value": "Zwischensumme",
+   "confidence": 0.943,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    1107,
+    2158,
+    1924,
+    2202
+   ],
+   "raw_text": "MWST 8.1% von 88'776.97 7'190.93",
+   "normalized_value": "88776.97",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    1107,
+    2158,
+    1924,
+    2202
+   ],
+   "raw_text": "MWST 8.1% von 88'776.97 7'190.93",
+   "normalized_value": "7190.93",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    1107,
+    2158,
+    1924,
+    2202
+   ],
+   "raw_text": "MWST 8.1% von 88'776.97 7'190.93",
+   "normalized_value": "MWST von",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 2,
+   "bbox": [
+    1107,
+    2231,
+    1926,
+    2275
+   ],
+   "raw_text": "MWST 2.69 von 39.99 1.04",
+   "normalized_value": "39.99",
+   "confidence": 0.575,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    1107,
+    2231,
+    1926,
+    2275
+   ],
+   "raw_text": "MWST 2.69 von 39.99 1.04",
+   "normalized_value": "1.04",
+   "confidence": 0.575,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    1107,
+    2231,
+    1926,
+    2275
+   ],
+   "raw_text": "MWST 2.69 von 39.99 1.04",
+   "normalized_value": "MWST 2.69 von",
+   "confidence": 0.575,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1107,
+    2158,
+    1924,
+    2202
+   ],
+   "raw_text": "MWST 8.1% von 88'776.97 7'190.93",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "88776.97",
+    "tax_amount": "7190.93"
+   },
+   "confidence": 0.976,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 3,
+   "bbox": [
+    1143,
+    1993,
+    1524,
+    2029
+   ],
+   "raw_text": "CH66 3185 6854 7238 9290 7",
+   "normalized_value": "CH6631856854723892907",
+   "confidence": 0.918,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 3,
+   "bbox": [
+    1143,
+    2196,
+    1611,
+    2232
+   ],
+   "raw_text": "49 27282 20221 88830 45173 56453",
+   "normalized_value": "492728220221888304517356453",
+   "confidence": 0.533,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 3,
+   "bbox": [
+    1142,
+    2023,
+    1417,
+    2067
+   ],
+   "raw_text": "Kronbogr Energie AG",
+   "normalized_value": "Kronbogr Energie AG",
+   "confidence": 0.918,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 3,
+   "bbox": [
+    1142,
+    2291,
+    1363,
+    2333
+   ],
+   "raw_text": "Rechnung 00019",
+   "normalized_value": "Rechnung 00019",
+   "confidence": 0.629,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 3,
+   "bbox": [
+    29,
+    2612,
+    890,
+    2649
+   ],
+   "raw_text": "CHF 96 008.93 CHF 96 008.93",
+   "normalized_value": "96008.93",
+   "confidence": 0.512,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 3,
+   "bbox": [
+    643,
+    2044,
+    1098,
+    2503
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH6631856854723892907",
+    "amount": "96008.93",
+    "currency": "CHF",
+    "reference": "492728220221888304517356453"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1106,
+    2314,
+    1927,
+    2366
+   ],
+   "raw_text": "Total inkl. MWST CHF 96'008.93",
+   "normalized_value": "96008.93",
+   "confidence": 0.771,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1106,
+    2314,
+    1927,
+    2366
+   ],
+   "raw_text": "Total inkl. MWST CHF 96'008.93",
+   "normalized_value": "96008.93",
+   "confidence": 0.771,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "96008.93",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ec38519b1326.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 32
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 34
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 24
+ },
+ "raw_ocr": {
+  "id": "doc-ec38519b1326",
+  "file": "doc-ec38519b1326.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Kronbogr Energie AG Tel +41 41 439 50 32",
+     "Hauptstrasse 28 E-Mail verkauf@kronbogr-energie ch",
+     "CH-8580 Amriswil Web wwwkronbogr-energie.ch",
+     "Kronbogr Energie AG Hauptstrasse 28 8580 Amriswil",
+     "Auskunft M. Egli",
+     "Elsinore Research AG Bestellnummer 46731/98",
+     "Z. Hd. Kreditorenbuchhaltung",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Rechnung",
+     "Rechnungsnummer Rechnungsdatum",
+     "00019 18. Mai 2026",
+     "Besten Dank für Ihren Auftrag: Wir verrechnen Ihnen:",
+     "Position Text Mng. Einheit Einzelpreis MWST Total",
+     "%",
+     "Netzzuschlag 48'250 kWh 0.023 8.1% 1'109.75",
+     "KRO-593",
+     "11. Mai 2026 . Lieferung Nr. BL360228",
+     "2 Netzzuschlag 1'840 kWh 0.023 8.1% 42.32",
+     "KRO-593",
+     "15. Mai 2026 . Lieferung Nr. BL803410",
+     "3 Netznutzung 156'000 kWh 0.096 8.1% 14'976.00",
+     "KRO-754",
+     "4 Erdgas 48'250 kWh 0.16 8.1% 7'720.00",
+     "KRO-220",
+     "4. Mai 2026 . Lieferung Nr. BL192570",
+     "5 Erdgas 87'500 kWh 0.16 8.1% 14'000.00",
+     "KRO-220",
+     "15. Mai 2026 . Lieferung Nr. BL320462",
+     "Kronbogr Energie AG Tel +41 41 439 50 32 Unternehmens-Nr : CHE-676.848.037 Gerichtsstand ist Amriswil",
+     "Hauptstrasse 28 E-Mail verkauf@kronbogr-energie ch",
+     "8580 Amriswil Web wwwkronbogr-energie ch"
+    ],
+    "words": [
+     {
+      "text": "Kronbogr Energie AG",
+      "conf": 0.995,
+      "box": [
+       338,
+       149,
+       851,
+       226
+      ]
+     },
+     {
+      "text": "Tel +41 41 439 50 32",
+      "conf": 0.51,
+      "box": [
+       1568,
+       166,
+       1908,
+       206
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@kronbogr-energie ch",
+      "conf": 0.886,
+      "box": [
+       1344,
+       216,
+       1908,
+       260
+      ]
+     },
+     {
+      "text": "Hauptstrasse 28",
+      "conf": 0.958,
+      "box": [
+       343,
+       233,
+       603,
+       278
+      ]
+     },
+     {
+      "text": "CH-8580 Amriswil",
+      "conf": 0.999,
+      "box": [
+       341,
+       284,
+       640,
+       325
+      ]
+     },
+     {
+      "text": "Web wwwkronbogr-energie.ch",
+      "conf": 0.751,
+      "box": [
+       1422,
+       266,
+       1909,
+       314
+      ]
+     },
+     {
+      "text": "Kronbogr Energie AG",
+      "conf": 1.0,
+      "box": [
+       153,
+       457,
+       411,
+       497
+      ]
+     },
+     {
+      "text": "Hauptstrasse 28",
+      "conf": 1.0,
+      "box": [
+       421,
+       462,
+       626,
+       499
+      ]
+     },
+     {
+      "text": "8580 Amriswil",
+      "conf": 0.9,
+      "box": [
+       635,
+       464,
+       819,
+       495
+      ]
+     },
+     {
+      "text": "Auskunft",
+      "conf": 1.0,
+      "box": [
+       1159,
+       479,
+       1339,
+       519
+      ]
+     },
+     {
+      "text": "M. Egli",
+      "conf": 0.768,
+      "box": [
+       1490,
+       481,
+       1611,
+       526
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       154,
+       531,
+       535,
+       574
+      ]
+     },
+     {
+      "text": "Bestellnummer",
+      "conf": 1.0,
+      "box": [
+       1157,
+       545,
+       1455,
+       585
+      ]
+     },
+     {
+      "text": "46731/98",
+      "conf": 0.999,
+      "box": [
+       1488,
+       547,
+       1663,
+       587
+      ]
+     },
+     {
+      "text": "Z. Hd.",
+      "conf": 0.386,
+      "box": [
+       152,
+       590,
+       251,
+       628
+      ]
+     },
+     {
+      "text": "Kreditorenbuchhaltung",
+      "conf": 1.0,
+      "box": [
+       255,
+       584,
+       651,
+       641
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.682,
+      "box": [
+       152,
+       646,
+       383,
+       695
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.987,
+      "box": [
+       152,
+       705,
+       424,
+       749
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       146,
+       843,
+       475,
+       936
+      ]
+     },
+     {
+      "text": "Rechnungsnummer",
+      "conf": 1.0,
+      "box": [
+       180,
+       1001,
+       555,
+       1055
+      ]
+     },
+     {
+      "text": "Rechnungsdatum",
+      "conf": 0.836,
+      "box": [
+       1094,
+       1008,
+       1429,
+       1061
+      ]
+     },
+     {
+      "text": "00019",
+      "conf": 0.999,
+      "box": [
+       179,
+       1059,
+       299,
+       1099
+      ]
+     },
+     {
+      "text": "18. Mai 2026",
+      "conf": 0.687,
+      "box": [
+       1093,
+       1068,
+       1323,
+       1108
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag: Wir verrechnen Ihnen:",
+      "conf": 0.777,
+      "box": [
+       149,
+       1193,
+       1049,
+       1246
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 1.0,
+      "box": [
+       161,
+       1324,
+       311,
+       1364
+      ]
+     },
+     {
+      "text": "Text",
+      "conf": 0.921,
+      "box": [
+       330,
+       1326,
+       416,
+       1364
+      ]
+     },
+     {
+      "text": "Mng.",
+      "conf": 0.932,
+      "box": [
+       1108,
+       1332,
+       1217,
+       1386
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1235,
+       1333,
+       1364,
+       1373
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 1.0,
+      "box": [
+       1382,
+       1334,
+       1594,
+       1387
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.997,
+      "box": [
+       1614,
+       1310,
+       1736,
+       1350
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1831,
+       1340,
+       1933,
+       1380
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.997,
+      "box": [
+       1692,
+       1367,
+       1736,
+       1407
+      ]
+     },
+     {
+      "text": "Netzzuschlag",
+      "conf": 1.0,
+      "box": [
+       328,
+       1440,
+       564,
+       1494
+      ]
+     },
+     {
+      "text": "48'250",
+      "conf": 1.0,
+      "box": [
+       1088,
+       1454,
+       1213,
+       1494
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1232,
+       1454,
+       1323,
+       1494
+      ]
+     },
+     {
+      "text": "0.023",
+      "conf": 0.98,
+      "box": [
+       1486,
+       1458,
+       1590,
+       1499
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.854,
+      "box": [
+       1641,
+       1459,
+       1734,
+       1499
+      ]
+     },
+     {
+      "text": "1'109.75",
+      "conf": 0.999,
+      "box": [
+       1776,
+       1459,
+       1931,
+       1501
+      ]
+     },
+     {
+      "text": "KRO-593",
+      "conf": 0.716,
+      "box": [
+       328,
+       1502,
+       473,
+       1538
+      ]
+     },
+     {
+      "text": "11. Mai 2026 . Lieferung Nr. BL360228",
+      "conf": 0.533,
+      "box": [
+       159,
+       1586,
+       692,
+       1628
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       160,
+       1679,
+       184,
+       1710
+      ]
+     },
+     {
+      "text": "Netzzuschlag",
+      "conf": 1.0,
+      "box": [
+       326,
+       1672,
+       562,
+       1727
+      ]
+     },
+     {
+      "text": "1'840",
+      "conf": 0.989,
+      "box": [
+       1109,
+       1685,
+       1211,
+       1727
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1230,
+       1685,
+       1321,
+       1725
+      ]
+     },
+     {
+      "text": "0.023",
+      "conf": 0.999,
+      "box": [
+       1484,
+       1689,
+       1588,
+       1729
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.886,
+      "box": [
+       1639,
+       1692,
+       1732,
+       1732
+      ]
+     },
+     {
+      "text": "42.32",
+      "conf": 0.623,
+      "box": [
+       1824,
+       1694,
+       1928,
+       1734
+      ]
+     },
+     {
+      "text": "KRO-593",
+      "conf": 0.697,
+      "box": [
+       326,
+       1734,
+       470,
+       1767
+      ]
+     },
+     {
+      "text": "15. Mai 2026 . Lieferung Nr. BL803410",
+      "conf": 0.767,
+      "box": [
+       156,
+       1819,
+       690,
+       1861
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       157,
+       1910,
+       184,
+       1943
+      ]
+     },
+     {
+      "text": "Netznutzung",
+      "conf": 0.971,
+      "box": [
+       326,
+       1907,
+       548,
+       1960
+      ]
+     },
+     {
+      "text": "156'000",
+      "conf": 0.999,
+      "box": [
+       1063,
+       1918,
+       1209,
+       1958
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1228,
+       1918,
+       1318,
+       1958
+      ]
+     },
+     {
+      "text": "0.096",
+      "conf": 0.935,
+      "box": [
+       1481,
+       1922,
+       1588,
+       1962
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.826,
+      "box": [
+       1637,
+       1925,
+       1729,
+       1965
+      ]
+     },
+     {
+      "text": "14'976.00",
+      "conf": 0.699,
+      "box": [
+       1749,
+       1921,
+       1930,
+       1969
+      ]
+     },
+     {
+      "text": "KRO-754",
+      "conf": 1.0,
+      "box": [
+       326,
+       1967,
+       470,
+       2000
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       157,
+       2058,
+       182,
+       2087
+      ]
+     },
+     {
+      "text": "48'250",
+      "conf": 0.834,
+      "box": [
+       1084,
+       2064,
+       1206,
+       2106
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1228,
+       2064,
+       1316,
+       2104
+      ]
+     },
+     {
+      "text": "0.16",
+      "conf": 0.863,
+      "box": [
+       1502,
+       2068,
+       1586,
+       2109
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.962,
+      "box": [
+       1634,
+       2071,
+       1729,
+       2111
+      ]
+     },
+     {
+      "text": "7'720.00",
+      "conf": 0.996,
+      "box": [
+       1768,
+       2069,
+       1927,
+       2114
+      ]
+     },
+     {
+      "text": "KRO-220",
+      "conf": 0.954,
+      "box": [
+       323,
+       2112,
+       469,
+       2148
+      ]
+     },
+     {
+      "text": "4. Mai 2026 . Lieferung Nr. BL192570",
+      "conf": 0.814,
+      "box": [
+       154,
+       2196,
+       670,
+       2237
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.84,
+      "box": [
+       155,
+       2289,
+       180,
+       2322
+      ]
+     },
+     {
+      "text": "87'500",
+      "conf": 0.999,
+      "box": [
+       1079,
+       2297,
+       1206,
+       2337
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1225,
+       2297,
+       1314,
+       2337
+      ]
+     },
+     {
+      "text": "0.16",
+      "conf": 0.986,
+      "box": [
+       1500,
+       2299,
+       1583,
+       2339
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.941,
+      "box": [
+       1632,
+       2301,
+       1727,
+       2342
+      ]
+     },
+     {
+      "text": "14'000.00",
+      "conf": 0.811,
+      "box": [
+       1748,
+       2300,
+       1924,
+       2345
+      ]
+     },
+     {
+      "text": "KRO-220",
+      "conf": 0.985,
+      "box": [
+       321,
+       2345,
+       466,
+       2381
+      ]
+     },
+     {
+      "text": "15. Mai 2026 . Lieferung Nr. BL320462",
+      "conf": 0.587,
+      "box": [
+       152,
+       2429,
+       686,
+       2470
+      ]
+     },
+     {
+      "text": "Kronbogr Energie AG",
+      "conf": 0.805,
+      "box": [
+       132,
+       2597,
+       393,
+       2635
+      ]
+     },
+     {
+      "text": "Tel +41 41 439 50 32",
+      "conf": 0.664,
+      "box": [
+       491,
+       2604,
+       753,
+       2633
+      ]
+     },
+     {
+      "text": "Unternehmens-Nr : CHE-676.848.037",
+      "conf": 0.977,
+      "box": [
+       1030,
+       2609,
+       1509,
+       2640
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Amriswil",
+      "conf": 0.797,
+      "box": [
+       1612,
+       2613,
+       1932,
+       2645
+      ]
+     },
+     {
+      "text": "Hauptstrasse 28",
+      "conf": 1.0,
+      "box": [
+       133,
+       2632,
+       336,
+       2670
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@kronbogr-energie ch",
+      "conf": 0.818,
+      "box": [
+       490,
+       2635,
+       928,
+       2674
+      ]
+     },
+     {
+      "text": "8580 Amriswil",
+      "conf": 0.887,
+      "box": [
+       135,
+       2668,
+       317,
+       2699
+      ]
+     },
+     {
+      "text": "Web wwwkronbogr-energie ch",
+      "conf": 0.855,
+      "box": [
+       492,
+       2669,
+       868,
+       2707
+      ]
+     },
+     {
+      "text": "Erdgas",
+      "conf": 1.0,
+      "box": [
+       320,
+       2049,
+       454,
+       2109
+      ]
+     },
+     {
+      "text": "Erdgas",
+      "conf": 1.0,
+      "box": [
+       318,
+       2282,
+       451,
+       2342
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "MWST",
+     "Position Text Mng. Einheit Einzelpreis Total",
+     "%",
+     "Erdgas 5'600 kWh 0.16 8.1% 896.00",
+     "KRO-220",
+     "9. Mai 2026 Lieferung Nr. BL928201",
+     "7 Erdgas 24'300 kWh 0.16 8.1% 3'888.00",
+     "KRO-220",
+     "12 Mai 2026 . Lieferung Nr. BL561281",
+     "8 Energie Niedertarif 48'250 kWh 0.14 8.1% 6'755.00",
+     "KRO-780",
+     "9. Mai 2026 . Lieferung Nr. BL665997",
+     "9 Energie Niedertarif 64'100 kWh 0.14 8.1% 8'974.00",
+     "KRO-780",
+     "9. Mai 2026 Lieferung Nr. BL841295",
+     "10 Energie Niedertarif 12'500 kWh 0.14 8.1% 1'750.00",
+     "KRO-780",
+     "14 Mai 2026 . Lieferung Nr. BL642850",
+     "11 Trinkwasser 18.6 m3 2.15 2.6% 39.99",
+     "KRO-863",
+     "12 Fernwärme 1'840 kWh 0.135 8.1% 248.40",
+     "KRO-336",
+     "8. Mai 2026 . Lieferung Nr. BL126564",
+     "13 Fernwärme 210'500 kWh 0.135 8.1% 28'417.50",
+     "KRO-336",
+     "4 Mai 2026 Lieferung Nr. BL190165",
+     "Zwischensumme CHF 88'816.96",
+     "MWST 8.1% von 88'776.97 7'190.93",
+     "MWST 2.69 von 39.99 1.04",
+     "Total inkl. MWST CHF 96'008.93",
+     "Zahlbar bis: 17.Juni 2026",
+     "Kronbogr Energie AG Tel +41 41 439 50 32 Unternehmens-Nr : CHE-676.848.037 Gerichtsstand ist Amriswil",
+     "Hauptstrasse 28 E-Mail verkauf@kronbogr-energie ch",
+     "8580 Amriswil Web wwwkronbogr-energie ch"
+    ],
+    "words": [
+     {
+      "text": "MWST",
+      "conf": 0.997,
+      "box": [
+       1570,
+       147,
+       1691,
+       188
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 1.0,
+      "box": [
+       118,
+       191,
+       265,
+       231
+      ]
+     },
+     {
+      "text": "Text",
+      "conf": 0.699,
+      "box": [
+       284,
+       191,
+       373,
+       229
+      ]
+     },
+     {
+      "text": "Mng.",
+      "conf": 0.981,
+      "box": [
+       1065,
+       178,
+       1173,
+       232
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1189,
+       179,
+       1321,
+       220
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 0.776,
+      "box": [
+       1336,
+       176,
+       1550,
+       227
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1787,
+       172,
+       1889,
+       215
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.998,
+      "box": [
+       1646,
+       204,
+       1693,
+       245
+      ]
+     },
+     {
+      "text": "Erdgas",
+      "conf": 1.0,
+      "box": [
+       285,
+       304,
+       416,
+       360
+      ]
+     },
+     {
+      "text": "5'600",
+      "conf": 1.0,
+      "box": [
+       1068,
+       303,
+       1170,
+       343
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1191,
+       300,
+       1279,
+       341
+      ]
+     },
+     {
+      "text": "0.16",
+      "conf": 0.78,
+      "box": [
+       1465,
+       298,
+       1549,
+       338
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.966,
+      "box": [
+       1598,
+       298,
+       1691,
+       338
+      ]
+     },
+     {
+      "text": "896.00",
+      "conf": 0.631,
+      "box": [
+       1762,
+       296,
+       1889,
+       336
+      ]
+     },
+     {
+      "text": "KRO-220",
+      "conf": 1.0,
+      "box": [
+       287,
+       364,
+       434,
+       400
+      ]
+     },
+     {
+      "text": "9. Mai 2026",
+      "conf": 0.607,
+      "box": [
+       120,
+       452,
+       290,
+       488
+      ]
+     },
+     {
+      "text": "Lieferung Nr. BL928201",
+      "conf": 0.911,
+      "box": [
+       300,
+       449,
+       633,
+       487
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       124,
+       547,
+       144,
+       574
+      ]
+     },
+     {
+      "text": "Erdgas",
+      "conf": 0.982,
+      "box": [
+       291,
+       542,
+       416,
+       585
+      ]
+     },
+     {
+      "text": "24'300",
+      "conf": 0.999,
+      "box": [
+       1047,
+       533,
+       1172,
+       574
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1194,
+       531,
+       1284,
+       571
+      ]
+     },
+     {
+      "text": "0.16",
+      "conf": 0.993,
+      "box": [
+       1468,
+       529,
+       1551,
+       569
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.899,
+      "box": [
+       1600,
+       529,
+       1695,
+       569
+      ]
+     },
+     {
+      "text": "3'888.00",
+      "conf": 0.993,
+      "box": [
+       1735,
+       526,
+       1892,
+       567
+      ]
+     },
+     {
+      "text": "KRO-220",
+      "conf": 0.647,
+      "box": [
+       291,
+       597,
+       437,
+       633
+      ]
+     },
+     {
+      "text": "12 Mai 2026 . Lieferung Nr. BL561281",
+      "conf": 0.87,
+      "box": [
+       122,
+       682,
+       654,
+       722
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.653,
+      "box": [
+       123,
+       776,
+       152,
+       810
+      ]
+     },
+     {
+      "text": "Energie Niedertarif",
+      "conf": 0.841,
+      "box": [
+       292,
+       770,
+       620,
+       819
+      ]
+     },
+     {
+      "text": "48'250",
+      "conf": 0.697,
+      "box": [
+       1052,
+       766,
+       1177,
+       807
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1196,
+       764,
+       1286,
+       804
+      ]
+     },
+     {
+      "text": "0.14",
+      "conf": 0.301,
+      "box": [
+       1470,
+       762,
+       1554,
+       802
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.967,
+      "box": [
+       1602,
+       762,
+       1698,
+       802
+      ]
+     },
+     {
+      "text": "6'755.00",
+      "conf": 0.91,
+      "box": [
+       1739,
+       759,
+       1894,
+       800
+      ]
+     },
+     {
+      "text": "KRO-780",
+      "conf": 0.997,
+      "box": [
+       293,
+       828,
+       439,
+       864
+      ]
+     },
+     {
+      "text": "9. Mai 2026 . Lieferung Nr. BL665997",
+      "conf": 0.851,
+      "box": [
+       124,
+       911,
+       640,
+       953
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       125,
+       1009,
+       152,
+       1043
+      ]
+     },
+     {
+      "text": "Energie Niedertarif",
+      "conf": 0.727,
+      "box": [
+       295,
+       1000,
+       623,
+       1052
+      ]
+     },
+     {
+      "text": "64'100",
+      "conf": 1.0,
+      "box": [
+       1054,
+       999,
+       1179,
+       1040
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1198,
+       997,
+       1289,
+       1035
+      ]
+     },
+     {
+      "text": "0.14",
+      "conf": 0.889,
+      "box": [
+       1472,
+       995,
+       1556,
+       1035
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.493,
+      "box": [
+       1605,
+       992,
+       1700,
+       1033
+      ]
+     },
+     {
+      "text": "8'974.00",
+      "conf": 0.797,
+      "box": [
+       1739,
+       990,
+       1896,
+       1033
+      ]
+     },
+     {
+      "text": "KRO-780",
+      "conf": 0.999,
+      "box": [
+       296,
+       1059,
+       441,
+       1097
+      ]
+     },
+     {
+      "text": "9. Mai 2026",
+      "conf": 0.627,
+      "box": [
+       127,
+       1148,
+       297,
+       1184
+      ]
+     },
+     {
+      "text": "Lieferung Nr. BL841295",
+      "conf": 0.612,
+      "box": [
+       307,
+       1146,
+       644,
+       1184
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 1.0,
+      "box": [
+       131,
+       1241,
+       183,
+       1279
+      ]
+     },
+     {
+      "text": "Energie Niedertarif",
+      "conf": 0.897,
+      "box": [
+       297,
+       1233,
+       625,
+       1285
+      ]
+     },
+     {
+      "text": "12'500",
+      "conf": 0.996,
+      "box": [
+       1056,
+       1230,
+       1181,
+       1270
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1200,
+       1228,
+       1291,
+       1268
+      ]
+     },
+     {
+      "text": "0.14",
+      "conf": 0.583,
+      "box": [
+       1474,
+       1225,
+       1560,
+       1266
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.956,
+      "box": [
+       1609,
+       1225,
+       1702,
+       1266
+      ]
+     },
+     {
+      "text": "1'750.00",
+      "conf": 0.999,
+      "box": [
+       1744,
+       1223,
+       1899,
+       1263
+      ]
+     },
+     {
+      "text": "KRO-780",
+      "conf": 1.0,
+      "box": [
+       298,
+       1291,
+       444,
+       1330
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.641,
+      "box": [
+       130,
+       1384,
+       173,
+       1413
+      ]
+     },
+     {
+      "text": "Mai 2026 . Lieferung Nr. BL642850",
+      "conf": 0.87,
+      "box": [
+       182,
+       1374,
+       663,
+       1417
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.999,
+      "box": [
+       134,
+       1472,
+       181,
+       1510
+      ]
+     },
+     {
+      "text": "Trinkwasser",
+      "conf": 1.0,
+      "box": [
+       300,
+       1470,
+       510,
+       1508
+      ]
+     },
+     {
+      "text": "18.6",
+      "conf": 0.929,
+      "box": [
+       1102,
+       1463,
+       1184,
+       1503
+      ]
+     },
+     {
+      "text": "m3",
+      "conf": 0.995,
+      "box": [
+       1205,
+       1461,
+       1266,
+       1499
+      ]
+     },
+     {
+      "text": "2.15",
+      "conf": 0.607,
+      "box": [
+       1479,
+       1459,
+       1560,
+       1499
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.938,
+      "box": [
+       1612,
+       1456,
+       1704,
+       1499
+      ]
+     },
+     {
+      "text": "39.99",
+      "conf": 1.0,
+      "box": [
+       1797,
+       1456,
+       1901,
+       1496
+      ]
+     },
+     {
+      "text": "KRO-863",
+      "conf": 0.999,
+      "box": [
+       300,
+       1523,
+       446,
+       1564
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       134,
+       1618,
+       185,
+       1656
+      ]
+     },
+     {
+      "text": "Fernwärme",
+      "conf": 1.0,
+      "box": [
+       301,
+       1611,
+       502,
+       1660
+      ]
+     },
+     {
+      "text": "1'840",
+      "conf": 1.0,
+      "box": [
+       1082,
+       1609,
+       1184,
+       1650
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1205,
+       1607,
+       1295,
+       1645
+      ]
+     },
+     {
+      "text": "0.135",
+      "conf": 1.0,
+      "box": [
+       1459,
+       1605,
+       1563,
+       1645
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.727,
+      "box": [
+       1614,
+       1605,
+       1707,
+       1643
+      ]
+     },
+     {
+      "text": "248.40",
+      "conf": 0.628,
+      "box": [
+       1776,
+       1602,
+       1903,
+       1643
+      ]
+     },
+     {
+      "text": "KRO-336",
+      "conf": 0.958,
+      "box": [
+       300,
+       1671,
+       448,
+       1709
+      ]
+     },
+     {
+      "text": "8. Mai 2026 . Lieferung Nr. BL126564",
+      "conf": 0.875,
+      "box": [
+       134,
+       1755,
+       649,
+       1796
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       136,
+       1851,
+       188,
+       1889
+      ]
+     },
+     {
+      "text": "Fernwärme",
+      "conf": 1.0,
+      "box": [
+       305,
+       1847,
+       503,
+       1887
+      ]
+     },
+     {
+      "text": "210'500",
+      "conf": 0.978,
+      "box": [
+       1040,
+       1840,
+       1188,
+       1883
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1207,
+       1838,
+       1298,
+       1878
+      ]
+     },
+     {
+      "text": "0.135",
+      "conf": 0.999,
+      "box": [
+       1461,
+       1838,
+       1565,
+       1878
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.89,
+      "box": [
+       1616,
+       1835,
+       1709,
+       1876
+      ]
+     },
+     {
+      "text": "28'417.50",
+      "conf": 0.984,
+      "box": [
+       1728,
+       1832,
+       1906,
+       1876
+      ]
+     },
+     {
+      "text": "KRO-336",
+      "conf": 0.998,
+      "box": [
+       305,
+       1902,
+       450,
+       1940
+      ]
+     },
+     {
+      "text": "4 Mai 2026",
+      "conf": 0.943,
+      "box": [
+       139,
+       1994,
+       305,
+       2025
+      ]
+     },
+     {
+      "text": "Lieferung Nr. BL190165",
+      "conf": 0.797,
+      "box": [
+       316,
+       1988,
+       654,
+       2029
+      ]
+     },
+     {
+      "text": "Zwischensumme",
+      "conf": 0.943,
+      "box": [
+       1104,
+       2089,
+       1394,
+       2129
+      ]
+     },
+     {
+      "text": "CHF 88'816.96",
+      "conf": 0.992,
+      "box": [
+       1666,
+       2082,
+       1924,
+       2125
+      ]
+     },
+     {
+      "text": "MWST 8.1% von 88'776.97",
+      "conf": 0.976,
+      "box": [
+       1107,
+       2160,
+       1581,
+       2202
+      ]
+     },
+     {
+      "text": "7'190.93",
+      "conf": 0.982,
+      "box": [
+       1769,
+       2158,
+       1924,
+       2198
+      ]
+     },
+     {
+      "text": "MWST 2.69 von 39.99",
+      "conf": 0.756,
+      "box": [
+       1107,
+       2233,
+       1506,
+       2275
+      ]
+     },
+     {
+      "text": "1.04",
+      "conf": 0.575,
+      "box": [
+       1842,
+       2231,
+       1926,
+       2271
+      ]
+     },
+     {
+      "text": "Total inkl. MWST",
+      "conf": 0.771,
+      "box": [
+       1106,
+       2316,
+       1454,
+       2366
+      ]
+     },
+     {
+      "text": "CHF 96'008.93",
+      "conf": 0.775,
+      "box": [
+       1631,
+       2314,
+       1927,
+       2364
+      ]
+     },
+     {
+      "text": "Zahlbar bis: 17.Juni 2026",
+      "conf": 0.9,
+      "box": [
+       126,
+       2454,
+       596,
+       2503
+      ]
+     },
+     {
+      "text": "Kronbogr Energie AG",
+      "conf": 0.873,
+      "box": [
+       126,
+       2630,
+       384,
+       2667
+      ]
+     },
+     {
+      "text": "Tel +41 41 439 50 32",
+      "conf": 0.915,
+      "box": [
+       484,
+       2627,
+       746,
+       2658
+      ]
+     },
+     {
+      "text": "Unternehmens-Nr : CHE-676.848.037",
+      "conf": 0.545,
+      "box": [
+       1022,
+       2619,
+       1503,
+       2655
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Amriswil",
+      "conf": 0.999,
+      "box": [
+       1606,
+       2615,
+       1923,
+       2647
+      ]
+     },
+     {
+      "text": "Hauptstrasse 28",
+      "conf": 0.995,
+      "box": [
+       128,
+       2666,
+       330,
+       2699
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@kronbogr-energie ch",
+      "conf": 0.854,
+      "box": [
+       484,
+       2661,
+       920,
+       2692
+      ]
+     },
+     {
+      "text": "8580 Amriswil",
+      "conf": 0.861,
+      "box": [
+       128,
+       2700,
+       310,
+       2731
+      ]
+     },
+     {
+      "text": "Web wwwkronbogr-energie ch",
+      "conf": 0.93,
+      "box": [
+       486,
+       2695,
+       860,
+       2728
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "Konto / Zahlbar an CH66 3185 6854 7238 9290 7",
+     "CH66 3185 6854 7238 9290 7 Kronbogr Energie AG",
+     "Kronbogr Energie AG Hauptstrasse 28",
+     "Hauptstrasse 28 CH-8580 Amriswil",
+     "CH-8580 Amriswil",
+     "Referenz",
+     "Referenz 49 27282 20221 88830 45173 56453",
+     "49 27282 20221 88830 45173 56453",
+     "Zahlbar durch Zusätzliche Informationen",
+     "Elsinore Research AG Rechnung 00019",
+     "Austrasse 39",
+     "CH-4052 Basel Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 96 008.93 CHF 96 008.93",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       32,
+       1947,
+       310,
+       1997
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       643,
+       1952,
+       770,
+       1990
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.998,
+      "box": [
+       1144,
+       1962,
+       1372,
+       1991
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.994,
+      "box": [
+       32,
+       2008,
+       235,
+       2035
+      ]
+     },
+     {
+      "text": "CH66 3185 6854 7238 9290 7",
+      "conf": 0.918,
+      "box": [
+       1143,
+       1993,
+       1524,
+       2029
+      ]
+     },
+     {
+      "text": "CH66 3185 6854 7238 9290 7",
+      "conf": 0.774,
+      "box": [
+       31,
+       2036,
+       411,
+       2072
+      ]
+     },
+     {
+      "text": "Kronbogr Energie AG",
+      "conf": 0.918,
+      "box": [
+       1142,
+       2023,
+       1417,
+       2067
+      ]
+     },
+     {
+      "text": "Kronbogr Energie AG",
+      "conf": 0.932,
+      "box": [
+       30,
+       2067,
+       304,
+       2108
+      ]
+     },
+     {
+      "text": "Hauptstrasse 28",
+      "conf": 0.998,
+      "box": [
+       1143,
+       2063,
+       1357,
+       2102
+      ]
+     },
+     {
+      "text": "Hauptstrasse 28",
+      "conf": 0.998,
+      "box": [
+       30,
+       2107,
+       245,
+       2143
+      ]
+     },
+     {
+      "text": "CH-8580 Amriswil",
+      "conf": 0.998,
+      "box": [
+       1143,
+       2096,
+       1375,
+       2132
+      ]
+     },
+     {
+      "text": "CH-8580 Amriswil",
+      "conf": 0.737,
+      "box": [
+       32,
+       2140,
+       262,
+       2172
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.968,
+      "box": [
+       1144,
+       2163,
+       1256,
+       2192
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       32,
+       2191,
+       132,
+       2215
+      ]
+     },
+     {
+      "text": "49 27282 20221 88830 45173 56453",
+      "conf": 0.533,
+      "box": [
+       1143,
+       2196,
+       1611,
+       2232
+      ]
+     },
+     {
+      "text": "49 27282 20221 88830 45173 56453",
+      "conf": 0.615,
+      "box": [
+       31,
+       2219,
+       498,
+       2255
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.997,
+      "box": [
+       29,
+       2268,
+       187,
+       2295
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.763,
+      "box": [
+       1142,
+       2261,
+       1459,
+       2293
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.892,
+      "box": [
+       31,
+       2297,
+       313,
+       2333
+      ]
+     },
+     {
+      "text": "Rechnung 00019",
+      "conf": 0.629,
+      "box": [
+       1142,
+       2291,
+       1363,
+       2333
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.82,
+      "box": [
+       32,
+       2334,
+       203,
+       2366
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.997,
+      "box": [
+       29,
+       2369,
+       228,
+       2400
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.782,
+      "box": [
+       1142,
+       2362,
+       1315,
+       2389
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.976,
+      "box": [
+       1144,
+       2394,
+       1425,
+       2425
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.994,
+      "box": [
+       1142,
+       2426,
+       1314,
+       2464
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.966,
+      "box": [
+       1142,
+       2462,
+       1338,
+       2494
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 0.987,
+      "box": [
+       27,
+       2564,
+       134,
+       2601
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       147,
+       2568,
+       226,
+       2600
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.516,
+      "box": [
+       638,
+       2566,
+       847,
+       2605
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.977,
+      "box": [
+       29,
+       2613,
+       95,
+       2645
+      ]
+     },
+     {
+      "text": "96 008.93",
+      "conf": 0.8,
+      "box": [
+       145,
+       2612,
+       281,
+       2648
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.512,
+      "box": [
+       639,
+       2618,
+       703,
+       2647
+      ]
+     },
+     {
+      "text": "96 008.93",
+      "conf": 0.971,
+      "box": [
+       758,
+       2618,
+       890,
+       2649
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       381,
+       2709,
+       547,
+       2734
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

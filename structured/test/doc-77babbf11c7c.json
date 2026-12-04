@@ -1,0 +1,1851 @@
+{
+ "document": {
+  "id": "doc-77babbf11c7c",
+  "file": "doc-77babbf11c7c.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2500,
+     "height": 3332,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2452,
+     "height": 3270,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0057/2025",
+  "issue_date": "2025-09-07",
+  "due_date": "2025-09-17",
+  "order_date": "2025-08-03",
+  "delivery_date": "2025-09-07",
+  "currency": "EUR",
+  "customer_account_number": "K-42514",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Hôtels Léman SA",
+  "address": {
+   "street": "Rue des Moulins 88",
+   "postal_code": "1290",
+   "city": "Versoix",
+   "country": "CH"
+  },
+  "phone": "+4195 009 29 03",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-844.262.864",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "HOT-358",
+   "description": "Diner menu",
+   "quantity": "10.00",
+   "unit": null,
+   "unit_price": "50.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "505.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "505.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "40.91",
+  "total_including_tax": "505.00",
+  "amount_paid": null,
+  "amount_due": "505.00"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH5830592499241012111",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Hôtels Léman SA",
+  "reference": "773754225211902568262340124",
+  "additional_information": "Facture 0057/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH5830592499241012111",
+   "creditor": {
+    "name": "Hôtels Léman SA",
+    "street": "Rue des Moulins",
+    "house_number": "88",
+    "postal_code": "1290",
+    "city": "Versoix",
+    "country": "CH"
+   },
+   "amount": "505.00",
+   "currency": "EUR",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "773754225211902568262340124",
+   "message": "Facture 0057/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-754799",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Page 1 sur 2",
+   "page": 1,
+   "bbox": [
+    1956,
+    357,
+    2104,
+    395
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel +4195 009 29 03",
+   "page": 1,
+   "bbox": [
+    1791,
+    494,
+    2109,
+    534
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hotels Leman SA Ruedos Moulins 88 * 1290 Versoix",
+   "page": 1,
+   "bbox": [
+    379,
+    753,
+    999,
+    797
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "N' de livraison",
+   "page": 1,
+   "bbox": [
+    1379,
+    843,
+    1664,
+    885
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous nous permettons de vous facturer :",
+   "page": 1,
+   "bbox": [
+    382,
+    1395,
+    1049,
+    1438
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Taux TVA Base imposable",
+   "page": 1,
+   "bbox": [
+    752,
+    1716,
+    1220,
+    1764
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hotols Leman SA Ruedes Moulins 88 1290 Versoix Tel 44105009 2803 Coumnelinlo photels-leman com Wnwhotels-leman com Neide",
+   "page": 1,
+   "bbox": [
+    419,
+    2849,
+    2098,
+    2894
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Che844 262 864 {VA",
+   "page": 1,
+   "bbox": [
+    1122,
+    2890,
+    1395,
+    2920
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-844.262.864 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Courriel into@hotels-leman com"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 505.00 + tax 40.91 = 545.91, the invoice shows 505.00 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "505.00",
+     "545.91"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    379,
+    814,
+    771,
+    854
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.989,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    382,
+    858,
+    807,
+    901
+   ],
+   "raw_text": "Comptabilité fournisseurs",
+   "normalized_value": "Comptabilité fournisseurs",
+   "confidence": 0.939,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    381,
+    902,
+    607,
+    945
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    379,
+    944,
+    573,
+    984
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.961,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    379,
+    944,
+    573,
+    984
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.961,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1382,
+    1049,
+    1992,
+    1094
+   ],
+   "raw_text": "Ns facture 0057/2025",
+   "normalized_value": "0057/2025",
+   "confidence": 0.376,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1379,
+    791,
+    1987,
+    833
+   ],
+   "raw_text": "Date de facture 07.09.2025",
+   "normalized_value": "2025-09-07",
+   "confidence": 0.921,
+   "extraction_method": "label_value:date_dmy ('date de facture')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    382,
+    1918,
+    916,
+    1961
+   ],
+   "raw_text": "Date d'échéance: 17.09.2025",
+   "normalized_value": "2025-09-17",
+   "confidence": 0.861,
+   "extraction_method": "label_value:date_dmy ('date d'echeance')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1379,
+    895,
+    1989,
+    937
+   ],
+   "raw_text": "Date de commande 03.08.2025",
+   "normalized_value": "2025-08-03",
+   "confidence": 0.731,
+   "extraction_method": "label_value:date_dmy ('date de commande')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    1382,
+    947,
+    1989,
+    990
+   ],
+   "raw_text": "Date de prestation 07.09.2025",
+   "normalized_value": "2025-09-07",
+   "confidence": 0.96,
+   "extraction_method": "label_value:date_dmy ('date de prestation')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    1382,
+    999,
+    1989,
+    1039
+   ],
+   "raw_text": "Ref. client K-42514",
+   "normalized_value": "K-42514",
+   "confidence": 0.804,
+   "extraction_method": "label_value ('ref. client')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1379,
+    843,
+    1987,
+    885
+   ],
+   "raw_text": "LS-754799",
+   "normalized_value": "LS-754799",
+   "confidence": 0.504,
+   "extraction_method": "label_value ('n' de livraison')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    613,
+    495,
+    1022,
+    548
+   ],
+   "raw_text": "Hôtels Léman SA",
+   "normalized_value": "Hôtels Léman SA",
+   "confidence": 0.986,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    611,
+    554,
+    911,
+    594
+   ],
+   "raw_text": "Rue des Moulins 88",
+   "normalized_value": "Rue des Moulins 88",
+   "confidence": 0.684,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1791,
+    494,
+    2109,
+    534
+   ],
+   "raw_text": "Tel +4195 009 29 03",
+   "normalized_value": "+4195 009 29 03",
+   "confidence": 0.61,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1122,
+    2890,
+    1395,
+    2920
+   ],
+   "raw_text": "Che844 262 864",
+   "normalized_value": "CHE-844.262.864",
+   "confidence": 0.125,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "1290",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Versoix",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    400,
+    1541,
+    2109,
+    1601
+   ],
+   "raw_text": "1 Diner menu 10.00 50 .50 7 pièce(s) EUR 505 . 00",
+   "normalized_value": "10.00",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    400,
+    1541,
+    2109,
+    1601
+   ],
+   "raw_text": "1 Diner menu 10.00 50 .50 7 pièce(s) EUR 505 . 00",
+   "normalized_value": "50.50",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    400,
+    1541,
+    2109,
+    1601
+   ],
+   "raw_text": "1 Diner menu 10.00 50 .50 7 pièce(s) EUR 505 . 00",
+   "normalized_value": "505.00",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    400,
+    1541,
+    2109,
+    1601
+   ],
+   "raw_text": "1 Diner menu 10.00 50 .50 7 pièce(s) EUR 505 . 00",
+   "normalized_value": "Diner menu",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1356,
+    2153,
+    1733,
+    2190
+   ],
+   "raw_text": "CH58 3059 2499 2410 1211 1",
+   "normalized_value": "CH5830592499241012111",
+   "confidence": 0.647,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1361,
+    2350,
+    1819,
+    2392
+   ],
+   "raw_text": "77 37542 25211 90256 82623 40124",
+   "normalized_value": "773754225211902568262340124",
+   "confidence": 0.945,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    268,
+    2786,
+    1082,
+    2836
+   ],
+   "raw_text": "EUR 505.00 EUR 505.00",
+   "normalized_value": "505.00",
+   "confidence": 0.617,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    867,
+    2211,
+    1329,
+    2671
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH5830592499241012111",
+    "amount": "505.00",
+    "currency": "EUR",
+    "reference": "773754225211902568262340124"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Hôtels Léman SA",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Facture 0057/2025",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1443,
+    1673,
+    2127,
+    1721
+   ],
+   "raw_text": "Total HT 505 . 00",
+   "normalized_value": "505.00",
+   "confidence": 0.574,
+   "extraction_method": "label_value ('total ht')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    752,
+    1716,
+    1350,
+    1807
+   ],
+   "raw_text": "Taux TVA Base imposable 505 .00 40.91",
+   "normalized_value": "40.91",
+   "confidence": 0.92,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1447,
+    1809,
+    2130,
+    1856
+   ],
+   "raw_text": "Montant total EUR 505 .00",
+   "normalized_value": "505.00",
+   "confidence": 0.556,
+   "extraction_method": "label_value ('montant total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "505.00",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-77babbf11c7c.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 28
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 30
+ },
+ "raw_ocr": {
+  "id": "doc-77babbf11c7c",
+  "file": "doc-77babbf11c7c.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 sur 2",
+     "Hôtels Léman SA Tel +4195 009 29 03",
+     "Courriel into@hotels-leman com",
+     "Rue des Moulins 88",
+     "1290 Versoix Wwwwhotels-leman com",
+     "Suisse",
+     "Hotels Leman SA Ruedos Moulins 88 * 1290 Versoix",
+     "Date de facture 07.09.2025",
+     "Elsinore Research AG",
+     "Comptabilité fournisseurs N' de livraison LS-754799",
+     "Austrasse 39 Date de commande 03.08.2025",
+     "4052 Basel Date de prestation 07.09.2025",
+     "Suisse Ref. client K-42514",
+     "Ns facture 0057/2025",
+     "Facture",
+     "Madame, Monsieur;",
+     "Nous nous permettons de vous facturer :",
+     "N' Description Qté P.u . Montant HT",
+     "1 Diner menu 10.00 50 .50 7 pièce(s) EUR 505 . 00",
+     "HOT-358",
+     "Recapitulatif TVA Total HT 505 . 00",
+     "Taux TVA Base imposable TVA TVA 40.91",
+     "8.103 505 .00 40.91",
+     "Montant total EUR 505 .00",
+     "Date d'échéance: 17.09.2025",
+     "Hotols Leman SA Ruedes Moulins 88 1290 Versoix Tel 44105009 2803 Coumnelinlo photels-leman com Wnwhotels-leman com Neide",
+     "Che844 262 864 {VA"
+    ],
+    "words": [
+     {
+      "text": "Page 1 sur 2",
+      "conf": 0.76,
+      "box": [
+       1956,
+       357,
+       2104,
+       395
+      ]
+     },
+     {
+      "text": "Hôtels Léman SA",
+      "conf": 0.986,
+      "box": [
+       613,
+       495,
+       1022,
+       548
+      ]
+     },
+     {
+      "text": "Tel +4195 009 29 03",
+      "conf": 0.61,
+      "box": [
+       1791,
+       494,
+       2109,
+       534
+      ]
+     },
+     {
+      "text": "Courriel into@hotels-leman com",
+      "conf": 0.446,
+      "box": [
+       1619,
+       533,
+       2106,
+       570
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.684,
+      "box": [
+       611,
+       554,
+       911,
+       594
+      ]
+     },
+     {
+      "text": "Wwwwhotels-leman com",
+      "conf": 0.615,
+      "box": [
+       1718,
+       575,
+       2106,
+       612
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.735,
+      "box": [
+       611,
+       593,
+       810,
+       633
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       611,
+       632,
+       721,
+       669
+      ]
+     },
+     {
+      "text": "Hotels Leman SA",
+      "conf": 0.93,
+      "box": [
+       379,
+       753,
+       586,
+       797
+      ]
+     },
+     {
+      "text": "Ruedos Moulins 88 * 1290 Versoix",
+      "conf": 0.342,
+      "box": [
+       596,
+       755,
+       999,
+       788
+      ]
+     },
+     {
+      "text": "Date de facture",
+      "conf": 0.985,
+      "box": [
+       1379,
+       793,
+       1679,
+       833
+      ]
+     },
+     {
+      "text": "07.09.2025",
+      "conf": 0.921,
+      "box": [
+       1791,
+       791,
+       1987,
+       833
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.989,
+      "box": [
+       379,
+       814,
+       771,
+       854
+      ]
+     },
+     {
+      "text": "Comptabilité fournisseurs",
+      "conf": 0.939,
+      "box": [
+       382,
+       858,
+       807,
+       901
+      ]
+     },
+     {
+      "text": "N' de livraison",
+      "conf": 0.504,
+      "box": [
+       1379,
+       843,
+       1664,
+       885
+      ]
+     },
+     {
+      "text": "LS-754799",
+      "conf": 0.97,
+      "box": [
+       1793,
+       845,
+       1987,
+       885
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       381,
+       902,
+       607,
+       945
+      ]
+     },
+     {
+      "text": "Date de commande",
+      "conf": 0.804,
+      "box": [
+       1379,
+       895,
+       1755,
+       937
+      ]
+     },
+     {
+      "text": "03.08.2025",
+      "conf": 0.731,
+      "box": [
+       1788,
+       895,
+       1989,
+       937
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.961,
+      "box": [
+       379,
+       944,
+       573,
+       984
+      ]
+     },
+     {
+      "text": "Date de prestation",
+      "conf": 0.982,
+      "box": [
+       1382,
+       947,
+       1742,
+       990
+      ]
+     },
+     {
+      "text": "07.09.2025",
+      "conf": 0.96,
+      "box": [
+       1793,
+       947,
+       1989,
+       989
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       379,
+       991,
+       500,
+       1028
+      ]
+     },
+     {
+      "text": "Ref. client",
+      "conf": 0.804,
+      "box": [
+       1382,
+       999,
+       1583,
+       1039
+      ]
+     },
+     {
+      "text": "K-42514",
+      "conf": 0.927,
+      "box": [
+       1840,
+       999,
+       1989,
+       1039
+      ]
+     },
+     {
+      "text": "Ns facture",
+      "conf": 0.376,
+      "box": [
+       1382,
+       1051,
+       1580,
+       1088
+      ]
+     },
+     {
+      "text": "0057/2025",
+      "conf": 0.997,
+      "box": [
+       1798,
+       1049,
+       1992,
+       1094
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 1.0,
+      "box": [
+       380,
+       1208,
+       632,
+       1273
+      ]
+     },
+     {
+      "text": "Madame, Monsieur;",
+      "conf": 0.764,
+      "box": [
+       380,
+       1318,
+       710,
+       1366
+      ]
+     },
+     {
+      "text": "Nous nous permettons de vous facturer :",
+      "conf": 0.976,
+      "box": [
+       382,
+       1395,
+       1049,
+       1438
+      ]
+     },
+     {
+      "text": "N'",
+      "conf": 0.243,
+      "box": [
+       398,
+       1483,
+       445,
+       1521
+      ]
+     },
+     {
+      "text": "Description",
+      "conf": 1.0,
+      "box": [
+       502,
+       1483,
+       716,
+       1528
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 0.999,
+      "box": [
+       1334,
+       1480,
+       1412,
+       1529
+      ]
+     },
+     {
+      "text": "P.u .",
+      "conf": 0.306,
+      "box": [
+       1733,
+       1486,
+       1825,
+       1526
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 1.0,
+      "box": [
+       1874,
+       1489,
+       2041,
+       1528
+      ]
+     },
+     {
+      "text": "HT",
+      "conf": 0.397,
+      "box": [
+       2054,
+       1489,
+       2106,
+       1528
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       400,
+       1553,
+       420,
+       1581
+      ]
+     },
+     {
+      "text": "Diner menu",
+      "conf": 0.999,
+      "box": [
+       502,
+       1546,
+       700,
+       1588
+      ]
+     },
+     {
+      "text": "10.00",
+      "conf": 0.824,
+      "box": [
+       1293,
+       1548,
+       1414,
+       1591
+      ]
+     },
+     {
+      "text": "50 .50",
+      "conf": 0.859,
+      "box": [
+       1465,
+       1548,
+       1588,
+       1591
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.616,
+      "box": [
+       1605,
+       1556,
+       1623,
+       1586
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 0.681,
+      "box": [
+       1642,
+       1541,
+       1836,
+       1601
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1877,
+       1551,
+       1953,
+       1593
+      ]
+     },
+     {
+      "text": "505 . 00",
+      "conf": 0.907,
+      "box": [
+       1965,
+       1551,
+       2109,
+       1593
+      ]
+     },
+     {
+      "text": "HOT-358",
+      "conf": 0.849,
+      "box": [
+       502,
+       1587,
+       643,
+       1625
+      ]
+     },
+     {
+      "text": "Recapitulatif TVA",
+      "conf": 0.942,
+      "box": [
+       733,
+       1663,
+       1026,
+       1704
+      ]
+     },
+     {
+      "text": "Total HT",
+      "conf": 0.997,
+      "box": [
+       1443,
+       1673,
+       1594,
+       1721
+      ]
+     },
+     {
+      "text": "505 . 00",
+      "conf": 0.574,
+      "box": [
+       1983,
+       1679,
+       2127,
+       1721
+      ]
+     },
+     {
+      "text": "Taux",
+      "conf": 0.998,
+      "box": [
+       752,
+       1716,
+       840,
+       1760
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.92,
+      "box": [
+       851,
+       1720,
+       916,
+       1758
+      ]
+     },
+     {
+      "text": "Base imposable",
+      "conf": 0.986,
+      "box": [
+       943,
+       1716,
+       1220,
+       1764
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.959,
+      "box": [
+       1288,
+       1720,
+       1351,
+       1758
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       1444,
+       1736,
+       1523,
+       1778
+      ]
+     },
+     {
+      "text": "40.91",
+      "conf": 0.999,
+      "box": [
+       2006,
+       1738,
+       2128,
+       1792
+      ]
+     },
+     {
+      "text": "8.103",
+      "conf": 0.643,
+      "box": [
+       812,
+       1767,
+       919,
+       1807
+      ]
+     },
+     {
+      "text": "505 .00",
+      "conf": 0.945,
+      "box": [
+       1098,
+       1770,
+       1221,
+       1807
+      ]
+     },
+     {
+      "text": "40.91",
+      "conf": 0.967,
+      "box": [
+       1250,
+       1771,
+       1350,
+       1803
+      ]
+     },
+     {
+      "text": "Montant total",
+      "conf": 0.781,
+      "box": [
+       1447,
+       1809,
+       1718,
+       1854
+      ]
+     },
+     {
+      "text": "EUR 505 .00",
+      "conf": 0.556,
+      "box": [
+       1869,
+       1811,
+       2130,
+       1856
+      ]
+     },
+     {
+      "text": "Date d'échéance: 17.09.2025",
+      "conf": 0.861,
+      "box": [
+       382,
+       1918,
+       916,
+       1961
+      ]
+     },
+     {
+      "text": "Hotols Leman SA",
+      "conf": 0.665,
+      "box": [
+       419,
+       2849,
+       624,
+       2881
+      ]
+     },
+     {
+      "text": "Ruedes Moulins 88",
+      "conf": 0.663,
+      "box": [
+       635,
+       2851,
+       866,
+       2881
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.636,
+      "box": [
+       878,
+       2854,
+       1033,
+       2884
+      ]
+     },
+     {
+      "text": "Tel 44105009 2803",
+      "conf": 0.141,
+      "box": [
+       1042,
+       2857,
+       1288,
+       2887
+      ]
+     },
+     {
+      "text": "Coumnelinlo photels-leman com",
+      "conf": 0.311,
+      "box": [
+       1297,
+       2857,
+       1676,
+       2889
+      ]
+     },
+     {
+      "text": "Wnwhotels-leman com",
+      "conf": 0.212,
+      "box": [
+       1687,
+       2862,
+       1991,
+       2892
+      ]
+     },
+     {
+      "text": "Neide",
+      "conf": 0.377,
+      "box": [
+       2003,
+       2864,
+       2098,
+       2894
+      ]
+     },
+     {
+      "text": "Che844 262 864 {VA",
+      "conf": 0.125,
+      "box": [
+       1122,
+       2890,
+       1395,
+       2920
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Récépissé Section paiement Compte / Payable",
+     "CH58 3059 2499 2410 1211 1",
+     "Compte / Payable Hotels Leman SA",
+     "CH58 3059 2499 2410 1211 1 Rue des Moulins 88",
+     "Hotels Leman SA CH-1290 Versoix",
+     "Rue des Moulins 88",
+     "CH-1290 Versoix Relerence",
+     "77 37542 25211 90256 82623 40124",
+     "Rclcrence",
+     "77 37542 25211 90256 82623 40124 AIntormations supplementaires",
+     "Payablc par Facture 0057/2025",
+     "Elsinore Research AG",
+     "Austasse 39 Payable par",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Monnae Montant Monnaie Montant",
+     "EUR 505.00 EUR 505.00",
+     "Point de depot"
+    ],
+    "words": [
+     {
+      "text": "Section paiement",
+      "conf": 0.994,
+      "box": [
+       859,
+       2124,
+       1147,
+       2172
+      ]
+     },
+     {
+      "text": "Compte /",
+      "conf": 0.667,
+      "box": [
+       1357,
+       2129,
+       1468,
+       2158
+      ]
+     },
+     {
+      "text": "Payable",
+      "conf": 1.0,
+      "box": [
+       1465,
+       2122,
+       1572,
+       2161
+      ]
+     },
+     {
+      "text": "Récépissé",
+      "conf": 0.537,
+      "box": [
+       260,
+       2143,
+       434,
+       2187
+      ]
+     },
+     {
+      "text": "CH58 3059 2499 2410 1211 1",
+      "conf": 0.647,
+      "box": [
+       1356,
+       2153,
+       1733,
+       2190
+      ]
+     },
+     {
+      "text": "Compte / Payable",
+      "conf": 0.72,
+      "box": [
+       261,
+       2200,
+       451,
+       2230
+      ]
+     },
+     {
+      "text": "Hotels Leman SA",
+      "conf": 0.627,
+      "box": [
+       1356,
+       2189,
+       1579,
+       2226
+      ]
+     },
+     {
+      "text": "CH58 3059 2499 2410 1211 1",
+      "conf": 0.69,
+      "box": [
+       260,
+       2225,
+       636,
+       2264
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.995,
+      "box": [
+       1359,
+       2223,
+       1610,
+       2262
+      ]
+     },
+     {
+      "text": "Hotels Leman SA",
+      "conf": 0.797,
+      "box": [
+       261,
+       2264,
+       482,
+       2296
+      ]
+     },
+     {
+      "text": "CH-1290 Versoix",
+      "conf": 0.856,
+      "box": [
+       1358,
+       2258,
+       1577,
+       2295
+      ]
+     },
+     {
+      "text": "Rue des Moulins 88",
+      "conf": 0.904,
+      "box": [
+       262,
+       2296,
+       514,
+       2333
+      ]
+     },
+     {
+      "text": "CH-1290 Versoix",
+      "conf": 0.913,
+      "box": [
+       263,
+       2333,
+       482,
+       2365
+      ]
+     },
+     {
+      "text": "Relerence",
+      "conf": 0.865,
+      "box": [
+       1360,
+       2326,
+       1489,
+       2355
+      ]
+     },
+     {
+      "text": "77 37542 25211 90256 82623 40124",
+      "conf": 0.945,
+      "box": [
+       1361,
+       2350,
+       1819,
+       2392
+      ]
+     },
+     {
+      "text": "Rclcrence",
+      "conf": 0.363,
+      "box": [
+       263,
+       2382,
+       377,
+       2411
+      ]
+     },
+     {
+      "text": "77 37542 25211 90256 82623 40124",
+      "conf": 0.922,
+      "box": [
+       262,
+       2404,
+       723,
+       2443
+      ]
+     },
+     {
+      "text": "AIntormations",
+      "conf": 0.371,
+      "box": [
+       1360,
+       2425,
+       1519,
+       2452
+      ]
+     },
+     {
+      "text": "supplementaires",
+      "conf": 0.949,
+      "box": [
+       1515,
+       2411,
+       1727,
+       2459
+      ]
+     },
+     {
+      "text": "Payablc par",
+      "conf": 0.546,
+      "box": [
+       263,
+       2461,
+       395,
+       2491
+      ]
+     },
+     {
+      "text": "Facture 0057/2025",
+      "conf": 0.888,
+      "box": [
+       1361,
+       2452,
+       1602,
+       2489
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.955,
+      "box": [
+       265,
+       2483,
+       544,
+       2522
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.878,
+      "box": [
+       265,
+       2521,
+       434,
+       2558
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.992,
+      "box": [
+       1365,
+       2522,
+       1512,
+       2554
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.951,
+      "box": [
+       266,
+       2558,
+       461,
+       2590
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.915,
+      "box": [
+       1364,
+       2547,
+       1643,
+       2586
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.878,
+      "box": [
+       1365,
+       2586,
+       1535,
+       2618
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.714,
+      "box": [
+       1364,
+       2618,
+       1565,
+       2655
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 0.703,
+      "box": [
+       871,
+       2745,
+       980,
+       2772
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.985,
+      "box": [
+       989,
+       2742,
+       1095,
+       2769
+      ]
+     },
+     {
+      "text": "Monnae",
+      "conf": 0.608,
+      "box": [
+       268,
+       2760,
+       364,
+       2784
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 0.959,
+      "box": [
+       383,
+       2755,
+       479,
+       2782
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.997,
+      "box": [
+       268,
+       2803,
+       334,
+       2836
+      ]
+     },
+     {
+      "text": "505.00",
+      "conf": 0.955,
+      "box": [
+       386,
+       2801,
+       479,
+       2830
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.921,
+      "box": [
+       874,
+       2791,
+       937,
+       2820
+      ]
+     },
+     {
+      "text": "505.00",
+      "conf": 0.617,
+      "box": [
+       989,
+       2786,
+       1082,
+       2818
+      ]
+     },
+     {
+      "text": "Point de depot",
+      "conf": 0.59,
+      "box": [
+       624,
+       2885,
+       786,
+       2915
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

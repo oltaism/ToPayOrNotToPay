@@ -1,0 +1,820 @@
+{
+ "document": {
+  "id": "doc-ad37e6bc59ae",
+  "file": "doc-ad37e6bc59ae.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00097",
+  "issue_date": "2025-04-27",
+  "due_date": "2025-06-28",
+  "order_date": "2025-03-25",
+  "delivery_date": "2025-04-27",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Telecom Bianchi S.p.A.",
+  "address": {
+   "street": "Via Milano 150",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+39 02 97728094",
+  "email": "amministrazione@telecom-bianchi.it",
+  "website": "www.telecom-bianchi.it",
+  "vat_id": "CHE-130.686.112",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "7329.05",
+   "tax_amount": "593.65"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "7329.05",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "30006.295",
+  "total_including_tax": "7922.70",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Termini di pagamento: 60 giorni netto",
+  "iban": "IT37H9320287526839284227463",
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BL508304",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL130962",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL299326",
+   "date": null
+  },
+  {
+   "type": "customer_reference",
+   "number": "4594545001",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Pagina 1 di 2",
+   "page": 1,
+   "bbox": [
+    1733,
+    76,
+    1932,
+    101
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T e l e c o m B i a n c h i",
+   "page": 1,
+   "bbox": [
+    690,
+    186,
+    1159,
+    234
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel. +39 02 97728094",
+   "page": 1,
+   "bbox": [
+    386,
+    555,
+    795,
+    581
+   ]
+  },
+  {
+   "category": "other",
+   "text": "24/04/2025 · Bolla n. BL508304",
+   "page": 1,
+   "bbox": [
+    149,
+    1791,
+    695,
+    1818
+   ]
+  },
+  {
+   "category": "other",
+   "text": "25/04/2025 · Bolla n. BL130962",
+   "page": 1,
+   "bbox": [
+    149,
+    1920,
+    695,
+    1947
+   ]
+  },
+  {
+   "category": "other",
+   "text": "SIM dati IoT macchine",
+   "page": 1,
+   "bbox": [
+    484,
+    1987,
+    960,
+    2015
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Costi di roaming UE",
+   "page": 1,
+   "bbox": [
+    484,
+    2062,
+    914,
+    2098
+   ]
+  },
+  {
+   "category": "other",
+   "text": "19/04/2025 · Bolla n. BL299326",
+   "page": 1,
+   "bbox": [
+    150,
+    2123,
+    695,
+    2150
+   ]
+  },
+  {
+   "category": "other",
+   "text": "26/04/2025 · Bolla n. BL247139",
+   "page": 1,
+   "bbox": [
+    149,
+    2251,
+    695,
+    2278
+   ]
+  },
+  {
+   "category": "other",
+   "text": "24/04/2025 · Bolla n. BL724030",
+   "page": 1,
+   "bbox": [
+    149,
+    2379,
+    695,
+    2406
+   ]
+  },
+  {
+   "category": "other",
+   "text": "25/04/2025 · Bolla n. BL814461",
+   "page": 1,
+   "bbox": [
+    149,
+    2508,
+    695,
+    2535
+   ]
+  },
+  {
+   "category": "other",
+   "text": "N. IVA SVIZZERA :",
+   "page": 1,
+   "bbox": [
+    1393,
+    2628,
+    1659,
+    2646
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "REA AY-645292",
+   "page": 1,
+   "bbox": [
+    1733,
+    2696,
+    1932,
+    2714
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Sede legale:",
+   "page": 1,
+   "bbox": [
+    1732,
+    2728,
+    1912,
+    2753
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pagina 2 di 2",
+   "page": 2,
+   "bbox": [
+    1733,
+    76,
+    1932,
+    101
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A = IVA 8,1%",
+   "page": 2,
+   "bbox": [
+    133,
+    183,
+    352,
+    210
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Termini di pagamento: 60 giorni netto",
+   "page": 2,
+   "bbox": [
+    134,
+    539,
+    978,
+    575
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 7329.05 + tax 30006.295 = 37335.345, the invoice shows 7922.70",
+    "candidates": [
+     "7922.70",
+     "37335.345"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 593.65, the tax total shows 30006.295",
+    "candidates": [
+     "30006.295",
+     "593.65"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1100,
+    743,
+    1553,
+    772
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1100,
+    793,
+    1574,
+    824
+   ],
+   "raw_text": "Contabilità fornitori",
+   "normalized_value": "Contabilità fornitori",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1098,
+    850,
+    1369,
+    876
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1100,
+    1012,
+    1847,
+    1036
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": null,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    135,
+    1269,
+    1880,
+    1349
+   ],
+   "raw_text": "DATA EMISSIONE 29/04/2025 · DATA DI SCADENZA 28/06/2025 · NUMERO FATTURA 00097",
+   "normalized_value": "00097",
+   "confidence": null,
+   "extraction_method": "label_value ('numero fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    136,
+    748,
+    826,
+    782
+   ],
+   "raw_text": "DATA PRESTAZIONE: 27/04/2025",
+   "normalized_value": "2025-04-27",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    136,
+    1269,
+    1880,
+    1303
+   ],
+   "raw_text": "DATA EMISSIONE 29/04/2025 · DATA DI SCADENZA 28/06/2025 · NUMERO FATTURA",
+   "normalized_value": "2025-06-28",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('data di scadenza')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    134,
+    867,
+    826,
+    901
+   ],
+   "raw_text": "ORDINE DEL: 25/03/2025",
+   "normalized_value": "2025-03-25",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('ordine del')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    136,
+    748,
+    826,
+    782
+   ],
+   "raw_text": "DATA PRESTAZIONE: 27/04/2025",
+   "normalized_value": "2025-04-27",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('data prestazione')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    149,
+    1791,
+    695,
+    1818
+   ],
+   "raw_text": "BL508304",
+   "normalized_value": "BL508304",
+   "confidence": null,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    149,
+    1920,
+    695,
+    1947
+   ],
+   "raw_text": "BL130962",
+   "normalized_value": "BL130962",
+   "confidence": null,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    150,
+    2123,
+    695,
+    2150
+   ],
+   "raw_text": "BL299326",
+   "normalized_value": "BL299326",
+   "confidence": null,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    134,
+    809,
+    827,
+    836
+   ],
+   "raw_text": "4594545001",
+   "normalized_value": "4594545001",
+   "confidence": null,
+   "extraction_method": "label_value ('vs. riferimento')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    746,
+    293,
+    1319,
+    348
+   ],
+   "raw_text": "Telecom Bianchi S.p.A.",
+   "normalized_value": "Telecom Bianchi S.p.A.",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    880,
+    363,
+    1185,
+    395
+   ],
+   "raw_text": "Via Milano, 150",
+   "normalized_value": "Via Milano 150",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    386,
+    555,
+    795,
+    581
+   ],
+   "raw_text": "Tel. +39 02 97728094",
+   "normalized_value": "+39 02 97728094",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    840,
+    555,
+    1680,
+    585
+   ],
+   "raw_text": "E-mail amministrazione@telecom-bianchi.it",
+   "normalized_value": "amministrazione@telecom-bianchi.it",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    765,
+    607,
+    1299,
+    632
+   ],
+   "raw_text": "www.telecom-bianchi.it",
+   "normalized_value": "www.telecom-bianchi.it",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1393,
+    2662,
+    1687,
+    2680
+   ],
+   "raw_text": "CHE-130.686.112",
+   "normalized_value": "CHE-130.686.112",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1072,
+    332,
+    1931,
+    365
+   ],
+   "raw_text": "IVA 8,1% DI 7.329,05 593,65",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "7329.05",
+    "tax_amount": "593.65"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    932,
+    2662,
+    1350,
+    2680
+   ],
+   "raw_text": "IT37H9320287526839284227463",
+   "normalized_value": "IT37H9320287526839284227463",
+   "confidence": null,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    134,
+    539,
+    978,
+    575
+   ],
+   "raw_text": "Termini di pagamento: 60 giorni netto",
+   "normalized_value": "Termini di pagamento: 60 giorni netto",
+   "confidence": null,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1072,
+    264,
+    1931,
+    298
+   ],
+   "raw_text": "IMPONIBILE 7.329,05",
+   "normalized_value": "7329.05",
+   "confidence": null,
+   "extraction_method": "label_value ('imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1100,
+    1012,
+    1847,
+    1036
+   ],
+   "raw_text": "N. IVA CLIENTE : CHE-030.006.295 IVA",
+   "normalized_value": "30006.295",
+   "confidence": null,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1090,
+    411,
+    1911,
+    449
+   ],
+   "raw_text": "TOTALE EUR 7.922,70",
+   "normalized_value": "7922.70",
+   "confidence": null,
+   "extraction_method": "label_value ('totale')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ad37e6bc59ae.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 42
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 13
+   }
+  ],
+  "unassigned_segments": 145
+ },
+ "raw_ocr": {
+  "id": "doc-ad37e6bc59ae",
+  "file": "doc-ad37e6bc59ae.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Telecom Bianchi S.p.A.",
+     "Via Milano, 150",
+     "23900 Lecco",
+     "Italia",
+     "Tel. +39 02 97728094 E-mail amministrazione@telecom-bianchi.it",
+     "Web www.telecom-bianchi.it",
+     "DATA PRESTAZIONE: 27/04/2025",
+     "VS. RIFERIMENTO: 4594545001",
+     "ORDINE DEL: 25/03/2025",
+     "Elsinore Research AG",
+     "Contabilità fornitori",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "N. IVA CLIENTE: CHE-030.006.295 IVA",
+     "Fattura",
+     "DATA EMISSIONE 29/04/2025 · DATA DI SCADENZA 28/06/2025 · NUMERO FATTURA",
+     "00097",
+     "Gentili Signori,",
+     "POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM",
+     "P.U.",
+     "EUR",
+     "ALIQUOTA",
+     "IVA",
+     "TOTALE",
+     "EUR",
+     "1 TEL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00",
+     "2 TEL-579 Smartphone 128 GB 10,00 n. 335,00 A 3.350,00",
+     "24/04/2025 · Bolla n. BL508304",
+     "3 TEL-579 Smartphone 128 GB 10,00 n. 335,00 A 3.350,00",
+     "25/04/2025 · Bolla n. BL130962",
+     "4 TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05",
+     "5 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00",
+     "19/04/2025 · Bolla n. BL299326",
+     "6 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00",
+     "26/04/2025 · Bolla n. BL247139",
+     "7 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00",
+     "24/04/2025 · Bolla n. BL724030",
+     "8 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00",
+     "25/04/2025 · Bolla n. BL814461",
+     "Telecom Bianchi",
+     "Pagina 1 di 2",
+     "Telecom Bianchi S.p.A.",
+     "Via Milano, 150",
+     "23900 Lecco",
+     "Tel. +39 02 97728094",
+     "E-mail",
+     "amministrazione@telecom\u0002bianchi.it",
+     "Web www.telecom\u0002bianchi.it",
+     "CONTO: ",
+     "IT37H9320287526839284227463",
+     "CODICE BIC/SWIFT:",
+     "PLKLITNP",
+     "N. IVA SVIZZERA: ",
+     "CHE-130.686.112 IVA",
+     "P. IVA",
+     "IT17400050914",
+     "REA AY-645292",
+     "Sede legale:",
+     "Lecco"
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "A = IVA 8,1%",
+     "IMPONIBILE 7.329,05",
+     "IVA 8,1% DI 7.329,05 593,65",
+     "TOTALE EUR 7.922,70",
+     "Termini di pagamento: 60 giorni netto",
+     "Distinti saluti",
+     "Pagina 2 di 2",
+     "Telecom Bianchi S.p.A.",
+     "Via Milano, 150",
+     "23900 Lecco",
+     "Tel. +39 02 97728094",
+     "E-mail",
+     "amministrazione@telecom\u0002bianchi.it",
+     "Web www.telecom\u0002bianchi.it",
+     "CONTO: ",
+     "IT37H9320287526839284227463",
+     "CODICE BIC/SWIFT:",
+     "PLKLITNP",
+     "N. IVA SVIZZERA: ",
+     "CHE-130.686.112 IVA",
+     "P. IVA",
+     "IT17400050914",
+     "REA AY-645292",
+     "Sede legale:",
+     "Lecco"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,1965 @@
+{
+ "document": {
+  "id": "doc-83e12e899b7e",
+  "file": "doc-83e12e899b7e.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00017",
+  "issue_date": "2024-04-19",
+  "due_date": "2024-05-19",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "T. Pedrazzini"
+ },
+ "supplier": {
+  "name": "Tecnica Mombelli SA",
+  "address": {
+   "street": "Via Bellinzona 46",
+   "postal_code": "6928",
+   "city": "Manno",
+   "country": "CH"
+  },
+  "phone": "012 230 81 58",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-036.818.831",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Alla c.a. contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "504500.00",
+   "tax_amount": "864.50"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "504960.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "36818.831",
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Condizioni di pagamento: 30 giorni netto",
+  "iban": "CH9031666636476077685",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Tecnica Mombelli SA",
+  "reference": "862608947985080053492045075",
+  "additional_information": "Fattura 00017",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9031666636476077685",
+   "creditor": {
+    "name": "Tecnica Mombelli SA",
+    "street": "Via Bellinzona",
+    "house_number": "46",
+    "postal_code": "6928",
+    "city": "Manno",
+    "country": "CH"
+   },
+   "amount": null,
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "862608947985080053492045075",
+   "message": "Fattura 00017",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel 012 230 81 58 E-mail info@tecnica-mombelli com Sito www.tecnica-mombelli com",
+   "page": 1,
+   "bbox": [
+    440,
+    547,
+    1607,
+    583
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tecnica Mombelli SA Via Bellinzona 46 - 6928 Manno",
+   "page": 1,
+   "bbox": [
+    155,
+    674,
+    687,
+    701
+   ]
+  },
+  {
+   "category": "other",
+   "text": "QTÀ UNITÀ PREZZO ALIQUOTA TOTALE CHF",
+   "page": 1,
+   "bbox": [
+    1178,
+    1502,
+    1880,
+    1558
+   ]
+  },
+  {
+   "category": "other",
+   "text": "TEC-455 Servomotore 1,5 kW",
+   "page": 1,
+   "bbox": [
+    266,
+    1607,
+    729,
+    1643
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pannello touch 10 pollici",
+   "page": 1,
+   "bbox": [
+    441,
+    1667,
+    794,
+    1716
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Manuale tecnico degli azionamenti",
+   "page": 1,
+   "bbox": [
+    442,
+    1801,
+    939,
+    1844
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Condizioni di pagamento: 30 giorni netto",
+   "page": 1,
+   "bbox": [
+    154,
+    2130,
+    740,
+    2173
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ringraziando per la fiducia; porgiamo distinti saluti.",
+   "page": 1,
+   "bbox": [
+    154,
+    2209,
+    885,
+    2253
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel 012 230 81 58",
+   "page": 1,
+   "bbox": [
+    754,
+    2647,
+    966,
+    2677
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sito www tecnica-mombelli com",
+   "page": 1,
+   "bbox": [
+    754,
+    2714,
+    1155,
+    2745
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Tel 012 230 81 58 E-mail info@tecnica-mombelli com Sito www.tecnica-mombelli com"
+    ]
+   },
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "8.10% of 504500.00 is 40864.50, the invoice shows 864.50",
+    "candidates": [
+     "864.50",
+     "40864.50"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 864.50, the tax total shows 36818.831",
+    "candidates": [
+     "36818.831",
+     "864.50"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    155,
+    731,
+    481,
+    764
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.958,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    154,
+    773,
+    553,
+    809
+   ],
+   "raw_text": "Alla c.a. contabilità fornitori",
+   "normalized_value": "Alla c.a. contabilità fornitori",
+   "confidence": 0.989,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    156,
+    812,
+    350,
+    848
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.944,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    154,
+    853,
+    379,
+    889
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    154,
+    853,
+    379,
+    889
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    154,
+    853,
+    379,
+    889
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    155,
+    1245,
+    547,
+    1278
+   ],
+   "raw_text": "N. FATTURA 00017",
+   "normalized_value": "00017",
+   "confidence": 0.9,
+   "extraction_method": "label_value ('n. fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    154,
+    1146,
+    576,
+    1184
+   ],
+   "raw_text": "DATA EMISSIONE 19.04.24",
+   "normalized_value": "2024-04-19",
+   "confidence": 0.929,
+   "extraction_method": "label_value:date_dmy ('data emissione')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    155,
+    1197,
+    575,
+    1230
+   ],
+   "raw_text": "SCADENZA 19.05.24",
+   "normalized_value": "2024-05-19",
+   "confidence": 0.675,
+   "extraction_method": "label_value:date_dmy ('scadenza')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    154,
+    1417,
+    617,
+    1453
+   ],
+   "raw_text": "PRATICA GESTITA DA T. Pedrazzini",
+   "normalized_value": "T. Pedrazzini",
+   "confidence": 0.737,
+   "extraction_method": "label_value ('pratica gestita da')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    814,
+    371,
+    1236,
+    414
+   ],
+   "raw_text": "Tecnica Mombelli SA",
+   "normalized_value": "Tecnica Mombelli SA",
+   "confidence": 0.878,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    914,
+    422,
+    1135,
+    452
+   ],
+   "raw_text": "Via Bellinzona 46",
+   "normalized_value": "Via Bellinzona 46",
+   "confidence": 0.566,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    915,
+    458,
+    1133,
+    494
+   ],
+   "raw_text": "CH-6928 Manno",
+   "normalized_value": "6928",
+   "confidence": 0.943,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    915,
+    458,
+    1133,
+    494
+   ],
+   "raw_text": "CH-6928 Manno",
+   "normalized_value": "Manno",
+   "confidence": 0.943,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    915,
+    458,
+    1133,
+    494
+   ],
+   "raw_text": "CH-6928 Manno",
+   "normalized_value": "CH",
+   "confidence": 0.943,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    440,
+    547,
+    1607,
+    583
+   ],
+   "raw_text": "Tel 012 230 81 58",
+   "normalized_value": "012 230 81 58",
+   "confidence": 0.751,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1533,
+    2647,
+    1893,
+    2677
+   ],
+   "raw_text": "CHE-036.818.831",
+   "normalized_value": "CHE-036.818.831",
+   "confidence": 0.759,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    662,
+    1983,
+    1105,
+    2014
+   ],
+   "raw_text": "8 . 1% 504 500.00 40' 864 . 50",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "504500.00",
+    "tax_amount": "864.50"
+   },
+   "confidence": 0.605,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1148,
+    1972,
+    1528,
+    2010
+   ],
+   "raw_text": "CH9O 3166 6636 4760 7768 5",
+   "normalized_value": "CH9031666636476077685",
+   "confidence": 0.951,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1150,
+    2174,
+    1618,
+    2214
+   ],
+   "raw_text": "86 26089 47985 08005 34920 45075",
+   "normalized_value": "862608947985080053492045075",
+   "confidence": 0.748,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    154,
+    2130,
+    740,
+    2173
+   ],
+   "raw_text": "Condizioni di pagamento: 30 giorni netto",
+   "normalized_value": "Condizioni di pagamento: 30 giorni netto",
+   "confidence": 0.801,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1149,
+    2007,
+    1419,
+    2046
+   ],
+   "raw_text": "Tecnica Mombelli SA",
+   "normalized_value": "Tecnica Mombelli SA",
+   "confidence": 0.999,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1153,
+    2277,
+    1331,
+    2309
+   ],
+   "raw_text": "Fattura 00017",
+   "normalized_value": "Fattura 00017",
+   "confidence": 0.995,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    650,
+    2030,
+    1118,
+    2490
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9031666636476077685",
+    "amount": null,
+    "currency": "CHF",
+    "reference": "862608947985080053492045075"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1217,
+    1894,
+    1877,
+    1927
+   ],
+   "raw_text": "SUBTOTALE 504 960.00",
+   "normalized_value": "504960.00",
+   "confidence": 0.814,
+   "extraction_method": "label_value ('subtotale')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1533,
+    2647,
+    1893,
+    2677
+   ],
+   "raw_text": "IDI/IVA: CHE-036.818.831 IVA",
+   "normalized_value": "36818.831",
+   "confidence": 0.759,
+   "extraction_method": "label_value ('iva')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-83e12e899b7e.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 31
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 18
+   }
+  ],
+  "unassigned_segments": 54
+ },
+ "raw_ocr": {
+  "id": "doc-83e12e899b7e",
+  "file": "doc-83e12e899b7e.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Tecnica Mombelli SA",
+     "Via Bellinzona 46",
+     "CH-6928 Manno",
+     "Tel 012 230 81 58 E-mail info@tecnica-mombelli com Sito www.tecnica-mombelli com",
+     "Tecnica Mombelli SA Via Bellinzona 46 - 6928 Manno",
+     "Elsinore Research AG",
+     "Alla c.a. contabilità fornitori",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Fattura",
+     "DATA EMISSIONE 19.04.24",
+     "SCADENZA 19.05.24",
+     "N. FATTURA 00017",
+     "Gentili Signori;",
+     "PRATICA GESTITA DA T. Pedrazzini",
+     "RIGA ARTICOLO ARTICOLO QTÀ UNITÀ PREZZO ALIQUOTA TOTALE CHF",
+     "CHF",
+     "TEC-455 Servomotore 1,5 kW 15 pz 700.00 8 . 1% 10' 500.00",
+     "2 TEC-639 Pannello touch 10 pollici 1'000 pz 485.00 8 . 1% 485'000.00",
+     "3 TEC-257 Modulo PLC 30 pz 300.00 8 . 1% 9'000.00",
+     "TEC-607 Manuale tecnico degli azionamenti 8 pz 57 50 2.6% 460.00",
+     "CASTELLETTO IVA SUBTOTALE 504 960.00",
+     "ALIQUOTA IMPONIBILE IMPOSTA IMPOSTA 40' 876 .46",
+     "8 . 1% 504 500.00 40' 864 . 50",
+     "2 . 6% 460.00 11 .96",
+     "Condizioni di pagamento: 30 giorni netto",
+     "Ringraziando per la fiducia; porgiamo distinti saluti.",
+     "Tecnica Mombelli SA Tel 012 230 81 58 IDI/IVA: CHE-036.818.831 IVA",
+     "Via Bellinzona 46 E-mail info@tecnica-mombelli com",
+     "6928 Manno Sito www tecnica-mombelli com"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 0.965,
+      "box": [
+       1855,
+       73,
+       1895,
+       102
+      ]
+     },
+     {
+      "text": "Tecnica Mombelli SA",
+      "conf": 0.878,
+      "box": [
+       814,
+       371,
+       1236,
+       414
+      ]
+     },
+     {
+      "text": "Via Bellinzona 46",
+      "conf": 0.566,
+      "box": [
+       914,
+       422,
+       1135,
+       452
+      ]
+     },
+     {
+      "text": "CH-6928 Manno",
+      "conf": 0.943,
+      "box": [
+       915,
+       458,
+       1133,
+       494
+      ]
+     },
+     {
+      "text": "Tel 012 230 81 58",
+      "conf": 0.992,
+      "box": [
+       440,
+       547,
+       665,
+       583
+      ]
+     },
+     {
+      "text": "E-mail info@tecnica-mombelli com",
+      "conf": 0.81,
+      "box": [
+       696,
+       547,
+       1156,
+       583
+      ]
+     },
+     {
+      "text": "Sito www.tecnica-mombelli com",
+      "conf": 0.751,
+      "box": [
+       1186,
+       547,
+       1607,
+       580
+      ]
+     },
+     {
+      "text": "Tecnica Mombelli SA",
+      "conf": 0.64,
+      "box": [
+       155,
+       674,
+       365,
+       701
+      ]
+     },
+     {
+      "text": "Via Bellinzona 46 - 6928 Manno",
+      "conf": 0.73,
+      "box": [
+       374,
+       674,
+       687,
+       701
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.958,
+      "box": [
+       155,
+       731,
+       481,
+       764
+      ]
+     },
+     {
+      "text": "Alla c.a. contabilità fornitori",
+      "conf": 0.989,
+      "box": [
+       154,
+       773,
+       553,
+       809
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.944,
+      "box": [
+       156,
+       812,
+       350,
+       848
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       154,
+       853,
+       379,
+       889
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 1.0,
+      "box": [
+       153,
+       1037,
+       364,
+       1091
+      ]
+     },
+     {
+      "text": "DATA EMISSIONE",
+      "conf": 0.991,
+      "box": [
+       154,
+       1146,
+       421,
+       1184
+      ]
+     },
+     {
+      "text": "19.04.24",
+      "conf": 0.929,
+      "box": [
+       451,
+       1148,
+       576,
+       1184
+      ]
+     },
+     {
+      "text": "SCADENZA",
+      "conf": 0.999,
+      "box": [
+       155,
+       1197,
+       328,
+       1230
+      ]
+     },
+     {
+      "text": "19.05.24",
+      "conf": 0.675,
+      "box": [
+       452,
+       1197,
+       575,
+       1230
+      ]
+     },
+     {
+      "text": "N. FATTURA",
+      "conf": 0.9,
+      "box": [
+       155,
+       1245,
+       337,
+       1278
+      ]
+     },
+     {
+      "text": "00017",
+      "conf": 0.959,
+      "box": [
+       454,
+       1247,
+       547,
+       1278
+      ]
+     },
+     {
+      "text": "Gentili Signori;",
+      "conf": 0.847,
+      "box": [
+       154,
+       1349,
+       366,
+       1391
+      ]
+     },
+     {
+      "text": "PRATICA GESTITA DA T. Pedrazzini",
+      "conf": 0.737,
+      "box": [
+       154,
+       1417,
+       617,
+       1453
+      ]
+     },
+     {
+      "text": "PREZZO",
+      "conf": 0.998,
+      "box": [
+       1376,
+       1502,
+       1494,
+       1538
+      ]
+     },
+     {
+      "text": "RIGA",
+      "conf": 0.998,
+      "box": [
+       171,
+       1523,
+       246,
+       1555
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.999,
+      "box": [
+       268,
+       1520,
+       421,
+       1556
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.999,
+      "box": [
+       442,
+       1520,
+       594,
+       1556
+      ]
+     },
+     {
+      "text": "QTÀ",
+      "conf": 0.999,
+      "box": [
+       1178,
+       1518,
+       1241,
+       1558
+      ]
+     },
+     {
+      "text": "UNITÀ",
+      "conf": 1.0,
+      "box": [
+       1262,
+       1516,
+       1355,
+       1556
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 0.999,
+      "box": [
+       1516,
+       1522,
+       1670,
+       1558
+      ]
+     },
+     {
+      "text": "TOTALE CHF",
+      "conf": 0.751,
+      "box": [
+       1689,
+       1522,
+       1880,
+       1558
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       1432,
+       1544,
+       1493,
+       1575
+      ]
+     },
+     {
+      "text": "TEC-455",
+      "conf": 0.963,
+      "box": [
+       266,
+       1607,
+       405,
+       1643
+      ]
+     },
+     {
+      "text": "Servomotore 1,5 kW",
+      "conf": 0.972,
+      "box": [
+       442,
+       1607,
+       729,
+       1643
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       1198,
+       1609,
+       1243,
+       1645
+      ]
+     },
+     {
+      "text": "pz",
+      "conf": 0.996,
+      "box": [
+       1265,
+       1615,
+       1306,
+       1644
+      ]
+     },
+     {
+      "text": "700.00",
+      "conf": 1.0,
+      "box": [
+       1376,
+       1609,
+       1494,
+       1645
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.612,
+      "box": [
+       1590,
+       1610,
+       1669,
+       1642
+      ]
+     },
+     {
+      "text": "10' 500.00",
+      "conf": 0.891,
+      "box": [
+       1710,
+       1609,
+       1883,
+       1645
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       172,
+       1675,
+       192,
+       1702
+      ]
+     },
+     {
+      "text": "TEC-639",
+      "conf": 1.0,
+      "box": [
+       269,
+       1674,
+       401,
+       1706
+      ]
+     },
+     {
+      "text": "Pannello touch 10 pollici",
+      "conf": 0.943,
+      "box": [
+       441,
+       1667,
+       794,
+       1716
+      ]
+     },
+     {
+      "text": "1'000",
+      "conf": 0.999,
+      "box": [
+       1144,
+       1674,
+       1240,
+       1706
+      ]
+     },
+     {
+      "text": "pz",
+      "conf": 0.994,
+      "box": [
+       1265,
+       1679,
+       1306,
+       1710
+      ]
+     },
+     {
+      "text": "485.00",
+      "conf": 1.0,
+      "box": [
+       1376,
+       1673,
+       1494,
+       1709
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.751,
+      "box": [
+       1590,
+       1674,
+       1669,
+       1706
+      ]
+     },
+     {
+      "text": "485'000.00",
+      "conf": 0.998,
+      "box": [
+       1692,
+       1673,
+       1883,
+       1709
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       172,
+       1739,
+       192,
+       1769
+      ]
+     },
+     {
+      "text": "TEC-257",
+      "conf": 1.0,
+      "box": [
+       269,
+       1738,
+       399,
+       1770
+      ]
+     },
+     {
+      "text": "Modulo PLC",
+      "conf": 0.594,
+      "box": [
+       442,
+       1737,
+       617,
+       1773
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 1.0,
+      "box": [
+       1197,
+       1740,
+       1242,
+       1772
+      ]
+     },
+     {
+      "text": "pz",
+      "conf": 0.955,
+      "box": [
+       1265,
+       1743,
+       1306,
+       1774
+      ]
+     },
+     {
+      "text": "300.00",
+      "conf": 0.999,
+      "box": [
+       1377,
+       1740,
+       1493,
+       1772
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.368,
+      "box": [
+       1590,
+       1740,
+       1669,
+       1772
+      ]
+     },
+     {
+      "text": "9'000.00",
+      "conf": 0.747,
+      "box": [
+       1728,
+       1737,
+       1883,
+       1775
+      ]
+     },
+     {
+      "text": "TEC-607",
+      "conf": 0.965,
+      "box": [
+       269,
+       1804,
+       401,
+       1834
+      ]
+     },
+     {
+      "text": "Manuale tecnico degli azionamenti",
+      "conf": 0.993,
+      "box": [
+       442,
+       1801,
+       939,
+       1844
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.483,
+      "box": [
+       1218,
+       1805,
+       1239,
+       1835
+      ]
+     },
+     {
+      "text": "pz",
+      "conf": 0.745,
+      "box": [
+       1263,
+       1809,
+       1304,
+       1838
+      ]
+     },
+     {
+      "text": "57",
+      "conf": 1.0,
+      "box": [
+       1396,
+       1804,
+       1438,
+       1836
+      ]
+     },
+     {
+      "text": "50",
+      "conf": 1.0,
+      "box": [
+       1449,
+       1803,
+       1494,
+       1839
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.99,
+      "box": [
+       1586,
+       1803,
+       1672,
+       1839
+      ]
+     },
+     {
+      "text": "460.00",
+      "conf": 0.714,
+      "box": [
+       1765,
+       1803,
+       1883,
+       1839
+      ]
+     },
+     {
+      "text": "CASTELLETTO IVA",
+      "conf": 0.874,
+      "box": [
+       578,
+       1882,
+       819,
+       1914
+      ]
+     },
+     {
+      "text": "SUBTOTALE",
+      "conf": 0.814,
+      "box": [
+       1217,
+       1894,
+       1388,
+       1927
+      ]
+     },
+     {
+      "text": "504",
+      "conf": 1.0,
+      "box": [
+       1688,
+       1894,
+       1749,
+       1927
+      ]
+     },
+     {
+      "text": "960.00",
+      "conf": 0.999,
+      "box": [
+       1759,
+       1894,
+       1877,
+       1927
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 1.0,
+      "box": [
+       601,
+       1937,
+       730,
+       1966
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 1.0,
+      "box": [
+       765,
+       1937,
+       924,
+       1966
+      ]
+     },
+     {
+      "text": "IMPOSTA",
+      "conf": 0.933,
+      "box": [
+       989,
+       1937,
+       1105,
+       1968
+      ]
+     },
+     {
+      "text": "IMPOSTA",
+      "conf": 1.0,
+      "box": [
+       1217,
+       1951,
+       1349,
+       1982
+      ]
+     },
+     {
+      "text": "40' 876 .46",
+      "conf": 0.991,
+      "box": [
+       1704,
+       1951,
+       1875,
+       1984
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.605,
+      "box": [
+       662,
+       1985,
+       730,
+       2012
+      ]
+     },
+     {
+      "text": "504",
+      "conf": 1.0,
+      "box": [
+       765,
+       1983,
+       817,
+       2012
+      ]
+     },
+     {
+      "text": "500.00",
+      "conf": 0.999,
+      "box": [
+       827,
+       1983,
+       927,
+       2014
+      ]
+     },
+     {
+      "text": "40' 864 . 50",
+      "conf": 0.677,
+      "box": [
+       959,
+       1983,
+       1105,
+       2014
+      ]
+     },
+     {
+      "text": "2 . 6%",
+      "conf": 0.411,
+      "box": [
+       662,
+       2028,
+       730,
+       2057
+      ]
+     },
+     {
+      "text": "460.00",
+      "conf": 0.999,
+      "box": [
+       827,
+       2028,
+       924,
+       2057
+      ]
+     },
+     {
+      "text": "11 .96",
+      "conf": 0.976,
+      "box": [
+       1021,
+       2028,
+       1103,
+       2057
+      ]
+     },
+     {
+      "text": "Condizioni di pagamento: 30 giorni netto",
+      "conf": 0.801,
+      "box": [
+       154,
+       2130,
+       740,
+       2173
+      ]
+     },
+     {
+      "text": "Ringraziando per la fiducia; porgiamo distinti saluti.",
+      "conf": 0.74,
+      "box": [
+       154,
+       2209,
+       885,
+       2253
+      ]
+     },
+     {
+      "text": "Tecnica Mombelli SA",
+      "conf": 0.724,
+      "box": [
+       155,
+       2647,
+       408,
+       2677
+      ]
+     },
+     {
+      "text": "Tel 012 230 81 58",
+      "conf": 0.532,
+      "box": [
+       754,
+       2647,
+       966,
+       2677
+      ]
+     },
+     {
+      "text": "IDI/IVA: CHE-036.818.831 IVA",
+      "conf": 0.759,
+      "box": [
+       1533,
+       2647,
+       1893,
+       2677
+      ]
+     },
+     {
+      "text": "Via Bellinzona 46",
+      "conf": 0.999,
+      "box": [
+       155,
+       2682,
+       367,
+       2711
+      ]
+     },
+     {
+      "text": "E-mail info@tecnica-mombelli com",
+      "conf": 0.912,
+      "box": [
+       753,
+       2678,
+       1193,
+       2715
+      ]
+     },
+     {
+      "text": "6928 Manno",
+      "conf": 0.625,
+      "box": [
+       155,
+       2714,
+       312,
+       2743
+      ]
+     },
+     {
+      "text": "Sito www tecnica-mombelli com",
+      "conf": 0.57,
+      "box": [
+       754,
+       2714,
+       1155,
+       2745
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Ricevuta Sezione pagamento Conto / Pagabile a",
+     "CH9O 3166 6636 4760 7768 5",
+     "Conto / Pagabile a Tecnica Mombelli SA",
+     "CH9O 3166 6636 4760 7768 5 Via Bellinzona 46",
+     "Tecnica Mombelli SA CH-6928 Manno",
+     "Via Bellinzona 46",
+     "CH-6928 Manno Riferimento",
+     "86 26089 47985 08005 34920 45075",
+     "Riferimento",
+     "86 26089 47985 08005 34920 45075 Informazioni supplementari",
+     "Pagabile da Fattura 00017",
+     "Elsinore Research AG",
+     "Austrasse 39 Pagabile da",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Valuta Importo Valuta Importo",
+     "CHF CHF",
+     "Punto di accettazione"
+    ],
+    "words": [
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.998,
+      "box": [
+       644,
+       1941,
+       971,
+       1992
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.965,
+      "box": [
+       1148,
+       1941,
+       1373,
+       1978
+      ]
+     },
+     {
+      "text": "Ricevuta",
+      "conf": 1.0,
+      "box": [
+       35,
+       1959,
+       185,
+       1997
+      ]
+     },
+     {
+      "text": "CH9O 3166 6636 4760 7768 5",
+      "conf": 0.951,
+      "box": [
+       1148,
+       1972,
+       1528,
+       2010
+      ]
+     },
+     {
+      "text": "Conto /",
+      "conf": 0.989,
+      "box": [
+       36,
+       2015,
+       120,
+       2041
+      ]
+     },
+     {
+      "text": "Pagabile a",
+      "conf": 0.999,
+      "box": [
+       118,
+       2012,
+       237,
+       2045
+      ]
+     },
+     {
+      "text": "Tecnica Mombelli SA",
+      "conf": 0.999,
+      "box": [
+       1149,
+       2007,
+       1419,
+       2046
+      ]
+     },
+     {
+      "text": "CH9O 3166 6636 4760 7768 5",
+      "conf": 0.867,
+      "box": [
+       38,
+       2041,
+       418,
+       2079
+      ]
+     },
+     {
+      "text": "Via Bellinzona 46",
+      "conf": 0.996,
+      "box": [
+       1150,
+       2043,
+       1373,
+       2079
+      ]
+     },
+     {
+      "text": "Tecnica Mombelli SA",
+      "conf": 0.944,
+      "box": [
+       38,
+       2075,
+       306,
+       2111
+      ]
+     },
+     {
+      "text": "CH-6928 Manno",
+      "conf": 0.933,
+      "box": [
+       1149,
+       2078,
+       1362,
+       2114
+      ]
+     },
+     {
+      "text": "Via Bellinzona 46",
+      "conf": 0.95,
+      "box": [
+       39,
+       2113,
+       262,
+       2144
+      ]
+     },
+     {
+      "text": "CH-6928 Manno",
+      "conf": 0.852,
+      "box": [
+       39,
+       2149,
+       248,
+       2181
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 1.0,
+      "box": [
+       1151,
+       2147,
+       1297,
+       2176
+      ]
+     },
+     {
+      "text": "86 26089 47985 08005 34920 45075",
+      "conf": 0.748,
+      "box": [
+       1150,
+       2174,
+       1618,
+       2214
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 1.0,
+      "box": [
+       39,
+       2197,
+       171,
+       2224
+      ]
+     },
+     {
+      "text": "86 26089 47985 08005 34920 45075",
+      "conf": 0.886,
+      "box": [
+       40,
+       2219,
+       503,
+       2262
+      ]
+     },
+     {
+      "text": "Informazioni",
+      "conf": 0.986,
+      "box": [
+       1151,
+       2245,
+       1308,
+       2274
+      ]
+     },
+     {
+      "text": "supplementari",
+      "conf": 0.978,
+      "box": [
+       1307,
+       2236,
+       1489,
+       2280
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.959,
+      "box": [
+       39,
+       2273,
+       172,
+       2309
+      ]
+     },
+     {
+      "text": "Fattura 00017",
+      "conf": 0.995,
+      "box": [
+       1153,
+       2277,
+       1331,
+       2309
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.993,
+      "box": [
+       42,
+       2301,
+       325,
+       2337
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.911,
+      "box": [
+       43,
+       2341,
+       212,
+       2373
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.936,
+      "box": [
+       1154,
+       2341,
+       1302,
+       2380
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.855,
+      "box": [
+       43,
+       2374,
+       239,
+       2407
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.89,
+      "box": [
+       1155,
+       2372,
+       1437,
+       2410
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1158,
+       2410,
+       1326,
+       2441
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.999,
+      "box": [
+       1157,
+       2443,
+       1353,
+       2479
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       45,
+       2577,
+       120,
+       2603
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.999,
+      "box": [
+       162,
+       2577,
+       253,
+       2603
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 0.658,
+      "box": [
+       655,
+       2565,
+       739,
+       2592
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.999,
+      "box": [
+       772,
+       2565,
+       874,
+       2594
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.997,
+      "box": [
+       48,
+       2622,
+       111,
+       2651
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       658,
+       2613,
+       721,
+       2642
+      ]
+     },
+     {
+      "text": "Punto di accettazione",
+      "conf": 0.969,
+      "box": [
+       331,
+       2706,
+       568,
+       2736
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

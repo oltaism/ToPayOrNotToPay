@@ -1,0 +1,1023 @@
+{
+ "document": {
+  "id": "doc-14c7344968ad",
+  "file": "doc-14c7344968ad.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 3,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0036/2026",
+  "issue_date": null,
+  "due_date": "2026-05-21",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": "93029",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Donau Getränke GmbH",
+  "address": {
+   "street": "Stadtstraße 14",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+43 865 116286",
+  "email": "info@donau-getraenke.at",
+  "website": "www.donau-getraenke.at",
+  "vat_id": "CHE-950.279.642",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "22832.81",
+   "tax_amount": "593.65"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "593.65",
+  "total_including_tax": "23344.31",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "AT816740867747012926",
+  "bic": "OXVNATED",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "46323-1",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "47513-6",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "21802-3",
+   "date": null
+  },
+  {
+   "type": "customer_reference",
+   "number": "4540275033",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefon +43 865 116286",
+   "page": 1,
+   "bbox": [
+    1539,
+    261,
+    1926,
+    280
+   ]
+  },
+  {
+   "category": "other",
+   "text": "D o n a u G e t r ä n k e",
+   "page": 1,
+   "bbox": [
+    303,
+    328,
+    679,
+    367
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Donau Getränke GmbH · Stadtstraße 14 · 1100 Wien",
+   "page": 1,
+   "bbox": [
+    138,
+    553,
+    802,
+    569
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen berechnen wir Ihnen:",
+   "page": 1,
+   "bbox": [
+    139,
+    1246,
+    1119,
+    1274
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22. April 2026 · Lieferschein 46323-1",
+   "page": 1,
+   "bbox": [
+    154,
+    1655,
+    735,
+    1677
+   ]
+  },
+  {
+   "category": "other",
+   "text": "20. April 2026 · Lieferschein 47513-6",
+   "page": 1,
+   "bbox": [
+    154,
+    1825,
+    735,
+    1848
+   ]
+  },
+  {
+   "category": "other",
+   "text": "11. April 2026 · Lieferschein 21802-3",
+   "page": 1,
+   "bbox": [
+    155,
+    1996,
+    735,
+    2019
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17. April 2026 · Lieferschein 45373-3",
+   "page": 1,
+   "bbox": [
+    155,
+    2167,
+    735,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13. April 2026 · Lieferschein 47058-3",
+   "page": 1,
+   "bbox": [
+    155,
+    2338,
+    735,
+    2360
+   ]
+  },
+  {
+   "category": "other",
+   "text": "AT81 6740 8677 4701 2926",
+   "page": 1,
+   "bbox": [
+    833,
+    2611,
+    1206,
+    2627
+   ]
+  },
+  {
+   "category": "other",
+   "text": "16. April 2026 · Lieferschein 57150-6",
+   "page": 2,
+   "bbox": [
+    155,
+    408,
+    735,
+    431
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22. April 2026 · Lieferschein 71569-1",
+   "page": 2,
+   "bbox": [
+    154,
+    579,
+    735,
+    602
+   ]
+  },
+  {
+   "category": "other",
+   "text": "12. April 2026 · Lieferschein 68433-2",
+   "page": 2,
+   "bbox": [
+    155,
+    750,
+    735,
+    773
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15. April 2026 · Lieferschein 67904-0",
+   "page": 2,
+   "bbox": [
+    155,
+    921,
+    735,
+    944
+   ]
+  },
+  {
+   "category": "other",
+   "text": "12. April 2026 · Lieferschein 54149-3",
+   "page": 2,
+   "bbox": [
+    155,
+    1091,
+    735,
+    1114
+   ]
+  },
+  {
+   "category": "other",
+   "text": "11. April 2026 · Lieferschein 28282-0",
+   "page": 2,
+   "bbox": [
+    155,
+    1262,
+    735,
+    1285
+   ]
+  },
+  {
+   "category": "other",
+   "text": "12. April 2026 · Lieferschein 63353-2",
+   "page": 2,
+   "bbox": [
+    155,
+    1433,
+    735,
+    1456
+   ]
+  },
+  {
+   "category": "other",
+   "text": "11. April 2026 · Lieferschein 61988-6",
+   "page": 2,
+   "bbox": [
+    155,
+    1604,
+    735,
+    1627
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17. April 2026 · Lieferschein 79528-4",
+   "page": 2,
+   "bbox": [
+    155,
+    1775,
+    736,
+    1797
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15. April 2026 · Lieferschein 19504-4",
+   "page": 2,
+   "bbox": [
+    155,
+    1945,
+    736,
+    1968
+   ]
+  },
+  {
+   "category": "other",
+   "text": "10. April 2026 · Lieferschein 76019-8",
+   "page": 2,
+   "bbox": [
+    155,
+    2116,
+    735,
+    2139
+   ]
+  },
+  {
+   "category": "other",
+   "text": "21. April 2026 · Lieferschein 94413-0",
+   "page": 2,
+   "bbox": [
+    154,
+    2287,
+    735,
+    2310
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mineralwasser 6 x 1.5 l",
+   "page": 2,
+   "bbox": [
+    508,
+    2369,
+    961,
+    2392
+   ]
+  },
+  {
+   "category": "other",
+   "text": "10. April 2026 · Lieferschein 51167-8",
+   "page": 2,
+   "bbox": [
+    155,
+    2458,
+    735,
+    2480
+   ]
+  },
+  {
+   "category": "other",
+   "text": "12. April 2026 · Lieferschein 48288-9",
+   "page": 3,
+   "bbox": [
+    155,
+    499,
+    735,
+    522
+   ]
+  },
+  {
+   "category": "other",
+   "text": "16. April 2026 · Lieferschein 44839-7",
+   "page": 3,
+   "bbox": [
+    155,
+    670,
+    735,
+    692
+   ]
+  },
+  {
+   "category": "other",
+   "text": "18. April 2026 · Lieferschein 74086-8",
+   "page": 3,
+   "bbox": [
+    155,
+    840,
+    735,
+    863
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15. April 2026 · Lieferschein 23382-0",
+   "page": 3,
+   "bbox": [
+    155,
+    1011,
+    735,
+    1034
+   ]
+  },
+  {
+   "category": "other",
+   "text": "14. April 2026 · Lieferschein 47872-5",
+   "page": 3,
+   "bbox": [
+    155,
+    1182,
+    735,
+    1205
+   ]
+  },
+  {
+   "category": "other",
+   "text": "11. April 2026 · Lieferschein 88398-5",
+   "page": 3,
+   "bbox": [
+    155,
+    1353,
+    735,
+    1376
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A = USt. 8,1 %",
+   "page": 3,
+   "bbox": [
+    137,
+    1445,
+    358,
+    1464
+   ]
+  },
+  {
+   "category": "other",
+   "text": "B = USt. 2,6 %",
+   "page": 3,
+   "bbox": [
+    409,
+    1445,
+    629,
+    1464
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country AT"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    138,
+    618,
+    532,
+    641
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    138,
+    670,
+    353,
+    698
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    137,
+    723,
+    372,
+    743
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    140,
+    773,
+    333,
+    794
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    140,
+    773,
+    333,
+    794
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    140,
+    823,
+    273,
+    846
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    698,
+    1135,
+    1088,
+    1164
+   ],
+   "raw_text": "Beleg-Nr. 0036/2026",
+   "normalized_value": "0036/2026",
+   "confidence": null,
+   "extraction_method": "label_value ('beleg-nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 3,
+   "bbox": [
+    138,
+    1792,
+    629,
+    1821
+   ],
+   "raw_text": "Fälligkeit : 21. Mai 2026",
+   "normalized_value": "2026-05-21",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('falligkeit')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    805,
+    1085,
+    1180,
+    1107
+   ],
+   "raw_text": "Kundennummer 93029",
+   "normalized_value": "93029",
+   "confidence": null,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    154,
+    1655,
+    735,
+    1677
+   ],
+   "raw_text": "46323-1",
+   "normalized_value": "46323-1",
+   "confidence": null,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    154,
+    1825,
+    735,
+    1848
+   ],
+   "raw_text": "47513-6",
+   "normalized_value": "47513-6",
+   "confidence": null,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    155,
+    1996,
+    735,
+    2019
+   ],
+   "raw_text": "21802-3",
+   "normalized_value": "21802-3",
+   "confidence": null,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    140,
+    1136,
+    634,
+    1158
+   ],
+   "raw_text": "4540275033",
+   "normalized_value": "4540275033",
+   "confidence": null,
+   "extraction_method": "label_value ('ihre referenz')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    956,
+    269,
+    1391,
+    301
+   ],
+   "raw_text": "Donau Getränke GmbH",
+   "normalized_value": "Donau Getränke GmbH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    957,
+    330,
+    1201,
+    349
+   ],
+   "raw_text": "Stadtstraße 14",
+   "normalized_value": "Stadtstraße 14",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1539,
+    261,
+    1926,
+    280
+   ],
+   "raw_text": "Telefon +43 865 116286",
+   "normalized_value": "+43 865 116286",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1431,
+    306,
+    1927,
+    332
+   ],
+   "raw_text": "info@donau-getraenke.at",
+   "normalized_value": "info@donau-getraenke.at",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1537,
+    353,
+    1927,
+    378
+   ],
+   "raw_text": "www.donau-getraenke.at",
+   "normalized_value": "www.donau-getraenke.at",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1298,
+    2611,
+    1607,
+    2627
+   ],
+   "raw_text": "CHE-950.279.642",
+   "normalized_value": "CHE-950.279.642",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 3,
+   "bbox": [
+    561,
+    1629,
+    1138,
+    1650
+   ],
+   "raw_text": "2,6 % 22.832,81 593,65",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "22832.81",
+    "tax_amount": "593.65"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    833,
+    2611,
+    1206,
+    2627
+   ],
+   "raw_text": "AT81 6740 8677 4701 2926",
+   "normalized_value": "AT816740867747012926",
+   "confidence": null,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    834,
+    2645,
+    1040,
+    2661
+   ],
+   "raw_text": "BIC : OXVNATED",
+   "normalized_value": "OXVNATED",
+   "confidence": null,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 3,
+   "bbox": [
+    1242,
+    1524,
+    1926,
+    1550
+   ],
+   "raw_text": "Total exkl. USt. 23.344,31",
+   "normalized_value": "23344.31",
+   "confidence": null,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "593.65",
+   "confidence": null,
+   "extraction_method": "sum of tax_summary"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-14c7344968ad.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 39
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 35
+   },
+   {
+    "page": 3,
+    "source": "text_layer",
+    "rows": 29
+   }
+  ],
+  "unassigned_segments": 317
+ },
+ "raw_ocr": {
+  "id": "doc-14c7344968ad",
+  "file": "doc-14c7344968ad.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Donau Getränke GmbH",
+     "Stadtstraße 14",
+     "1100 Wien",
+     "Österreich",
+     "Telefon +43 865 116286",
+     "Mail info@donau-getraenke.at",
+     "www.donau-getraenke.at",
+     "Donau Getränke GmbH · Stadtstraße 14 · 1100 Wien",
+     "Elsinore Research AG",
+     "Buchhaltung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Rechnung",
+     "Ausstellungsdatum 1. Mai 2026 · Kundennummer 93029 · Geliefert am 22. April 2026 · ",
+     "Ihre Referenz 4540275033 · Beleg-Nr. 0036/2026",
+     "Für die erbrachten Leistungen berechnen wir Ihnen:",
+     "Position Code Artikelbezeichnung Anzahl Stückpreis",
+     "USt.-",
+     "Satz",
+     "Gesamtpreis",
+     "1 DON-729 Orangensaft frisch gepresst 1,00 l 5,15 B 5,15 €",
+     "2 DON-978 Früchtekorb Büro 2,00 Stk 35,50 B 71,00 €",
+     "22. April 2026 · Lieferschein 46323-1",
+     "3 DON-978 Früchtekorb Büro 4,00 Stk 35,50 B 142,00 €",
+     "20. April 2026 · Lieferschein 47513-6",
+     "4 DON-978 Früchtekorb Büro 100,00 Stk 35,50 B 3.550,00 €",
+     "11. April 2026 · Lieferschein 21802-3",
+     "5 DON-978 Früchtekorb Büro 10,00 Stk 35,50 B 355,00 €",
+     "17. April 2026 · Lieferschein 45373-3",
+     "6 DON-344 Sandwichplatte, 20 Stück 60,00 Stk 62,00 B 3.720,00 €",
+     "13. April 2026 · Lieferschein 47058-3",
+     "7 DON-344 Sandwichplatte, 20 Stück 2,00 Stk 62,00 B 124,00 €",
+     "Donau Getränke",
+     "1/3",
+     "Donau Getränke GmbH",
+     "Stadtstraße 14",
+     "1100 Wien",
+     "Telefon +43 865",
+     "116286",
+     "Mail info@donau\u0002getraenke.at",
+     "www.donau\u0002getraenke.at",
+     "Konto/IBAN: ",
+     "AT81 6740 8677 4701 2926",
+     "BIC: OXVNATED",
+     "UID (CH): ",
+     "CHE-950.279.642 MWST",
+     "USt-IdNr.",
+     "ATU49467241",
+     "Firmenbuch FN",
+     "351305F"
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "Position Code Artikelbezeichnung Anzahl Stückpreis",
+     "USt.-",
+     "Satz",
+     "Gesamtpreis",
+     "16. April 2026 · Lieferschein 57150-6",
+     "8 DON-383 Gipfeli, 50 Stück 150,00 Stk 52,00 B 7.800,00 €",
+     "22. April 2026 · Lieferschein 71569-1",
+     "9 DON-383 Gipfeli, 50 Stück 30,00 Stk 52,00 B 1.560,00 €",
+     "12. April 2026 · Lieferschein 68433-2",
+     "10 DON-383 Gipfeli, 50 Stück 3,00 Stk 52,00 B 156,00 €",
+     "15. April 2026 · Lieferschein 67904-0",
+     "11 DON-591 Frischgemüse Saisonmix 400,00 kg 5,20 B 2.080,00 €",
+     "12. April 2026 · Lieferschein 54149-3",
+     "12 DON-591 Frischgemüse Saisonmix 4,80 kg 5,20 B 24,96 €",
+     "11. April 2026 · Lieferschein 28282-0",
+     "13 DON-591 Frischgemüse Saisonmix 0,50 kg 5,20 B 2,60 €",
+     "12. April 2026 · Lieferschein 63353-2",
+     "14 DON-591 Frischgemüse Saisonmix 0,50 kg 5,20 B 2,60 €",
+     "11. April 2026 · Lieferschein 61988-6",
+     "15 DON-963 Kaffeebohnen 1 kg 6,00 Stk 28,00 B 168,00 €",
+     "17. April 2026 · Lieferschein 79528-4",
+     "16 DON-963 Kaffeebohnen 1 kg 2,00 Stk 28,00 B 56,00 €",
+     "15. April 2026 · Lieferschein 19504-4",
+     "17 DON-963 Kaffeebohnen 1 kg 30,00 Stk 28,00 B 840,00 €",
+     "10. April 2026 · Lieferschein 76019-8",
+     "18 DON-963 Kaffeebohnen 1 kg 4,00 Stk 28,00 B 112,00 €",
+     "21. April 2026 · Lieferschein 94413-0",
+     "19 DON-983 Mineralwasser 6 x 1.5 l 5,00 Stk 20,50 B 102,50 €",
+     "10. April 2026 · Lieferschein 51167-8",
+     "2/3",
+     "Donau Getränke GmbH",
+     "Stadtstraße 14",
+     "1100 Wien",
+     "Telefon +43 865",
+     "116286",
+     "Mail info@donau\u0002getraenke.at",
+     "www.donau\u0002getraenke.at",
+     "Konto/IBAN: ",
+     "AT81 6740 8677 4701 2926",
+     "BIC: OXVNATED",
+     "UID (CH): ",
+     "CHE-950.279.642 MWST",
+     "USt-IdNr.",
+     "ATU49467241",
+     "Firmenbuch FN",
+     "351305F"
+    ],
+    "words": []
+   },
+   {
+    "page": 3,
+    "source": "text_layer",
+    "lines": [
+     "Position Code Artikelbezeichnung Anzahl Stückpreis",
+     "USt.-",
+     "Satz",
+     "Gesamtpreis",
+     "20 DON-983 Mineralwasser 6 x 1.5 l 12,00 Stk 20,50 B 246,00 €",
+     "12. April 2026 · Lieferschein 48288-9",
+     "21 DON-506 Gruyère AOP 48,75 kg 28,00 B 1.365,00 €",
+     "16. April 2026 · Lieferschein 44839-7",
+     "22 DON-506 Gruyère AOP 12,50 kg 28,00 B 350,00 €",
+     "18. April 2026 · Lieferschein 74086-8",
+     "23 DON-652 Servicepersonal Anlass 6,00 Std. 46,50 A 279,00 €",
+     "15. April 2026 · Lieferschein 23382-0",
+     "24 DON-652 Servicepersonal Anlass 2,50 Std. 46,50 A 116,25 €",
+     "14. April 2026 · Lieferschein 47872-5",
+     "25 DON-652 Servicepersonal Anlass 2,50 Std. 46,50 A 116,25 €",
+     "11. April 2026 · Lieferschein 88398-5",
+     "A = USt. 8,1 % B = USt. 2,6 %",
+     "Steuerbeträge",
+     "USt.-Satz Bemessungsgrundlage USt.",
+     "2,6 % 22.832,81 593,65",
+     "8,1 % 511,50 41,43",
+     "Total exkl. USt. 23.344,31",
+     "USt. 635,08",
+     "Summe brutto 23.979,39 €",
+     "Fälligkeit: 21. Mai 2026",
+     "3/3",
+     "Donau Getränke GmbH",
+     "Stadtstraße 14",
+     "1100 Wien",
+     "Telefon +43 865",
+     "116286",
+     "Mail info@donau\u0002getraenke.at",
+     "www.donau\u0002getraenke.at",
+     "Konto/IBAN: ",
+     "AT81 6740 8677 4701 2926",
+     "BIC: OXVNATED",
+     "UID (CH): ",
+     "CHE-950.279.642 MWST",
+     "USt-IdNr.",
+     "ATU49467241",
+     "Firmenbuch FN",
+     "351305F"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

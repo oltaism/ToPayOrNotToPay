@@ -1,0 +1,5394 @@
+{
+ "document": {
+  "id": "doc-5bb85f136149",
+  "file": "doc-5bb85f136149.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00096",
+  "issue_date": "2026-02-17",
+  "due_date": "2026-02-17",
+  "order_date": "2026-01-10",
+  "delivery_date": null,
+  "currency": null,
+  "customer_account_number": "C62962",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Shannon Telecom Ltd",
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+353 (0)82 945 1276",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-852.984.923",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "2314482",
+     "date": "2026-01-13"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "4144801",
+     "date": "2026-01-06"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "SHA-772",
+   "description": "EU roaming charges 1 LS",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "26.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "26.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "7371907",
+     "date": "2026-01-08"
+    }
+   ]
+  },
+  {
+   "line_number": "128",
+   "product_code": "SHA-956",
+   "description": "GB smartphone",
+   "quantity": "1",
+   "unit": "pc",
+   "unit_price": "525.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "525.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "8909561",
+     "date": "2026-01-10"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-956",
+   "description": "5 128 GB smartphone",
+   "quantity": "10",
+   "unit": "pc",
+   "unit_price": "525.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "5250.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "8384115",
+     "date": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-671",
+   "description": "Machine IoT data SIM (s)",
+   "quantity": "6",
+   "unit": "month",
+   "unit_price": "6.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "36.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "6970181",
+     "date": "2026-01-13"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-671",
+   "description": "Machine IoT data SIM (s)",
+   "quantity": "3",
+   "unit": "month",
+   "unit_price": "6.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "18.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "4142480",
+     "date": "2026-01-10"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "8 10 Gbitls fibre internet (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "6032677",
+     "date": "2026-01-14"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "9 10 Gbitls fibre internet (s)",
+   "quantity": "6",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2100.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "2830610",
+     "date": "2026-01-12"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "10 10 Gbitls fibre internet (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "4484355",
+     "date": "2026-01-04"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "11 10 Gbitls fibre internet (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "WWW.shannon-telecom ie UID (CH): CHE",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "852984.923",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "3214208",
+     "date": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "12 10 Gbitls fibre internet (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "9784915",
+     "date": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "13 10 Gbitls fibre internet (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "6025488",
+     "date": "2026-01-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "14 10 Gbitls fibre internet (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "3755257",
+     "date": "2026-01-07"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "SHA-547",
+   "description": "15 10 Gbitls fibre internet (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "350.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "350.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "2448704",
+     "date": "2026-01-11"
+    }
+   ]
+  },
+  {
+   "line_number": "16",
+   "product_code": "SHA-341",
+   "description": "SIP trunk landline telephony (s)",
+   "quantity": "2",
+   "unit": "month",
+   "unit_price": "57.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "115.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "6995991",
+     "date": "2026-01-04"
+    }
+   ]
+  },
+  {
+   "line_number": "17",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "425.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "3122174",
+     "date": "2026-01-12"
+    }
+   ]
+  },
+  {
+   "line_number": "18",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "425.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "3837642",
+     "date": "2026-01-14"
+    }
+   ]
+  },
+  {
+   "line_number": "19",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "3",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1275.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "3796660",
+     "date": "2026-01-14"
+    }
+   ]
+  },
+  {
+   "line_number": "20",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "3",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1275.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "3021978",
+     "date": "2026-01-03"
+    }
+   ]
+  },
+  {
+   "line_number": "21",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "425.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "9415630",
+     "date": "2026-01-04"
+    }
+   ]
+  },
+  {
+   "line_number": "22",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "12",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "5100.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "1322684",
+     "date": "2026-01-04"
+    }
+   ]
+  },
+  {
+   "line_number": "23",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "6",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2550.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "2985250",
+     "date": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "line_number": "24",
+   "product_code": "SHA-178",
+   "description": "Site-to-site VPN (s)",
+   "quantity": "1",
+   "unit": "month",
+   "unit_price": "425.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "425.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "2060348",
+     "date": "2026-01-07"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "22473.50",
+   "tax_amount": "1820.35"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "22473.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "22473.50",
+  "total_including_tax": "24293.85",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Payment terms: 30 days net",
+  "iban": null,
+  "bic": "KCNOIEVG",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "2314482",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "4144801",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "7371907",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel. +353 (0)82 945 1276",
+   "page": 1,
+   "bbox": [
+    207,
+    241,
+    526,
+    279
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Shannon Telecom Ltd 114 Church Street - Limerick V94 T9PX",
+   "page": 1,
+   "bbox": [
+    203,
+    475,
+    838,
+    509
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We are pleased to invoice you for the following:",
+   "page": 1,
+   "bbox": [
+    199,
+    1085,
+    898,
+    1138
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Shannon Telecom Ltd 114 Church Street . Limerick V94 T9PX Tel. 353 (0)82 945 1276 Email accounts@shannon-telecom ie",
+   "page": 1,
+   "bbox": [
+    249,
+    2609,
+    1808,
+    2658
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 30 days net",
+   "page": 2,
+   "bbox": [
+    179,
+    2236,
+    586,
+    2287
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 2,
+   "bbox": [
+    183,
+    2407,
+    611,
+    2457
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Shannon Telecom Lrd 114 Church Street Limerick V94 T9PX Tel. +353 (0)82 945 1276 Email accounts@shannon-telecom ie",
+   "page": 2,
+   "bbox": [
+    251,
+    2634,
+    1814,
+    2673
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email accounts@shannon-telecom ie"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 22473.50 + tax 22473.50 = 44947.00, the invoice shows 24293.85",
+    "candidates": [
+     "24293.85",
+     "44947.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 25 line amounts add up to 875458.423, the subtotal shows 22473.50",
+    "candidates": [
+     "22473.50",
+     "875458.423"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 1820.35, the tax total shows 22473.50",
+    "candidates": [
+     "22473.50",
+     "1820.35"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    202,
+    529,
+    544,
+    569
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    204,
+    567,
+    542,
+    610
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    201,
+    603,
+    393,
+    641
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    202,
+    638,
+    366,
+    676
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    202,
+    638,
+    366,
+    676
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    195,
+    828,
+    557,
+    894
+   ],
+   "raw_text": "Invoice 00096",
+   "normalized_value": "00096",
+   "confidence": 0.989,
+   "extraction_method": "label_value ('invoice')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    782,
+    948,
+    1126,
+    989
+   ],
+   "raw_text": "Due date 17/02/2026",
+   "normalized_value": "2026-02-17",
+   "confidence": 0.989,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    782,
+    948,
+    1126,
+    989
+   ],
+   "raw_text": "Due date 17/02/2026",
+   "normalized_value": "2026-02-17",
+   "confidence": 0.989,
+   "extraction_method": "label_value:date_dmy ('due date')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    194,
+    1149,
+    1742,
+    1208
+   ],
+   "raw_text": "Customer number C62962 Ordered on 10/01/2026 Your contact J. Quinn Billing period 01/12/2025 31/12/2025",
+   "normalized_value": "2026-01-10",
+   "confidence": 0.661,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    194,
+    1149,
+    1742,
+    1208
+   ],
+   "raw_text": "Customer number C62962 Ordered on 10/01/2026 Your contact J. Quinn Billing period 01/12/2025 31/12/2025",
+   "normalized_value": "C62962",
+   "confidence": 0.661,
+   "extraction_method": "label_value ('customer number')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    209,
+    1367,
+    615,
+    1404
+   ],
+   "raw_text": "2314482",
+   "normalized_value": "2314482",
+   "confidence": 0.809,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    207,
+    1488,
+    612,
+    1527
+   ],
+   "raw_text": "4144801",
+   "normalized_value": "4144801",
+   "confidence": 0.748,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    206,
+    1611,
+    610,
+    1650
+   ],
+   "raw_text": "7371907",
+   "normalized_value": "7371907",
+   "confidence": 0.811,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1397,
+    257,
+    1808,
+    311
+   ],
+   "raw_text": "Shannon Telecom Ltd",
+   "normalized_value": "Shannon Telecom Ltd",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    207,
+    241,
+    526,
+    279
+   ],
+   "raw_text": "Tel. +353 (0)82 945 1276",
+   "normalized_value": "+353 (0)82 945 1276",
+   "confidence": 0.747,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    275,
+    2640,
+    1795,
+    2692
+   ],
+   "raw_text": "CHE-852.984.923",
+   "normalized_value": "CHE-852.984.923",
+   "confidence": 0.66,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    209,
+    1367,
+    615,
+    1404
+   ],
+   "raw_text": "13/01/2026 - Delivery note 2314482",
+   "normalized_value": {
+    "number": "2314482",
+    "date": "2026-01-13"
+   },
+   "confidence": 0.809,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    207,
+    1488,
+    612,
+    1527
+   ],
+   "raw_text": "06/01/2026 - Delivery note 4144801",
+   "normalized_value": {
+    "number": "4144801",
+    "date": "2026-01-06"
+   },
+   "confidence": 0.748,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    206,
+    1611,
+    610,
+    1650
+   ],
+   "raw_text": "08/01/2026 - Delivery note 7371907",
+   "normalized_value": {
+    "number": "7371907",
+    "date": "2026-01-08"
+   },
+   "confidence": 0.811,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    204,
+    1734,
+    608,
+    1774
+   ],
+   "raw_text": "10/01/2026 . Delivery note 8909561",
+   "normalized_value": {
+    "number": "8909561",
+    "date": "2026-01-10"
+   },
+   "confidence": 0.816,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    202,
+    1858,
+    610,
+    1897
+   ],
+   "raw_text": "05/01/2026 - Delivery note 8384115",
+   "normalized_value": {
+    "number": "8384115",
+    "date": "2026-01-05"
+   },
+   "confidence": 0.846,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    200,
+    1980,
+    606,
+    2021
+   ],
+   "raw_text": "13/01/2026 - Delivery note 6970181",
+   "normalized_value": {
+    "number": "6970181",
+    "date": "2026-01-13"
+   },
+   "confidence": 0.943,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    200,
+    2104,
+    608,
+    2144
+   ],
+   "raw_text": "10/01/2026 . Delivery note 4142480",
+   "normalized_value": {
+    "number": "4142480",
+    "date": "2026-01-10"
+   },
+   "confidence": 0.896,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    198,
+    2228,
+    603,
+    2265
+   ],
+   "raw_text": "14/01/2026 . Delivery note 6032677",
+   "normalized_value": {
+    "number": "6032677",
+    "date": "2026-01-14"
+   },
+   "confidence": 0.772,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    195,
+    2348,
+    603,
+    2388
+   ],
+   "raw_text": "12/01/2026 - Delivery note 2830610",
+   "normalized_value": {
+    "number": "2830610",
+    "date": "2026-01-12"
+   },
+   "confidence": 0.841,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    193,
+    2472,
+    601,
+    2512
+   ],
+   "raw_text": "04/01/2026 - Delivery note 4484355",
+   "normalized_value": {
+    "number": "4484355",
+    "date": "2026-01-04"
+   },
+   "confidence": 0.814,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    207,
+    337,
+    615,
+    376
+   ],
+   "raw_text": "05/01/2026 - Delivery note 3214208",
+   "normalized_value": {
+    "number": "3214208",
+    "date": "2026-01-05"
+   },
+   "confidence": 0.652,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[12].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    207,
+    460,
+    612,
+    499
+   ],
+   "raw_text": "05/01/2026 - Delivery note 9784915",
+   "normalized_value": {
+    "number": "9784915",
+    "date": "2026-01-05"
+   },
+   "confidence": 0.734,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    205,
+    586,
+    611,
+    619
+   ],
+   "raw_text": "03/01/2026 - Delivery note 6025488",
+   "normalized_value": {
+    "number": "6025488",
+    "date": "2026-01-03"
+   },
+   "confidence": 0.566,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    204,
+    707,
+    610,
+    743
+   ],
+   "raw_text": "07/01/2026 - Delivery note 3755257",
+   "normalized_value": {
+    "number": "3755257",
+    "date": "2026-01-07"
+   },
+   "confidence": 0.816,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[15].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    204,
+    830,
+    610,
+    867
+   ],
+   "raw_text": "11/01/2026 . Delivery note 2448704",
+   "normalized_value": {
+    "number": "2448704",
+    "date": "2026-01-11"
+   },
+   "confidence": 0.715,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    202,
+    951,
+    608,
+    990
+   ],
+   "raw_text": "04/01/2026 . Delivery note 6995991",
+   "normalized_value": {
+    "number": "6995991",
+    "date": "2026-01-04"
+   },
+   "confidence": 0.64,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[17].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    202,
+    1077,
+    610,
+    1114
+   ],
+   "raw_text": "12/01/2026 - Delivery note 3122174",
+   "normalized_value": {
+    "number": "3122174",
+    "date": "2026-01-12"
+   },
+   "confidence": 0.787,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[18].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    202,
+    1200,
+    610,
+    1237
+   ],
+   "raw_text": "14/01/2026 . Delivery note 3837642",
+   "normalized_value": {
+    "number": "3837642",
+    "date": "2026-01-14"
+   },
+   "confidence": 0.797,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[19].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    202,
+    1321,
+    608,
+    1360
+   ],
+   "raw_text": "14/01/2026 . Delivery note 3796660",
+   "normalized_value": {
+    "number": "3796660",
+    "date": "2026-01-14"
+   },
+   "confidence": 0.78,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[20].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    202,
+    1444,
+    608,
+    1484
+   ],
+   "raw_text": "03/01/2026 - Delivery note 3021978",
+   "normalized_value": {
+    "number": "3021978",
+    "date": "2026-01-03"
+   },
+   "confidence": 0.701,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[21].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    200,
+    1568,
+    608,
+    1604
+   ],
+   "raw_text": "04/01/2026 - Delivery note 9415630",
+   "normalized_value": {
+    "number": "9415630",
+    "date": "2026-01-04"
+   },
+   "confidence": 0.909,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[22].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    200,
+    1691,
+    608,
+    1730
+   ],
+   "raw_text": "04/01/2026 - Delivery note 1322684",
+   "normalized_value": {
+    "number": "1322684",
+    "date": "2026-01-04"
+   },
+   "confidence": 0.748,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[23].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    198,
+    1812,
+    606,
+    1851
+   ],
+   "raw_text": "05/01/2026 - Delivery note 2985250",
+   "normalized_value": {
+    "number": "2985250",
+    "date": "2026-01-05"
+   },
+   "confidence": 0.603,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[24].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    198,
+    1938,
+    606,
+    1974
+   ],
+   "raw_text": "07/01/2026 . Delivery note 2060348",
+   "normalized_value": {
+    "number": "2060348",
+    "date": "2026-01-07"
+   },
+   "confidence": 0.874,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    216,
+    1283,
+    1899,
+    1346
+   ],
+   "raw_text": "1 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.783,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    216,
+    1283,
+    1899,
+    1346
+   ],
+   "raw_text": "1 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.783,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    216,
+    1283,
+    1899,
+    1346
+   ],
+   "raw_text": "1 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "EU roaming charges 1 LS",
+   "confidence": 0.783,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    211,
+    1407,
+    1896,
+    1469
+   ],
+   "raw_text": "2 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.749,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    211,
+    1407,
+    1896,
+    1469
+   ],
+   "raw_text": "2 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.749,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    211,
+    1407,
+    1896,
+    1469
+   ],
+   "raw_text": "2 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "EU roaming charges 1 LS",
+   "confidence": 0.749,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    213,
+    1529,
+    1893,
+    1589
+   ],
+   "raw_text": "3 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    213,
+    1529,
+    1893,
+    1589
+   ],
+   "raw_text": "3 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "26.50",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    213,
+    1529,
+    1893,
+    1589
+   ],
+   "raw_text": "3 EU roaming charges 1 LS 26.50 € 26.50",
+   "normalized_value": "EU roaming charges 1 LS",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    316,
+    1659,
+    1894,
+    1716
+   ],
+   "raw_text": "128 GB smartphone 1 pc 525.00 € 525.00",
+   "normalized_value": "1",
+   "confidence": 0.627,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    316,
+    1659,
+    1894,
+    1716
+   ],
+   "raw_text": "128 GB smartphone 1 pc 525.00 € 525.00",
+   "normalized_value": "525.00",
+   "confidence": 0.627,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    316,
+    1659,
+    1894,
+    1716
+   ],
+   "raw_text": "128 GB smartphone 1 pc 525.00 € 525.00",
+   "normalized_value": "525.00",
+   "confidence": 0.627,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    316,
+    1659,
+    1894,
+    1716
+   ],
+   "raw_text": "128 GB smartphone 1 pc 525.00 € 525.00",
+   "normalized_value": "GB smartphone",
+   "confidence": 0.627,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    209,
+    1783,
+    1889,
+    1837
+   ],
+   "raw_text": "5 128 GB smartphone 10 pc 525.00 € 5,250.00",
+   "normalized_value": "10",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    209,
+    1783,
+    1889,
+    1837
+   ],
+   "raw_text": "5 128 GB smartphone 10 pc 525.00 € 5,250.00",
+   "normalized_value": "525.00",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    209,
+    1783,
+    1889,
+    1837
+   ],
+   "raw_text": "5 128 GB smartphone 10 pc 525.00 € 5,250.00",
+   "normalized_value": "5250.00",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    209,
+    1783,
+    1889,
+    1837
+   ],
+   "raw_text": "5 128 GB smartphone 10 pc 525.00 € 5,250.00",
+   "normalized_value": "5 128 GB smartphone",
+   "confidence": 0.638,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    314,
+    1904,
+    1888,
+    1959
+   ],
+   "raw_text": "Machine IoT data SIM 6 month(s) 6.00 € 36.00",
+   "normalized_value": "6",
+   "confidence": 0.685,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    314,
+    1904,
+    1888,
+    1959
+   ],
+   "raw_text": "Machine IoT data SIM 6 month(s) 6.00 € 36.00",
+   "normalized_value": "6.00",
+   "confidence": 0.685,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    314,
+    1904,
+    1888,
+    1959
+   ],
+   "raw_text": "Machine IoT data SIM 6 month(s) 6.00 € 36.00",
+   "normalized_value": "36.00",
+   "confidence": 0.685,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    314,
+    1904,
+    1888,
+    1959
+   ],
+   "raw_text": "Machine IoT data SIM 6 month(s) 6.00 € 36.00",
+   "normalized_value": "Machine IoT data SIM (s)",
+   "confidence": 0.685,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    312,
+    2027,
+    1884,
+    2080
+   ],
+   "raw_text": "Machine IoT data SIM 3 month(s) 6.00 € 18.00",
+   "normalized_value": "3",
+   "confidence": 0.578,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    312,
+    2027,
+    1884,
+    2080
+   ],
+   "raw_text": "Machine IoT data SIM 3 month(s) 6.00 € 18.00",
+   "normalized_value": "6.00",
+   "confidence": 0.578,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    312,
+    2027,
+    1884,
+    2080
+   ],
+   "raw_text": "Machine IoT data SIM 3 month(s) 6.00 € 18.00",
+   "normalized_value": "18.00",
+   "confidence": 0.578,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    312,
+    2027,
+    1884,
+    2080
+   ],
+   "raw_text": "Machine IoT data SIM 3 month(s) 6.00 € 18.00",
+   "normalized_value": "Machine IoT data SIM (s)",
+   "confidence": 0.578,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    202,
+    2149,
+    1887,
+    2207
+   ],
+   "raw_text": "8 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "1",
+   "confidence": 0.667,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    202,
+    2149,
+    1887,
+    2207
+   ],
+   "raw_text": "8 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.667,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    202,
+    2149,
+    1887,
+    2207
+   ],
+   "raw_text": "8 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.667,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    202,
+    2149,
+    1887,
+    2207
+   ],
+   "raw_text": "8 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "8 10 Gbitls fibre internet (s)",
+   "confidence": 0.667,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 1,
+   "bbox": [
+    200,
+    2274,
+    1884,
+    2329
+   ],
+   "raw_text": "9 10 Gbitls fibre internet 6 month(s) 350.00 € 2,100.00",
+   "normalized_value": "6",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 1,
+   "bbox": [
+    200,
+    2274,
+    1884,
+    2329
+   ],
+   "raw_text": "9 10 Gbitls fibre internet 6 month(s) 350.00 € 2,100.00",
+   "normalized_value": "350.00",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    200,
+    2274,
+    1884,
+    2329
+   ],
+   "raw_text": "9 10 Gbitls fibre internet 6 month(s) 350.00 € 2,100.00",
+   "normalized_value": "2100.00",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    200,
+    2274,
+    1884,
+    2329
+   ],
+   "raw_text": "9 10 Gbitls fibre internet 6 month(s) 350.00 € 2,100.00",
+   "normalized_value": "9 10 Gbitls fibre internet (s)",
+   "confidence": 0.596,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 1,
+   "bbox": [
+    195,
+    2395,
+    1883,
+    2454
+   ],
+   "raw_text": "10 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "1",
+   "confidence": 0.778,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 1,
+   "bbox": [
+    195,
+    2395,
+    1883,
+    2454
+   ],
+   "raw_text": "10 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.778,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    195,
+    2395,
+    1883,
+    2454
+   ],
+   "raw_text": "10 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.778,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    195,
+    2395,
+    1883,
+    2454
+   ],
+   "raw_text": "10 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "10 10 Gbitls fibre internet (s)",
+   "confidence": 0.778,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].quantity",
+   "page": 1,
+   "bbox": [
+    194,
+    2519,
+    1883,
+    2577
+   ],
+   "raw_text": "11 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "1",
+   "confidence": 0.728,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 1,
+   "bbox": [
+    194,
+    2519,
+    1883,
+    2577
+   ],
+   "raw_text": "11 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.728,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 1,
+   "bbox": [
+    194,
+    2519,
+    1883,
+    2577
+   ],
+   "raw_text": "11 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.728,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 1,
+   "bbox": [
+    194,
+    2519,
+    1883,
+    2577
+   ],
+   "raw_text": "11 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "11 10 Gbitls fibre internet (s)",
+   "confidence": 0.728,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 1,
+   "bbox": [
+    275,
+    2640,
+    1795,
+    2692
+   ],
+   "raw_text": "WWW.shannon-telecom ie UID (CH): CHE-852.984.923 MWST VAT Reg No. IE8329912A Registered in Ireland No. 239918",
+   "normalized_value": "852984.923",
+   "confidence": 0.66,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 1,
+   "bbox": [
+    275,
+    2640,
+    1795,
+    2692
+   ],
+   "raw_text": "WWW.shannon-telecom ie UID (CH): CHE-852.984.923 MWST VAT Reg No. IE8329912A Registered in Ireland No. 239918",
+   "normalized_value": "WWW.shannon-telecom ie UID (CH): CHE",
+   "confidence": 0.66,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    207,
+    385,
+    1891,
+    428
+   ],
+   "raw_text": "12 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "1",
+   "confidence": 0.664,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    207,
+    385,
+    1891,
+    428
+   ],
+   "raw_text": "12 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.664,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    207,
+    385,
+    1891,
+    428
+   ],
+   "raw_text": "12 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.664,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    207,
+    385,
+    1891,
+    428
+   ],
+   "raw_text": "12 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "12 10 Gbitls fibre internet (s)",
+   "confidence": 0.664,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 2,
+   "bbox": [
+    208,
+    506,
+    1894,
+    551
+   ],
+   "raw_text": "13 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "1",
+   "confidence": 0.691,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    208,
+    506,
+    1894,
+    551
+   ],
+   "raw_text": "13 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.691,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    208,
+    506,
+    1894,
+    551
+   ],
+   "raw_text": "13 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.691,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    208,
+    506,
+    1894,
+    551
+   ],
+   "raw_text": "13 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "13 10 Gbitls fibre internet (s)",
+   "confidence": 0.691,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 2,
+   "bbox": [
+    205,
+    633,
+    1894,
+    674
+   ],
+   "raw_text": "14 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "1",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    205,
+    633,
+    1894,
+    674
+   ],
+   "raw_text": "14 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    205,
+    633,
+    1894,
+    674
+   ],
+   "raw_text": "14 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    205,
+    633,
+    1894,
+    674
+   ],
+   "raw_text": "14 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "14 10 Gbitls fibre internet (s)",
+   "confidence": 0.637,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].quantity",
+   "page": 2,
+   "bbox": [
+    205,
+    751,
+    1893,
+    796
+   ],
+   "raw_text": "15 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "1",
+   "confidence": 0.639,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    205,
+    751,
+    1893,
+    796
+   ],
+   "raw_text": "15 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.639,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    205,
+    751,
+    1893,
+    796
+   ],
+   "raw_text": "15 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "350.00",
+   "confidence": 0.639,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    205,
+    751,
+    1893,
+    796
+   ],
+   "raw_text": "15 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+   "normalized_value": "15 10 Gbitls fibre internet (s)",
+   "confidence": 0.639,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].quantity",
+   "page": 2,
+   "bbox": [
+    204,
+    874,
+    1892,
+    919
+   ],
+   "raw_text": "16 SIP trunk landline telephony 2 month(s) 57.50 € 115.00",
+   "normalized_value": "2",
+   "confidence": 0.945,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 2,
+   "bbox": [
+    204,
+    874,
+    1892,
+    919
+   ],
+   "raw_text": "16 SIP trunk landline telephony 2 month(s) 57.50 € 115.00",
+   "normalized_value": "57.50",
+   "confidence": 0.945,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    204,
+    874,
+    1892,
+    919
+   ],
+   "raw_text": "16 SIP trunk landline telephony 2 month(s) 57.50 € 115.00",
+   "normalized_value": "115.00",
+   "confidence": 0.945,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    204,
+    874,
+    1892,
+    919
+   ],
+   "raw_text": "16 SIP trunk landline telephony 2 month(s) 57.50 € 115.00",
+   "normalized_value": "SIP trunk landline telephony (s)",
+   "confidence": 0.945,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].quantity",
+   "page": 2,
+   "bbox": [
+    204,
+    999,
+    1892,
+    1044
+   ],
+   "raw_text": "17 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "1",
+   "confidence": 0.702,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].unit_price",
+   "page": 2,
+   "bbox": [
+    204,
+    999,
+    1892,
+    1044
+   ],
+   "raw_text": "17 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.702,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].net_amount",
+   "page": 2,
+   "bbox": [
+    204,
+    999,
+    1892,
+    1044
+   ],
+   "raw_text": "17 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.702,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].description",
+   "page": 2,
+   "bbox": [
+    204,
+    999,
+    1892,
+    1044
+   ],
+   "raw_text": "17 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.702,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].quantity",
+   "page": 2,
+   "bbox": [
+    205,
+    1124,
+    1891,
+    1165
+   ],
+   "raw_text": "18 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "1",
+   "confidence": 0.636,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].unit_price",
+   "page": 2,
+   "bbox": [
+    205,
+    1124,
+    1891,
+    1165
+   ],
+   "raw_text": "18 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.636,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].net_amount",
+   "page": 2,
+   "bbox": [
+    205,
+    1124,
+    1891,
+    1165
+   ],
+   "raw_text": "18 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.636,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].description",
+   "page": 2,
+   "bbox": [
+    205,
+    1124,
+    1891,
+    1165
+   ],
+   "raw_text": "18 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.636,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].quantity",
+   "page": 2,
+   "bbox": [
+    202,
+    1246,
+    1892,
+    1290
+   ],
+   "raw_text": "19 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "3",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].unit_price",
+   "page": 2,
+   "bbox": [
+    202,
+    1246,
+    1892,
+    1290
+   ],
+   "raw_text": "19 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "425.00",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].net_amount",
+   "page": 2,
+   "bbox": [
+    202,
+    1246,
+    1892,
+    1290
+   ],
+   "raw_text": "19 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "1275.00",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].description",
+   "page": 2,
+   "bbox": [
+    202,
+    1246,
+    1892,
+    1290
+   ],
+   "raw_text": "19 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].quantity",
+   "page": 2,
+   "bbox": [
+    202,
+    1367,
+    1889,
+    1414
+   ],
+   "raw_text": "20 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "3",
+   "confidence": 0.696,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].unit_price",
+   "page": 2,
+   "bbox": [
+    202,
+    1367,
+    1889,
+    1414
+   ],
+   "raw_text": "20 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "425.00",
+   "confidence": 0.696,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].net_amount",
+   "page": 2,
+   "bbox": [
+    202,
+    1367,
+    1889,
+    1414
+   ],
+   "raw_text": "20 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "1275.00",
+   "confidence": 0.696,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].description",
+   "page": 2,
+   "bbox": [
+    202,
+    1367,
+    1889,
+    1414
+   ],
+   "raw_text": "20 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.696,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].quantity",
+   "page": 2,
+   "bbox": [
+    201,
+    1494,
+    1888,
+    1535
+   ],
+   "raw_text": "21 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "1",
+   "confidence": 0.782,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].unit_price",
+   "page": 2,
+   "bbox": [
+    201,
+    1494,
+    1888,
+    1535
+   ],
+   "raw_text": "21 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.782,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].net_amount",
+   "page": 2,
+   "bbox": [
+    201,
+    1494,
+    1888,
+    1535
+   ],
+   "raw_text": "21 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.782,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].description",
+   "page": 2,
+   "bbox": [
+    201,
+    1494,
+    1888,
+    1535
+   ],
+   "raw_text": "21 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.782,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].quantity",
+   "page": 2,
+   "bbox": [
+    200,
+    1613,
+    1887,
+    1659
+   ],
+   "raw_text": "22 Site-to-site VPN 12 month(s) 425.00 € 5,100.00",
+   "normalized_value": "12",
+   "confidence": 0.682,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].unit_price",
+   "page": 2,
+   "bbox": [
+    200,
+    1613,
+    1887,
+    1659
+   ],
+   "raw_text": "22 Site-to-site VPN 12 month(s) 425.00 € 5,100.00",
+   "normalized_value": "425.00",
+   "confidence": 0.682,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].net_amount",
+   "page": 2,
+   "bbox": [
+    200,
+    1613,
+    1887,
+    1659
+   ],
+   "raw_text": "22 Site-to-site VPN 12 month(s) 425.00 € 5,100.00",
+   "normalized_value": "5100.00",
+   "confidence": 0.682,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].description",
+   "page": 2,
+   "bbox": [
+    200,
+    1613,
+    1887,
+    1659
+   ],
+   "raw_text": "22 Site-to-site VPN 12 month(s) 425.00 € 5,100.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.682,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].quantity",
+   "page": 2,
+   "bbox": [
+    200,
+    1737,
+    1887,
+    1782
+   ],
+   "raw_text": "23 Site-to-site VPN 6 month(s) 425.00 € 2,550.00",
+   "normalized_value": "6",
+   "confidence": 0.835,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].unit_price",
+   "page": 2,
+   "bbox": [
+    200,
+    1737,
+    1887,
+    1782
+   ],
+   "raw_text": "23 Site-to-site VPN 6 month(s) 425.00 € 2,550.00",
+   "normalized_value": "425.00",
+   "confidence": 0.835,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].net_amount",
+   "page": 2,
+   "bbox": [
+    200,
+    1737,
+    1887,
+    1782
+   ],
+   "raw_text": "23 Site-to-site VPN 6 month(s) 425.00 € 2,550.00",
+   "normalized_value": "2550.00",
+   "confidence": 0.835,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].description",
+   "page": 2,
+   "bbox": [
+    200,
+    1737,
+    1887,
+    1782
+   ],
+   "raw_text": "23 Site-to-site VPN 6 month(s) 425.00 € 2,550.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.835,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].quantity",
+   "page": 2,
+   "bbox": [
+    201,
+    1861,
+    1887,
+    1905
+   ],
+   "raw_text": "24 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "1",
+   "confidence": 0.673,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].unit_price",
+   "page": 2,
+   "bbox": [
+    201,
+    1861,
+    1887,
+    1905
+   ],
+   "raw_text": "24 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.673,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].net_amount",
+   "page": 2,
+   "bbox": [
+    201,
+    1861,
+    1887,
+    1905
+   ],
+   "raw_text": "24 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "425.00",
+   "confidence": 0.673,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].description",
+   "page": 2,
+   "bbox": [
+    201,
+    1861,
+    1887,
+    1905
+   ],
+   "raw_text": "24 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+   "normalized_value": "Site-to-site VPN (s)",
+   "confidence": 0.673,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1361,
+    2104,
+    1877,
+    2135
+   ],
+   "raw_text": "8.1% 22,473.50 1,820.35",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "22473.50",
+    "tax_amount": "1820.35"
+   },
+   "confidence": 0.732,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    179,
+    2236,
+    586,
+    2287
+   ],
+   "raw_text": "Payment terms: 30 days net",
+   "normalized_value": "Payment terms: 30 days net",
+   "confidence": 0.776,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    179,
+    2338,
+    416,
+    2374
+   ],
+   "raw_text": "BIC: KCNOIEVG",
+   "normalized_value": "KCNOIEVG",
+   "confidence": 0.889,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    520,
+    2018,
+    1218,
+    2058
+   ],
+   "raw_text": "Total excl. VAT 22,473.50",
+   "normalized_value": "22473.50",
+   "confidence": 0.874,
+   "extraction_method": "label_value ('total excl')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    520,
+    2018,
+    1218,
+    2058
+   ],
+   "raw_text": "Total excl. VAT 22,473.50",
+   "normalized_value": "22473.50",
+   "confidence": 0.874,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    517,
+    2135,
+    1218,
+    2177
+   ],
+   "raw_text": "Invoice total € 24,293.85",
+   "normalized_value": "24293.85",
+   "confidence": 0.657,
+   "extraction_method": "label_value ('invoice total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-5bb85f136149.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 51
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 51
+   }
+  ],
+  "unassigned_segments": 41
+ },
+ "raw_ocr": {
+  "id": "doc-5bb85f136149",
+  "file": "doc-5bb85f136149.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Tel. +353 (0)82 945 1276 Shannon Telecom Ltd",
+     "Email accounts@shannon-telecom ie",
+     "WWW.shannon-telecom ie 114 Church Street",
+     "Limerick V94 T9PX",
+     "Ireland",
+     "Shannon Telecom Ltd 114 Church Street - Limerick V94 T9PX",
+     "Elsinore Research AG",
+     "Attn: Accounts Payable",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Invoice 00096",
+     "Invoice number 00096 Due date 17/02/2026",
+     "Date 18/01/2026",
+     "We are pleased to invoice you for the following:",
+     "Customer number C62962 Ordered on 10/01/2026 Your contact J. Quinn Billing period 01/12/2025 31/12/2025",
+     "No. Particulars Qty  Unit price Total",
+     "1 EU roaming charges 1 LS 26.50 € 26.50",
+     "SHA-772",
+     "13/01/2026 - Delivery note 2314482",
+     "2 EU roaming charges 1 LS 26.50 € 26.50",
+     "SHA-772",
+     "06/01/2026 - Delivery note 4144801",
+     "3 EU roaming charges 1 LS 26.50 € 26.50",
+     "SHA-772",
+     "08/01/2026 - Delivery note 7371907",
+     "128 GB smartphone 1 pc 525.00 € 525.00",
+     "SHA-956",
+     "10/01/2026 . Delivery note 8909561",
+     "5 128 GB smartphone 10 pc 525.00 € 5,250.00",
+     "SHA-956",
+     "05/01/2026 - Delivery note 8384115",
+     "Machine IoT data SIM 6 month(s) 6.00 € 36.00",
+     "SHA-671",
+     "13/01/2026 - Delivery note 6970181",
+     "Machine IoT data SIM 3 month(s) 6.00 € 18.00",
+     "SHA-671",
+     "10/01/2026 . Delivery note 4142480",
+     "8 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+     "SHA-547",
+     "14/01/2026 . Delivery note 6032677",
+     "9 10 Gbitls fibre internet 6 month(s) 350.00 € 2,100.00",
+     "SHA-547",
+     "12/01/2026 - Delivery note 2830610",
+     "10 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+     "SHA-547",
+     "04/01/2026 - Delivery note 4484355",
+     "11 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+     "SHA-547",
+     "Shannon Telecom Ltd 114 Church Street . Limerick V94 T9PX Tel. 353 (0)82 945 1276 Email accounts@shannon-telecom ie",
+     "WWW.shannon-telecom ie UID (CH): CHE-852.984.923 MWST VAT Reg No. IE8329912A Registered in Ireland No. 239918"
+    ],
+    "words": [
+     {
+      "text": "Tel. +353 (0)82 945 1276",
+      "conf": 0.747,
+      "box": [
+       207,
+       241,
+       526,
+       279
+      ]
+     },
+     {
+      "text": "Email accounts@shannon-telecom ie",
+      "conf": 0.971,
+      "box": [
+       207,
+       273,
+       692,
+       311
+      ]
+     },
+     {
+      "text": "Shannon Telecom Ltd",
+      "conf": 1.0,
+      "box": [
+       1397,
+       257,
+       1808,
+       311
+      ]
+     },
+     {
+      "text": "WWW.shannon-telecom ie",
+      "conf": 0.907,
+      "box": [
+       206,
+       306,
+       546,
+       343
+      ]
+     },
+     {
+      "text": "114 Church Street",
+      "conf": 0.817,
+      "box": [
+       1564,
+       309,
+       1806,
+       347
+      ]
+     },
+     {
+      "text": "Limerick V94 T9PX",
+      "conf": 0.977,
+      "box": [
+       1548,
+       341,
+       1807,
+       379
+      ]
+     },
+     {
+      "text": "Ireland",
+      "conf": 1.0,
+      "box": [
+       1699,
+       377,
+       1804,
+       408
+      ]
+     },
+     {
+      "text": "Shannon Telecom Ltd",
+      "conf": 0.889,
+      "box": [
+       203,
+       475,
+       433,
+       504
+      ]
+     },
+     {
+      "text": "114 Church Street - Limerick V94 T9PX",
+      "conf": 0.878,
+      "box": [
+       441,
+       480,
+       838,
+       509
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       202,
+       529,
+       544,
+       569
+      ]
+     },
+     {
+      "text": "Attn: Accounts Payable",
+      "conf": 0.997,
+      "box": [
+       204,
+       567,
+       542,
+       610
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       201,
+       603,
+       393,
+       641
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.998,
+      "box": [
+       202,
+       638,
+       366,
+       676
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       202,
+       677,
+       384,
+       713
+      ]
+     },
+     {
+      "text": "Invoice 00096",
+      "conf": 0.989,
+      "box": [
+       195,
+       828,
+       557,
+       894
+      ]
+     },
+     {
+      "text": "Invoice number",
+      "conf": 0.872,
+      "box": [
+       195,
+       940,
+       460,
+       979
+      ]
+     },
+     {
+      "text": "00096",
+      "conf": 0.988,
+      "box": [
+       559,
+       948,
+       653,
+       981
+      ]
+     },
+     {
+      "text": "Due date",
+      "conf": 0.989,
+      "box": [
+       782,
+       948,
+       931,
+       985
+      ]
+     },
+     {
+      "text": "17/02/2026",
+      "conf": 1.0,
+      "box": [
+       963,
+       951,
+       1126,
+       989
+      ]
+     },
+     {
+      "text": "Date",
+      "conf": 1.0,
+      "box": [
+       199,
+       989,
+       278,
+       1018
+      ]
+     },
+     {
+      "text": "18/01/2026",
+      "conf": 1.0,
+      "box": [
+       490,
+       990,
+       654,
+       1028
+      ]
+     },
+     {
+      "text": "We are",
+      "conf": 0.993,
+      "box": [
+       199,
+       1087,
+       305,
+       1119
+      ]
+     },
+     {
+      "text": "pleased to invoice you for the following:",
+      "conf": 0.942,
+      "box": [
+       302,
+       1085,
+       898,
+       1138
+      ]
+     },
+     {
+      "text": "Customer number C62962",
+      "conf": 0.661,
+      "box": [
+       194,
+       1149,
+       567,
+       1188
+      ]
+     },
+     {
+      "text": "Ordered on 10/01/2026",
+      "conf": 0.986,
+      "box": [
+       577,
+       1157,
+       898,
+       1193
+      ]
+     },
+     {
+      "text": "Your contact J. Quinn",
+      "conf": 0.862,
+      "box": [
+       908,
+       1162,
+       1213,
+       1202
+      ]
+     },
+     {
+      "text": "period 01/12/2025",
+      "conf": 0.814,
+      "box": [
+       1322,
+       1163,
+       1576,
+       1203
+      ]
+     },
+     {
+      "text": "31/12/2025",
+      "conf": 1.0,
+      "box": [
+       1594,
+       1172,
+       1742,
+       1205
+      ]
+     },
+     {
+      "text": "No.",
+      "conf": 0.992,
+      "box": [
+       210,
+       1229,
+       271,
+       1266
+      ]
+     },
+     {
+      "text": "Particulars",
+      "conf": 1.0,
+      "box": [
+       321,
+       1231,
+       501,
+       1268
+      ]
+     },
+     {
+      "text": "Qty ",
+      "conf": 0.578,
+      "box": [
+       1301,
+       1246,
+       1371,
+       1286
+      ]
+     },
+     {
+      "text": "Unit price",
+      "conf": 1.0,
+      "box": [
+       1480,
+       1244,
+       1645,
+       1293
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1810,
+       1253,
+       1899,
+       1289
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       216,
+       1294,
+       231,
+       1316
+      ]
+     },
+     {
+      "text": "EU roaming charges",
+      "conf": 0.977,
+      "box": [
+       320,
+       1283,
+       626,
+       1338
+      ]
+     },
+     {
+      "text": "1 LS",
+      "conf": 0.783,
+      "box": [
+       1299,
+       1303,
+       1371,
+       1339
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 1.0,
+      "box": [
+       1557,
+       1305,
+       1643,
+       1343
+      ]
+     },
+     {
+      "text": "€ 26.50",
+      "conf": 0.96,
+      "box": [
+       1787,
+       1310,
+       1899,
+       1346
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.99,
+      "box": [
+       320,
+       1325,
+       431,
+       1356
+      ]
+     },
+     {
+      "text": "13/01/2026 - Delivery note 2314482",
+      "conf": 0.809,
+      "box": [
+       209,
+       1367,
+       615,
+       1404
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       211,
+       1415,
+       231,
+       1442
+      ]
+     },
+     {
+      "text": "EU roaming charges",
+      "conf": 0.937,
+      "box": [
+       318,
+       1407,
+       624,
+       1462
+      ]
+     },
+     {
+      "text": "1 LS",
+      "conf": 0.749,
+      "box": [
+       1297,
+       1428,
+       1368,
+       1461
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.898,
+      "box": [
+       1554,
+       1429,
+       1640,
+       1467
+      ]
+     },
+     {
+      "text": "€ 26.50",
+      "conf": 0.941,
+      "box": [
+       1787,
+       1433,
+       1896,
+       1469
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.981,
+      "box": [
+       316,
+       1445,
+       430,
+       1481
+      ]
+     },
+     {
+      "text": "06/01/2026 - Delivery note 4144801",
+      "conf": 0.748,
+      "box": [
+       207,
+       1488,
+       612,
+       1527
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       213,
+       1538,
+       231,
+       1563
+      ]
+     },
+     {
+      "text": "EU roaming charges",
+      "conf": 0.675,
+      "box": [
+       315,
+       1529,
+       622,
+       1585
+      ]
+     },
+     {
+      "text": "1 LS",
+      "conf": 0.97,
+      "box": [
+       1294,
+       1550,
+       1366,
+       1586
+      ]
+     },
+     {
+      "text": "26.50",
+      "conf": 0.999,
+      "box": [
+       1553,
+       1553,
+       1637,
+       1585
+      ]
+     },
+     {
+      "text": "€ 26.50",
+      "conf": 0.642,
+      "box": [
+       1786,
+       1558,
+       1893,
+       1589
+      ]
+     },
+     {
+      "text": "SHA-772",
+      "conf": 0.967,
+      "box": [
+       315,
+       1571,
+       426,
+       1603
+      ]
+     },
+     {
+      "text": "08/01/2026 - Delivery note 7371907",
+      "conf": 0.811,
+      "box": [
+       206,
+       1611,
+       610,
+       1650
+      ]
+     },
+     {
+      "text": "128 GB smartphone",
+      "conf": 0.939,
+      "box": [
+       316,
+       1659,
+       607,
+       1704
+      ]
+     },
+     {
+      "text": "525.00",
+      "conf": 0.993,
+      "box": [
+       1535,
+       1677,
+       1637,
+       1710
+      ]
+     },
+     {
+      "text": "€ 525.00",
+      "conf": 0.627,
+      "box": [
+       1767,
+       1680,
+       1894,
+       1716
+      ]
+     },
+     {
+      "text": "SHA-956",
+      "conf": 1.0,
+      "box": [
+       315,
+       1695,
+       429,
+       1726
+      ]
+     },
+     {
+      "text": "10/01/2026 . Delivery note 8909561",
+      "conf": 0.816,
+      "box": [
+       204,
+       1734,
+       608,
+       1774
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       209,
+       1785,
+       227,
+       1810
+      ]
+     },
+     {
+      "text": "128 GB smartphone",
+      "conf": 0.638,
+      "box": [
+       314,
+       1783,
+       606,
+       1825
+      ]
+     },
+     {
+      "text": "10 pc",
+      "conf": 0.996,
+      "box": [
+       1278,
+       1794,
+       1364,
+       1837
+      ]
+     },
+     {
+      "text": "525.00",
+      "conf": 0.996,
+      "box": [
+       1534,
+       1799,
+       1636,
+       1835
+      ]
+     },
+     {
+      "text": "€ 5,250.00",
+      "conf": 0.734,
+      "box": [
+       1739,
+       1801,
+       1889,
+       1837
+      ]
+     },
+     {
+      "text": "SHA-956",
+      "conf": 0.919,
+      "box": [
+       313,
+       1818,
+       424,
+       1847
+      ]
+     },
+     {
+      "text": "05/01/2026 - Delivery note 8384115",
+      "conf": 0.846,
+      "box": [
+       202,
+       1858,
+       610,
+       1897
+      ]
+     },
+     {
+      "text": "Machine IoT data SIM",
+      "conf": 0.98,
+      "box": [
+       314,
+       1904,
+       638,
+       1944
+      ]
+     },
+     {
+      "text": "6 month(s)",
+      "conf": 0.955,
+      "box": [
+       1196,
+       1915,
+       1362,
+       1956
+      ]
+     },
+     {
+      "text": "6.00",
+      "conf": 0.998,
+      "box": [
+       1567,
+       1923,
+       1630,
+       1955
+      ]
+     },
+     {
+      "text": "€ 36.00",
+      "conf": 0.685,
+      "box": [
+       1782,
+       1926,
+       1888,
+       1959
+      ]
+     },
+     {
+      "text": "SHA-671",
+      "conf": 0.983,
+      "box": [
+       310,
+       1942,
+       420,
+       1971
+      ]
+     },
+     {
+      "text": "13/01/2026 - Delivery note 6970181",
+      "conf": 0.943,
+      "box": [
+       200,
+       1980,
+       606,
+       2021
+      ]
+     },
+     {
+      "text": "Machine IoT data SIM",
+      "conf": 0.979,
+      "box": [
+       312,
+       2027,
+       635,
+       2068
+      ]
+     },
+     {
+      "text": "3 month(s)",
+      "conf": 0.995,
+      "box": [
+       1194,
+       2041,
+       1359,
+       2079
+      ]
+     },
+     {
+      "text": "6.00",
+      "conf": 0.578,
+      "box": [
+       1565,
+       2047,
+       1633,
+       2080
+      ]
+     },
+     {
+      "text": "€ 18.00",
+      "conf": 0.899,
+      "box": [
+       1779,
+       2049,
+       1884,
+       2080
+      ]
+     },
+     {
+      "text": "SHA-671",
+      "conf": 0.991,
+      "box": [
+       308,
+       2063,
+       417,
+       2092
+      ]
+     },
+     {
+      "text": "10/01/2026 . Delivery note 4142480",
+      "conf": 0.896,
+      "box": [
+       200,
+       2104,
+       608,
+       2144
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       202,
+       2153,
+       222,
+       2180
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.701,
+      "box": [
+       309,
+       2149,
+       645,
+       2193
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.667,
+      "box": [
+       1191,
+       2162,
+       1357,
+       2200
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.89,
+      "box": [
+       1528,
+       2168,
+       1630,
+       2201
+      ]
+     },
+     {
+      "text": "€ 350.00",
+      "conf": 0.713,
+      "box": [
+       1760,
+       2171,
+       1887,
+       2207
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.995,
+      "box": [
+       308,
+       2186,
+       417,
+       2215
+      ]
+     },
+     {
+      "text": "14/01/2026 . Delivery note 6032677",
+      "conf": 0.772,
+      "box": [
+       198,
+       2228,
+       603,
+       2265
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       200,
+       2276,
+       220,
+       2303
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.596,
+      "box": [
+       307,
+       2274,
+       643,
+       2313
+      ]
+     },
+     {
+      "text": "6 month(s)",
+      "conf": 0.989,
+      "box": [
+       1191,
+       2285,
+       1357,
+       2326
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.975,
+      "box": [
+       1527,
+       2292,
+       1629,
+       2328
+      ]
+     },
+     {
+      "text": "€ 2,100.00",
+      "conf": 0.695,
+      "box": [
+       1734,
+       2296,
+       1884,
+       2329
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.666,
+      "box": [
+       306,
+       2309,
+       415,
+       2338
+      ]
+     },
+     {
+      "text": "12/01/2026 - Delivery note 2830610",
+      "conf": 0.841,
+      "box": [
+       195,
+       2348,
+       603,
+       2388
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.999,
+      "box": [
+       195,
+       2395,
+       240,
+       2431
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.778,
+      "box": [
+       305,
+       2396,
+       643,
+       2437
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.877,
+      "box": [
+       1191,
+       2409,
+       1355,
+       2447
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.991,
+      "box": [
+       1525,
+       2413,
+       1627,
+       2449
+      ]
+     },
+     {
+      "text": "€ 350.00",
+      "conf": 0.974,
+      "box": [
+       1755,
+       2416,
+       1883,
+       2454
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.994,
+      "box": [
+       304,
+       2433,
+       415,
+       2464
+      ]
+     },
+     {
+      "text": "04/01/2026 - Delivery note 4484355",
+      "conf": 0.814,
+      "box": [
+       193,
+       2472,
+       601,
+       2512
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 1.0,
+      "box": [
+       194,
+       2522,
+       235,
+       2553
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.75,
+      "box": [
+       303,
+       2519,
+       640,
+       2563
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.999,
+      "box": [
+       1189,
+       2534,
+       1353,
+       2570
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.891,
+      "box": [
+       1523,
+       2538,
+       1623,
+       2571
+      ]
+     },
+     {
+      "text": "€ 350.00",
+      "conf": 0.728,
+      "box": [
+       1753,
+       2541,
+       1883,
+       2577
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 1.0,
+      "box": [
+       301,
+       2556,
+       413,
+       2585
+      ]
+     },
+     {
+      "text": "Shannon Telecom Ltd",
+      "conf": 0.813,
+      "box": [
+       249,
+       2609,
+       525,
+       2640
+      ]
+     },
+     {
+      "text": "114 Church Street . Limerick V94 T9PX",
+      "conf": 0.714,
+      "box": [
+       538,
+       2612,
+       1021,
+       2648
+      ]
+     },
+     {
+      "text": "Tel.",
+      "conf": 0.554,
+      "box": [
+       1035,
+       2620,
+       1080,
+       2649
+      ]
+     },
+     {
+      "text": "353 (0)82 945 1276",
+      "conf": 0.982,
+      "box": [
+       1098,
+       2619,
+       1334,
+       2655
+      ]
+     },
+     {
+      "text": "Email accounts@shannon-telecom ie",
+      "conf": 0.929,
+      "box": [
+       1345,
+       2625,
+       1808,
+       2658
+      ]
+     },
+     {
+      "text": "WWW.shannon-telecom ie",
+      "conf": 0.756,
+      "box": [
+       275,
+       2640,
+       599,
+       2678
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-852.984.923 MWST",
+      "conf": 0.66,
+      "box": [
+       609,
+       2646,
+       1046,
+       2682
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 1.0,
+      "box": [
+       1057,
+       2654,
+       1112,
+       2681
+      ]
+     },
+     {
+      "text": "No. IE8329912A",
+      "conf": 0.748,
+      "box": [
+       1172,
+       2654,
+       1370,
+       2686
+      ]
+     },
+     {
+      "text": "Registered in Ireland No. 239918",
+      "conf": 0.874,
+      "box": [
+       1384,
+       2659,
+       1795,
+       2692
+      ]
+     },
+     {
+      "text": "Billing",
+      "conf": 0.918,
+      "box": [
+       1220,
+       1156,
+       1331,
+       1208
+      ]
+     },
+     {
+      "text": "1 pc",
+      "conf": 0.997,
+      "box": [
+       1291,
+       1671,
+       1366,
+       1715
+      ]
+     },
+     {
+      "text": "Reg",
+      "conf": 1.0,
+      "box": [
+       1108,
+       2651,
+       1174,
+       2691
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "No Particulars Qty Unit price Total",
+     "05/01/2026 - Delivery note 3214208",
+     "12 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+     "SHA-547",
+     "05/01/2026 - Delivery note 9784915",
+     "13 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+     "SHA-547",
+     "03/01/2026 - Delivery note 6025488",
+     "14 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+     "SHA-547",
+     "07/01/2026 - Delivery note 3755257",
+     "15 10 Gbitls fibre internet 1 month(s) 350.00 € 350.00",
+     "SHA-547",
+     "11/01/2026 . Delivery note 2448704",
+     "16 SIP trunk landline telephony 2 month(s) 57.50 € 115.00",
+     "SHA-341",
+     "04/01/2026 . Delivery note 6995991",
+     "17 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+     "SHA-178",
+     "12/01/2026 - Delivery note 3122174",
+     "18 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+     "SHA-178",
+     "14/01/2026 . Delivery note 3837642",
+     "19 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+     "SHA-178",
+     "14/01/2026 . Delivery note 3796660",
+     "20 Site-to-site VPN 3 month(s) 425.00 € 1,275.00",
+     "SHA-178",
+     "03/01/2026 - Delivery note 3021978",
+     "21 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+     "SHA-178",
+     "04/01/2026 - Delivery note 9415630",
+     "22 Site-to-site VPN 12 month(s) 425.00 € 5,100.00",
+     "SHA-178",
+     "04/01/2026 - Delivery note 1322684",
+     "23 Site-to-site VPN 6 month(s) 425.00 € 2,550.00",
+     "SHA-178",
+     "05/01/2026 - Delivery note 2985250",
+     "24 Site-to-site VPN 1 month(s) 425.00 € 425.00",
+     "SHA-178",
+     "07/01/2026 . Delivery note 2060348",
+     "Total excl. VAT 22,473.50 Tax summary",
+     "VAT amount 1,820.35 VAT rate Taxable amount VAT amount",
+     "8.1% 22,473.50 1,820.35",
+     "Invoice total € 24,293.85",
+     "Payment terms: 30 days net",
+     "Remit to",
+     "BIC: KCNOIEVG",
+     "We appreciate your business.",
+     "Shannon Telecom Lrd 114 Church Street Limerick V94 T9PX Tel. +353 (0)82 945 1276 Email accounts@shannon-telecom ie",
+     "WWW shannon-telecom ie UID (CH): CHE-852.984.923 MWST VAT Reg No. IE8329912A Registered in Ireland No. 239918"
+    ],
+    "words": [
+     {
+      "text": "No",
+      "conf": 1.0,
+      "box": [
+       208,
+       285,
+       257,
+       317
+      ]
+     },
+     {
+      "text": "Particulars",
+      "conf": 0.717,
+      "box": [
+       316,
+       283,
+       499,
+       320
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.995,
+      "box": [
+       1294,
+       289,
+       1368,
+       334
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1477,
+       291,
+       1554,
+       327
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1806,
+       293,
+       1896,
+       329
+      ]
+     },
+     {
+      "text": "05/01/2026 - Delivery note 3214208",
+      "conf": 0.652,
+      "box": [
+       207,
+       337,
+       615,
+       376
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       207,
+       385,
+       251,
+       421
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.664,
+      "box": [
+       316,
+       385,
+       654,
+       421
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1205,
+       396,
+       1220,
+       421
+      ]
+     },
+     {
+      "text": "month(s)",
+      "conf": 1.0,
+      "box": [
+       1225,
+       385,
+       1367,
+       428
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.999,
+      "box": [
+       1537,
+       393,
+       1637,
+       426
+      ]
+     },
+     {
+      "text": "€ 350.00",
+      "conf": 0.993,
+      "box": [
+       1768,
+       393,
+       1891,
+       424
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.943,
+      "box": [
+       317,
+       420,
+       426,
+       449
+      ]
+     },
+     {
+      "text": "05/01/2026 - Delivery note 9784915",
+      "conf": 0.734,
+      "box": [
+       207,
+       460,
+       612,
+       499
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       208,
+       509,
+       250,
+       541
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.693,
+      "box": [
+       316,
+       506,
+       654,
+       544
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.691,
+      "box": [
+       1200,
+       510,
+       1366,
+       548
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.978,
+      "box": [
+       1537,
+       514,
+       1637,
+       547
+      ]
+     },
+     {
+      "text": "€ 350.00",
+      "conf": 0.909,
+      "box": [
+       1767,
+       515,
+       1894,
+       551
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 1.0,
+      "box": [
+       315,
+       543,
+       426,
+       573
+      ]
+     },
+     {
+      "text": "03/01/2026 - Delivery note 6025488",
+      "conf": 0.566,
+      "box": [
+       205,
+       586,
+       611,
+       619
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       205,
+       633,
+       246,
+       662
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.637,
+      "box": [
+       317,
+       633,
+       650,
+       666
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 1.0,
+      "box": [
+       1200,
+       636,
+       1364,
+       674
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.829,
+      "box": [
+       1534,
+       636,
+       1638,
+       674
+      ]
+     },
+     {
+      "text": "€ 350.00",
+      "conf": 0.892,
+      "box": [
+       1767,
+       638,
+       1894,
+       674
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.684,
+      "box": [
+       315,
+       667,
+       424,
+       696
+      ]
+     },
+     {
+      "text": "07/01/2026 - Delivery note 3755257",
+      "conf": 0.816,
+      "box": [
+       204,
+       707,
+       610,
+       743
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.957,
+      "box": [
+       205,
+       754,
+       248,
+       787
+      ]
+     },
+     {
+      "text": "10 Gbitls fibre internet",
+      "conf": 0.829,
+      "box": [
+       316,
+       751,
+       651,
+       795
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.95,
+      "box": [
+       1200,
+       757,
+       1364,
+       795
+      ]
+     },
+     {
+      "text": "350.00",
+      "conf": 0.989,
+      "box": [
+       1534,
+       759,
+       1638,
+       795
+      ]
+     },
+     {
+      "text": "€ 350.00",
+      "conf": 0.639,
+      "box": [
+       1766,
+       763,
+       1893,
+       796
+      ]
+     },
+     {
+      "text": "SHA-547",
+      "conf": 0.911,
+      "box": [
+       315,
+       790,
+       424,
+       819
+      ]
+     },
+     {
+      "text": "11/01/2026 . Delivery note 2448704",
+      "conf": 0.715,
+      "box": [
+       204,
+       830,
+       610,
+       867
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       204,
+       876,
+       249,
+       912
+      ]
+     },
+     {
+      "text": "SIP trunk landline telephony",
+      "conf": 0.952,
+      "box": [
+       314,
+       874,
+       740,
+       919
+      ]
+     },
+     {
+      "text": "2 month(s)",
+      "conf": 0.966,
+      "box": [
+       1198,
+       881,
+       1364,
+       919
+      ]
+     },
+     {
+      "text": "57.50",
+      "conf": 0.999,
+      "box": [
+       1550,
+       883,
+       1636,
+       919
+      ]
+     },
+     {
+      "text": "€ 115.00",
+      "conf": 0.945,
+      "box": [
+       1765,
+       883,
+       1892,
+       919
+      ]
+     },
+     {
+      "text": "SHA-341",
+      "conf": 1.0,
+      "box": [
+       315,
+       914,
+       422,
+       940
+      ]
+     },
+     {
+      "text": "04/01/2026 . Delivery note 6995991",
+      "conf": 0.64,
+      "box": [
+       202,
+       951,
+       608,
+       990
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 1.0,
+      "box": [
+       204,
+       999,
+       247,
+       1035
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.746,
+      "box": [
+       314,
+       999,
+       544,
+       1037
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.702,
+      "box": [
+       1196,
+       1004,
+       1364,
+       1042
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.972,
+      "box": [
+       1534,
+       1006,
+       1636,
+       1042
+      ]
+     },
+     {
+      "text": "€ 425.00",
+      "conf": 0.99,
+      "box": [
+       1765,
+       1008,
+       1892,
+       1044
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 0.712,
+      "box": [
+       313,
+       1035,
+       424,
+       1064
+      ]
+     },
+     {
+      "text": "12/01/2026 - Delivery note 3122174",
+      "conf": 0.787,
+      "box": [
+       202,
+       1077,
+       610,
+       1114
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       205,
+       1124,
+       246,
+       1157
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.97,
+      "box": [
+       313,
+       1124,
+       541,
+       1157
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.636,
+      "box": [
+       1198,
+       1127,
+       1362,
+       1165
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.997,
+      "box": [
+       1532,
+       1127,
+       1636,
+       1165
+      ]
+     },
+     {
+      "text": "€ 425.00",
+      "conf": 0.877,
+      "box": [
+       1766,
+       1131,
+       1891,
+       1164
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 1.0,
+      "box": [
+       313,
+       1158,
+       424,
+       1187
+      ]
+     },
+     {
+      "text": "14/01/2026 . Delivery note 3837642",
+      "conf": 0.797,
+      "box": [
+       202,
+       1200,
+       610,
+       1237
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 0.999,
+      "box": [
+       202,
+       1246,
+       247,
+       1282
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.996,
+      "box": [
+       312,
+       1246,
+       542,
+       1282
+      ]
+     },
+     {
+      "text": "3 month(s)",
+      "conf": 0.995,
+      "box": [
+       1196,
+       1251,
+       1362,
+       1289
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.996,
+      "box": [
+       1532,
+       1253,
+       1636,
+       1289
+      ]
+     },
+     {
+      "text": "€ 1,275.00",
+      "conf": 0.67,
+      "box": [
+       1737,
+       1252,
+       1892,
+       1290
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 0.981,
+      "box": [
+       313,
+       1281,
+       424,
+       1310
+      ]
+     },
+     {
+      "text": "14/01/2026 . Delivery note 3796660",
+      "conf": 0.78,
+      "box": [
+       202,
+       1321,
+       608,
+       1360
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.833,
+      "box": [
+       202,
+       1367,
+       247,
+       1403
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.995,
+      "box": [
+       312,
+       1367,
+       542,
+       1405
+      ]
+     },
+     {
+      "text": "3 month(s)",
+      "conf": 0.696,
+      "box": [
+       1196,
+       1372,
+       1362,
+       1410
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.994,
+      "box": [
+       1532,
+       1374,
+       1631,
+       1410
+      ]
+     },
+     {
+      "text": "€ 1,275.00",
+      "conf": 0.794,
+      "box": [
+       1737,
+       1376,
+       1889,
+       1414
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 0.815,
+      "box": [
+       310,
+       1405,
+       422,
+       1434
+      ]
+     },
+     {
+      "text": "03/01/2026 - Delivery note 3021978",
+      "conf": 0.701,
+      "box": [
+       202,
+       1444,
+       608,
+       1484
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 1.0,
+      "box": [
+       201,
+       1494,
+       241,
+       1525
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.798,
+      "box": [
+       310,
+       1494,
+       538,
+       1527
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 0.782,
+      "box": [
+       1194,
+       1497,
+       1362,
+       1535
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.999,
+      "box": [
+       1530,
+       1501,
+       1633,
+       1534
+      ]
+     },
+     {
+      "text": "€ 425.00",
+      "conf": 0.824,
+      "box": [
+       1763,
+       1501,
+       1888,
+       1534
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 0.993,
+      "box": [
+       310,
+       1528,
+       422,
+       1557
+      ]
+     },
+     {
+      "text": "04/01/2026 - Delivery note 9415630",
+      "conf": 0.909,
+      "box": [
+       200,
+       1568,
+       608,
+       1604
+      ]
+     },
+     {
+      "text": "22",
+      "conf": 1.0,
+      "box": [
+       200,
+       1614,
+       245,
+       1650
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.979,
+      "box": [
+       309,
+       1613,
+       539,
+       1652
+      ]
+     },
+     {
+      "text": "12 month(s)",
+      "conf": 0.682,
+      "box": [
+       1175,
+       1618,
+       1359,
+       1656
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.989,
+      "box": [
+       1530,
+       1622,
+       1633,
+       1655
+      ]
+     },
+     {
+      "text": "€ 5,100.00",
+      "conf": 0.803,
+      "box": [
+       1737,
+       1621,
+       1887,
+       1659
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 1.0,
+      "box": [
+       310,
+       1651,
+       422,
+       1681
+      ]
+     },
+     {
+      "text": "04/01/2026 - Delivery note 1322684",
+      "conf": 0.748,
+      "box": [
+       200,
+       1691,
+       608,
+       1730
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 0.943,
+      "box": [
+       200,
+       1737,
+       245,
+       1773
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.92,
+      "box": [
+       309,
+       1737,
+       539,
+       1773
+      ]
+     },
+     {
+      "text": "6 month(s)",
+      "conf": 0.835,
+      "box": [
+       1194,
+       1742,
+       1359,
+       1780
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.999,
+      "box": [
+       1529,
+       1744,
+       1631,
+       1780
+      ]
+     },
+     {
+      "text": "€ 2,550.00",
+      "conf": 0.978,
+      "box": [
+       1735,
+       1744,
+       1887,
+       1782
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 0.989,
+      "box": [
+       310,
+       1775,
+       420,
+       1804
+      ]
+     },
+     {
+      "text": "05/01/2026 - Delivery note 2985250",
+      "conf": 0.603,
+      "box": [
+       198,
+       1812,
+       606,
+       1851
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 0.721,
+      "box": [
+       201,
+       1862,
+       241,
+       1895
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.995,
+      "box": [
+       307,
+       1861,
+       539,
+       1899
+      ]
+     },
+     {
+      "text": "1 month(s)",
+      "conf": 1.0,
+      "box": [
+       1196,
+       1865,
+       1359,
+       1903
+      ]
+     },
+     {
+      "text": "425.00",
+      "conf": 0.95,
+      "box": [
+       1529,
+       1867,
+       1631,
+       1903
+      ]
+     },
+     {
+      "text": "€ 425.00",
+      "conf": 0.673,
+      "box": [
+       1760,
+       1867,
+       1887,
+       1905
+      ]
+     },
+     {
+      "text": "SHA-178",
+      "conf": 0.86,
+      "box": [
+       308,
+       1896,
+       420,
+       1925
+      ]
+     },
+     {
+      "text": "07/01/2026 . Delivery note 2060348",
+      "conf": 0.874,
+      "box": [
+       198,
+       1938,
+       606,
+       1974
+      ]
+     },
+     {
+      "text": "Total excl. VAT",
+      "conf": 0.874,
+      "box": [
+       520,
+       2018,
+       740,
+       2054
+      ]
+     },
+     {
+      "text": "22,473.50",
+      "conf": 0.972,
+      "box": [
+       1075,
+       2020,
+       1218,
+       2058
+      ]
+     },
+     {
+      "text": "Tax summary",
+      "conf": 0.704,
+      "box": [
+       1286,
+       2013,
+       1481,
+       2050
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.882,
+      "box": [
+       521,
+       2072,
+       703,
+       2105
+      ]
+     },
+     {
+      "text": "1,820.35",
+      "conf": 0.893,
+      "box": [
+       1091,
+       2073,
+       1218,
+       2111
+      ]
+     },
+     {
+      "text": "VAT rate",
+      "conf": 0.979,
+      "box": [
+       1311,
+       2063,
+       1427,
+       2092
+      ]
+     },
+     {
+      "text": "Taxable amount",
+      "conf": 0.89,
+      "box": [
+       1462,
+       2063,
+       1681,
+       2094
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.808,
+      "box": [
+       1713,
+       2065,
+       1879,
+       2094
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.794,
+      "box": [
+       1361,
+       2104,
+       1427,
+       2133
+      ]
+     },
+     {
+      "text": "22,473.50",
+      "conf": 0.732,
+      "box": [
+       1558,
+       2106,
+       1678,
+       2135
+      ]
+     },
+     {
+      "text": "1,820.35",
+      "conf": 0.953,
+      "box": [
+       1770,
+       2106,
+       1877,
+       2135
+      ]
+     },
+     {
+      "text": "Invoice total",
+      "conf": 0.999,
+      "box": [
+       517,
+       2135,
+       745,
+       2173
+      ]
+     },
+     {
+      "text": "€ 24,293.85",
+      "conf": 0.657,
+      "box": [
+       1024,
+       2137,
+       1218,
+       2177
+      ]
+     },
+     {
+      "text": "Payment terms: 30",
+      "conf": 0.776,
+      "box": [
+       179,
+       2239,
+       459,
+       2280
+      ]
+     },
+     {
+      "text": "net",
+      "conf": 1.0,
+      "box": [
+       532,
+       2245,
+       586,
+       2274
+      ]
+     },
+     {
+      "text": "Remit to",
+      "conf": 0.773,
+      "box": [
+       180,
+       2298,
+       321,
+       2329
+      ]
+     },
+     {
+      "text": "BIC: KCNOIEVG",
+      "conf": 0.889,
+      "box": [
+       179,
+       2338,
+       416,
+       2374
+      ]
+     },
+     {
+      "text": "We",
+      "conf": 1.0,
+      "box": [
+       183,
+       2414,
+       235,
+       2446
+      ]
+     },
+     {
+      "text": "appreciate your business.",
+      "conf": 0.675,
+      "box": [
+       230,
+       2407,
+       611,
+       2457
+      ]
+     },
+     {
+      "text": "Shannon Telecom Lrd",
+      "conf": 0.651,
+      "box": [
+       251,
+       2634,
+       529,
+       2663
+      ]
+     },
+     {
+      "text": "114 Church Street",
+      "conf": 0.966,
+      "box": [
+       539,
+       2636,
+       769,
+       2665
+      ]
+     },
+     {
+      "text": "Limerick V94 T9PX",
+      "conf": 0.835,
+      "box": [
+       779,
+       2636,
+       1025,
+       2667
+      ]
+     },
+     {
+      "text": "Tel. +353 (0)82 945 1276",
+      "conf": 0.741,
+      "box": [
+       1037,
+       2638,
+       1338,
+       2670
+      ]
+     },
+     {
+      "text": "Email accounts@shannon-telecom ie",
+      "conf": 0.795,
+      "box": [
+       1347,
+       2637,
+       1814,
+       2673
+      ]
+     },
+     {
+      "text": "WWW shannon-telecom ie",
+      "conf": 0.782,
+      "box": [
+       278,
+       2668,
+       600,
+       2697
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-852.984.923 MWST",
+      "conf": 0.634,
+      "box": [
+       612,
+       2670,
+       1048,
+       2699
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.587,
+      "box": [
+       1062,
+       2673,
+       1116,
+       2699
+      ]
+     },
+     {
+      "text": "No. IE8329912A",
+      "conf": 0.796,
+      "box": [
+       1174,
+       2673,
+       1374,
+       2702
+      ]
+     },
+     {
+      "text": "Registered in Ireland No. 239918",
+      "conf": 0.927,
+      "box": [
+       1389,
+       2673,
+       1799,
+       2706
+      ]
+     },
+     {
+      "text": "price",
+      "conf": 0.776,
+      "box": [
+       1546,
+       287,
+       1638,
+       333
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 1.0,
+      "box": [
+       453,
+       2236,
+       537,
+       2287
+      ]
+     },
+     {
+      "text": "Reg",
+      "conf": 1.0,
+      "box": [
+       1113,
+       2669,
+       1176,
+       2709
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

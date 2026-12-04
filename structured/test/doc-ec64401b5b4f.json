@@ -1,0 +1,1550 @@
+{
+ "document": {
+  "id": "doc-ec64401b5b4f",
+  "file": "doc-ec64401b5b4f.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00131",
+  "issue_date": "2026-03-19",
+  "due_date": "2026-04-08",
+  "order_date": "2026-02-14",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "O'Reilly Group Ltd",
+  "address": {
+   "street": "High Street 108",
+   "postal_code": "R95 E1K6",
+   "city": "Kilkenny",
+   "country": "IE"
+  },
+  "phone": "04 047 0720",
+  "email": "finance@oreilly-group.ie",
+  "website": "www.oreilly-group.ie",
+  "vat_id": "CHE-618.624.456",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "MOT-649",
+   "description": "Black anodising 2 March 2026 · Delivery no. 4470118",
+   "quantity": "24.00",
+   "unit": "pc",
+   "unit_price": "5.35",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "128.40",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "MOT-649",
+   "description": "Black anodising 8 March 2026 · Delivery no. 2276784",
+   "quantity": "36.00",
+   "unit": "pc",
+   "unit_price": "5.35",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "192.60",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "MOT-212",
+   "description": "Milled aluminium part to drawing 1 March 2026 · Delivery no. 4482978",
+   "quantity": "100.00",
+   "unit": "pc",
+   "unit_price": "48.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "4800.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "4",
+   "product_code": "MOT-198",
+   "description": "Hardening and tempering 11 March 2026 · Delivery no. 7337895",
+   "quantity": "18.60",
+   "unit": "kg",
+   "unit_price": "3.10",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "57.66",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "5",
+   "product_code": "MOT-369",
+   "description": "Turned part to drawing 13 March 2026 · Delivery no. 1344143",
+   "quantity": "60.00",
+   "unit": "pc",
+   "unit_price": "14.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "870.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "6",
+   "product_code": "MOT-369",
+   "description": "Turned part to drawing 11 March 2026 · Delivery no. 4086178",
+   "quantity": "1.00",
+   "unit": "pc",
+   "unit_price": "14.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "14.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "7",
+   "product_code": "MOT-369",
+   "description": "Turned part to drawing 2 March 2026 · Delivery no. 5392243",
+   "quantity": "500.00",
+   "unit": "pc",
+   "unit_price": "14.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "7250.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOT-959",
+   "description": "8 5-axis CNC milling 1.50 hr 11 March 2026 · Delivery no. 8646603 TAX SUMMARY",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "140.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "210.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "24.00",
+   "tax_amount": "5.35"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "13523.16",
+   "tax_amount": "1095.38"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "13523.16",
+  "total_including_tax": "13523.16",
+  "amount_paid": null,
+  "amount_due": "14618.54"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2311507193549134103",
+  "bic": null,
+  "bank_name": null,
+  "payee": "O'Reilly Group Ltd",
+  "reference": "RF41247393322735",
+  "additional_information": "Invoice 00131",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH2311507193549134103",
+   "creditor": {
+    "name": "O'Reilly Group Ltd",
+    "street": "High Street",
+    "house_number": "108",
+    "postal_code": "R95 E1K6",
+    "city": "Kilkenny",
+    "country": "IE"
+   },
+   "amount": "14618.54",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF41247393322735",
+   "message": "Invoice 00131",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone 04 047 0720",
+   "page": 1,
+   "bbox": [
+    1594,
+    135,
+    1829,
+    156
+   ]
+  },
+  {
+   "category": "other",
+   "text": "O R e i l l y G r o u p",
+   "page": 1,
+   "bbox": [
+    237,
+    183,
+    660,
+    239
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1 February 2026 – 28 February",
+   "page": 1,
+   "bbox": [
+    1360,
+    395,
+    1778,
+    423
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "DELIVERY NO.:",
+   "page": 1,
+   "bbox": [
+    1060,
+    486,
+    1289,
+    507
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Kilkenny, 19 March 2026",
+   "page": 1,
+   "bbox": [
+    1501,
+    745,
+    1829,
+    774
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VAT Reg. No. IE2544842E",
+   "page": 1,
+   "bbox": [
+    1448,
+    2617,
+    1754,
+    2641
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Registered in Ireland No. 465920",
+   "page": 1,
+   "bbox": [
+    1450,
+    2650,
+    1829,
+    2675
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable within 20 days.",
+   "page": 2,
+   "bbox": [
+    238,
+    136,
+    552,
+    165
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 2,
+   "bbox": [
+    236,
+    217,
+    633,
+    245
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e c e i p t",
+   "page": 2,
+   "bbox": [
+    51,
+    1963,
+    169,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a y m e n t p a r t",
+   "page": 2,
+   "bbox": [
+    661,
+    1964,
+    870,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A c c o u n t / P a y a b l e t o",
+   "page": 2,
+   "bbox": [
+    1162,
+    1969,
+    1406,
+    1993
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H 2 3 1 1 5 0 7 1 9 3 5 4 9 1 3 4 1 0 3",
+   "page": 2,
+   "bbox": [
+    1162,
+    2002,
+    1532,
+    2022
+   ]
+  },
+  {
+   "category": "other",
+   "text": "O ' R e i l l y G r o u p L t d",
+   "page": 2,
+   "bbox": [
+    1162,
+    2036,
+    1385,
+    2062
+   ]
+  },
+  {
+   "category": "other",
+   "text": "H i g h S t r e e t 1 0 8",
+   "page": 2,
+   "bbox": [
+    1163,
+    2071,
+    1353,
+    2097
+   ]
+  },
+  {
+   "category": "other",
+   "text": "O R e i l l y G r o u p L t d",
+   "page": 2,
+   "bbox": [
+    50,
+    2085,
+    273,
+    2112
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I E - R 9 5 E 1 K 6 K i l k e n n y",
+   "page": 2,
+   "bbox": [
+    1163,
+    2105,
+    1436,
+    2131
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e f e r e n c e",
+   "page": 2,
+   "bbox": [
+    1163,
+    2171,
+    1281,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R F 4 1 2 4 7 3 9 3 3 2 2 7 3 5",
+   "page": 2,
+   "bbox": [
+    1163,
+    2204,
+    1436,
+    2224
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A d d i t i o n a l i n f o r m a t i o n",
+   "page": 2,
+   "bbox": [
+    1162,
+    2269,
+    1426,
+    2288
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a y a b l e b y",
+   "page": 2,
+   "bbox": [
+    50,
+    2281,
+    165,
+    2302
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E l s i n o r e R e s e a r c h A G",
+   "page": 2,
+   "bbox": [
+    51,
+    2312,
+    321,
+    2332
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I n v o i c e 0 0 1 3 1",
+   "page": 2,
+   "bbox": [
+    1163,
+    2302,
+    1333,
+    2323
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A u s t r a s s e 3 9",
+   "page": 2,
+   "bbox": [
+    49,
+    2347,
+    210,
+    2367
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H - 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    50,
+    2381,
+    235,
+    2401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    1202,
+    2469,
+    1347,
+    2490
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C u r r e n c y",
+   "page": 2,
+   "bbox": [
+    50,
+    2582,
+    146,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C u r r e n c y A m o u n t",
+   "page": 2,
+   "bbox": [
+    660,
+    2580,
+    871,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1 4 6 1 8 . 5 4",
+   "page": 2,
+   "bbox": [
+    169,
+    2627,
+    290,
+    2647
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A c c e p t a n c e p o i n t",
+   "page": 2,
+   "bbox": [
+    376,
+    2719,
+    560,
+    2740
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "8.10% of 24.00 is 1.94, the invoice shows 5.35 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "5.35",
+     "1.94"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 1100.73, the tax total shows 13523.16",
+    "candidates": [
+     "13523.16",
+     "1100.73"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    238,
+    391,
+    552,
+    413
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    234,
+    432,
+    478,
+    460
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    236,
+    474,
+    412,
+    495
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    237,
+    565,
+    812,
+    584
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": null,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    239,
+    1012,
+    595,
+    1034
+   ],
+   "raw_text": "INVOICE NO.: 00131",
+   "normalized_value": "00131",
+   "confidence": null,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    238,
+    962,
+    672,
+    991
+   ],
+   "raw_text": "PAYMENT DUE: 8 April 2026",
+   "normalized_value": "2026-04-08",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('payment due')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1059,
+    534,
+    1596,
+    562
+   ],
+   "raw_text": "ORDERED ON: 14 February 2026",
+   "normalized_value": "2026-02-14",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1501,
+    745,
+    1829,
+    774
+   ],
+   "raw_text": "Kilkenny, 19 March 2026",
+   "normalized_value": "2026-03-19",
+   "confidence": null,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    965,
+    137,
+    1320,
+    174
+   ],
+   "raw_text": "O'Reilly Group Ltd",
+   "normalized_value": "O'Reilly Group Ltd",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    966,
+    191,
+    1154,
+    216
+   ],
+   "raw_text": "108 High Street",
+   "normalized_value": "High Street 108",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "IE",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1594,
+    135,
+    1829,
+    156
+   ],
+   "raw_text": "Phone 04 047 0720",
+   "normalized_value": "04 047 0720",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1461,
+    172,
+    1829,
+    198
+   ],
+   "raw_text": "Email finance@oreilly-group.ie",
+   "normalized_value": "finance@oreilly-group.ie",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1522,
+    209,
+    1829,
+    235
+   ],
+   "raw_text": "www.oreilly-group.ie",
+   "normalized_value": "www.oreilly-group.ie",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    936,
+    2616,
+    1386,
+    2641
+   ],
+   "raw_text": "CHE-618.624.456",
+   "normalized_value": "CHE-618.624.456",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "R95 E1K6",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Kilkenny",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    256,
+    1200,
+    1811,
+    1228
+   ],
+   "raw_text": "1 Black anodising 24.00 pc 5.35 8.1% 128.40",
+   "normalized_value": "24.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    256,
+    1200,
+    1811,
+    1228
+   ],
+   "raw_text": "1 Black anodising 24.00 pc 5.35 8.1% 128.40",
+   "normalized_value": "5.35",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    256,
+    1200,
+    1811,
+    1228
+   ],
+   "raw_text": "1 Black anodising 24.00 pc 5.35 8.1% 128.40",
+   "normalized_value": "128.40",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    256,
+    1200,
+    1811,
+    1228
+   ],
+   "raw_text": "1 Black anodising 24.00 pc 5.35 8.1% 128.40",
+   "normalized_value": "Black anodising 2 March 2026 · Delivery no. 4470118",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    255,
+    1347,
+    1811,
+    1375
+   ],
+   "raw_text": "2 Black anodising 36.00 pc 5.35 8.1% 192.60",
+   "normalized_value": "36.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    255,
+    1347,
+    1811,
+    1375
+   ],
+   "raw_text": "2 Black anodising 36.00 pc 5.35 8.1% 192.60",
+   "normalized_value": "5.35",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    255,
+    1347,
+    1811,
+    1375
+   ],
+   "raw_text": "2 Black anodising 36.00 pc 5.35 8.1% 192.60",
+   "normalized_value": "192.60",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    255,
+    1347,
+    1811,
+    1375
+   ],
+   "raw_text": "2 Black anodising 36.00 pc 5.35 8.1% 192.60",
+   "normalized_value": "Black anodising 8 March 2026 · Delivery no. 2276784",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    254,
+    1494,
+    1811,
+    1522
+   ],
+   "raw_text": "3 Milled aluminium part to drawing 100.00 pc 48.00 8.1% 4,800.00",
+   "normalized_value": "100.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    254,
+    1494,
+    1811,
+    1522
+   ],
+   "raw_text": "3 Milled aluminium part to drawing 100.00 pc 48.00 8.1% 4,800.00",
+   "normalized_value": "48.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    254,
+    1494,
+    1811,
+    1522
+   ],
+   "raw_text": "3 Milled aluminium part to drawing 100.00 pc 48.00 8.1% 4,800.00",
+   "normalized_value": "4800.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    254,
+    1494,
+    1811,
+    1522
+   ],
+   "raw_text": "3 Milled aluminium part to drawing 100.00 pc 48.00 8.1% 4,800.00",
+   "normalized_value": "Milled aluminium part to drawing 1 March 2026 · Delivery no. 4482978",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    254,
+    1641,
+    1811,
+    1669
+   ],
+   "raw_text": "4 Hardening and tempering 18.60 kg 3.10 8.1% 57.66",
+   "normalized_value": "18.60",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    254,
+    1641,
+    1811,
+    1669
+   ],
+   "raw_text": "4 Hardening and tempering 18.60 kg 3.10 8.1% 57.66",
+   "normalized_value": "3.10",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    254,
+    1641,
+    1811,
+    1669
+   ],
+   "raw_text": "4 Hardening and tempering 18.60 kg 3.10 8.1% 57.66",
+   "normalized_value": "57.66",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    254,
+    1641,
+    1811,
+    1669
+   ],
+   "raw_text": "4 Hardening and tempering 18.60 kg 3.10 8.1% 57.66",
+   "normalized_value": "Hardening and tempering 11 March 2026 · Delivery no. 7337895",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    254,
+    1787,
+    1811,
+    1816
+   ],
+   "raw_text": "5 Turned part to drawing 60.00 pc 14.50 8.1% 870.00",
+   "normalized_value": "60.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    254,
+    1787,
+    1811,
+    1816
+   ],
+   "raw_text": "5 Turned part to drawing 60.00 pc 14.50 8.1% 870.00",
+   "normalized_value": "14.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    254,
+    1787,
+    1811,
+    1816
+   ],
+   "raw_text": "5 Turned part to drawing 60.00 pc 14.50 8.1% 870.00",
+   "normalized_value": "870.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    254,
+    1787,
+    1811,
+    1816
+   ],
+   "raw_text": "5 Turned part to drawing 60.00 pc 14.50 8.1% 870.00",
+   "normalized_value": "Turned part to drawing 13 March 2026 · Delivery no. 1344143",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    255,
+    1934,
+    1811,
+    1963
+   ],
+   "raw_text": "6 Turned part to drawing 1.00 pc 14.50 8.1% 14.50",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    255,
+    1934,
+    1811,
+    1963
+   ],
+   "raw_text": "6 Turned part to drawing 1.00 pc 14.50 8.1% 14.50",
+   "normalized_value": "14.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    255,
+    1934,
+    1811,
+    1963
+   ],
+   "raw_text": "6 Turned part to drawing 1.00 pc 14.50 8.1% 14.50",
+   "normalized_value": "14.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    255,
+    1934,
+    1811,
+    1963
+   ],
+   "raw_text": "6 Turned part to drawing 1.00 pc 14.50 8.1% 14.50",
+   "normalized_value": "Turned part to drawing 11 March 2026 · Delivery no. 4086178",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    255,
+    2081,
+    1811,
+    2110
+   ],
+   "raw_text": "7 Turned part to drawing 500.00 pc 14.50 8.1% 7,250.00",
+   "normalized_value": "500.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    255,
+    2081,
+    1811,
+    2110
+   ],
+   "raw_text": "7 Turned part to drawing 500.00 pc 14.50 8.1% 7,250.00",
+   "normalized_value": "14.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    255,
+    2081,
+    1811,
+    2110
+   ],
+   "raw_text": "7 Turned part to drawing 500.00 pc 14.50 8.1% 7,250.00",
+   "normalized_value": "7250.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    255,
+    2081,
+    1811,
+    2110
+   ],
+   "raw_text": "7 Turned part to drawing 500.00 pc 14.50 8.1% 7,250.00",
+   "normalized_value": "Turned part to drawing 2 March 2026 · Delivery no. 5392243",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    255,
+    2228,
+    1811,
+    2257
+   ],
+   "raw_text": "8 5-axis CNC milling 1.50 hr 140.00 8.1% 210.00",
+   "normalized_value": "140.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    255,
+    2228,
+    1811,
+    2257
+   ],
+   "raw_text": "8 5-axis CNC milling 1.50 hr 140.00 8.1% 210.00",
+   "normalized_value": "210.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    255,
+    2228,
+    1811,
+    2257
+   ],
+   "raw_text": "8 5-axis CNC milling 1.50 hr 140.00 8.1% 210.00",
+   "normalized_value": "8 5-axis CNC milling 1.50 hr 11 March 2026 · Delivery no. 8646603 TAX SUMMARY",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    256,
+    1200,
+    1811,
+    1228
+   ],
+   "raw_text": "1 Black anodising 24.00 pc 5.35 8.1% 128.40",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "24.00",
+    "tax_amount": "5.35"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 1,
+   "bbox": [
+    1459,
+    2489,
+    1809,
+    2511
+   ],
+   "raw_text": "8.1% 13,523.16 1,095.38",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "13523.16",
+    "tax_amount": "1095.38"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    659,
+    2050,
+    1110,
+    2500
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH2311507193549134103",
+    "amount": "14618.54",
+    "currency": "CHF",
+    "reference": "RF41247393322735"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH2311507193549134103",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "RF41247393322735",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "O'Reilly Group Ltd",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 00131",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    652,
+    2403,
+    1339,
+    2428
+   ],
+   "raw_text": "TOTAL BEFORE VAT Fr. 13,523.16",
+   "normalized_value": "13523.16",
+   "confidence": null,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    652,
+    2403,
+    1339,
+    2428
+   ],
+   "raw_text": "TOTAL BEFORE VAT Fr. 13,523.16",
+   "normalized_value": "13523.16",
+   "confidence": null,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    672,
+    2528,
+    1320,
+    2557
+   ],
+   "raw_text": "AMOUNT DUE Fr. 14,618.54",
+   "normalized_value": "14618.54",
+   "confidence": null,
+   "extraction_method": "label_value ('amount due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ec64401b5b4f.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 51
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 30
+   }
+  ],
+  "unassigned_segments": 91
+ },
+ "raw_ocr": {
+  "id": "doc-ec64401b5b4f",
+  "file": "doc-ec64401b5b4f.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "O'Reilly Group Ltd",
+     "108 High Street",
+     "Kilkenny R95 E1K6",
+     "Ireland",
+     "Phone 04 047 0720",
+     "Email finance@oreilly-group.ie",
+     "Web www.oreilly-group.ie",
+     "Elsinore Research AG",
+     "Accounts Payable",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "CUSTOMER VAT NO.: CHE-030.006.295 VAT",
+     "BILLING",
+     "PERIOD:",
+     "1 February 2026 – 28 February",
+     "2026",
+     "DELIVERY NO.: 5206481",
+     "ORDERED ON: 14 February 2026",
+     "YOUR ORDER: B-95584",
+     "Kilkenny, 19 March 2026",
+     "Invoice",
+     "PAYMENT DUE: 8 April 2026",
+     "INVOICE NO.: 00131",
+     "LINE ITEM QTY. UNIT PRICE VAT % TOTAL",
+     "1 Black anodising",
+     "MOT-649",
+     "24.00 pc 5.35 8.1% 128.40",
+     "2 March 2026 · Delivery no. 4470118",
+     "2 Black anodising",
+     "MOT-649",
+     "36.00 pc 5.35 8.1% 192.60",
+     "8 March 2026 · Delivery no. 2276784",
+     "3 Milled aluminium part to drawing",
+     "MOT-212",
+     "100.00 pc 48.00 8.1% 4,800.00",
+     "1 March 2026 · Delivery no. 4482978",
+     "4 Hardening and tempering",
+     "MOT-198",
+     "18.60 kg 3.10 8.1% 57.66",
+     "11 March 2026 · Delivery no. 7337895",
+     "5 Turned part to drawing",
+     "MOT-369",
+     "60.00 pc 14.50 8.1% 870.00",
+     "13 March 2026 · Delivery no. 1344143",
+     "6 Turned part to drawing",
+     "MOT-369",
+     "1.00 pc 14.50 8.1% 14.50",
+     "11 March 2026 · Delivery no. 4086178",
+     "7 Turned part to drawing",
+     "MOT-369",
+     "500.00 pc 14.50 8.1% 7,250.00",
+     "2 March 2026 · Delivery no. 5392243",
+     "8 5-axis CNC milling",
+     "MOT-959",
+     "1.50 hr 140.00 8.1% 210.00",
+     "11 March 2026 · Delivery no. 8646603",
+     "TOTAL BEFORE VAT Fr. 13,523.16",
+     "TAX 1,095.38",
+     "AMOUNT DUE Fr. 14,618.54",
+     "TAX SUMMARY",
+     "VAT % NET TAX",
+     "8.1% 13,523.16 1,095.38",
+     "O'Reilly Group",
+     "O'Reilly Group Ltd",
+     "108 High Street",
+     "Kilkenny R95 E1K6",
+     "Phone 04 047 0720",
+     "Email finance@oreilly-group.ie",
+     "Web www.oreilly-group.ie",
+     "VAT NO. (CH): CHE-618.624.456 VAT VAT Reg. No. IE2544842E",
+     "Registered in Ireland No. 465920"
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "Payable within 20 days.",
+     "We appreciate your business.",
+     "Receipt",
+     "Account / Payable to",
+     "CH23 1150 7193 5491 3410 3",
+     "O'Reilly Group Ltd",
+     "High Street 108",
+     "IE-R95 E1K6 Kilkenny",
+     "Reference",
+     "RF41 2473 9332 2735",
+     "Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount",
+     "CHF 14 618.54",
+     "Acceptance point",
+     "Payment part",
+     "Currency Amount",
+     "CHF 14 618.54",
+     "Account / Payable to",
+     "CH23 1150 7193 5491 3410 3",
+     "O'Reilly Group Ltd",
+     "High Street 108",
+     "IE-R95 E1K6 Kilkenny",
+     "Reference",
+     "RF41 2473 9332 2735",
+     "Additional information",
+     "Invoice 00131",
+     "Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "O'Reilly Group Ltd",
+     "108 High Street",
+     "Kilkenny R95 E1K6",
+     "Phone 04 047 0720",
+     "Email finance@oreilly-group.ie",
+     "Web www.oreilly-group.ie",
+     "VAT NO. (CH): CHE-618.624.456 VAT VAT Reg. No. IE2544842E",
+     "Registered in Ireland No. 465920"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

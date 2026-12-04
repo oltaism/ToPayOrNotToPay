@@ -1,0 +1,2426 @@
+{
+ "document": {
+  "id": "doc-06f217fb0498",
+  "file": "doc-06f217fb0498.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00039",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": "2026-05-05",
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Perret Sàrl",
+  "address": {
+   "street": "Fabrikstraße 43",
+   "postal_code": "5400",
+   "city": "Hallein",
+   "country": "AT"
+  },
+  "phone": "+43 198 665531",
+  "email": "rechnungen@perret.at",
+  "website": null,
+  "vat_id": "CHE-491.853.406",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Kreditorenbuchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "432.96",
+   "tax_amount": "11.26"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "41643.85",
+   "tax_amount": "3373.15"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "42076.81",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "30006.295",
+  "total_including_tax": "45461.22",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Zahlungsbedingungen: 20 Tage netto",
+  "iban": "AT184905274090820480",
+  "bic": "ERSNATXE",
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "2292602",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "2447441",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "4353562",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Seite 1 von 2",
+   "page": 1,
+   "bbox": [
+    1718,
+    98,
+    1872,
+    125
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel. +43 198 665531 E-Mail rechnungen@perret.at www perret.at",
+   "page": 1,
+   "bbox": [
+    494,
+    688,
+    1528,
+    733
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IdNr. ATU71367629 Firmenbuchnummer FN 200178K",
+   "page": 1,
+   "bbox": [
+    699,
+    2718,
+    1340,
+    2750
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Seite 2 von 2",
+   "page": 2,
+   "bbox": [
+    1772,
+    112,
+    1927,
+    143
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Zahlungsbedingungen: 20 Tage netto",
+   "page": 2,
+   "bbox": [
+    190,
+    493,
+    816,
+    556
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Perret Sàrl Fabrikstraße 43 5400 Hallein Tel. +43 198 665531 E-Mail rechnungen@perret.at",
+   "page": 2,
+   "bbox": [
+    169,
+    2670,
+    1277,
+    2724
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IdNr: ATU71367629 Firmenbuchnummer FN 200178K",
+   "page": 2,
+   "bbox": [
+    697,
+    2714,
+    1337,
+    2756
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 42076.81 + tax 30006.295 = 72083.105, the invoice shows 45461.22",
+    "candidates": [
+     "45461.22",
+     "72083.105"
+    ]
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country AT"
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 3384.41, the tax total shows 30006.295",
+    "candidates": [
+     "30006.295",
+     "3384.41"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    147,
+    821,
+    516,
+    861
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.982,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    146,
+    860,
+    522,
+    913
+   ],
+   "raw_text": "Kreditorenbuchhaltung",
+   "normalized_value": "Kreditorenbuchhaltung",
+   "confidence": 0.993,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    147,
+    913,
+    373,
+    953
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.734,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    147,
+    956,
+    341,
+    996
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.973,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    147,
+    956,
+    341,
+    996
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.973,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    147,
+    1002,
+    295,
+    1042
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.511,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    146,
+    1054,
+    660,
+    1095
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.572,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    148,
+    1291,
+    1699,
+    1348
+   ],
+   "raw_text": "Rechnungsnummer 00039 Ausstellungsdatum 2026-06-06 Fälligkeitsdatum 2026-06-26",
+   "normalized_value": "00039",
+   "confidence": 0.811,
+   "extraction_method": "label_value ('rechnungsnummer')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1083,
+    971,
+    1684,
+    1020
+   ],
+   "raw_text": "Auftragsdatum 2026-05-05",
+   "normalized_value": "2026-05-05",
+   "confidence": 0.764,
+   "extraction_method": "label_value:date_dmy ('auftragsdatum')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1081,
+    819,
+    1640,
+    864
+   ],
+   "raw_text": "2292602",
+   "normalized_value": "2292602",
+   "confidence": 0.836,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    163,
+    1623,
+    630,
+    1659
+   ],
+   "raw_text": "2447441",
+   "normalized_value": "2447441",
+   "confidence": 0.975,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    164,
+    1727,
+    634,
+    1760
+   ],
+   "raw_text": "4353562",
+   "normalized_value": "4353562",
+   "confidence": 0.623,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    880,
+    455,
+    1141,
+    508
+   ],
+   "raw_text": "Perret Sàrl",
+   "normalized_value": "Perret Sàrl",
+   "confidence": 0.84,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    890,
+    515,
+    1131,
+    553
+   ],
+   "raw_text": "Fabrikstraße 43",
+   "normalized_value": "Fabrikstraße 43",
+   "confidence": 0.703,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    915,
+    554,
+    1108,
+    594
+   ],
+   "raw_text": "5400 Hallein",
+   "normalized_value": "5400",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    915,
+    554,
+    1108,
+    594
+   ],
+   "raw_text": "5400 Hallein",
+   "normalized_value": "Hallein",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "AT",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    494,
+    688,
+    1528,
+    733
+   ],
+   "raw_text": "Tel. +43 198 665531",
+   "normalized_value": "+43 198 665531",
+   "confidence": 0.752,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    494,
+    688,
+    1528,
+    733
+   ],
+   "raw_text": "rechnungen@perret.at",
+   "normalized_value": "rechnungen@perret.at",
+   "confidence": 0.752,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    171,
+    2682,
+    1868,
+    2720
+   ],
+   "raw_text": "CHE-491.853.406",
+   "normalized_value": "CHE-491.853.406",
+   "confidence": 0.538,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    401,
+    319,
+    1921,
+    393
+   ],
+   "raw_text": "2,6 % 432,96 11,26 MwSt.-Betrag 3384,41",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "432.96",
+    "tax_amount": "11.26"
+   },
+   "confidence": 0.776,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 2,
+   "bbox": [
+    399,
+    390,
+    1909,
+    451
+   ],
+   "raw_text": "8,1 % 41643,85 3373,15 Rechnungsbetrag 45461,22 €",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "41643.85",
+    "tax_amount": "3373.15"
+   },
+   "confidence": 0.863,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    188,
+    608,
+    1017,
+    668
+   ],
+   "raw_text": "AT184905274090820480",
+   "normalized_value": "AT184905274090820480",
+   "confidence": 0.85,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    190,
+    493,
+    816,
+    556
+   ],
+   "raw_text": "Zahlungsbedingungen: 20 Tage netto",
+   "normalized_value": "Zahlungsbedingungen: 20 Tage netto",
+   "confidence": 0.982,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 2,
+   "bbox": [
+    191,
+    561,
+    290,
+    601
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    187,
+    651,
+    593,
+    704
+   ],
+   "raw_text": "BICISWIFT: ERSNATXE",
+   "normalized_value": "ERSNATXE",
+   "confidence": 0.748,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1229,
+    259,
+    1924,
+    315
+   ],
+   "raw_text": "Summe netto 42076,81",
+   "normalized_value": "42076.81",
+   "confidence": 0.75,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    146,
+    1054,
+    660,
+    1095
+   ],
+   "raw_text": "Ihre MWST-Nr : CHE-030.006.295",
+   "normalized_value": "30006.295",
+   "confidence": 0.572,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1246,
+    390,
+    1909,
+    451
+   ],
+   "raw_text": "Rechnungsbetrag 45461,22 €",
+   "normalized_value": "45461.22",
+   "confidence": 0.929,
+   "extraction_method": "label_value ('rechnungsbetrag')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-06f217fb0498.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 39
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 14
+   }
+  ],
+  "unassigned_segments": 102
+ },
+ "raw_ocr": {
+  "id": "doc-06f217fb0498",
+  "file": "doc-06f217fb0498.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1 von 2",
+     "Perret Sàrl",
+     "Fabrikstraße 43",
+     "5400 Hallein",
+     "Österreich",
+     "Tel. +43 198 665531 E-Mail rechnungen@perret.at www perret.at",
+     "Elsinore Research AG Lieferschein 2292602",
+     "Kreditorenbuchhaltung 2026-05-01",
+     "Austrasse 39 Abrechnungsperiode 2026-05-31",
+     "4052 Basel Auftragsdatum 2026-05-05",
+     "Schweiz",
+     "Ihre MWST-Nr : CHE-030.006.295",
+     "Rechnung",
+     "Rechnungsnummer 00039 Ausstellungsdatum 2026-06-06 Fälligkeitsdatum 2026-06-26",
+     "Preis/",
+     "Gesamt",
+     "Position Text Artikelnummer Anzahl Einheit MwSt",
+     "€",
+     "1 Trinkwasser SAC-162 120 m3 1,60 2,6 % 192,00",
+     "2026-05-25 Lieferschein 2447441",
+     "2 Trinkwasser SAC-162 120 m' 1,60 2,6 % 192,00",
+     "2026-05-26 Lieferschein 4353562",
+     "3 Trinkwasser SAC-162 12 m? 1,60 2,6 % 19,20",
+     "2026-05-26 Lieferschein 7625455",
+     "4 Trinkwasser SAC-162 18,6 m' 1,60 2,6 % 29,76",
+     "2026-05-21 Lieferschein 5895022",
+     "5 Energie Hochtarif SAC-195 64100 kWh 0,305 8,1 % 19550,50",
+     "2026-05-25 Lieferschein 7652709",
+     "6 Energie Hochtarif SAC-195 12500 kWh 0,305 8,1 % 3812,50",
+     "2026-05-26 Lieferschein 6544857",
+     "7 Energie Hochtarif SAC-195 8420 kWh 0,305 8,1 % 2568,10",
+     "2026-05-29 Lieferschein 8083602",
+     "8 Energie Hochtarif SAC-195 36800 kWh 0,305 8,1 % 11224,00",
+     "2026-05-29 Lieferschein 3001318",
+     "9 Herkunftsnachweis Ökostrom SAC-910 210500 kWh 0,021 8,1 % 4420,50",
+     "2026-06-02 Lieferschein 1971283",
+     "10 Herkunftsnachweis Ökostrom SAC-910 3250 kWh 0,021 8,1 % 68,25",
+     "2026-05-28 Lieferschein 8659872",
+     "Perret Sàrl Fabrikstraße 43 5400 Hallein Tel. +43 198 665531 EMail rechnungen@perret at Www perret.at UID (CH): CHE-491.853.406 USt-",
+     "IdNr. ATU71367629 Firmenbuchnummer FN 200178K"
+    ],
+    "words": [
+     {
+      "text": "Seite 1 von 2",
+      "conf": 0.731,
+      "box": [
+       1718,
+       98,
+       1872,
+       125
+      ]
+     },
+     {
+      "text": "Perret Sàrl",
+      "conf": 0.84,
+      "box": [
+       880,
+       455,
+       1141,
+       508
+      ]
+     },
+     {
+      "text": "Fabrikstraße 43",
+      "conf": 0.703,
+      "box": [
+       890,
+       515,
+       1131,
+       553
+      ]
+     },
+     {
+      "text": "5400 Hallein",
+      "conf": 0.999,
+      "box": [
+       915,
+       554,
+       1108,
+       594
+      ]
+     },
+     {
+      "text": "Österreich",
+      "conf": 1.0,
+      "box": [
+       931,
+       593,
+       1094,
+       633
+      ]
+     },
+     {
+      "text": "Tel. +43 198 665531",
+      "conf": 0.864,
+      "box": [
+       494,
+       689,
+       804,
+       727
+      ]
+     },
+     {
+      "text": "E-Mail rechnungen@perret.at",
+      "conf": 0.956,
+      "box": [
+       839,
+       688,
+       1282,
+       733
+      ]
+     },
+     {
+      "text": "www perret.at",
+      "conf": 0.752,
+      "box": [
+       1312,
+       688,
+       1528,
+       732
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.982,
+      "box": [
+       147,
+       821,
+       516,
+       861
+      ]
+     },
+     {
+      "text": "Lieferschein",
+      "conf": 0.836,
+      "box": [
+       1081,
+       819,
+       1307,
+       864
+      ]
+     },
+     {
+      "text": "2292602",
+      "conf": 0.993,
+      "box": [
+       1486,
+       821,
+       1640,
+       861
+      ]
+     },
+     {
+      "text": "Kreditorenbuchhaltung",
+      "conf": 0.993,
+      "box": [
+       146,
+       860,
+       522,
+       913
+      ]
+     },
+     {
+      "text": "2026-05-01",
+      "conf": 0.983,
+      "box": [
+       1486,
+       874,
+       1679,
+       914
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.734,
+      "box": [
+       147,
+       913,
+       373,
+       953
+      ]
+     },
+     {
+      "text": "Abrechnungsperiode",
+      "conf": 0.979,
+      "box": [
+       1083,
+       896,
+       1454,
+       945
+      ]
+     },
+     {
+      "text": "2026-05-31",
+      "conf": 0.863,
+      "box": [
+       1486,
+       917,
+       1679,
+       957
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.973,
+      "box": [
+       147,
+       956,
+       341,
+       996
+      ]
+     },
+     {
+      "text": "Auftragsdatum",
+      "conf": 1.0,
+      "box": [
+       1083,
+       971,
+       1354,
+       1020
+      ]
+     },
+     {
+      "text": "2026-05-05",
+      "conf": 0.764,
+      "box": [
+       1486,
+       972,
+       1684,
+       1012
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.511,
+      "box": [
+       147,
+       1002,
+       295,
+       1042
+      ]
+     },
+     {
+      "text": "Ihre MWST-Nr : CHE-030.006.295",
+      "conf": 0.572,
+      "box": [
+       146,
+       1054,
+       660,
+       1095
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       142,
+       1174,
+       479,
+       1264
+      ]
+     },
+     {
+      "text": "Rechnungsnummer 00039",
+      "conf": 0.82,
+      "box": [
+       148,
+       1294,
+       613,
+       1348
+      ]
+     },
+     {
+      "text": "Ausstellungsdatum 2026-06-06",
+      "conf": 0.938,
+      "box": [
+       631,
+       1293,
+       1180,
+       1342
+      ]
+     },
+     {
+      "text": "Fälligkeitsdatum 2026-06-26",
+      "conf": 0.811,
+      "box": [
+       1197,
+       1291,
+       1699,
+       1340
+      ]
+     },
+     {
+      "text": "Preis/",
+      "conf": 0.958,
+      "box": [
+       1433,
+       1411,
+       1542,
+       1451
+      ]
+     },
+     {
+      "text": "Gesamt",
+      "conf": 1.0,
+      "box": [
+       1723,
+       1433,
+       1867,
+       1474
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 1.0,
+      "box": [
+       163,
+       1459,
+       309,
+       1499
+      ]
+     },
+     {
+      "text": "Text",
+      "conf": 1.0,
+      "box": [
+       330,
+       1459,
+       411,
+       1499
+      ]
+     },
+     {
+      "text": "Artikelnummer",
+      "conf": 1.0,
+      "box": [
+       894,
+       1456,
+       1149,
+       1496
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 1.0,
+      "box": [
+       1267,
+       1456,
+       1394,
+       1496
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1413,
+       1454,
+       1544,
+       1496
+      ]
+     },
+     {
+      "text": "MwSt",
+      "conf": 1.0,
+      "box": [
+       1564,
+       1456,
+       1670,
+       1496
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1836,
+       1480,
+       1863,
+       1511
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.986,
+      "box": [
+       170,
+       1575,
+       186,
+       1602
+      ]
+     },
+     {
+      "text": "Trinkwasser",
+      "conf": 1.0,
+      "box": [
+       330,
+       1568,
+       542,
+       1608
+      ]
+     },
+     {
+      "text": "SAC-162",
+      "conf": 0.751,
+      "box": [
+       894,
+       1566,
+       1046,
+       1606
+      ]
+     },
+     {
+      "text": "120 m3",
+      "conf": 0.613,
+      "box": [
+       1264,
+       1561,
+       1394,
+       1606
+      ]
+     },
+     {
+      "text": "1,60",
+      "conf": 0.721,
+      "box": [
+       1461,
+       1566,
+       1542,
+       1611
+      ]
+     },
+     {
+      "text": "2,6 %",
+      "conf": 0.669,
+      "box": [
+       1575,
+       1566,
+       1677,
+       1608
+      ]
+     },
+     {
+      "text": "192,00",
+      "conf": 0.999,
+      "box": [
+       1739,
+       1560,
+       1868,
+       1610
+      ]
+     },
+     {
+      "text": "2026-05-25",
+      "conf": 0.975,
+      "box": [
+       163,
+       1623,
+       327,
+       1659
+      ]
+     },
+     {
+      "text": "Lieferschein 2447441",
+      "conf": 0.98,
+      "box": [
+       338,
+       1624,
+       630,
+       1655
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       164,
+       1677,
+       191,
+       1708
+      ]
+     },
+     {
+      "text": "Trinkwasser",
+      "conf": 1.0,
+      "box": [
+       330,
+       1673,
+       542,
+       1713
+      ]
+     },
+     {
+      "text": "SAC-162",
+      "conf": 0.999,
+      "box": [
+       894,
+       1671,
+       1046,
+       1711
+      ]
+     },
+     {
+      "text": "120 m'",
+      "conf": 0.271,
+      "box": [
+       1264,
+       1666,
+       1394,
+       1711
+      ]
+     },
+     {
+      "text": "1,60",
+      "conf": 0.603,
+      "box": [
+       1461,
+       1669,
+       1542,
+       1713
+      ]
+     },
+     {
+      "text": "2,6 %",
+      "conf": 0.996,
+      "box": [
+       1575,
+       1669,
+       1679,
+       1713
+      ]
+     },
+     {
+      "text": "192,00",
+      "conf": 0.958,
+      "box": [
+       1742,
+       1669,
+       1867,
+       1711
+      ]
+     },
+     {
+      "text": "2026-05-26",
+      "conf": 0.623,
+      "box": [
+       164,
+       1727,
+       326,
+       1760
+      ]
+     },
+     {
+      "text": "Lieferschein 4353562",
+      "conf": 0.967,
+      "box": [
+       338,
+       1727,
+       634,
+       1760
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.999,
+      "box": [
+       167,
+       1779,
+       191,
+       1813
+      ]
+     },
+     {
+      "text": "Trinkwasser",
+      "conf": 1.0,
+      "box": [
+       328,
+       1774,
+       543,
+       1824
+      ]
+     },
+     {
+      "text": "SAC-162",
+      "conf": 1.0,
+      "box": [
+       894,
+       1774,
+       1046,
+       1814
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1285,
+       1774,
+       1339,
+       1814
+      ]
+     },
+     {
+      "text": "1,60",
+      "conf": 0.991,
+      "box": [
+       1461,
+       1774,
+       1544,
+       1814
+      ]
+     },
+     {
+      "text": "2,6 %",
+      "conf": 0.945,
+      "box": [
+       1577,
+       1774,
+       1679,
+       1816
+      ]
+     },
+     {
+      "text": "19,20",
+      "conf": 0.994,
+      "box": [
+       1765,
+       1771,
+       1867,
+       1814
+      ]
+     },
+     {
+      "text": "2026-05-26",
+      "conf": 0.964,
+      "box": [
+       164,
+       1832,
+       324,
+       1863
+      ]
+     },
+     {
+      "text": "Lieferschein 7625455",
+      "conf": 0.809,
+      "box": [
+       337,
+       1831,
+       635,
+       1867
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       167,
+       1884,
+       193,
+       1916
+      ]
+     },
+     {
+      "text": "Trinkwasser",
+      "conf": 0.999,
+      "box": [
+       330,
+       1881,
+       542,
+       1919
+      ]
+     },
+     {
+      "text": "SAC-162",
+      "conf": 1.0,
+      "box": [
+       894,
+       1877,
+       1049,
+       1917
+      ]
+     },
+     {
+      "text": "18,6 m'",
+      "conf": 0.537,
+      "box": [
+       1254,
+       1873,
+       1397,
+       1922
+      ]
+     },
+     {
+      "text": "1,60",
+      "conf": 1.0,
+      "box": [
+       1463,
+       1879,
+       1544,
+       1921
+      ]
+     },
+     {
+      "text": "2,6 %",
+      "conf": 0.411,
+      "box": [
+       1577,
+       1877,
+       1679,
+       1921
+      ]
+     },
+     {
+      "text": "29,76",
+      "conf": 0.962,
+      "box": [
+       1762,
+       1877,
+       1867,
+       1921
+      ]
+     },
+     {
+      "text": "2026-05-21",
+      "conf": 0.87,
+      "box": [
+       164,
+       1937,
+       319,
+       1968
+      ]
+     },
+     {
+      "text": "Lieferschein 5895022",
+      "conf": 0.621,
+      "box": [
+       338,
+       1935,
+       634,
+       1968
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       169,
+       1987,
+       193,
+       2021
+      ]
+     },
+     {
+      "text": "Energie Hochtarif",
+      "conf": 0.99,
+      "box": [
+       331,
+       1983,
+       632,
+       2032
+      ]
+     },
+     {
+      "text": "SAC-195",
+      "conf": 0.999,
+      "box": [
+       897,
+       1982,
+       1049,
+       2022
+      ]
+     },
+     {
+      "text": "64100 kWh",
+      "conf": 0.989,
+      "box": [
+       1191,
+       1981,
+       1394,
+       2025
+      ]
+     },
+     {
+      "text": "0,305",
+      "conf": 0.902,
+      "box": [
+       1440,
+       1982,
+       1544,
+       2026
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.752,
+      "box": [
+       1577,
+       1982,
+       1679,
+       2024
+      ]
+     },
+     {
+      "text": "19550,50",
+      "conf": 0.971,
+      "box": [
+       1699,
+       1976,
+       1871,
+       2027
+      ]
+     },
+     {
+      "text": "2026-05-25",
+      "conf": 0.939,
+      "box": [
+       166,
+       2041,
+       327,
+       2077
+      ]
+     },
+     {
+      "text": "Lieferschein 7652709",
+      "conf": 0.782,
+      "box": [
+       338,
+       2040,
+       634,
+       2073
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       167,
+       2092,
+       193,
+       2126
+      ]
+     },
+     {
+      "text": "Energie Hochtarif",
+      "conf": 0.948,
+      "box": [
+       331,
+       2085,
+       632,
+       2137
+      ]
+     },
+     {
+      "text": "SAC-195",
+      "conf": 0.945,
+      "box": [
+       897,
+       2087,
+       1049,
+       2127
+      ]
+     },
+     {
+      "text": "12500 kWh",
+      "conf": 0.992,
+      "box": [
+       1194,
+       2087,
+       1394,
+       2129
+      ]
+     },
+     {
+      "text": "0,305",
+      "conf": 0.874,
+      "box": [
+       1440,
+       2087,
+       1544,
+       2129
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.856,
+      "box": [
+       1577,
+       2087,
+       1679,
+       2129
+      ]
+     },
+     {
+      "text": "3812,50",
+      "conf": 1.0,
+      "box": [
+       1721,
+       2087,
+       1869,
+       2129
+      ]
+     },
+     {
+      "text": "2026-05-26",
+      "conf": 0.725,
+      "box": [
+       166,
+       2144,
+       327,
+       2180
+      ]
+     },
+     {
+      "text": "Lieferschein 6544857",
+      "conf": 0.959,
+      "box": [
+       340,
+       2145,
+       634,
+       2176
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       167,
+       2197,
+       191,
+       2229
+      ]
+     },
+     {
+      "text": "Energie Hochtarif",
+      "conf": 1.0,
+      "box": [
+       334,
+       2190,
+       633,
+       2242
+      ]
+     },
+     {
+      "text": "SAC-195",
+      "conf": 0.991,
+      "box": [
+       897,
+       2192,
+       1049,
+       2232
+      ]
+     },
+     {
+      "text": "8420 kWh",
+      "conf": 0.96,
+      "box": [
+       1214,
+       2192,
+       1394,
+       2232
+      ]
+     },
+     {
+      "text": "0,305",
+      "conf": 1.0,
+      "box": [
+       1440,
+       2192,
+       1544,
+       2234
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.783,
+      "box": [
+       1577,
+       2190,
+       1682,
+       2234
+      ]
+     },
+     {
+      "text": "2568,10",
+      "conf": 0.642,
+      "box": [
+       1721,
+       2190,
+       1869,
+       2232
+      ]
+     },
+     {
+      "text": "2026-05-29",
+      "conf": 0.778,
+      "box": [
+       165,
+       2246,
+       327,
+       2283
+      ]
+     },
+     {
+      "text": "Lieferschein 8083602",
+      "conf": 1.0,
+      "box": [
+       340,
+       2248,
+       637,
+       2281
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.836,
+      "box": [
+       167,
+       2302,
+       193,
+       2334
+      ]
+     },
+     {
+      "text": "Energie Hochtarif",
+      "conf": 0.997,
+      "box": [
+       334,
+       2293,
+       633,
+       2345
+      ]
+     },
+     {
+      "text": "SAC-195",
+      "conf": 0.811,
+      "box": [
+       897,
+       2295,
+       1051,
+       2335
+      ]
+     },
+     {
+      "text": "36800 kWh",
+      "conf": 0.576,
+      "box": [
+       1194,
+       2295,
+       1396,
+       2335
+      ]
+     },
+     {
+      "text": "0,305",
+      "conf": 0.943,
+      "box": [
+       1440,
+       2295,
+       1544,
+       2337
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.633,
+      "box": [
+       1580,
+       2295,
+       1682,
+       2337
+      ]
+     },
+     {
+      "text": "11224,00",
+      "conf": 0.994,
+      "box": [
+       1701,
+       2289,
+       1871,
+       2340
+      ]
+     },
+     {
+      "text": "2026-05-29",
+      "conf": 0.999,
+      "box": [
+       167,
+       2353,
+       326,
+       2386
+      ]
+     },
+     {
+      "text": "Lieferschein 3001318",
+      "conf": 0.988,
+      "box": [
+       340,
+       2353,
+       637,
+       2386
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       169,
+       2405,
+       193,
+       2439
+      ]
+     },
+     {
+      "text": "Herkunftsnachweis Ökostrom",
+      "conf": 0.802,
+      "box": [
+       335,
+       2397,
+       834,
+       2442
+      ]
+     },
+     {
+      "text": "SAC-910",
+      "conf": 1.0,
+      "box": [
+       897,
+       2400,
+       1049,
+       2440
+      ]
+     },
+     {
+      "text": "210500 kWh",
+      "conf": 0.993,
+      "box": [
+       1171,
+       2400,
+       1396,
+       2440
+      ]
+     },
+     {
+      "text": "0,021",
+      "conf": 1.0,
+      "box": [
+       1440,
+       2400,
+       1542,
+       2442
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.616,
+      "box": [
+       1580,
+       2400,
+       1682,
+       2442
+      ]
+     },
+     {
+      "text": "4420,50",
+      "conf": 1.0,
+      "box": [
+       1721,
+       2392,
+       1870,
+       2444
+      ]
+     },
+     {
+      "text": "2026-06-02",
+      "conf": 0.986,
+      "box": [
+       167,
+       2458,
+       326,
+       2489
+      ]
+     },
+     {
+      "text": "Lieferschein 1971283",
+      "conf": 0.795,
+      "box": [
+       339,
+       2454,
+       638,
+       2490
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.999,
+      "box": [
+       168,
+       2507,
+       220,
+       2547
+      ]
+     },
+     {
+      "text": "Herkunftsnachweis Ökostrom",
+      "conf": 0.787,
+      "box": [
+       335,
+       2502,
+       834,
+       2547
+      ]
+     },
+     {
+      "text": "SAC-910",
+      "conf": 0.791,
+      "box": [
+       897,
+       2502,
+       1051,
+       2545
+      ]
+     },
+     {
+      "text": "3250 kWh",
+      "conf": 0.998,
+      "box": [
+       1216,
+       2505,
+       1396,
+       2545
+      ]
+     },
+     {
+      "text": "0,021",
+      "conf": 1.0,
+      "box": [
+       1443,
+       2505,
+       1542,
+       2547
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 1.0,
+      "box": [
+       1580,
+       2502,
+       1682,
+       2545
+      ]
+     },
+     {
+      "text": "68,25",
+      "conf": 1.0,
+      "box": [
+       1767,
+       2502,
+       1869,
+       2545
+      ]
+     },
+     {
+      "text": "2026-05-28",
+      "conf": 0.9,
+      "box": [
+       168,
+       2562,
+       329,
+       2598
+      ]
+     },
+     {
+      "text": "Lieferschein 8659872",
+      "conf": 0.783,
+      "box": [
+       340,
+       2561,
+       637,
+       2594
+      ]
+     },
+     {
+      "text": "Perret Sàrl",
+      "conf": 0.619,
+      "box": [
+       171,
+       2688,
+       298,
+       2718
+      ]
+     },
+     {
+      "text": "Fabrikstraße 43",
+      "conf": 1.0,
+      "box": [
+       310,
+       2688,
+       499,
+       2718
+      ]
+     },
+     {
+      "text": "5400 Hallein",
+      "conf": 1.0,
+      "box": [
+       510,
+       2685,
+       664,
+       2718
+      ]
+     },
+     {
+      "text": "Tel. +43 198 665531",
+      "conf": 0.894,
+      "box": [
+       676,
+       2686,
+       918,
+       2718
+      ]
+     },
+     {
+      "text": "EMail rechnungen@perret at",
+      "conf": 0.538,
+      "box": [
+       932,
+       2686,
+       1276,
+       2718
+      ]
+     },
+     {
+      "text": "Www perret.at",
+      "conf": 0.593,
+      "box": [
+       1287,
+       2684,
+       1458,
+       2720
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-491.853.406",
+      "conf": 0.979,
+      "box": [
+       1468,
+       2683,
+       1800,
+       2719
+      ]
+     },
+     {
+      "text": "USt-",
+      "conf": 1.0,
+      "box": [
+       1811,
+       2682,
+       1868,
+       2711
+      ]
+     },
+     {
+      "text": "IdNr. ATU71367629",
+      "conf": 0.593,
+      "box": [
+       699,
+       2720,
+       931,
+       2750
+      ]
+     },
+     {
+      "text": "Firmenbuchnummer FN 200178K",
+      "conf": 0.541,
+      "box": [
+       946,
+       2718,
+       1340,
+       2750
+      ]
+     },
+     {
+      "text": "m?",
+      "conf": 0.88,
+      "box": [
+       1332,
+       1764,
+       1401,
+       1820
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 2 von 2",
+     "MwSt. ~Zusammenstellung",
+     "Summe netto 42076,81",
+     "MwSt. Bemessungsgrundlage MwSt.-Betrag",
+     "2,6 % 432,96 11,26 MwSt.-Betrag 3384,41",
+     "8,1 % 41643,85 3373,15 Rechnungsbetrag 45461,22 €",
+     "Zahlungsbedingungen: 20 Tage netto",
+     "Bank",
+     "Kontonummer (IBAN): AT184905274090820480",
+     "BICISWIFT: ERSNATXE",
+     "Mit freundlichen Grüßen",
+     "Perret Sàrl Fabrikstraße 43 5400 Hallein Tel. +43 198 665531 E-Mail rechnungen@perret.at WWW perret.at UID (CH): CHE-491.853.406",
+     "IdNr: ATU71367629 Firmenbuchnummer FN 200178K USt-"
+    ],
+    "words": [
+     {
+      "text": "Seite 2 von 2",
+      "conf": 0.984,
+      "box": [
+       1772,
+       112,
+       1927,
+       143
+      ]
+     },
+     {
+      "text": "MwSt.",
+      "conf": 0.903,
+      "box": [
+       362,
+       236,
+       462,
+       272
+      ]
+     },
+     {
+      "text": "~Zusammenstellung",
+      "conf": 0.848,
+      "box": [
+       449,
+       229,
+       761,
+       285
+      ]
+     },
+     {
+      "text": "Summe netto",
+      "conf": 0.75,
+      "box": [
+       1229,
+       259,
+       1462,
+       302
+      ]
+     },
+     {
+      "text": "42076,81",
+      "conf": 1.0,
+      "box": [
+       1760,
+       271,
+       1924,
+       315
+      ]
+     },
+     {
+      "text": "MwSt.",
+      "conf": 0.828,
+      "box": [
+       384,
+       294,
+       486,
+       326
+      ]
+     },
+     {
+      "text": "Bemessungsgrundlage",
+      "conf": 0.87,
+      "box": [
+       518,
+       293,
+       886,
+       344
+      ]
+     },
+     {
+      "text": "MwSt.-Betrag",
+      "conf": 0.985,
+      "box": [
+       915,
+       296,
+       1140,
+       349
+      ]
+     },
+     {
+      "text": "2,6 %",
+      "conf": 0.776,
+      "box": [
+       401,
+       341,
+       489,
+       379
+      ]
+     },
+     {
+      "text": "432,96",
+      "conf": 1.0,
+      "box": [
+       775,
+       348,
+       885,
+       390
+      ]
+     },
+     {
+      "text": "11,26",
+      "conf": 0.947,
+      "box": [
+       1047,
+       353,
+       1136,
+       393
+      ]
+     },
+     {
+      "text": "MwSt.-Betrag",
+      "conf": 0.843,
+      "box": [
+       1229,
+       319,
+       1463,
+       373
+      ]
+     },
+     {
+      "text": "3384,41",
+      "conf": 0.942,
+      "box": [
+       1781,
+       332,
+       1921,
+       375
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.863,
+      "box": [
+       399,
+       392,
+       487,
+       430
+      ]
+     },
+     {
+      "text": "41643,85",
+      "conf": 1.0,
+      "box": [
+       738,
+       394,
+       883,
+       438
+      ]
+     },
+     {
+      "text": "3373,15",
+      "conf": 0.924,
+      "box": [
+       1008,
+       399,
+       1136,
+       442
+      ]
+     },
+     {
+      "text": "Rechnungsbetrag",
+      "conf": 1.0,
+      "box": [
+       1246,
+       390,
+       1590,
+       450
+      ]
+     },
+     {
+      "text": "45461,22 €",
+      "conf": 0.929,
+      "box": [
+       1681,
+       402,
+       1909,
+       451
+      ]
+     },
+     {
+      "text": "Zahlungsbedingungen: 20 Tage netto",
+      "conf": 0.982,
+      "box": [
+       190,
+       493,
+       816,
+       556
+      ]
+     },
+     {
+      "text": "Bank",
+      "conf": 1.0,
+      "box": [
+       191,
+       561,
+       290,
+       601
+      ]
+     },
+     {
+      "text": "Kontonummer (IBAN): AT184905274090820480",
+      "conf": 0.85,
+      "box": [
+       188,
+       608,
+       1017,
+       668
+      ]
+     },
+     {
+      "text": "BICISWIFT: ERSNATXE",
+      "conf": 0.748,
+      "box": [
+       187,
+       651,
+       593,
+       704
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüßen",
+      "conf": 1.0,
+      "box": [
+       183,
+       1021,
+       594,
+       1074
+      ]
+     },
+     {
+      "text": "Perret Sàrl",
+      "conf": 0.62,
+      "box": [
+       169,
+       2670,
+       298,
+       2702
+      ]
+     },
+     {
+      "text": "Fabrikstraße 43",
+      "conf": 0.93,
+      "box": [
+       310,
+       2673,
+       497,
+       2704
+      ]
+     },
+     {
+      "text": "5400 Hallein",
+      "conf": 0.991,
+      "box": [
+       511,
+       2677,
+       662,
+       2706
+      ]
+     },
+     {
+      "text": "Tel. +43 198 665531",
+      "conf": 0.785,
+      "box": [
+       675,
+       2678,
+       919,
+       2714
+      ]
+     },
+     {
+      "text": "E-Mail rechnungen@perret.at",
+      "conf": 0.61,
+      "box": [
+       931,
+       2683,
+       1277,
+       2724
+      ]
+     },
+     {
+      "text": "WWW perret.at",
+      "conf": 0.511,
+      "box": [
+       1288,
+       2695,
+       1457,
+       2724
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-491.853.406",
+      "conf": 0.834,
+      "box": [
+       1465,
+       2692,
+       1798,
+       2730
+      ]
+     },
+     {
+      "text": "USt-",
+      "conf": 0.999,
+      "box": [
+       1809,
+       2700,
+       1866,
+       2729
+      ]
+     },
+     {
+      "text": "IdNr: ATU71367629",
+      "conf": 0.722,
+      "box": [
+       697,
+       2714,
+       931,
+       2745
+      ]
+     },
+     {
+      "text": "Firmenbuchnummer FN 200178K",
+      "conf": 0.999,
+      "box": [
+       942,
+       2715,
+       1337,
+       2756
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

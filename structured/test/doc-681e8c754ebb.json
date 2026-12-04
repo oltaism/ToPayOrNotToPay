@@ -1,0 +1,1195 @@
+{
+ "document": {
+  "id": "doc-681e8c754ebb",
+  "file": "doc-681e8c754ebb.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2026-0035",
+  "issue_date": "2026-05-17",
+  "due_date": "2026-06-16",
+  "order_date": "2026-04-18",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "21632",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Hofer IT Solutions GmbH",
+  "address": {
+   "street": "Gewerbestrasse 117",
+   "postal_code": "8902",
+   "city": "Urdorf",
+   "country": "CH"
+  },
+  "phone": "+41 85 267 76 66",
+  "email": "accounts@hofer-it-solutions.com",
+  "website": "www.hofer-it-solutions.com",
+  "vat_id": "CHE-878.598.700",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": null
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "HOF-947",
+   "description": "User training",
+   "quantity": "0.5",
+   "unit": "hrs",
+   "unit_price": "155.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "77.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "HOF-765",
+   "description": "Level 2 support",
+   "quantity": "8",
+   "unit": "hrs",
+   "unit_price": "130.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1040.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "HOF-926",
+   "description": "CAD workstation licence 20 lic.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "180.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "3600.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "4",
+   "product_code": "HOF-646",
+   "description": "ERP base module licence 20 lic.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "305.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "6100.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "10817.50",
+   "tax_amount": "876.22"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "10817.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "10817.50",
+  "total_including_tax": "11693.72",
+  "amount_paid": null,
+  "amount_due": "11693.72"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH8316952459290649757",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Hofer IT Solutions GmbH",
+  "reference": "RF78203796265348",
+  "additional_information": "Invoice 2026-0035",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH8316952459290649757",
+   "creditor": {
+    "name": "Hofer IT Solutions GmbH",
+    "street": "Gewerbestrasse",
+    "house_number": "117",
+    "postal_code": "8902",
+    "city": "Urdorf",
+    "country": "CH"
+   },
+   "amount": "11693.72",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF78203796265348",
+   "message": "Invoice 2026-0035",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T +41 85 267 76 66",
+   "page": 1,
+   "bbox": [
+    1557,
+    255,
+    1799,
+    275
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hofer IT Solutions GmbH · Gewerbestrasse 117 · 8902 Urdorf",
+   "page": 1,
+   "bbox": [
+    1025,
+    576,
+    1611,
+    592
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order. We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    207,
+    1064,
+    905,
+    1093
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Please pay within 30 days of the invoice date.",
+   "page": 1,
+   "bbox": [
+    209,
+    1786,
+    821,
+    1815
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your business.",
+   "page": 1,
+   "bbox": [
+    207,
+    1866,
+    593,
+    1895
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hofer IT Solutions GmbH",
+   "page": 1,
+   "bbox": [
+    280,
+    2666,
+    568,
+    2686
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e c e i p t",
+   "page": 2,
+   "bbox": [
+    51,
+    1963,
+    169,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a y m e n t p a r t",
+   "page": 2,
+   "bbox": [
+    661,
+    1964,
+    870,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A c c o u n t / P a y a b l e t o",
+   "page": 2,
+   "bbox": [
+    1162,
+    1969,
+    1406,
+    1993
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H 8 3 1 6 9 5 2 4 5 9 2 9 0 6 4 9 7 5 7",
+   "page": 2,
+   "bbox": [
+    1162,
+    2002,
+    1532,
+    2022
+   ]
+  },
+  {
+   "category": "other",
+   "text": "H o f e r I T S o l u t i o n s G m b H",
+   "page": 2,
+   "bbox": [
+    1163,
+    2036,
+    1469,
+    2057
+   ]
+  },
+  {
+   "category": "other",
+   "text": "G e w e r b e s t r a s s e 1 1 7",
+   "page": 2,
+   "bbox": [
+    1162,
+    2071,
+    1416,
+    2091
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 8 9 0 2 U r d o r f",
+   "page": 2,
+   "bbox": [
+    1202,
+    2105,
+    1357,
+    2126
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R e f e r e n c e",
+   "page": 2,
+   "bbox": [
+    1163,
+    2171,
+    1281,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R F 7 8 2 0 3 7 9 6 2 6 5 3 4 8",
+   "page": 2,
+   "bbox": [
+    1163,
+    2204,
+    1436,
+    2224
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A d d i t i o n a l i n f o r m a t i o n",
+   "page": 2,
+   "bbox": [
+    1162,
+    2269,
+    1426,
+    2288
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a y a b l e b y",
+   "page": 2,
+   "bbox": [
+    50,
+    2281,
+    165,
+    2302
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E l s i n o r e R e s e a r c h A G",
+   "page": 2,
+   "bbox": [
+    51,
+    2312,
+    321,
+    2332
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I n v o i c e 2 0 2 6",
+   "page": 2,
+   "bbox": [
+    1163,
+    2302,
+    1317,
+    2323
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A u s t r a s s e 3 9",
+   "page": 2,
+   "bbox": [
+    49,
+    2347,
+    210,
+    2367
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H - 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    50,
+    2381,
+    235,
+    2401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    1202,
+    2469,
+    1347,
+    2490
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C u r r e n c y",
+   "page": 2,
+   "bbox": [
+    50,
+    2582,
+    146,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C u r r e n c y A m o u n t",
+   "page": 2,
+   "bbox": [
+    660,
+    2580,
+    871,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1 1 6 9 3 . 7 2",
+   "page": 2,
+   "bbox": [
+    169,
+    2627,
+    289,
+    2647
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A c c e p t a n c e p o i n t",
+   "page": 2,
+   "bbox": [
+    376,
+    2719,
+    560,
+    2740
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "document",
+    "message": "UID CHE-878.598.700 fails its mod-11 check digit"
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 10817.50 + tax 10817.50 = 21635.00, the invoice shows 11693.72 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "11693.72",
+     "21635.00"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 876.22, the tax total shows 10817.50",
+    "candidates": [
+     "10817.50",
+     "876.22"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1025,
+    633,
+    1326,
+    657
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1024,
+    675,
+    1200,
+    698
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1024,
+    715,
+    1178,
+    739
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1024,
+    715,
+    1178,
+    739
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1024,
+    807,
+    1619,
+    827
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": null,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    208,
+    584,
+    720,
+    606
+   ],
+   "raw_text": "INVOICE # 2026-0035",
+   "normalized_value": "2026-0035",
+   "confidence": null,
+   "extraction_method": "label_value ('invoice #')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    208,
+    632,
+    720,
+    655
+   ],
+   "raw_text": "INVOICE DATE 17.05.2026",
+   "normalized_value": "2026-05-17",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('invoice date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    209,
+    681,
+    720,
+    704
+   ],
+   "raw_text": "PAY BY 16.06.2026",
+   "normalized_value": "2026-06-16",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    208,
+    779,
+    720,
+    801
+   ],
+   "raw_text": "ORDER DATE 18.04.2026",
+   "normalized_value": "2026-04-18",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('order date')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    208,
+    730,
+    720,
+    752
+   ],
+   "raw_text": "CUSTOMER NUMBER 21632",
+   "normalized_value": "21632",
+   "confidence": null,
+   "extraction_method": "label_value ('customer number')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    484,
+    269,
+    837,
+    300
+   ],
+   "raw_text": "Hofer IT Solutions GmbH",
+   "normalized_value": "Hofer IT Solutions GmbH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    483,
+    319,
+    735,
+    340
+   ],
+   "raw_text": "Gewerbestrasse 117",
+   "normalized_value": "Gewerbestrasse 117",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    483,
+    356,
+    632,
+    377
+   ],
+   "raw_text": "8902 Urdorf",
+   "normalized_value": "8902",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    483,
+    356,
+    632,
+    377
+   ],
+   "raw_text": "8902 Urdorf",
+   "normalized_value": "Urdorf",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1557,
+    255,
+    1799,
+    275
+   ],
+   "raw_text": "T +41 85 267 76 66",
+   "normalized_value": "+41 85 267 76 66",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1308,
+    291,
+    1799,
+    314
+   ],
+   "raw_text": "E-mail accounts@hofer-it-solutions.com",
+   "normalized_value": "accounts@hofer-it-solutions.com",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1427,
+    328,
+    1799,
+    348
+   ],
+   "raw_text": "www.hofer-it-solutions.com",
+   "normalized_value": "www.hofer-it-solutions.com",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1029,
+    2700,
+    1386,
+    2720
+   ],
+   "raw_text": "CHE-878.598.700",
+   "normalized_value": "CHE-878.598.700",
+   "confidence": null,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    223,
+    1258,
+    1842,
+    1289
+   ],
+   "raw_text": "1 HOF-947 User training 0.5 hrs 155.00 8.1% CHF 77.50",
+   "normalized_value": "0.5",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    223,
+    1258,
+    1842,
+    1289
+   ],
+   "raw_text": "1 HOF-947 User training 0.5 hrs 155.00 8.1% CHF 77.50",
+   "normalized_value": "155.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    223,
+    1258,
+    1842,
+    1289
+   ],
+   "raw_text": "1 HOF-947 User training 0.5 hrs 155.00 8.1% CHF 77.50",
+   "normalized_value": "77.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    223,
+    1258,
+    1842,
+    1289
+   ],
+   "raw_text": "1 HOF-947 User training 0.5 hrs 155.00 8.1% CHF 77.50",
+   "normalized_value": "User training",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    223,
+    1324,
+    1842,
+    1354
+   ],
+   "raw_text": "2 HOF-765 Level 2 support 8 hrs 130.00 8.1% CHF 1'040.00",
+   "normalized_value": "8",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    223,
+    1324,
+    1842,
+    1354
+   ],
+   "raw_text": "2 HOF-765 Level 2 support 8 hrs 130.00 8.1% CHF 1'040.00",
+   "normalized_value": "130.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    223,
+    1324,
+    1842,
+    1354
+   ],
+   "raw_text": "2 HOF-765 Level 2 support 8 hrs 130.00 8.1% CHF 1'040.00",
+   "normalized_value": "1040.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    223,
+    1324,
+    1842,
+    1354
+   ],
+   "raw_text": "2 HOF-765 Level 2 support 8 hrs 130.00 8.1% CHF 1'040.00",
+   "normalized_value": "Level 2 support",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    222,
+    1389,
+    1842,
+    1415
+   ],
+   "raw_text": "3 HOF-926 CAD workstation licence 20 lic. 180.00 8.1% CHF 3'600.00",
+   "normalized_value": "180.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    222,
+    1389,
+    1842,
+    1415
+   ],
+   "raw_text": "3 HOF-926 CAD workstation licence 20 lic. 180.00 8.1% CHF 3'600.00",
+   "normalized_value": "3600.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    222,
+    1389,
+    1842,
+    1415
+   ],
+   "raw_text": "3 HOF-926 CAD workstation licence 20 lic. 180.00 8.1% CHF 3'600.00",
+   "normalized_value": "CAD workstation licence 20 lic.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    222,
+    1455,
+    1842,
+    1481
+   ],
+   "raw_text": "4 HOF-646 ERP base module licence 20 lic. 305.00 8.1% CHF 6'100.00",
+   "normalized_value": "305.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    222,
+    1455,
+    1842,
+    1481
+   ],
+   "raw_text": "4 HOF-646 ERP base module licence 20 lic. 305.00 8.1% CHF 6'100.00",
+   "normalized_value": "6100.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    222,
+    1455,
+    1842,
+    1481
+   ],
+   "raw_text": "4 HOF-646 ERP base module licence 20 lic. 305.00 8.1% CHF 6'100.00",
+   "normalized_value": "ERP base module licence 20 lic.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    622,
+    1638,
+    1067,
+    1654
+   ],
+   "raw_text": "8.1% 10'817.50 876.22",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "10817.50",
+    "tax_amount": "876.22"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    659,
+    2050,
+    1110,
+    2500
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH8316952459290649757",
+    "amount": "11693.72",
+    "currency": "CHF",
+    "reference": "RF78203796265348"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH8316952459290649757",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "RF78203796265348",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Hofer IT Solutions GmbH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 2026-0035",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1191,
+    1548,
+    1837,
+    1572
+   ],
+   "raw_text": "TOTAL EXCL. VAT 10'817.50",
+   "normalized_value": "10817.50",
+   "confidence": null,
+   "extraction_method": "label_value ('total excl')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1191,
+    1548,
+    1837,
+    1572
+   ],
+   "raw_text": "TOTAL EXCL. VAT 10'817.50",
+   "normalized_value": "10817.50",
+   "confidence": null,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1191,
+    1673,
+    1837,
+    1700
+   ],
+   "raw_text": "AMOUNT DUE CHF 11'693.72",
+   "normalized_value": "11693.72",
+   "confidence": null,
+   "extraction_method": "label_value ('amount due')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "11693.72",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-681e8c754ebb.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 34
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 25
+   }
+  ],
+  "unassigned_segments": 88
+ },
+ "raw_ocr": {
+  "id": "doc-681e8c754ebb",
+  "file": "doc-681e8c754ebb.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Hofer IT Solutions GmbH",
+     "Gewerbestrasse 117",
+     "8902 Urdorf",
+     "Switzerland",
+     "T +41 85 267 76 66",
+     "E-mail accounts@hofer-it-solutions.com",
+     "W www.hofer-it-solutions.com",
+     "INVOICE # 2026-0035",
+     "INVOICE DATE 17.05.2026",
+     "PAY BY 16.06.2026",
+     "CUSTOMER NUMBER 21632",
+     "ORDER DATE 18.04.2026",
+     "YOUR ORDER B-57367",
+     "Hofer IT Solutions GmbH · Gewerbestrasse 117 · 8902 Urdorf",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "CUSTOMER VAT NO.: CHE-030.006.295 MWST",
+     "Invoice",
+     "Thank you for your order. We invoice you as follows:",
+     "LINE CODE SERVICE QTY. RATE",
+     "TAX",
+     "RATE",
+     "LINE TOTAL",
+     "1 HOF-947 User training 0.5 hrs 155.00 8.1% CHF 77.50",
+     "2 HOF-765 Level 2 support 8 hrs 130.00 8.1% CHF 1'040.00",
+     "3 HOF-926 CAD workstation licence 20 lic. 180.00 8.1% CHF 3'600.00",
+     "4 HOF-646 ERP base module licence 20 lic. 305.00 8.1% CHF 6'100.00",
+     "TAX SUMMARY",
+     "TAX RATE NET AMOUNT VAT AMOUNT",
+     "8.1% 10'817.50 876.22",
+     "TOTAL EXCL. VAT 10'817.50",
+     "VAT AMOUNT 876.22",
+     "AMOUNT DUE CHF 11'693.72",
+     "Please pay within 30 days of the invoice date.",
+     "Thank you for your business.",
+     "Hofer IT Solutions GmbH · Gewerbestrasse 117 · 8902 Urdorf · T +41 85 267 76 66 · E-mail accounts@hofer-it-solutions.com · W",
+     "www.hofer-it-solutions.com · UID: CHE-878.598.700 MWST"
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "R",
+     "eceipt",
+     "Account/Payableto",
+     "CH8316952459290649757",
+     "Hofer ITSolutionsGmbH",
+     "Gewerbestrasse117",
+     "CH-8902Urdorf",
+     "Reference",
+     "RF78203796265348",
+     "Payableby",
+     "ElsinoreResearchAG",
+     "Austrasse39",
+     "CH-4052Basel Currency Amoun",
+     "t",
+     "CHF11693.72",
+     "Acceptancepoint",
+     "Paymentpart",
+     "CurrencyAmount",
+     "CHF11693.72",
+     "Account/Payableto",
+     "CH8316952459290649757",
+     "Hofer ITSolutionsGmbH",
+     "Gewerbestrasse117",
+     "CH-8902Urdorf",
+     "Reference",
+     "RF78203796265348",
+     "Additionalinformation Invoice 2026-0035 Payable by Elsinore Research AG Austrasse 39 CH-4052 Basel"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

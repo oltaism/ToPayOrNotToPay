@@ -1,0 +1,1158 @@
+{
+ "document": {
+  "id": "doc-8c6c4fabb7ff",
+  "file": "doc-8c6c4fabb7ff.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2024-0010",
+  "issue_date": "2024-09-10",
+  "due_date": null,
+  "order_date": "2024-09-10",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Route de Lausanne 55 Imprimerie Jura Sàrl",
+  "address": {
+   "street": null,
+   "postal_code": "2800",
+   "city": "Delémont",
+   "country": "CH"
+  },
+  "phone": "032 030 87 57",
+  "email": "info@imprimerie-jura.ch",
+  "website": "www.imprimerie-jura.ch",
+  "vat_id": "CHE-056.603.067",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "À l'att. de la comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "IMP-710",
+   "description": "Mur d'exposition 3 x 100 pces",
+   "quantity": "2.5",
+   "unit": "m",
+   "unit_price": "1100.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "110000.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "72925-9",
+     "date": "2024-09-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "IMP-693",
+   "description": "Cartes de visite, 500 pièces 1 pces",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "46.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "46.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "50310-5",
+     "date": "2024-09-10"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "IMP-955",
+   "description": "Graphisme et mise en page 32 heure(s)",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "4320.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "83934-2",
+     "date": "2024-09-14"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "114366.50",
+   "tax_amount": "9263.69"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "114366.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "114366.50",
+  "total_including_tax": "110000.00",
+  "amount_paid": null,
+  "amount_due": "123630.19"
+ },
+ "payment": {
+  "terms": "Paiement à 45 jours date de facture.",
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "72925-9",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "50310-5",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "83934-2",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "payment_instruction",
+   "text": "Payable jusqu'au",
+   "page": 1,
+   "bbox": [
+    175,
+    1157,
+    440,
+    1192
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Paiement à 45 jours date de facture.",
+   "page": 1,
+   "bbox": [
+    146,
+    2029,
+    692,
+    2063
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T 032 030 87 57",
+   "page": 1,
+   "bbox": [
+    605,
+    2617,
+    776,
+    2635
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "For juridique : Delémont.",
+   "page": 1,
+   "bbox": [
+    1633,
+    2614,
+    1922,
+    2641
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Route de Lausanne 55",
+   "page": 1,
+   "bbox": [
+    145,
+    2649,
+    399,
+    2669
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R é c é p i s s é",
+   "page": 2,
+   "bbox": [
+    51,
+    1963,
+    212,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "S e c t i o n p a i e m e n t",
+   "page": 2,
+   "bbox": [
+    660,
+    1963,
+    935,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C o m p t e / P a y a b l e à",
+   "page": 2,
+   "bbox": [
+    1162,
+    1969,
+    1390,
+    1993
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H 4 4 3 0 0 6 9 0 3 0 6 6 4 7 9 8 8 6 2",
+   "page": 2,
+   "bbox": [
+    1162,
+    2002,
+    1532,
+    2022
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I m p r i m e r i e J u r a S à r l",
+   "page": 2,
+   "bbox": [
+    1163,
+    2036,
+    1409,
+    2062
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R o u t e d e L a u s a n n e 5 5",
+   "page": 2,
+   "bbox": [
+    1163,
+    2071,
+    1441,
+    2091
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2 8 0 0 D e l é m o n t",
+   "page": 2,
+   "bbox": [
+    1212,
+    2105,
+    1398,
+    2126
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 2 8 0 0 D e l é m o n t",
+   "page": 2,
+   "bbox": [
+    90,
+    2154,
+    286,
+    2175
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R é f é r e n c e",
+   "page": 2,
+   "bbox": [
+    1163,
+    2171,
+    1281,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "3 8 9 3 4 9 0 5 6 3 7 2 8 7 5 1 6 5 3 3 1 3 1 6 1 3 1",
+   "page": 2,
+   "bbox": [
+    1162,
+    2204,
+    1615,
+    2224
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I n f o r m a t i o n s s u p p l é m e n t a i r e s",
+   "page": 2,
+   "bbox": [
+    1163,
+    2269,
+    1517,
+    2293
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a y a b l e p a r",
+   "page": 2,
+   "bbox": [
+    50,
+    2281,
+    173,
+    2302
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E l s i n o r e R e s e a r c h A G",
+   "page": 2,
+   "bbox": [
+    51,
+    2312,
+    321,
+    2332
+   ]
+  },
+  {
+   "category": "other",
+   "text": "F a c t u r e 2 0 2 4 - 0 0 1 0",
+   "page": 2,
+   "bbox": [
+    1163,
+    2303,
+    1395,
+    2323
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A u s t r a s s e 3 9",
+   "page": 2,
+   "bbox": [
+    49,
+    2347,
+    210,
+    2367
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H - 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    50,
+    2381,
+    235,
+    2401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    1202,
+    2469,
+    1347,
+    2490
+   ]
+  },
+  {
+   "category": "other",
+   "text": "M o n n a i e",
+   "page": 2,
+   "bbox": [
+    50,
+    2582,
+    138,
+    2598
+   ]
+  },
+  {
+   "category": "other",
+   "text": "M o n t a n t",
+   "page": 2,
+   "bbox": [
+    168,
+    2582,
+    253,
+    2598
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P o i n t d e d é p ô t",
+   "page": 2,
+   "bbox": [
+    408,
+    2719,
+    560,
+    2740
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "2.5 x 1100.00 = 2750.00, the line shows 110000.00",
+    "candidates": [
+     "110000.00",
+     "2750.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 114366.50 + tax 114366.50 = 228733.00, the invoice shows 110000.00",
+    "candidates": [
+     "110000.00",
+     "228733.00"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 9263.69, the tax total shows 114366.50",
+    "candidates": [
+     "114366.50",
+     "9263.69"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1089,
+    574,
+    1408,
+    602
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1086,
+    611,
+    1662,
+    650
+   ],
+   "raw_text": "À l'att. de la comptabilité fournisseurs",
+   "normalized_value": "À l'att. de la comptabilité fournisseurs",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1087,
+    659,
+    1276,
+    684
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1089,
+    698,
+    1304,
+    724
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1089,
+    698,
+    1304,
+    724
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1089,
+    698,
+    1304,
+    724
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    147,
+    1039,
+    694,
+    1084
+   ],
+   "raw_text": "Facture 2024-0010",
+   "normalized_value": "2024-0010",
+   "confidence": null,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    144,
+    1316,
+    565,
+    1340
+   ],
+   "raw_text": "Date de commande 10.09.2024",
+   "normalized_value": "2024-09-10",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    144,
+    1316,
+    565,
+    1340
+   ],
+   "raw_text": "Date de commande 10.09.2024",
+   "normalized_value": "2024-09-10",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('date de commande')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    160,
+    1511,
+    599,
+    1533
+   ],
+   "raw_text": "72925-9",
+   "normalized_value": "72925-9",
+   "confidence": null,
+   "extraction_method": "label_value ('bon de livraison')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    159,
+    1611,
+    600,
+    1633
+   ],
+   "raw_text": "50310-5",
+   "normalized_value": "50310-5",
+   "confidence": null,
+   "extraction_method": "label_value ('bon de livraison')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    159,
+    1710,
+    599,
+    1732
+   ],
+   "raw_text": "83934-2",
+   "normalized_value": "83934-2",
+   "confidence": null,
+   "extraction_method": "label_value ('bon de livraison')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    342,
+    220,
+    772,
+    294
+   ],
+   "raw_text": "Route de Lausanne 55 Imprimerie Jura Sàrl",
+   "normalized_value": "Route de Lausanne 55 Imprimerie Jura Sàrl",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    341,
+    306,
+    596,
+    331
+   ],
+   "raw_text": "CH-2800 Delémont",
+   "normalized_value": "2800",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    341,
+    306,
+    596,
+    331
+   ],
+   "raw_text": "CH-2800 Delémont",
+   "normalized_value": "Delémont",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    341,
+    306,
+    596,
+    331
+   ],
+   "raw_text": "CH-2800 Delémont",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    143,
+    417,
+    343,
+    439
+   ],
+   "raw_text": "T 032 030 87 57",
+   "normalized_value": "032 030 87 57",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    386,
+    415,
+    820,
+    445
+   ],
+   "raw_text": "E-mail info@imprimerie-jura.ch",
+   "normalized_value": "info@imprimerie-jura.ch",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    862,
+    415,
+    1249,
+    445
+   ],
+   "raw_text": "www.imprimerie-jura.ch",
+   "normalized_value": "www.imprimerie-jura.ch",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1185,
+    2617,
+    1426,
+    2635
+   ],
+   "raw_text": "CHE-056.603.067",
+   "normalized_value": "CHE-056.603.067",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    160,
+    1511,
+    599,
+    1533
+   ],
+   "raw_text": "03.09.2024 · Bon de livraison 72925-9",
+   "normalized_value": {
+    "number": "72925-9",
+    "date": "2024-09-03"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    159,
+    1611,
+    600,
+    1633
+   ],
+   "raw_text": "10.09.2024 · Bon de livraison 50310-5",
+   "normalized_value": {
+    "number": "50310-5",
+    "date": "2024-09-10"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    159,
+    1710,
+    599,
+    1732
+   ],
+   "raw_text": "14.09.2024 · Bon de livraison 83934-2",
+   "normalized_value": {
+    "number": "83934-2",
+    "date": "2024-09-14"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    162,
+    1458,
+    1906,
+    1492
+   ],
+   "raw_text": "IMP-710 Mur d'exposition 3 x 2,5 m 100 pces 1'100.00 110'000.00",
+   "normalized_value": "2.5",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    162,
+    1458,
+    1906,
+    1492
+   ],
+   "raw_text": "IMP-710 Mur d'exposition 3 x 2,5 m 100 pces 1'100.00 110'000.00",
+   "normalized_value": "1100.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    162,
+    1458,
+    1906,
+    1492
+   ],
+   "raw_text": "IMP-710 Mur d'exposition 3 x 2,5 m 100 pces 1'100.00 110'000.00",
+   "normalized_value": "110000.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    162,
+    1458,
+    1906,
+    1492
+   ],
+   "raw_text": "IMP-710 Mur d'exposition 3 x 2,5 m 100 pces 1'100.00 110'000.00",
+   "normalized_value": "Mur d'exposition 3 x 100 pces",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    162,
+    1557,
+    1906,
+    1592
+   ],
+   "raw_text": "IMP-693 Cartes de visite, 500 pièces 1 pces 46.50 46.50",
+   "normalized_value": "46.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    162,
+    1557,
+    1906,
+    1592
+   ],
+   "raw_text": "IMP-693 Cartes de visite, 500 pièces 1 pces 46.50 46.50",
+   "normalized_value": "46.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    162,
+    1557,
+    1906,
+    1592
+   ],
+   "raw_text": "IMP-693 Cartes de visite, 500 pièces 1 pces 46.50 46.50",
+   "normalized_value": "Cartes de visite, 500 pièces 1 pces",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    162,
+    1655,
+    1906,
+    1691
+   ],
+   "raw_text": "IMP-955 Graphisme et mise en page 32 heure(s) 135.00 4'320.00",
+   "normalized_value": "135.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    162,
+    1655,
+    1906,
+    1691
+   ],
+   "raw_text": "IMP-955 Graphisme et mise en page 32 heure(s) 135.00 4'320.00",
+   "normalized_value": "4320.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    162,
+    1655,
+    1906,
+    1691
+   ],
+   "raw_text": "IMP-955 Graphisme et mise en page 32 heure(s) 135.00 4'320.00",
+   "normalized_value": "Graphisme et mise en page 32 heure(s)",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1210,
+    1847,
+    1899,
+    1877
+   ],
+   "raw_text": "TVA à 8.1% sur 114'366.50 9'263.69",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "114366.50",
+    "tax_amount": "9263.69"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    146,
+    2029,
+    692,
+    2063
+   ],
+   "raw_text": "Paiement à 45 jours date de facture.",
+   "normalized_value": "Paiement à 45 jours date de facture.",
+   "confidence": null,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1210,
+    1792,
+    1900,
+    1820
+   ],
+   "raw_text": "Total hors TVA CHF 114'366.50",
+   "normalized_value": "114366.50",
+   "confidence": null,
+   "extraction_method": "label_value ('total hors tva')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1210,
+    1792,
+    1900,
+    1820
+   ],
+   "raw_text": "Total hors TVA CHF 114'366.50",
+   "normalized_value": "114366.50",
+   "confidence": null,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1731,
+    1399,
+    1906,
+    1487
+   ],
+   "raw_text": "Total ligne 110'000.00",
+   "normalized_value": "110000.00",
+   "confidence": null,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1211,
+    1913,
+    1900,
+    1947
+   ],
+   "raw_text": "Montant dû CHF 123'630.19",
+   "normalized_value": "123630.19",
+   "confidence": null,
+   "extraction_method": "label_value ('montant du')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-8c6c4fabb7ff.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 27
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 25
+   }
+  ],
+  "unassigned_segments": 73
+ },
+ "raw_ocr": {
+  "id": "doc-8c6c4fabb7ff",
+  "file": "doc-8c6c4fabb7ff.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Imprimerie Jura Sàrl",
+     "Route de Lausanne 55",
+     "CH-2800 Delémont",
+     "T 032 030 87 57 E-mail info@imprimerie-jura.ch Site www.imprimerie-jura.ch",
+     "Elsinore Research AG",
+     "À l'att. de la comptabilité fournisseurs",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Delémont, 21.09.2024",
+     "Facture 2024-0010",
+     "Payable jusqu'au",
+     "05.11.2024",
+     "N° facture",
+     "2024-0010",
+     "Date de commande 10.09.2024 ",
+     "Réf. Libellé Qté. Unité Prix Total ligne",
+     "IMP-710 Mur d'exposition 3 x 2,5 m 100 pces 1'100.00 110'000.00",
+     "03.09.2024 · Bon de livraison 72925-9",
+     "IMP-693 Cartes de visite, 500 pièces 1 pces 46.50 46.50",
+     "10.09.2024 · Bon de livraison 50310-5",
+     "IMP-955 Graphisme et mise en page 32 heure(s) 135.00 4'320.00",
+     "14.09.2024 · Bon de livraison 83934-2",
+     "Total hors TVA CHF 114'366.50",
+     "TVA à 8.1% sur 114'366.50 9'263.69",
+     "Montant dû CHF 123'630.19",
+     "Paiement à 45 jours date de facture.",
+     "Meilleures salutations",
+     "IJ",
+     "Imprimerie Jura Sàrl",
+     "Route de Lausanne 55",
+     "2800 Delémont",
+     "T 032 030 87 57",
+     "E-mail info@imprimerie-jura.ch",
+     "Site www.imprimerie-jura.ch",
+     "IDE: CHE-056.603.067 For juridique : Delémont."
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "Récépissé",
+     "Compte / Payable à",
+     "CH44 3006 9030 6647 9886 2",
+     "Imprimerie Jura Sàrl",
+     "Route de Lausanne 55",
+     "CH-2800 Delémont",
+     "Référence",
+     "38 93490 56372 87516 53313 16131",
+     "Payable par",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Monnaie Montant",
+     "CHF 123 630.19",
+     "Point de dépôt",
+     "Section paiement",
+     "Monnaie Montant",
+     "CHF 123 630.19",
+     "Compte / Payable à",
+     "CH44 3006 9030 6647 9886 2",
+     "Imprimerie Jura Sàrl",
+     "Route de Lausanne 55",
+     "CH-2800 Delémont",
+     "Référence",
+     "38 93490 56372 87516 53313 16131",
+     "Informations supplémentaires",
+     "Facture 2024-0010",
+     "Payable par",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

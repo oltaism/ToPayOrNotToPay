@@ -1,0 +1,1100 @@
+{
+ "document": {
+  "id": "doc-70c1c061e2f7",
+  "file": "doc-70c1c061e2f7.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0007",
+  "issue_date": "2025-12-08",
+  "due_date": "2026-01-07",
+  "order_date": "2025-11-07",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Mottier & Brunier SA",
+  "address": {
+   "street": "Chemin de Maillefer 107",
+   "postal_code": "1018",
+   "city": "Lausanne",
+   "country": "CH"
+  },
+  "phone": "+41 (0133 963 25 74",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-277.145.166",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "MOT-386",
+   "description": "Graphic design and typesetting 12 hr",
+   "quantity": "99.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1188.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "1188.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1188.00",
+  "total_including_tax": "1284.23",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2428318282635553843",
+  "bic": null,
+  "bank_name": "Bank account",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T+41 (0133 963 25 74 Email billing@mottier-brunier ch W wwwmottier-brunier ch",
+   "page": 1,
+   "bbox": [
+    211,
+    479,
+    1324,
+    516
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mottier & Brunier SA Chemin de Maillefer 107 1018 Lausanne T+41 (0133 963 25 74 Email billing@mottier-brunier ch W",
+   "page": 1,
+   "bbox": [
+    292,
+    2660,
+    1804,
+    2702
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "T+41 (0133 963 25 74 Email billing@mottier-brunier ch W wwwmottier-brunier ch"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "99.00 x 8.19 = 810.81, the line shows 1188.00",
+    "candidates": [
+     "1188.00",
+     "810.81"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 1188.00 + tax 1188.00 = 2376.00, the invoice shows 1284.23",
+    "candidates": [
+     "1284.23",
+     "2376.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1032,
+    642,
+    1349,
+    675
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.928,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1031,
+    682,
+    1327,
+    720
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": 0.802,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1031,
+    723,
+    1227,
+    759
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.82,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1031,
+    764,
+    1200,
+    800
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1031,
+    764,
+    1200,
+    800
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    211,
+    1149,
+    772,
+    1195
+   ],
+   "raw_text": "Pay by 07.01.26 Invoice # 2025-0007",
+   "normalized_value": "2025-0007",
+   "confidence": 0.856,
+   "extraction_method": "label_value ('invoice #')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    216,
+    1108,
+    1852,
+    1146
+   ],
+   "raw_text": "PO number 78674/45 Period 01.11.25 - 30.11.25 Ordered on 07.11.25 Contact S. Bettex Invoice date 08.12.25",
+   "normalized_value": "2025-12-08",
+   "confidence": 0.702,
+   "extraction_method": "label_value:date_dmy ('invoice date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    211,
+    1149,
+    772,
+    1195
+   ],
+   "raw_text": "Pay by 07.01.26 Invoice # 2025-0007",
+   "normalized_value": "2026-01-07",
+   "confidence": 0.856,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    216,
+    1108,
+    1852,
+    1146
+   ],
+   "raw_text": "PO number 78674/45 Period 01.11.25 - 30.11.25 Ordered on 07.11.25 Contact S. Bettex Invoice date 08.12.25",
+   "normalized_value": "2025-11-07",
+   "confidence": 0.702,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    945,
+    264,
+    1318,
+    306
+   ],
+   "raw_text": "Mottier & Brunier SA",
+   "normalized_value": "Mottier & Brunier SA",
+   "confidence": 0.997,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    941,
+    315,
+    1254,
+    353
+   ],
+   "raw_text": "Chemin de Maillefer 107",
+   "normalized_value": "Chemin de Maillefer 107",
+   "confidence": 0.632,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    942,
+    352,
+    1148,
+    391
+   ],
+   "raw_text": "1018 Lausanne",
+   "normalized_value": "1018",
+   "confidence": 0.937,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    942,
+    352,
+    1148,
+    391
+   ],
+   "raw_text": "1018 Lausanne",
+   "normalized_value": "Lausanne",
+   "confidence": 0.937,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    941,
+    315,
+    1254,
+    353
+   ],
+   "raw_text": "Chemin de Maillefer 107",
+   "normalized_value": "CH",
+   "confidence": 0.632,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    211,
+    479,
+    1324,
+    516
+   ],
+   "raw_text": "T+41 (0133 963 25 74",
+   "normalized_value": "+41 (0133 963 25 74",
+   "confidence": 0.605,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    681,
+    2698,
+    1416,
+    2734
+   ],
+   "raw_text": "CHE-277.145.166",
+   "normalized_value": "CHE-277.145.166",
+   "confidence": 0.461,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    234,
+    1331,
+    1862,
+    1378
+   ],
+   "raw_text": "Graphic design and typesetting 12 hr 99.00 8.19 1'188.00",
+   "normalized_value": "99.00",
+   "confidence": 0.624,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    234,
+    1331,
+    1862,
+    1378
+   ],
+   "raw_text": "Graphic design and typesetting 12 hr 99.00 8.19 1'188.00",
+   "normalized_value": "8.19",
+   "confidence": 0.624,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    234,
+    1331,
+    1862,
+    1378
+   ],
+   "raw_text": "Graphic design and typesetting 12 hr 99.00 8.19 1'188.00",
+   "normalized_value": "1188.00",
+   "confidence": 0.624,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    234,
+    1331,
+    1862,
+    1378
+   ],
+   "raw_text": "Graphic design and typesetting 12 hr 99.00 8.19 1'188.00",
+   "normalized_value": "Graphic design and typesetting 12 hr",
+   "confidence": 0.624,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    216,
+    1806,
+    829,
+    1844
+   ],
+   "raw_text": "CH2428318282635553843",
+   "normalized_value": "CH2428318282635553843",
+   "confidence": 0.744,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 1,
+   "bbox": [
+    216,
+    1806,
+    829,
+    1844
+   ],
+   "raw_text": "Bank account",
+   "normalized_value": "Bank account",
+   "confidence": 0.744,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1201,
+    1462,
+    1859,
+    1497
+   ],
+   "raw_text": "Net total CHF 1'188.00",
+   "normalized_value": "1188.00",
+   "confidence": 0.869,
+   "extraction_method": "label_value ('net total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1200,
+    1518,
+    1860,
+    1554
+   ],
+   "raw_text": "VAT 8.19 on 1'188.00 96.23",
+   "normalized_value": "1188.00",
+   "confidence": 0.844,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1198,
+    1586,
+    1860,
+    1624
+   ],
+   "raw_text": "Invoice total CHF 1'284.23",
+   "normalized_value": "1284.23",
+   "confidence": 0.506,
+   "extraction_method": "label_value ('invoice total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-70c1c061e2f7.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 25
+   }
+  ],
+  "unassigned_segments": 20
+ },
+ "raw_ocr": {
+  "id": "doc-70c1c061e2f7",
+  "file": "doc-70c1c061e2f7.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Mottier & Brunier SA",
+     "Mottier & Brunier Chemin de Maillefer 107",
+     "1018 Lausanne",
+     "Switzerland",
+     "T+41 (0133 963 25 74 Email billing@mottier-brunier ch W wwwmottier-brunier ch",
+     "Elsinore Research AG",
+     "Finance Department",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Tax Invoice",
+     "PO number 78674/45 Period 01.11.25 - 30.11.25 Ordered on 07.11.25 Contact S. Bettex Invoice date 08.12.25",
+     "Pay by 07.01.26 Invoice # 2025-0007",
+     "Service Qty- Price VAT rate Total",
+     "Graphic design and typesetting 12 hr 99.00 8.19 1'188.00",
+     "MOT-386",
+     "Net total CHF 1'188.00",
+     "VAT 8.19 on 1'188.00 96.23",
+     "Invoice total CHF 1'284.23",
+     "Net 30 days",
+     "Payment details",
+     "Bank account: CH2428318282635553843",
+     "Kind regards",
+     "Mottier & Brunier SA Chemin de Maillefer 107 1018 Lausanne T+41 (0133 963 25 74 Email billing@mottier-brunier ch W",
+     "www.mottier-brunier ch VAT No : CHE-277.145.166 MWST"
+    ],
+    "words": [
+     {
+      "text": "Mottier & Brunier SA",
+      "conf": 0.997,
+      "box": [
+       945,
+       264,
+       1318,
+       306
+      ]
+     },
+     {
+      "text": "Mottier & Brunier",
+      "conf": 0.863,
+      "box": [
+       214,
+       313,
+       611,
+       368
+      ]
+     },
+     {
+      "text": "Chemin de Maillefer 107",
+      "conf": 0.632,
+      "box": [
+       941,
+       315,
+       1254,
+       353
+      ]
+     },
+     {
+      "text": "1018 Lausanne",
+      "conf": 0.937,
+      "box": [
+       942,
+       352,
+       1148,
+       391
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       943,
+       390,
+       1100,
+       422
+      ]
+     },
+     {
+      "text": "T+41 (0133 963 25 74",
+      "conf": 0.744,
+      "box": [
+       211,
+       479,
+       505,
+       516
+      ]
+     },
+     {
+      "text": "Email billing@mottier-brunier ch",
+      "conf": 0.828,
+      "box": [
+       536,
+       479,
+       946,
+       516
+      ]
+     },
+     {
+      "text": "W wwwmottier-brunier ch",
+      "conf": 0.605,
+      "box": [
+       980,
+       479,
+       1324,
+       511
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.928,
+      "box": [
+       1032,
+       642,
+       1349,
+       675
+      ]
+     },
+     {
+      "text": "Finance Department",
+      "conf": 0.802,
+      "box": [
+       1031,
+       682,
+       1327,
+       720
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.82,
+      "box": [
+       1031,
+       723,
+       1227,
+       759
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1031,
+       764,
+       1200,
+       800
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1032,
+       806,
+       1205,
+       838
+      ]
+     },
+     {
+      "text": "Tax Invoice",
+      "conf": 0.999,
+      "box": [
+       213,
+       1001,
+       492,
+       1054
+      ]
+     },
+     {
+      "text": "PO number 78674/45",
+      "conf": 0.864,
+      "box": [
+       216,
+       1109,
+       535,
+       1146
+      ]
+     },
+     {
+      "text": "Period 01.11.25 - 30.11.25",
+      "conf": 0.702,
+      "box": [
+       545,
+       1109,
+       937,
+       1145
+      ]
+     },
+     {
+      "text": "Ordered on 07.11.25",
+      "conf": 0.715,
+      "box": [
+       947,
+       1109,
+       1254,
+       1145
+      ]
+     },
+     {
+      "text": "Contact S. Bettex",
+      "conf": 0.84,
+      "box": [
+       1266,
+       1108,
+       1522,
+       1145
+      ]
+     },
+     {
+      "text": "Invoice date 08.12.25",
+      "conf": 0.97,
+      "box": [
+       1533,
+       1108,
+       1852,
+       1141
+      ]
+     },
+     {
+      "text": "by 07.01.26",
+      "conf": 0.856,
+      "box": [
+       277,
+       1150,
+       457,
+       1193
+      ]
+     },
+     {
+      "text": "Invoice # 2025-0007",
+      "conf": 0.899,
+      "box": [
+       466,
+       1150,
+       772,
+       1186
+      ]
+     },
+     {
+      "text": "Service",
+      "conf": 1.0,
+      "box": [
+       231,
+       1265,
+       346,
+       1303
+      ]
+     },
+     {
+      "text": "Qty-",
+      "conf": 0.351,
+      "box": [
+       1063,
+       1265,
+       1135,
+       1309
+      ]
+     },
+     {
+      "text": "Price",
+      "conf": 0.869,
+      "box": [
+       1245,
+       1268,
+       1324,
+       1301
+      ]
+     },
+     {
+      "text": "VAT rate",
+      "conf": 0.771,
+      "box": [
+       1461,
+       1264,
+       1592,
+       1300
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1778,
+       1264,
+       1862,
+       1300
+      ]
+     },
+     {
+      "text": "Graphic design and typesetting",
+      "conf": 0.883,
+      "box": [
+       234,
+       1333,
+       681,
+       1378
+      ]
+     },
+     {
+      "text": "12 hr",
+      "conf": 0.777,
+      "box": [
+       1052,
+       1335,
+       1133,
+       1371
+      ]
+     },
+     {
+      "text": "99.00",
+      "conf": 0.624,
+      "box": [
+       1234,
+       1332,
+       1326,
+       1371
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.804,
+      "box": [
+       1512,
+       1331,
+       1596,
+       1371
+      ]
+     },
+     {
+      "text": "1'188.00",
+      "conf": 0.76,
+      "box": [
+       1728,
+       1333,
+       1862,
+       1369
+      ]
+     },
+     {
+      "text": "MOT-386",
+      "conf": 0.996,
+      "box": [
+       232,
+       1374,
+       357,
+       1410
+      ]
+     },
+     {
+      "text": "Net total",
+      "conf": 0.869,
+      "box": [
+       1201,
+       1464,
+       1330,
+       1497
+      ]
+     },
+     {
+      "text": "CHF 1'188.00",
+      "conf": 0.993,
+      "box": [
+       1658,
+       1462,
+       1859,
+       1495
+      ]
+     },
+     {
+      "text": "VAT 8.19 on 1'188.00",
+      "conf": 0.844,
+      "box": [
+       1200,
+       1518,
+       1519,
+       1554
+      ]
+     },
+     {
+      "text": "96.23",
+      "conf": 0.995,
+      "box": [
+       1769,
+       1518,
+       1860,
+       1554
+      ]
+     },
+     {
+      "text": "Invoice total",
+      "conf": 1.0,
+      "box": [
+       1198,
+       1586,
+       1407,
+       1624
+      ]
+     },
+     {
+      "text": "CHF 1'284.23",
+      "conf": 0.506,
+      "box": [
+       1632,
+       1586,
+       1860,
+       1624
+      ]
+     },
+     {
+      "text": "Net 30",
+      "conf": 0.998,
+      "box": [
+       219,
+       1702,
+       319,
+       1735
+      ]
+     },
+     {
+      "text": "Payment details",
+      "conf": 0.955,
+      "box": [
+       215,
+       1760,
+       466,
+       1800
+      ]
+     },
+     {
+      "text": "Bank account: CH2428318282635553843",
+      "conf": 0.744,
+      "box": [
+       216,
+       1806,
+       829,
+       1844
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 0.716,
+      "box": [
+       216,
+       1886,
+       404,
+       1929
+      ]
+     },
+     {
+      "text": "Mottier & Brunier SA",
+      "conf": 0.622,
+      "box": [
+       292,
+       2666,
+       547,
+       2697
+      ]
+     },
+     {
+      "text": "Chemin de Maillefer 107",
+      "conf": 0.908,
+      "box": [
+       557,
+       2666,
+       856,
+       2695
+      ]
+     },
+     {
+      "text": "1018 Lausanne",
+      "conf": 0.879,
+      "box": [
+       870,
+       2666,
+       1064,
+       2697
+      ]
+     },
+     {
+      "text": "T+41 (0133 963 25 74",
+      "conf": 0.733,
+      "box": [
+       1072,
+       2660,
+       1353,
+       2702
+      ]
+     },
+     {
+      "text": "Email billing@mottier-brunier ch",
+      "conf": 0.836,
+      "box": [
+       1365,
+       2662,
+       1757,
+       2700
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.99,
+      "box": [
+       1768,
+       2663,
+       1804,
+       2692
+      ]
+     },
+     {
+      "text": "www.mottier-brunier ch",
+      "conf": 0.461,
+      "box": [
+       681,
+       2698,
+       978,
+       2734
+      ]
+     },
+     {
+      "text": "VAT No : CHE-277.145.166 MWST",
+      "conf": 0.639,
+      "box": [
+       989,
+       2698,
+       1416,
+       2729
+      ]
+     },
+     {
+      "text": "Pay",
+      "conf": 0.998,
+      "box": [
+       211,
+       1149,
+       284,
+       1195
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 1.0,
+      "box": [
+       315,
+       1698,
+       395,
+       1741
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

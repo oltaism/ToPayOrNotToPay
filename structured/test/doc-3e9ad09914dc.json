@@ -1,0 +1,1745 @@
+{
+ "document": {
+  "id": "doc-3e9ad09914dc",
+  "file": "doc-3e9ad09914dc.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0045",
+  "issue_date": null,
+  "due_date": "2025-07-17",
+  "order_date": "2025-05-06",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "04 047 0720",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-618.624.456",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "HOF 926",
+   "description": "CAD workstation licence 10.00 licences 30 May 2025 Delivery no. 7775498",
+   "quantity": "180.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1800.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "HOF-765",
+   "description": "Level 2 support 2.00 hr 8 June 2025 Delivery no. 5512272",
+   "quantity": "130.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "260.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "HOF-646",
+   "description": "ERP base module licence 1.00 licences 30 May 2025 - Delivery no. 2273913",
+   "quantity": "305.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "305.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "2365.00",
+  "total_including_tax": "2365.00",
+  "amount_paid": null,
+  "amount_due": "2556.57"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "IE04GSWV46000295076595",
+  "bic": "GSWVIEGK",
+  "bank_name": null,
+  "payee": null,
+  "reference": "RF83160376835325",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone 04 047 0720",
+   "page": 1,
+   "bbox": [
+    1576,
+    141,
+    1822,
+    171
+   ]
+  },
+  {
+   "category": "other",
+   "text": "BILLING PERIOD: 1 May 2025 31 May 2025",
+   "page": 1,
+   "bbox": [
+    1040,
+    400,
+    1727,
+    442
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "DELIVERY NO::",
+   "page": 1,
+   "bbox": [
+    1043,
+    451,
+    1284,
+    487
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Kilkenny; 17 June 2025",
+   "page": 1,
+   "bbox": [
+    1501,
+    750,
+    1828,
+    792
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable within 30 days.",
+   "page": 1,
+   "bbox": [
+    225,
+    1920,
+    552,
+    1960
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 1,
+   "bbox": [
+    227,
+    2002,
+    633,
+    2041
+   ]
+  },
+  {
+   "category": "other",
+   "text": "RF83 1603 7683 5325",
+   "page": 1,
+   "bbox": [
+    779,
+    2759,
+    1045,
+    2788
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email finance@schouten-cncie"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "180.00 x 8.19 = 1474.20, the line shows 1800.00",
+    "candidates": [
+     "1800.00",
+     "1474.20"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "130.00 x 8.19 = 1064.70, the line shows 260.00",
+    "candidates": [
+     "260.00",
+     "1064.70"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "305.00 x 8.19 = 2497.95, the line shows 305.00",
+    "candidates": [
+     "305.00",
+     "2497.95"
+    ]
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    220,
+    401,
+    546,
+    437
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    220,
+    441,
+    474,
+    484
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    220,
+    483,
+    409,
+    519
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.73,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    220,
+    524,
+    437,
+    560
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.983,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    220,
+    524,
+    437,
+    560
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.983,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    220,
+    524,
+    437,
+    560
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.983,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    220,
+    571,
+    804,
+    608
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.769,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    220,
+    1020,
+    656,
+    1058
+   ],
+   "raw_text": "INVOICE NO 2025-0045",
+   "normalized_value": "2025-0045",
+   "confidence": 0.581,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    223,
+    971,
+    681,
+    1013
+   ],
+   "raw_text": "PAYMENT DUE: 17 July 2025",
+   "normalized_value": "2025-07-17",
+   "confidence": 0.814,
+   "extraction_method": "label_value:date_dmy ('payment due')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1044,
+    496,
+    1519,
+    541
+   ],
+   "raw_text": "ORDERED ON: 6 May 2025",
+   "normalized_value": "2025-05-06",
+   "confidence": 0.721,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1576,
+    141,
+    1822,
+    171
+   ],
+   "raw_text": "Phone 04 047 0720",
+   "normalized_value": "04 047 0720",
+   "confidence": 0.809,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1233,
+    2657,
+    1502,
+    2686
+   ],
+   "raw_text": "CHE 618.624.456",
+   "normalized_value": "CHE-618.624.456",
+   "confidence": 0.7,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    245,
+    1205,
+    1812,
+    1244
+   ],
+   "raw_text": "1 CAD workstation licence 10.00 licences 180.00 8.19 1,800.00",
+   "normalized_value": "180.00",
+   "confidence": 0.743,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    245,
+    1205,
+    1812,
+    1244
+   ],
+   "raw_text": "1 CAD workstation licence 10.00 licences 180.00 8.19 1,800.00",
+   "normalized_value": "8.19",
+   "confidence": 0.743,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    245,
+    1205,
+    1812,
+    1244
+   ],
+   "raw_text": "1 CAD workstation licence 10.00 licences 180.00 8.19 1,800.00",
+   "normalized_value": "1800.00",
+   "confidence": 0.743,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    245,
+    1205,
+    1812,
+    1244
+   ],
+   "raw_text": "1 CAD workstation licence 10.00 licences 180.00 8.19 1,800.00",
+   "normalized_value": "CAD workstation licence 10.00 licences 30 May 2025 Delivery no. 7775498",
+   "confidence": 0.743,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    243,
+    1351,
+    1812,
+    1398
+   ],
+   "raw_text": "2 Level 2 support 2.00 hr 130.00 8.19 260.00",
+   "normalized_value": "130.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    243,
+    1351,
+    1812,
+    1398
+   ],
+   "raw_text": "2 Level 2 support 2.00 hr 130.00 8.19 260.00",
+   "normalized_value": "8.19",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    243,
+    1351,
+    1812,
+    1398
+   ],
+   "raw_text": "2 Level 2 support 2.00 hr 130.00 8.19 260.00",
+   "normalized_value": "260.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    243,
+    1351,
+    1812,
+    1398
+   ],
+   "raw_text": "2 Level 2 support 2.00 hr 130.00 8.19 260.00",
+   "normalized_value": "Level 2 support 2.00 hr 8 June 2025 Delivery no. 5512272",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    247,
+    1501,
+    1811,
+    1540
+   ],
+   "raw_text": "3 ERP base module licence 1.00 licences 305.00 8.19 305.00",
+   "normalized_value": "305.00",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    247,
+    1501,
+    1811,
+    1540
+   ],
+   "raw_text": "3 ERP base module licence 1.00 licences 305.00 8.19 305.00",
+   "normalized_value": "8.19",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    247,
+    1501,
+    1811,
+    1540
+   ],
+   "raw_text": "3 ERP base module licence 1.00 licences 305.00 8.19 305.00",
+   "normalized_value": "305.00",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    247,
+    1501,
+    1811,
+    1540
+   ],
+   "raw_text": "3 ERP base module licence 1.00 licences 305.00 8.19 305.00",
+   "normalized_value": "ERP base module licence 1.00 licences 30 May 2025 - Delivery no. 2273913",
+   "confidence": 0.445,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    776,
+    2659,
+    1121,
+    2688
+   ],
+   "raw_text": "IEO4GSWV46000295076595",
+   "normalized_value": "IE04GSWV46000295076595",
+   "confidence": 0.963,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 1,
+   "bbox": [
+    779,
+    2759,
+    1045,
+    2788
+   ],
+   "raw_text": "RF83 1603 7683 5325",
+   "normalized_value": "RF83160376835325",
+   "confidence": 0.9,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    779,
+    2693,
+    988,
+    2722
+   ],
+   "raw_text": "BIC: GSWVIEGK",
+   "normalized_value": "GSWVIEGK",
+   "confidence": 0.974,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    678,
+    1677,
+    1374,
+    1710
+   ],
+   "raw_text": "TOTAL BEFORE VAT Fr. 2,365.00",
+   "normalized_value": "2365.00",
+   "confidence": 0.882,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    678,
+    1677,
+    1374,
+    1710
+   ],
+   "raw_text": "TOTAL BEFORE VAT Fr. 2,365.00",
+   "normalized_value": "2365.00",
+   "confidence": 0.882,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    698,
+    1800,
+    1355,
+    1841
+   ],
+   "raw_text": "AMOUNT DUE Fr. 2,556.57",
+   "normalized_value": "2556.57",
+   "confidence": 0.532,
+   "extraction_method": "label_value ('amount due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-3e9ad09914dc.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 38
+   }
+  ],
+  "unassigned_segments": 55
+ },
+ "raw_ocr": {
+  "id": "doc-3e9ad09914dc",
+  "file": "doc-3e9ad09914dc.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Schouten CNC NV. Phone 04 047 0720",
+     "Schouten CNC 108 High Street Email finance@schouten-cncie",
+     "Web wW schouten-cncie",
+     "Kilkenny R95 EIKG",
+     "Ireland",
+     "Elsinore Research AG BILLING PERIOD: 1 May 2025 31 May 2025",
+     "Accounts Payable DELIVERY NO:: 5205692",
+     "Austrasse 39 ORDERED ON: 6 May 2025",
+     "CH-4052 Basel",
+     "YOUR ORDER: B-81725",
+     "CUSTOMER VAT NO : CHE-030.006.295 VAT",
+     "Kilkenny; 17 June 2025",
+     "Invoice",
+     "PAYMENT DUE: 17 July 2025",
+     "INVOICE NO 2025-0045",
+     "LINE ITEM QTY. UNIT PRICE VAT % TOTAL",
+     "1 CAD workstation licence 10.00 licences 180.00 8.19 1,800.00",
+     "HOF 926",
+     "30 May 2025 Delivery no. 7775498",
+     "2 Level 2 support 2.00 hr 130.00 8.19 260.00",
+     "HOF-765",
+     "8 June 2025 Delivery no. 5512272",
+     "3 ERP base module licence 1.00 licences 305.00 8.19 305.00",
+     "HOF-646",
+     "30 May 2025 - Delivery no. 2273913",
+     "TOTAL BEFORE VAT Fr. 2,365.00 TAX SUMMARY",
+     "VAT % NET TAX",
+     "TAX 191.57",
+     "8.19 2,365.00 191.57",
+     "AMOUNT DUE Fr. 2,556.57",
+     "Payable within 30 days.",
+     "We appreciate your business.",
+     "Schouten CNC NV Phone 04 047 0720 ACCOUNT (IBAN): VAT NO (CH): VAT Reg No",
+     "108 High Street Email IEO4GSWV46000295076595 CHE 618.624.456 VAT 1E2544842E",
+     "Kilkenny R95 ElKG finance@schouten - BIC: GSWVIEGK Registered in Ireland",
+     "cncie REMITTANCE REFERENCE: No. 465920",
+     "Web ww schouten- RF83 1603 7683 5325",
+     "cncie"
+    ],
+    "words": [
+     {
+      "text": "Schouten CNC NV.",
+      "conf": 0.926,
+      "box": [
+       875,
+       142,
+       1253,
+       191
+      ]
+     },
+     {
+      "text": "Phone 04 047 0720",
+      "conf": 0.809,
+      "box": [
+       1576,
+       141,
+       1822,
+       171
+      ]
+     },
+     {
+      "text": "Email finance@schouten-cncie",
+      "conf": 0.826,
+      "box": [
+       1432,
+       178,
+       1822,
+       209
+      ]
+     },
+     {
+      "text": "Schouten CNC",
+      "conf": 0.997,
+      "box": [
+       218,
+       189,
+       667,
+       256
+      ]
+     },
+     {
+      "text": "108 High Street",
+      "conf": 0.894,
+      "box": [
+       874,
+       197,
+       1077,
+       236
+      ]
+     },
+     {
+      "text": "Web wW schouten-cncie",
+      "conf": 0.658,
+      "box": [
+       1496,
+       217,
+       1822,
+       246
+      ]
+     },
+     {
+      "text": "Kilkenny R95 EIKG",
+      "conf": 0.649,
+      "box": [
+       875,
+       234,
+       1120,
+       273
+      ]
+     },
+     {
+      "text": "Ireland",
+      "conf": 0.999,
+      "box": [
+       875,
+       274,
+       966,
+       303
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       220,
+       401,
+       546,
+       437
+      ]
+     },
+     {
+      "text": "BILLING PERIOD:",
+      "conf": 0.81,
+      "box": [
+       1040,
+       401,
+       1318,
+       437
+      ]
+     },
+     {
+      "text": "1 May 2025",
+      "conf": 0.793,
+      "box": [
+       1349,
+       401,
+       1519,
+       442
+      ]
+     },
+     {
+      "text": "31 May 2025",
+      "conf": 0.771,
+      "box": [
+       1541,
+       400,
+       1727,
+       440
+      ]
+     },
+     {
+      "text": "Accounts Payable",
+      "conf": 0.999,
+      "box": [
+       220,
+       441,
+       474,
+       484
+      ]
+     },
+     {
+      "text": "DELIVERY NO::",
+      "conf": 0.563,
+      "box": [
+       1043,
+       451,
+       1284,
+       487
+      ]
+     },
+     {
+      "text": "5205692",
+      "conf": 1.0,
+      "box": [
+       1350,
+       452,
+       1477,
+       484
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.73,
+      "box": [
+       220,
+       483,
+       409,
+       519
+      ]
+     },
+     {
+      "text": "ORDERED ON:",
+      "conf": 0.986,
+      "box": [
+       1044,
+       502,
+       1276,
+       534
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       1350,
+       500,
+       1374,
+       531
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 0.721,
+      "box": [
+       1440,
+       499,
+       1519,
+       535
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.983,
+      "box": [
+       220,
+       524,
+       437,
+       560
+      ]
+     },
+     {
+      "text": "YOUR ORDER:",
+      "conf": 0.992,
+      "box": [
+       1043,
+       549,
+       1277,
+       585
+      ]
+     },
+     {
+      "text": "B-81725",
+      "conf": 0.984,
+      "box": [
+       1352,
+       550,
+       1473,
+       579
+      ]
+     },
+     {
+      "text": "CUSTOMER VAT NO : CHE-030.006.295 VAT",
+      "conf": 0.769,
+      "box": [
+       220,
+       571,
+       804,
+       608
+      ]
+     },
+     {
+      "text": "Kilkenny; 17 June 2025",
+      "conf": 0.939,
+      "box": [
+       1501,
+       750,
+       1828,
+       792
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 0.953,
+      "box": [
+       219,
+       859,
+       422,
+       915
+      ]
+     },
+     {
+      "text": "PAYMENT DUE:",
+      "conf": 0.814,
+      "box": [
+       223,
+       972,
+       469,
+       1008
+      ]
+     },
+     {
+      "text": "17 July 2025",
+      "conf": 0.999,
+      "box": [
+       499,
+       971,
+       681,
+       1013
+      ]
+     },
+     {
+      "text": "INVOICE NO",
+      "conf": 0.632,
+      "box": [
+       220,
+       1022,
+       423,
+       1058
+      ]
+     },
+     {
+      "text": "2025-0045",
+      "conf": 0.581,
+      "box": [
+       499,
+       1020,
+       656,
+       1056
+      ]
+     },
+     {
+      "text": "LINE",
+      "conf": 0.999,
+      "box": [
+       239,
+       1141,
+       320,
+       1177
+      ]
+     },
+     {
+      "text": "ITEM",
+      "conf": 0.999,
+      "box": [
+       349,
+       1144,
+       431,
+       1176
+      ]
+     },
+     {
+      "text": "QTY.",
+      "conf": 0.418,
+      "box": [
+       1214,
+       1139,
+       1286,
+       1179
+      ]
+     },
+     {
+      "text": "UNIT PRICE",
+      "conf": 0.81,
+      "box": [
+       1332,
+       1140,
+       1511,
+       1173
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.997,
+      "box": [
+       1546,
+       1140,
+       1646,
+       1171
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 1.0,
+      "box": [
+       1701,
+       1136,
+       1809,
+       1172
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       245,
+       1218,
+       261,
+       1239
+      ]
+     },
+     {
+      "text": "CAD workstation licence",
+      "conf": 0.743,
+      "box": [
+       352,
+       1211,
+       687,
+       1244
+      ]
+     },
+     {
+      "text": "10.00 licences",
+      "conf": 0.769,
+      "box": [
+       1086,
+       1207,
+       1291,
+       1243
+      ]
+     },
+     {
+      "text": "180.00",
+      "conf": 0.997,
+      "box": [
+       1412,
+       1208,
+       1514,
+       1240
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.778,
+      "box": [
+       1568,
+       1205,
+       1647,
+       1241
+      ]
+     },
+     {
+      "text": "1,800.00",
+      "conf": 0.77,
+      "box": [
+       1682,
+       1205,
+       1812,
+       1241
+      ]
+     },
+     {
+      "text": "HOF 926",
+      "conf": 0.616,
+      "box": [
+       352,
+       1249,
+       463,
+       1278
+      ]
+     },
+     {
+      "text": "30 May 2025",
+      "conf": 0.996,
+      "box": [
+       239,
+       1296,
+       391,
+       1333
+      ]
+     },
+     {
+      "text": "Delivery no. 7775498",
+      "conf": 0.833,
+      "box": [
+       403,
+       1297,
+       641,
+       1329
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       243,
+       1360,
+       263,
+       1387
+      ]
+     },
+     {
+      "text": "Level 2 support",
+      "conf": 0.772,
+      "box": [
+       351,
+       1358,
+       569,
+       1398
+      ]
+     },
+     {
+      "text": "2.00 hr",
+      "conf": 0.905,
+      "box": [
+       1187,
+       1353,
+       1291,
+       1389
+      ]
+     },
+     {
+      "text": "130.00",
+      "conf": 0.707,
+      "box": [
+       1411,
+       1353,
+       1515,
+       1389
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.524,
+      "box": [
+       1569,
+       1354,
+       1646,
+       1386
+      ]
+     },
+     {
+      "text": "260.00",
+      "conf": 0.992,
+      "box": [
+       1707,
+       1351,
+       1812,
+       1387
+      ]
+     },
+     {
+      "text": "HOF-765",
+      "conf": 0.942,
+      "box": [
+       352,
+       1398,
+       465,
+       1425
+      ]
+     },
+     {
+      "text": "8 June 2025",
+      "conf": 0.69,
+      "box": [
+       240,
+       1446,
+       383,
+       1473
+      ]
+     },
+     {
+      "text": "Delivery no. 5512272",
+      "conf": 0.76,
+      "box": [
+       397,
+       1444,
+       634,
+       1476
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.445,
+      "box": [
+       247,
+       1508,
+       265,
+       1533
+      ]
+     },
+     {
+      "text": "ERP base module licence",
+      "conf": 0.987,
+      "box": [
+       351,
+       1502,
+       706,
+       1540
+      ]
+     },
+     {
+      "text": "1.00 licences",
+      "conf": 0.583,
+      "box": [
+       1105,
+       1503,
+       1290,
+       1534
+      ]
+     },
+     {
+      "text": "305.00",
+      "conf": 0.857,
+      "box": [
+       1412,
+       1501,
+       1514,
+       1534
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.928,
+      "box": [
+       1569,
+       1501,
+       1646,
+       1532
+      ]
+     },
+     {
+      "text": "305.00",
+      "conf": 0.996,
+      "box": [
+       1708,
+       1501,
+       1811,
+       1532
+      ]
+     },
+     {
+      "text": "HOF-646",
+      "conf": 0.895,
+      "box": [
+       352,
+       1544,
+       465,
+       1573
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 1.0,
+      "box": [
+       242,
+       1592,
+       276,
+       1619
+      ]
+     },
+     {
+      "text": "2025 - Delivery no. 2273913",
+      "conf": 0.955,
+      "box": [
+       328,
+       1588,
+       642,
+       1625
+      ]
+     },
+     {
+      "text": "TAX SUMMARY",
+      "conf": 0.913,
+      "box": [
+       1444,
+       1665,
+       1646,
+       1694
+      ]
+     },
+     {
+      "text": "TOTAL BEFORE VAT",
+      "conf": 0.893,
+      "box": [
+       678,
+       1677,
+       975,
+       1710
+      ]
+     },
+     {
+      "text": "Fr. 2,365.00",
+      "conf": 0.882,
+      "box": [
+       1204,
+       1677,
+       1374,
+       1710
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.938,
+      "box": [
+       1464,
+       1715,
+       1550,
+       1742
+      ]
+     },
+     {
+      "text": "NET",
+      "conf": 0.925,
+      "box": [
+       1631,
+       1715,
+       1687,
+       1742
+      ]
+     },
+     {
+      "text": "TAX",
+      "conf": 0.998,
+      "box": [
+       1752,
+       1715,
+       1806,
+       1742
+      ]
+     },
+     {
+      "text": "TAX",
+      "conf": 1.0,
+      "box": [
+       678,
+       1736,
+       744,
+       1767
+      ]
+     },
+     {
+      "text": "191.57",
+      "conf": 0.757,
+      "box": [
+       1271,
+       1730,
+       1373,
+       1768
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.922,
+      "box": [
+       1482,
+       1761,
+       1550,
+       1790
+      ]
+     },
+     {
+      "text": "2,365.00",
+      "conf": 0.965,
+      "box": [
+       1581,
+       1761,
+       1690,
+       1790
+      ]
+     },
+     {
+      "text": "191.57",
+      "conf": 0.997,
+      "box": [
+       1722,
+       1761,
+       1806,
+       1790
+      ]
+     },
+     {
+      "text": "AMOUNT DUE",
+      "conf": 0.996,
+      "box": [
+       698,
+       1801,
+       937,
+       1839
+      ]
+     },
+     {
+      "text": "Fr. 2,556.57",
+      "conf": 0.532,
+      "box": [
+       1160,
+       1800,
+       1355,
+       1841
+      ]
+     },
+     {
+      "text": "Payable within 30 days.",
+      "conf": 0.99,
+      "box": [
+       225,
+       1920,
+       552,
+       1960
+      ]
+     },
+     {
+      "text": "We appreciate your business.",
+      "conf": 0.845,
+      "box": [
+       227,
+       2002,
+       633,
+       2041
+      ]
+     },
+     {
+      "text": "Schouten CNC NV",
+      "conf": 0.679,
+      "box": [
+       228,
+       2627,
+       465,
+       2656
+      ]
+     },
+     {
+      "text": "Phone 04 047 0720",
+      "conf": 0.77,
+      "box": [
+       498,
+       2627,
+       730,
+       2656
+      ]
+     },
+     {
+      "text": "ACCOUNT (IBAN):",
+      "conf": 0.964,
+      "box": [
+       779,
+       2625,
+       1020,
+       2656
+      ]
+     },
+     {
+      "text": "VAT NO (CH):",
+      "conf": 0.729,
+      "box": [
+       1233,
+       2625,
+       1422,
+       2656
+      ]
+     },
+     {
+      "text": "VAT Reg No",
+      "conf": 0.945,
+      "box": [
+       1570,
+       2622,
+       1729,
+       2658
+      ]
+     },
+     {
+      "text": "108 High Street",
+      "conf": 0.728,
+      "box": [
+       227,
+       2660,
+       418,
+       2696
+      ]
+     },
+     {
+      "text": "Email",
+      "conf": 0.998,
+      "box": [
+       498,
+       2661,
+       570,
+       2690
+      ]
+     },
+     {
+      "text": "IEO4GSWV46000295076595",
+      "conf": 0.963,
+      "box": [
+       776,
+       2659,
+       1121,
+       2688
+      ]
+     },
+     {
+      "text": "CHE 618.624.456 VAT",
+      "conf": 0.7,
+      "box": [
+       1233,
+       2657,
+       1502,
+       2686
+      ]
+     },
+     {
+      "text": "1E2544842E",
+      "conf": 0.933,
+      "box": [
+       1569,
+       2657,
+       1722,
+       2686
+      ]
+     },
+     {
+      "text": "Kilkenny R95 ElKG",
+      "conf": 0.562,
+      "box": [
+       228,
+       2694,
+       461,
+       2727
+      ]
+     },
+     {
+      "text": "finance@schouten -",
+      "conf": 0.94,
+      "box": [
+       495,
+       2695,
+       728,
+       2724
+      ]
+     },
+     {
+      "text": "BIC: GSWVIEGK",
+      "conf": 0.974,
+      "box": [
+       779,
+       2693,
+       988,
+       2722
+      ]
+     },
+     {
+      "text": "Registered in Ireland",
+      "conf": 0.921,
+      "box": [
+       1571,
+       2691,
+       1818,
+       2722
+      ]
+     },
+     {
+      "text": "cncie",
+      "conf": 0.936,
+      "box": [
+       498,
+       2730,
+       573,
+       2756
+      ]
+     },
+     {
+      "text": "REMITTANCE REFERENCE:",
+      "conf": 0.955,
+      "box": [
+       779,
+       2727,
+       1146,
+       2756
+      ]
+     },
+     {
+      "text": "No. 465920",
+      "conf": 0.748,
+      "box": [
+       1571,
+       2723,
+       1712,
+       2752
+      ]
+     },
+     {
+      "text": "Web ww schouten-",
+      "conf": 0.74,
+      "box": [
+       498,
+       2762,
+       742,
+       2791
+      ]
+     },
+     {
+      "text": "RF83 1603 7683 5325",
+      "conf": 0.9,
+      "box": [
+       779,
+       2759,
+       1045,
+       2788
+      ]
+     },
+     {
+      "text": "cncie",
+      "conf": 0.972,
+      "box": [
+       498,
+       2798,
+       573,
+       2825
+      ]
+     },
+     {
+      "text": "May",
+      "conf": 1.0,
+      "box": [
+       1372,
+       496,
+       1446,
+       541
+      ]
+     },
+     {
+      "text": "May",
+      "conf": 0.999,
+      "box": [
+       273,
+       1589,
+       331,
+       1625
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

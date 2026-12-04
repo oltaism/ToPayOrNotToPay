@@ -1,0 +1,2494 @@
+{
+ "document": {
+  "id": "doc-22e3c090852c",
+  "file": "doc-22e3c090852c.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2026",
+  "issue_date": "2026-04-11",
+  "due_date": "2026-05-01",
+  "order_date": "2026-03-22",
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Rodrigues & Alves Unipessoal Lda.",
+  "address": {
+   "street": "Rua da Igreja 13",
+   "postal_code": "1990-207",
+   "city": "Lisboa",
+   "country": "PT"
+  },
+  "phone": "+351 211 416 650",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-233.198.789",
+  "company_id": "P1207797390"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "ROD-920",
+   "description": "Stainless steel sheet 1.4301,3 mm",
+   "quantity": "236.80",
+   "unit": "kg",
+   "unit_price": "6.80",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1610.24",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN719901",
+     "date": "2026-04-01"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "ROD-920",
+   "description": "Stainless steel sheet 1.4301, 3 mm",
+   "quantity": "512.30",
+   "unit": "kg",
+   "unit_price": "6.80",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "3483.64",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN648509",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "AW-5083",
+   "description": "EN aluminium plate ROD-502",
+   "quantity": "750.00",
+   "unit": "kg",
+   "unit_price": "8.05",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "6037.50",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN167262",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "AW-5083",
+   "description": "EN aluminium plate ROD-502",
+   "quantity": "112.50",
+   "unit": "kg",
+   "unit_price": "8.05",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "905.63",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN806419",
+     "date": "2026-03-25"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "AW-5083",
+   "description": "EN aluminium plate ROD-502",
+   "quantity": "48.75",
+   "unit": "kg",
+   "unit_price": "8.05",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "392.44",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN968373",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "6",
+   "product_code": "ROD-812",
+   "description": "Flat steel bar 50 x 10 mm",
+   "quantity": "12.00",
+   "unit": "M",
+   "unit_price": "7.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "84.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN669610",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "7",
+   "product_code": "ROD-812",
+   "description": "Flat steel bar 50 x 10 mm",
+   "quantity": "250.00",
+   "unit": "m",
+   "unit_price": "7.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1750.00",
+   "currency": "EUR",
+   "dispatch_notes": [
+    {
+     "number": "DN559642",
+     "date": null
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "14263.45",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "8.19",
+  "total_including_tax": "15418.79",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "PT50433646783337692308526",
+  "bic": "HNJNPTOK",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T +351 211 416 650",
+   "page": 1,
+   "bbox": [
+    1628,
+    431,
+    1892,
+    469
+   ]
+  },
+  {
+   "category": "other",
+   "text": "W www rodrigues-alves com",
+   "page": 1,
+   "bbox": [
+    1495,
+    510,
+    1889,
+    546
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rodrigues & Alves Unipessoal Lda Rua da lorelo 13 * 1000-207 Usboa",
+   "page": 1,
+   "bbox": [
+    1104,
+    682,
+    1853,
+    723
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order. We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    130,
+    1268,
+    913,
+    1320
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rodrigues & Alves Unipessoal Lda Rua da Igreja13 1990-207 Lisboa 1*351 211 416 650 Eemailinfo@rodrigues-alves com N",
+   "page": 1,
+   "bbox": [
+    251,
+    2684,
+    1875,
+    2738
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rodrigues & Alves Unipessoal Lda Rua da Igrela, 13 1990-207 Lisboa 1 351 211 416 650 Email intoorodngues-alves com W",
+   "page": 2,
+   "bbox": [
+    234,
+    2668,
+    1859,
+    2707
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail info@rodrigues-alves com"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 14263.45 + tax 8.19 = 14271.64, the invoice shows 15418.79",
+    "candidates": [
+     "15418.79",
+     "14271.64"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1106,
+    746,
+    1444,
+    785
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1109,
+    789,
+    1314,
+    825
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.869,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1109,
+    835,
+    1284,
+    871
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1109,
+    835,
+    1284,
+    871
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    163,
+    737,
+    576,
+    777
+   ],
+   "raw_text": "INVOICE NO: 0001/2026",
+   "normalized_value": "0001/2026",
+   "confidence": 0.99,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 2,
+   "bbox": [
+    122,
+    172,
+    448,
+    210
+   ],
+   "raw_text": "DUE BY: 01-05-2026",
+   "normalized_value": "2026-05-01",
+   "confidence": 0.831,
+   "extraction_method": "label_value:date_dmy ('due by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    129,
+    1335,
+    1120,
+    1382
+   ],
+   "raw_text": "SERVICE PERIOD 01-03-2026 31-03-2026 ORDERED ON 22-03-2026",
+   "normalized_value": "2026-03-22",
+   "confidence": 0.689,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1661,
+    1036,
+    1958,
+    1079
+   ],
+   "raw_text": "Lisboa, 11-04-2026",
+   "normalized_value": "2026-04-11",
+   "confidence": 0.692,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 8 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    902,
+    237,
+    1629,
+    306
+   ],
+   "raw_text": "Rodrigues & Alves Unipessoal Lda.",
+   "normalized_value": "Rodrigues & Alves Unipessoal Lda.",
+   "confidence": 0.876,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    902,
+    298,
+    1133,
+    336
+   ],
+   "raw_text": "Rua da Igreja, 13",
+   "normalized_value": "Rua da Igreja 13",
+   "confidence": 0.941,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    904,
+    336,
+    1135,
+    369
+   ],
+   "raw_text": "1990-207 Lisboa",
+   "normalized_value": "1990-207",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    904,
+    336,
+    1135,
+    369
+   ],
+   "raw_text": "1990-207 Lisboa",
+   "normalized_value": "Lisboa",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "PT",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1628,
+    431,
+    1892,
+    469
+   ],
+   "raw_text": "T +351 211 416 650",
+   "normalized_value": "+351 211 416 650",
+   "confidence": 0.788,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    533,
+    2723,
+    1594,
+    2769
+   ],
+   "raw_text": "CHE-233198.789",
+   "normalized_value": "CHE-233.198.789",
+   "confidence": 0.127,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 1,
+   "bbox": [
+    533,
+    2723,
+    1594,
+    2769
+   ],
+   "raw_text": "NIF P1207797390",
+   "normalized_value": "P1207797390",
+   "confidence": 0.127,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    148,
+    1545,
+    608,
+    1582
+   ],
+   "raw_text": "01-04-2026 Delivery note DN 719901",
+   "normalized_value": {
+    "number": "DN719901",
+    "date": "2026-04-01"
+   },
+   "confidence": 0.97,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    151,
+    1655,
+    626,
+    1694
+   ],
+   "raw_text": "28-03*2026 Delivery note DN 648509",
+   "normalized_value": {
+    "number": "DN648509",
+    "date": null
+   },
+   "confidence": 0.583,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    151,
+    1767,
+    622,
+    1803
+   ],
+   "raw_text": "30-03*2026 Delivery note DN 167262",
+   "normalized_value": {
+    "number": "DN167262",
+    "date": null
+   },
+   "confidence": 0.574,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    152,
+    1879,
+    622,
+    1918
+   ],
+   "raw_text": "25-03-2026 * Delivery note DN 806419",
+   "normalized_value": {
+    "number": "DN806419",
+    "date": "2026-03-25"
+   },
+   "confidence": 0.512,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    155,
+    1991,
+    624,
+    2029
+   ],
+   "raw_text": "01-04*2026 Delivery note DN 968373",
+   "normalized_value": {
+    "number": "DN968373",
+    "date": null
+   },
+   "confidence": 0.569,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    155,
+    2100,
+    628,
+    2139
+   ],
+   "raw_text": "022042026 Delivery note DN 669610",
+   "normalized_value": {
+    "number": "DN669610",
+    "date": null
+   },
+   "confidence": 0.488,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    157,
+    2212,
+    633,
+    2251
+   ],
+   "raw_text": "02-04*2026 Delivery note DN 559642",
+   "normalized_value": {
+    "number": "DN559642",
+    "date": null
+   },
+   "confidence": 0.339,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    152,
+    1474,
+    1949,
+    1533
+   ],
+   "raw_text": "1 Stainless steel sheet 1.4301,3 mm ROD-920 236,80 kg 6,80 EUR 1.610,24",
+   "normalized_value": "236.80",
+   "confidence": 0.675,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    152,
+    1474,
+    1949,
+    1533
+   ],
+   "raw_text": "1 Stainless steel sheet 1.4301,3 mm ROD-920 236,80 kg 6,80 EUR 1.610,24",
+   "normalized_value": "6.80",
+   "confidence": 0.675,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    152,
+    1474,
+    1949,
+    1533
+   ],
+   "raw_text": "1 Stainless steel sheet 1.4301,3 mm ROD-920 236,80 kg 6,80 EUR 1.610,24",
+   "normalized_value": "1610.24",
+   "confidence": 0.675,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    152,
+    1474,
+    1949,
+    1533
+   ],
+   "raw_text": "1 Stainless steel sheet 1.4301,3 mm ROD-920 236,80 kg 6,80 EUR 1.610,24",
+   "normalized_value": "Stainless steel sheet 1.4301,3 mm",
+   "confidence": 0.675,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    151,
+    1584,
+    1950,
+    1643
+   ],
+   "raw_text": "2 Stainless steel sheet 1.4301, 3 mm ROD-920 512,30 kg 6,80 EUR 3.483,64",
+   "normalized_value": "512.30",
+   "confidence": 0.456,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    151,
+    1584,
+    1950,
+    1643
+   ],
+   "raw_text": "2 Stainless steel sheet 1.4301, 3 mm ROD-920 512,30 kg 6,80 EUR 3.483,64",
+   "normalized_value": "6.80",
+   "confidence": 0.456,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    151,
+    1584,
+    1950,
+    1643
+   ],
+   "raw_text": "2 Stainless steel sheet 1.4301, 3 mm ROD-920 512,30 kg 6,80 EUR 3.483,64",
+   "normalized_value": "3483.64",
+   "confidence": 0.456,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    151,
+    1584,
+    1950,
+    1643
+   ],
+   "raw_text": "2 Stainless steel sheet 1.4301, 3 mm ROD-920 512,30 kg 6,80 EUR 3.483,64",
+   "normalized_value": "Stainless steel sheet 1.4301, 3 mm",
+   "confidence": 0.456,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    151,
+    1696,
+    1951,
+    1755
+   ],
+   "raw_text": "3 EN AW-5083 aluminium plate ROD-502 750,00 kg 8,05 EUR 6.037,50",
+   "normalized_value": "750.00",
+   "confidence": 0.978,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    151,
+    1696,
+    1951,
+    1755
+   ],
+   "raw_text": "3 EN AW-5083 aluminium plate ROD-502 750,00 kg 8,05 EUR 6.037,50",
+   "normalized_value": "8.05",
+   "confidence": 0.978,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    151,
+    1696,
+    1951,
+    1755
+   ],
+   "raw_text": "3 EN AW-5083 aluminium plate ROD-502 750,00 kg 8,05 EUR 6.037,50",
+   "normalized_value": "6037.50",
+   "confidence": 0.978,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    151,
+    1696,
+    1951,
+    1755
+   ],
+   "raw_text": "3 EN AW-5083 aluminium plate ROD-502 750,00 kg 8,05 EUR 6.037,50",
+   "normalized_value": "EN aluminium plate ROD-502",
+   "confidence": 0.978,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    261,
+    1808,
+    1954,
+    1869
+   ],
+   "raw_text": "EN AW-5083 aluminium plate ROD-502 112,50 kg 8,05 EUR 905,63",
+   "normalized_value": "112.50",
+   "confidence": 0.792,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    261,
+    1808,
+    1954,
+    1869
+   ],
+   "raw_text": "EN AW-5083 aluminium plate ROD-502 112,50 kg 8,05 EUR 905,63",
+   "normalized_value": "8.05",
+   "confidence": 0.792,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    261,
+    1808,
+    1954,
+    1869
+   ],
+   "raw_text": "EN AW-5083 aluminium plate ROD-502 112,50 kg 8,05 EUR 905,63",
+   "normalized_value": "905.63",
+   "confidence": 0.792,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    261,
+    1808,
+    1954,
+    1869
+   ],
+   "raw_text": "EN AW-5083 aluminium plate ROD-502 112,50 kg 8,05 EUR 905,63",
+   "normalized_value": "EN aluminium plate ROD-502",
+   "confidence": 0.792,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    155,
+    1918,
+    1956,
+    1978
+   ],
+   "raw_text": "5 EN AW-5083 aluminium plate ROD-502 48,75 kg 8,05 EUR 392,44",
+   "normalized_value": "48.75",
+   "confidence": 0.757,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    155,
+    1918,
+    1956,
+    1978
+   ],
+   "raw_text": "5 EN AW-5083 aluminium plate ROD-502 48,75 kg 8,05 EUR 392,44",
+   "normalized_value": "8.05",
+   "confidence": 0.757,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    155,
+    1918,
+    1956,
+    1978
+   ],
+   "raw_text": "5 EN AW-5083 aluminium plate ROD-502 48,75 kg 8,05 EUR 392,44",
+   "normalized_value": "392.44",
+   "confidence": 0.757,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    155,
+    1918,
+    1956,
+    1978
+   ],
+   "raw_text": "5 EN AW-5083 aluminium plate ROD-502 48,75 kg 8,05 EUR 392,44",
+   "normalized_value": "EN aluminium plate ROD-502",
+   "confidence": 0.757,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    157,
+    2032,
+    1956,
+    2090
+   ],
+   "raw_text": "6 Flat steel bar 50 x 10 mm ROD-812 12,00 M 7,00 EUR 84,00",
+   "normalized_value": "12.00",
+   "confidence": 0.344,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    157,
+    2032,
+    1956,
+    2090
+   ],
+   "raw_text": "6 Flat steel bar 50 x 10 mm ROD-812 12,00 M 7,00 EUR 84,00",
+   "normalized_value": "7.00",
+   "confidence": 0.344,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    157,
+    2032,
+    1956,
+    2090
+   ],
+   "raw_text": "6 Flat steel bar 50 x 10 mm ROD-812 12,00 M 7,00 EUR 84,00",
+   "normalized_value": "84.00",
+   "confidence": 0.344,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    157,
+    2032,
+    1956,
+    2090
+   ],
+   "raw_text": "6 Flat steel bar 50 x 10 mm ROD-812 12,00 M 7,00 EUR 84,00",
+   "normalized_value": "Flat steel bar 50 x 10 mm",
+   "confidence": 0.344,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    158,
+    2144,
+    1958,
+    2202
+   ],
+   "raw_text": "7 Flat steel bar 50 x 10 mm ROD-812 250,00 m 7,00 EUR 1.750,00",
+   "normalized_value": "250.00",
+   "confidence": 0.49,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    158,
+    2144,
+    1958,
+    2202
+   ],
+   "raw_text": "7 Flat steel bar 50 x 10 mm ROD-812 250,00 m 7,00 EUR 1.750,00",
+   "normalized_value": "7.00",
+   "confidence": 0.49,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    158,
+    2144,
+    1958,
+    2202
+   ],
+   "raw_text": "7 Flat steel bar 50 x 10 mm ROD-812 250,00 m 7,00 EUR 1.750,00",
+   "normalized_value": "1750.00",
+   "confidence": 0.49,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    158,
+    2144,
+    1958,
+    2202
+   ],
+   "raw_text": "7 Flat steel bar 50 x 10 mm ROD-812 250,00 m 7,00 EUR 1.750,00",
+   "normalized_value": "Flat steel bar 50 x 10 mm",
+   "confidence": 0.49,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    124,
+    280,
+    797,
+    318
+   ],
+   "raw_text": "PT50433646783337692308526",
+   "normalized_value": "PT50433646783337692308526",
+   "confidence": 0.974,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    124,
+    323,
+    494,
+    361
+   ],
+   "raw_text": "SWIFTIBIC: HNJNPTOK",
+   "normalized_value": "HNJNPTOK",
+   "confidence": 0.898,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1276,
+    2279,
+    1974,
+    2323
+   ],
+   "raw_text": "NET AMOUNT 14.263,45",
+   "normalized_value": "14263.45",
+   "confidence": 0.806,
+   "extraction_method": "label_value ('net amount')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    665,
+    2339,
+    801,
+    2414
+   ],
+   "raw_text": "TAX RaTE 8,19",
+   "normalized_value": "8.19",
+   "confidence": 0.266,
+   "extraction_method": "label_value ('tax')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1294,
+    2409,
+    1956,
+    2456
+   ],
+   "raw_text": "INVOICE TOTAL EUR 15.418,79",
+   "normalized_value": "15418.79",
+   "confidence": 0.843,
+   "extraction_method": "label_value ('invoice total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-22e3c090852c.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 38
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 7
+   }
+  ],
+  "unassigned_segments": 33
+ },
+ "raw_ocr": {
+  "id": "doc-22e3c090852c",
+  "file": "doc-22e3c090852c.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Rodrigues & Alves Unipessoal Lda.",
+     "Rua da Igreja, 13",
+     "1990-207 Lisboa",
+     "Portugal",
+     "T +351 211 416 650",
+     "E-mail info@rodrigues-alves com",
+     "W www rodrigues-alves com",
+     "Rodrigues & Alves Unipessoal Lda Rua da lorelo 13 * 1000-207 Usboa",
+     "INVOICE NO: 0001/2026 Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Lisboa, 11-04-2026",
+     "Tax Invoice",
+     "Thank you for your order. We invoice you as follows:",
+     "SERVICE PERIOD 01-03-2026 31-03-2026 ORDERED ON 22-03-2026",
+     "PARTICULARS PaRT No. OTY UoM Rate AmoUnT",
+     "Stainless steel sheet 1.4301,3 mm ROD-920 236,80 kg 6,80 EUR 1.610,24",
+     "1",
+     "01-04-2026 Delivery note DN 719901",
+     "2 Stainless steel sheet 1.4301, 3 mm ROD-920 512,30 kg 6,80 EUR 3.483,64",
+     "28-03*2026 Delivery note DN 648509",
+     "3 EN AW-5083 aluminium plate ROD-502 750,00 kg 8,05 EUR 6.037,50",
+     "30-03*2026 Delivery note DN 167262",
+     "EN AW-5083 aluminium plate ROD-502 112,50 kg 8,05 EUR 905,63",
+     "25-03-2026 * Delivery note DN 806419",
+     "5 EN AW-5083 aluminium plate ROD-502 48,75 kg 8,05 EUR 392,44",
+     "01-04*2026 Delivery note DN 968373",
+     "6 Flat steel bar 50 x 10 mm ROD-812 12,00 M 7,00 EUR 84,00",
+     "022042026 Delivery note DN 669610",
+     "Flat steel bar 50 x 10 mm ROD-812 250,00 m 7,00 EUR 1.750,00",
+     "7",
+     "02-04*2026 Delivery note DN 559642",
+     "VAT SUMMARY NET AMOUNT 14.263,45",
+     "TAX RaTE BASE VAT AMOUNT VAT AMOUNT 1.155,34",
+     "8,19 14.263,45 1,155,34",
+     "INVOICE TOTAL EUR 15.418,79",
+     "Rodrigues & Alves Unipessoal Lda Rua da Igreja13 1990-207 Lisboa 1*351 211 416 650 Eemailinfo@rodrigues-alves com N",
+     "Wwvarodrigues-alves com SWISS UID: CHE-233198.789 MWST NIF P1207797390"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 0.792,
+      "box": [
+       1900,
+       73,
+       1943,
+       102
+      ]
+     },
+     {
+      "text": "Rodrigues & Alves Unipessoal Lda.",
+      "conf": 0.876,
+      "box": [
+       902,
+       237,
+       1629,
+       306
+      ]
+     },
+     {
+      "text": "Rua da Igreja, 13",
+      "conf": 0.941,
+      "box": [
+       902,
+       298,
+       1133,
+       336
+      ]
+     },
+     {
+      "text": "1990-207 Lisboa",
+      "conf": 1.0,
+      "box": [
+       904,
+       336,
+       1135,
+       369
+      ]
+     },
+     {
+      "text": "Portugal",
+      "conf": 0.999,
+      "box": [
+       906,
+       376,
+       1026,
+       414
+      ]
+     },
+     {
+      "text": "T +351 211 416 650",
+      "conf": 0.788,
+      "box": [
+       1628,
+       431,
+       1892,
+       469
+      ]
+     },
+     {
+      "text": "E-mail info@rodrigues-alves com",
+      "conf": 0.656,
+      "box": [
+       1436,
+       472,
+       1889,
+       512
+      ]
+     },
+     {
+      "text": "W www rodrigues-alves com",
+      "conf": 0.749,
+      "box": [
+       1495,
+       510,
+       1889,
+       546
+      ]
+     },
+     {
+      "text": "Rodrigues & Alves Unipessoal Lda",
+      "conf": 0.499,
+      "box": [
+       1104,
+       686,
+       1469,
+       723
+      ]
+     },
+     {
+      "text": "Rua da lorelo 13 * 1000-207 Usboa",
+      "conf": 0.174,
+      "box": [
+       1481,
+       682,
+       1853,
+       718
+      ]
+     },
+     {
+      "text": "INVOICE NO:",
+      "conf": 0.99,
+      "box": [
+       163,
+       739,
+       377,
+       777
+      ]
+     },
+     {
+      "text": "0001/2026",
+      "conf": 0.998,
+      "box": [
+       405,
+       737,
+       576,
+       775
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1106,
+       746,
+       1444,
+       785
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.869,
+      "box": [
+       1109,
+       789,
+       1314,
+       825
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.994,
+      "box": [
+       1109,
+       835,
+       1284,
+       871
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.864,
+      "box": [
+       1109,
+       873,
+       1291,
+       913
+      ]
+     },
+     {
+      "text": "Lisboa, 11-04-2026",
+      "conf": 0.692,
+      "box": [
+       1661,
+       1036,
+       1958,
+       1079
+      ]
+     },
+     {
+      "text": "Tax Invoice",
+      "conf": 0.737,
+      "box": [
+       127,
+       1162,
+       451,
+       1226
+      ]
+     },
+     {
+      "text": "Thank you for your order. We invoice you as follows:",
+      "conf": 0.879,
+      "box": [
+       130,
+       1268,
+       913,
+       1320
+      ]
+     },
+     {
+      "text": "SERVICE PERIOD 01-03-2026",
+      "conf": 0.689,
+      "box": [
+       129,
+       1341,
+       547,
+       1382
+      ]
+     },
+     {
+      "text": "31-03-2026",
+      "conf": 0.998,
+      "box": [
+       565,
+       1339,
+       734,
+       1376
+      ]
+     },
+     {
+      "text": "ORDERED ON 22-03-2026",
+      "conf": 0.971,
+      "box": [
+       748,
+       1335,
+       1120,
+       1373
+      ]
+     },
+     {
+      "text": "PARTICULARS",
+      "conf": 0.999,
+      "box": [
+       254,
+       1426,
+       485,
+       1466
+      ]
+     },
+     {
+      "text": "PaRT No.",
+      "conf": 0.283,
+      "box": [
+       1072,
+       1415,
+       1229,
+       1456
+      ]
+     },
+     {
+      "text": "OTY",
+      "conf": 0.592,
+      "box": [
+       1342,
+       1415,
+       1419,
+       1451
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.515,
+      "box": [
+       1438,
+       1413,
+       1526,
+       1451
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 0.679,
+      "box": [
+       1581,
+       1408,
+       1675,
+       1449
+      ]
+     },
+     {
+      "text": "AmoUnT",
+      "conf": 0.212,
+      "box": [
+       1794,
+       1406,
+       1947,
+       1444
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.992,
+      "box": [
+       152,
+       1504,
+       167,
+       1526
+      ]
+     },
+     {
+      "text": "Stainless steel sheet 1.4301,3 mm",
+      "conf": 0.979,
+      "box": [
+       255,
+       1490,
+       768,
+       1533
+      ]
+     },
+     {
+      "text": "ROD-920",
+      "conf": 0.999,
+      "box": [
+       1075,
+       1484,
+       1225,
+       1522
+      ]
+     },
+     {
+      "text": "236,80",
+      "conf": 0.675,
+      "box": [
+       1305,
+       1481,
+       1421,
+       1522
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.998,
+      "box": [
+       1438,
+       1484,
+       1485,
+       1524
+      ]
+     },
+     {
+      "text": "6,80",
+      "conf": 0.999,
+      "box": [
+       1598,
+       1479,
+       1675,
+       1517
+      ]
+     },
+     {
+      "text": "EUR 1.610,24",
+      "conf": 0.776,
+      "box": [
+       1749,
+       1474,
+       1949,
+       1515
+      ]
+     },
+     {
+      "text": "01-04-2026",
+      "conf": 0.996,
+      "box": [
+       148,
+       1547,
+       299,
+       1580
+      ]
+     },
+     {
+      "text": "Delivery note DN 719901",
+      "conf": 0.97,
+      "box": [
+       309,
+       1545,
+       608,
+       1582
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       151,
+       1613,
+       175,
+       1642
+      ]
+     },
+     {
+      "text": "Stainless steel sheet 1.4301, 3 mm",
+      "conf": 0.456,
+      "box": [
+       257,
+       1600,
+       770,
+       1643
+      ]
+     },
+     {
+      "text": "ROD-920",
+      "conf": 0.997,
+      "box": [
+       1077,
+       1596,
+       1225,
+       1634
+      ]
+     },
+     {
+      "text": "512,30",
+      "conf": 0.999,
+      "box": [
+       1315,
+       1593,
+       1423,
+       1634
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.996,
+      "box": [
+       1440,
+       1593,
+       1487,
+       1634
+      ]
+     },
+     {
+      "text": "6,80",
+      "conf": 0.79,
+      "box": [
+       1600,
+       1589,
+       1675,
+       1629
+      ]
+     },
+     {
+      "text": "EUR 3.483,64",
+      "conf": 0.883,
+      "box": [
+       1737,
+       1584,
+       1950,
+       1628
+      ]
+     },
+     {
+      "text": "28-03*2026",
+      "conf": 0.583,
+      "box": [
+       151,
+       1661,
+       303,
+       1690
+      ]
+     },
+     {
+      "text": "Delivery note DN 648509",
+      "conf": 0.959,
+      "box": [
+       315,
+       1655,
+       626,
+       1694
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       151,
+       1722,
+       177,
+       1754
+      ]
+     },
+     {
+      "text": "EN AW-5083 aluminium plate",
+      "conf": 0.989,
+      "box": [
+       259,
+       1714,
+       702,
+       1755
+      ]
+     },
+     {
+      "text": "ROD-502",
+      "conf": 0.997,
+      "box": [
+       1077,
+       1707,
+       1227,
+       1743
+      ]
+     },
+     {
+      "text": "750,00",
+      "conf": 0.99,
+      "box": [
+       1310,
+       1705,
+       1423,
+       1743
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.999,
+      "box": [
+       1443,
+       1705,
+       1487,
+       1745
+      ]
+     },
+     {
+      "text": "8,05",
+      "conf": 1.0,
+      "box": [
+       1600,
+       1701,
+       1677,
+       1741
+      ]
+     },
+     {
+      "text": "EUR 6.037,50",
+      "conf": 0.978,
+      "box": [
+       1744,
+       1696,
+       1951,
+       1736
+      ]
+     },
+     {
+      "text": "30-03*2026",
+      "conf": 0.574,
+      "box": [
+       151,
+       1772,
+       305,
+       1802
+      ]
+     },
+     {
+      "text": "Delivery note DN 167262",
+      "conf": 0.601,
+      "box": [
+       318,
+       1767,
+       622,
+       1803
+      ]
+     },
+     {
+      "text": "EN AW-5083 aluminium plate",
+      "conf": 0.792,
+      "box": [
+       261,
+       1827,
+       702,
+       1869
+      ]
+     },
+     {
+      "text": "ROD-502",
+      "conf": 0.999,
+      "box": [
+       1079,
+       1819,
+       1227,
+       1855
+      ]
+     },
+     {
+      "text": "112,50",
+      "conf": 0.906,
+      "box": [
+       1324,
+       1817,
+       1426,
+       1857
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.998,
+      "box": [
+       1443,
+       1817,
+       1490,
+       1857
+      ]
+     },
+     {
+      "text": "8,05",
+      "conf": 0.855,
+      "box": [
+       1602,
+       1813,
+       1679,
+       1853
+      ]
+     },
+     {
+      "text": "EUR 905,63",
+      "conf": 0.999,
+      "box": [
+       1769,
+       1808,
+       1954,
+       1852
+      ]
+     },
+     {
+      "text": "25-03-2026 * Delivery note DN 806419",
+      "conf": 0.512,
+      "box": [
+       152,
+       1879,
+       622,
+       1918
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       155,
+       1946,
+       180,
+       1977
+      ]
+     },
+     {
+      "text": "EN AW-5083 aluminium plate",
+      "conf": 0.757,
+      "box": [
+       261,
+       1938,
+       704,
+       1978
+      ]
+     },
+     {
+      "text": "ROD-502",
+      "conf": 0.85,
+      "box": [
+       1082,
+       1931,
+       1229,
+       1967
+      ]
+     },
+     {
+      "text": "48,75",
+      "conf": 0.766,
+      "box": [
+       1333,
+       1927,
+       1426,
+       1969
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.998,
+      "box": [
+       1445,
+       1929,
+       1490,
+       1969
+      ]
+     },
+     {
+      "text": "8,05",
+      "conf": 0.923,
+      "box": [
+       1605,
+       1925,
+       1682,
+       1965
+      ]
+     },
+     {
+      "text": "EUR 392,44",
+      "conf": 0.965,
+      "box": [
+       1767,
+       1918,
+       1956,
+       1961
+      ]
+     },
+     {
+      "text": "01-04*2026",
+      "conf": 0.569,
+      "box": [
+       155,
+       1996,
+       305,
+       2025
+      ]
+     },
+     {
+      "text": "Delivery note DN 968373",
+      "conf": 0.863,
+      "box": [
+       315,
+       1991,
+       624,
+       2029
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       157,
+       2058,
+       182,
+       2089
+      ]
+     },
+     {
+      "text": "Flat steel bar 50 x 10 mm",
+      "conf": 0.748,
+      "box": [
+       264,
+       2050,
+       638,
+       2090
+      ]
+     },
+     {
+      "text": "ROD-812",
+      "conf": 0.992,
+      "box": [
+       1082,
+       2043,
+       1225,
+       2079
+      ]
+     },
+     {
+      "text": "12,00",
+      "conf": 0.912,
+      "box": [
+       1337,
+       2039,
+       1428,
+       2079
+      ]
+     },
+     {
+      "text": "M",
+      "conf": 0.344,
+      "box": [
+       1448,
+       2044,
+       1479,
+       2071
+      ]
+     },
+     {
+      "text": "7,00",
+      "conf": 0.992,
+      "box": [
+       1609,
+       2036,
+       1682,
+       2077
+      ]
+     },
+     {
+      "text": "EUR 84,00",
+      "conf": 0.969,
+      "box": [
+       1790,
+       2032,
+       1956,
+       2072
+      ]
+     },
+     {
+      "text": "022042026",
+      "conf": 0.488,
+      "box": [
+       155,
+       2106,
+       310,
+       2135
+      ]
+     },
+     {
+      "text": "Delivery note DN 669610",
+      "conf": 0.726,
+      "box": [
+       322,
+       2100,
+       628,
+       2139
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       158,
+       2171,
+       179,
+       2198
+      ]
+     },
+     {
+      "text": "Flat steel bar 50 x 10 mm",
+      "conf": 0.793,
+      "box": [
+       264,
+       2162,
+       640,
+       2202
+      ]
+     },
+     {
+      "text": "ROD-812",
+      "conf": 0.999,
+      "box": [
+       1084,
+       2153,
+       1227,
+       2189
+      ]
+     },
+     {
+      "text": "250,00",
+      "conf": 0.49,
+      "box": [
+       1315,
+       2151,
+       1430,
+       2191
+      ]
+     },
+     {
+      "text": "m",
+      "conf": 0.89,
+      "box": [
+       1450,
+       2154,
+       1484,
+       2185
+      ]
+     },
+     {
+      "text": "7,00",
+      "conf": 0.987,
+      "box": [
+       1612,
+       2148,
+       1684,
+       2186
+      ]
+     },
+     {
+      "text": "EUR 1.750,00",
+      "conf": 0.993,
+      "box": [
+       1753,
+       2144,
+       1958,
+       2184
+      ]
+     },
+     {
+      "text": "02-04*2026",
+      "conf": 0.339,
+      "box": [
+       157,
+       2218,
+       312,
+       2247
+      ]
+     },
+     {
+      "text": "Delivery note DN 559642",
+      "conf": 0.65,
+      "box": [
+       324,
+       2212,
+       633,
+       2251
+      ]
+     },
+     {
+      "text": "VAT SUMMARY",
+      "conf": 0.751,
+      "box": [
+       644,
+       2286,
+       854,
+       2318
+      ]
+     },
+     {
+      "text": "NET AMOUNT",
+      "conf": 0.806,
+      "box": [
+       1276,
+       2285,
+       1496,
+       2323
+      ]
+     },
+     {
+      "text": "14.263,45",
+      "conf": 0.954,
+      "box": [
+       1817,
+       2279,
+       1974,
+       2319
+      ]
+     },
+     {
+      "text": "TAX RaTE",
+      "conf": 0.396,
+      "box": [
+       665,
+       2339,
+       801,
+       2368
+      ]
+     },
+     {
+      "text": "BASE",
+      "conf": 0.857,
+      "box": [
+       886,
+       2337,
+       966,
+       2368
+      ]
+     },
+     {
+      "text": "VAT AMOUNT",
+      "conf": 0.656,
+      "box": [
+       997,
+       2331,
+       1186,
+       2369
+      ]
+     },
+     {
+      "text": "VAT AMOUNT",
+      "conf": 0.987,
+      "box": [
+       1278,
+       2345,
+       1494,
+       2383
+      ]
+     },
+     {
+      "text": "1.155,34",
+      "conf": 0.899,
+      "box": [
+       1849,
+       2338,
+       1974,
+       2378
+      ]
+     },
+     {
+      "text": "8,19",
+      "conf": 0.266,
+      "box": [
+       735,
+       2385,
+       799,
+       2414
+      ]
+     },
+     {
+      "text": "14.263,45",
+      "conf": 0.86,
+      "box": [
+       833,
+       2381,
+       969,
+       2417
+      ]
+     },
+     {
+      "text": "1,155,34",
+      "conf": 0.518,
+      "box": [
+       1079,
+       2379,
+       1188,
+       2419
+      ]
+     },
+     {
+      "text": "INVOICE TOTAL",
+      "conf": 0.974,
+      "box": [
+       1294,
+       2413,
+       1574,
+       2456
+      ]
+     },
+     {
+      "text": "EUR 15.418,79",
+      "conf": 0.843,
+      "box": [
+       1707,
+       2409,
+       1956,
+       2454
+      ]
+     },
+     {
+      "text": "& Alves Unipessoal Lda",
+      "conf": 0.691,
+      "box": [
+       383,
+       2699,
+       681,
+       2735
+      ]
+     },
+     {
+      "text": "Rua da Igreja13",
+      "conf": 0.661,
+      "box": [
+       701,
+       2698,
+       911,
+       2731
+      ]
+     },
+     {
+      "text": "1990-207 Lisboa",
+      "conf": 0.692,
+      "box": [
+       925,
+       2695,
+       1137,
+       2727
+      ]
+     },
+     {
+      "text": "1*351 211 416 650",
+      "conf": 0.368,
+      "box": [
+       1156,
+       2691,
+       1397,
+       2722
+      ]
+     },
+     {
+      "text": "Eemailinfo@rodrigues-alves com",
+      "conf": 0.482,
+      "box": [
+       1409,
+       2688,
+       1827,
+       2720
+      ]
+     },
+     {
+      "text": "N",
+      "conf": 0.175,
+      "box": [
+       1841,
+       2684,
+       1875,
+       2713
+      ]
+     },
+     {
+      "text": "Rodrigues",
+      "conf": 0.882,
+      "box": [
+       251,
+       2707,
+       383,
+       2738
+      ]
+     },
+     {
+      "text": "Wwvarodrigues-alves com",
+      "conf": 0.403,
+      "box": [
+       533,
+       2733,
+       866,
+       2769
+      ]
+     },
+     {
+      "text": "SWISS UID: CHE-233198.789 MWST",
+      "conf": 0.374,
+      "box": [
+       878,
+       2724,
+       1350,
+       2760
+      ]
+     },
+     {
+      "text": "NIF P1207797390",
+      "conf": 0.127,
+      "box": [
+       1364,
+       2723,
+       1594,
+       2752
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/2",
+     "DUE BY: 01-05-2026",
+     "BANKING",
+     "ACCOUNT: PT50433646783337692308526",
+     "SWIFTIBIC: HNJNPTOK",
+     "Rodrigues & Alves Unipessoal Lda Rua da Igrela, 13 1990-207 Lisboa 1 351 211 416 650 Email intoorodngues-alves com W",
+     "Wwwrodrigues-alves com SwISS UID: ChE233.198.789 MWST NiF 01207797390"
+    ],
+    "words": [
+     {
+      "text": "2/2",
+      "conf": 0.805,
+      "box": [
+       1903,
+       57,
+       1952,
+       86
+      ]
+     },
+     {
+      "text": "DUE BY: 01-05-2026",
+      "conf": 0.831,
+      "box": [
+       122,
+       172,
+       448,
+       210
+      ]
+     },
+     {
+      "text": "BANKING",
+      "conf": 1.0,
+      "box": [
+       122,
+       234,
+       283,
+       270
+      ]
+     },
+     {
+      "text": "ACCOUNT: PT50433646783337692308526",
+      "conf": 0.974,
+      "box": [
+       124,
+       280,
+       797,
+       318
+      ]
+     },
+     {
+      "text": "SWIFTIBIC: HNJNPTOK",
+      "conf": 0.898,
+      "box": [
+       124,
+       323,
+       494,
+       361
+      ]
+     },
+     {
+      "text": "Rodrigues & Alves Unipessoal Lda",
+      "conf": 0.904,
+      "box": [
+       234,
+       2671,
+       663,
+       2707
+      ]
+     },
+     {
+      "text": "Rua da Igrela, 13",
+      "conf": 0.421,
+      "box": [
+       685,
+       2673,
+       895,
+       2706
+      ]
+     },
+     {
+      "text": "1990-207 Lisboa",
+      "conf": 0.728,
+      "box": [
+       909,
+       2670,
+       1121,
+       2699
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.135,
+      "box": [
+       1135,
+       2670,
+       1160,
+       2697
+      ]
+     },
+     {
+      "text": "351 211 416 650",
+      "conf": 0.45,
+      "box": [
+       1176,
+       2670,
+       1379,
+       2702
+      ]
+     },
+     {
+      "text": "Email intoorodngues-alves com",
+      "conf": 0.565,
+      "box": [
+       1391,
+       2670,
+       1811,
+       2702
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.679,
+      "box": [
+       1825,
+       2668,
+       1859,
+       2697
+      ]
+     },
+     {
+      "text": "Wwwrodrigues-alves com",
+      "conf": 0.675,
+      "box": [
+       516,
+       2707,
+       847,
+       2738
+      ]
+     },
+     {
+      "text": "SwISS UID: ChE233.198.789 MWST",
+      "conf": 0.347,
+      "box": [
+       862,
+       2701,
+       1332,
+       2737
+      ]
+     },
+     {
+      "text": "NiF 01207797390",
+      "conf": 0.388,
+      "box": [
+       1345,
+       2702,
+       1578,
+       2731
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

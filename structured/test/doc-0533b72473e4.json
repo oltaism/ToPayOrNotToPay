@@ -1,0 +1,1804 @@
+{
+ "document": {
+  "id": "doc-0533b72473e4",
+  "file": "doc-0533b72473e4.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00o97",
+  "issue_date": "2025-10-13",
+  "due_date": "2025-11-12",
+  "order_date": "2025-09-23",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "N. Rohner"
+ },
+ "supplier": {
+  "name": "Christen Management AG",
+  "address": {
+   "street": "Breitenstrasse 135",
+   "postal_code": "8004",
+   "city": "Zürich",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": "buchhaltung@christen-management.ch",
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Kreditorenbuchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "CHR-222",
+   "description": "Gutachten Maschinensicherheit",
+   "quantity": "1.00",
+   "unit": "pausch",
+   "unit_price": "1550.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1550.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "CHR-224",
+   "description": "Reisespesen 1",
+   "quantity": "00",
+   "unit": "pausch.",
+   "unit_price": "63.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "63.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "1613.00",
+   "tax_amount": "130.65"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "1613.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "130.65",
+  "total_including_tax": "1743.65",
+  "amount_paid": null,
+  "amount_due": "1743.65"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH6031768691892862795",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Christen Management AG",
+  "reference": "817476386701260624183877204",
+  "additional_information": "Rechnung 00097",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH6031768691892862795",
+   "creditor": {
+    "name": "Christen Management AG",
+    "street": "Breitenstrasse",
+    "house_number": "135",
+    "postal_code": "8004",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "amount": "1743.65",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "817476386701260624183877204",
+   "message": "Rechnung 00097",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BL997192",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "To86 093 63 35 E-Mail buchhaltung@christen-management.ch wwwchristen-management.ch",
+   "page": 1,
+   "bbox": [
+    480,
+    373,
+    1574,
+    420
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Christen Management AG . Breitenstrasse 135 8004 Zarich",
+   "page": 1,
+   "bbox": [
+    160,
+    507,
+    662,
+    540
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+   "page": 1,
+   "bbox": [
+    165,
+    1005,
+    994,
+    1055
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Bitte begleichen Sie den Betrag innert 30 Tagen.",
+   "page": 1,
+   "bbox": [
+    171,
+    1501,
+    755,
+    1545
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 63.00 = 0.00, the line shows 63.00",
+    "candidates": [
+     "63.00",
+     "0.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    160,
+    562,
+    431,
+    595
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.845,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    159,
+    595,
+    423,
+    635
+   ],
+   "raw_text": "Kreditorenbuchhaltung",
+   "normalized_value": "Kreditorenbuchhaltung",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    162,
+    637,
+    317,
+    669
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.868,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    162,
+    671,
+    296,
+    703
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    162,
+    671,
+    296,
+    703
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    162,
+    708,
+    269,
+    737
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.802,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1161,
+    749,
+    1525,
+    792
+   ],
+   "raw_text": "Rechnungsnummer 00o97",
+   "normalized_value": "00o97",
+   "confidence": 0.45,
+   "extraction_method": "label_value ('rechnungsnummer')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1320,
+    710,
+    1575,
+    739
+   ],
+   "raw_text": "Datum 13.10.2025",
+   "normalized_value": "2025-10-13",
+   "confidence": 0.862,
+   "extraction_method": "label_value:date_dmy ('datum')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    172,
+    1552,
+    1225,
+    1595
+   ],
+   "raw_text": "Bitte überweisen Sie Fr: 1743.65 bis 12.11.2025 auf unser Konto CH6031768691892862795 .",
+   "normalized_value": "2025-11-12",
+   "confidence": 0.66,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    1216,
+    664,
+    1582,
+    704
+   ],
+   "raw_text": "Auftragsdatum 23.09.2025",
+   "normalized_value": "2025-09-23",
+   "confidence": 0.793,
+   "extraction_method": "label_value:date_dmy ('auftragsdatum')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    1290,
+    532,
+    1573,
+    566
+   ],
+   "raw_text": "Auskunft N. Rohner",
+   "normalized_value": "N. Rohner",
+   "confidence": 0.62,
+   "extraction_method": "label_value ('auskunft')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1201,
+    623,
+    1559,
+    655
+   ],
+   "raw_text": "BL997192",
+   "normalized_value": "BL997192",
+   "confidence": 0.936,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    779,
+    144,
+    1274,
+    199
+   ],
+   "raw_text": "Christen Management AG",
+   "normalized_value": "Christen Management AG",
+   "confidence": 0.861,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    927,
+    194,
+    1125,
+    221
+   ],
+   "raw_text": "Breitenstrasse 135",
+   "normalized_value": "Breitenstrasse 135",
+   "confidence": 0.827,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    480,
+    373,
+    1574,
+    420
+   ],
+   "raw_text": "buchhaltung@christen-management.ch",
+   "normalized_value": "buchhaltung@christen-management.ch",
+   "confidence": 0.877,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "8004",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Zürich",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    293,
+    1136,
+    1892,
+    1190
+   ],
+   "raw_text": "Gutachten Maschinensicherheit CHR-222 1.00 pausch 1550.00 1550.00",
+   "normalized_value": "1.00",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    293,
+    1136,
+    1892,
+    1190
+   ],
+   "raw_text": "Gutachten Maschinensicherheit CHR-222 1.00 pausch 1550.00 1550.00",
+   "normalized_value": "1550.00",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    293,
+    1136,
+    1892,
+    1190
+   ],
+   "raw_text": "Gutachten Maschinensicherheit CHR-222 1.00 pausch 1550.00 1550.00",
+   "normalized_value": "1550.00",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    293,
+    1136,
+    1892,
+    1190
+   ],
+   "raw_text": "Gutachten Maschinensicherheit CHR-222 1.00 pausch 1550.00 1550.00",
+   "normalized_value": "Gutachten Maschinensicherheit",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    295,
+    1184,
+    1892,
+    1242
+   ],
+   "raw_text": "Reisespesen CHR-224 1 00 pausch. 63 .00 63.00",
+   "normalized_value": "00",
+   "confidence": 0.666,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    295,
+    1184,
+    1892,
+    1242
+   ],
+   "raw_text": "Reisespesen CHR-224 1 00 pausch. 63 .00 63.00",
+   "normalized_value": "63.00",
+   "confidence": 0.666,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    295,
+    1184,
+    1892,
+    1242
+   ],
+   "raw_text": "Reisespesen CHR-224 1 00 pausch. 63 .00 63.00",
+   "normalized_value": "63.00",
+   "confidence": 0.666,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    295,
+    1184,
+    1892,
+    1242
+   ],
+   "raw_text": "Reisespesen CHR-224 1 00 pausch. 63 .00 63.00",
+   "normalized_value": "Reisespesen 1",
+   "confidence": 0.666,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    690,
+    1352,
+    1123,
+    1386
+   ],
+   "raw_text": "8.1 % 1613.00 130.65",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "1613.00",
+    "tax_amount": "130.65"
+   },
+   "confidence": 0.732,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    172,
+    1552,
+    1225,
+    1595
+   ],
+   "raw_text": "CH6031768691892862795",
+   "normalized_value": "CH6031768691892862795",
+   "confidence": 0.66,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 1,
+   "bbox": [
+    1175,
+    2174,
+    1640,
+    2211
+   ],
+   "raw_text": "81 74763 86701 26062 41838 77204",
+   "normalized_value": "817476386701260624183877204",
+   "confidence": 0.764,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 1,
+   "bbox": [
+    1173,
+    2007,
+    1503,
+    2046
+   ],
+   "raw_text": "Christen Management AG",
+   "normalized_value": "Christen Management AG",
+   "confidence": 0.999,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 1,
+   "bbox": [
+    1177,
+    2274,
+    1398,
+    2313
+   ],
+   "raw_text": "Rechnung 00097",
+   "normalized_value": "Rechnung 00097",
+   "confidence": 0.99,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 1,
+   "bbox": [
+    71,
+    2606,
+    915,
+    2647
+   ],
+   "raw_text": "CHF 1 743.65 CHF 1 743.65",
+   "normalized_value": "1743.65",
+   "confidence": 0.989,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 1,
+   "bbox": [
+    675,
+    2028,
+    1143,
+    2487
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH6031768691892862795",
+    "amount": "1743.65",
+    "currency": "CHF",
+    "reference": "817476386701260624183877204"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1213,
+    1264,
+    1912,
+    1304
+   ],
+   "raw_text": "Zwischentotal Fr 1613.00",
+   "normalized_value": "1613.00",
+   "confidence": 0.943,
+   "extraction_method": "label_value ('zwischentotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    834,
+    1310,
+    1125,
+    1381
+   ],
+   "raw_text": "Basis MWST-Betrag 130.65",
+   "normalized_value": "130.65",
+   "confidence": 0.999,
+   "extraction_method": "label_value ('mwst-betrag')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1215,
+    1379,
+    1915,
+    1420
+   ],
+   "raw_text": "Total Fr. 1743.65",
+   "normalized_value": "1743.65",
+   "confidence": 0.911,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "1743.65",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-0533b72473e4.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 46
+   }
+  ],
+  "unassigned_segments": 32
+ },
+ "raw_ocr": {
+  "id": "doc-0533b72473e4",
+  "file": "doc-0533b72473e4.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Christen Management AG",
+     "Breitenstrasse 135",
+     "8004 Zürich",
+     "Schweiz",
+     "Unternehmens",
+     "To86 093 63 35 E-Mail buchhaltung@christen-management.ch wwwchristen-management.ch",
+     "Christen Management AG . Breitenstrasse 135 8004 Zarich",
+     "Auskunft N. Rohner",
+     "Elsinore Research AG Abrechnungsperiode 01.09.2025 30.09.2025",
+     "Kreditorenbuchhaltung",
+     "Austrasse 39 Lieferschein-Nr. BL997192",
+     "4052 Basel Auftragsdatum 23.09.2025",
+     "Schweiz Datum 13.10.2025",
+     "Rechnungsnummer 00o97",
+     "Rechnung 00097",
+     "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+     "Artikelbezeichnung Code Anzahl Ansatz Total",
+     "Nr.",
+     "Gutachten Maschinensicherheit CHR-222 1.00 pausch 1550.00 1550.00",
+     "Reisespesen CHR-224 1 00 pausch. 63 .00 63.00",
+     "Mehrwertsteuer Zwischentotal Fr 1613.00",
+     "MWST Basis MWST-Betrag MWST-Betrag 130.65",
+     "8.1 % 1613.00 130.65",
+     "Total Fr. 1743.65",
+     "Bitte begleichen Sie den Betrag innert 30 Tagen.",
+     "Bitte überweisen Sie Fr: 1743.65 bis 12.11.2025 auf unser Konto CH6031768691892862795 .",
+     "Mit freundlichen Grüssen",
+     "Gerichusstand ist Zurich.",
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH6O 3176 8691 8928 6279 5",
+     "Konto / Zahlbar an Christen Management AG",
+     "CH60 3176 8691 8928 6279 5 Breitenstrasse 135",
+     "Christen Management AG CH-8004 Zürich",
+     "Breitenstrasse 135",
+     "CH-8004 Zürich Referenz",
+     "Referenz 81 74763 86701 26062 41838 77204",
+     "81 74763 86701 26062 41838 77204",
+     "Zusätzliche Informationen",
+     "Zahlbar durch Rechnung 00097",
+     "Elsinore Research AG",
+     "Austrasse 39 Zahlbar durch",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 1 743.65 CHF 1 743.65",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Christen Management AG",
+      "conf": 0.861,
+      "box": [
+       779,
+       144,
+       1274,
+       199
+      ]
+     },
+     {
+      "text": "Breitenstrasse 135",
+      "conf": 0.827,
+      "box": [
+       927,
+       194,
+       1125,
+       221
+      ]
+     },
+     {
+      "text": "8004 Zürich",
+      "conf": 0.999,
+      "box": [
+       957,
+       224,
+       1093,
+       255
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.997,
+      "box": [
+       977,
+       256,
+       1075,
+       285
+      ]
+     },
+     {
+      "text": "Unternehmens",
+      "conf": 0.998,
+      "box": [
+       820,
+       297,
+       993,
+       328
+      ]
+     },
+     {
+      "text": "To86 093 63 35",
+      "conf": 0.953,
+      "box": [
+       480,
+       390,
+       646,
+       420
+      ]
+     },
+     {
+      "text": "E-Mail buchhaltung@christen-management.ch",
+      "conf": 0.961,
+      "box": [
+       677,
+       380,
+       1200,
+       419
+      ]
+     },
+     {
+      "text": "wwwchristen-management.ch",
+      "conf": 0.877,
+      "box": [
+       1230,
+       373,
+       1574,
+       413
+      ]
+     },
+     {
+      "text": "Christen Management AG . Breitenstrasse 135",
+      "conf": 0.706,
+      "box": [
+       160,
+       509,
+       547,
+       540
+      ]
+     },
+     {
+      "text": "8004 Zarich",
+      "conf": 0.615,
+      "box": [
+       555,
+       507,
+       662,
+       531
+      ]
+     },
+     {
+      "text": "Auskunft",
+      "conf": 0.995,
+      "box": [
+       1290,
+       534,
+       1411,
+       566
+      ]
+     },
+     {
+      "text": "N. Rohner",
+      "conf": 0.62,
+      "box": [
+       1444,
+       532,
+       1573,
+       563
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.845,
+      "box": [
+       160,
+       562,
+       431,
+       595
+      ]
+     },
+     {
+      "text": "Abrechnungsperiode",
+      "conf": 1.0,
+      "box": [
+       1148,
+       576,
+       1412,
+       619
+      ]
+     },
+     {
+      "text": "01.09.2025",
+      "conf": 0.731,
+      "box": [
+       1444,
+       580,
+       1580,
+       609
+      ]
+     },
+     {
+      "text": "30.09.2025",
+      "conf": 0.993,
+      "box": [
+       1601,
+       578,
+       1740,
+       607
+      ]
+     },
+     {
+      "text": "Kreditorenbuchhaltung",
+      "conf": 1.0,
+      "box": [
+       159,
+       595,
+       423,
+       635
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.868,
+      "box": [
+       162,
+       637,
+       317,
+       669
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.",
+      "conf": 0.936,
+      "box": [
+       1201,
+       623,
+       1409,
+       655
+      ]
+     },
+     {
+      "text": "BL997192",
+      "conf": 0.996,
+      "box": [
+       1446,
+       623,
+       1559,
+       653
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       162,
+       671,
+       296,
+       703
+      ]
+     },
+     {
+      "text": "Auftragsdatum",
+      "conf": 1.0,
+      "box": [
+       1216,
+       664,
+       1412,
+       704
+      ]
+     },
+     {
+      "text": "23.09.2025",
+      "conf": 0.793,
+      "box": [
+       1444,
+       667,
+       1582,
+       696
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.802,
+      "box": [
+       162,
+       708,
+       269,
+       737
+      ]
+     },
+     {
+      "text": "Datum",
+      "conf": 0.986,
+      "box": [
+       1320,
+       710,
+       1411,
+       739
+      ]
+     },
+     {
+      "text": "13.10.2025",
+      "conf": 0.862,
+      "box": [
+       1444,
+       710,
+       1575,
+       739
+      ]
+     },
+     {
+      "text": "Rechnungsnummer",
+      "conf": 1.0,
+      "box": [
+       1161,
+       749,
+       1415,
+       792
+      ]
+     },
+     {
+      "text": "00o97",
+      "conf": 0.45,
+      "box": [
+       1446,
+       754,
+       1525,
+       780
+      ]
+     },
+     {
+      "text": "Rechnung 00097",
+      "conf": 0.792,
+      "box": [
+       159,
+       909,
+       605,
+       982
+      ]
+     },
+     {
+      "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+      "conf": 0.715,
+      "box": [
+       165,
+       1005,
+       994,
+       1055
+      ]
+     },
+     {
+      "text": "Code",
+      "conf": 1.0,
+      "box": [
+       1073,
+       1089,
+       1144,
+       1119
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 1.0,
+      "box": [
+       1402,
+       1085,
+       1511,
+       1116
+      ]
+     },
+     {
+      "text": "Ansatz",
+      "conf": 0.854,
+      "box": [
+       1590,
+       1083,
+       1701,
+       1114
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.997,
+      "box": [
+       1795,
+       1080,
+       1886,
+       1112
+      ]
+     },
+     {
+      "text": "Nr.",
+      "conf": 0.894,
+      "box": [
+       185,
+       1103,
+       230,
+       1132
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.995,
+      "box": [
+       293,
+       1094,
+       544,
+       1136
+      ]
+     },
+     {
+      "text": "Gutachten Maschinensicherheit",
+      "conf": 0.976,
+      "box": [
+       293,
+       1149,
+       690,
+       1190
+      ]
+     },
+     {
+      "text": "CHR-222",
+      "conf": 0.991,
+      "box": [
+       1073,
+       1147,
+       1189,
+       1176
+      ]
+     },
+     {
+      "text": "1.00 pausch",
+      "conf": 0.987,
+      "box": [
+       1294,
+       1140,
+       1500,
+       1180
+      ]
+     },
+     {
+      "text": "1550.00",
+      "conf": 0.998,
+      "box": [
+       1570,
+       1136,
+       1704,
+       1174
+      ]
+     },
+     {
+      "text": "1550.00",
+      "conf": 0.999,
+      "box": [
+       1758,
+       1136,
+       1892,
+       1172
+      ]
+     },
+     {
+      "text": "CHR-224",
+      "conf": 0.958,
+      "box": [
+       1073,
+       1195,
+       1189,
+       1226
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1297,
+       1195,
+       1322,
+       1224
+      ]
+     },
+     {
+      "text": "00 pausch.",
+      "conf": 0.821,
+      "box": [
+       1331,
+       1188,
+       1513,
+       1228
+      ]
+     },
+     {
+      "text": "63 .00",
+      "conf": 0.666,
+      "box": [
+       1608,
+       1188,
+       1706,
+       1221
+      ]
+     },
+     {
+      "text": "63.00",
+      "conf": 0.999,
+      "box": [
+       1794,
+       1184,
+       1892,
+       1220
+      ]
+     },
+     {
+      "text": "Reisespesen",
+      "conf": 1.0,
+      "box": [
+       295,
+       1204,
+       448,
+       1242
+      ]
+     },
+     {
+      "text": "Mehrwertsteuer",
+      "conf": 0.806,
+      "box": [
+       671,
+       1272,
+       847,
+       1299
+      ]
+     },
+     {
+      "text": "Zwischentotal",
+      "conf": 0.943,
+      "box": [
+       1213,
+       1272,
+       1390,
+       1304
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 1.0,
+      "box": [
+       1708,
+       1268,
+       1754,
+       1299
+      ]
+     },
+     {
+      "text": "1613.00",
+      "conf": 0.999,
+      "box": [
+       1776,
+       1264,
+       1912,
+       1300
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.914,
+      "box": [
+       706,
+       1316,
+       771,
+       1345
+      ]
+     },
+     {
+      "text": "Basis",
+      "conf": 1.0,
+      "box": [
+       834,
+       1311,
+       919,
+       1347
+      ]
+     },
+     {
+      "text": "MWST-Betrag",
+      "conf": 0.999,
+      "box": [
+       947,
+       1310,
+       1125,
+       1346
+      ]
+     },
+     {
+      "text": "MWST-Betrag",
+      "conf": 0.976,
+      "box": [
+       1214,
+       1321,
+       1395,
+       1362
+      ]
+     },
+     {
+      "text": "130.65",
+      "conf": 1.0,
+      "box": [
+       1797,
+       1317,
+       1912,
+       1353
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.732,
+      "box": [
+       690,
+       1359,
+       774,
+       1386
+      ]
+     },
+     {
+      "text": "1613.00",
+      "conf": 0.947,
+      "box": [
+       806,
+       1357,
+       918,
+       1384
+      ]
+     },
+     {
+      "text": "130.65",
+      "conf": 1.0,
+      "box": [
+       1025,
+       1352,
+       1123,
+       1381
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.999,
+      "box": [
+       1215,
+       1389,
+       1292,
+       1420
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.911,
+      "box": [
+       1686,
+       1384,
+       1747,
+       1416
+      ]
+     },
+     {
+      "text": "1743.65",
+      "conf": 1.0,
+      "box": [
+       1765,
+       1379,
+       1915,
+       1417
+      ]
+     },
+     {
+      "text": "Bitte begleichen Sie den Betrag innert 30 Tagen.",
+      "conf": 0.835,
+      "box": [
+       171,
+       1501,
+       755,
+       1545
+      ]
+     },
+     {
+      "text": "Bitte überweisen Sie Fr: 1743.65 bis 12.11.2025 auf unser Konto CH6031768691892862795 .",
+      "conf": 0.66,
+      "box": [
+       172,
+       1552,
+       1225,
+       1595
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüssen",
+      "conf": 0.814,
+      "box": [
+       176,
+       1635,
+       490,
+       1667
+      ]
+     },
+     {
+      "text": "Gerichusstand ist Zurich.",
+      "conf": 0.749,
+      "box": [
+       173,
+       1706,
+       408,
+       1735
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       670,
+       1943,
+       797,
+       1981
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.985,
+      "box": [
+       1174,
+       1942,
+       1400,
+       1973
+      ]
+     },
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       59,
+       1947,
+       338,
+       1998
+      ]
+     },
+     {
+      "text": "CH6O 3176 8691 8928 6279 5",
+      "conf": 0.803,
+      "box": [
+       1173,
+       1970,
+       1554,
+       2008
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.999,
+      "box": [
+       61,
+       2008,
+       264,
+       2037
+      ]
+     },
+     {
+      "text": "Christen Management AG",
+      "conf": 0.999,
+      "box": [
+       1173,
+       2007,
+       1503,
+       2046
+      ]
+     },
+     {
+      "text": "CH60 3176 8691 8928 6279 5",
+      "conf": 0.727,
+      "box": [
+       60,
+       2036,
+       441,
+       2074
+      ]
+     },
+     {
+      "text": "Breitenstrasse 135",
+      "conf": 0.88,
+      "box": [
+       1174,
+       2044,
+       1416,
+       2076
+      ]
+     },
+     {
+      "text": "Christen Management AG",
+      "conf": 0.76,
+      "box": [
+       61,
+       2072,
+       390,
+       2105
+      ]
+     },
+     {
+      "text": "CH-8004 Zürich",
+      "conf": 1.0,
+      "box": [
+       1174,
+       2079,
+       1379,
+       2112
+      ]
+     },
+     {
+      "text": "Breitenstrasse 135",
+      "conf": 0.864,
+      "box": [
+       64,
+       2108,
+       303,
+       2140
+      ]
+     },
+     {
+      "text": "CH-8004 Zürich",
+      "conf": 1.0,
+      "box": [
+       64,
+       2143,
+       266,
+       2176
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.87,
+      "box": [
+       1176,
+       2145,
+       1288,
+       2174
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       64,
+       2191,
+       166,
+       2217
+      ]
+     },
+     {
+      "text": "81 74763 86701 26062 41838 77204",
+      "conf": 0.764,
+      "box": [
+       1175,
+       2174,
+       1640,
+       2211
+      ]
+     },
+     {
+      "text": "81 74763 86701 26062 41838 77204",
+      "conf": 0.864,
+      "box": [
+       63,
+       2217,
+       528,
+       2255
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.746,
+      "box": [
+       1176,
+       2241,
+       1493,
+       2272
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.775,
+      "box": [
+       64,
+       2270,
+       221,
+       2297
+      ]
+     },
+     {
+      "text": "Rechnung 00097",
+      "conf": 0.99,
+      "box": [
+       1177,
+       2274,
+       1398,
+       2313
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.99,
+      "box": [
+       65,
+       2297,
+       347,
+       2333
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       66,
+       2334,
+       237,
+       2366
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.524,
+      "box": [
+       1179,
+       2341,
+       1352,
+       2370
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.916,
+      "box": [
+       66,
+       2369,
+       262,
+       2402
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.974,
+      "box": [
+       1178,
+       2370,
+       1462,
+       2406
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.976,
+      "box": [
+       1181,
+       2408,
+       1349,
+       2441
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.802,
+      "box": [
+       1179,
+       2442,
+       1374,
+       2473
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 1.0,
+      "box": [
+       66,
+       2566,
+       175,
+       2603
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       186,
+       2569,
+       265,
+       2599
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.996,
+      "box": [
+       676,
+       2557,
+       885,
+       2594
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       71,
+       2615,
+       136,
+       2647
+      ]
+     },
+     {
+      "text": "1 743.65",
+      "conf": 0.989,
+      "box": [
+       189,
+       2613,
+       305,
+       2645
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       681,
+       2609,
+       746,
+       2640
+      ]
+     },
+     {
+      "text": "1 743.65",
+      "conf": 0.992,
+      "box": [
+       797,
+       2606,
+       915,
+       2638
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       425,
+       2702,
+       591,
+       2729
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

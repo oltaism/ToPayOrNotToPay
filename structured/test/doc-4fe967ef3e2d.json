@@ -1,0 +1,1845 @@
+{
+ "document": {
+  "id": "doc-4fe967ef3e2d",
+  "file": "doc-4fe967ef3e2d.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00051",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Sicurezza Bernardo & Marcello Sagl",
+  "address": {
+   "street": "Via Munnicipio 35",
+   "postal_code": "6900",
+   "city": "Lugano",
+   "country": "CH"
+  },
+  "phone": "+41 77 210 00 09",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-324.068.473",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "11971.00",
+   "tax_amount": "969.65"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "6600.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "324068.473",
+  "total_including_tax": "12940.65",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Condizioni di pagamento: 30 giorni netto",
+  "iban": "CH4121988122875075537",
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": "RF91820721530759",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "SIC-190",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel +41 77 210 00 09",
+   "page": 1,
+   "bbox": [
+    1550,
+    538,
+    1878,
+    576
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Web www sicurezza-bernardo-marcello ch",
+   "page": 1,
+   "bbox": [
+    1187,
+    639,
+    1873,
+    681
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sicurezza Bernardo & Marcello Sagl Via Munnicipio 35 6900",
+   "page": 1,
+   "bbox": [
+    152,
+    780,
+    934,
+    820
+   ]
+  },
+  {
+   "category": "other",
+   "text": "SIC-324 Noleggio cassone 10 m'",
+   "page": 1,
+   "bbox": [
+    172,
+    1825,
+    760,
+    1879
+   ]
+  },
+  {
+   "category": "other",
+   "text": "SIC-190 Smaltimento rifiuti industriali",
+   "page": 1,
+   "bbox": [
+    172,
+    1925,
+    880,
+    1969
+   ]
+  },
+  {
+   "category": "other",
+   "text": "30 novembre 2025 Bolla nDN 766924",
+   "page": 1,
+   "bbox": [
+    172,
+    2078,
+    736,
+    2116
+   ]
+  },
+  {
+   "category": "other",
+   "text": "30 novembre 2025 Bolla n. DN 987653",
+   "page": 1,
+   "bbox": [
+    173,
+    2317,
+    736,
+    2355
+   ]
+  },
+  {
+   "category": "other",
+   "text": "23 novembre 2025 Bolla n. DN 769205",
+   "page": 1,
+   "bbox": [
+    175,
+    2560,
+    737,
+    2598
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sicurezza Bernardo & Marcello Sagl - Via Munnicipio 35 6900 Lugano Tel +41 77 210 00 09 Email amministrazione@sicurezza",
+   "page": 1,
+   "bbox": [
+    218,
+    2710,
+    1820,
+    2754
+   ]
+  },
+  {
+   "category": "other",
+   "text": "SIC-470 Pulizia ordinaria uffici",
+   "page": 2,
+   "bbox": [
+    184,
+    440,
+    756,
+    485
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Condizioni di pagamento: 30 giorni netto",
+   "page": 2,
+   "bbox": [
+    165,
+    941,
+    901,
+    995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CONTO: CH41 2198 8122 8750 7553 7",
+   "page": 2,
+   "bbox": [
+    166,
+    1084,
+    829,
+    1129
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CAUSALE: RF91 8207 2153 0759",
+   "page": 2,
+   "bbox": [
+    163,
+    1141,
+    745,
+    1186
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ringraziando per la fiducia, porgiamo distinti saluti.",
+   "page": 2,
+   "bbox": [
+    162,
+    1235,
+    1100,
+    1292
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sicurezza Bernardo & Marcello Sagl Via Munnicipio 35 + 6900 Lugano Tel +41 77 21000 09 Email amministrazione@sicurezza",
+   "page": 2,
+   "bbox": [
+    206,
+    2709,
+    1805,
+    2760
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email amministrazione@sicurezza-bernardo-marcello ch"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 6600.00 + tax 324068.473 = 330668.473, the invoice shows 12940.65",
+    "candidates": [
+     "12940.65",
+     "330668.473"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 969.65, the tax total shows 324068.473",
+    "candidates": [
+     "324068.473",
+     "969.65"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    154,
+    894,
+    571,
+    939
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.82,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    156,
+    954,
+    386,
+    994
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.894,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    156,
+    1013,
+    354,
+    1053
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.707,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    156,
+    1013,
+    354,
+    1053
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.707,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1123,
+    1011,
+    1579,
+    1051
+   ],
+   "raw_text": "FATTURA N 00051",
+   "normalized_value": "00051",
+   "confidence": 0.989,
+   "extraction_method": "label_value ('fattura n')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    173,
+    2317,
+    882,
+    2449
+   ],
+   "raw_text": "SIC-190 Smaltimento rifiuti industriali",
+   "normalized_value": "SIC-190",
+   "confidence": 0.78,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    416,
+    274,
+    1390,
+    346
+   ],
+   "raw_text": "Sicurezza Bernardo & Marcello Sagl",
+   "normalized_value": "Sicurezza Bernardo & Marcello Sagl",
+   "confidence": 0.705,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    418,
+    348,
+    723,
+    403
+   ],
+   "raw_text": "Via Munnicipio 35",
+   "normalized_value": "Via Munnicipio 35",
+   "confidence": 0.822,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    418,
+    406,
+    635,
+    457
+   ],
+   "raw_text": "6900 Lugano",
+   "normalized_value": "6900",
+   "confidence": 0.781,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    418,
+    406,
+    635,
+    457
+   ],
+   "raw_text": "6900 Lugano",
+   "normalized_value": "Lugano",
+   "confidence": 0.781,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1550,
+    538,
+    1878,
+    576
+   ],
+   "raw_text": "Tel +41 77 210 00 09",
+   "normalized_value": "+41 77 210 00 09",
+   "confidence": 0.948,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    464,
+    2744,
+    1580,
+    2780
+   ],
+   "raw_text": "CHE324.068.473",
+   "normalized_value": "CHE-324.068.473",
+   "confidence": 0.457,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1149,
+    733,
+    1869,
+    781
+   ],
+   "raw_text": "IVA 8.10% DI 11971.00 969.65",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "11971.00",
+    "tax_amount": "969.65"
+   },
+   "confidence": 0.941,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    166,
+    1084,
+    829,
+    1129
+   ],
+   "raw_text": "CH41 2198 8122 8750 7553 7",
+   "normalized_value": "CH4121988122875075537",
+   "confidence": 0.824,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    163,
+    1141,
+    745,
+    1186
+   ],
+   "raw_text": "RF91 8207 2153 0759",
+   "normalized_value": "RF91820721530759",
+   "confidence": 0.983,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    165,
+    941,
+    901,
+    995
+   ],
+   "raw_text": "Condizioni di pagamento: 30 giorni netto",
+   "normalized_value": "Condizioni di pagamento: 30 giorni netto",
+   "confidence": 0.835,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1534,
+    332,
+    1880,
+    494
+   ],
+   "raw_text": "PU. IMPONIBILE 6600.00",
+   "normalized_value": "6600.00",
+   "confidence": 0.75,
+   "extraction_method": "label_value ('imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    464,
+    2744,
+    1580,
+    2780
+   ],
+   "raw_text": "bernardo-marcello ch Web www sicurezza-bernardo-marcello ch IVA: CHE324.068.473",
+   "normalized_value": "324068.473",
+   "confidence": 0.457,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1147,
+    818,
+    1870,
+    872
+   ],
+   "raw_text": "TOTALE FATTURA CHF 12940.65",
+   "normalized_value": "12940.65",
+   "confidence": 0.978,
+   "extraction_method": "label_value ('totale fattura')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-4fe967ef3e2d.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 34
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 14
+   }
+  ],
+  "unassigned_segments": 73
+ },
+ "raw_ocr": {
+  "id": "doc-4fe967ef3e2d",
+  "file": "doc-4fe967ef3e2d.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Sicurezza Bernardo & Marcello Sagl",
+     "Via Munnicipio 35",
+     "6900 Lugano",
+     "Svizzera",
+     "Tel +41 77 210 00 09",
+     "Email amministrazione@sicurezza-bernardo-marcello ch",
+     "Web www sicurezza-bernardo-marcello ch",
+     "Sicurezza Bernardo & Marcello Sagl Via Munnicipio 35 6900",
+     "Lugano RIF ORDINE B-41122",
+     "Elsinore Research AG PERIODO 1 novembre 2025",
+     "Austrasse 39 FATTURATO 30 novembre 2025",
+     "4052 Basel FATTURA N 00051",
+     "Svizzera DATA",
+     "11 dicembre 2025",
+     "EMISSIONE",
+     "DATA DI",
+     "10 gennaio 2026",
+     "SCADENZA",
+     "Fattura",
+     "Spettabile Ditta,",
+     "COD. DESCRIZIONE QUANTITÀ UNITÀ PU. IMPONIBILE",
+     "ART.",
+     "SIC-324 Noleggio cassone 10 m' 1.00 mesi 165.00 165.00",
+     "SIC-190 Smaltimento rifiuti industriali 18.00 ton. 190.00 3420.00",
+     "assimilabili",
+     "30 novembre 2025 Bolla nDN 766924",
+     "SIC-190 Smaltimento rifiuti industriali 8.25 ton. 190.00 1567.50",
+     "assimilabili",
+     "30 novembre 2025 Bolla n. DN 987653",
+     "SIC-190 Smaltimento rifiuti industriali 0.85 ton. 190.00 161.50",
+     "assimilabili",
+     "23 novembre 2025 Bolla n. DN 769205",
+     "Sicurezza Bernardo & Marcello Sagl - Via Munnicipio 35 6900 Lugano Tel +41 77 210 00 09 Email amministrazione@sicurezza",
+     "bernardo-marcello ch Web www sicurezza-bernardo-marcello ch IVA: CHE324.068.473"
+    ],
+    "words": [
+     {
+      "text": "Sicurezza Bernardo & Marcello Sagl",
+      "conf": 0.705,
+      "box": [
+       416,
+       274,
+       1390,
+       346
+      ]
+     },
+     {
+      "text": "Via Munnicipio 35",
+      "conf": 0.822,
+      "box": [
+       418,
+       348,
+       723,
+       403
+      ]
+     },
+     {
+      "text": "6900 Lugano",
+      "conf": 0.781,
+      "box": [
+       418,
+       406,
+       635,
+       457
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.704,
+      "box": [
+       419,
+       460,
+       564,
+       498
+      ]
+     },
+     {
+      "text": "Tel +41 77 210 00 09",
+      "conf": 0.948,
+      "box": [
+       1550,
+       538,
+       1878,
+       576
+      ]
+     },
+     {
+      "text": "Email amministrazione@sicurezza-bernardo-marcello ch",
+      "conf": 0.846,
+      "box": [
+       949,
+       590,
+       1876,
+       633
+      ]
+     },
+     {
+      "text": "Web www sicurezza-bernardo-marcello ch",
+      "conf": 0.824,
+      "box": [
+       1187,
+       639,
+       1873,
+       681
+      ]
+     },
+     {
+      "text": "Sicurezza Bernardo & Marcello Sagl",
+      "conf": 0.713,
+      "box": [
+       152,
+       782,
+       612,
+       820
+      ]
+     },
+     {
+      "text": "Via Munnicipio 35",
+      "conf": 0.927,
+      "box": [
+       620,
+       780,
+       859,
+       818
+      ]
+     },
+     {
+      "text": "6900",
+      "conf": 0.994,
+      "box": [
+       868,
+       781,
+       934,
+       810
+      ]
+     },
+     {
+      "text": "Lugano",
+      "conf": 0.991,
+      "box": [
+       153,
+       825,
+       257,
+       863
+      ]
+     },
+     {
+      "text": "RIF ORDINE",
+      "conf": 0.953,
+      "box": [
+       1120,
+       821,
+       1373,
+       861
+      ]
+     },
+     {
+      "text": "B-41122",
+      "conf": 0.837,
+      "box": [
+       1465,
+       821,
+       1615,
+       861
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.82,
+      "box": [
+       154,
+       894,
+       571,
+       939
+      ]
+     },
+     {
+      "text": "PERIODO",
+      "conf": 0.999,
+      "box": [
+       1120,
+       887,
+       1311,
+       928
+      ]
+     },
+     {
+      "text": "1 novembre 2025",
+      "conf": 0.782,
+      "box": [
+       1465,
+       885,
+       1784,
+       925
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.894,
+      "box": [
+       156,
+       954,
+       386,
+       994
+      ]
+     },
+     {
+      "text": "FATTURATO",
+      "conf": 0.692,
+      "box": [
+       1120,
+       945,
+       1364,
+       985
+      ]
+     },
+     {
+      "text": "30 novembre 2025",
+      "conf": 0.991,
+      "box": [
+       1468,
+       945,
+       1803,
+       985
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.707,
+      "box": [
+       156,
+       1013,
+       354,
+       1053
+      ]
+     },
+     {
+      "text": "FATTURA N",
+      "conf": 0.989,
+      "box": [
+       1123,
+       1011,
+       1357,
+       1051
+      ]
+     },
+     {
+      "text": "00051",
+      "conf": 0.99,
+      "box": [
+       1468,
+       1011,
+       1579,
+       1049
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       156,
+       1070,
+       315,
+       1110
+      ]
+     },
+     {
+      "text": "DATA",
+      "conf": 1.0,
+      "box": [
+       1123,
+       1077,
+       1234,
+       1117
+      ]
+     },
+     {
+      "text": "11 dicembre 2025",
+      "conf": 0.975,
+      "box": [
+       1468,
+       1104,
+       1789,
+       1145
+      ]
+     },
+     {
+      "text": "EMISSIONE",
+      "conf": 0.992,
+      "box": [
+       1123,
+       1134,
+       1355,
+       1174
+      ]
+     },
+     {
+      "text": "DATA DI",
+      "conf": 0.981,
+      "box": [
+       1123,
+       1200,
+       1295,
+       1241
+      ]
+     },
+     {
+      "text": "10 gennaio 2026",
+      "conf": 0.999,
+      "box": [
+       1467,
+       1223,
+       1765,
+       1280
+      ]
+     },
+     {
+      "text": "SCADENZA",
+      "conf": 0.879,
+      "box": [
+       1123,
+       1257,
+       1343,
+       1300
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 1.0,
+      "box": [
+       153,
+       1437,
+       424,
+       1513
+      ]
+     },
+     {
+      "text": "Spettabile Ditta,",
+      "conf": 0.969,
+      "box": [
+       155,
+       1574,
+       453,
+       1625
+      ]
+     },
+     {
+      "text": "COD.",
+      "conf": 0.982,
+      "box": [
+       172,
+       1676,
+       278,
+       1721
+      ]
+     },
+     {
+      "text": "DESCRIZIONE",
+      "conf": 1.0,
+      "box": [
+       332,
+       1705,
+       608,
+       1748
+      ]
+     },
+     {
+      "text": "QUANTITÀ",
+      "conf": 1.0,
+      "box": [
+       1065,
+       1693,
+       1283,
+       1753
+      ]
+     },
+     {
+      "text": "UNITÀ",
+      "conf": 1.0,
+      "box": [
+       1303,
+       1698,
+       1430,
+       1743
+      ]
+     },
+     {
+      "text": "PU.",
+      "conf": 0.268,
+      "box": [
+       1520,
+       1705,
+       1595,
+       1743
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 1.0,
+      "box": [
+       1618,
+       1703,
+       1867,
+       1743
+      ]
+     },
+     {
+      "text": "ART.",
+      "conf": 0.776,
+      "box": [
+       175,
+       1737,
+       267,
+       1775
+      ]
+     },
+     {
+      "text": "SIC-324",
+      "conf": 0.653,
+      "box": [
+       172,
+       1831,
+       315,
+       1871
+      ]
+     },
+     {
+      "text": "Noleggio cassone 10 m'",
+      "conf": 0.773,
+      "box": [
+       331,
+       1825,
+       760,
+       1879
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.914,
+      "box": [
+       1203,
+       1829,
+       1284,
+       1869
+      ]
+     },
+     {
+      "text": "mesi",
+      "conf": 1.0,
+      "box": [
+       1303,
+       1829,
+       1396,
+       1869
+      ]
+     },
+     {
+      "text": "165.00",
+      "conf": 0.99,
+      "box": [
+       1477,
+       1826,
+       1599,
+       1869
+      ]
+     },
+     {
+      "text": "165.00",
+      "conf": 0.988,
+      "box": [
+       1742,
+       1826,
+       1867,
+       1867
+      ]
+     },
+     {
+      "text": "SIC-190",
+      "conf": 0.996,
+      "box": [
+       172,
+       1927,
+       315,
+       1969
+      ]
+     },
+     {
+      "text": "Smaltimento rifiuti industriali",
+      "conf": 0.9,
+      "box": [
+       332,
+       1925,
+       880,
+       1969
+      ]
+     },
+     {
+      "text": "18.00",
+      "conf": 0.633,
+      "box": [
+       1182,
+       1927,
+       1284,
+       1965
+      ]
+     },
+     {
+      "text": "ton.",
+      "conf": 0.805,
+      "box": [
+       1302,
+       1929,
+       1381,
+       1965
+      ]
+     },
+     {
+      "text": "190.00",
+      "conf": 0.965,
+      "box": [
+       1477,
+       1925,
+       1599,
+       1965
+      ]
+     },
+     {
+      "text": "3420.00",
+      "conf": 0.995,
+      "box": [
+       1721,
+       1925,
+       1867,
+       1965
+      ]
+     },
+     {
+      "text": "assimilabili",
+      "conf": 1.0,
+      "box": [
+       335,
+       1984,
+       548,
+       2026
+      ]
+     },
+     {
+      "text": "30 novembre 2025",
+      "conf": 0.973,
+      "box": [
+       172,
+       2080,
+       446,
+       2116
+      ]
+     },
+     {
+      "text": "Bolla nDN 766924",
+      "conf": 0.827,
+      "box": [
+       458,
+       2078,
+       736,
+       2116
+      ]
+     },
+     {
+      "text": "SIC-190",
+      "conf": 0.999,
+      "box": [
+       172,
+       2169,
+       315,
+       2209
+      ]
+     },
+     {
+      "text": "Smaltimento rifiuti industriali",
+      "conf": 0.847,
+      "box": [
+       335,
+       2164,
+       880,
+       2209
+      ]
+     },
+     {
+      "text": "8.25",
+      "conf": 0.591,
+      "box": [
+       1203,
+       2167,
+       1284,
+       2207
+      ]
+     },
+     {
+      "text": "ton.",
+      "conf": 0.579,
+      "box": [
+       1302,
+       2168,
+       1381,
+       2205
+      ]
+     },
+     {
+      "text": "190.00",
+      "conf": 0.992,
+      "box": [
+       1477,
+       2164,
+       1602,
+       2207
+      ]
+     },
+     {
+      "text": "1567.50",
+      "conf": 0.981,
+      "box": [
+       1721,
+       2162,
+       1867,
+       2205
+      ]
+     },
+     {
+      "text": "assimilabili",
+      "conf": 1.0,
+      "box": [
+       334,
+       2224,
+       549,
+       2269
+      ]
+     },
+     {
+      "text": "30 novembre 2025",
+      "conf": 0.78,
+      "box": [
+       173,
+       2321,
+       445,
+       2354
+      ]
+     },
+     {
+      "text": "Bolla n. DN 987653",
+      "conf": 0.909,
+      "box": [
+       458,
+       2317,
+       736,
+       2355
+      ]
+     },
+     {
+      "text": "SIC-190",
+      "conf": 0.999,
+      "box": [
+       175,
+       2409,
+       315,
+       2449
+      ]
+     },
+     {
+      "text": "Smaltimento rifiuti industriali",
+      "conf": 0.956,
+      "box": [
+       335,
+       2407,
+       882,
+       2449
+      ]
+     },
+     {
+      "text": "0.85",
+      "conf": 0.99,
+      "box": [
+       1203,
+       2407,
+       1284,
+       2447
+      ]
+     },
+     {
+      "text": "ton.",
+      "conf": 0.807,
+      "box": [
+       1304,
+       2412,
+       1379,
+       2443
+      ]
+     },
+     {
+      "text": "190.00",
+      "conf": 0.989,
+      "box": [
+       1477,
+       2407,
+       1602,
+       2447
+      ]
+     },
+     {
+      "text": "161.50",
+      "conf": 0.942,
+      "box": [
+       1744,
+       2404,
+       1869,
+       2447
+      ]
+     },
+     {
+      "text": "assimilabili",
+      "conf": 1.0,
+      "box": [
+       334,
+       2464,
+       549,
+       2509
+      ]
+     },
+     {
+      "text": "23 novembre 2025",
+      "conf": 0.987,
+      "box": [
+       175,
+       2560,
+       448,
+       2598
+      ]
+     },
+     {
+      "text": "Bolla n. DN 769205",
+      "conf": 0.762,
+      "box": [
+       459,
+       2561,
+       737,
+       2594
+      ]
+     },
+     {
+      "text": "Sicurezza Bernardo & Marcello Sagl - Via Munnicipio 35",
+      "conf": 0.68,
+      "box": [
+       218,
+       2712,
+       921,
+       2754
+      ]
+     },
+     {
+      "text": "6900 Lugano",
+      "conf": 0.982,
+      "box": [
+       929,
+       2712,
+       1098,
+       2752
+      ]
+     },
+     {
+      "text": "Tel +41 77 210 00 09",
+      "conf": 0.891,
+      "box": [
+       1107,
+       2710,
+       1364,
+       2746
+      ]
+     },
+     {
+      "text": "Email amministrazione@sicurezza",
+      "conf": 0.868,
+      "box": [
+       1373,
+       2711,
+       1820,
+       2743
+      ]
+     },
+     {
+      "text": "bernardo-marcello ch",
+      "conf": 0.826,
+      "box": [
+       464,
+       2748,
+       744,
+       2779
+      ]
+     },
+     {
+      "text": "Web www sicurezza-bernardo-marcello ch",
+      "conf": 0.764,
+      "box": [
+       755,
+       2744,
+       1293,
+       2780
+      ]
+     },
+     {
+      "text": "IVA: CHE324.068.473",
+      "conf": 0.457,
+      "box": [
+       1302,
+       2746,
+       1580,
+       2775
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "COD.",
+     "DESCRIZIONE QUANTITÀ UNITÀ PU. IMPONIBILE",
+     "ART",
+     "SIC-470 Pulizia ordinaria uffici 2.00 mesi 3300.00 6600.00",
+     "SIC-509 Pulizia vetri 0.75 orale 76.00 57.00",
+     "SUBTOTALE CHF 11971.00",
+     "IVA 8.10% DI 11971.00 969.65",
+     "TOTALE FATTURA CHF 12940.65",
+     "Condizioni di pagamento: 30 giorni netto",
+     "ESTREMI DI PAGAMENTO",
+     "CONTO: CH41 2198 8122 8750 7553 7",
+     "CAUSALE: RF91 8207 2153 0759",
+     "Ringraziando per la fiducia, porgiamo distinti saluti.",
+     "Sicurezza Bernardo & Marcello Sagl Via Munnicipio 35 + 6900 Lugano Tel +41 77 21000 09 Email amministrazione@sicurezza",
+     "bernardo-marcello ch Web www sicurezza-bernardo-marcello ch IVA: CHE324.068.473"
+    ],
+    "words": [
+     {
+      "text": "COD.",
+      "conf": 0.975,
+      "box": [
+       185,
+       287,
+       291,
+       332
+      ]
+     },
+     {
+      "text": "DESCRIZIONE",
+      "conf": 1.0,
+      "box": [
+       346,
+       319,
+       620,
+       364
+      ]
+     },
+     {
+      "text": "QUANTITÀ",
+      "conf": 1.0,
+      "box": [
+       1080,
+       320,
+       1292,
+       374
+      ]
+     },
+     {
+      "text": "UNITÀ",
+      "conf": 1.0,
+      "box": [
+       1317,
+       323,
+       1444,
+       368
+      ]
+     },
+     {
+      "text": "PU.",
+      "conf": 0.9,
+      "box": [
+       1534,
+       332,
+       1613,
+       373
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 0.75,
+      "box": [
+       1630,
+       332,
+       1880,
+       373
+      ]
+     },
+     {
+      "text": "ART",
+      "conf": 0.746,
+      "box": [
+       186,
+       348,
+       279,
+       389
+      ]
+     },
+     {
+      "text": "SIC-470",
+      "conf": 0.619,
+      "box": [
+       184,
+       440,
+       327,
+       482
+      ]
+     },
+     {
+      "text": "Pulizia ordinaria uffici",
+      "conf": 0.979,
+      "box": [
+       344,
+       442,
+       756,
+       485
+      ]
+     },
+     {
+      "text": "2.00",
+      "conf": 0.568,
+      "box": [
+       1214,
+       449,
+       1295,
+       489
+      ]
+     },
+     {
+      "text": "mesi",
+      "conf": 0.981,
+      "box": [
+       1315,
+       451,
+       1407,
+       491
+      ]
+     },
+     {
+      "text": "3300.00",
+      "conf": 0.996,
+      "box": [
+       1466,
+       448,
+       1612,
+       496
+      ]
+     },
+     {
+      "text": "6600.00",
+      "conf": 0.984,
+      "box": [
+       1733,
+       453,
+       1878,
+       494
+      ]
+     },
+     {
+      "text": "SIC-509",
+      "conf": 0.999,
+      "box": [
+       184,
+       538,
+       325,
+       578
+      ]
+     },
+     {
+      "text": "Pulizia vetri",
+      "conf": 0.917,
+      "box": [
+       344,
+       540,
+       569,
+       580
+      ]
+     },
+     {
+      "text": "0.75",
+      "conf": 0.625,
+      "box": [
+       1212,
+       547,
+       1293,
+       587
+      ]
+     },
+     {
+      "text": "orale",
+      "conf": 1.0,
+      "box": [
+       1315,
+       549,
+       1414,
+       590
+      ]
+     },
+     {
+      "text": "76.00",
+      "conf": 0.97,
+      "box": [
+       1509,
+       549,
+       1611,
+       590
+      ]
+     },
+     {
+      "text": "57.00",
+      "conf": 0.983,
+      "box": [
+       1774,
+       552,
+       1878,
+       592
+      ]
+     },
+     {
+      "text": "SUBTOTALE",
+      "conf": 0.997,
+      "box": [
+       1152,
+       661,
+       1375,
+       702
+      ]
+     },
+     {
+      "text": "CHF 11971.00",
+      "conf": 0.83,
+      "box": [
+       1621,
+       666,
+       1871,
+       706
+      ]
+     },
+     {
+      "text": "IVA 8.10% DI 11971.00",
+      "conf": 0.941,
+      "box": [
+       1149,
+       733,
+       1555,
+       781
+      ]
+     },
+     {
+      "text": "969.65",
+      "conf": 0.998,
+      "box": [
+       1746,
+       739,
+       1869,
+       781
+      ]
+     },
+     {
+      "text": "TOTALE FATTURA",
+      "conf": 0.978,
+      "box": [
+       1147,
+       818,
+       1536,
+       867
+      ]
+     },
+     {
+      "text": "CHF 12940.65",
+      "conf": 0.999,
+      "box": [
+       1581,
+       822,
+       1870,
+       872
+      ]
+     },
+     {
+      "text": "Condizioni di pagamento: 30 giorni netto",
+      "conf": 0.835,
+      "box": [
+       165,
+       941,
+       901,
+       995
+      ]
+     },
+     {
+      "text": "ESTREMI DI PAGAMENTO",
+      "conf": 0.851,
+      "box": [
+       163,
+       1020,
+       697,
+       1062
+      ]
+     },
+     {
+      "text": "CONTO: CH41 2198 8122 8750 7553 7",
+      "conf": 0.824,
+      "box": [
+       166,
+       1084,
+       829,
+       1129
+      ]
+     },
+     {
+      "text": "CAUSALE: RF91 8207 2153 0759",
+      "conf": 0.983,
+      "box": [
+       163,
+       1141,
+       745,
+       1186
+      ]
+     },
+     {
+      "text": "Ringraziando per la fiducia, porgiamo distinti saluti.",
+      "conf": 0.859,
+      "box": [
+       162,
+       1235,
+       1100,
+       1292
+      ]
+     },
+     {
+      "text": "Sicurezza Bernardo & Marcello Sagl",
+      "conf": 0.643,
+      "box": [
+       206,
+       2709,
+       665,
+       2753
+      ]
+     },
+     {
+      "text": "Via Munnicipio 35 + 6900 Lugano",
+      "conf": 0.409,
+      "box": [
+       672,
+       2710,
+       1090,
+       2760
+      ]
+     },
+     {
+      "text": "Tel +41 77 21000 09",
+      "conf": 0.562,
+      "box": [
+       1098,
+       2717,
+       1353,
+       2753
+      ]
+     },
+     {
+      "text": "Email amministrazione@sicurezza",
+      "conf": 0.802,
+      "box": [
+       1363,
+       2718,
+       1805,
+       2760
+      ]
+     },
+     {
+      "text": "bernardo-marcello ch",
+      "conf": 0.894,
+      "box": [
+       452,
+       2746,
+       730,
+       2779
+      ]
+     },
+     {
+      "text": "Web www sicurezza-bernardo-marcello ch",
+      "conf": 0.695,
+      "box": [
+       743,
+       2749,
+       1282,
+       2787
+      ]
+     },
+     {
+      "text": "IVA: CHE324.068.473",
+      "conf": 0.928,
+      "box": [
+       1290,
+       2755,
+       1569,
+       2786
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

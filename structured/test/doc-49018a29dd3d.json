@@ -1,0 +1,2319 @@
+{
+ "document": {
+  "id": "doc-49018a29dd3d",
+  "file": "doc-49018a29dd3d.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2024",
+  "issue_date": "2024-04-06",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": "M Bernard"
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+352 01 36 30",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-167.624.861",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Service comptabilité",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "PLA-444",
+   "description": "Collaborateur temporaire aide de 43, production",
+   "quantity": "6",
+   "unit": "h",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "258.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "PLA-444",
+   "description": "Collaborateur temporaire aide de 43, production production production production MONTANT HTVA 7 473, 63 VENTILATION DE LA TVA TAUX MONTANT HTVA MONTANT DE LA TVA MONTANT DE LA TVA 605, 36",
+   "quantity": "2.5",
+   "unit": "h",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "107.50",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Délai de paiement : 20 jours.",
+  "iban": "LU974182276930382096",
+  "bic": "RDMFLUWC",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BL724377",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T +352 01 36 30",
+   "page": 1,
+   "bbox": [
+    1666,
+    136,
+    1933,
+    176
+   ]
+  },
+  {
+   "category": "other",
+   "text": "133, Route de Luxembourg",
+   "page": 1,
+   "bbox": [
+    219,
+    232,
+    653,
+    282
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Placement Schiltz S.0 €1 133 Route de Luxembourg 8070",
+   "page": 1,
+   "bbox": [
+    1092,
+    463,
+    1829,
+    502
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "PAYABLE JUSQU'AU",
+   "page": 1,
+   "bbox": [
+    804,
+    1186,
+    1180,
+    1236
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous remercions de votre commande et vous facturons",
+   "page": 1,
+   "bbox": [
+    149,
+    1382,
+    1251,
+    1436
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2703 2024 Ne de livraison BL363887",
+   "page": 1,
+   "bbox": [
+    172,
+    1947,
+    713,
+    1990
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Collaborateur temporaire aide de",
+   "page": 1,
+   "bbox": [
+    181,
+    2525,
+    784,
+    2579
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Placement Schiltz Sar 133 Route de Luxembourg 8070 Bertrange 1352 01 36 30 E-mail admin@placement-schiltzlu WwWplacement -",
+   "page": 1,
+   "bbox": [
+    195,
+    2658,
+    1937,
+    2712
+   ]
+  },
+  {
+   "category": "other",
+   "text": "schiltzu ide Suisse CHE-167624 861 TVA NeTVA 1052180801 RCS Luxembourg 8959414 - Siège social Bertronge",
+   "page": 1,
+   "bbox": [
+    345,
+    2692,
+    1792,
+    2743
+   ]
+  },
+  {
+   "category": "other",
+   "text": "80 789, 90 €",
+   "page": 2,
+   "bbox": [
+    769,
+    1116,
+    1061,
+    1176
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Délai de paiement : 20 jours.",
+   "page": 2,
+   "bbox": [
+    126,
+    1250,
+    634,
+    1307
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Placement Schiltz 8 0€1 133 Route de Luxembourg 8070 Bertrange 1*352 01 36 30 Esmalladminoplacement-schitzlu WWWplacemnent",
+   "page": 2,
+   "bbox": [
+    155,
+    2680,
+    1895,
+    2720
+   ]
+  },
+  {
+   "category": "other",
+   "text": "schiltzlu IDE SUISSE: CHE-167624 861 TVA NeTVA (U52180801 RCS Luxembourg 8959414 ` Siege social : Bertrange",
+   "page": 2,
+   "bbox": [
+    304,
+    2713,
+    1751,
+    2753
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail admin@placement-schiltz lu"
+    ]
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1092,
+    580,
+    1504,
+    629
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1093,
+    637,
+    1477,
+    697
+   ],
+   "raw_text": "Service comptabilité",
+   "normalized_value": "Service comptabilité",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1095,
+    702,
+    1337,
+    745
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1098,
+    764,
+    1305,
+    804
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1098,
+    764,
+    1305,
+    804
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1094,
+    882,
+    1676,
+    930
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.638,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1456,
+    1180,
+    1693,
+    1282
+   ],
+   "raw_text": "FACTURE N' 0001/2024",
+   "normalized_value": "0001/2024",
+   "confidence": 0.483,
+   "extraction_method": "label_value ('facture n'')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    178,
+    1194,
+    529,
+    1300
+   ],
+   "raw_text": "DATE DE FACTURE 06.04.2024",
+   "normalized_value": "2024-04-06",
+   "confidence": 0.576,
+   "extraction_method": "label_value:date_dmy ('date de facture')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    147,
+    1465,
+    1469,
+    1525
+   ],
+   "raw_text": "LIVRÉ LE 29.03.2024 N' DE LIVRAISON BL724377 INTERLOCUTEUR M Bernard",
+   "normalized_value": "M Bernard",
+   "confidence": 0.64,
+   "extraction_method": "label_value ('interlocuteur')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "€",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 1 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    147,
+    1465,
+    1469,
+    1525
+   ],
+   "raw_text": "BL724377 INTERLOCUTEUR M Bernard",
+   "normalized_value": "BL724377",
+   "confidence": 0.64,
+   "extraction_method": "label_value ('n' de livraison')"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1666,
+    136,
+    1933,
+    176
+   ],
+   "raw_text": "T +352 01 36 30",
+   "normalized_value": "+352 01 36 30",
+   "confidence": 0.911,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    345,
+    2692,
+    1792,
+    2743
+   ],
+   "raw_text": "CHE-167624 861",
+   "normalized_value": "CHE-167.624.861",
+   "confidence": 0.156,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    174,
+    2019,
+    1946,
+    2090
+   ],
+   "raw_text": "Collaborateur temporaire aide de PLA-444 6 h 43, 00 258 , 00 €",
+   "normalized_value": "6",
+   "confidence": 0.687,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    174,
+    2019,
+    1946,
+    2090
+   ],
+   "raw_text": "Collaborateur temporaire aide de PLA-444 6 h 43, 00 258 , 00 €",
+   "normalized_value": "258.00",
+   "confidence": 0.687,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    174,
+    2019,
+    1946,
+    2090
+   ],
+   "raw_text": "Collaborateur temporaire aide de PLA-444 6 h 43, 00 258 , 00 €",
+   "normalized_value": "Collaborateur temporaire aide de 43, production",
+   "confidence": 0.687,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    176,
+    2263,
+    1948,
+    2334
+   ],
+   "raw_text": "Collaborateur temporaire aide de PLA-444 2,5 h 43, 00 107 , 50 €",
+   "normalized_value": "2.5",
+   "confidence": 0.537,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    176,
+    2263,
+    1948,
+    2334
+   ],
+   "raw_text": "Collaborateur temporaire aide de PLA-444 2,5 h 43, 00 107 , 50 €",
+   "normalized_value": "107.50",
+   "confidence": 0.537,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    176,
+    2263,
+    1948,
+    2334
+   ],
+   "raw_text": "Collaborateur temporaire aide de PLA-444 2,5 h 43, 00 107 , 50 €",
+   "normalized_value": "Collaborateur temporaire aide de 43, production production production production MONTANT HTVA 7 473, 63 VENTILATION DE LA TVA TAUX MONTANT HTVA MONTANT DE LA TVA MONTANT DE LA TVA 605, 36",
+   "confidence": 0.537,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    126,
+    1334,
+    1664,
+    1383
+   ],
+   "raw_text": "LU974182276930382096",
+   "normalized_value": "LU974182276930382096",
+   "confidence": 0.621,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    126,
+    1250,
+    634,
+    1307
+   ],
+   "raw_text": "Délai de paiement : 20 jours.",
+   "normalized_value": "Délai de paiement : 20 jours.",
+   "confidence": 0.774,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    127,
+    1479,
+    427,
+    1519
+   ],
+   "raw_text": "BIC: RDMFLUWC",
+   "normalized_value": "RDMFLUWC",
+   "confidence": 0.982,
+   "extraction_method": "regex:label_bic"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-49018a29dd3d.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 33
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 74
+ },
+ "raw_ocr": {
+  "id": "doc-49018a29dd3d",
+  "file": "doc-49018a29dd3d.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "T +352 01 36 30",
+     "Placement Schiltz SàrL",
+     "E-mail admin@placement-schiltz lu",
+     "133, Route de Luxembourg WWW 'placement-schiltzlu",
+     "8070 Bertrange",
+     "Luxembourg",
+     "Placement Schiltz S.0 €1 133 Route de Luxembourg 8070",
+     "Bertrange",
+     "Elsinore Research AG",
+     "Service comptabilité",
+     "Austrasse 39",
+     "4052 Basel",
+     "Suisse",
+     "IDE CLIENT: CHE-030.006.295 TVA",
+     "Facture",
+     "DATE DE FACTURE PAYABLE JUSQU'AU FACTURE N'",
+     "06.04.2024 26.04.2024 0001/2024",
+     "Nous vous remercions de votre commande et vous facturons",
+     "LIVRÉ LE 29.03.2024 N' DE LIVRAISON BL724377 INTERLOCUTEUR M Bernard",
+     "LIBELLÉ ARTICLE QUANTITÉ P U. MONTANT",
+     "Collaborateur temporaire mécanicien PLA-707 0, 25 h 75, 00 18, 75 €",
+     "1703.2024 Ne de livraison BL232094",
+     "Collaborateur temporaire mécanicien PLA-707 2 h 75, 00 150, 00 €",
+     "2703 2024 Ne de livraison BL363887",
+     "Collaborateur temporaire aide de PLA-444 6 h 43, 00 258 , 00 €",
+     "production",
+     "2903.2024 Ne de livraison BL212084",
+     "Collaborateur temporaire aide de PLA-444 2,5 h 43, 00 107 , 50 €",
+     "production",
+     "28.03.2024 NI de livraison 8L663709",
+     "Collaborateur temporaire aide de PLA-444 120 h 43, 00 5 160, 00 €",
+     "production",
+     "Placement Schiltz Sar 133 Route de Luxembourg 8070 Bertrange 1352 01 36 30 E-mail admin@placement-schiltzlu WwWplacement -",
+     "schiltzu ide Suisse CHE-167624 861 TVA NeTVA 1052180801 RCS Luxembourg 8959414 - Siège social Bertronge"
+    ],
+    "words": [
+     {
+      "text": "T +352 01 36 30",
+      "conf": 0.911,
+      "box": [
+       1666,
+       136,
+       1933,
+       176
+      ]
+     },
+     {
+      "text": "Placement Schiltz SàrL",
+      "conf": 0.752,
+      "box": [
+       216,
+       157,
+       834,
+       219
+      ]
+     },
+     {
+      "text": "E-mail admin@placement-schiltz lu",
+      "conf": 0.82,
+      "box": [
+       1350,
+       190,
+       1934,
+       240
+      ]
+     },
+     {
+      "text": "133, Route de Luxembourg",
+      "conf": 0.803,
+      "box": [
+       219,
+       232,
+       653,
+       282
+      ]
+     },
+     {
+      "text": "WWW",
+      "conf": 0.99,
+      "box": [
+       1512,
+       256,
+       1601,
+       282
+      ]
+     },
+     {
+      "text": "'placement-schiltzlu",
+      "conf": 0.64,
+      "box": [
+       1593,
+       241,
+       1936,
+       290
+      ]
+     },
+     {
+      "text": "8070 Bertrange",
+      "conf": 0.717,
+      "box": [
+       223,
+       293,
+       485,
+       334
+      ]
+     },
+     {
+      "text": "Luxembourg",
+      "conf": 1.0,
+      "box": [
+       221,
+       342,
+       434,
+       390
+      ]
+     },
+     {
+      "text": "Placement Schiltz S.0 €1",
+      "conf": 0.336,
+      "box": [
+       1092,
+       470,
+       1397,
+       502
+      ]
+     },
+     {
+      "text": "133 Route de Luxembourg",
+      "conf": 0.93,
+      "box": [
+       1408,
+       463,
+       1746,
+       501
+      ]
+     },
+     {
+      "text": "8070",
+      "conf": 0.995,
+      "box": [
+       1756,
+       464,
+       1829,
+       493
+      ]
+     },
+     {
+      "text": "Bertrange",
+      "conf": 1.0,
+      "box": [
+       1090,
+       515,
+       1223,
+       551
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       1092,
+       580,
+       1504,
+       629
+      ]
+     },
+     {
+      "text": "Service comptabilité",
+      "conf": 1.0,
+      "box": [
+       1093,
+       637,
+       1477,
+       697
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1095,
+       702,
+       1337,
+       745
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1098,
+       764,
+       1305,
+       804
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1098,
+       821,
+       1220,
+       864
+      ]
+     },
+     {
+      "text": "IDE CLIENT: CHE-030.006.295 TVA",
+      "conf": 0.638,
+      "box": [
+       1094,
+       882,
+       1676,
+       930
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 1.0,
+      "box": [
+       141,
+       1050,
+       407,
+       1117
+      ]
+     },
+     {
+      "text": "DATE DE FACTURE",
+      "conf": 0.826,
+      "box": [
+       178,
+       1194,
+       529,
+       1242
+      ]
+     },
+     {
+      "text": "PAYABLE JUSQU'AU",
+      "conf": 0.971,
+      "box": [
+       804,
+       1186,
+       1180,
+       1236
+      ]
+     },
+     {
+      "text": "FACTURE N'",
+      "conf": 0.483,
+      "box": [
+       1456,
+       1180,
+       1693,
+       1222
+      ]
+     },
+     {
+      "text": "06.04.2024",
+      "conf": 0.576,
+      "box": [
+       179,
+       1257,
+       391,
+       1300
+      ]
+     },
+     {
+      "text": "26.04.2024",
+      "conf": 0.721,
+      "box": [
+       804,
+       1246,
+       1016,
+       1294
+      ]
+     },
+     {
+      "text": "0001/2024",
+      "conf": 0.986,
+      "box": [
+       1459,
+       1239,
+       1663,
+       1282
+      ]
+     },
+     {
+      "text": "Nous vous remercions de votre commande et vous facturons",
+      "conf": 0.95,
+      "box": [
+       149,
+       1382,
+       1251,
+       1436
+      ]
+     },
+     {
+      "text": "LIVRÉ LE 29.03.2024",
+      "conf": 0.763,
+      "box": [
+       147,
+       1473,
+       499,
+       1525
+      ]
+     },
+     {
+      "text": "N' DE LIVRAISON BL724377",
+      "conf": 0.64,
+      "box": [
+       515,
+       1472,
+       978,
+       1515
+      ]
+     },
+     {
+      "text": "INTERLOCUTEUR M Bernard",
+      "conf": 0.829,
+      "box": [
+       990,
+       1465,
+       1469,
+       1508
+      ]
+     },
+     {
+      "text": "ARTICLE",
+      "conf": 0.976,
+      "box": [
+       974,
+       1566,
+       1140,
+       1608
+      ]
+     },
+     {
+      "text": "QUANTITÉ",
+      "conf": 0.998,
+      "box": [
+       1248,
+       1554,
+       1446,
+       1610
+      ]
+     },
+     {
+      "text": "P U.",
+      "conf": 0.238,
+      "box": [
+       1520,
+       1559,
+       1613,
+       1597
+      ]
+     },
+     {
+      "text": "MONTANT",
+      "conf": 0.878,
+      "box": [
+       1767,
+       1554,
+       1937,
+       1595
+      ]
+     },
+     {
+      "text": "LIBELLÉ",
+      "conf": 0.821,
+      "box": [
+       164,
+       1569,
+       326,
+       1630
+      ]
+     },
+     {
+      "text": "mécanicien",
+      "conf": 1.0,
+      "box": [
+       630,
+       1662,
+       845,
+       1710
+      ]
+     },
+     {
+      "text": "PLA-707",
+      "conf": 0.991,
+      "box": [
+       974,
+       1662,
+       1133,
+       1702
+      ]
+     },
+     {
+      "text": "0, 25",
+      "conf": 0.98,
+      "box": [
+       1299,
+       1655,
+       1401,
+       1700
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.998,
+      "box": [
+       1414,
+       1654,
+       1441,
+       1690
+      ]
+     },
+     {
+      "text": "75, 00",
+      "conf": 0.757,
+      "box": [
+       1500,
+       1650,
+       1622,
+       1695
+      ]
+     },
+     {
+      "text": "18, 75",
+      "conf": 0.476,
+      "box": [
+       1769,
+       1648,
+       1894,
+       1693
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 1.0,
+      "box": [
+       1907,
+       1647,
+       1936,
+       1683
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire",
+      "conf": 1.0,
+      "box": [
+       167,
+       1666,
+       630,
+       1722
+      ]
+     },
+     {
+      "text": "1703.2024",
+      "conf": 0.804,
+      "box": [
+       167,
+       1765,
+       328,
+       1806
+      ]
+     },
+     {
+      "text": "Ne de livraison BL232094",
+      "conf": 0.552,
+      "box": [
+       339,
+       1762,
+       708,
+       1803
+      ]
+     },
+     {
+      "text": "mécanicien",
+      "conf": 1.0,
+      "box": [
+       632,
+       1847,
+       849,
+       1896
+      ]
+     },
+     {
+      "text": "PLA-707",
+      "conf": 0.789,
+      "box": [
+       976,
+       1847,
+       1136,
+       1887
+      ]
+     },
+     {
+      "text": "2 h",
+      "conf": 0.973,
+      "box": [
+       1369,
+       1838,
+       1449,
+       1880
+      ]
+     },
+     {
+      "text": "75, 00",
+      "conf": 0.965,
+      "box": [
+       1502,
+       1838,
+       1624,
+       1883
+      ]
+     },
+     {
+      "text": "150, 00",
+      "conf": 0.834,
+      "box": [
+       1749,
+       1833,
+       1896,
+       1878
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1910,
+       1834,
+       1943,
+       1870
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire",
+      "conf": 1.0,
+      "box": [
+       171,
+       1851,
+       635,
+       1905
+      ]
+     },
+     {
+      "text": "2703 2024",
+      "conf": 0.654,
+      "box": [
+       172,
+       1950,
+       339,
+       1990
+      ]
+     },
+     {
+      "text": "Ne de livraison BL363887",
+      "conf": 0.794,
+      "box": [
+       351,
+       1947,
+       713,
+       1988
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire aide de",
+      "conf": 0.799,
+      "box": [
+       174,
+       2035,
+       778,
+       2090
+      ]
+     },
+     {
+      "text": "PLA-444",
+      "conf": 1.0,
+      "box": [
+       981,
+       2029,
+       1147,
+       2073
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       1375,
+       2026,
+       1404,
+       2062
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 1.0,
+      "box": [
+       1418,
+       2024,
+       1450,
+       2062
+      ]
+     },
+     {
+      "text": "43, 00",
+      "conf": 0.924,
+      "box": [
+       1504,
+       2023,
+       1627,
+       2068
+      ]
+     },
+     {
+      "text": "258 , 00",
+      "conf": 0.687,
+      "box": [
+       1753,
+       2020,
+       1901,
+       2065
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1914,
+       2019,
+       1946,
+       2055
+      ]
+     },
+     {
+      "text": "production",
+      "conf": 1.0,
+      "box": [
+       172,
+       2095,
+       384,
+       2152
+      ]
+     },
+     {
+      "text": "2903.2024",
+      "conf": 0.719,
+      "box": [
+       177,
+       2196,
+       345,
+       2232
+      ]
+     },
+     {
+      "text": "Ne de livraison BL212084",
+      "conf": 0.551,
+      "box": [
+       355,
+       2187,
+       718,
+       2231
+      ]
+     },
+     {
+      "text": "aide de",
+      "conf": 0.811,
+      "box": [
+       638,
+       2283,
+       779,
+       2323
+      ]
+     },
+     {
+      "text": "PLA-444",
+      "conf": 1.0,
+      "box": [
+       983,
+       2276,
+       1149,
+       2317
+      ]
+     },
+     {
+      "text": "2,5",
+      "conf": 1.0,
+      "box": [
+       1331,
+       2269,
+       1410,
+       2314
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.999,
+      "box": [
+       1423,
+       2268,
+       1450,
+       2304
+      ]
+     },
+     {
+      "text": "43, 00",
+      "conf": 0.664,
+      "box": [
+       1509,
+       2267,
+       1631,
+       2312
+      ]
+     },
+     {
+      "text": "107 , 50",
+      "conf": 0.537,
+      "box": [
+       1755,
+       2263,
+       1903,
+       2307
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1916,
+       2264,
+       1948,
+       2300
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire",
+      "conf": 1.0,
+      "box": [
+       176,
+       2281,
+       639,
+       2334
+      ]
+     },
+     {
+      "text": "production",
+      "conf": 0.935,
+      "box": [
+       176,
+       2339,
+       386,
+       2396
+      ]
+     },
+     {
+      "text": "28.03.2024",
+      "conf": 0.824,
+      "box": [
+       180,
+       2442,
+       349,
+       2475
+      ]
+     },
+     {
+      "text": "NI de livraison 8L663709",
+      "conf": 0.334,
+      "box": [
+       360,
+       2434,
+       729,
+       2476
+      ]
+     },
+     {
+      "text": "aide de",
+      "conf": 0.8,
+      "box": [
+       643,
+       2525,
+       784,
+       2568
+      ]
+     },
+     {
+      "text": "PLA-444",
+      "conf": 1.0,
+      "box": [
+       985,
+       2518,
+       1154,
+       2562
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 1.0,
+      "box": [
+       1335,
+       2514,
+       1412,
+       2554
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.999,
+      "box": [
+       1425,
+       2515,
+       1457,
+       2551
+      ]
+     },
+     {
+      "text": "43, 00",
+      "conf": 0.631,
+      "box": [
+       1511,
+       2512,
+       1636,
+       2556
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       1715,
+       2510,
+       1742,
+       2544
+      ]
+     },
+     {
+      "text": "160, 00",
+      "conf": 0.98,
+      "box": [
+       1758,
+       2507,
+       1908,
+       2552
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.998,
+      "box": [
+       1919,
+       2508,
+       1952,
+       2544
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire",
+      "conf": 0.801,
+      "box": [
+       181,
+       2525,
+       644,
+       2579
+      ]
+     },
+     {
+      "text": "production",
+      "conf": 0.707,
+      "box": [
+       178,
+       2582,
+       392,
+       2644
+      ]
+     },
+     {
+      "text": "Placement Schiltz Sar",
+      "conf": 0.854,
+      "box": [
+       195,
+       2676,
+       496,
+       2712
+      ]
+     },
+     {
+      "text": "133 Route de Luxembourg",
+      "conf": 0.735,
+      "box": [
+       507,
+       2673,
+       833,
+       2706
+      ]
+     },
+     {
+      "text": "8070 Bertrange",
+      "conf": 0.977,
+      "box": [
+       843,
+       2668,
+       1045,
+       2706
+      ]
+     },
+     {
+      "text": "1352 01 36 30",
+      "conf": 0.559,
+      "box": [
+       1053,
+       2666,
+       1258,
+       2699
+      ]
+     },
+     {
+      "text": "E-mail admin@placement-schiltzlu",
+      "conf": 0.705,
+      "box": [
+       1267,
+       2660,
+       1711,
+       2698
+      ]
+     },
+     {
+      "text": "WwWplacement -",
+      "conf": 0.277,
+      "box": [
+       1720,
+       2658,
+       1937,
+       2691
+      ]
+     },
+     {
+      "text": "schiltzu",
+      "conf": 0.601,
+      "box": [
+       345,
+       2714,
+       458,
+       2743
+      ]
+     },
+     {
+      "text": "ide Suisse CHE-167624 861 TVA",
+      "conf": 0.156,
+      "box": [
+       467,
+       2704,
+       884,
+       2741
+      ]
+     },
+     {
+      "text": "NeTVA 1052180801",
+      "conf": 0.211,
+      "box": [
+       895,
+       2702,
+       1137,
+       2734
+      ]
+     },
+     {
+      "text": "RCS Luxembourg 8959414 - Siège social",
+      "conf": 0.492,
+      "box": [
+       1146,
+       2693,
+       1652,
+       2733
+      ]
+     },
+     {
+      "text": "Bertronge",
+      "conf": 0.98,
+      "box": [
+       1661,
+       2692,
+       1792,
+       2728
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "LIBELLÉ ARTICLE QUANTITÉ P U . montant",
+     "2403.2024 Nede livraison 8LI19228",
+     "Collaborateur temporaire aide de PLA-444 1 h 43, 00 43, 00 €",
+     "production",
+     "24.03.2024 Ne de livraison BL537695",
+     "Collaborateur temporaire aide de PLA-444 40 h 43, 00 1 720, 00 €",
+     "production",
+     "2203.2024 Ne de livraison BL377337",
+     "Collaborateur temporaire électronicien PLA-693 0, 25 h 65, 50 16, 38 €",
+     "MONTANT HTVA 7 473, 63 VENTILATION DE LA TVA",
+     "TAUX MONTANT HTVA MONTANT DE LA TVA",
+     "MONTANT DE LA TVA 605, 36",
+     "8 , 18 7 473,63 605, 36",
+     "TOTAL TTC 80 789, 90 €",
+     "Délai de paiement : 20 jours.",
+     "Merci de virer 80 789,90 € dici au 26.04.2024 sur le compte LU974182276930382096",
+     "COORDONNÉES DE PAIEMENT",
+     "BIC: RDMFLUWC",
+     "Placement Schiltz 8 0€1 133 Route de Luxembourg 8070 Bertrange 1*352 01 36 30 Esmalladminoplacement-schitzlu WWWplacemnent",
+     "schiltzlu IDE SUISSE: CHE-167624 861 TVA NeTVA (U52180801 RCS Luxembourg 8959414 ` Siege social : Bertrange"
+    ],
+    "words": [
+     {
+      "text": "LIBELLÉ",
+      "conf": 1.0,
+      "box": [
+       135,
+       169,
+       296,
+       221
+      ]
+     },
+     {
+      "text": "ARTICLE",
+      "conf": 0.968,
+      "box": [
+       947,
+       177,
+       1113,
+       220
+      ]
+     },
+     {
+      "text": "QUANTITÉ",
+      "conf": 0.997,
+      "box": [
+       1221,
+       168,
+       1419,
+       224
+      ]
+     },
+     {
+      "text": "P U .",
+      "conf": 0.383,
+      "box": [
+       1493,
+       177,
+       1586,
+       215
+      ]
+     },
+     {
+      "text": "montant",
+      "conf": 0.755,
+      "box": [
+       1739,
+       175,
+       1910,
+       215
+      ]
+     },
+     {
+      "text": "2403.2024",
+      "conf": 0.87,
+      "box": [
+       138,
+       268,
+       309,
+       304
+      ]
+     },
+     {
+      "text": "Nede livraison 8LI19228",
+      "conf": 0.873,
+      "box": [
+       321,
+       268,
+       670,
+       304
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire aide de",
+      "conf": 0.818,
+      "box": [
+       139,
+       358,
+       744,
+       409
+      ]
+     },
+     {
+      "text": "PLA-444",
+      "conf": 1.0,
+      "box": [
+       947,
+       357,
+       1113,
+       398
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1341,
+       358,
+       1372,
+       392
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.997,
+      "box": [
+       1384,
+       356,
+       1416,
+       392
+      ]
+     },
+     {
+      "text": "43, 00",
+      "conf": 0.895,
+      "box": [
+       1470,
+       355,
+       1595,
+       400
+      ]
+     },
+     {
+      "text": "43, 00",
+      "conf": 0.77,
+      "box": [
+       1742,
+       355,
+       1864,
+       400
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.997,
+      "box": [
+       1880,
+       356,
+       1909,
+       390
+      ]
+     },
+     {
+      "text": "production",
+      "conf": 1.0,
+      "box": [
+       138,
+       414,
+       349,
+       466
+      ]
+     },
+     {
+      "text": "24.03.2024",
+      "conf": 0.574,
+      "box": [
+       139,
+       514,
+       310,
+       547
+      ]
+     },
+     {
+      "text": "Ne de livraison BL537695",
+      "conf": 0.596,
+      "box": [
+       322,
+       514,
+       685,
+       547
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire aide de",
+      "conf": 0.951,
+      "box": [
+       139,
+       599,
+       744,
+       653
+      ]
+     },
+     {
+      "text": "PLA-444",
+      "conf": 1.0,
+      "box": [
+       947,
+       602,
+       1113,
+       642
+      ]
+     },
+     {
+      "text": "40",
+      "conf": 1.0,
+      "box": [
+       1317,
+       602,
+       1371,
+       640
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.995,
+      "box": [
+       1384,
+       601,
+       1413,
+       637
+      ]
+     },
+     {
+      "text": "43, 00",
+      "conf": 0.909,
+      "box": [
+       1470,
+       602,
+       1595,
+       644
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1674,
+       603,
+       1701,
+       634
+      ]
+     },
+     {
+      "text": "720, 00",
+      "conf": 0.621,
+      "box": [
+       1715,
+       592,
+       1868,
+       647
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1880,
+       601,
+       1911,
+       639
+      ]
+     },
+     {
+      "text": "production",
+      "conf": 1.0,
+      "box": [
+       138,
+       657,
+       349,
+       712
+      ]
+     },
+     {
+      "text": "2203.2024",
+      "conf": 0.966,
+      "box": [
+       140,
+       757,
+       309,
+       793
+      ]
+     },
+     {
+      "text": "Ne de livraison BL377337",
+      "conf": 0.561,
+      "box": [
+       321,
+       757,
+       681,
+       793
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire électronicien",
+      "conf": 0.9,
+      "box": [
+       139,
+       844,
+       844,
+       899
+      ]
+     },
+     {
+      "text": "PLA-693",
+      "conf": 0.564,
+      "box": [
+       947,
+       846,
+       1113,
+       889
+      ]
+     },
+     {
+      "text": "0, 25",
+      "conf": 0.839,
+      "box": [
+       1271,
+       846,
+       1371,
+       889
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.999,
+      "box": [
+       1386,
+       845,
+       1413,
+       881
+      ]
+     },
+     {
+      "text": "65, 50",
+      "conf": 0.964,
+      "box": [
+       1470,
+       844,
+       1595,
+       889
+      ]
+     },
+     {
+      "text": "16, 38",
+      "conf": 0.922,
+      "box": [
+       1742,
+       846,
+       1867,
+       891
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.996,
+      "box": [
+       1880,
+       845,
+       1909,
+       881
+      ]
+     },
+     {
+      "text": "MONTANT HTVA",
+      "conf": 0.991,
+      "box": [
+       360,
+       963,
+       651,
+       1003
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       870,
+       964,
+       897,
+       995
+      ]
+     },
+     {
+      "text": "473, 63",
+      "conf": 0.741,
+      "box": [
+       915,
+       963,
+       1062,
+       1008
+      ]
+     },
+     {
+      "text": "VENTILATION DE LA TVA",
+      "conf": 0.765,
+      "box": [
+       1153,
+       955,
+       1550,
+       988
+      ]
+     },
+     {
+      "text": "TAUX",
+      "conf": 0.968,
+      "box": [
+       1173,
+       1020,
+       1261,
+       1056
+      ]
+     },
+     {
+      "text": "MONTANT HTVA",
+      "conf": 0.959,
+      "box": [
+       1289,
+       1018,
+       1533,
+       1056
+      ]
+     },
+     {
+      "text": "MONTANT",
+      "conf": 0.983,
+      "box": [
+       1565,
+       1019,
+       1708,
+       1052
+      ]
+     },
+     {
+      "text": "DE",
+      "conf": 0.983,
+      "box": [
+       1720,
+       1019,
+       1767,
+       1052
+      ]
+     },
+     {
+      "text": "LA TVA",
+      "conf": 0.984,
+      "box": [
+       1779,
+       1019,
+       1902,
+       1052
+      ]
+     },
+     {
+      "text": "MONTANT DE LA TVA",
+      "conf": 0.988,
+      "box": [
+       362,
+       1038,
+       738,
+       1078
+      ]
+     },
+     {
+      "text": "605, 36",
+      "conf": 0.978,
+      "box": [
+       915,
+       1038,
+       1060,
+       1083
+      ]
+     },
+     {
+      "text": "8 , 18",
+      "conf": 0.458,
+      "box": [
+       1173,
+       1082,
+       1263,
+       1120
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.989,
+      "box": [
+       1368,
+       1083,
+       1393,
+       1109
+      ]
+     },
+     {
+      "text": "473,63",
+      "conf": 1.0,
+      "box": [
+       1408,
+       1082,
+       1535,
+       1120
+      ]
+     },
+     {
+      "text": "605, 36",
+      "conf": 0.993,
+      "box": [
+       1777,
+       1077,
+       1905,
+       1121
+      ]
+     },
+     {
+      "text": "TOTAL TTC",
+      "conf": 0.947,
+      "box": [
+       357,
+       1123,
+       594,
+       1168
+      ]
+     },
+     {
+      "text": "80 789, 90",
+      "conf": 0.903,
+      "box": [
+       769,
+       1116,
+       1012,
+       1176
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 1.0,
+      "box": [
+       1028,
+       1126,
+       1061,
+       1164
+      ]
+     },
+     {
+      "text": "Délai de paiement : 20 jours.",
+      "conf": 0.774,
+      "box": [
+       126,
+       1250,
+       634,
+       1307
+      ]
+     },
+     {
+      "text": "Merci de virer 80 789,90 € dici au 26.04.2024 sur le compte LU974182276930382096",
+      "conf": 0.621,
+      "box": [
+       126,
+       1334,
+       1664,
+       1383
+      ]
+     },
+     {
+      "text": "COORDONNÉES DE PAIEMENT",
+      "conf": 0.838,
+      "box": [
+       126,
+       1407,
+       700,
+       1456
+      ]
+     },
+     {
+      "text": "BIC: RDMFLUWC",
+      "conf": 0.982,
+      "box": [
+       127,
+       1479,
+       427,
+       1519
+      ]
+     },
+     {
+      "text": "Placement Schiltz 8 0€1",
+      "conf": 0.129,
+      "box": [
+       155,
+       2684,
+       454,
+       2713
+      ]
+     },
+     {
+      "text": "133 Route de Luxembourg",
+      "conf": 0.866,
+      "box": [
+       465,
+       2680,
+       794,
+       2719
+      ]
+     },
+     {
+      "text": "8070 Bertrange",
+      "conf": 0.997,
+      "box": [
+       803,
+       2682,
+       1004,
+       2720
+      ]
+     },
+     {
+      "text": "1*352 01 36 30",
+      "conf": 0.331,
+      "box": [
+       1014,
+       2684,
+       1217,
+       2715
+      ]
+     },
+     {
+      "text": "Esmalladminoplacement-schitzlu",
+      "conf": 0.293,
+      "box": [
+       1226,
+       2684,
+       1669,
+       2715
+      ]
+     },
+     {
+      "text": "WWWplacemnent",
+      "conf": 0.37,
+      "box": [
+       1681,
+       2684,
+       1895,
+       2715
+      ]
+     },
+     {
+      "text": "schiltzlu",
+      "conf": 0.655,
+      "box": [
+       304,
+       2718,
+       417,
+       2747
+      ]
+     },
+     {
+      "text": "IDE SUISSE: CHE-167624 861 TVA",
+      "conf": 0.626,
+      "box": [
+       427,
+       2718,
+       842,
+       2747
+      ]
+     },
+     {
+      "text": "NeTVA (U52180801",
+      "conf": 0.189,
+      "box": [
+       856,
+       2716,
+       1096,
+       2747
+      ]
+     },
+     {
+      "text": "RCS Luxembourg 8959414 ` Siege social : Bertrange",
+      "conf": 0.494,
+      "box": [
+       1107,
+       2713,
+       1751,
+       2753
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

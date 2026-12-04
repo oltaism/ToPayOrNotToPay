@@ -1,0 +1,2206 @@
+{
+ "document": {
+  "id": "doc-a5caabee40da",
+  "file": "doc-a5caabee40da.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2522,
+     "height": 3362,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2443,
+     "height": 3258,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0010/2026",
+  "issue_date": null,
+  "due_date": "2026-03-30",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "C59688",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Schnyder Werbetechnik GmbH",
+  "address": {
+   "street": "Rosenweg 131",
+   "postal_code": "8610",
+   "city": "Uster",
+   "country": "CH"
+  },
+  "phone": "+41 87 588 60 09",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-761.635.450",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "57201.25",
+   "tax_amount": "4633.30"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "4633.30",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "4633.30",
+  "total_including_tax": "57201.25",
+  "amount_paid": null,
+  "amount_due": "61834.55"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2426343250503015978",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Schnyder Werbetechnik GmbH",
+  "reference": "RF88329827158100",
+  "additional_information": "Rechnung 0010/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH2426343250503015978",
+   "creditor": {
+    "name": "Schnyder Werbetechnik GmbH",
+    "street": "Rosenweg",
+    "house_number": "131",
+    "postal_code": "8610",
+    "city": "Uster",
+    "country": "CH"
+   },
+   "amount": "61834.55",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF88329827158100",
+   "message": "Rechnung 0010/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "9845893",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel. +41 87 588 60 09",
+   "page": 1,
+   "bbox": [
+    1762,
+    448,
+    2102,
+    491
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Schnyder Werbetechnik GmbH - Rosenweg 131 8610 Uster",
+   "page": 1,
+   "bbox": [
+    1300,
+    784,
+    2004,
+    837
+   ]
+  },
+  {
+   "category": "other",
+   "text": "8.1 % 47'500.- {",
+   "page": 1,
+   "bbox": [
+    1809,
+    1741,
+    2073,
+    1795
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Messewand 3 x 25 m",
+   "page": 1,
+   "bbox": [
+    533,
+    1773,
+    892,
+    1830
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir bitten Sie, den Betrag von",
+   "page": 1,
+   "bbox": [
+    424,
+    2389,
+    916,
+    2468
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Rosenweg Schnyder Werbetechnik GmbH 131",
+   "page": 1,
+   "bbox": [
+    403,
+    2754,
+    771,
+    2836
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel +41 87 588 60 09",
+   "page": 1,
+   "bbox": [
+    817,
+    2790,
+    1069,
+    2835
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Uster.",
+   "page": 1,
+   "bbox": [
+    1752,
+    2855,
+    2048,
+    2911
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 4633.30 + tax 4633.30 = 9266.60, the invoice shows 57201.25",
+    "candidates": [
+     "57201.25",
+     "9266.60"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1299,
+    855,
+    1690,
+    907
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1297,
+    911,
+    1530,
+    960
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.984,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1294,
+    969,
+    1492,
+    1011
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1294,
+    969,
+    1492,
+    1011
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1290,
+    1021,
+    1442,
+    1069
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1287,
+    1085,
+    1875,
+    1145
+   ],
+   "raw_text": "CHE-030006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.993,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    516,
+    1044,
+    1100,
+    1111
+   ],
+   "raw_text": "Rechnungsnummer 0010/2026",
+   "normalized_value": "0010/2026",
+   "confidence": 0.652,
+   "extraction_method": "label_value ('rechnungsnummer')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    914,
+    2416,
+    2058,
+    2537
+   ],
+   "raw_text": "61834.55 Fr. bis 2026-03-30 auf CH24 2634 3250 5030 1597 8 zu",
+   "normalized_value": "2026-03-30",
+   "confidence": 0.824,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    520,
+    920,
+    1058,
+    979
+   ],
+   "raw_text": "Kundennummer C59688",
+   "normalized_value": "C59688",
+   "confidence": 0.98,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 6 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    518,
+    981,
+    1071,
+    1044
+   ],
+   "raw_text": "9845893",
+   "normalized_value": "9845893",
+   "confidence": 0.959,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    746,
+    430,
+    1348,
+    503
+   ],
+   "raw_text": "Schnyder Werbetechnik GmbH",
+   "normalized_value": "Schnyder Werbetechnik GmbH",
+   "confidence": 0.962,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    748,
+    553,
+    917,
+    594
+   ],
+   "raw_text": "8610 Uster",
+   "normalized_value": "8610",
+   "confidence": 0.738,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    748,
+    553,
+    917,
+    594
+   ],
+   "raw_text": "8610 Uster",
+   "normalized_value": "Uster",
+   "confidence": 0.738,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    745,
+    603,
+    875,
+    641
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1762,
+    448,
+    2102,
+    491
+   ],
+   "raw_text": "Tel. +41 87 588 60 09",
+   "normalized_value": "+41 87 588 60 09",
+   "confidence": 0.803,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    815,
+    2819,
+    1704,
+    2895
+   ],
+   "raw_text": "CHE-761635.450",
+   "normalized_value": "CHE-761.635.450",
+   "confidence": 0.41,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Rosenweg 131",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    835,
+    2241,
+    2076,
+    2328
+   ],
+   "raw_text": "8.1 % 57'201.25 4'633.30 MWST 4'633.30",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "57201.25",
+    "tax_amount": "4633.30"
+   },
+   "confidence": 0.813,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    914,
+    2416,
+    2058,
+    2537
+   ],
+   "raw_text": "CH24 2634 3250 5030 1597 8",
+   "normalized_value": "CH2426343250503015978",
+   "confidence": 0.824,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1360,
+    2345,
+    1634,
+    2377
+   ],
+   "raw_text": "RF88 3298 2715 8100",
+   "normalized_value": "RF88329827158100",
+   "confidence": 0.934,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1354,
+    2177,
+    1735,
+    2218
+   ],
+   "raw_text": "Schnyder Werbetechnik GmbH",
+   "normalized_value": "Schnyder Werbetechnik GmbH",
+   "confidence": 0.779,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1360,
+    2438,
+    1627,
+    2481
+   ],
+   "raw_text": "Rechnung 0010/2026",
+   "normalized_value": "Rechnung 0010/2026",
+   "confidence": 0.971,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    267,
+    2768,
+    1122,
+    2812
+   ],
+   "raw_text": "CHF 61 834.55 CHF 61 834.55",
+   "normalized_value": "61834.55",
+   "confidence": 0.891,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    866,
+    2200,
+    1334,
+    2652
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH2426343250503015978",
+    "amount": "61834.55",
+    "currency": "CHF",
+    "reference": "RF88329827158100"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    737,
+    2183,
+    1295,
+    2309
+   ],
+   "raw_text": "Steuersatz Nettobetrag 57'201.25 4'633.30",
+   "normalized_value": "4633.30",
+   "confidence": 0.875,
+   "extraction_method": "label_value ('nettobetrag')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    992,
+    2212,
+    1299,
+    2309
+   ],
+   "raw_text": "MWST 57'201.25 4'633.30",
+   "normalized_value": "4633.30",
+   "confidence": 0.875,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1387,
+    2170,
+    2078,
+    2254
+   ],
+   "raw_text": "Total exkl. MWST 57'201.25",
+   "normalized_value": "57201.25",
+   "confidence": 0.697,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "61834.55",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-a5caabee40da.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 37
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 66
+ },
+ "raw_ocr": {
+  "id": "doc-a5caabee40da",
+  "file": "doc-a5caabee40da.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1/2",
+     "Schnyder Werbetechnik GmbH Tel. +41 87 588 60 09",
+     "SW Rosenweg 131 Mail kontakt@schnyder-werbetechnik_ch",
+     "8610 Uster W www.schnyder-werbetechnik ch",
+     "Schweiz",
+     "2026-01-01 Schnyder Werbetechnik GmbH - Rosenweg 131 8610 Uster",
+     "Leistungszeitraum 2026-01-31 Elsinore Research AG",
+     "Kundennummer C59688 Austrasse 39",
+     "Lieferschein-Nr. 9845893 4052 Basel",
+     "Rechnungsnummer 0010/2026 Schweiz",
+     "Belegdatum 2026-02-28 UID Kunde: CHE-030006.295 MWST",
+     "Fälligkeitsdatum 2026-03-30",
+     "Rechnung",
+     "Nr:. Artikelbezeichnung Preis/",
+     "Artikel Anzahl ME Einheit Steuersatz Gesamt",
+     "Fr. Fr.",
+     "Visitenkarten; 500 Stück SCH-169 1000.00 Stück 47.50",
+     "8.1 % 47'500.-",
+     "2 Messewand 3 x 25 m {",
+     "SCH-720 6.00 Stück 1150.00",
+     "8.1 % 6'900.",
+     "Inserat Fachzeitschrift, halbe",
+     "3",
+     "Seite SCH-315 100 PA 2'700.00",
+     "8.1 % 2'700.",
+     "",
+     "4 Grafik und Satz",
+     "SCH-590 0.75 h 135.00",
+     "8.1 % 101.25",
+     "Steuerbeträge",
+     "Steuersatz Nettobetrag MWST Total exkl. MWST 57'201.25",
+     "8.1 % 57'201.25 4'633.30 MWST 4'633.30",
+     "Total inkl. MWST 61'834.55 Fr.",
+     "Wir bitten Sie, den Betrag von 61834.55 Fr. bis 2026-03-30 auf",
+     "überweisen. CH24 2634 3250 5030 1597 8 zu",
+     "Freundliche Grüsse",
+     "Schnyder Werbetechnik GmbH",
+     "Rosenweg 131 Tel +41 87 588 60 09",
+     "'konsahtrosehnyder-werbetechnikch",
+     "8610 Uster Mail UID: CHE-761635.450",
+     "Wwwwschnyder-werbetechnitech MWST Gerichtsstand ist Uster."
+    ],
+    "words": [
+     {
+      "text": "Seite 1/2",
+      "conf": 0.988,
+      "box": [
+       2042,
+       329,
+       2153,
+       361
+      ]
+     },
+     {
+      "text": "Schnyder Werbetechnik GmbH",
+      "conf": 0.962,
+      "box": [
+       746,
+       430,
+       1348,
+       503
+      ]
+     },
+     {
+      "text": "Tel. +41 87 588 60 09",
+      "conf": 0.803,
+      "box": [
+       1762,
+       448,
+       2102,
+       491
+      ]
+     },
+     {
+      "text": "SW",
+      "conf": 0.63,
+      "box": [
+       583,
+       486,
+       680,
+       551
+      ]
+     },
+     {
+      "text": "Rosenweg 131",
+      "conf": 0.822,
+      "box": [
+       749,
+       505,
+       959,
+       550
+      ]
+     },
+     {
+      "text": "Mail kontakt@schnyder-werbetechnik_ch",
+      "conf": 0.634,
+      "box": [
+       1452,
+       491,
+       2098,
+       544
+      ]
+     },
+     {
+      "text": "8610 Uster",
+      "conf": 0.738,
+      "box": [
+       748,
+       553,
+       917,
+       594
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.976,
+      "box": [
+       1545,
+       547,
+       1583,
+       580
+      ]
+     },
+     {
+      "text": "www.schnyder-werbetechnik ch",
+      "conf": 0.488,
+      "box": [
+       1584,
+       541,
+       2095,
+       596
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       745,
+       603,
+       875,
+       641
+      ]
+     },
+     {
+      "text": "Schnyder Werbetechnik GmbH - Rosenweg 131",
+      "conf": 0.754,
+      "box": [
+       1300,
+       784,
+       1858,
+       837
+      ]
+     },
+     {
+      "text": "8610 Uster",
+      "conf": 0.966,
+      "box": [
+       1868,
+       801,
+       2004,
+       834
+      ]
+     },
+     {
+      "text": "2026-01-01",
+      "conf": 1.0,
+      "box": [
+       917,
+       813,
+       1124,
+       861
+      ]
+     },
+     {
+      "text": "Leistungszeitraum",
+      "conf": 1.0,
+      "box": [
+       524,
+       828,
+       878,
+       893
+      ]
+     },
+     {
+      "text": "2026-01-31",
+      "conf": 1.0,
+      "box": [
+       914,
+       868,
+       1119,
+       917
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       1299,
+       855,
+       1690,
+       907
+      ]
+     },
+     {
+      "text": "Kundennummer",
+      "conf": 1.0,
+      "box": [
+       520,
+       920,
+       816,
+       971
+      ]
+     },
+     {
+      "text": "C59688",
+      "conf": 0.98,
+      "box": [
+       912,
+       931,
+       1058,
+       979
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.984,
+      "box": [
+       1297,
+       911,
+       1530,
+       960
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1294,
+       969,
+       1492,
+       1011
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.",
+      "conf": 0.961,
+      "box": [
+       518,
+       981,
+       829,
+       1033
+      ]
+     },
+     {
+      "text": "9845893",
+      "conf": 0.959,
+      "box": [
+       908,
+       993,
+       1071,
+       1044
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       1290,
+       1021,
+       1442,
+       1069
+      ]
+     },
+     {
+      "text": "Rechnungsnummer",
+      "conf": 0.964,
+      "box": [
+       516,
+       1044,
+       881,
+       1111
+      ]
+     },
+     {
+      "text": "0010/2026",
+      "conf": 0.652,
+      "box": [
+       904,
+       1056,
+       1100,
+       1108
+      ]
+     },
+     {
+      "text": "UID Kunde: CHE-030006.295 MWST",
+      "conf": 0.993,
+      "box": [
+       1287,
+       1085,
+       1875,
+       1145
+      ]
+     },
+     {
+      "text": "Belegdatum",
+      "conf": 1.0,
+      "box": [
+       513,
+       1106,
+       744,
+       1166
+      ]
+     },
+     {
+      "text": "2026-02-28",
+      "conf": 0.663,
+      "box": [
+       904,
+       1119,
+       1126,
+       1171
+      ]
+     },
+     {
+      "text": "Fälligkeitsdatum",
+      "conf": 1.0,
+      "box": [
+       509,
+       1168,
+       825,
+       1229
+      ]
+     },
+     {
+      "text": "2026-03-30",
+      "conf": 0.995,
+      "box": [
+       901,
+       1182,
+       1129,
+       1236
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       458,
+       1330,
+       734,
+       1431
+      ]
+     },
+     {
+      "text": "Nr:.",
+      "conf": 0.568,
+      "box": [
+       475,
+       1539,
+       525,
+       1576
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.998,
+      "box": [
+       541,
+       1530,
+       872,
+       1605
+      ]
+     },
+     {
+      "text": "Preis/",
+      "conf": 0.941,
+      "box": [
+       1589,
+       1531,
+       1695,
+       1574
+      ]
+     },
+     {
+      "text": "Artikel",
+      "conf": 1.0,
+      "box": [
+       1055,
+       1565,
+       1172,
+       1608
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 0.998,
+      "box": [
+       1270,
+       1572,
+       1391,
+       1615
+      ]
+     },
+     {
+      "text": "ME",
+      "conf": 1.0,
+      "box": [
+       1410,
+       1581,
+       1469,
+       1621
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1563,
+       1584,
+       1697,
+       1632
+      ]
+     },
+     {
+      "text": "Gesamt",
+      "conf": 1.0,
+      "box": [
+       1940,
+       1574,
+       2087,
+       1619
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 1.0,
+      "box": [
+       1709,
+       1589,
+       1907,
+       1643
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.549,
+      "box": [
+       1639,
+       1646,
+       1689,
+       1684
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.538,
+      "box": [
+       2035,
+       1636,
+       2083,
+       1673
+      ]
+     },
+     {
+      "text": "Visitenkarten; 500 Stück",
+      "conf": 0.778,
+      "box": [
+       534,
+       1676,
+       954,
+       1743
+      ]
+     },
+     {
+      "text": "SCH-169",
+      "conf": 0.999,
+      "box": [
+       1045,
+       1703,
+       1208,
+       1754
+      ]
+     },
+     {
+      "text": "1000.00",
+      "conf": 0.361,
+      "box": [
+       1231,
+       1712,
+       1387,
+       1762
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 0.997,
+      "box": [
+       1401,
+       1722,
+       1512,
+       1767
+      ]
+     },
+     {
+      "text": "47.50",
+      "conf": 0.997,
+      "box": [
+       1581,
+       1728,
+       1689,
+       1777
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.991,
+      "box": [
+       1809,
+       1741,
+       1899,
+       1784
+      ]
+     },
+     {
+      "text": "47'500.-",
+      "conf": 0.914,
+      "box": [
+       1917,
+       1744,
+       2055,
+       1795
+      ]
+     },
+     {
+      "text": "{",
+      "conf": 0.227,
+      "box": [
+       2050,
+       1767,
+       2073,
+       1782
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       465,
+       1774,
+       490,
+       1806
+      ]
+     },
+     {
+      "text": "Messewand 3 x 25 m",
+      "conf": 0.876,
+      "box": [
+       533,
+       1773,
+       892,
+       1830
+      ]
+     },
+     {
+      "text": "SCH-720",
+      "conf": 0.637,
+      "box": [
+       1042,
+       1795,
+       1208,
+       1849
+      ]
+     },
+     {
+      "text": "6.00",
+      "conf": 0.939,
+      "box": [
+       1297,
+       1812,
+       1382,
+       1855
+      ]
+     },
+     {
+      "text": "Stück",
+      "conf": 1.0,
+      "box": [
+       1397,
+       1815,
+       1508,
+       1863
+      ]
+     },
+     {
+      "text": "1150.00",
+      "conf": 0.933,
+      "box": [
+       1539,
+       1820,
+       1684,
+       1873
+      ]
+     },
+     {
+      "text": "8.1",
+      "conf": 0.605,
+      "box": [
+       1805,
+       1839,
+       1854,
+       1872
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.971,
+      "box": [
+       1854,
+       1838,
+       1897,
+       1881
+      ]
+     },
+     {
+      "text": "6'900.",
+      "conf": 0.995,
+      "box": [
+       1930,
+       1838,
+       2052,
+       1893
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       463,
+       1866,
+       488,
+       1898
+      ]
+     },
+     {
+      "text": "Inserat Fachzeitschrift, halbe",
+      "conf": 0.773,
+      "box": [
+       525,
+       1863,
+       1021,
+       1935
+      ]
+     },
+     {
+      "text": "Seite",
+      "conf": 1.0,
+      "box": [
+       525,
+       1917,
+       623,
+       1967
+      ]
+     },
+     {
+      "text": "SCH-315",
+      "conf": 0.993,
+      "box": [
+       1037,
+       1891,
+       1198,
+       1942
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.986,
+      "box": [
+       1300,
+       1907,
+       1377,
+       1949
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 1.0,
+      "box": [
+       1397,
+       1912,
+       1445,
+       1952
+      ]
+     },
+     {
+      "text": "2'700.00",
+      "conf": 0.791,
+      "box": [
+       1518,
+       1915,
+       1681,
+       1967
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.995,
+      "box": [
+       1801,
+       1933,
+       1892,
+       1976
+      ]
+     },
+     {
+      "text": "2'700.",
+      "conf": 0.993,
+      "box": [
+       1933,
+       1936,
+       2047,
+       1986
+      ]
+     },
+     {
+      "text": "",
+      "conf": 0.0,
+      "box": [
+       2045,
+       1958,
+       2066,
+       1974
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       461,
+       2016,
+       481,
+       2042
+      ]
+     },
+     {
+      "text": "Grafik und Satz",
+      "conf": 1.0,
+      "box": [
+       522,
+       2011,
+       787,
+       2071
+      ]
+     },
+     {
+      "text": "SCH-590",
+      "conf": 0.999,
+      "box": [
+       1032,
+       2039,
+       1203,
+       2092
+      ]
+     },
+     {
+      "text": "0.75",
+      "conf": 0.954,
+      "box": [
+       1292,
+       2056,
+       1371,
+       2099
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 1.0,
+      "box": [
+       1390,
+       2063,
+       1418,
+       2098
+      ]
+     },
+     {
+      "text": "135.00",
+      "conf": 0.987,
+      "box": [
+       1546,
+       2066,
+       1676,
+       2119
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.997,
+      "box": [
+       1794,
+       2083,
+       1886,
+       2128
+      ]
+     },
+     {
+      "text": "101.25",
+      "conf": 0.975,
+      "box": [
+       1951,
+       2089,
+       2070,
+       2141
+      ]
+     },
+     {
+      "text": "Steuerbeträge",
+      "conf": 0.999,
+      "box": [
+       722,
+       2113,
+       966,
+       2180
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 1.0,
+      "box": [
+       737,
+       2183,
+       917,
+       2235
+      ]
+     },
+     {
+      "text": "Total exkl. MWST",
+      "conf": 0.697,
+      "box": [
+       1387,
+       2170,
+       1679,
+       2230
+      ]
+     },
+     {
+      "text": "Nettobetrag",
+      "conf": 1.0,
+      "box": [
+       938,
+       2191,
+       1142,
+       2253
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.992,
+      "box": [
+       1196,
+       2212,
+       1299,
+       2253
+      ]
+     },
+     {
+      "text": "57'201.25",
+      "conf": 0.891,
+      "box": [
+       1904,
+       2198,
+       2078,
+       2254
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.813,
+      "box": [
+       835,
+       2251,
+       912,
+       2288
+      ]
+     },
+     {
+      "text": "57'201.25",
+      "conf": 0.99,
+      "box": [
+       992,
+       2255,
+       1138,
+       2304
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.998,
+      "box": [
+       1384,
+       2241,
+       1503,
+       2291
+      ]
+     },
+     {
+      "text": "4'633.30",
+      "conf": 0.875,
+      "box": [
+       1163,
+       2269,
+       1295,
+       2309
+      ]
+     },
+     {
+      "text": "4'633.30",
+      "conf": 0.968,
+      "box": [
+       1911,
+       2271,
+       2076,
+       2328
+      ]
+     },
+     {
+      "text": "Total inkl. MWST",
+      "conf": 0.859,
+      "box": [
+       1379,
+       2324,
+       1724,
+       2392
+      ]
+     },
+     {
+      "text": "61'834.55",
+      "conf": 0.691,
+      "box": [
+       1802,
+       2347,
+       2012,
+       2412
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.678,
+      "box": [
+       2009,
+       2366,
+       2068,
+       2409
+      ]
+     },
+     {
+      "text": "Wir bitten",
+      "conf": 0.995,
+      "box": [
+       424,
+       2389,
+       599,
+       2443
+      ]
+     },
+     {
+      "text": "den",
+      "conf": 1.0,
+      "box": [
+       661,
+       2408,
+       733,
+       2449
+      ]
+     },
+     {
+      "text": "überweisen.",
+      "conf": 0.976,
+      "box": [
+       419,
+       2442,
+       626,
+       2497
+      ]
+     },
+     {
+      "text": "von",
+      "conf": 1.0,
+      "box": [
+       851,
+       2425,
+       916,
+       2458
+      ]
+     },
+     {
+      "text": "61834.55 Fr. bis 2026-03-30 auf",
+      "conf": 0.824,
+      "box": [
+       914,
+       2416,
+       1485,
+       2497
+      ]
+     },
+     {
+      "text": "CH24 2634 3250 5030 1597 8 zu",
+      "conf": 0.895,
+      "box": [
+       1476,
+       2453,
+       2058,
+       2537
+      ]
+     },
+     {
+      "text": "Freundliche Grüsse",
+      "conf": 0.761,
+      "box": [
+       413,
+       2534,
+       748,
+       2602
+      ]
+     },
+     {
+      "text": "Schnyder Werbetechnik GmbH",
+      "conf": 0.897,
+      "box": [
+       405,
+       2754,
+       771,
+       2818
+      ]
+     },
+     {
+      "text": "Tel",
+      "conf": 0.999,
+      "box": [
+       817,
+       2790,
+       858,
+       2821
+      ]
+     },
+     {
+      "text": "131",
+      "conf": 1.0,
+      "box": [
+       528,
+       2801,
+       569,
+       2831
+      ]
+     },
+     {
+      "text": "+41 87 588 60 09",
+      "conf": 0.731,
+      "box": [
+       858,
+       2795,
+       1069,
+       2835
+      ]
+     },
+     {
+      "text": "8610 Uster",
+      "conf": 0.708,
+      "box": [
+       404,
+       2824,
+       537,
+       2863
+      ]
+     },
+     {
+      "text": "Mail",
+      "conf": 0.996,
+      "box": [
+       815,
+       2822,
+       869,
+       2852
+      ]
+     },
+     {
+      "text": "'konsahtrosehnyder-werbetechnikch",
+      "conf": 0.41,
+      "box": [
+       859,
+       2819,
+       1305,
+       2895
+      ]
+     },
+     {
+      "text": "UID: CHE-761635.450",
+      "conf": 0.818,
+      "box": [
+       1349,
+       2828,
+       1622,
+       2878
+      ]
+     },
+     {
+      "text": "Wwwwschnyder-werbetechnitech",
+      "conf": 0.611,
+      "box": [
+       812,
+       2850,
+       1231,
+       2918
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.991,
+      "box": [
+       1619,
+       2846,
+       1704,
+       2884
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist",
+      "conf": 0.993,
+      "box": [
+       1752,
+       2855,
+       1974,
+       2904
+      ]
+     },
+     {
+      "text": "Sie,",
+      "conf": 0.902,
+      "box": [
+       590,
+       2396,
+       667,
+       2449
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       726,
+       2403,
+       856,
+       2468
+      ]
+     },
+     {
+      "text": "Rosenweg",
+      "conf": 0.997,
+      "box": [
+       403,
+       2789,
+       533,
+       2836
+      ]
+     },
+     {
+      "text": "Uster.",
+      "conf": 0.706,
+      "box": [
+       1967,
+       2871,
+       2048,
+       2911
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH24 2634 3250 5030 1597 8",
+     "Konto / Zahlbar an Schnyder Werbetechnik GmbH",
+     "CH24 2634 3250 5030 1597 8 Rosenweg 131",
+     "Schnyder Werbetechnik GmbH CH-8610 Uster",
+     "Rosenweg 131",
+     "CH-8610 Uster Referenz",
+     "Referenz RF88 3298 2715 8100",
+     "RF88 3298 2715 8100",
+     "Zusätzliche Informationen",
+     "Zahlbar durch Rechnung 0010/2026",
+     "Elsinore Research AG",
+     "Austrasse 39 Zahlbar durch",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung Betrag Währung Betrag",
+     "CHF 61 834.55 CHF 61 834.55",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       257,
+       2118,
+       536,
+       2169
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       862,
+       2117,
+       988,
+       2154
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.81,
+      "box": [
+       1352,
+       2118,
+       1572,
+       2145
+      ]
+     },
+     {
+      "text": "CH24 2634 3250 5030 1597 8",
+      "conf": 0.902,
+      "box": [
+       1354,
+       2145,
+       1724,
+       2182
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.837,
+      "box": [
+       257,
+       2177,
+       460,
+       2206
+      ]
+     },
+     {
+      "text": "Schnyder Werbetechnik GmbH",
+      "conf": 0.779,
+      "box": [
+       1354,
+       2177,
+       1735,
+       2218
+      ]
+     },
+     {
+      "text": "CH24 2634 3250 5030 1597 8",
+      "conf": 0.791,
+      "box": [
+       260,
+       2208,
+       635,
+       2240
+      ]
+     },
+     {
+      "text": "Rosenweg 131",
+      "conf": 0.835,
+      "box": [
+       1353,
+       2216,
+       1543,
+       2254
+      ]
+     },
+     {
+      "text": "Schnyder Werbetechnik GmbH",
+      "conf": 0.971,
+      "box": [
+       259,
+       2238,
+       647,
+       2279
+      ]
+     },
+     {
+      "text": "CH-8610 Uster",
+      "conf": 0.944,
+      "box": [
+       1357,
+       2248,
+       1544,
+       2280
+      ]
+     },
+     {
+      "text": "Rosenweg 131",
+      "conf": 1.0,
+      "box": [
+       261,
+       2275,
+       453,
+       2312
+      ]
+     },
+     {
+      "text": "CH-8610 Uster",
+      "conf": 0.998,
+      "box": [
+       262,
+       2309,
+       455,
+       2341
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.998,
+      "box": [
+       1357,
+       2314,
+       1468,
+       2344
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.777,
+      "box": [
+       262,
+       2360,
+       363,
+       2387
+      ]
+     },
+     {
+      "text": "RF88 3298 2715 8100",
+      "conf": 0.934,
+      "box": [
+       1360,
+       2345,
+       1634,
+       2377
+      ]
+     },
+     {
+      "text": "RF88 3298 2715 8100",
+      "conf": 0.656,
+      "box": [
+       261,
+       2385,
+       547,
+       2421
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.597,
+      "box": [
+       1360,
+       2411,
+       1667,
+       2441
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.998,
+      "box": [
+       262,
+       2437,
+       419,
+       2466
+      ]
+     },
+     {
+      "text": "Rechnung 0010/2026",
+      "conf": 0.971,
+      "box": [
+       1360,
+       2438,
+       1627,
+       2481
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.754,
+      "box": [
+       264,
+       2464,
+       545,
+       2500
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.823,
+      "box": [
+       265,
+       2500,
+       434,
+       2532
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.829,
+      "box": [
+       1362,
+       2508,
+       1532,
+       2537
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.601,
+      "box": [
+       265,
+       2536,
+       460,
+       2568
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.833,
+      "box": [
+       1364,
+       2535,
+       1637,
+       2572
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1365,
+       2572,
+       1529,
+       2604
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.798,
+      "box": [
+       1365,
+       2607,
+       1557,
+       2637
+      ]
+     },
+     {
+      "text": "Wahrung",
+      "conf": 0.757,
+      "box": [
+       267,
+       2737,
+       371,
+       2767
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       384,
+       2734,
+       466,
+       2765
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.846,
+      "box": [
+       872,
+       2722,
+       1077,
+       2758
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.997,
+      "box": [
+       267,
+       2780,
+       332,
+       2812
+      ]
+     },
+     {
+      "text": "61 834.55",
+      "conf": 0.891,
+      "box": [
+       387,
+       2778,
+       518,
+       2810
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.995,
+      "box": [
+       876,
+       2770,
+       938,
+       2802
+      ]
+     },
+     {
+      "text": "61 834.55",
+      "conf": 0.998,
+      "box": [
+       990,
+       2768,
+       1122,
+       2800
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       623,
+       2864,
+       789,
+       2896
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

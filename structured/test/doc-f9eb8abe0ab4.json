@@ -1,0 +1,2552 @@
+{
+ "document": {
+  "id": "doc-f9eb8abe0ab4",
+  "file": "doc-f9eb8abe0ab4.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2472,
+     "height": 3296,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2520,
+     "height": 3359,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0019",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Personaldienstleistungen Schnyder AG",
+  "address": {
+   "street": "Luzernerstrasse 108",
+   "postal_code": "8902",
+   "city": "Urdort",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-789.595.169",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "87438.31",
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Zahlbar innert 45 Tagen netto",
+  "iban": "CH9329500363451255252",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Personaldienstleistungen Schnyder AG",
+  "reference": null,
+  "additional_information": "Rechnung 2025-0019",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9329500363451255252",
+   "creditor": {
+    "name": "Personaldienstleistungen Schnyder AG",
+    "street": "Luzernerstrasse",
+    "house_number": "108",
+    "postal_code": "8902",
+    "city": "Urdorf",
+    "country": "CH"
+   },
+   "amount": "87438.31",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Rechnung 2025-0019",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "1441 0/29 577 9296",
+   "page": 1,
+   "bbox": [
+    1663,
+    666,
+    1983,
+    711
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ihre UiD: CHE-030006 295",
+   "page": 1,
+   "bbox": [
+    1202,
+    1077,
+    1592,
+    1122
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Fur die erbrachten Leistungen stellen wir Ihnen wie tolgt Rechnung:",
+   "page": 1,
+   "bbox": [
+    428,
+    1607,
+    1406,
+    1660
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mno Ansat CHF Gesamtorcis CHF",
+   "page": 1,
+   "bbox": [
+    1445,
+    1678,
+    2053,
+    1730
+   ]
+  },
+  {
+   "category": "other",
+   "text": "PeR-218 Uberstundenzuschlag 25 9",
+   "page": 1,
+   "bbox": [
+    553,
+    1748,
+    1126,
+    1793
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2025 05 08 Ulcicruno Hf 8791833",
+   "page": 1,
+   "bbox": [
+    452,
+    1800,
+    881,
+    1837
+   ]
+  },
+  {
+   "category": "other",
+   "text": "PER 218 Uberstundenzuschlag 25 %",
+   "page": 1,
+   "bbox": [
+    555,
+    1841,
+    1131,
+    1886
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2025-05-13   Urrtotuero H 7084302",
+   "page": 1,
+   "bbox": [
+    455,
+    1892,
+    886,
+    1930
+   ]
+  },
+  {
+   "category": "other",
+   "text": "7025 05 08 . Urlcaung N 6057375",
+   "page": 1,
+   "bbox": [
+    461,
+    1986,
+    888,
+    2019
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2015 05-18 . Uotoruno M 9749049",
+   "page": 1,
+   "bbox": [
+    463,
+    2075,
+    894,
+    2113
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2025 05 19Lk'crunah 5461085",
+   "page": 1,
+   "bbox": [
+    468,
+    2165,
+    899,
+    2203
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2025 05-11  Uctenno N 6320361",
+   "page": 1,
+   "bbox": [
+    470,
+    2258,
+    899,
+    2295
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2075 05 10Ucuuno M 18/7810",
+   "page": 1,
+   "bbox": [
+    476,
+    2350,
+    904,
+    2386
+   ]
+  },
+  {
+   "category": "other",
+   "text": "PeR 529 Temporarmitarbeiter Elektroniker",
+   "page": 1,
+   "bbox": [
+    584,
+    2482,
+    1229,
+    2527
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2025-05-19 . Uetenng H 8156719",
+   "page": 1,
+   "bbox": [
+    486,
+    2621,
+    917,
+    2659
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Prrsoid snaliosstunoen Schnronr Ag 1441 029 5779206",
+   "page": 1,
+   "bbox": [
+    478,
+    2715,
+    1221,
+    2753
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ch€ 789 595 159",
+   "page": 1,
+   "bbox": [
+    1502,
+    2754,
+    1722,
+    2786
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Srne ? von 2",
+   "page": 2,
+   "bbox": [
+    1850,
+    334,
+    2006,
+    375
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MWST 8 1096 auf 80*886 50",
+   "page": 2,
+   "bbox": [
+    1253,
+    554,
+    1679,
+    623
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 45 Tagen netto",
+   "page": 2,
+   "bbox": [
+    416,
+    790,
+    858,
+    852
+   ]
+  },
+  {
+   "category": "other",
+   "text": "g 1441(0129 577 9206",
+   "page": 2,
+   "bbox": [
+    869,
+    1901,
+    1211,
+    1952
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Che 789 595 169",
+   "page": 2,
+   "bbox": [
+    1485,
+    1902,
+    1704,
+    1945
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Kono / Znoaran Como 2950 0363 4512 5525 2",
+   "page": 2,
+   "bbox": [
+    1394,
+    2144,
+    1766,
+    2217
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Personatstrasske JO8n9en Schnyder AG",
+   "page": 2,
+   "bbox": [
+    1394,
+    2182,
+    1873,
+    2271
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ch93 2950 0363 4512 cersonikd enstlerstungen Schnyder AG",
+   "page": 2,
+   "bbox": [
+    330,
+    2285,
+    807,
+    2371
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "invoice.currency",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "document",
+    "message": "both CHF and EUR appear on the invoice",
+    "candidates": [
+     "CHF",
+     "EUR"
+    ]
+   },
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-789.595.169 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "supplier.address.city",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "Urdort",
+     "Urdorf"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1197,
+    913,
+    1533,
+    958
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.85,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1199,
+    955,
+    1404,
+    997
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.827,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1202,
+    998,
+    1378,
+    1038
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.871,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1202,
+    998,
+    1378,
+    1038
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.871,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1202,
+    1037,
+    1334,
+    1074
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.914,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1202,
+    1077,
+    1592,
+    1122
+   ],
+   "raw_text": "CHE-030006 295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.259,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    417,
+    1374,
+    957,
+    1452
+   ],
+   "raw_text": "Rechnung 2025-0019",
+   "normalized_value": "2025-0019",
+   "confidence": 1.0,
+   "extraction_method": "label_value ('rechnung')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, €",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    549,
+    504,
+    1301,
+    576
+   ],
+   "raw_text": "Personaldienstleistungen Schnyder AG",
+   "normalized_value": "Personaldienstleistungen Schnyder AG",
+   "confidence": 0.997,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    552,
+    568,
+    827,
+    612
+   ],
+   "raw_text": "Luzernerstrasse 108",
+   "normalized_value": "Luzernerstrasse 108",
+   "confidence": 0.862,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    552,
+    608,
+    726,
+    647
+   ],
+   "raw_text": "8902 Urdort",
+   "normalized_value": "8902",
+   "confidence": 0.749,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    552,
+    608,
+    726,
+    647
+   ],
+   "raw_text": "8902 Urdort",
+   "normalized_value": "Urdort",
+   "confidence": 0.749,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 2,
+   "bbox": [
+    1485,
+    1902,
+    1704,
+    1945
+   ],
+   "raw_text": "Che 789 595 169",
+   "normalized_value": "CHE-789.595.169",
+   "confidence": 0.183,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    416,
+    790,
+    858,
+    852
+   ],
+   "raw_text": "Zahlbar innert 45 Tagen netto",
+   "normalized_value": "Zahlbar innert 45 Tagen netto",
+   "confidence": 0.86,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    924,
+    2235,
+    1382,
+    2700
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9329500363451255252",
+    "amount": "87438.31",
+    "currency": "CHF",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH9329500363451255252",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Personaldienstleistungen Schnyder AG",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Rechnung 2025-0019",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1253,
+    554,
+    2001,
+    657
+   ],
+   "raw_text": "MWST 8 1096 auf 80*886 50 CHF 87*438.31",
+   "normalized_value": "87438.31",
+   "confidence": 0.57,
+   "extraction_method": "label_value ('mwst')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-f9eb8abe0ab4.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 44
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 31
+   }
+  ],
+  "unassigned_segments": 139
+ },
+ "raw_ocr": {
+  "id": "doc-f9eb8abe0ab4",
+  "file": "doc-f9eb8abe0ab4.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Srao !on ?",
+     "Personaldienstleistungen Schnyder AG",
+     "Luzernerstrasse 108",
+     "8902 Urdort",
+     "Schwcu",
+     "1441 0/29 577 9296",
+     "Mad verkauf@personaldienstleistungen-schnyder ch",
+     "Wwwn personaldienstleistungen-schnyderch",
+     "penode 2025 04-01 2025-04-30 Elsinore Research AG",
+     "Austrasse 39",
+     "Besteltdotum 2025-05-02 4052 Basel",
+     "Kunden-Nrr 654269 Schweiz",
+     "Ihre UiD: CHE-030006 295",
+     "Urdort. 2025-05-29",
+     "Rechnung 2025-0019",
+     "Rechnungsnummer Fallig om",
+     "2025-0019 2025-07-13",
+     "Fur die erbrachten Leistungen stellen wir Ihnen wie tolgt Rechnung:",
+     "Pos Ar-N Lerstung Mno Ansat CHF Gesamtorcis CHF",
+     "PeR-218 Uberstundenzuschlag 25 9 Ln 16.00 16.00",
+     "2025 05 08 Ulcicruno Hf 8791833",
+     "2 PER 218 Uberstundenzuschlag 25 % 12h 1600 19200",
+     "2025-05-13   Urrtotuero H 7084302",
+     "3 PER-808 Vermittlungshonorar Festanstellung 1 PA 15*50000 15*500.00",
+     "7025 05 08 . Urlcaung N 6057375",
+     "PER-808 Vermittlungshonorar Festanstellung 1PA 15*50000 15*50000",
+     "2015 05-18 . Uotoruno M 9749049",
+     "5 PER-808 Vermittlunoshonorar Festanstellung 1PA 15*50000 15*50000",
+     "2025 05 19Lk'crunah 5461085",
+     "6 PER-808 Vermittlungshonorar Festanstellung Lpa 1550000 15*500.00",
+     "2025 05-11  Uctenno N 6320361",
+     "7 PER-808 Vermittlungshonorar Festanstellung LPA 1550000 1550000",
+     "2075 05 10Ucuuno M 18/7810",
+     "8 Per-529 Temporarmitarbeiter Elektroniker 32h 81.50 2*608.00",
+     "7025-0510Uteruno # 7274190",
+     "9 PeR 529 Temporarmitarbeiter Elektroniker 2h 81 50 16300",
+     "2025-05 08-[hnnot 9529163",
+     "10 PER-529 Temporarmitarbeiter Elektoniker 5h 81 50 407.50",
+     "2025-05-19 . Uetenng H 8156719",
+     "Prrsoid snaliosstunoen Schnronr Ag 1441 029 5779206 MMSTMi Gorhtsstundht",
+     "en 78870422 10a Hu VoniiuDarona Ch€ 789 595 159 Udo:",
+     "8203 Uu churio",
+     "Ymouonadensresn",
+     "Wuch"
+    ],
+    "words": [
+     {
+      "text": "Srao !on ?",
+      "conf": 0.224,
+      "box": [
+       1852,
+       294,
+       2016,
+       326
+      ]
+     },
+     {
+      "text": "Personaldienstleistungen Schnyder AG",
+      "conf": 0.997,
+      "box": [
+       549,
+       504,
+       1301,
+       576
+      ]
+     },
+     {
+      "text": "Luzernerstrasse 108",
+      "conf": 0.862,
+      "box": [
+       552,
+       568,
+       827,
+       612
+      ]
+     },
+     {
+      "text": "8902 Urdort",
+      "conf": 0.749,
+      "box": [
+       552,
+       608,
+       726,
+       647
+      ]
+     },
+     {
+      "text": "Schwcu",
+      "conf": 0.329,
+      "box": [
+       556,
+       647,
+       674,
+       679
+      ]
+     },
+     {
+      "text": "1441 0/29 577 9296",
+      "conf": 0.187,
+      "box": [
+       1663,
+       666,
+       1983,
+       711
+      ]
+     },
+     {
+      "text": "Mad",
+      "conf": 0.376,
+      "box": [
+       1278,
+       724,
+       1343,
+       756
+      ]
+     },
+     {
+      "text": "verkauf@personaldienstleistungen-schnyder ch",
+      "conf": 0.658,
+      "box": [
+       1338,
+       703,
+       1985,
+       763
+      ]
+     },
+     {
+      "text": "Wwwn",
+      "conf": 0.344,
+      "box": [
+       1350,
+       757,
+       1475,
+       787
+      ]
+     },
+     {
+      "text": "personaldienstleistungen-schnyderch",
+      "conf": 0.561,
+      "box": [
+       1466,
+       738,
+       1984,
+       792
+      ]
+     },
+     {
+      "text": "2025 04-01",
+      "conf": 0.493,
+      "box": [
+       656,
+       937,
+       845,
+       979
+      ]
+     },
+     {
+      "text": "2025-04-30",
+      "conf": 0.989,
+      "box": [
+       866,
+       930,
+       1061,
+       972
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.85,
+      "box": [
+       1197,
+       913,
+       1533,
+       958
+      ]
+     },
+     {
+      "text": "penode",
+      "conf": 0.196,
+      "box": [
+       399,
+       948,
+       535,
+       980
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.827,
+      "box": [
+       1199,
+       955,
+       1404,
+       997
+      ]
+     },
+     {
+      "text": "Besteltdotum",
+      "conf": 0.422,
+      "box": [
+       400,
+       988,
+       629,
+       1031
+      ]
+     },
+     {
+      "text": "2025-05-02",
+      "conf": 0.69,
+      "box": [
+       658,
+       983,
+       847,
+       1025
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.871,
+      "box": [
+       1202,
+       998,
+       1378,
+       1038
+      ]
+     },
+     {
+      "text": "Kunden-Nrr",
+      "conf": 0.207,
+      "box": [
+       403,
+       1037,
+       600,
+       1074
+      ]
+     },
+     {
+      "text": "654269",
+      "conf": 0.697,
+      "box": [
+       660,
+       1029,
+       786,
+       1073
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.914,
+      "box": [
+       1202,
+       1037,
+       1334,
+       1074
+      ]
+     },
+     {
+      "text": "Ihre UiD: CHE-030006 295",
+      "conf": 0.259,
+      "box": [
+       1202,
+       1077,
+       1592,
+       1122
+      ]
+     },
+     {
+      "text": "Urdort. 2025-05-29",
+      "conf": 0.599,
+      "box": [
+       1743,
+       1253,
+       2053,
+       1296
+      ]
+     },
+     {
+      "text": "Rechnung 2025-0019",
+      "conf": 1.0,
+      "box": [
+       417,
+       1374,
+       957,
+       1452
+      ]
+     },
+     {
+      "text": "Rechnungsnummer",
+      "conf": 0.948,
+      "box": [
+       424,
+       1488,
+       729,
+       1525
+      ]
+     },
+     {
+      "text": "Fallig om",
+      "conf": 0.287,
+      "box": [
+       798,
+       1483,
+       950,
+       1525
+      ]
+     },
+     {
+      "text": "2025-0019",
+      "conf": 0.791,
+      "box": [
+       424,
+       1521,
+       600,
+       1561
+      ]
+     },
+     {
+      "text": "2025-07-13",
+      "conf": 0.925,
+      "box": [
+       798,
+       1516,
+       989,
+       1558
+      ]
+     },
+     {
+      "text": "Fur die erbrachten Leistungen stellen wir Ihnen wie tolgt Rechnung:",
+      "conf": 0.696,
+      "box": [
+       428,
+       1607,
+       1406,
+       1660
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 0.833,
+      "box": [
+       447,
+       1699,
+       513,
+       1736
+      ]
+     },
+     {
+      "text": "Ar-N",
+      "conf": 0.207,
+      "box": [
+       551,
+       1700,
+       663,
+       1732
+      ]
+     },
+     {
+      "text": "Lerstung",
+      "conf": 0.794,
+      "box": [
+       714,
+       1696,
+       848,
+       1737
+      ]
+     },
+     {
+      "text": "Ansat CHF",
+      "conf": 0.464,
+      "box": [
+       1563,
+       1684,
+       1749,
+       1723
+      ]
+     },
+     {
+      "text": "Gesamtorcis CHF",
+      "conf": 0.453,
+      "box": [
+       1782,
+       1678,
+       2053,
+       1718
+      ]
+     },
+     {
+      "text": "PeR-218",
+      "conf": 0.542,
+      "box": [
+       553,
+       1753,
+       693,
+       1793
+      ]
+     },
+     {
+      "text": "Uberstundenzuschlag 25 9",
+      "conf": 0.686,
+      "box": [
+       717,
+       1748,
+       1126,
+       1793
+      ]
+     },
+     {
+      "text": "Ln",
+      "conf": 0.1,
+      "box": [
+       1479,
+       1749,
+       1532,
+       1781
+      ]
+     },
+     {
+      "text": "16.00",
+      "conf": 0.795,
+      "box": [
+       1655,
+       1743,
+       1751,
+       1782
+      ]
+     },
+     {
+      "text": "16.00",
+      "conf": 0.793,
+      "box": [
+       1958,
+       1736,
+       2056,
+       1778
+      ]
+     },
+     {
+      "text": "2025 05 08 Ulcicruno Hf 8791833",
+      "conf": 0.099,
+      "box": [
+       452,
+       1800,
+       881,
+       1837
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.999,
+      "box": [
+       456,
+       1852,
+       481,
+       1882
+      ]
+     },
+     {
+      "text": "PER 218",
+      "conf": 0.564,
+      "box": [
+       555,
+       1846,
+       698,
+       1885
+      ]
+     },
+     {
+      "text": "Uberstundenzuschlag 25 %",
+      "conf": 0.797,
+      "box": [
+       723,
+       1841,
+       1131,
+       1886
+      ]
+     },
+     {
+      "text": "12h",
+      "conf": 0.944,
+      "box": [
+       1462,
+       1838,
+       1540,
+       1878
+      ]
+     },
+     {
+      "text": "1600",
+      "conf": 0.996,
+      "box": [
+       1658,
+       1836,
+       1751,
+       1873
+      ]
+     },
+     {
+      "text": "19200",
+      "conf": 1.0,
+      "box": [
+       1944,
+       1833,
+       2061,
+       1873
+      ]
+     },
+     {
+      "text": "2025-05-13   Urrtotuero H 7084302",
+      "conf": 0.019,
+      "box": [
+       455,
+       1892,
+       886,
+       1930
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.999,
+      "box": [
+       459,
+       1942,
+       483,
+       1972
+      ]
+     },
+     {
+      "text": "PER-808",
+      "conf": 0.476,
+      "box": [
+       561,
+       1936,
+       703,
+       1978
+      ]
+     },
+     {
+      "text": "Vermittlungshonorar Festanstellung",
+      "conf": 0.754,
+      "box": [
+       724,
+       1928,
+       1254,
+       1981
+      ]
+     },
+     {
+      "text": "1 PA",
+      "conf": 0.855,
+      "box": [
+       1462,
+       1931,
+       1540,
+       1970
+      ]
+     },
+     {
+      "text": "15*50000",
+      "conf": 0.622,
+      "box": [
+       1596,
+       1928,
+       1757,
+       1965
+      ]
+     },
+     {
+      "text": "15*500.00",
+      "conf": 0.543,
+      "box": [
+       1900,
+       1926,
+       2063,
+       1965
+      ]
+     },
+     {
+      "text": "7025 05 08 . Urlcaung N 6057375",
+      "conf": 0.074,
+      "box": [
+       461,
+       1986,
+       888,
+       2019
+      ]
+     },
+     {
+      "text": "PER-808",
+      "conf": 0.553,
+      "box": [
+       563,
+       2029,
+       706,
+       2068
+      ]
+     },
+     {
+      "text": "Vermittlungshonorar Festanstellung",
+      "conf": 0.963,
+      "box": [
+       731,
+       2024,
+       1255,
+       2068
+      ]
+     },
+     {
+      "text": "1PA",
+      "conf": 0.804,
+      "box": [
+       1464,
+       2022,
+       1544,
+       2061
+      ]
+     },
+     {
+      "text": "15*50000",
+      "conf": 0.617,
+      "box": [
+       1600,
+       2025,
+       1758,
+       2057
+      ]
+     },
+     {
+      "text": "15*50000",
+      "conf": 0.67,
+      "box": [
+       1903,
+       2021,
+       2066,
+       2058
+      ]
+     },
+     {
+      "text": "2015 05-18 . Uotoruno M 9749049",
+      "conf": 0.072,
+      "box": [
+       463,
+       2075,
+       894,
+       2113
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.998,
+      "box": [
+       466,
+       2123,
+       493,
+       2155
+      ]
+     },
+     {
+      "text": "PER-808",
+      "conf": 0.671,
+      "box": [
+       568,
+       2119,
+       708,
+       2158
+      ]
+     },
+     {
+      "text": "Vermittlunoshonorar Festanstellung",
+      "conf": 0.839,
+      "box": [
+       733,
+       2117,
+       1260,
+       2161
+      ]
+     },
+     {
+      "text": "1PA",
+      "conf": 0.801,
+      "box": [
+       1467,
+       2116,
+       1548,
+       2153
+      ]
+     },
+     {
+      "text": "15*50000",
+      "conf": 0.827,
+      "box": [
+       1602,
+       2117,
+       1761,
+       2150
+      ]
+     },
+     {
+      "text": "15*50000",
+      "conf": 0.54,
+      "box": [
+       1905,
+       2114,
+       2071,
+       2153
+      ]
+     },
+     {
+      "text": "2025 05 19Lk'crunah 5461085",
+      "conf": 0.153,
+      "box": [
+       468,
+       2165,
+       899,
+       2203
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       471,
+       2215,
+       496,
+       2245
+      ]
+     },
+     {
+      "text": "PER-808",
+      "conf": 0.565,
+      "box": [
+       571,
+       2209,
+       713,
+       2249
+      ]
+     },
+     {
+      "text": "Vermittlungshonorar Festanstellung",
+      "conf": 0.85,
+      "box": [
+       737,
+       2204,
+       1264,
+       2253
+      ]
+     },
+     {
+      "text": "Lpa",
+      "conf": 0.101,
+      "box": [
+       1473,
+       2210,
+       1547,
+       2242
+      ]
+     },
+     {
+      "text": "1550000",
+      "conf": 0.993,
+      "box": [
+       1606,
+       2207,
+       1767,
+       2243
+      ]
+     },
+     {
+      "text": "15*500.00",
+      "conf": 0.745,
+      "box": [
+       1910,
+       2207,
+       2071,
+       2243
+      ]
+     },
+     {
+      "text": "2025 05-11  Uctenno N 6320361",
+      "conf": 0.13,
+      "box": [
+       470,
+       2258,
+       899,
+       2295
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.759,
+      "box": [
+       478,
+       2309,
+       498,
+       2332
+      ]
+     },
+     {
+      "text": "PER-808",
+      "conf": 0.872,
+      "box": [
+       576,
+       2302,
+       719,
+       2341
+      ]
+     },
+     {
+      "text": "Vermittlungshonorar Festanstellung",
+      "conf": 0.819,
+      "box": [
+       741,
+       2298,
+       1268,
+       2342
+      ]
+     },
+     {
+      "text": "LPA",
+      "conf": 0.141,
+      "box": [
+       1476,
+       2303,
+       1552,
+       2335
+      ]
+     },
+     {
+      "text": "1550000",
+      "conf": 0.982,
+      "box": [
+       1609,
+       2299,
+       1769,
+       2336
+      ]
+     },
+     {
+      "text": "1550000",
+      "conf": 0.98,
+      "box": [
+       1913,
+       2299,
+       2076,
+       2336
+      ]
+     },
+     {
+      "text": "2075 05 10Ucuuno M 18/7810",
+      "conf": 0.214,
+      "box": [
+       476,
+       2350,
+       904,
+       2386
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.999,
+      "box": [
+       477,
+       2396,
+       504,
+       2428
+      ]
+     },
+     {
+      "text": "Per-529",
+      "conf": 0.435,
+      "box": [
+       579,
+       2392,
+       721,
+       2431
+      ]
+     },
+     {
+      "text": "Temporarmitarbeiter Elektroniker",
+      "conf": 0.717,
+      "box": [
+       745,
+       2392,
+       1226,
+       2436
+      ]
+     },
+     {
+      "text": "32h",
+      "conf": 0.321,
+      "box": [
+       1483,
+       2395,
+       1561,
+       2431
+      ]
+     },
+     {
+      "text": "81.50",
+      "conf": 0.739,
+      "box": [
+       1676,
+       2392,
+       1772,
+       2429
+      ]
+     },
+     {
+      "text": "2*608.00",
+      "conf": 0.821,
+      "box": [
+       1936,
+       2392,
+       2081,
+       2431
+      ]
+     },
+     {
+      "text": "7025-0510Uteruno # 7274190",
+      "conf": 0.185,
+      "box": [
+       478,
+       2438,
+       909,
+       2476
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 0.435,
+      "box": [
+       485,
+       2489,
+       505,
+       2514
+      ]
+     },
+     {
+      "text": "PeR 529",
+      "conf": 0.344,
+      "box": [
+       584,
+       2482,
+       724,
+       2522
+      ]
+     },
+     {
+      "text": "Temporarmitarbeiter Elektroniker",
+      "conf": 0.661,
+      "box": [
+       748,
+       2485,
+       1229,
+       2527
+      ]
+     },
+     {
+      "text": "2h",
+      "conf": 0.874,
+      "box": [
+       1506,
+       2485,
+       1563,
+       2524
+      ]
+     },
+     {
+      "text": "81 50",
+      "conf": 0.821,
+      "box": [
+       1681,
+       2485,
+       1780,
+       2524
+      ]
+     },
+     {
+      "text": "16300",
+      "conf": 0.996,
+      "box": [
+       1968,
+       2488,
+       2080,
+       2521
+      ]
+     },
+     {
+      "text": "2025-05 08-[hnnot 9529163",
+      "conf": 0.169,
+      "box": [
+       483,
+       2531,
+       912,
+       2569
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.997,
+      "box": [
+       486,
+       2575,
+       536,
+       2614
+      ]
+     },
+     {
+      "text": "PER-529",
+      "conf": 0.795,
+      "box": [
+       586,
+       2575,
+       729,
+       2614
+      ]
+     },
+     {
+      "text": "Temporarmitarbeiter Elektoniker",
+      "conf": 0.759,
+      "box": [
+       751,
+       2575,
+       1234,
+       2617
+      ]
+     },
+     {
+      "text": "5h",
+      "conf": 0.815,
+      "box": [
+       1508,
+       2577,
+       1566,
+       2617
+      ]
+     },
+     {
+      "text": "81 50",
+      "conf": 0.629,
+      "box": [
+       1684,
+       2577,
+       1782,
+       2617
+      ]
+     },
+     {
+      "text": "407.50",
+      "conf": 0.492,
+      "box": [
+       1970,
+       2580,
+       2089,
+       2617
+      ]
+     },
+     {
+      "text": "2025-05-19 . Uetenng H 8156719",
+      "conf": 0.208,
+      "box": [
+       486,
+       2621,
+       917,
+       2659
+      ]
+     },
+     {
+      "text": "Prrsoid snaliosstunoen Schnronr Ag",
+      "conf": 0.002,
+      "box": [
+       478,
+       2716,
+       922,
+       2752
+      ]
+     },
+     {
+      "text": "1441 029 5779206",
+      "conf": 0.213,
+      "box": [
+       950,
+       2715,
+       1221,
+       2753
+      ]
+     },
+     {
+      "text": "MMSTMi",
+      "conf": 0.052,
+      "box": [
+       1499,
+       2723,
+       1637,
+       2752
+      ]
+     },
+     {
+      "text": "Gorhtsstundht",
+      "conf": 0.094,
+      "box": [
+       1849,
+       2723,
+       2054,
+       2752
+      ]
+     },
+     {
+      "text": "en",
+      "conf": 0.02,
+      "box": [
+       483,
+       2755,
+       559,
+       2775
+      ]
+     },
+     {
+      "text": "78870422 10a",
+      "conf": 0.011,
+      "box": [
+       567,
+       2748,
+       715,
+       2778
+      ]
+     },
+     {
+      "text": "Hu VoniiuDarona",
+      "conf": 0.003,
+      "box": [
+       950,
+       2750,
+       1221,
+       2787
+      ]
+     },
+     {
+      "text": "Ch€ 789 595 159",
+      "conf": 0.414,
+      "box": [
+       1502,
+       2754,
+       1722,
+       2786
+      ]
+     },
+     {
+      "text": "Udo:",
+      "conf": 0.074,
+      "box": [
+       1852,
+       2756,
+       1938,
+       2786
+      ]
+     },
+     {
+      "text": "8203 Uu",
+      "conf": 0.05,
+      "box": [
+       479,
+       2782,
+       627,
+       2812
+      ]
+     },
+     {
+      "text": "churio",
+      "conf": 0.017,
+      "box": [
+       953,
+       2787,
+       1094,
+       2814
+      ]
+     },
+     {
+      "text": "Ymouonadensresn",
+      "conf": 0.018,
+      "box": [
+       953,
+       2818,
+       1289,
+       2848
+      ]
+     },
+     {
+      "text": "Wuch",
+      "conf": 0.093,
+      "box": [
+       956,
+       2851,
+       1096,
+       2879
+      ]
+     },
+     {
+      "text": "Mno",
+      "conf": 0.333,
+      "box": [
+       1445,
+       1685,
+       1530,
+       1730
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Srne ? von 2",
+     "80*886 50",
+     "Total exkl MWST 6551 81",
+     "MWST 8 1096 auf 80*886 50",
+     "CHF 87*438.31",
+     "Totalbetrag",
+     "Zahlbar innert 45 Tagen netto",
+     "Mit freundlichen Grussen",
+     "Garhtssiana M",
+     "MwST-N Uuo{",
+     "Personaldhenstleistungen Schnyder g 1441(0129 577 9206 ethaurepesonsldenstlesstung Che 789 595 169",
+     "M4",
+     "Luzernensuassr 108 shvoach",
+     "8901 Urcor A personoonstlc",
+     "snouo",
+     "Zahltei Kono / Znoaran Como 2950 0363 4512 5525 2",
+     "Emptangsschein Personatstrasske JO8n9en Schnyder AG",
+     "Luzernerstasse",
+     "Ch93 2950 0363 4512 Fono Cn C 5525 2 CH-8902 Uidort",
+     "cersonikd enstlerstungen Schnyder",
+     "AG",
+     "Zusatthche Intormanonen",
+     "Luzererstasse 108 Rechnuno 2025-0019",
+     "CH 8902 Uidon",
+     "Zahbes Qurch Elsnnore Resench AG Zahloa duch Elsinoie Research AG",
+     "Austasse 39 Austasse 39",
+     "Ch 4052 Bas4 CH 4052 Basel",
+     "wahvung Bcueg",
+     "Wahung Aquco Che 87 438 31",
+     "ChF 87 438 31",
+     "Annchmncatene"
+    ],
+    "words": [
+     {
+      "text": "Srne ? von 2",
+      "conf": 0.029,
+      "box": [
+       1850,
+       334,
+       2006,
+       375
+      ]
+     },
+     {
+      "text": "80*886 50",
+      "conf": 0.869,
+      "box": [
+       1852,
+       481,
+       2014,
+       533
+      ]
+     },
+     {
+      "text": "Total exkl MWST",
+      "conf": 0.956,
+      "box": [
+       1252,
+       512,
+       1520,
+       567
+      ]
+     },
+     {
+      "text": "6551 81",
+      "conf": 0.814,
+      "box": [
+       1873,
+       532,
+       2013,
+       581
+      ]
+     },
+     {
+      "text": "MWST 8 1096 auf 80*886 50",
+      "conf": 0.717,
+      "box": [
+       1253,
+       554,
+       1679,
+       623
+      ]
+     },
+     {
+      "text": "CHF 87*438.31",
+      "conf": 0.57,
+      "box": [
+       1739,
+       596,
+       2001,
+       657
+      ]
+     },
+     {
+      "text": "Totalbetrag",
+      "conf": 0.996,
+      "box": [
+       1276,
+       634,
+       1485,
+       687
+      ]
+     },
+     {
+      "text": "Zahlbar innert 45 Tagen netto",
+      "conf": 0.86,
+      "box": [
+       416,
+       790,
+       858,
+       852
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grussen",
+      "conf": 0.715,
+      "box": [
+       421,
+       872,
+       791,
+       925
+      ]
+     },
+     {
+      "text": "Garhtssiana M",
+      "conf": 0.062,
+      "box": [
+       1822,
+       1849,
+       2021,
+       1889
+      ]
+     },
+     {
+      "text": "MwST-N",
+      "conf": 0.134,
+      "box": [
+       1481,
+       1875,
+       1620,
+       1914
+      ]
+     },
+     {
+      "text": "Uuo{",
+      "conf": 0.116,
+      "box": [
+       1824,
+       1889,
+       1911,
+       1922
+      ]
+     },
+     {
+      "text": "g",
+      "conf": 0.171,
+      "box": [
+       869,
+       1922,
+       915,
+       1952
+      ]
+     },
+     {
+      "text": "1441(0129 577 9206",
+      "conf": 0.155,
+      "box": [
+       941,
+       1901,
+       1211,
+       1949
+      ]
+     },
+     {
+      "text": "Che 789 595 169",
+      "conf": 0.183,
+      "box": [
+       1485,
+       1902,
+       1704,
+       1945
+      ]
+     },
+     {
+      "text": "Personaldhenstleistungen Schnyder",
+      "conf": 0.093,
+      "box": [
+       467,
+       1928,
+       872,
+       1984
+      ]
+     },
+     {
+      "text": "M4",
+      "conf": 0.062,
+      "box": [
+       945,
+       1953,
+       1002,
+       1981
+      ]
+     },
+     {
+      "text": "ethaurepesonsldenstlesstung",
+      "conf": 0.042,
+      "box": [
+       995,
+       1930,
+       1372,
+       1983
+      ]
+     },
+     {
+      "text": "Luzernensuassr 108",
+      "conf": 0.113,
+      "box": [
+       468,
+       1971,
+       709,
+       2015
+      ]
+     },
+     {
+      "text": "shvoach",
+      "conf": 0.117,
+      "box": [
+       943,
+       1976,
+       1088,
+       2018
+      ]
+     },
+     {
+      "text": "8901 Urcor",
+      "conf": 0.211,
+      "box": [
+       470,
+       2014,
+       618,
+       2046
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.049,
+      "box": [
+       948,
+       2019,
+       983,
+       2046
+      ]
+     },
+     {
+      "text": "personoonstlc",
+      "conf": 0.236,
+      "box": [
+       1048,
+       1999,
+       1250,
+       2043
+      ]
+     },
+     {
+      "text": "snouo",
+      "conf": 0.32,
+      "box": [
+       951,
+       2044,
+       1089,
+       2084
+      ]
+     },
+     {
+      "text": "Kono / Znoaran",
+      "conf": 0.074,
+      "box": [
+       1394,
+       2144,
+       1617,
+       2182
+      ]
+     },
+     {
+      "text": "Zahltei",
+      "conf": 0.515,
+      "box": [
+       914,
+       2172,
+       1041,
+       2215
+      ]
+     },
+     {
+      "text": "Como 2950 0363 4512 5525 2",
+      "conf": 0.426,
+      "box": [
+       1395,
+       2155,
+       1766,
+       2217
+      ]
+     },
+     {
+      "text": "Schnyder AG",
+      "conf": 0.853,
+      "box": [
+       1700,
+       2182,
+       1873,
+       2232
+      ]
+     },
+     {
+      "text": "Emptangsschein",
+      "conf": 0.709,
+      "box": [
+       329,
+       2199,
+       602,
+       2264
+      ]
+     },
+     {
+      "text": "Personatstrasske JO8n9en",
+      "conf": 0.05,
+      "box": [
+       1394,
+       2194,
+       1710,
+       2271
+      ]
+     },
+     {
+      "text": "Luzernerstasse",
+      "conf": 0.743,
+      "box": [
+       1400,
+       2238,
+       1602,
+       2282
+      ]
+     },
+     {
+      "text": "Fono",
+      "conf": 0.253,
+      "box": [
+       335,
+       2275,
+       404,
+       2303
+      ]
+     },
+     {
+      "text": "Cn",
+      "conf": 0.088,
+      "box": [
+       415,
+       2271,
+       495,
+       2296
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.122,
+      "box": [
+       500,
+       2272,
+       528,
+       2287
+      ]
+     },
+     {
+      "text": "5525 2",
+      "conf": 0.825,
+      "box": [
+       607,
+       2278,
+       705,
+       2319
+      ]
+     },
+     {
+      "text": "CH-8902 Uidort",
+      "conf": 0.582,
+      "box": [
+       1400,
+       2266,
+       1604,
+       2314
+      ]
+     },
+     {
+      "text": "Ch93 2950 0363 4512",
+      "conf": 0.274,
+      "box": [
+       330,
+       2285,
+       615,
+       2338
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.447,
+      "box": [
+       761,
+       2305,
+       807,
+       2338
+      ]
+     },
+     {
+      "text": "cersonikd enstlerstungen Schnyder",
+      "conf": 0.27,
+      "box": [
+       332,
+       2305,
+       767,
+       2371
+      ]
+     },
+     {
+      "text": "Zusatthche Intormanonen",
+      "conf": 0.187,
+      "box": [
+       1401,
+       2324,
+       1713,
+       2376
+      ]
+     },
+     {
+      "text": "Luzererstasse 108",
+      "conf": 0.36,
+      "box": [
+       333,
+       2353,
+       592,
+       2404
+      ]
+     },
+     {
+      "text": "Rechnuno 2025-0019",
+      "conf": 0.595,
+      "box": [
+       1404,
+       2358,
+       1673,
+       2409
+      ]
+     },
+     {
+      "text": "CH 8902 Uidon",
+      "conf": 0.34,
+      "box": [
+       335,
+       2389,
+       540,
+       2437
+      ]
+     },
+     {
+      "text": "Zahbes Qurch",
+      "conf": 0.047,
+      "box": [
+       338,
+       2439,
+       495,
+       2479
+      ]
+     },
+     {
+      "text": "Zahloa duch",
+      "conf": 0.202,
+      "box": [
+       1407,
+       2426,
+       1581,
+       2468
+      ]
+     },
+     {
+      "text": "Elsnnore Resench AG",
+      "conf": 0.446,
+      "box": [
+       339,
+       2458,
+       615,
+       2511
+      ]
+     },
+     {
+      "text": "Elsinoie Research AG",
+      "conf": 0.384,
+      "box": [
+       1410,
+       2450,
+       1684,
+       2503
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.768,
+      "box": [
+       342,
+       2501,
+       509,
+       2544
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.536,
+      "box": [
+       1411,
+       2493,
+       1578,
+       2534
+      ]
+     },
+     {
+      "text": "Ch 4052 Bas4",
+      "conf": 0.282,
+      "box": [
+       343,
+       2534,
+       539,
+       2578
+      ]
+     },
+     {
+      "text": "CH 4052 Basel",
+      "conf": 0.226,
+      "box": [
+       1411,
+       2524,
+       1605,
+       2567
+      ]
+     },
+     {
+      "text": "wahvung Bcueg",
+      "conf": 0.152,
+      "box": [
+       939,
+       2761,
+       1142,
+       2798
+      ]
+     },
+     {
+      "text": "Wahung",
+      "conf": 0.282,
+      "box": [
+       356,
+       2809,
+       459,
+       2840
+      ]
+     },
+     {
+      "text": "Aquco",
+      "conf": 0.441,
+      "box": [
+       467,
+       2804,
+       545,
+       2831
+      ]
+     },
+     {
+      "text": "Che",
+      "conf": 0.283,
+      "box": [
+       940,
+       2809,
+       1010,
+       2847
+      ]
+     },
+     {
+      "text": "87 438 31",
+      "conf": 0.484,
+      "box": [
+       1054,
+       2797,
+       1184,
+       2838
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.421,
+      "box": [
+       355,
+       2851,
+       424,
+       2889
+      ]
+     },
+     {
+      "text": "87 438 31",
+      "conf": 0.51,
+      "box": [
+       469,
+       2842,
+       598,
+       2880
+      ]
+     },
+     {
+      "text": "Annchmncatene",
+      "conf": 0.017,
+      "box": [
+       704,
+       2911,
+       862,
+       2949
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

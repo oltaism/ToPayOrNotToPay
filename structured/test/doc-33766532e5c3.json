@@ -1,0 +1,6192 @@
+{
+ "document": {
+  "id": "doc-33766532e5c3",
+  "file": "doc-33766532e5c3.pdf",
+  "type": "invoice",
+  "page_count": 4,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 4,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00015",
+  "issue_date": "2026-05-12",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": null,
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Thaer & Co. KG",
+  "address": {
+   "street": null,
+   "postal_code": "39100",
+   "city": "Bozen",
+   "country": "IT"
+  },
+  "phone": "+39 011 627 0607",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-054.788.898",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "zH Finanzabteilung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "THA-574",
+   "description": "Mobile-Abo Business Unlimited (e)",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "52.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "52.50",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbit/s (e) 330,00",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "8.12",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "330.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN837353",
+     "date": "2026-04-28"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbit/s (e)",
+   "quantity": "6.00",
+   "unit": "Monat",
+   "unit_price": "330.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1980.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN180237",
+     "date": "2026-04-27"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbits (e)",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "330.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "330.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN849739",
+     "date": "2026-05-01"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbits (e)",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "330.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "330.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Thaer & Co. KG Tel 89 011 627 0607 Unternchmens-Nr : CHE 89100 Bozen wwwathaer-coit 2/4 %",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "54788.898",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN248294",
+     "date": "2026-05-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbit/s (e)",
+   "quantity": "6.00",
+   "unit": "Monat",
+   "unit_price": "330.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1980.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN118310",
+     "date": "2026-04-24"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbit/s (e)",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "330.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "330.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN386033",
+     "date": "2026-04-26"
+    }
+   ]
+  },
+  {
+   "line_number": "8",
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbits (e) 330,00",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "8.12",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "330.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN875922",
+     "date": "2026-04-28"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "THA-906",
+   "description": "Glasfaser-Internet 10 Gbit/s (e)",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "330.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "330.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN302070",
+     "date": "2026-04-23"
+    }
+   ]
+  },
+  {
+   "line_number": "10",
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr",
+   "quantity": "1.00",
+   "unit": "pausch.",
+   "unit_price": "110.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "10.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN926802",
+     "date": "2026-04-25"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr 1,00 pausch. 110,00",
+   "quantity": "1",
+   "unit": "l",
+   "unit_price": "8.12",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "110.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN759478",
+     "date": "2026-04-27"
+    }
+   ]
+  },
+  {
+   "line_number": "12",
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr",
+   "quantity": "1.00",
+   "unit": "pausch.",
+   "unit_price": "110.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "10.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN260722",
+     "date": "2026-04-30"
+    }
+   ]
+  },
+  {
+   "line_number": "13",
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr",
+   "quantity": "1.00",
+   "unit": "pausch.",
+   "unit_price": "10.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "10.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN967477",
+     "date": "2026-05-03"
+    }
+   ]
+  },
+  {
+   "line_number": "14",
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr 10,00",
+   "quantity": "1.00",
+   "unit": "pausch.",
+   "unit_price": "8.12",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "10.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN785146",
+     "date": "2026-04-21"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Thaer & CoKC Tel 39 011 627 0607 Unternehmens-Nr : CHE 39100 Bozen WWW.thaer-co it 84 %",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "54788.398",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "15",
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr 110,00",
+   "quantity": "1.00",
+   "unit": "pausch.",
+   "unit_price": "8.12",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "110.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN580525",
+     "date": "2026-04-27"
+    }
+   ]
+  },
+  {
+   "line_number": "16",
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr",
+   "quantity": "1.00",
+   "unit": "pausch.",
+   "unit_price": "110.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "110.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN361958",
+     "date": "2026-04-29"
+    }
+   ]
+  },
+  {
+   "line_number": "17",
+   "product_code": "THA-601",
+   "description": "Aufschaltgebühr",
+   "quantity": "1.00",
+   "unit": "pausch.",
+   "unit_price": "10.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "110.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN384679",
+     "date": "2026-05-03"
+    }
+   ]
+  },
+  {
+   "line_number": "18",
+   "product_code": "THA-152",
+   "description": "Festnetz-Telefonie SIP-Trunk (e) 35,50",
+   "quantity": "3.00",
+   "unit": "Monat",
+   "unit_price": "8.12",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "106.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "877159",
+     "date": "2026-04-26"
+    }
+   ]
+  },
+  {
+   "line_number": "19",
+   "product_code": "THA-152",
+   "description": "Festnetz-Telefonie SIP-Trunk (e)",
+   "quantity": "12.00",
+   "unit": "Monat",
+   "unit_price": "35.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "426.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN177503",
+     "date": "2026-04-26"
+    }
+   ]
+  },
+  {
+   "line_number": "20",
+   "product_code": "THA-152",
+   "description": "Festnetz-Telefonie SIP-Trunk (e) 35,50",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "8.12",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "35.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "215455",
+     "date": "2026-04-30"
+    }
+   ]
+  },
+  {
+   "line_number": "21",
+   "product_code": "THA-152",
+   "description": "Festnetz-Telefonie SIP-Trunk (e)",
+   "quantity": "6.00",
+   "unit": "Monat",
+   "unit_price": "35.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "213.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN268482",
+     "date": "2026-04-21"
+    }
+   ]
+  },
+  {
+   "line_number": "22",
+   "product_code": "THA-152",
+   "description": "Festnetz-Telefonie SIP-Trunk (e)",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "35.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "35.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN439020",
+     "date": "2026-04-25"
+    }
+   ]
+  },
+  {
+   "line_number": "23",
+   "product_code": "THA-152",
+   "description": "Festnetz-Telefonie SIP-Trunk (e)",
+   "quantity": "1.00",
+   "unit": "Monat",
+   "unit_price": "35.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "35.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN564002",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "24",
+   "product_code": "THA-152",
+   "description": "Festnetz-Telefonie SIP-Trunk (e)",
+   "quantity": "3.00",
+   "unit": "Monat",
+   "unit_price": "35.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "106.50",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Thaer & CoKG Tel 39 011 627 0607 Unternchmens-Nr : CHE Riutner Straße43 E buchhaltung@thaer-coit) REANr. XY-853082 39100 Bozen Wwwthaer-coil MwSt %",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "54788.398",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "DN110546",
+     "date": "2026-04-25"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "7831.00",
+   "tax_amount": "634.31"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "634.31",
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": "AEEIITMI",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen berechnen wir Ihnen:",
+   "page": 1,
+   "bbox": [
+    162,
+    1295,
+    1084,
+    1350
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "REA-Nr. XY-353082",
+   "page": 2,
+   "bbox": [
+    1596,
+    2646,
+    1873,
+    2682
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MwSt % Bemessungsgrundlage MwSt-Betrag",
+   "page": 4,
+   "bbox": [
+    172,
+    570,
+    921,
+    624
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel 89 011 627 0607",
+   "page": 4,
+   "bbox": [
+    489,
+    2618,
+    778,
+    2649
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "REA-Nr XY-353082",
+   "page": 4,
+   "bbox": [
+    1584,
+    2653,
+    1862,
+    2689
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-054.788.898 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 8.12 = 8.12, the line shows 330.00",
+    "candidates": [
+     "330.00",
+     "8.12"
+    ]
+   },
+   {
+    "field": "line_items[8].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 8.12 = 8.12, the line shows 330.00",
+    "candidates": [
+     "330.00",
+     "8.12"
+    ]
+   },
+   {
+    "field": "line_items[10].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 110.00 = 110.00, the line shows 10.00",
+    "candidates": [
+     "10.00",
+     "110.00"
+    ]
+   },
+   {
+    "field": "line_items[11].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1 x 8.12 = 8.12, the line shows 110.00",
+    "candidates": [
+     "110.00",
+     "8.12"
+    ]
+   },
+   {
+    "field": "line_items[12].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 110.00 = 110.00, the line shows 10.00",
+    "candidates": [
+     "10.00",
+     "110.00"
+    ]
+   },
+   {
+    "field": "line_items[14].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 8.12 = 8.12, the line shows 10.00",
+    "candidates": [
+     "10.00",
+     "8.12"
+    ]
+   },
+   {
+    "field": "line_items[16].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 8.12 = 8.12, the line shows 110.00",
+    "candidates": [
+     "110.00",
+     "8.12"
+    ]
+   },
+   {
+    "field": "line_items[18].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 10.00 = 10.00, the line shows 110.00",
+    "candidates": [
+     "110.00",
+     "10.00"
+    ]
+   },
+   {
+    "field": "line_items[19].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "3.00 x 8.12 = 24.36, the line shows 106.50",
+    "candidates": [
+     "106.50",
+     "24.36"
+    ]
+   },
+   {
+    "field": "line_items[21].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "1.00 x 8.12 = 8.12, the line shows 35.50",
+    "candidates": [
+     "35.50",
+     "8.12"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1059,
+    696,
+    1451,
+    738
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1054,
+    743,
+    1407,
+    799
+   ],
+   "raw_text": "zH Finanzabteilung",
+   "normalized_value": "zH Finanzabteilung",
+   "confidence": 0.963,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1059,
+    803,
+    1282,
+    841
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.988,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1059,
+    855,
+    1254,
+    896
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1059,
+    855,
+    1254,
+    896
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1059,
+    908,
+    1209,
+    946
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    162,
+    764,
+    722,
+    814
+   ],
+   "raw_text": "Rechnungs-Nr. 00015",
+   "normalized_value": "00015",
+   "confidence": 0.949,
+   "extraction_method": "label_value ('rechnungs-nr')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1569,
+    1047,
+    1908,
+    1091
+   ],
+   "raw_text": "Bozen, 12/05/2026",
+   "normalized_value": "2026-05-12",
+   "confidence": 0.779,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    282,
+    267,
+    623,
+    322
+   ],
+   "raw_text": "Thaer & Co. KG",
+   "normalized_value": "Thaer & Co. KG",
+   "confidence": 0.971,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    284,
+    380,
+    494,
+    418
+   ],
+   "raw_text": "39100 Bozen",
+   "normalized_value": "39100",
+   "confidence": 0.898,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    284,
+    380,
+    494,
+    418
+   ],
+   "raw_text": "39100 Bozen",
+   "normalized_value": "Bozen",
+   "confidence": 0.898,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    282,
+    428,
+    393,
+    466
+   ],
+   "raw_text": "Italien",
+   "normalized_value": "IT",
+   "confidence": 0.979,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    161,
+    526,
+    1242,
+    571
+   ],
+   "raw_text": "Tel. +39 011 627 0607",
+   "normalized_value": "+39 011 627 0607",
+   "confidence": 0.583,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    982,
+    2609,
+    1509,
+    2640
+   ],
+   "raw_text": "CHE-054.788.898",
+   "normalized_value": "CHE-054.788.898",
+   "confidence": 0.449,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    184,
+    1885,
+    769,
+    1924
+   ],
+   "raw_text": "28/04/2026 Lieferschein-Nr. DN 837353",
+   "normalized_value": {
+    "number": "DN837353",
+    "date": "2026-04-28"
+   },
+   "confidence": 0.778,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    185,
+    2107,
+    765,
+    2144
+   ],
+   "raw_text": "27/04/2026 Lieferschein-Nr.DN 180237",
+   "normalized_value": {
+    "number": "DN180237",
+    "date": "2026-04-27"
+   },
+   "confidence": 0.804,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    186,
+    2325,
+    773,
+    2365
+   ],
+   "raw_text": "01/05/2026 Lieferschein-Nr. DN 849739",
+   "normalized_value": {
+    "number": "DN849739",
+    "date": "2026-05-01"
+   },
+   "confidence": 0.715,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    188,
+    406,
+    777,
+    448
+   ],
+   "raw_text": "03/05/2026 Lieferschein-Nr. DN 248294",
+   "normalized_value": {
+    "number": "DN248294",
+    "date": "2026-05-03"
+   },
+   "confidence": 0.912,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    185,
+    632,
+    763,
+    670
+   ],
+   "raw_text": "24/04/2026 Lieferschein-Nr.DN 118310",
+   "normalized_value": {
+    "number": "DN118310",
+    "date": "2026-04-24"
+   },
+   "confidence": 0.725,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    184,
+    851,
+    777,
+    889
+   ],
+   "raw_text": "26/04/2026 Lieferschein-Nr.DN 386033",
+   "normalized_value": {
+    "number": "DN386033",
+    "date": "2026-04-26"
+   },
+   "confidence": 0.916,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    182,
+    1072,
+    768,
+    1110
+   ],
+   "raw_text": "28/04/2026 Lieferschein-Nr. DN 875922",
+   "normalized_value": {
+    "number": "DN875922",
+    "date": "2026-04-28"
+   },
+   "confidence": 0.752,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    182,
+    1291,
+    775,
+    1330
+   ],
+   "raw_text": "23/04/2026 - Lieferschein-Nr: DN 302070",
+   "normalized_value": {
+    "number": "DN302070",
+    "date": "2026-04-23"
+   },
+   "confidence": 0.537,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[10].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    179,
+    1513,
+    772,
+    1551
+   ],
+   "raw_text": "25/04/2026 Lieferschein-Nr. DN 926802",
+   "normalized_value": {
+    "number": "DN926802",
+    "date": "2026-04-25"
+   },
+   "confidence": 0.676,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    178,
+    1734,
+    756,
+    1771
+   ],
+   "raw_text": "27/04/2026 Lieferschein-Nr. DN 759478",
+   "normalized_value": {
+    "number": "DN759478",
+    "date": "2026-04-27"
+   },
+   "confidence": 0.619,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[12].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    177,
+    1953,
+    768,
+    1992
+   ],
+   "raw_text": "30/04/2026 . Lieferschein-Nr. DN 260722",
+   "normalized_value": {
+    "number": "DN260722",
+    "date": "2026-04-30"
+   },
+   "confidence": 0.592,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    176,
+    2175,
+    758,
+    2210
+   ],
+   "raw_text": "03/05/2026 Lieferschein-Nr DN 967477",
+   "normalized_value": {
+    "number": "DN967477",
+    "date": "2026-05-03"
+   },
+   "confidence": 0.893,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    172,
+    2395,
+    749,
+    2433
+   ],
+   "raw_text": "21/04/2026 Lieferschein-Nr. DN 785146",
+   "normalized_value": {
+    "number": "DN785146",
+    "date": "2026-04-21"
+   },
+   "confidence": 0.732,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    199,
+    530,
+    781,
+    569
+   ],
+   "raw_text": "27/04/2026 Lieferschein-Nr. DN 580525",
+   "normalized_value": {
+    "number": "DN580525",
+    "date": "2026-04-27"
+   },
+   "confidence": 0.679,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[17].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    195,
+    748,
+    780,
+    791
+   ],
+   "raw_text": "29/04/2026 Lieferschein-Nr.DN 361958",
+   "normalized_value": {
+    "number": "DN361958",
+    "date": "2026-04-29"
+   },
+   "confidence": 0.916,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[18].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    194,
+    971,
+    781,
+    1010
+   ],
+   "raw_text": "03/05/2026 Lieferschein-Nr. DN 384679",
+   "normalized_value": {
+    "number": "DN384679",
+    "date": "2026-05-03"
+   },
+   "confidence": 0.684,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[19].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    191,
+    1191,
+    769,
+    1228
+   ],
+   "raw_text": "26/04/2026 Licferschein-Nr DN 877159",
+   "normalized_value": {
+    "number": "877159",
+    "date": "2026-04-26"
+   },
+   "confidence": 0.552,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[20].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    188,
+    1410,
+    770,
+    1451
+   ],
+   "raw_text": "26/04/2026 Lieferschein-Nr. DN 177503",
+   "normalized_value": {
+    "number": "DN177503",
+    "date": "2026-04-26"
+   },
+   "confidence": 0.815,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[21].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    186,
+    1632,
+    770,
+    1672
+   ],
+   "raw_text": "30/04/2026 Lieferschein-Nr, DN 215455",
+   "normalized_value": {
+    "number": "215455",
+    "date": "2026-04-30"
+   },
+   "confidence": 0.663,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[22].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    184,
+    1852,
+    768,
+    1894
+   ],
+   "raw_text": "21/04/2026 . Lieferschein-Nr. DN 268482",
+   "normalized_value": {
+    "number": "DN268482",
+    "date": "2026-04-21"
+   },
+   "confidence": 0.686,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[23].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    182,
+    2073,
+    775,
+    2113
+   ],
+   "raw_text": "25/04/2026 Lieferschein-Nr. DN 439020",
+   "normalized_value": {
+    "number": "DN439020",
+    "date": "2026-04-25"
+   },
+   "confidence": 0.907,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[24].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    180,
+    2296,
+    777,
+    2335
+   ],
+   "raw_text": "80/04/2026 Lieferschein-Nr.DN 564002",
+   "normalized_value": {
+    "number": "DN564002",
+    "date": null
+   },
+   "confidence": 0.555,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[26].dispatch_notes[0]",
+   "page": 4,
+   "bbox": [
+    169,
+    421,
+    749,
+    457
+   ],
+   "raw_text": "25/04/2026 Lieferschein-Nr.DN 110546",
+   "normalized_value": {
+    "number": "DN110546",
+    "date": "2026-04-25"
+   },
+   "confidence": 0.747,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1892,
+    1656
+   ],
+   "raw_text": "Mobile-Abo Business Unlimited 1,00 Monat(e) 52,50 8,1% 52,50",
+   "normalized_value": "1.00",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1892,
+    1656
+   ],
+   "raw_text": "Mobile-Abo Business Unlimited 1,00 Monat(e) 52,50 8,1% 52,50",
+   "normalized_value": "52.50",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1892,
+    1656
+   ],
+   "raw_text": "Mobile-Abo Business Unlimited 1,00 Monat(e) 52,50 8,1% 52,50",
+   "normalized_value": "52.50",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    362,
+    1609,
+    1892,
+    1656
+   ],
+   "raw_text": "Mobile-Abo Business Unlimited 1,00 Monat(e) 52,50 8,1% 52,50",
+   "normalized_value": "Mobile-Abo Business Unlimited (e)",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    185,
+    1744,
+    1893,
+    1794
+   ],
+   "raw_text": "2 Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "1.00",
+   "confidence": 0.522,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    185,
+    1744,
+    1893,
+    1794
+   ],
+   "raw_text": "2 Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "8.12",
+   "confidence": 0.522,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    185,
+    1744,
+    1893,
+    1794
+   ],
+   "raw_text": "2 Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.522,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    185,
+    1744,
+    1893,
+    1794
+   ],
+   "raw_text": "2 Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbit/s (e) 330,00",
+   "confidence": 0.522,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    187,
+    1968,
+    1894,
+    2013
+   ],
+   "raw_text": "3 Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "6.00",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    187,
+    1968,
+    1894,
+    2013
+   ],
+   "raw_text": "3 Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "330.00",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    187,
+    1968,
+    1894,
+    2013
+   ],
+   "raw_text": "3 Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "1980.00",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    187,
+    1968,
+    1894,
+    2013
+   ],
+   "raw_text": "3 Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbit/s (e)",
+   "confidence": 0.67,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    364,
+    2190,
+    1894,
+    2234
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "1.00",
+   "confidence": 0.83,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    364,
+    2190,
+    1894,
+    2234
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.83,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    364,
+    2190,
+    1894,
+    2234
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.83,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    364,
+    2190,
+    1894,
+    2234
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbits (e)",
+   "confidence": 0.83,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    189,
+    2409,
+    1894,
+    2456
+   ],
+   "raw_text": "5 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "1.00",
+   "confidence": 0.736,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    189,
+    2409,
+    1894,
+    2456
+   ],
+   "raw_text": "5 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.736,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    189,
+    2409,
+    1894,
+    2456
+   ],
+   "raw_text": "5 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.736,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    189,
+    2409,
+    1894,
+    2456
+   ],
+   "raw_text": "5 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbits (e)",
+   "confidence": 0.736,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    170,
+    2606,
+    1914,
+    2648
+   ],
+   "raw_text": "Thaer & Co. KG Tel 89 011 627 0607 Unternchmens-Nr : CHE-054.788.898 SL-Nr 1171807420878",
+   "normalized_value": "54788.898",
+   "confidence": 0.421,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    170,
+    2606,
+    1914,
+    2648
+   ],
+   "raw_text": "Thaer & Co. KG Tel 89 011 627 0607 Unternchmens-Nr : CHE-054.788.898 SL-Nr 1171807420878",
+   "normalized_value": "Thaer & Co. KG Tel 89 011 627 0607 Unternchmens-Nr : CHE 89100 Bozen wwwathaer-coit 2/4 %",
+   "confidence": 0.421,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 2,
+   "bbox": [
+    364,
+    495,
+    1894,
+    551
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "6.00",
+   "confidence": 0.601,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 2,
+   "bbox": [
+    364,
+    495,
+    1894,
+    551
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "330.00",
+   "confidence": 0.601,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 2,
+   "bbox": [
+    364,
+    495,
+    1894,
+    551
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "1980.00",
+   "confidence": 0.601,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 2,
+   "bbox": [
+    364,
+    495,
+    1894,
+    551
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbit/s (e)",
+   "confidence": 0.601,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 2,
+   "bbox": [
+    363,
+    713,
+    1894,
+    773
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "1.00",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 2,
+   "bbox": [
+    363,
+    713,
+    1894,
+    773
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 2,
+   "bbox": [
+    363,
+    713,
+    1894,
+    773
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 2,
+   "bbox": [
+    363,
+    713,
+    1894,
+    773
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbit/s (e)",
+   "confidence": 0.672,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 2,
+   "bbox": [
+    185,
+    937,
+    1893,
+    994
+   ],
+   "raw_text": "8 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "1.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 2,
+   "bbox": [
+    185,
+    937,
+    1893,
+    994
+   ],
+   "raw_text": "8 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "8.12",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 2,
+   "bbox": [
+    185,
+    937,
+    1893,
+    994
+   ],
+   "raw_text": "8 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 2,
+   "bbox": [
+    185,
+    937,
+    1893,
+    994
+   ],
+   "raw_text": "8 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,12 330,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbits (e) 330,00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 2,
+   "bbox": [
+    360,
+    1157,
+    1891,
+    1213
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "1.00",
+   "confidence": 0.744,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 2,
+   "bbox": [
+    360,
+    1157,
+    1891,
+    1213
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.744,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 2,
+   "bbox": [
+    360,
+    1157,
+    1891,
+    1213
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "330.00",
+   "confidence": 0.744,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 2,
+   "bbox": [
+    360,
+    1157,
+    1891,
+    1213
+   ],
+   "raw_text": "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+   "normalized_value": "Glasfaser-Internet 10 Gbit/s (e)",
+   "confidence": 0.744,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].quantity",
+   "page": 2,
+   "bbox": [
+    182,
+    1377,
+    1889,
+    1435
+   ],
+   "raw_text": "10 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "1.00",
+   "confidence": 0.437,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 2,
+   "bbox": [
+    182,
+    1377,
+    1889,
+    1435
+   ],
+   "raw_text": "10 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "110.00",
+   "confidence": 0.437,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 2,
+   "bbox": [
+    182,
+    1377,
+    1889,
+    1435
+   ],
+   "raw_text": "10 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "10.00",
+   "confidence": 0.437,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 2,
+   "bbox": [
+    182,
+    1377,
+    1889,
+    1435
+   ],
+   "raw_text": "10 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "Aufschaltgebühr",
+   "confidence": 0.437,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    180,
+    1596,
+    1887,
+    1654
+   ],
+   "raw_text": "1l Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "1",
+   "confidence": 0.462,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    180,
+    1596,
+    1887,
+    1654
+   ],
+   "raw_text": "1l Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "8.12",
+   "confidence": 0.462,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    180,
+    1596,
+    1887,
+    1654
+   ],
+   "raw_text": "1l Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "110.00",
+   "confidence": 0.462,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    180,
+    1596,
+    1887,
+    1654
+   ],
+   "raw_text": "1l Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "Aufschaltgebühr 1,00 pausch. 110,00",
+   "confidence": 0.462,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    177,
+    1818,
+    1885,
+    1876
+   ],
+   "raw_text": "12 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "1.00",
+   "confidence": 0.724,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    177,
+    1818,
+    1885,
+    1876
+   ],
+   "raw_text": "12 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "110.00",
+   "confidence": 0.724,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    177,
+    1818,
+    1885,
+    1876
+   ],
+   "raw_text": "12 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "10.00",
+   "confidence": 0.724,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    177,
+    1818,
+    1885,
+    1876
+   ],
+   "raw_text": "12 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+   "normalized_value": "Aufschaltgebühr",
+   "confidence": 0.724,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 2,
+   "bbox": [
+    175,
+    2037,
+    1885,
+    2095
+   ],
+   "raw_text": "13 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 10,00",
+   "normalized_value": "1.00",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    175,
+    2037,
+    1885,
+    2095
+   ],
+   "raw_text": "13 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 10,00",
+   "normalized_value": "10.00",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    175,
+    2037,
+    1885,
+    2095
+   ],
+   "raw_text": "13 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 10,00",
+   "normalized_value": "10.00",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    175,
+    2037,
+    1885,
+    2095
+   ],
+   "raw_text": "13 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 10,00",
+   "normalized_value": "Aufschaltgebühr",
+   "confidence": 0.706,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 2,
+   "bbox": [
+    176,
+    2259,
+    1883,
+    2317
+   ],
+   "raw_text": "14 Aufschaltgebühr 1,00 pausch. 10,00 8,12 10,00",
+   "normalized_value": "1.00",
+   "confidence": 0.572,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    176,
+    2259,
+    1883,
+    2317
+   ],
+   "raw_text": "14 Aufschaltgebühr 1,00 pausch. 10,00 8,12 10,00",
+   "normalized_value": "8.12",
+   "confidence": 0.572,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    176,
+    2259,
+    1883,
+    2317
+   ],
+   "raw_text": "14 Aufschaltgebühr 1,00 pausch. 10,00 8,12 10,00",
+   "normalized_value": "10.00",
+   "confidence": 0.572,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    176,
+    2259,
+    1883,
+    2317
+   ],
+   "raw_text": "14 Aufschaltgebühr 1,00 pausch. 10,00 8,12 10,00",
+   "normalized_value": "Aufschaltgebühr 10,00",
+   "confidence": 0.572,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    157,
+    2605,
+    1898,
+    2647
+   ],
+   "raw_text": "Thaer & CoKC Tel 39 011 627 0607 Unternehmens-Nr : CHE-054.788.398 SL-Nr.117307420878",
+   "normalized_value": "54788.398",
+   "confidence": 0.436,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    157,
+    2605,
+    1898,
+    2647
+   ],
+   "raw_text": "Thaer & CoKC Tel 39 011 627 0607 Unternehmens-Nr : CHE-054.788.398 SL-Nr.117307420878",
+   "normalized_value": "Thaer & CoKC Tel 39 011 627 0607 Unternehmens-Nr : CHE 39100 Bozen WWW.thaer-co it 84 %",
+   "confidence": 0.436,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].quantity",
+   "page": 3,
+   "bbox": [
+    198,
+    392,
+    1905,
+    453
+   ],
+   "raw_text": "15 Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "1.00",
+   "confidence": 0.542,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 3,
+   "bbox": [
+    198,
+    392,
+    1905,
+    453
+   ],
+   "raw_text": "15 Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "8.12",
+   "confidence": 0.542,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 3,
+   "bbox": [
+    198,
+    392,
+    1905,
+    453
+   ],
+   "raw_text": "15 Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "110.00",
+   "confidence": 0.542,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 3,
+   "bbox": [
+    198,
+    392,
+    1905,
+    453
+   ],
+   "raw_text": "15 Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+   "normalized_value": "Aufschaltgebühr 110,00",
+   "confidence": 0.542,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].quantity",
+   "page": 3,
+   "bbox": [
+    195,
+    613,
+    1903,
+    674
+   ],
+   "raw_text": "16 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 110,00",
+   "normalized_value": "1.00",
+   "confidence": 0.603,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].unit_price",
+   "page": 3,
+   "bbox": [
+    195,
+    613,
+    1903,
+    674
+   ],
+   "raw_text": "16 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 110,00",
+   "normalized_value": "110.00",
+   "confidence": 0.603,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].net_amount",
+   "page": 3,
+   "bbox": [
+    195,
+    613,
+    1903,
+    674
+   ],
+   "raw_text": "16 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 110,00",
+   "normalized_value": "110.00",
+   "confidence": 0.603,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].description",
+   "page": 3,
+   "bbox": [
+    195,
+    613,
+    1903,
+    674
+   ],
+   "raw_text": "16 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 110,00",
+   "normalized_value": "Aufschaltgebühr",
+   "confidence": 0.603,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].quantity",
+   "page": 3,
+   "bbox": [
+    193,
+    833,
+    1901,
+    893
+   ],
+   "raw_text": "17 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 110,00",
+   "normalized_value": "1.00",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].unit_price",
+   "page": 3,
+   "bbox": [
+    193,
+    833,
+    1901,
+    893
+   ],
+   "raw_text": "17 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 110,00",
+   "normalized_value": "10.00",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].net_amount",
+   "page": 3,
+   "bbox": [
+    193,
+    833,
+    1901,
+    893
+   ],
+   "raw_text": "17 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 110,00",
+   "normalized_value": "110.00",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].description",
+   "page": 3,
+   "bbox": [
+    193,
+    833,
+    1901,
+    893
+   ],
+   "raw_text": "17 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 110,00",
+   "normalized_value": "Aufschaltgebühr",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].quantity",
+   "page": 3,
+   "bbox": [
+    191,
+    1056,
+    1901,
+    1115
+   ],
+   "raw_text": "18 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,12 106,50",
+   "normalized_value": "3.00",
+   "confidence": 0.387,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].unit_price",
+   "page": 3,
+   "bbox": [
+    191,
+    1056,
+    1901,
+    1115
+   ],
+   "raw_text": "18 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,12 106,50",
+   "normalized_value": "8.12",
+   "confidence": 0.387,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].net_amount",
+   "page": 3,
+   "bbox": [
+    191,
+    1056,
+    1901,
+    1115
+   ],
+   "raw_text": "18 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,12 106,50",
+   "normalized_value": "106.50",
+   "confidence": 0.387,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].description",
+   "page": 3,
+   "bbox": [
+    191,
+    1056,
+    1901,
+    1115
+   ],
+   "raw_text": "18 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,12 106,50",
+   "normalized_value": "Festnetz-Telefonie SIP-Trunk (e) 35,50",
+   "confidence": 0.387,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].quantity",
+   "page": 3,
+   "bbox": [
+    191,
+    1276,
+    1899,
+    1337
+   ],
+   "raw_text": "19 Festnetz-Telefonie SIP-Trunk 12,00 Monat(e) 35,50 8,1% 426,00",
+   "normalized_value": "12.00",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].unit_price",
+   "page": 3,
+   "bbox": [
+    191,
+    1276,
+    1899,
+    1337
+   ],
+   "raw_text": "19 Festnetz-Telefonie SIP-Trunk 12,00 Monat(e) 35,50 8,1% 426,00",
+   "normalized_value": "35.50",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].net_amount",
+   "page": 3,
+   "bbox": [
+    191,
+    1276,
+    1899,
+    1337
+   ],
+   "raw_text": "19 Festnetz-Telefonie SIP-Trunk 12,00 Monat(e) 35,50 8,1% 426,00",
+   "normalized_value": "426.00",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].description",
+   "page": 3,
+   "bbox": [
+    191,
+    1276,
+    1899,
+    1337
+   ],
+   "raw_text": "19 Festnetz-Telefonie SIP-Trunk 12,00 Monat(e) 35,50 8,1% 426,00",
+   "normalized_value": "Festnetz-Telefonie SIP-Trunk (e)",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].quantity",
+   "page": 3,
+   "bbox": [
+    188,
+    1496,
+    1896,
+    1556
+   ],
+   "raw_text": "20 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,12 35,50",
+   "normalized_value": "1.00",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].unit_price",
+   "page": 3,
+   "bbox": [
+    188,
+    1496,
+    1896,
+    1556
+   ],
+   "raw_text": "20 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,12 35,50",
+   "normalized_value": "8.12",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].net_amount",
+   "page": 3,
+   "bbox": [
+    188,
+    1496,
+    1896,
+    1556
+   ],
+   "raw_text": "20 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,12 35,50",
+   "normalized_value": "35.50",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].description",
+   "page": 3,
+   "bbox": [
+    188,
+    1496,
+    1896,
+    1556
+   ],
+   "raw_text": "20 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,12 35,50",
+   "normalized_value": "Festnetz-Telefonie SIP-Trunk (e) 35,50",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].quantity",
+   "page": 3,
+   "bbox": [
+    186,
+    1717,
+    1894,
+    1776
+   ],
+   "raw_text": "21 Festnetz-Telefonie SIP-Trunk 6,00 Monat(e) 35,50 8,1% 213,00",
+   "normalized_value": "6.00",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].unit_price",
+   "page": 3,
+   "bbox": [
+    186,
+    1717,
+    1894,
+    1776
+   ],
+   "raw_text": "21 Festnetz-Telefonie SIP-Trunk 6,00 Monat(e) 35,50 8,1% 213,00",
+   "normalized_value": "35.50",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].net_amount",
+   "page": 3,
+   "bbox": [
+    186,
+    1717,
+    1894,
+    1776
+   ],
+   "raw_text": "21 Festnetz-Telefonie SIP-Trunk 6,00 Monat(e) 35,50 8,1% 213,00",
+   "normalized_value": "213.00",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].description",
+   "page": 3,
+   "bbox": [
+    186,
+    1717,
+    1894,
+    1776
+   ],
+   "raw_text": "21 Festnetz-Telefonie SIP-Trunk 6,00 Monat(e) 35,50 8,1% 213,00",
+   "normalized_value": "Festnetz-Telefonie SIP-Trunk (e)",
+   "confidence": 0.486,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].quantity",
+   "page": 3,
+   "bbox": [
+    184,
+    1938,
+    1892,
+    1997
+   ],
+   "raw_text": "22 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "1.00",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].unit_price",
+   "page": 3,
+   "bbox": [
+    184,
+    1938,
+    1892,
+    1997
+   ],
+   "raw_text": "22 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "35.50",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].net_amount",
+   "page": 3,
+   "bbox": [
+    184,
+    1938,
+    1892,
+    1997
+   ],
+   "raw_text": "22 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "35.50",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].description",
+   "page": 3,
+   "bbox": [
+    184,
+    1938,
+    1892,
+    1997
+   ],
+   "raw_text": "22 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "Festnetz-Telefonie SIP-Trunk (e)",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].quantity",
+   "page": 3,
+   "bbox": [
+    182,
+    2159,
+    1891,
+    2221
+   ],
+   "raw_text": "23 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "1.00",
+   "confidence": 0.6,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].unit_price",
+   "page": 3,
+   "bbox": [
+    182,
+    2159,
+    1891,
+    2221
+   ],
+   "raw_text": "23 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "35.50",
+   "confidence": 0.6,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].net_amount",
+   "page": 3,
+   "bbox": [
+    182,
+    2159,
+    1891,
+    2221
+   ],
+   "raw_text": "23 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "35.50",
+   "confidence": 0.6,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].description",
+   "page": 3,
+   "bbox": [
+    182,
+    2159,
+    1891,
+    2221
+   ],
+   "raw_text": "23 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+   "normalized_value": "Festnetz-Telefonie SIP-Trunk (e)",
+   "confidence": 0.6,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[25].quantity",
+   "page": 3,
+   "bbox": [
+    179,
+    2380,
+    1887,
+    2440
+   ],
+   "raw_text": "24 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,1% 106,50",
+   "normalized_value": "3.00",
+   "confidence": 0.454,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[25].unit_price",
+   "page": 3,
+   "bbox": [
+    179,
+    2380,
+    1887,
+    2440
+   ],
+   "raw_text": "24 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,1% 106,50",
+   "normalized_value": "35.50",
+   "confidence": 0.454,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[25].net_amount",
+   "page": 3,
+   "bbox": [
+    179,
+    2380,
+    1887,
+    2440
+   ],
+   "raw_text": "24 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,1% 106,50",
+   "normalized_value": "106.50",
+   "confidence": 0.454,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[25].description",
+   "page": 3,
+   "bbox": [
+    179,
+    2380,
+    1887,
+    2440
+   ],
+   "raw_text": "24 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,1% 106,50",
+   "normalized_value": "Festnetz-Telefonie SIP-Trunk (e)",
+   "confidence": 0.454,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[26].net_amount",
+   "page": 3,
+   "bbox": [
+    160,
+    2583,
+    1903,
+    2636
+   ],
+   "raw_text": "Thaer & CoKG Tel 39 011 627 0607 Unternchmens-Nr : CHE-054.788.398 St.-Nr; 1T71307420878",
+   "normalized_value": "54788.398",
+   "confidence": 0.458,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[26].description",
+   "page": 3,
+   "bbox": [
+    160,
+    2583,
+    1903,
+    2636
+   ],
+   "raw_text": "Thaer & CoKG Tel 39 011 627 0607 Unternchmens-Nr : CHE-054.788.398 St.-Nr; 1T71307420878",
+   "normalized_value": "Thaer & CoKG Tel 39 011 627 0607 Unternchmens-Nr : CHE Riutner Straße43 E buchhaltung@thaer-coit) REANr. XY-853082 39100 Bozen Wwwthaer-coil MwSt %",
+   "confidence": 0.458,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 4,
+   "bbox": [
+    230,
+    631,
+    917,
+    673
+   ],
+   "raw_text": "8,1% 7.831,00 634,31",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "7831.00",
+    "tax_amount": "634.31"
+   },
+   "confidence": 0.7,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 4,
+   "bbox": [
+    150,
+    1102,
+    494,
+    1145
+   ],
+   "raw_text": "SWIFT: AEEIITMI",
+   "normalized_value": "AEEIITMI",
+   "confidence": 0.948,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 4,
+   "bbox": [
+    172,
+    570,
+    921,
+    673
+   ],
+   "raw_text": "MwSt % Bemessungsgrundlage MwSt-Betrag 634,31",
+   "normalized_value": "634.31",
+   "confidence": 0.656,
+   "extraction_method": "label_value ('mwst-betrag')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-33766532e5c3.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 34
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 34
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 35
+   },
+   {
+    "page": 4,
+    "source": "ocr",
+    "rows": 17
+   }
+  ],
+  "unassigned_segments": 50
+ },
+ "raw_ocr": {
+  "id": "doc-33766532e5c3",
+  "file": "doc-33766532e5c3.pdf",
+  "n_pages": 4,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "14",
+     "Thaer & Co. KG",
+     "TC Rittner Straße; 43",
+     "39100 Bozen",
+     "Italien",
+     "Tel. +39 011 627 0607 E buchhaltung@thaer-coit WwWthaer-coil",
+     "Fälligkeitsdatum 11/06/2026 Elsinore Research AG",
+     "Rechnungs-Nr. 00015 zH Finanzabteilung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Bozen, 12/05/2026",
+     "Rechnung",
+     "Für die erbrachten Leistungen berechnen wir Ihnen:",
+     "Kontakt T. Kerschbaumer",
+     "MwSt",
+     "Position Bezeichnung Menge Stückpreis Total",
+     "%",
+     "Mobile-Abo Business Unlimited 1,00 Monat(e) 52,50 8,1% 52,50",
+     "THA-574",
+     "2 Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,12 330,00",
+     "THA-906",
+     "28/04/2026 Lieferschein-Nr. DN 837353",
+     "3 Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+     "THA-906",
+     "27/04/2026 Lieferschein-Nr.DN 180237",
+     "Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+     "THA-906",
+     "01/05/2026 Lieferschein-Nr. DN 849739",
+     "5 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,1% 330,00",
+     "THA-906",
+     "Thaer & Co. KG Tel 89 011 627 0607 Unternchmens-Nr : CHE-054.788.898 SL-Nr 1171807420878",
+     "Riutner Suraße, 43 Ebuchhaltung@thaer-co_it RFA-Nr. XY-358082",
+     "89100 Bozen wwwathaer-coit"
+    ],
+    "words": [
+     {
+      "text": "14",
+      "conf": 0.302,
+      "box": [
+       1855,
+       112,
+       1898,
+       139
+      ]
+     },
+     {
+      "text": "Thaer & Co. KG",
+      "conf": 0.971,
+      "box": [
+       282,
+       267,
+       623,
+       322
+      ]
+     },
+     {
+      "text": "TC",
+      "conf": 0.846,
+      "box": [
+       177,
+       335,
+       236,
+       377
+      ]
+     },
+     {
+      "text": "Rittner Straße; 43",
+      "conf": 0.917,
+      "box": [
+       284,
+       330,
+       567,
+       373
+      ]
+     },
+     {
+      "text": "39100 Bozen",
+      "conf": 0.898,
+      "box": [
+       284,
+       380,
+       494,
+       418
+      ]
+     },
+     {
+      "text": "Italien",
+      "conf": 0.979,
+      "box": [
+       282,
+       428,
+       393,
+       466
+      ]
+     },
+     {
+      "text": "Tel. +39 011 627 0607",
+      "conf": 0.74,
+      "box": [
+       161,
+       529,
+       498,
+       567
+      ]
+     },
+     {
+      "text": "E buchhaltung@thaer-coit",
+      "conf": 0.877,
+      "box": [
+       529,
+       526,
+       957,
+       571
+      ]
+     },
+     {
+      "text": "WwWthaer-coil",
+      "conf": 0.583,
+      "box": [
+       989,
+       527,
+       1242,
+       559
+      ]
+     },
+     {
+      "text": "Fälligkeitsdatum",
+      "conf": 0.999,
+      "box": [
+       160,
+       704,
+       486,
+       755
+      ]
+     },
+     {
+      "text": "11/06/2026",
+      "conf": 0.996,
+      "box": [
+       515,
+       701,
+       722,
+       745
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1059,
+       696,
+       1451,
+       738
+      ]
+     },
+     {
+      "text": "Rechnungs-Nr.",
+      "conf": 0.949,
+      "box": [
+       162,
+       765,
+       456,
+       814
+      ]
+     },
+     {
+      "text": "00015",
+      "conf": 0.998,
+      "box": [
+       604,
+       764,
+       722,
+       802
+      ]
+     },
+     {
+      "text": "zH Finanzabteilung",
+      "conf": 0.963,
+      "box": [
+       1054,
+       743,
+       1407,
+       799
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.988,
+      "box": [
+       1059,
+       803,
+       1282,
+       841
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.995,
+      "box": [
+       1059,
+       855,
+       1254,
+       896
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       1059,
+       908,
+       1209,
+       946
+      ]
+     },
+     {
+      "text": "Bozen, 12/05/2026",
+      "conf": 0.779,
+      "box": [
+       1569,
+       1047,
+       1908,
+       1091
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       161,
+       1172,
+       471,
+       1252
+      ]
+     },
+     {
+      "text": "Für die erbrachten Leistungen berechnen wir Ihnen:",
+      "conf": 0.83,
+      "box": [
+       162,
+       1295,
+       1084,
+       1350
+      ]
+     },
+     {
+      "text": "Kontakt T. Kerschbaumer",
+      "conf": 0.767,
+      "box": [
+       166,
+       1381,
+       583,
+       1419
+      ]
+     },
+     {
+      "text": "MwSt",
+      "conf": 1.0,
+      "box": [
+       1602,
+       1472,
+       1716,
+       1510
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 1.0,
+      "box": [
+       184,
+       1502,
+       338,
+       1542
+      ]
+     },
+     {
+      "text": "Bezeichnung",
+      "conf": 1.0,
+      "box": [
+       360,
+       1496,
+       608,
+       1551
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 1.0,
+      "box": [
+       1225,
+       1496,
+       1364,
+       1551
+      ]
+     },
+     {
+      "text": "Stückpreis",
+      "conf": 0.999,
+      "box": [
+       1380,
+       1496,
+       1582,
+       1545
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.937,
+      "box": [
+       1790,
+       1497,
+       1892,
+       1535
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.925,
+      "box": [
+       1679,
+       1526,
+       1712,
+       1562
+      ]
+     },
+     {
+      "text": "Mobile-Abo Business Unlimited",
+      "conf": 0.807,
+      "box": [
+       362,
+       1612,
+       923,
+       1656
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.984,
+      "box": [
+       1114,
+       1612,
+       1359,
+       1656
+      ]
+     },
+     {
+      "text": "52,50",
+      "conf": 0.934,
+      "box": [
+       1477,
+       1612,
+       1579,
+       1654
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.772,
+      "box": [
+       1637,
+       1612,
+       1713,
+       1652
+      ]
+     },
+     {
+      "text": "52,50",
+      "conf": 0.792,
+      "box": [
+       1789,
+       1609,
+       1892,
+       1653
+      ]
+     },
+     {
+      "text": "THA-574",
+      "conf": 0.987,
+      "box": [
+       362,
+       1666,
+       503,
+       1702
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       185,
+       1756,
+       212,
+       1790
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbit/s",
+      "conf": 0.522,
+      "box": [
+       362,
+       1751,
+       850,
+       1793
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.914,
+      "box": [
+       1116,
+       1751,
+       1362,
+       1793
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.941,
+      "box": [
+       1447,
+       1749,
+       1581,
+       1791
+      ]
+     },
+     {
+      "text": "8,12",
+      "conf": 0.567,
+      "box": [
+       1637,
+       1749,
+       1716,
+       1789
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.998,
+      "box": [
+       1758,
+       1744,
+       1893,
+       1794
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.995,
+      "box": [
+       362,
+       1803,
+       514,
+       1839
+      ]
+     },
+     {
+      "text": "28/04/2026",
+      "conf": 0.997,
+      "box": [
+       184,
+       1888,
+       359,
+       1924
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 837353",
+      "conf": 0.778,
+      "box": [
+       371,
+       1885,
+       769,
+       1924
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.999,
+      "box": [
+       187,
+       1978,
+       214,
+       2009
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbit/s",
+      "conf": 0.67,
+      "box": [
+       364,
+       1970,
+       852,
+       2013
+      ]
+     },
+     {
+      "text": "6,00 Monat(e)",
+      "conf": 0.992,
+      "box": [
+       1111,
+       1970,
+       1362,
+       2013
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.998,
+      "box": [
+       1449,
+       1970,
+       1581,
+       2013
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.8,
+      "box": [
+       1639,
+       1968,
+       1716,
+       2010
+      ]
+     },
+     {
+      "text": "1.980,00",
+      "conf": 0.823,
+      "box": [
+       1737,
+       1968,
+       1894,
+       2010
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.93,
+      "box": [
+       362,
+       2025,
+       516,
+       2061
+      ]
+     },
+     {
+      "text": "27/04/2026",
+      "conf": 0.973,
+      "box": [
+       185,
+       2111,
+       356,
+       2144
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.DN 180237",
+      "conf": 0.804,
+      "box": [
+       367,
+       2107,
+       765,
+       2143
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbits",
+      "conf": 0.83,
+      "box": [
+       364,
+       2194,
+       852,
+       2234
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.961,
+      "box": [
+       1118,
+       2192,
+       1364,
+       2234
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.998,
+      "box": [
+       1452,
+       2190,
+       1581,
+       2232
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.888,
+      "box": [
+       1639,
+       2190,
+       1718,
+       2232
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.879,
+      "box": [
+       1762,
+       2190,
+       1894,
+       2232
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.918,
+      "box": [
+       364,
+       2244,
+       516,
+       2282
+      ]
+     },
+     {
+      "text": "01/05/2026",
+      "conf": 0.999,
+      "box": [
+       186,
+       2329,
+       359,
+       2365
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 849739",
+      "conf": 0.715,
+      "box": [
+       371,
+       2325,
+       773,
+       2365
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.999,
+      "box": [
+       189,
+       2419,
+       214,
+       2450
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbits",
+      "conf": 0.774,
+      "box": [
+       367,
+       2413,
+       855,
+       2456
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.925,
+      "box": [
+       1117,
+       2410,
+       1364,
+       2455
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.995,
+      "box": [
+       1452,
+       2411,
+       1583,
+       2454
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.736,
+      "box": [
+       1641,
+       2411,
+       1718,
+       2451
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.998,
+      "box": [
+       1762,
+       2409,
+       1894,
+       2451
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.999,
+      "box": [
+       364,
+       2466,
+       516,
+       2502
+      ]
+     },
+     {
+      "text": "Thaer & Co. KG",
+      "conf": 0.62,
+      "box": [
+       170,
+       2612,
+       391,
+       2648
+      ]
+     },
+     {
+      "text": "Tel",
+      "conf": 0.544,
+      "box": [
+       514,
+       2611,
+       566,
+       2642
+      ]
+     },
+     {
+      "text": "89 011 627 0607",
+      "conf": 0.724,
+      "box": [
+       581,
+       2610,
+       804,
+       2646
+      ]
+     },
+     {
+      "text": "Unternchmens-Nr : CHE-054.788.898",
+      "conf": 0.449,
+      "box": [
+       982,
+       2609,
+       1509,
+       2640
+      ]
+     },
+     {
+      "text": "SL-Nr 1171807420878",
+      "conf": 0.421,
+      "box": [
+       1613,
+       2606,
+       1914,
+       2638
+      ]
+     },
+     {
+      "text": "Riutner Suraße, 43",
+      "conf": 0.434,
+      "box": [
+       172,
+       2642,
+       414,
+       2680
+      ]
+     },
+     {
+      "text": "Ebuchhaltung@thaer-co_it",
+      "conf": 0.7,
+      "box": [
+       513,
+       2644,
+       882,
+       2682
+      ]
+     },
+     {
+      "text": "RFA-Nr. XY-358082",
+      "conf": 0.273,
+      "box": [
+       1613,
+       2641,
+       1888,
+       2672
+      ]
+     },
+     {
+      "text": "89100 Bozen",
+      "conf": 0.789,
+      "box": [
+       171,
+       2682,
+       351,
+       2713
+      ]
+     },
+     {
+      "text": "wwwathaer-coit",
+      "conf": 0.419,
+      "box": [
+       515,
+       2677,
+       734,
+       2714
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/4",
+     "Position Bezeichnung Menge Stückpreis MwSt Total",
+     "%",
+     "03/05/2026 Lieferschein-Nr. DN 248294",
+     "Glasfaser-Internet 10 Gbit/s 6,00 Monat(e) 330,00 8,1% 1.980,00",
+     "THA-906",
+     "24/04/2026 Lieferschein-Nr.DN 118310",
+     "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+     "THA-906",
+     "26/04/2026 Lieferschein-Nr.DN 386033",
+     "8 Glasfaser-Internet 10 Gbits 1,00 Monat(e) 330,00 8,12 330,00",
+     "THA-906",
+     "28/04/2026 Lieferschein-Nr. DN 875922",
+     "Glasfaser-Internet 10 Gbit/s 1,00 Monat(e) 330,00 8,1% 330,00",
+     "THA-906",
+     "23/04/2026 - Lieferschein-Nr: DN 302070",
+     "10 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+     "THA-601",
+     "25/04/2026 Lieferschein-Nr. DN 926802",
+     "1l Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+     "THA-601",
+     "27/04/2026 Lieferschein-Nr. DN 759478",
+     "12 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 10,00",
+     "THA-601",
+     "30/04/2026 . Lieferschein-Nr. DN 260722",
+     "13 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 10,00",
+     "THA-601",
+     "03/05/2026 Lieferschein-Nr DN 967477",
+     "14 Aufschaltgebühr 1,00 pausch. 10,00 8,12 10,00",
+     "THA-601",
+     "21/04/2026 Lieferschein-Nr. DN 785146",
+     "Thaer & CoKC Tel 39 011 627 0607 Unternehmens-Nr : CHE-054.788.398 SL-Nr.117307420878",
+     "Riutner Straße 43 L buchhaltung@thaer-coit REA-Nr. XY-353082",
+     "39100 Bozen WWW.thaer-co it"
+    ],
+    "words": [
+     {
+      "text": "2/4",
+      "conf": 0.777,
+      "box": [
+       1862,
+       119,
+       1911,
+       148
+      ]
+     },
+     {
+      "text": "MwSt",
+      "conf": 1.0,
+      "box": [
+       1607,
+       284,
+       1720,
+       322
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 1.0,
+      "box": [
+       188,
+       298,
+       343,
+       341
+      ]
+     },
+     {
+      "text": "Bezeichnung",
+      "conf": 0.988,
+      "box": [
+       363,
+       292,
+       614,
+       353
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 1.0,
+      "box": [
+       1229,
+       304,
+       1367,
+       358
+      ]
+     },
+     {
+      "text": "Stückpreis",
+      "conf": 0.95,
+      "box": [
+       1384,
+       306,
+       1587,
+       355
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1794,
+       309,
+       1896,
+       350
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.924,
+      "box": [
+       1682,
+       337,
+       1718,
+       375
+      ]
+     },
+     {
+      "text": "03/05/2026",
+      "conf": 0.999,
+      "box": [
+       188,
+       406,
+       364,
+       447
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 248294",
+      "conf": 0.912,
+      "box": [
+       373,
+       410,
+       777,
+       448
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbit/s",
+      "conf": 0.601,
+      "box": [
+       364,
+       495,
+       852,
+       540
+      ]
+     },
+     {
+      "text": "6,00 Monat(e)",
+      "conf": 0.814,
+      "box": [
+       1114,
+       501,
+       1364,
+       544
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.998,
+      "box": [
+       1450,
+       502,
+       1583,
+       551
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.903,
+      "box": [
+       1639,
+       506,
+       1718,
+       548
+      ]
+     },
+     {
+      "text": "1.980,00",
+      "conf": 0.756,
+      "box": [
+       1737,
+       506,
+       1894,
+       548
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.944,
+      "box": [
+       364,
+       547,
+       516,
+       583
+      ]
+     },
+     {
+      "text": "24/04/2026",
+      "conf": 0.725,
+      "box": [
+       185,
+       633,
+       358,
+       666
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.DN 118310",
+      "conf": 0.95,
+      "box": [
+       371,
+       632,
+       763,
+       670
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbit/s",
+      "conf": 0.825,
+      "box": [
+       363,
+       713,
+       853,
+       763
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.993,
+      "box": [
+       1116,
+       723,
+       1362,
+       765
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.998,
+      "box": [
+       1449,
+       725,
+       1581,
+       768
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.672,
+      "box": [
+       1639,
+       725,
+       1716,
+       768
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.999,
+      "box": [
+       1758,
+       723,
+       1894,
+       773
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.984,
+      "box": [
+       363,
+       770,
+       513,
+       803
+      ]
+     },
+     {
+      "text": "26/04/2026",
+      "conf": 0.929,
+      "box": [
+       184,
+       851,
+       361,
+       887
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.DN 386033",
+      "conf": 0.916,
+      "box": [
+       371,
+       851,
+       777,
+       889
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       185,
+       939,
+       212,
+       972
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbits",
+      "conf": 0.932,
+      "box": [
+       362,
+       937,
+       850,
+       981
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.993,
+      "box": [
+       1116,
+       945,
+       1359,
+       987
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.998,
+      "box": [
+       1445,
+       943,
+       1583,
+       992
+      ]
+     },
+     {
+      "text": "8,12",
+      "conf": 0.524,
+      "box": [
+       1637,
+       947,
+       1713,
+       987
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.999,
+      "box": [
+       1758,
+       945,
+       1893,
+       994
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.726,
+      "box": [
+       360,
+       988,
+       514,
+       1026
+      ]
+     },
+     {
+      "text": "28/04/2026",
+      "conf": 0.896,
+      "box": [
+       182,
+       1072,
+       359,
+       1108
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 875922",
+      "conf": 0.752,
+      "box": [
+       369,
+       1072,
+       768,
+       1110
+      ]
+     },
+     {
+      "text": "Glasfaser-Internet 10 Gbit/s",
+      "conf": 0.744,
+      "box": [
+       360,
+       1157,
+       849,
+       1202
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.959,
+      "box": [
+       1114,
+       1164,
+       1359,
+       1206
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.888,
+      "box": [
+       1447,
+       1166,
+       1579,
+       1209
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.782,
+      "box": [
+       1634,
+       1166,
+       1713,
+       1209
+      ]
+     },
+     {
+      "text": "330,00",
+      "conf": 0.97,
+      "box": [
+       1756,
+       1165,
+       1891,
+       1213
+      ]
+     },
+     {
+      "text": "THA-906",
+      "conf": 0.997,
+      "box": [
+       360,
+       1207,
+       512,
+       1245
+      ]
+     },
+     {
+      "text": "23/04/2026 - Lieferschein-Nr: DN 302070",
+      "conf": 0.537,
+      "box": [
+       182,
+       1291,
+       775,
+       1330
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.994,
+      "box": [
+       182,
+       1379,
+       231,
+       1417
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.968,
+      "box": [
+       358,
+       1377,
+       655,
+       1430
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.943,
+      "box": [
+       1133,
+       1383,
+       1359,
+       1435
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.606,
+      "box": [
+       1456,
+       1388,
+       1576,
+       1430
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.437,
+      "box": [
+       1634,
+       1388,
+       1711,
+       1430
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.843,
+      "box": [
+       1767,
+       1390,
+       1889,
+       1433
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.999,
+      "box": [
+       357,
+       1429,
+       505,
+       1467
+      ]
+     },
+     {
+      "text": "25/04/2026",
+      "conf": 0.872,
+      "box": [
+       179,
+       1513,
+       354,
+       1549
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 926802",
+      "conf": 0.676,
+      "box": [
+       364,
+       1513,
+       772,
+       1551
+      ]
+     },
+     {
+      "text": "1l",
+      "conf": 0.771,
+      "box": [
+       180,
+       1603,
+       216,
+       1635
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.993,
+      "box": [
+       356,
+       1596,
+       655,
+       1650
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.992,
+      "box": [
+       1131,
+       1604,
+       1359,
+       1654
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.462,
+      "box": [
+       1454,
+       1607,
+       1574,
+       1650
+      ]
+     },
+     {
+      "text": "8,12",
+      "conf": 0.498,
+      "box": [
+       1632,
+       1609,
+       1709,
+       1650
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.748,
+      "box": [
+       1767,
+       1609,
+       1887,
+       1652
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.956,
+      "box": [
+       355,
+       1650,
+       503,
+       1686
+      ]
+     },
+     {
+      "text": "27/04/2026",
+      "conf": 0.974,
+      "box": [
+       178,
+       1734,
+       349,
+       1767
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 759478",
+      "conf": 0.619,
+      "box": [
+       362,
+       1735,
+       756,
+       1771
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       177,
+       1822,
+       224,
+       1860
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.999,
+      "box": [
+       356,
+       1818,
+       653,
+       1871
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.724,
+      "box": [
+       1131,
+       1825,
+       1357,
+       1876
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.764,
+      "box": [
+       1454,
+       1829,
+       1574,
+       1871
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.883,
+      "box": [
+       1632,
+       1829,
+       1709,
+       1871
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.956,
+      "box": [
+       1765,
+       1831,
+       1885,
+       1873
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.925,
+      "box": [
+       355,
+       1870,
+       500,
+       1908
+      ]
+     },
+     {
+      "text": "30/04/2026 . Lieferschein-Nr. DN 260722",
+      "conf": 0.592,
+      "box": [
+       177,
+       1953,
+       768,
+       1992
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       175,
+       2041,
+       224,
+       2079
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.999,
+      "box": [
+       354,
+       2037,
+       653,
+       2091
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.824,
+      "box": [
+       1129,
+       2045,
+       1349,
+       2095
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.971,
+      "box": [
+       1452,
+       2048,
+       1572,
+       2090
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.706,
+      "box": [
+       1630,
+       2050,
+       1707,
+       2090
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.906,
+      "box": [
+       1762,
+       2050,
+       1885,
+       2093
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.978,
+      "box": [
+       355,
+       2091,
+       500,
+       2127
+      ]
+     },
+     {
+      "text": "03/05/2026",
+      "conf": 0.996,
+      "box": [
+       176,
+       2175,
+       351,
+       2208
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr DN 967477",
+      "conf": 0.893,
+      "box": [
+       365,
+       2177,
+       758,
+       2210
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.993,
+      "box": [
+       176,
+       2264,
+       219,
+       2297
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.992,
+      "box": [
+       354,
+       2259,
+       650,
+       2312
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.967,
+      "box": [
+       1129,
+       2266,
+       1348,
+       2317
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.89,
+      "box": [
+       1449,
+       2269,
+       1572,
+       2312
+      ]
+     },
+     {
+      "text": "8,12",
+      "conf": 0.572,
+      "box": [
+       1628,
+       2272,
+       1707,
+       2312
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.979,
+      "box": [
+       1762,
+       2272,
+       1883,
+       2314
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.929,
+      "box": [
+       353,
+       2313,
+       498,
+       2349
+      ]
+     },
+     {
+      "text": "21/04/2026",
+      "conf": 0.996,
+      "box": [
+       172,
+       2395,
+       345,
+       2431
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 785146",
+      "conf": 0.732,
+      "box": [
+       355,
+       2395,
+       749,
+       2433
+      ]
+     },
+     {
+      "text": "Thaer & CoKC",
+      "conf": 0.594,
+      "box": [
+       157,
+       2606,
+       376,
+       2638
+      ]
+     },
+     {
+      "text": "Tel",
+      "conf": 0.979,
+      "box": [
+       501,
+       2605,
+       555,
+       2641
+      ]
+     },
+     {
+      "text": "39 011 627 0607",
+      "conf": 0.705,
+      "box": [
+       568,
+       2605,
+       791,
+       2641
+      ]
+     },
+     {
+      "text": "Unternehmens-Nr : CHE-054.788.398",
+      "conf": 0.781,
+      "box": [
+       967,
+       2610,
+       1496,
+       2646
+      ]
+     },
+     {
+      "text": "SL-Nr.117307420878",
+      "conf": 0.436,
+      "box": [
+       1597,
+       2615,
+       1898,
+       2647
+      ]
+     },
+     {
+      "text": "Riutner Straße 43",
+      "conf": 0.794,
+      "box": [
+       155,
+       2635,
+       398,
+       2674
+      ]
+     },
+     {
+      "text": "L",
+      "conf": 0.44,
+      "box": [
+       498,
+       2641,
+       525,
+       2670
+      ]
+     },
+     {
+      "text": "buchhaltung@thaer-coit",
+      "conf": 0.98,
+      "box": [
+       523,
+       2636,
+       867,
+       2684
+      ]
+     },
+     {
+      "text": "REA-Nr. XY-353082",
+      "conf": 0.732,
+      "box": [
+       1596,
+       2646,
+       1873,
+       2682
+      ]
+     },
+     {
+      "text": "39100 Bozen",
+      "conf": 0.987,
+      "box": [
+       154,
+       2671,
+       337,
+       2708
+      ]
+     },
+     {
+      "text": "WWW.thaer-co it",
+      "conf": 0.163,
+      "box": [
+       496,
+       2672,
+       718,
+       2709
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "84",
+     "Position | Bezeichnung Menge Stückpreis MwSt Total",
+     "%",
+     "15 Aufschaltgebühr 1,00 pausch. 110,00 8,12 110,00",
+     "THA-601",
+     "27/04/2026 Lieferschein-Nr. DN 580525",
+     "16 Aufschaltgebühr 1,00 pausch. 110,00 8,1% 110,00",
+     "THA-601",
+     "29/04/2026 Lieferschein-Nr.DN 361958",
+     "17 Aufschaltgebühr 1,00 pausch. 10,00 8,1% 110,00",
+     "THA-601",
+     "03/05/2026 Lieferschein-Nr. DN 384679",
+     "18 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,12 106,50",
+     "THA-152",
+     "26/04/2026 Licferschein-Nr DN 877159",
+     "19 Festnetz-Telefonie SIP-Trunk 12,00 Monat(e) 35,50 8,1% 426,00",
+     "THA-152",
+     "26/04/2026 Lieferschein-Nr. DN 177503",
+     "20 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,12 35,50",
+     "THA-152",
+     "30/04/2026 Lieferschein-Nr, DN 215455",
+     "21 Festnetz-Telefonie SIP-Trunk 6,00 Monat(e) 35,50 8,1% 213,00",
+     "THA-152",
+     "21/04/2026 . Lieferschein-Nr. DN 268482",
+     "22 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+     "THA-152",
+     "25/04/2026 Lieferschein-Nr. DN 439020",
+     "23 Festnetz-Telefonie SIP-Trunk 1,00 Monat(e) 35,50 8,1% 35,50",
+     "THA-152",
+     "80/04/2026 Lieferschein-Nr.DN 564002",
+     "24 Festnetz-Telefonie SIP-Trunk 3,00 Monat(e) 35,50 8,1% 106,50",
+     "THA-152",
+     "Thaer & CoKG Tel 39 011 627 0607 Unternchmens-Nr : CHE-054.788.398 St.-Nr; 1T71307420878",
+     "Riutner Straße43 E buchhaltung@thaer-coit) REANr. XY-853082",
+     "39100 Bozen Wwwthaer-coil"
+    ],
+    "words": [
+     {
+      "text": "84",
+      "conf": 0.393,
+      "box": [
+       1873,
+       107,
+       1923,
+       134
+      ]
+     },
+     {
+      "text": "Position | Bezeichnung",
+      "conf": 0.723,
+      "box": [
+       197,
+       273,
+       625,
+       337
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 1.0,
+      "box": [
+       1243,
+       288,
+       1380,
+       342
+      ]
+     },
+     {
+      "text": "Stückpreis",
+      "conf": 0.999,
+      "box": [
+       1395,
+       289,
+       1599,
+       343
+      ]
+     },
+     {
+      "text": "MwSt",
+      "conf": 1.0,
+      "box": [
+       1618,
+       268,
+       1732,
+       309
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.999,
+      "box": [
+       1806,
+       298,
+       1908,
+       336
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.921,
+      "box": [
+       1695,
+       324,
+       1728,
+       360
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.993,
+      "box": [
+       198,
+       394,
+       242,
+       432
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.656,
+      "box": [
+       377,
+       392,
+       673,
+       446
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.894,
+      "box": [
+       1151,
+       402,
+       1377,
+       453
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.655,
+      "box": [
+       1472,
+       408,
+       1595,
+       450
+      ]
+     },
+     {
+      "text": "8,12",
+      "conf": 0.542,
+      "box": [
+       1650,
+       408,
+       1729,
+       450
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.85,
+      "box": [
+       1785,
+       410,
+       1905,
+       453
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.98,
+      "box": [
+       374,
+       448,
+       520,
+       481
+      ]
+     },
+     {
+      "text": "27/04/2026",
+      "conf": 0.95,
+      "box": [
+       199,
+       530,
+       367,
+       563
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 580525",
+      "conf": 0.679,
+      "box": [
+       380,
+       531,
+       781,
+       569
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       195,
+       616,
+       242,
+       654
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.962,
+      "box": [
+       374,
+       613,
+       671,
+       668
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.939,
+      "box": [
+       1149,
+       624,
+       1375,
+       674
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.733,
+      "box": [
+       1470,
+       627,
+       1592,
+       670
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.734,
+      "box": [
+       1650,
+       629,
+       1727,
+       672
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.603,
+      "box": [
+       1783,
+       632,
+       1903,
+       674
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.757,
+      "box": [
+       373,
+       666,
+       519,
+       704
+      ]
+     },
+     {
+      "text": "29/04/2026",
+      "conf": 0.941,
+      "box": [
+       195,
+       748,
+       371,
+       787
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.DN 361958",
+      "conf": 0.916,
+      "box": [
+       382,
+       749,
+       780,
+       791
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 1.0,
+      "box": [
+       193,
+       835,
+       238,
+       873
+      ]
+     },
+     {
+      "text": "Aufschaltgebühr",
+      "conf": 0.987,
+      "box": [
+       372,
+       833,
+       669,
+       887
+      ]
+     },
+     {
+      "text": "1,00 pausch.",
+      "conf": 0.871,
+      "box": [
+       1147,
+       843,
+       1372,
+       893
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.603,
+      "box": [
+       1468,
+       849,
+       1590,
+       891
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.656,
+      "box": [
+       1648,
+       849,
+       1725,
+       891
+      ]
+     },
+     {
+      "text": "110,00",
+      "conf": 0.486,
+      "box": [
+       1781,
+       851,
+       1901,
+       893
+      ]
+     },
+     {
+      "text": "THA-601",
+      "conf": 0.967,
+      "box": [
+       371,
+       887,
+       516,
+       923
+      ]
+     },
+     {
+      "text": "03/05/2026",
+      "conf": 0.684,
+      "box": [
+       194,
+       973,
+       369,
+       1004
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 384679",
+      "conf": 0.693,
+      "box": [
+       380,
+       971,
+       781,
+       1010
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       191,
+       1056,
+       238,
+       1094
+      ]
+     },
+     {
+      "text": "Festnetz-Telefonie SIP-Trunk",
+      "conf": 0.705,
+      "box": [
+       369,
+       1056,
+       887,
+       1101
+      ]
+     },
+     {
+      "text": "3,00 Monat(e)",
+      "conf": 0.694,
+      "box": [
+       1118,
+       1065,
+       1369,
+       1109
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 1.0,
+      "box": [
+       1486,
+       1068,
+       1588,
+       1110
+      ]
+     },
+     {
+      "text": "8,12",
+      "conf": 0.387,
+      "box": [
+       1646,
+       1070,
+       1723,
+       1113
+      ]
+     },
+     {
+      "text": "106,50",
+      "conf": 0.753,
+      "box": [
+       1774,
+       1072,
+       1901,
+       1115
+      ]
+     },
+     {
+      "text": "THA-152",
+      "conf": 0.999,
+      "box": [
+       368,
+       1106,
+       512,
+       1147
+      ]
+     },
+     {
+      "text": "26/04/2026",
+      "conf": 0.942,
+      "box": [
+       191,
+       1191,
+       366,
+       1227
+      ]
+     },
+     {
+      "text": "Licferschein-Nr DN 877159",
+      "conf": 0.552,
+      "box": [
+       377,
+       1195,
+       769,
+       1228
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       191,
+       1276,
+       238,
+       1316
+      ]
+     },
+     {
+      "text": "Festnetz-Telefonie SIP-Trunk",
+      "conf": 0.927,
+      "box": [
+       367,
+       1278,
+       887,
+       1321
+      ]
+     },
+     {
+      "text": "12,00 Monat(e)",
+      "conf": 0.972,
+      "box": [
+       1100,
+       1285,
+       1366,
+       1330
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.784,
+      "box": [
+       1484,
+       1289,
+       1586,
+       1330
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.365,
+      "box": [
+       1644,
+       1292,
+       1720,
+       1332
+      ]
+     },
+     {
+      "text": "426,00",
+      "conf": 0.987,
+      "box": [
+       1767,
+       1292,
+       1899,
+       1337
+      ]
+     },
+     {
+      "text": "THA-152",
+      "conf": 0.964,
+      "box": [
+       367,
+       1328,
+       510,
+       1366
+      ]
+     },
+     {
+      "text": "26/04/2026",
+      "conf": 0.979,
+      "box": [
+       188,
+       1410,
+       364,
+       1449
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 177503",
+      "conf": 0.815,
+      "box": [
+       375,
+       1412,
+       770,
+       1451
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       188,
+       1497,
+       242,
+       1535
+      ]
+     },
+     {
+      "text": "Festnetz-Telefonie SIP-Trunk",
+      "conf": 0.939,
+      "box": [
+       363,
+       1496,
+       885,
+       1544
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.878,
+      "box": [
+       1118,
+       1506,
+       1365,
+       1550
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.998,
+      "box": [
+       1479,
+       1507,
+       1585,
+       1556
+      ]
+     },
+     {
+      "text": "8,12",
+      "conf": 0.472,
+      "box": [
+       1641,
+       1511,
+       1718,
+       1554
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.94,
+      "box": [
+       1792,
+       1513,
+       1896,
+       1556
+      ]
+     },
+     {
+      "text": "THA-152",
+      "conf": 0.989,
+      "box": [
+       364,
+       1548,
+       507,
+       1586
+      ]
+     },
+     {
+      "text": "30/04/2026",
+      "conf": 0.99,
+      "box": [
+       186,
+       1632,
+       363,
+       1668
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr, DN 215455",
+      "conf": 0.663,
+      "box": [
+       373,
+       1632,
+       770,
+       1672
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 0.997,
+      "box": [
+       186,
+       1717,
+       231,
+       1757
+      ]
+     },
+     {
+      "text": "Festnetz-Telefonie SIP-Trunk",
+      "conf": 0.894,
+      "box": [
+       361,
+       1718,
+       883,
+       1766
+      ]
+     },
+     {
+      "text": "6,00 Monat(e)",
+      "conf": 0.959,
+      "box": [
+       1111,
+       1726,
+       1362,
+       1771
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.998,
+      "box": [
+       1479,
+       1730,
+       1581,
+       1773
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.486,
+      "box": [
+       1639,
+       1733,
+       1716,
+       1773
+      ]
+     },
+     {
+      "text": "213,00",
+      "conf": 0.718,
+      "box": [
+       1768,
+       1731,
+       1894,
+       1776
+      ]
+     },
+     {
+      "text": "THA-152",
+      "conf": 0.935,
+      "box": [
+       364,
+       1771,
+       505,
+       1807
+      ]
+     },
+     {
+      "text": "21/04/2026 . Lieferschein-Nr. DN 268482",
+      "conf": 0.686,
+      "box": [
+       184,
+       1852,
+       768,
+       1894
+      ]
+     },
+     {
+      "text": "22",
+      "conf": 1.0,
+      "box": [
+       184,
+       1938,
+       236,
+       1978
+      ]
+     },
+     {
+      "text": "Festnetz-Telefonie SIP-Trunk",
+      "conf": 0.872,
+      "box": [
+       359,
+       1938,
+       881,
+       1989
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.993,
+      "box": [
+       1114,
+       1947,
+       1359,
+       1992
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.898,
+      "box": [
+       1477,
+       1952,
+       1579,
+       1994
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.977,
+      "box": [
+       1637,
+       1952,
+       1713,
+       1994
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 1.0,
+      "box": [
+       1790,
+       1954,
+       1892,
+       1997
+      ]
+     },
+     {
+      "text": "THA-152",
+      "conf": 0.966,
+      "box": [
+       363,
+       1992,
+       502,
+       2025
+      ]
+     },
+     {
+      "text": "25/04/2026",
+      "conf": 0.984,
+      "box": [
+       182,
+       2073,
+       357,
+       2109
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. DN 439020",
+      "conf": 0.907,
+      "box": [
+       367,
+       2075,
+       775,
+       2113
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 1.0,
+      "box": [
+       182,
+       2160,
+       233,
+       2198
+      ]
+     },
+     {
+      "text": "Festnetz-Telefonie SIP-Trunk",
+      "conf": 0.974,
+      "box": [
+       358,
+       2159,
+       879,
+       2207
+      ]
+     },
+     {
+      "text": "1,00 Monat(e)",
+      "conf": 0.91,
+      "box": [
+       1114,
+       2169,
+       1357,
+       2211
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.6,
+      "box": [
+       1474,
+       2171,
+       1579,
+       2214
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.706,
+      "box": [
+       1634,
+       2174,
+       1711,
+       2216
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.672,
+      "box": [
+       1785,
+       2172,
+       1891,
+       2221
+      ]
+     },
+     {
+      "text": "THA-152",
+      "conf": 0.964,
+      "box": [
+       357,
+       2212,
+       500,
+       2248
+      ]
+     },
+     {
+      "text": "80/04/2026",
+      "conf": 0.555,
+      "box": [
+       180,
+       2296,
+       358,
+       2329
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.DN 564002",
+      "conf": 0.77,
+      "box": [
+       369,
+       2297,
+       777,
+       2335
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 0.532,
+      "box": [
+       179,
+       2381,
+       231,
+       2419
+      ]
+     },
+     {
+      "text": "Festnetz-Telefonie SIP-Trunk",
+      "conf": 0.804,
+      "box": [
+       354,
+       2380,
+       877,
+       2428
+      ]
+     },
+     {
+      "text": "3,00 Monat(e)",
+      "conf": 0.916,
+      "box": [
+       1104,
+       2388,
+       1357,
+       2433
+      ]
+     },
+     {
+      "text": "35,50",
+      "conf": 0.999,
+      "box": [
+       1472,
+       2393,
+       1576,
+       2435
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.454,
+      "box": [
+       1632,
+       2395,
+       1709,
+       2435
+      ]
+     },
+     {
+      "text": "106,50",
+      "conf": 0.999,
+      "box": [
+       1762,
+       2395,
+       1887,
+       2440
+      ]
+     },
+     {
+      "text": "THA-152",
+      "conf": 0.931,
+      "box": [
+       356,
+       2433,
+       497,
+       2466
+      ]
+     },
+     {
+      "text": "Thaer & CoKG",
+      "conf": 0.764,
+      "box": [
+       160,
+       2583,
+       382,
+       2620
+      ]
+     },
+     {
+      "text": "Tel",
+      "conf": 0.55,
+      "box": [
+       505,
+       2590,
+       557,
+       2619
+      ]
+     },
+     {
+      "text": "39 011 627 0607",
+      "conf": 0.779,
+      "box": [
+       570,
+       2589,
+       793,
+       2625
+      ]
+     },
+     {
+      "text": "Unternchmens-Nr : CHE-054.788.398",
+      "conf": 0.793,
+      "box": [
+       972,
+       2592,
+       1501,
+       2632
+      ]
+     },
+     {
+      "text": "St.-Nr; 1T71307420878",
+      "conf": 0.458,
+      "box": [
+       1600,
+       2598,
+       1903,
+       2636
+      ]
+     },
+     {
+      "text": "Riutner Straße43",
+      "conf": 0.907,
+      "box": [
+       160,
+       2618,
+       402,
+       2654
+      ]
+     },
+     {
+      "text": "E buchhaltung@thaer-coit)",
+      "conf": 0.524,
+      "box": [
+       501,
+       2621,
+       871,
+       2663
+      ]
+     },
+     {
+      "text": "REANr. XY-853082",
+      "conf": 0.661,
+      "box": [
+       1601,
+       2634,
+       1877,
+       2667
+      ]
+     },
+     {
+      "text": "39100 Bozen",
+      "conf": 0.982,
+      "box": [
+       159,
+       2652,
+       342,
+       2689
+      ]
+     },
+     {
+      "text": "Wwwthaer-coil",
+      "conf": 0.357,
+      "box": [
+       502,
+       2657,
+       721,
+       2688
+      ]
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Position Bezeichnung Menge Stückpreis MwSt Total",
+     "%",
+     "25/04/2026 Lieferschein-Nr.DN 110546",
+     "Steuerbetrâge",
+     "MwSt % Bemessungsgrundlage MwSt-Betrag",
+     "8,1% 7.831,00 634,31",
+     "Warenwert 7.831,00 €",
+     "MwSt-Betrag 634,31",
+     "Endbetrag 8.465,31 €",
+     "Kontoverbindung",
+     "Konto/IBAN: 1T7058074573577568269889825",
+     "SWIFT: AEEIITMI",
+     "Mit freundlichen Grüßen",
+     "Thaer & CoKC Tel 89 011 627 0607 Unternehmens-Nr : CHE-054.788.398 St-Nr. 1171307420878",
+     "Riutner Straße 43 E buchhaltung@thaer-coit REA-Nr XY-353082",
+     "39100 Bozen WwIthaer-coit"
+    ],
+    "words": [
+     {
+      "text": "MwSt",
+      "conf": 1.0,
+      "box": [
+       1589,
+       289,
+       1702,
+       329
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 0.761,
+      "box": [
+       170,
+       309,
+       325,
+       350
+      ]
+     },
+     {
+      "text": "Bezeichnung",
+      "conf": 1.0,
+      "box": [
+       346,
+       304,
+       594,
+       361
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 0.954,
+      "box": [
+       1211,
+       311,
+       1350,
+       365
+      ]
+     },
+     {
+      "text": "Stückpreis",
+      "conf": 1.0,
+      "box": [
+       1366,
+       313,
+       1568,
+       362
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1776,
+       316,
+       1878,
+       357
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.989,
+      "box": [
+       1664,
+       344,
+       1700,
+       382
+      ]
+     },
+     {
+      "text": "25/04/2026",
+      "conf": 0.747,
+      "box": [
+       169,
+       422,
+       342,
+       454
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.DN 110546",
+      "conf": 0.831,
+      "box": [
+       353,
+       421,
+       749,
+       457
+      ]
+     },
+     {
+      "text": "Steuerbetrâge",
+      "conf": 0.925,
+      "box": [
+       150,
+       510,
+       383,
+       558
+      ]
+     },
+     {
+      "text": "MwSt %",
+      "conf": 0.656,
+      "box": [
+       172,
+       574,
+       295,
+       612
+      ]
+     },
+     {
+      "text": "Bemessungsgrundlage",
+      "conf": 0.967,
+      "box": [
+       328,
+       577,
+       679,
+       619
+      ]
+     },
+     {
+      "text": "MwSt-Betrag",
+      "conf": 1.0,
+      "box": [
+       707,
+       570,
+       921,
+       624
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.7,
+      "box": [
+       230,
+       632,
+       297,
+       670
+      ]
+     },
+     {
+      "text": "7.831,00",
+      "conf": 0.868,
+      "box": [
+       549,
+       632,
+       679,
+       670
+      ]
+     },
+     {
+      "text": "634,31",
+      "conf": 0.99,
+      "box": [
+       814,
+       631,
+       917,
+       673
+      ]
+     },
+     {
+      "text": "Warenwert",
+      "conf": 1.0,
+      "box": [
+       152,
+       719,
+       354,
+       768
+      ]
+     },
+     {
+      "text": "7.831,00 €",
+      "conf": 0.68,
+      "box": [
+       1712,
+       725,
+       1892,
+       768
+      ]
+     },
+     {
+      "text": "MwSt-Betrag",
+      "conf": 1.0,
+      "box": [
+       152,
+       784,
+       391,
+       840
+      ]
+     },
+     {
+      "text": "634,31",
+      "conf": 0.998,
+      "box": [
+       1776,
+       796,
+       1892,
+       839
+      ]
+     },
+     {
+      "text": "Endbetrag",
+      "conf": 1.0,
+      "box": [
+       148,
+       862,
+       374,
+       924
+      ]
+     },
+     {
+      "text": "8.465,31 €",
+      "conf": 0.963,
+      "box": [
+       1687,
+       876,
+       1892,
+       921
+      ]
+     },
+     {
+      "text": "Kontoverbindung",
+      "conf": 1.0,
+      "box": [
+       147,
+       983,
+       497,
+       1045
+      ]
+     },
+     {
+      "text": "Konto/IBAN: 1T7058074573577568269889825",
+      "conf": 0.59,
+      "box": [
+       150,
+       1052,
+       960,
+       1092
+      ]
+     },
+     {
+      "text": "SWIFT: AEEIITMI",
+      "conf": 0.948,
+      "box": [
+       150,
+       1102,
+       494,
+       1145
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüßen",
+      "conf": 0.631,
+      "box": [
+       152,
+       1196,
+       599,
+       1236
+      ]
+     },
+     {
+      "text": "Thaer & CoKC",
+      "conf": 0.824,
+      "box": [
+       146,
+       2618,
+       365,
+       2649
+      ]
+     },
+     {
+      "text": "Tel",
+      "conf": 0.447,
+      "box": [
+       489,
+       2618,
+       543,
+       2649
+      ]
+     },
+     {
+      "text": "89 011 627 0607",
+      "conf": 0.366,
+      "box": [
+       557,
+       2618,
+       778,
+       2649
+      ]
+     },
+     {
+      "text": "Unternehmens-Nr : CHE-054.788.398",
+      "conf": 0.864,
+      "box": [
+       957,
+       2618,
+       1484,
+       2651
+      ]
+     },
+     {
+      "text": "St-Nr. 1171307420878",
+      "conf": 0.412,
+      "box": [
+       1584,
+       2619,
+       1887,
+       2655
+      ]
+     },
+     {
+      "text": "Riutner Straße 43",
+      "conf": 0.882,
+      "box": [
+       145,
+       2649,
+       385,
+       2681
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.795,
+      "box": [
+       489,
+       2652,
+       513,
+       2681
+      ]
+     },
+     {
+      "text": "buchhaltung@thaer-coit",
+      "conf": 0.98,
+      "box": [
+       511,
+       2644,
+       856,
+       2692
+      ]
+     },
+     {
+      "text": "REA-Nr XY-353082",
+      "conf": 0.691,
+      "box": [
+       1584,
+       2653,
+       1862,
+       2689
+      ]
+     },
+     {
+      "text": "39100 Bozen",
+      "conf": 0.805,
+      "box": [
+       143,
+       2682,
+       326,
+       2718
+      ]
+     },
+     {
+      "text": "WwIthaer-coit",
+      "conf": 0.24,
+      "box": [
+       486,
+       2686,
+       705,
+       2715
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

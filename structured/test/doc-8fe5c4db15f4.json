@@ -1,0 +1,2883 @@
+{
+ "document": {
+  "id": "doc-8fe5c4db15f4",
+  "file": "doc-8fe5c4db15f4.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2407,
+     "height": 3209,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2555,
+     "height": 3406,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Donau Getränke GmbH",
+  "address": {
+   "street": "Stadtstraße 14",
+   "postal_code": "1100",
+   "city": "Kien",
+   "country": "AT"
+  },
+  "phone": "443 865 116286",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhal tung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": "872.80",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "customer_reference",
+   "number": "4521375652",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefon 443 865 116286",
+   "page": 1,
+   "bbox": [
+    1725,
+    411,
+    2123,
+    448
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ausstellungsdatun 1 . Januar 2026",
+   "page": 1,
+   "bbox": [
+    313,
+    1206,
+    985,
+    1256
+   ]
+  },
+  {
+   "category": "other",
+   "text": "m 26. Dezember 2025",
+   "page": 1,
+   "bbox": [
+    1690,
+    1238,
+    2093,
+    1275
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Fur die erbrachten Leistungen berechnen wir Ihnen:",
+   "page": 1,
+   "bbox": [
+    313,
+    1369,
+    1300,
+    1423
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 978 Fruchtekorb Buro",
+   "page": 1,
+   "bbox": [
+    512,
+    1602,
+    1000,
+    1643
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DOX = 963 Kaffeebohnen 1 kg",
+   "page": 1,
+   "bbox": [
+    512,
+    1691,
+    1021,
+    1740
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DOX = 506 Gruyere AOP",
+   "page": 1,
+   "bbox": [
+    509,
+    1783,
+    897,
+    1823
+   ]
+  },
+  {
+   "category": "other",
+   "text": "49 . Dezorber 2025 Llererechein 67671 <",
+   "page": 1,
+   "bbox": [
+    321,
+    1865,
+    955,
+    1905
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON =506 Gruyere AOP",
+   "page": 1,
+   "bbox": [
+    507,
+    1951,
+    894,
+    1991
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 506 Gruyere AOP",
+   "page": 1,
+   "bbox": [
+    503,
+    2117,
+    892,
+    2159
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17 . Dezeeber 2028",
+   "page": 1,
+   "bbox": [
+    319,
+    2201,
+    588,
+    2234
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A 35 . 00o , 00 €",
+   "page": 1,
+   "bbox": [
+    1791,
+    2312,
+    2065,
+    2354
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DON = 729 Orangensaft frisch gepresst",
+   "page": 1,
+   "bbox": [
+    499,
+    2455,
+    1195,
+    2502
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Donau cefranke Gbh Releron 248 882",
+   "page": 1,
+   "bbox": [
+    291,
+    2679,
+    862,
+    2720
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Total exkl USC .",
+   "page": 2,
+   "bbox": [
+    1470,
+    538,
+    1782,
+    578
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Falligkeit: 21 . Januar 2026",
+   "page": 2,
+   "bbox": [
+    415,
+    816,
+    953,
+    869
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dral Goeranxe Gaoh Zolo{on 368 863",
+   "page": 2,
+   "bbox": [
+    435,
+    2758,
+    973,
+    2786
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A7s: 6740 8677 o 1716",
+   "page": 2,
+   "bbox": [
+    1083,
+    2790,
+    1447,
+    2818
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    322,
+    742,
+    724,
+    781
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.885,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    324,
+    795,
+    549,
+    839
+   ],
+   "raw_text": "Buchhal tung",
+   "normalized_value": "Buchhal tung",
+   "confidence": 0.564,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    322,
+    846,
+    563,
+    883
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    324,
+    900,
+    523,
+    932
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.894,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    324,
+    900,
+    523,
+    932
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.894,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    321,
+    950,
+    465,
+    982
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 0.966,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "€",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 1 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    356,
+    1261,
+    858,
+    1304
+   ],
+   "raw_text": "4521375652",
+   "normalized_value": "4521375652",
+   "confidence": 0.824,
+   "extraction_method": "label_value ('ihre referenz')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1143,
+    412,
+    1593,
+    462
+   ],
+   "raw_text": "Donau Getränke GmbH",
+   "normalized_value": "Donau Getränke GmbH",
+   "confidence": 0.984,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1142,
+    469,
+    1398,
+    506
+   ],
+   "raw_text": "Stadtstraße 14",
+   "normalized_value": "Stadtstraße 14",
+   "confidence": 0.583,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1144,
+    517,
+    1308,
+    548
+   ],
+   "raw_text": "1100 Kien",
+   "normalized_value": "1100",
+   "confidence": 0.542,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1144,
+    517,
+    1308,
+    548
+   ],
+   "raw_text": "1100 Kien",
+   "normalized_value": "Kien",
+   "confidence": 0.542,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "AT",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1725,
+    411,
+    2123,
+    448
+   ],
+   "raw_text": "Telefon 443 865 116286",
+   "normalized_value": "443 865 116286",
+   "confidence": 0.429,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1470,
+    526,
+    2151,
+    578
+   ],
+   "raw_text": "Total exkl USC . 108 . 872,80",
+   "normalized_value": "872.80",
+   "confidence": 0.244,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-8fe5c4db15f4.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 41
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 11
+   }
+  ],
+  "unassigned_segments": 108
+ },
+ "raw_ocr": {
+  "id": "doc-8fe5c4db15f4",
+  "file": "doc-8fe5c4db15f4.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "4/2",
+     "Donau Getränke GmbH Telefon 443 865 116286",
+     "Donau Getränke Stadtstraße 14 Ma1l infoedonau-getraenke.at",
+     "1100 Kien W donau-getraenke G6",
+     "Osterreich",
+     "bonau corranzeon 3608l8rr68e 14 14oo 51on",
+     "Elsinore Research AG",
+     "Buchhal tung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Rechnung",
+     "Ausstellungsdatun 1 . Januar 2026 Kundennunmer 93029 Gelvefert m 26. Dezember",
+     "2025",
+     "Ihre Referenz 4521375652",
+     "Fur die erbrachten Leistungen berechnen wir Ihnen:",
+     "Position code Artikelbezeichnung US€ ,",
+     "Anzanl stuckpreis Gegantpreis",
+     "Satz",
+     "DON = 978 Fruchtekorb Buro 100 , 00 Stk 35 , 50 A 3.550 , 00",
+     "C",
+     "2 DOX = 963 Kaffeebohnen 1 kg 2 , 00 Stk 28 , 00",
+     "56 , 00 C",
+     "3 DOX = 506 Gruyere AOP 7 , 25 kg 28 , 00",
+     "203 , 00 C",
+     "49 . Dezorber 2025 Llererechein 67671 <",
+     "DON =506 Gruyere AOP 2 . 480,00 kg 28 , 00 A 69 . 440 , 00 C",
+     "29 Dezerher 3023 Lieferachein 259683",
+     "5 DON = 506 Gruyere AOP 18 , 60 kg 28 , 00 520,80",
+     "€",
+     "17 . Dezeeber 2028 Liererachein 2327326",
+     "DON = 506 Gruyere AOP 1 . 250 ,00 kg 28 , 00 A 35 . 00o , 00",
+     "€",
+     "4 D#zerder 2828 Lieferachein 636862 6",
+     "DON = 729 Orangensaft frisch gepresst 20,00 1 5 , 15 103 ,00",
+     "€",
+     "Uae 2 ,",
+     "Donau cefranke Gbh Releron 248 882 Kontolirax UiD (Ck)",
+     "Scadtetrane 1 6 126286 Ar8: 6740 8677 {70! 2826 usr= Idxr",
+     "o on *aal intoedonau BIC: Oxyxared Cite-950.279,683 2 Aru49467241",
+     "ecraenro 05 Fitaerduch Fx",
+     "L donau- 38!303p",
+     "gerraenre e"
+    ],
+    "words": [
+     {
+      "text": "4/2",
+      "conf": 0.636,
+      "box": [
+       2074,
+       271,
+       2126,
+       300
+      ]
+     },
+     {
+      "text": "Donau Getränke GmbH",
+      "conf": 0.984,
+      "box": [
+       1143,
+       412,
+       1593,
+       462
+      ]
+     },
+     {
+      "text": "Telefon",
+      "conf": 0.429,
+      "box": [
+       1725,
+       411,
+       1857,
+       443
+      ]
+     },
+     {
+      "text": "443",
+      "conf": 0.641,
+      "box": [
+       1871,
+       416,
+       1928,
+       443
+      ]
+     },
+     {
+      "text": "865",
+      "conf": 0.904,
+      "box": [
+       1941,
+       416,
+       2000,
+       445
+      ]
+     },
+     {
+      "text": "116286",
+      "conf": 0.658,
+      "box": [
+       2011,
+       419,
+       2123,
+       448
+      ]
+     },
+     {
+      "text": "Donau Getränke",
+      "conf": 0.972,
+      "box": [
+       491,
+       461,
+       882,
+       515
+      ]
+     },
+     {
+      "text": "Stadtstraße",
+      "conf": 0.971,
+      "box": [
+       1142,
+       469,
+       1347,
+       506
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.583,
+      "box": [
+       1357,
+       476,
+       1398,
+       503
+      ]
+     },
+     {
+      "text": "Ma1l",
+      "conf": 0.153,
+      "box": [
+       1618,
+       456,
+       1694,
+       486
+      ]
+     },
+     {
+      "text": "infoedonau-getraenke.at",
+      "conf": 0.403,
+      "box": [
+       1709,
+       455,
+       2122,
+       497
+      ]
+     },
+     {
+      "text": "1100 Kien",
+      "conf": 0.542,
+      "box": [
+       1144,
+       517,
+       1308,
+       548
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.004,
+      "box": [
+       1723,
+       509,
+       1785,
+       533
+      ]
+     },
+     {
+      "text": "donau-getraenke",
+      "conf": 0.672,
+      "box": [
+       1795,
+       506,
+       2071,
+       542
+      ]
+     },
+     {
+      "text": "G6",
+      "conf": 0.093,
+      "box": [
+       2079,
+       514,
+       2121,
+       541
+      ]
+     },
+     {
+      "text": "Osterreich",
+      "conf": 0.865,
+      "box": [
+       1139,
+       558,
+       1327,
+       599
+      ]
+     },
+     {
+      "text": "bonau corranzeon",
+      "conf": 0.033,
+      "box": [
+       325,
+       682,
+       597,
+       710
+      ]
+     },
+     {
+      "text": "3608l8rr68e",
+      "conf": 0.019,
+      "box": [
+       629,
+       685,
+       787,
+       716
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.144,
+      "box": [
+       798,
+       693,
+       826,
+       713
+      ]
+     },
+     {
+      "text": "14oo",
+      "conf": 0.137,
+      "box": [
+       863,
+       690,
+       927,
+       716
+      ]
+     },
+     {
+      "text": "51on",
+      "conf": 0.065,
+      "box": [
+       934,
+       696,
+       994,
+       715
+      ]
+     },
+     {
+      "text": "Elsinore",
+      "conf": 0.99,
+      "box": [
+       322,
+       742,
+       490,
+       781
+      ]
+     },
+     {
+      "text": "Research",
+      "conf": 0.954,
+      "box": [
+       502,
+       750,
+       664,
+       781
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.885,
+      "box": [
+       677,
+       752,
+       724,
+       781
+      ]
+     },
+     {
+      "text": "Buchhal",
+      "conf": 0.999,
+      "box": [
+       324,
+       797,
+       468,
+       829
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 0.995,
+      "box": [
+       322,
+       846,
+       507,
+       883
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       522,
+       853,
+       563,
+       882
+      ]
+     },
+     {
+      "text": "4052",
+      "conf": 0.998,
+      "box": [
+       324,
+       900,
+       405,
+       929
+      ]
+     },
+     {
+      "text": "Basel",
+      "conf": 0.894,
+      "box": [
+       421,
+       900,
+       523,
+       932
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.966,
+      "box": [
+       321,
+       950,
+       465,
+       982
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       311,
+       1081,
+       589,
+       1167
+      ]
+     },
+     {
+      "text": "Ausstellungsdatun",
+      "conf": 0.73,
+      "box": [
+       313,
+       1206,
+       691,
+       1256
+      ]
+     },
+     {
+      "text": "1 .",
+      "conf": 0.549,
+      "box": [
+       705,
+       1219,
+       744,
+       1248
+      ]
+     },
+     {
+      "text": "Januar",
+      "conf": 1.0,
+      "box": [
+       762,
+       1219,
+       887,
+       1250
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 1.0,
+      "box": [
+       900,
+       1221,
+       985,
+       1253
+      ]
+     },
+     {
+      "text": "Kundennunmer",
+      "conf": 0.991,
+      "box": [
+       1037,
+       1221,
+       1302,
+       1262
+      ]
+     },
+     {
+      "text": "93029",
+      "conf": 1.0,
+      "box": [
+       1317,
+       1229,
+       1421,
+       1260
+      ]
+     },
+     {
+      "text": "Gelvefert",
+      "conf": 0.181,
+      "box": [
+       1475,
+       1234,
+       1672,
+       1265
+      ]
+     },
+     {
+      "text": "m",
+      "conf": 0.386,
+      "box": [
+       1690,
+       1241,
+       1739,
+       1268
+      ]
+     },
+     {
+      "text": "26.",
+      "conf": 0.986,
+      "box": [
+       1753,
+       1239,
+       1815,
+       1270
+      ]
+     },
+     {
+      "text": "Dezember",
+      "conf": 0.992,
+      "box": [
+       1832,
+       1238,
+       1997,
+       1275
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 0.997,
+      "box": [
+       2011,
+       1244,
+       2093,
+       1275
+      ]
+     },
+     {
+      "text": "Ihre",
+      "conf": 0.824,
+      "box": [
+       356,
+       1261,
+       445,
+       1293
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.849,
+      "box": [
+       462,
+       1261,
+       640,
+       1301
+      ]
+     },
+     {
+      "text": "4521375652",
+      "conf": 1.0,
+      "box": [
+       656,
+       1265,
+       858,
+       1304
+      ]
+     },
+     {
+      "text": "Fur",
+      "conf": 0.985,
+      "box": [
+       313,
+       1369,
+       380,
+       1401
+      ]
+     },
+     {
+      "text": "die",
+      "conf": 0.938,
+      "box": [
+       394,
+       1372,
+       458,
+       1403
+      ]
+     },
+     {
+      "text": "erbrachten Leistungen berechnen wir",
+      "conf": 0.759,
+      "box": [
+       469,
+       1369,
+       1169,
+       1421
+      ]
+     },
+     {
+      "text": "Ihnen:",
+      "conf": 0.915,
+      "box": [
+       1179,
+       1385,
+       1300,
+       1423
+      ]
+     },
+     {
+      "text": "Position",
+      "conf": 0.243,
+      "box": [
+       329,
+       1490,
+       491,
+       1521
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 0.522,
+      "box": [
+       514,
+       1495,
+       598,
+       1524
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.995,
+      "box": [
+       677,
+       1490,
+       1043,
+       1541
+      ]
+     },
+     {
+      "text": "US€ ,",
+      "conf": 0.131,
+      "box": [
+       1731,
+       1489,
+       1817,
+       1527
+      ]
+     },
+     {
+      "text": "Anzanl",
+      "conf": 0.551,
+      "box": [
+       1359,
+       1510,
+       1481,
+       1541
+      ]
+     },
+     {
+      "text": "stuckpreis",
+      "conf": 0.649,
+      "box": [
+       1506,
+       1510,
+       1711,
+       1552
+      ]
+     },
+     {
+      "text": "Gegantpreis",
+      "conf": 0.753,
+      "box": [
+       1857,
+       1518,
+       2082,
+       1559
+      ]
+     },
+     {
+      "text": "Satz",
+      "conf": 0.74,
+      "box": [
+       1748,
+       1540,
+       1838,
+       1579
+      ]
+     },
+     {
+      "text": "DON = 978",
+      "conf": 0.608,
+      "box": [
+       512,
+       1603,
+       654,
+       1634
+      ]
+     },
+     {
+      "text": "Fruchtekorb",
+      "conf": 0.999,
+      "box": [
+       676,
+       1602,
+       901,
+       1643
+      ]
+     },
+     {
+      "text": "Buro",
+      "conf": 0.988,
+      "box": [
+       913,
+       1610,
+       1000,
+       1642
+      ]
+     },
+     {
+      "text": "100 , 00",
+      "conf": 0.476,
+      "box": [
+       1277,
+       1615,
+       1404,
+       1653
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.974,
+      "box": [
+       1417,
+       1620,
+       1481,
+       1652
+      ]
+     },
+     {
+      "text": "35 , 50",
+      "conf": 0.899,
+      "box": [
+       1602,
+       1624,
+       1708,
+       1660
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.717,
+      "box": [
+       1808,
+       1630,
+       1835,
+       1659
+      ]
+     },
+     {
+      "text": "3.550 , 00",
+      "conf": 0.407,
+      "box": [
+       1877,
+       1626,
+       2041,
+       1666
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.953,
+      "box": [
+       2054,
+       1635,
+       2083,
+       1664
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.994,
+      "box": [
+       330,
+       1694,
+       349,
+       1718
+      ]
+     },
+     {
+      "text": "DOX = 963",
+      "conf": 0.634,
+      "box": [
+       512,
+       1693,
+       654,
+       1724
+      ]
+     },
+     {
+      "text": "Kaffeebohnen",
+      "conf": 0.998,
+      "box": [
+       676,
+       1691,
+       918,
+       1732
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.93,
+      "box": [
+       934,
+       1706,
+       953,
+       1728
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.995,
+      "box": [
+       970,
+       1699,
+       1021,
+       1740
+      ]
+     },
+     {
+      "text": "2 , 00",
+      "conf": 0.485,
+      "box": [
+       1316,
+       1707,
+       1402,
+       1743
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.99,
+      "box": [
+       1414,
+       1710,
+       1481,
+       1742
+      ]
+     },
+     {
+      "text": "28 , 00",
+      "conf": 0.77,
+      "box": [
+       1600,
+       1711,
+       1705,
+       1749
+      ]
+     },
+     {
+      "text": "56 , 00",
+      "conf": 0.475,
+      "box": [
+       1935,
+       1719,
+       2041,
+       1755
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.87,
+      "box": [
+       2051,
+       1723,
+       2080,
+       1752
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.569,
+      "box": [
+       330,
+       1782,
+       347,
+       1806
+      ]
+     },
+     {
+      "text": "DOX = 506",
+      "conf": 0.453,
+      "box": [
+       509,
+       1783,
+       651,
+       1815
+      ]
+     },
+     {
+      "text": "Gruyere",
+      "conf": 0.976,
+      "box": [
+       674,
+       1785,
+       820,
+       1823
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.731,
+      "box": [
+       833,
+       1791,
+       897,
+       1820
+      ]
+     },
+     {
+      "text": "7 , 25",
+      "conf": 0.701,
+      "box": [
+       1336,
+       1797,
+       1419,
+       1833
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.998,
+      "box": [
+       1431,
+       1800,
+       1480,
+       1838
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.655,
+      "box": [
+       1658,
+       1806,
+       1704,
+       1835
+      ]
+     },
+     {
+      "text": "203 , 00",
+      "conf": 0.797,
+      "box": [
+       1910,
+       1810,
+       2039,
+       1846
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.787,
+      "box": [
+       2049,
+       1813,
+       2078,
+       1842
+      ]
+     },
+     {
+      "text": "49 .",
+      "conf": 0.267,
+      "box": [
+       321,
+       1866,
+       373,
+       1892
+      ]
+     },
+     {
+      "text": "Dezorber 2025",
+      "conf": 0.277,
+      "box": [
+       383,
+       1865,
+       597,
+       1898
+      ]
+     },
+     {
+      "text": "Llererechein 67671 <",
+      "conf": 0.114,
+      "box": [
+       633,
+       1868,
+       955,
+       1905
+      ]
+     },
+     {
+      "text": "DON =506",
+      "conf": 0.787,
+      "box": [
+       507,
+       1951,
+       649,
+       1983
+      ]
+     },
+     {
+      "text": "Gruyere",
+      "conf": 0.997,
+      "box": [
+       671,
+       1953,
+       815,
+       1991
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.981,
+      "box": [
+       828,
+       1956,
+       894,
+       1988
+      ]
+     },
+     {
+      "text": "2 . 480,00 kg",
+      "conf": 0.531,
+      "box": [
+       1253,
+       1965,
+       1477,
+       2009
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.689,
+      "box": [
+       1655,
+       1974,
+       1699,
+       2005
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.504,
+      "box": [
+       1801,
+       1976,
+       1827,
+       2008
+      ]
+     },
+     {
+      "text": "69 . 440 , 00",
+      "conf": 0.473,
+      "box": [
+       1849,
+       1973,
+       2034,
+       2014
+      ]
+     },
+     {
+      "text": "C",
+      "conf": 0.258,
+      "box": [
+       2046,
+       1981,
+       2073,
+       2010
+      ]
+     },
+     {
+      "text": "29",
+      "conf": 0.388,
+      "box": [
+       319,
+       2034,
+       360,
+       2060
+      ]
+     },
+     {
+      "text": "Dezerher",
+      "conf": 0.303,
+      "box": [
+       381,
+       2034,
+       514,
+       2066
+      ]
+     },
+     {
+      "text": "3023",
+      "conf": 0.118,
+      "box": [
+       522,
+       2039,
+       591,
+       2065
+      ]
+     },
+     {
+      "text": "Lieferachein 259683",
+      "conf": 0.181,
+      "box": [
+       630,
+       2037,
+       953,
+       2074
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.852,
+      "box": [
+       325,
+       2120,
+       342,
+       2142
+      ]
+     },
+     {
+      "text": "DON = 506",
+      "conf": 0.788,
+      "box": [
+       503,
+       2117,
+       648,
+       2153
+      ]
+     },
+     {
+      "text": "Gruyere",
+      "conf": 0.857,
+      "box": [
+       669,
+       2121,
+       813,
+       2159
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.943,
+      "box": [
+       825,
+       2127,
+       892,
+       2156
+      ]
+     },
+     {
+      "text": "18 , 60",
+      "conf": 0.934,
+      "box": [
+       1308,
+       2136,
+       1412,
+       2172
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.999,
+      "box": [
+       1423,
+       2138,
+       1472,
+       2174
+      ]
+     },
+     {
+      "text": "28 , 00",
+      "conf": 0.49,
+      "box": [
+       1591,
+       2141,
+       1695,
+       2177
+      ]
+     },
+     {
+      "text": "520,80",
+      "conf": 0.992,
+      "box": [
+       1902,
+       2144,
+       2032,
+       2186
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.791,
+      "box": [
+       2041,
+       2149,
+       2070,
+       2181
+      ]
+     },
+     {
+      "text": "17 . Dezeeber 2028",
+      "conf": 0.234,
+      "box": [
+       319,
+       2201,
+       588,
+       2234
+      ]
+     },
+     {
+      "text": "Liererachein 2327326",
+      "conf": 0.213,
+      "box": [
+       628,
+       2204,
+       950,
+       2242
+      ]
+     },
+     {
+      "text": "DON = 506",
+      "conf": 0.758,
+      "box": [
+       501,
+       2286,
+       645,
+       2322
+      ]
+     },
+     {
+      "text": "Gruyere",
+      "conf": 0.831,
+      "box": [
+       666,
+       2291,
+       810,
+       2330
+      ]
+     },
+     {
+      "text": "AOP",
+      "conf": 0.987,
+      "box": [
+       820,
+       2291,
+       891,
+       2328
+      ]
+     },
+     {
+      "text": "1 . 250 ,00",
+      "conf": 0.654,
+      "box": [
+       1245,
+       2304,
+       1409,
+       2340
+      ]
+     },
+     {
+      "text": "28 , 00",
+      "conf": 0.957,
+      "box": [
+       1585,
+       2308,
+       1693,
+       2346
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.926,
+      "box": [
+       1791,
+       2315,
+       1820,
+       2344
+      ]
+     },
+     {
+      "text": "35 . 00o , 00",
+      "conf": 0.198,
+      "box": [
+       1839,
+       2312,
+       2027,
+       2354
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.724,
+      "box": [
+       2039,
+       2320,
+       2065,
+       2349
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.18,
+      "box": [
+       313,
+       2370,
+       355,
+       2396
+      ]
+     },
+     {
+      "text": "D#zerder",
+      "conf": 0.083,
+      "box": [
+       376,
+       2372,
+       509,
+       2402
+      ]
+     },
+     {
+      "text": "2828",
+      "conf": 0.448,
+      "box": [
+       517,
+       2375,
+       586,
+       2401
+      ]
+     },
+     {
+      "text": "Lieferachein 636862 6",
+      "conf": 0.066,
+      "box": [
+       624,
+       2376,
+       944,
+       2409
+      ]
+     },
+     {
+      "text": "DON = 729",
+      "conf": 0.495,
+      "box": [
+       499,
+       2455,
+       641,
+       2488
+      ]
+     },
+     {
+      "text": "Orangensaft",
+      "conf": 0.88,
+      "box": [
+       661,
+       2456,
+       886,
+       2497
+      ]
+     },
+     {
+      "text": "frisch",
+      "conf": 0.997,
+      "box": [
+       899,
+       2460,
+       1024,
+       2498
+      ]
+     },
+     {
+      "text": "gepresst",
+      "conf": 0.958,
+      "box": [
+       1033,
+       2470,
+       1195,
+       2502
+      ]
+     },
+     {
+      "text": "20,00 1",
+      "conf": 0.815,
+      "box": [
+       1321,
+       2472,
+       1465,
+       2508
+      ]
+     },
+     {
+      "text": "5 , 15",
+      "conf": 0.54,
+      "box": [
+       1604,
+       2477,
+       1688,
+       2513
+      ]
+     },
+     {
+      "text": "103 ,00",
+      "conf": 0.916,
+      "box": [
+       1893,
+       2479,
+       2021,
+       2522
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.679,
+      "box": [
+       2034,
+       2488,
+       2060,
+       2517
+      ]
+     },
+     {
+      "text": "Uae",
+      "conf": 0.138,
+      "box": [
+       359,
+       2548,
+       413,
+       2575
+      ]
+     },
+     {
+      "text": "2 ,",
+      "conf": 0.738,
+      "box": [
+       439,
+       2553,
+       473,
+       2577
+      ]
+     },
+     {
+      "text": "Donau cefranke",
+      "conf": 0.278,
+      "box": [
+       291,
+       2679,
+       517,
+       2716
+      ]
+     },
+     {
+      "text": "Gbh",
+      "conf": 0.434,
+      "box": [
+       524,
+       2686,
+       596,
+       2712
+      ]
+     },
+     {
+      "text": "Releron",
+      "conf": 0.097,
+      "box": [
+       624,
+       2688,
+       741,
+       2717
+      ]
+     },
+     {
+      "text": "248",
+      "conf": 0.178,
+      "box": [
+       753,
+       2697,
+       800,
+       2716
+      ]
+     },
+     {
+      "text": "882",
+      "conf": 0.128,
+      "box": [
+       810,
+       2693,
+       862,
+       2720
+      ]
+     },
+     {
+      "text": "Kontolirax",
+      "conf": 0.149,
+      "box": [
+       980,
+       2695,
+       1158,
+       2727
+      ]
+     },
+     {
+      "text": "Scadtetrane",
+      "conf": 0.051,
+      "box": [
+       293,
+       2714,
+       468,
+       2746
+      ]
+     },
+     {
+      "text": "1 6",
+      "conf": 0.305,
+      "box": [
+       479,
+       2718,
+       516,
+       2745
+      ]
+     },
+     {
+      "text": "126286",
+      "conf": 0.424,
+      "box": [
+       624,
+       2721,
+       724,
+       2750
+      ]
+     },
+     {
+      "text": "UiD (Ck)",
+      "conf": 0.157,
+      "box": [
+       1436,
+       2703,
+       1581,
+       2739
+      ]
+     },
+     {
+      "text": "usr=",
+      "conf": 0.039,
+      "box": [
+       1826,
+       2716,
+       1890,
+       2740
+      ]
+     },
+     {
+      "text": "Idxr",
+      "conf": 0.37,
+      "box": [
+       1884,
+       2711,
+       1957,
+       2747
+      ]
+     },
+     {
+      "text": "o",
+      "conf": 0.324,
+      "box": [
+       293,
+       2749,
+       363,
+       2775
+      ]
+     },
+     {
+      "text": "Ar8:",
+      "conf": 0.115,
+      "box": [
+       978,
+       2729,
+       1047,
+       2758
+      ]
+     },
+     {
+      "text": "6740",
+      "conf": 0.259,
+      "box": [
+       1056,
+       2731,
+       1125,
+       2758
+      ]
+     },
+     {
+      "text": "8677 {70!",
+      "conf": 0.138,
+      "box": [
+       1134,
+       2734,
+       1278,
+       2763
+      ]
+     },
+     {
+      "text": "2826",
+      "conf": 0.216,
+      "box": [
+       1287,
+       2736,
+       1356,
+       2763
+      ]
+     },
+     {
+      "text": "Cite-950.279,683",
+      "conf": 0.209,
+      "box": [
+       1437,
+       2739,
+       1674,
+       2770
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.07,
+      "box": [
+       1683,
+       2744,
+       1752,
+       2770
+      ]
+     },
+     {
+      "text": "Aru49467241",
+      "conf": 0.113,
+      "box": [
+       1822,
+       2743,
+       1999,
+       2780
+      ]
+     },
+     {
+      "text": "on",
+      "conf": 0.065,
+      "box": [
+       369,
+       2754,
+       438,
+       2778
+      ]
+     },
+     {
+      "text": "*aal",
+      "conf": 0.015,
+      "box": [
+       622,
+       2754,
+       691,
+       2783
+      ]
+     },
+     {
+      "text": "intoedonau",
+      "conf": 0.241,
+      "box": [
+       702,
+       2756,
+       862,
+       2785
+      ]
+     },
+     {
+      "text": "BIC: Oxyxared",
+      "conf": 0.278,
+      "box": [
+       978,
+       2761,
+       1191,
+       2794
+      ]
+     },
+     {
+      "text": "ecraenro",
+      "conf": 0.061,
+      "box": [
+       622,
+       2791,
+       769,
+       2818
+      ]
+     },
+     {
+      "text": "05",
+      "conf": 0.053,
+      "box": [
+       777,
+       2794,
+       814,
+       2818
+      ]
+     },
+     {
+      "text": "Fitaerduch",
+      "conf": 0.015,
+      "box": [
+       1823,
+       2781,
+       1983,
+       2808
+      ]
+     },
+     {
+      "text": "Fx",
+      "conf": 0.254,
+      "box": [
+       1991,
+       2784,
+       2030,
+       2810
+      ]
+     },
+     {
+      "text": "L",
+      "conf": 0.061,
+      "box": [
+       625,
+       2827,
+       678,
+       2847
+      ]
+     },
+     {
+      "text": "donau-",
+      "conf": 0.244,
+      "box": [
+       687,
+       2824,
+       781,
+       2850
+      ]
+     },
+     {
+      "text": "38!303p",
+      "conf": 0.254,
+      "box": [
+       1821,
+       2814,
+       1938,
+       2840
+      ]
+     },
+     {
+      "text": "gerraenre",
+      "conf": 0.072,
+      "box": [
+       622,
+       2856,
+       769,
+       2885
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.123,
+      "box": [
+       778,
+       2862,
+       813,
+       2882
+      ]
+     },
+     {
+      "text": "tung",
+      "conf": 0.564,
+      "box": [
+       459,
+       795,
+       549,
+       839
+      ]
+     },
+     {
+      "text": "28 ,",
+      "conf": 0.915,
+      "box": [
+       1595,
+       1800,
+       1665,
+       1842
+      ]
+     },
+     {
+      "text": "28 ,",
+      "conf": 0.727,
+      "box": [
+       1590,
+       1967,
+       1661,
+       2010
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 0.624,
+      "box": [
+       1413,
+       2301,
+       1474,
+       2348
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "steuerdetrage Total exkl USC . 108 . 872,80",
+     "Ust,-Sat2 Beneseungsgrundlage Use: USt 2 . 830, 69",
+     "246 4 108 .872,80 24810,69 111 .703,49 €",
+     "Summe brutto",
+     "Falligkeit: 21 . Januar 2026",
+     "Dral Goeranxe Gaoh Zolo{on 368 863 Konrotibax UiD (Ch) UsE-[oxr",
+     "Stadratfare 14 216386 A7s: 6740 8677 o 1716 Cae 830,278,842 st 4r8467241",
+     "110o Vien 8anl in{omoneu - DIC: Oxynafed Vrecnducn ca",
+     "gefraeuks < 331j08}",
+     "Ve1 201au",
+     "getraonke 5"
+    ],
+    "words": [
+     {
+      "text": "Total",
+      "conf": 0.954,
+      "box": [
+       1470,
+       539,
+       1574,
+       578
+      ]
+     },
+     {
+      "text": "exkl",
+      "conf": 0.931,
+      "box": [
+       1585,
+       538,
+       1675,
+       575
+      ]
+     },
+     {
+      "text": "USC .",
+      "conf": 0.244,
+      "box": [
+       1701,
+       538,
+       1782,
+       568
+      ]
+     },
+     {
+      "text": "108 . 872,80",
+      "conf": 0.933,
+      "box": [
+       1949,
+       526,
+       2151,
+       566
+      ]
+     },
+     {
+      "text": "steuerdetrage",
+      "conf": 0.103,
+      "box": [
+       699,
+       549,
+       937,
+       586
+      ]
+     },
+     {
+      "text": "Ust,-Sat2",
+      "conf": 0.134,
+      "box": [
+       717,
+       607,
+       873,
+       643
+      ]
+     },
+     {
+      "text": "Beneseungsgrundlage",
+      "conf": 0.58,
+      "box": [
+       900,
+       595,
+       1218,
+       644
+      ]
+     },
+     {
+      "text": "Use:",
+      "conf": 0.175,
+      "box": [
+       1310,
+       596,
+       1380,
+       624
+      ]
+     },
+     {
+      "text": "USt",
+      "conf": 0.926,
+      "box": [
+       1472,
+       610,
+       1537,
+       640
+      ]
+     },
+     {
+      "text": "2 . 830,",
+      "conf": 0.751,
+      "box": [
+       1990,
+       595,
+       2108,
+       631
+      ]
+     },
+     {
+      "text": "69",
+      "conf": 0.998,
+      "box": [
+       2104,
+       592,
+       2154,
+       645
+      ]
+     },
+     {
+      "text": "246",
+      "conf": 0.36,
+      "box": [
+       788,
+       666,
+       840,
+       691
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.263,
+      "box": [
+       853,
+       667,
+       874,
+       687
+      ]
+     },
+     {
+      "text": "108 .872,80",
+      "conf": 0.676,
+      "box": [
+       1049,
+       652,
+       1218,
+       683
+      ]
+     },
+     {
+      "text": "24810,69",
+      "conf": 0.167,
+      "box": [
+       1249,
+       650,
+       1383,
+       680
+      ]
+     },
+     {
+      "text": "Summe",
+      "conf": 0.988,
+      "box": [
+       1472,
+       687,
+       1585,
+       720
+      ]
+     },
+     {
+      "text": "brutto",
+      "conf": 0.98,
+      "box": [
+       1598,
+       680,
+       1736,
+       719
+      ]
+     },
+     {
+      "text": "111 .703,49",
+      "conf": 0.46,
+      "box": [
+       1881,
+       673,
+       2105,
+       711
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.785,
+      "box": [
+       2122,
+       671,
+       2152,
+       704
+      ]
+     },
+     {
+      "text": "Falligkeit:",
+      "conf": 0.8,
+      "box": [
+       415,
+       821,
+       651,
+       869
+      ]
+     },
+     {
+      "text": "21 .",
+      "conf": 0.484,
+      "box": [
+       663,
+       825,
+       723,
+       856
+      ]
+     },
+     {
+      "text": "Januar",
+      "conf": 0.998,
+      "box": [
+       737,
+       823,
+       856,
+       853
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 1.0,
+      "box": [
+       870,
+       816,
+       953,
+       852
+      ]
+     },
+     {
+      "text": "Dral",
+      "conf": 0.277,
+      "box": [
+       435,
+       2764,
+       509,
+       2785
+      ]
+     },
+     {
+      "text": "Goeranxe",
+      "conf": 0.106,
+      "box": [
+       519,
+       2760,
+       643,
+       2786
+      ]
+     },
+     {
+      "text": "Gaoh",
+      "conf": 0.046,
+      "box": [
+       653,
+       2764,
+       717,
+       2785
+      ]
+     },
+     {
+      "text": "Zolo{on",
+      "conf": 0.038,
+      "box": [
+       745,
+       2758,
+       856,
+       2786
+      ]
+     },
+     {
+      "text": "368",
+      "conf": 0.059,
+      "box": [
+       869,
+       2764,
+       913,
+       2782
+      ]
+     },
+     {
+      "text": "863",
+      "conf": 0.235,
+      "box": [
+       921,
+       2758,
+       973,
+       2786
+      ]
+     },
+     {
+      "text": "Konrotibax",
+      "conf": 0.275,
+      "box": [
+       1086,
+       2760,
+       1255,
+       2786
+      ]
+     },
+     {
+      "text": "UiD (Ch)",
+      "conf": 0.109,
+      "box": [
+       1525,
+       2755,
+       1662,
+       2786
+      ]
+     },
+     {
+      "text": "UsE-[oxr",
+      "conf": 0.115,
+      "box": [
+       1902,
+       2755,
+       2030,
+       2784
+      ]
+     },
+     {
+      "text": "Stadratfare",
+      "conf": 0.08,
+      "box": [
+       434,
+       2792,
+       600,
+       2818
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.088,
+      "box": [
+       611,
+       2796,
+       642,
+       2817
+      ]
+     },
+     {
+      "text": "216386",
+      "conf": 0.176,
+      "box": [
+       745,
+       2790,
+       840,
+       2818
+      ]
+     },
+     {
+      "text": "A7s:",
+      "conf": 0.19,
+      "box": [
+       1083,
+       2790,
+       1149,
+       2818
+      ]
+     },
+     {
+      "text": "6740",
+      "conf": 0.273,
+      "box": [
+       1161,
+       2790,
+       1226,
+       2815
+      ]
+     },
+     {
+      "text": "8677",
+      "conf": 0.403,
+      "box": [
+       1236,
+       2793,
+       1297,
+       2814
+      ]
+     },
+     {
+      "text": "o",
+      "conf": 0.12,
+      "box": [
+       1311,
+       2793,
+       1371,
+       2814
+      ]
+     },
+     {
+      "text": "1716",
+      "conf": 0.103,
+      "box": [
+       1379,
+       2790,
+       1447,
+       2815
+      ]
+     },
+     {
+      "text": "Cae",
+      "conf": 0.076,
+      "box": [
+       1525,
+       2790,
+       1580,
+       2815
+      ]
+     },
+     {
+      "text": "830,278,842",
+      "conf": 0.362,
+      "box": [
+       1587,
+       2790,
+       1756,
+       2815
+      ]
+     },
+     {
+      "text": "st",
+      "conf": 0.561,
+      "box": [
+       1766,
+       2793,
+       1829,
+       2814
+      ]
+     },
+     {
+      "text": "4r8467241",
+      "conf": 0.092,
+      "box": [
+       1901,
+       2787,
+       2072,
+       2815
+      ]
+     },
+     {
+      "text": "110o Vien",
+      "conf": 0.075,
+      "box": [
+       431,
+       2822,
+       571,
+       2850
+      ]
+     },
+     {
+      "text": "8anl",
+      "conf": 0.022,
+      "box": [
+       748,
+       2824,
+       811,
+       2850
+      ]
+     },
+     {
+      "text": "in{omoneu -",
+      "conf": 0.122,
+      "box": [
+       820,
+       2824,
+       981,
+       2850
+      ]
+     },
+     {
+      "text": "DIC:",
+      "conf": 0.146,
+      "box": [
+       1086,
+       2822,
+       1151,
+       2850
+      ]
+     },
+     {
+      "text": "Oxynafed",
+      "conf": 0.165,
+      "box": [
+       1161,
+       2822,
+       1290,
+       2847
+      ]
+     },
+     {
+      "text": "Vrecnducn",
+      "conf": 0.019,
+      "box": [
+       1903,
+       2822,
+       2059,
+       2847
+      ]
+     },
+     {
+      "text": "ca",
+      "conf": 0.064,
+      "box": [
+       2069,
+       2825,
+       2103,
+       2843
+      ]
+     },
+     {
+      "text": "gefraeuks",
+      "conf": 0.018,
+      "box": [
+       748,
+       2856,
+       885,
+       2881
+      ]
+     },
+     {
+      "text": "<",
+      "conf": 0.38,
+      "box": [
+       895,
+       2860,
+       927,
+       2878
+      ]
+     },
+     {
+      "text": "331j08}",
+      "conf": 0.059,
+      "box": [
+       1901,
+       2851,
+       2014,
+       2879
+      ]
+     },
+     {
+      "text": "Ve1",
+      "conf": 0.003,
+      "box": [
+       749,
+       2892,
+       799,
+       2910
+      ]
+     },
+     {
+      "text": "201au",
+      "conf": 0.067,
+      "box": [
+       808,
+       2892,
+       884,
+       2910
+      ]
+     },
+     {
+      "text": "getraonke",
+      "conf": 0.082,
+      "box": [
+       748,
+       2918,
+       886,
+       2946
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.219,
+      "box": [
+       895,
+       2924,
+       927,
+       2942
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

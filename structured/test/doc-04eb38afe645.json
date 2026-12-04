@@ -1,0 +1,1531 @@
+{
+ "document": {
+  "id": "doc-04eb38afe645",
+  "file": "doc-04eb38afe645.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0050/2025",
+  "issue_date": null,
+  "due_date": "2025-08-31",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Vlachos Security S.A.",
+  "address": {
+   "street": "Papanikoli Street 52",
+   "postal_code": null,
+   "city": null,
+   "country": "GR"
+  },
+  "phone": "211 965 9423",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-162.475.323",
+  "company_id": "EL845163646"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "8.10",
+  "total_including_tax": "162475.323",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "GR5809127758142402795784281",
+  "bic": "UGTMGRBQ",
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": "RF97404027058551",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-407233",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-255232",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone 211 965 9423 Email accounts@vlachos-security gr Website wwwvlachos-security gr",
+   "page": 1,
+   "bbox": [
+    186,
+    505,
+    1516,
+    551
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Vlachos Security S A Papanikoli Street 52-57022 Sindos",
+   "page": 1,
+   "bbox": [
+    188,
+    677,
+    825,
+    718
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sindos; 2 July 2025",
+   "page": 1,
+   "bbox": [
+    1597,
+    1127,
+    1903,
+    1170
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam;",
+   "page": 1,
+   "bbox": [
+    193,
+    1539,
+    497,
+    1581
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    195,
+    1618,
+    987,
+    1662
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Client ID 41529 Account manager A Alexiou - Delivery note LS-407233",
+   "page": 1,
+   "bbox": [
+    194,
+    1693,
+    1266,
+    1736
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Winter snow clearing service",
+   "page": 1,
+   "bbox": [
+    320,
+    1924,
+    771,
+    1974
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "25 June 2025 . Delivery note LS-255232",
+   "page": 1,
+   "bbox": [
+    209,
+    2016,
+    715,
+    2055
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VAT 8 Taxable amount",
+   "page": 1,
+   "bbox": [
+    630,
+    2235,
+    997,
+    2271
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IBAN: GR58 0912 7758 1424 0279 5784 281",
+   "page": 2,
+   "bbox": [
+    182,
+    385,
+    893,
+    425
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Remittance reference: RF97 4040 2705 8551",
+   "page": 2,
+   "bbox": [
+    183,
+    487,
+    937,
+    528
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-162.475.323 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Phone 211 965 9423 Email accounts@vlachos-security gr Website wwwvlachos-security gr"
+    ]
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country GR"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    188,
+    746,
+    537,
+    786
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.959,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    188,
+    798,
+    515,
+    841
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    190,
+    849,
+    402,
+    891
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    191,
+    901,
+    375,
+    939
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.619,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    191,
+    901,
+    375,
+    939
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.619,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    191,
+    1008,
+    690,
+    1046
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.975,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    515,
+    1379,
+    711,
+    1467
+   ],
+   "raw_text": "Invoice no. 0050/2025",
+   "normalized_value": "0050/2025",
+   "confidence": 0.782,
+   "extraction_method": "label_value ('invoice no')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    189,
+    1378,
+    449,
+    1476
+   ],
+   "raw_text": "Pay by 31 August 2025",
+   "normalized_value": "2025-08-31",
+   "confidence": 0.712,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    194,
+    1693,
+    1266,
+    1736
+   ],
+   "raw_text": "LS-407233",
+   "normalized_value": "LS-407233",
+   "confidence": 0.658,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    209,
+    2016,
+    715,
+    2055
+   ],
+   "raw_text": "LS-255232",
+   "normalized_value": "LS-255232",
+   "confidence": 0.459,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    914,
+    247,
+    1384,
+    312
+   ],
+   "raw_text": "Vlachos Security S.A.",
+   "normalized_value": "Vlachos Security S.A.",
+   "confidence": 0.674,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    914,
+    318,
+    1204,
+    356
+   ],
+   "raw_text": "Papanikoli Street 52",
+   "normalized_value": "Papanikoli Street 52",
+   "confidence": 0.949,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    916,
+    413,
+    1023,
+    445
+   ],
+   "raw_text": "Greece",
+   "normalized_value": "GR",
+   "confidence": 0.969,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    186,
+    505,
+    1516,
+    551
+   ],
+   "raw_text": "Phone 211 965 9423",
+   "normalized_value": "211 965 9423",
+   "confidence": 0.671,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1125,
+    2651,
+    1478,
+    2687
+   ],
+   "raw_text": "CHE-162.475.323",
+   "normalized_value": "CHE-162.475.323",
+   "confidence": 0.458,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 1,
+   "bbox": [
+    1590,
+    2648,
+    1877,
+    2681
+   ],
+   "raw_text": "VAT No EL845163646",
+   "normalized_value": "EL845163646",
+   "confidence": 0.658,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    182,
+    385,
+    893,
+    425
+   ],
+   "raw_text": "GR58 0912 7758 1424 0279 5784 281",
+   "normalized_value": "GR5809127758142402795784281",
+   "confidence": 0.6,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    183,
+    487,
+    937,
+    528
+   ],
+   "raw_text": "RF97 4040 2705 8551",
+   "normalized_value": "RF97404027058551",
+   "confidence": 0.834,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 2,
+   "bbox": [
+    181,
+    325,
+    339,
+    377
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    184,
+    437,
+    459,
+    478
+   ],
+   "raw_text": "BIC: UGTMGRBQ",
+   "normalized_value": "UGTMGRBQ",
+   "confidence": 0.701,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    199,
+    2111,
+    369,
+    2142
+   ],
+   "raw_text": "A= VAT 8,10",
+   "normalized_value": "8.10",
+   "confidence": 0.303,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1125,
+    2333,
+    1478,
+    2687
+   ],
+   "raw_text": "Total UID (CH); CHE-162.475.323",
+   "normalized_value": "162475.323",
+   "confidence": 0.458,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-04eb38afe645.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 32
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 9
+   }
+  ],
+  "unassigned_segments": 57
+ },
+ "raw_ocr": {
+  "id": "doc-04eb38afe645",
+  "file": "doc-04eb38afe645.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Vlachos Security S.A.",
+     "Vlachos Security Papanikoli Street 52",
+     "570 22 Sindos",
+     "Greece",
+     "Phone 211 965 9423 Email accounts@vlachos-security gr Website wwwvlachos-security gr",
+     "Vlachos Security S A Papanikoli Street 52-57022 Sindos",
+     "Elsinore Research AG",
+     "Finance Department",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Customer UID: CHE-030.006.295",
+     "Sindos; 2 July 2025",
+     "VAT Invoice",
+     "Pay by Invoice no.",
+     "31 August 2025 0050/2025",
+     "Dear Sir or Madam;",
+     "Thank you for your order We invoice you as follows:",
+     "Client ID 41529 Account manager A Alexiou - Delivery note LS-407233",
+     "Item Unit VAT",
+     "Item Qty _ price Amount",
+     "code 9",
+     "Winter snow clearing service VLA-329 1,00 fixed 475, 00 A 475,00 €",
+     "25 June 2025 . Delivery note LS-255232",
+     "A= VAT 8,10",
+     "VATbreakdown Net total 475, 00",
+     "VAT 8 Taxable amount VAT VAT 38 , 48",
+     "8,1 % 475,00 38, 48",
+     "Total 513, 48 €",
+     "Vlachos Security SA Phone 211965 9423 UID (CH); CHE-162.475.323 VAT No EL845163646",
+     "Papanikoli Street 52 Email accounts@vlachos-security gr GEMI No 929414395473",
+     "570 22 Sindos Website wwwvlachos-security gr"
+    ],
+    "words": [
+     {
+      "text": "Vlachos Security S.A.",
+      "conf": 0.674,
+      "box": [
+       914,
+       247,
+       1384,
+       312
+      ]
+     },
+     {
+      "text": "Vlachos Security",
+      "conf": 1.0,
+      "box": [
+       249,
+       309,
+       660,
+       381
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52",
+      "conf": 0.949,
+      "box": [
+       914,
+       318,
+       1204,
+       356
+      ]
+     },
+     {
+      "text": "570 22 Sindos",
+      "conf": 0.999,
+      "box": [
+       915,
+       364,
+       1122,
+       402
+      ]
+     },
+     {
+      "text": "Greece",
+      "conf": 0.969,
+      "box": [
+       916,
+       413,
+       1023,
+       445
+      ]
+     },
+     {
+      "text": "Phone 211 965 9423",
+      "conf": 0.671,
+      "box": [
+       186,
+       513,
+       485,
+       551
+      ]
+     },
+     {
+      "text": "Email accounts@vlachos-security gr",
+      "conf": 0.919,
+      "box": [
+       515,
+       508,
+       1020,
+       551
+      ]
+     },
+     {
+      "text": "Website wwwvlachos-security gr",
+      "conf": 0.976,
+      "box": [
+       1052,
+       505,
+       1516,
+       547
+      ]
+     },
+     {
+      "text": "Vlachos Security S A",
+      "conf": 0.569,
+      "box": [
+       188,
+       679,
+       418,
+       718
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52-57022 Sindos",
+      "conf": 0.617,
+      "box": [
+       428,
+       677,
+       825,
+       713
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.959,
+      "box": [
+       188,
+       746,
+       537,
+       786
+      ]
+     },
+     {
+      "text": "Finance Department",
+      "conf": 0.999,
+      "box": [
+       188,
+       798,
+       515,
+       841
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       190,
+       849,
+       402,
+       891
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.619,
+      "box": [
+       191,
+       901,
+       375,
+       939
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       191,
+       954,
+       379,
+       992
+      ]
+     },
+     {
+      "text": "Customer UID: CHE-030.006.295",
+      "conf": 0.975,
+      "box": [
+       191,
+       1008,
+       690,
+       1046
+      ]
+     },
+     {
+      "text": "Sindos; 2 July 2025",
+      "conf": 0.576,
+      "box": [
+       1597,
+       1127,
+       1903,
+       1170
+      ]
+     },
+     {
+      "text": "VAT Invoice",
+      "conf": 0.654,
+      "box": [
+       191,
+       1258,
+       541,
+       1320
+      ]
+     },
+     {
+      "text": "by",
+      "conf": 0.999,
+      "box": [
+       264,
+       1383,
+       313,
+       1423
+      ]
+     },
+     {
+      "text": "Invoice no.",
+      "conf": 0.782,
+      "box": [
+       515,
+       1379,
+       707,
+       1417
+      ]
+     },
+     {
+      "text": "31 August 2025",
+      "conf": 0.712,
+      "box": [
+       192,
+       1428,
+       449,
+       1476
+      ]
+     },
+     {
+      "text": "0050/2025",
+      "conf": 0.875,
+      "box": [
+       517,
+       1429,
+       711,
+       1467
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam;",
+      "conf": 0.51,
+      "box": [
+       193,
+       1539,
+       497,
+       1581
+      ]
+     },
+     {
+      "text": "Thank you for your order We invoice you as follows:",
+      "conf": 0.981,
+      "box": [
+       195,
+       1618,
+       987,
+       1662
+      ]
+     },
+     {
+      "text": "Client ID 41529",
+      "conf": 0.833,
+      "box": [
+       194,
+       1702,
+       438,
+       1735
+      ]
+     },
+     {
+      "text": "Account manager A Alexiou - Delivery note LS-407233",
+      "conf": 0.658,
+      "box": [
+       449,
+       1693,
+       1266,
+       1736
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.997,
+      "box": [
+       1083,
+       1788,
+       1164,
+       1820
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1525,
+       1781,
+       1613,
+       1819
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.969,
+      "box": [
+       1634,
+       1783,
+       1704,
+       1819
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.996,
+      "box": [
+       316,
+       1817,
+       402,
+       1855
+      ]
+     },
+     {
+      "text": "Qty _",
+      "conf": 0.392,
+      "box": [
+       1374,
+       1810,
+       1449,
+       1851
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.81,
+      "box": [
+       1766,
+       1807,
+       1888,
+       1838
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 1.0,
+      "box": [
+       1084,
+       1840,
+       1172,
+       1876
+      ]
+     },
+     {
+      "text": "price",
+      "conf": 0.62,
+      "box": [
+       1502,
+       1829,
+       1618,
+       1878
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 0.789,
+      "box": [
+       1672,
+       1836,
+       1706,
+       1868
+      ]
+     },
+     {
+      "text": "Winter snow clearing service",
+      "conf": 0.824,
+      "box": [
+       320,
+       1924,
+       771,
+       1974
+      ]
+     },
+     {
+      "text": "VLA-329",
+      "conf": 0.993,
+      "box": [
+       1086,
+       1922,
+       1237,
+       1966
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.998,
+      "box": [
+       1255,
+       1922,
+       1346,
+       1960
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1356,
+       1920,
+       1464,
+       1958
+      ]
+     },
+     {
+      "text": "475, 00",
+      "conf": 0.829,
+      "box": [
+       1486,
+       1922,
+       1615,
+       1962
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.985,
+      "box": [
+       1677,
+       1923,
+       1701,
+       1952
+      ]
+     },
+     {
+      "text": "475,00",
+      "conf": 0.996,
+      "box": [
+       1726,
+       1920,
+       1855,
+       1960
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.997,
+      "box": [
+       1864,
+       1921,
+       1891,
+       1952
+      ]
+     },
+     {
+      "text": "25 June 2025 . Delivery note LS-255232",
+      "conf": 0.459,
+      "box": [
+       209,
+       2016,
+       715,
+       2055
+      ]
+     },
+     {
+      "text": "A= VAT 8,10",
+      "conf": 0.303,
+      "box": [
+       199,
+       2111,
+       369,
+       2142
+      ]
+     },
+     {
+      "text": "VATbreakdown",
+      "conf": 0.997,
+      "box": [
+       612,
+       2181,
+       842,
+       2213
+      ]
+     },
+     {
+      "text": "Net total",
+      "conf": 1.0,
+      "box": [
+       1212,
+       2187,
+       1355,
+       2225
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.987,
+      "box": [
+       1862,
+       2184,
+       1909,
+       2217
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.894,
+      "box": [
+       630,
+       2238,
+       687,
+       2268
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.414,
+      "box": [
+       697,
+       2238,
+       723,
+       2268
+      ]
+     },
+     {
+      "text": "Taxable amount",
+      "conf": 0.7,
+      "box": [
+       753,
+       2235,
+       997,
+       2271
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.994,
+      "box": [
+       1062,
+       2236,
+       1119,
+       2265
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.999,
+      "box": [
+       1214,
+       2253,
+       1284,
+       2294
+      ]
+     },
+     {
+      "text": "48",
+      "conf": 1.0,
+      "box": [
+       1861,
+       2249,
+       1910,
+       2289
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.765,
+      "box": [
+       630,
+       2293,
+       726,
+       2325
+      ]
+     },
+     {
+      "text": "475,00",
+      "conf": 0.997,
+      "box": [
+       888,
+       2291,
+       1000,
+       2322
+      ]
+     },
+     {
+      "text": "38, 48",
+      "conf": 0.931,
+      "box": [
+       1029,
+       2288,
+       1124,
+       2333
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1214,
+       2333,
+       1311,
+       2374
+      ]
+     },
+     {
+      "text": "513, 48",
+      "conf": 0.935,
+      "box": [
+       1723,
+       2329,
+       1867,
+       2371
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1880,
+       2330,
+       1909,
+       2361
+      ]
+     },
+     {
+      "text": "Vlachos Security SA",
+      "conf": 0.85,
+      "box": [
+       201,
+       2658,
+       456,
+       2691
+      ]
+     },
+     {
+      "text": "Phone 211965 9423",
+      "conf": 0.976,
+      "box": [
+       572,
+       2653,
+       836,
+       2689
+      ]
+     },
+     {
+      "text": "UID (CH); CHE-162.475.323",
+      "conf": 0.458,
+      "box": [
+       1125,
+       2651,
+       1478,
+       2687
+      ]
+     },
+     {
+      "text": "VAT No EL845163646",
+      "conf": 0.658,
+      "box": [
+       1590,
+       2648,
+       1877,
+       2681
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52",
+      "conf": 0.932,
+      "box": [
+       201,
+       2691,
+       454,
+       2724
+      ]
+     },
+     {
+      "text": "Email accounts@vlachos-security gr",
+      "conf": 0.962,
+      "box": [
+       574,
+       2689,
+       1017,
+       2726
+      ]
+     },
+     {
+      "text": "GEMI No 929414395473",
+      "conf": 0.787,
+      "box": [
+       1590,
+       2684,
+       1909,
+       2715
+      ]
+     },
+     {
+      "text": "570 22 Sindos",
+      "conf": 0.982,
+      "box": [
+       201,
+       2727,
+       383,
+       2759
+      ]
+     },
+     {
+      "text": "Website wwwvlachos-security gr",
+      "conf": 0.79,
+      "box": [
+       574,
+       2720,
+       983,
+       2759
+      ]
+     },
+     {
+      "text": "Pay",
+      "conf": 1.0,
+      "box": [
+       189,
+       1378,
+       268,
+       1425
+      ]
+     },
+     {
+      "text": "475,",
+      "conf": 0.999,
+      "box": [
+       1777,
+       2175,
+       1867,
+       2222
+      ]
+     },
+     {
+      "text": "38 ,",
+      "conf": 0.986,
+      "box": [
+       1798,
+       2246,
+       1867,
+       2288
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Net 60 days",
+     "Banking",
+     "IBAN: GR58 0912 7758 1424 0279 5784 281",
+     "BIC: UGTMGRBQ",
+     "Remittance reference: RF97 4040 2705 8551",
+     "Kind regards",
+     "Vlachos Security SA Phone 211965 9423 UID (CHI: CHE-162475323 VAT No EL845163646",
+     "Papanikoli Street 52 Email accounts@vlachos-security gr GEMI No 929414395473",
+     "570 22 Sindos Website wwwvlachos-security gr"
+    ],
+    "words": [
+     {
+      "text": "Net 60 days",
+      "conf": 0.998,
+      "box": [
+       183,
+       258,
+       383,
+       306
+      ]
+     },
+     {
+      "text": "Banking",
+      "conf": 1.0,
+      "box": [
+       181,
+       325,
+       339,
+       377
+      ]
+     },
+     {
+      "text": "IBAN: GR58 0912 7758 1424 0279 5784 281",
+      "conf": 0.6,
+      "box": [
+       182,
+       385,
+       893,
+       425
+      ]
+     },
+     {
+      "text": "BIC: UGTMGRBQ",
+      "conf": 0.701,
+      "box": [
+       184,
+       437,
+       459,
+       478
+      ]
+     },
+     {
+      "text": "Remittance reference: RF97 4040 2705 8551",
+      "conf": 0.834,
+      "box": [
+       183,
+       487,
+       937,
+       528
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 0.992,
+      "box": [
+       182,
+       579,
+       388,
+       624
+      ]
+     },
+     {
+      "text": "Vlachos Security SA",
+      "conf": 0.773,
+      "box": [
+       173,
+       2663,
+       431,
+       2695
+      ]
+     },
+     {
+      "text": "Phone 211965 9423",
+      "conf": 0.999,
+      "box": [
+       543,
+       2661,
+       809,
+       2699
+      ]
+     },
+     {
+      "text": "UID (CHI: CHE-162475323",
+      "conf": 0.578,
+      "box": [
+       1099,
+       2666,
+       1450,
+       2699
+      ]
+     },
+     {
+      "text": "VAT No EL845163646",
+      "conf": 0.805,
+      "box": [
+       1561,
+       2667,
+       1853,
+       2703
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52",
+      "conf": 0.964,
+      "box": [
+       172,
+       2694,
+       427,
+       2730
+      ]
+     },
+     {
+      "text": "Email accounts@vlachos-security gr",
+      "conf": 0.911,
+      "box": [
+       545,
+       2697,
+       990,
+       2736
+      ]
+     },
+     {
+      "text": "GEMI No 929414395473",
+      "conf": 0.711,
+      "box": [
+       1561,
+       2701,
+       1885,
+       2737
+      ]
+     },
+     {
+      "text": "570 22 Sindos",
+      "conf": 0.824,
+      "box": [
+       173,
+       2729,
+       356,
+       2762
+      ]
+     },
+     {
+      "text": "Website wwwvlachos-security gr",
+      "conf": 0.836,
+      "box": [
+       547,
+       2731,
+       955,
+       2767
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

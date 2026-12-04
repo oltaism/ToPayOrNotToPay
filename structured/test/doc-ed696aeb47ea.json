@@ -1,0 +1,1861 @@
+{
+ "document": {
+  "id": "doc-ed696aeb47ea",
+  "file": "doc-ed696aeb47ea.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2026",
+  "issue_date": "2026-01-30",
+  "due_date": "2026-02-09",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Électricité Île-de-France SNC",
+  "address": {
+   "street": "Avenue Jean Jaurès 23",
+   "postal_code": "92100",
+   "city": "Boulogne-Billancourt",
+   "country": null
+  },
+  "phone": "04 35 90 92 38",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-708.286.542",
+  "company_id": "FRO4952361582"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "65905.00",
+   "tax_amount": "5338.31"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "5880.00",
+   "tax_amount": "152.88"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "5491.19",
+  "total_including_tax": "71627.50",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "FR7611448331047644857902692",
+  "bic": "ZOBSFRVO",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "57464/33",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel. 04 35 90 92 38 E-mail factures@electricite-ile-de-francefr www electricite-ile-de-france fr",
+   "page": 1,
+   "bbox": [
+    431,
+    524,
+    1581,
+    578
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+   "page": 1,
+   "bbox": [
+    121,
+    1336,
+    1192,
+    1391
+   ]
+  },
+  {
+   "category": "other",
+   "text": "BON DE COMMANDE 57464/33 ' TRAITÉ PAR F Arnaud - LIVRÉ LE 28/01/2026",
+   "page": 1,
+   "bbox": [
+    120,
+    1402,
+    1059,
+    1454
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Capteur de proximité inductif",
+   "page": 1,
+   "bbox": [
+    432,
+    1540,
+    823,
+    1587
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Câble de commande 5 x 15 mm?",
+   "page": 1,
+   "bbox": [
+    437,
+    1781,
+    855,
+    1828
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Électricite Ile-de-France SNC Tél 04 35 90 92 38",
+   "page": 1,
+   "bbox": [
+    145,
+    2578,
+    727,
+    2618
+   ]
+  },
+  {
+   "category": "other",
+   "text": "N' TVA intracommunautaire FRO4952361582",
+   "page": 1,
+   "bbox": [
+    1171,
+    2559,
+    1689,
+    2598
+   ]
+  },
+  {
+   "category": "other",
+   "text": "23 Avenue Jean Jaures",
+   "page": 1,
+   "bbox": [
+    146,
+    2620,
+    404,
+    2654
+   ]
+  },
+  {
+   "category": "other",
+   "text": "En cas de retard de paiement une indemnité forfaitaire de 40 €",
+   "page": 1,
+   "bbox": [
+    1173,
+    2624,
+    1889,
+    2667
+   ]
+  },
+  {
+   "category": "other",
+   "text": "pour frais de recouvrement sera exigée.",
+   "page": 1,
+   "bbox": [
+    1171,
+    2666,
+    1623,
+    2705
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pas descompte pour paiement anticipé.",
+   "page": 1,
+   "bbox": [
+    1173,
+    2696,
+    1624,
+    2736
+   ]
+  },
+  {
+   "category": "other",
+   "text": "COMPTE IBAN: FR76 1144 8331 0476 4485 7902 692",
+   "page": 2,
+   "bbox": [
+    124,
+    353,
+    800,
+    395
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Avec nos meilleures salutations",
+   "page": 2,
+   "bbox": [
+    131,
+    748,
+    540,
+    787
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Électricite Ile-de-France SNC Tel 04 35 90 92 38",
+   "page": 2,
+   "bbox": [
+    154,
+    2566,
+    737,
+    2602
+   ]
+  },
+  {
+   "category": "other",
+   "text": "No TVA intracommunautaire FRo4952361582",
+   "page": 2,
+   "bbox": [
+    1182,
+    2551,
+    1698,
+    2588
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pas descompte pour paiement anticipe.",
+   "page": 2,
+   "bbox": [
+    1182,
+    2688,
+    1634,
+    2727
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Tel. 04 35 90 92 38 E-mail factures@electricite-ile-de-francefr www electricite-ile-de-france fr"
+    ]
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country FR"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1063,
+    650,
+    1353,
+    688
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.986,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1067,
+    694,
+    1237,
+    726
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.98,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1066,
+    725,
+    1211,
+    761
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.704,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1066,
+    725,
+    1211,
+    761
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.704,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1068,
+    798,
+    1519,
+    836
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.884,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    119,
+    1123,
+    571,
+    1178
+   ],
+   "raw_text": "Facture 0001/2026",
+   "normalized_value": "0001/2026",
+   "confidence": 0.738,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 2,
+   "bbox": [
+    122,
+    261,
+    453,
+    298
+   ],
+   "raw_text": "ÉCHEANCE: 09/02/2026",
+   "normalized_value": "2026-02-09",
+   "confidence": 0.577,
+   "extraction_method": "label_value:date_dmy ('echeance')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1480,
+    990,
+    1919,
+    1040
+   ],
+   "raw_text": "Boulogne-Billancourt, 30/01/2026",
+   "normalized_value": "2026-01-30",
+   "confidence": 0.73,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    120,
+    1402,
+    1059,
+    1454
+   ],
+   "raw_text": "57464/33 ' TRAITÉ PAR F Arnaud - LIVRÉ LE 28/01/2026",
+   "normalized_value": "57464/33",
+   "confidence": 0.717,
+   "extraction_method": "label_value ('bon de commande')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    742,
+    338,
+    1264,
+    390
+   ],
+   "raw_text": "Électricité Île-de-France SNC",
+   "normalized_value": "Électricité Île-de-France SNC",
+   "confidence": 0.981,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    871,
+    387,
+    1136,
+    423
+   ],
+   "raw_text": "23 Avenue Jean Jaurès",
+   "normalized_value": "Avenue Jean Jaurès 23",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    839,
+    415,
+    1170,
+    458
+   ],
+   "raw_text": "92100 Boulogne-Billancourt",
+   "normalized_value": "92100",
+   "confidence": 0.948,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    839,
+    415,
+    1170,
+    458
+   ],
+   "raw_text": "92100 Boulogne-Billancourt",
+   "normalized_value": "Boulogne-Billancourt",
+   "confidence": 0.948,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    431,
+    524,
+    1581,
+    578
+   ],
+   "raw_text": "Tel. 04 35 90 92 38",
+   "normalized_value": "04 35 90 92 38",
+   "confidence": 0.733,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 1,
+   "bbox": [
+    1171,
+    2559,
+    1689,
+    2598
+   ],
+   "raw_text": "TVA intracommunautaire FRO4952361582",
+   "normalized_value": "FRO4952361582",
+   "confidence": 0.54,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    510,
+    2605,
+    1125,
+    2648
+   ],
+   "raw_text": "CHE-708.286.542",
+   "normalized_value": "CHE-708.286.542",
+   "confidence": 0.853,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1256,
+    1898,
+    1915,
+    1939
+   ],
+   "raw_text": "TVAÀ8,1 % SUR 65.905,00 5.338,31",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "65905.00",
+    "tax_amount": "5338.31"
+   },
+   "confidence": 0.753,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 1,
+   "bbox": [
+    1255,
+    1951,
+    1916,
+    1993
+   ],
+   "raw_text": "TVAÀ 2,6 % SUR 5.880,00 152,88",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "5880.00",
+    "tax_amount": "152.88"
+   },
+   "confidence": 0.967,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    124,
+    353,
+    800,
+    395
+   ],
+   "raw_text": "FR76 1144 8331 0476 4485 7902 692",
+   "normalized_value": "FR7611448331047644857902692",
+   "confidence": 0.811,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    124,
+    393,
+    391,
+    432
+   ],
+   "raw_text": "SWIFT: ZOBSFRVO",
+   "normalized_value": "ZOBSFRVO",
+   "confidence": 0.969,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1254,
+    1850,
+    1911,
+    1888
+   ],
+   "raw_text": "TOTAL HORS TAXES 71.627,50 €",
+   "normalized_value": "71627.50",
+   "confidence": 0.815,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "5491.19",
+   "confidence": null,
+   "extraction_method": "sum of tax_summary"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ed696aeb47ea.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 39
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 10
+   }
+  ],
+  "unassigned_segments": 90
+ },
+ "raw_ocr": {
+  "id": "doc-ed696aeb47ea",
+  "file": "doc-ed696aeb47ea.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Électricité Île-de-France",
+     "Électricité Île-de-France SNC",
+     "23 Avenue Jean Jaurès",
+     "92100 Boulogne-Billancourt",
+     "France",
+     "Tel. 04 35 90 92 38 E-mail factures@electricite-ile-de-francefr www electricite-ile-de-france fr",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Suisse",
+     "VOTRE N' IDE: CHE-030.006.295 TVA",
+     "Boulogne-Billancourt, 30/01/2026",
+     "Facture 0001/2026",
+     "NUMÉRO DE FACTURE",
+     "0001/2026",
+     "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+     "BON DE COMMANDE 57464/33 ' TRAITÉ PAR F Arnaud - LIVRÉ LE 28/01/2026",
+     "LIBELLÉ QUANTITÉ PU 9 TVA MONTANT",
+     "LIGNE ARTICLE",
+     "Capteur de proximité inductif 15 pces 58,50 8,1 % 877,50",
+     "ELE-913",
+     "Lecteur de codes-barres 2 pces 235,00 8,1 % 470,00",
+     "ELE-320 60 pces 98,00 2,6 % 5.880,00",
+     "ELE-114 Manuel technique dentraînement",
+     "24 pces 2.100,00 8,1 % 50.400,00",
+     "ELE-486 Servomoteur 15 kW",
+     "10 pces 1400,00 8,1% 14.000,00",
+     "ELE-594 PC industriel",
+     "ELE-552 Câble de commande 5 x 15 mm? 50 mètre(s) 3,15 8,1 % 157,50",
+     "6",
+     "TOTAL HORS TAXES 71.627,50 €",
+     "TVAÀ8,1 % SUR 65.905,00 5.338,31",
+     "TVAÀ 2,6 % SUR 5.880,00 152,88",
+     "TOTAL 77.276,19 €",
+     "Électricite Ile-de-France SNC Tél 04 35 90 92 38 N' IDE (CH) N' TVA intracommunautaire FRO4952361582",
+     "23 Avenue Jean Jaures E-mail factures@electricite- CHE-708.286.542 TVA En cas de retard de paiement une indemnité forfaitaire de 40 € No SIRET 68976904058948",
+     "92100 Boulogne-Billancourt ile-de-france fr",
+     "www electricite-ile-de- pour frais de recouvrement sera exigée.",
+     "Pas descompte pour paiement anticipé.",
+     "france fr"
+    ],
+    "words": [
+     {
+      "text": "Électricité Île-de-France",
+      "conf": 0.765,
+      "box": [
+       652,
+       270,
+       1029,
+       315
+      ]
+     },
+     {
+      "text": "Électricité Île-de-France SNC",
+      "conf": 0.981,
+      "box": [
+       742,
+       338,
+       1264,
+       390
+      ]
+     },
+     {
+      "text": "23 Avenue Jean Jaurès",
+      "conf": 0.998,
+      "box": [
+       871,
+       387,
+       1136,
+       423
+      ]
+     },
+     {
+      "text": "92100 Boulogne-Billancourt",
+      "conf": 0.948,
+      "box": [
+       839,
+       415,
+       1170,
+       458
+      ]
+     },
+     {
+      "text": "France",
+      "conf": 1.0,
+      "box": [
+       962,
+       454,
+       1048,
+       481
+      ]
+     },
+     {
+      "text": "E-mail factures@electricite-ile-de-francefr",
+      "conf": 0.876,
+      "box": [
+       681,
+       531,
+       1184,
+       573
+      ]
+     },
+     {
+      "text": "www electricite-ile-de-france fr",
+      "conf": 0.8,
+      "box": [
+       1212,
+       524,
+       1581,
+       560
+      ]
+     },
+     {
+      "text": "Tel. 04 35 90 92 38",
+      "conf": 0.733,
+      "box": [
+       431,
+       542,
+       654,
+       578
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.986,
+      "box": [
+       1063,
+       650,
+       1353,
+       688
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.98,
+      "box": [
+       1067,
+       694,
+       1237,
+       726
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.704,
+      "box": [
+       1066,
+       725,
+       1211,
+       761
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 0.662,
+      "box": [
+       1067,
+       763,
+       1155,
+       792
+      ]
+     },
+     {
+      "text": "VOTRE N' IDE: CHE-030.006.295 TVA",
+      "conf": 0.884,
+      "box": [
+       1068,
+       798,
+       1519,
+       836
+      ]
+     },
+     {
+      "text": "Boulogne-Billancourt, 30/01/2026",
+      "conf": 0.73,
+      "box": [
+       1480,
+       990,
+       1919,
+       1040
+      ]
+     },
+     {
+      "text": "Facture 0001/2026",
+      "conf": 0.738,
+      "box": [
+       119,
+       1123,
+       571,
+       1178
+      ]
+     },
+     {
+      "text": "NUMÉRO DE FACTURE",
+      "conf": 0.967,
+      "box": [
+       120,
+       1220,
+       444,
+       1257
+      ]
+     },
+     {
+      "text": "0001/2026",
+      "conf": 0.989,
+      "box": [
+       119,
+       1259,
+       266,
+       1295
+      ]
+     },
+     {
+      "text": "Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes",
+      "conf": 0.806,
+      "box": [
+       121,
+       1336,
+       1192,
+       1391
+      ]
+     },
+     {
+      "text": "BON DE COMMANDE 57464/33 ' TRAITÉ PAR F Arnaud - LIVRÉ LE 28/01/2026",
+      "conf": 0.717,
+      "box": [
+       120,
+       1402,
+       1059,
+       1454
+      ]
+     },
+     {
+      "text": "QUANTITÉ",
+      "conf": 0.992,
+      "box": [
+       1259,
+       1472,
+       1422,
+       1513
+      ]
+     },
+     {
+      "text": "PU",
+      "conf": 0.999,
+      "box": [
+       1517,
+       1473,
+       1573,
+       1502
+      ]
+     },
+     {
+      "text": "9 TVA",
+      "conf": 0.904,
+      "box": [
+       1610,
+       1471,
+       1703,
+       1502
+      ]
+     },
+     {
+      "text": "MONTANT",
+      "conf": 0.878,
+      "box": [
+       1751,
+       1466,
+       1907,
+       1499
+      ]
+     },
+     {
+      "text": "LIGNE",
+      "conf": 1.0,
+      "box": [
+       141,
+       1498,
+       239,
+       1530
+      ]
+     },
+     {
+      "text": "ARTICLE",
+      "conf": 1.0,
+      "box": [
+       260,
+       1496,
+       388,
+       1525
+      ]
+     },
+     {
+      "text": "LIBELLÉ",
+      "conf": 0.991,
+      "box": [
+       429,
+       1487,
+       557,
+       1531
+      ]
+     },
+     {
+      "text": "inductif",
+      "conf": 1.0,
+      "box": [
+       708,
+       1540,
+       823,
+       1577
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       1320,
+       1537,
+       1358,
+       1569
+      ]
+     },
+     {
+      "text": "58,50",
+      "conf": 0.916,
+      "box": [
+       1497,
+       1529,
+       1576,
+       1565
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.67,
+      "box": [
+       1638,
+       1528,
+       1706,
+       1557
+      ]
+     },
+     {
+      "text": "877,50",
+      "conf": 0.998,
+      "box": [
+       1819,
+       1522,
+       1911,
+       1562
+      ]
+     },
+     {
+      "text": "ELE-913",
+      "conf": 1.0,
+      "box": [
+       262,
+       1553,
+       372,
+       1585
+      ]
+     },
+     {
+      "text": "Capteur de proximité",
+      "conf": 1.0,
+      "box": [
+       432,
+       1543,
+       714,
+       1587
+      ]
+     },
+     {
+      "text": "2 pces",
+      "conf": 0.996,
+      "box": [
+       1333,
+       1582,
+       1423,
+       1619
+      ]
+     },
+     {
+      "text": "235,00",
+      "conf": 0.991,
+      "box": [
+       1483,
+       1578,
+       1577,
+       1615
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.856,
+      "box": [
+       1638,
+       1576,
+       1706,
+       1605
+      ]
+     },
+     {
+      "text": "470,00",
+      "conf": 0.993,
+      "box": [
+       1814,
+       1572,
+       1911,
+       1608
+      ]
+     },
+     {
+      "text": "ELE-320",
+      "conf": 0.98,
+      "box": [
+       261,
+       1600,
+       379,
+       1637
+      ]
+     },
+     {
+      "text": "Lecteur de codes-barres",
+      "conf": 0.889,
+      "box": [
+       433,
+       1593,
+       747,
+       1630
+      ]
+     },
+     {
+      "text": "dentraînement",
+      "conf": 0.986,
+      "box": [
+       670,
+       1639,
+       876,
+       1676
+      ]
+     },
+     {
+      "text": "60 pces",
+      "conf": 0.793,
+      "box": [
+       1317,
+       1630,
+       1421,
+       1666
+      ]
+     },
+     {
+      "text": "98,00",
+      "conf": 0.736,
+      "box": [
+       1498,
+       1629,
+       1575,
+       1660
+      ]
+     },
+     {
+      "text": "2,6 %",
+      "conf": 0.88,
+      "box": [
+       1635,
+       1624,
+       1706,
+       1655
+      ]
+     },
+     {
+      "text": "5.880,00",
+      "conf": 0.995,
+      "box": [
+       1791,
+       1618,
+       1911,
+       1657
+      ]
+     },
+     {
+      "text": "ELE-114",
+      "conf": 0.956,
+      "box": [
+       265,
+       1651,
+       369,
+       1681
+      ]
+     },
+     {
+      "text": "Manuel technique",
+      "conf": 0.954,
+      "box": [
+       435,
+       1641,
+       672,
+       1680
+      ]
+     },
+     {
+      "text": "24 pces",
+      "conf": 0.859,
+      "box": [
+       1319,
+       1680,
+       1425,
+       1717
+      ]
+     },
+     {
+      "text": "2.100,00",
+      "conf": 0.86,
+      "box": [
+       1464,
+       1679,
+       1578,
+       1706
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.732,
+      "box": [
+       1640,
+       1674,
+       1708,
+       1703
+      ]
+     },
+     {
+      "text": "50.400,00",
+      "conf": 0.978,
+      "box": [
+       1775,
+       1668,
+       1911,
+       1707
+      ]
+     },
+     {
+      "text": "ELE-486",
+      "conf": 0.992,
+      "box": [
+       263,
+       1695,
+       382,
+       1735
+      ]
+     },
+     {
+      "text": "Servomoteur 15 kW",
+      "conf": 0.972,
+      "box": [
+       435,
+       1692,
+       697,
+       1729
+      ]
+     },
+     {
+      "text": "10 pces",
+      "conf": 0.999,
+      "box": [
+       1322,
+       1731,
+       1424,
+       1764
+      ]
+     },
+     {
+      "text": "1400,00",
+      "conf": 0.99,
+      "box": [
+       1462,
+       1723,
+       1580,
+       1761
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.81,
+      "box": [
+       1640,
+       1722,
+       1708,
+       1751
+      ]
+     },
+     {
+      "text": "14.000,00",
+      "conf": 0.945,
+      "box": [
+       1781,
+       1720,
+       1912,
+       1752
+      ]
+     },
+     {
+      "text": "ELE-594",
+      "conf": 1.0,
+      "box": [
+       266,
+       1746,
+       382,
+       1784
+      ]
+     },
+     {
+      "text": "PC industriel",
+      "conf": 0.977,
+      "box": [
+       438,
+       1743,
+       611,
+       1776
+      ]
+     },
+     {
+      "text": "50 mètre(s)",
+      "conf": 0.982,
+      "box": [
+       1273,
+       1776,
+       1423,
+       1814
+      ]
+     },
+     {
+      "text": "3,15",
+      "conf": 0.517,
+      "box": [
+       1526,
+       1777,
+       1580,
+       1806
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.794,
+      "box": [
+       1641,
+       1772,
+       1711,
+       1804
+      ]
+     },
+     {
+      "text": "157,50",
+      "conf": 0.712,
+      "box": [
+       1827,
+       1770,
+       1911,
+       1799
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.999,
+      "box": [
+       154,
+       1805,
+       170,
+       1826
+      ]
+     },
+     {
+      "text": "ELE-552",
+      "conf": 0.999,
+      "box": [
+       266,
+       1794,
+       382,
+       1832
+      ]
+     },
+     {
+      "text": "Câble de commande 5 x 15",
+      "conf": 0.881,
+      "box": [
+       437,
+       1787,
+       785,
+       1828
+      ]
+     },
+     {
+      "text": "TOTAL HORS TAXES",
+      "conf": 0.985,
+      "box": [
+       1254,
+       1855,
+       1530,
+       1888
+      ]
+     },
+     {
+      "text": "71.627,50 €",
+      "conf": 0.815,
+      "box": [
+       1768,
+       1850,
+       1911,
+       1882
+      ]
+     },
+     {
+      "text": "TVAÀ8,1 % SUR 65.905,00",
+      "conf": 0.753,
+      "box": [
+       1256,
+       1907,
+       1601,
+       1939
+      ]
+     },
+     {
+      "text": "5.338,31",
+      "conf": 0.98,
+      "box": [
+       1807,
+       1898,
+       1915,
+       1936
+      ]
+     },
+     {
+      "text": "TVAÀ 2,6 % SUR 5.880,00",
+      "conf": 0.967,
+      "box": [
+       1255,
+       1951,
+       1591,
+       1993
+      ]
+     },
+     {
+      "text": "152,88",
+      "conf": 1.0,
+      "box": [
+       1827,
+       1951,
+       1916,
+       1984
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 0.99,
+      "box": [
+       1258,
+       2024,
+       1372,
+       2057
+      ]
+     },
+     {
+      "text": "77.276,19 €",
+      "conf": 0.659,
+      "box": [
+       1753,
+       2012,
+       1917,
+       2052
+      ]
+     },
+     {
+      "text": "Électricite Ile-de-France SNC",
+      "conf": 0.868,
+      "box": [
+       145,
+       2582,
+       480,
+       2618
+      ]
+     },
+     {
+      "text": "Tél 04 35 90 92 38",
+      "conf": 0.844,
+      "box": [
+       510,
+       2578,
+       727,
+       2616
+      ]
+     },
+     {
+      "text": "N' IDE (CH)",
+      "conf": 0.656,
+      "box": [
+       870,
+       2574,
+       1023,
+       2603
+      ]
+     },
+     {
+      "text": "N' TVA intracommunautaire FRO4952361582",
+      "conf": 0.54,
+      "box": [
+       1171,
+       2559,
+       1689,
+       2598
+      ]
+     },
+     {
+      "text": "Avenue Jean Jaures",
+      "conf": 0.922,
+      "box": [
+       178,
+       2620,
+       404,
+       2651
+      ]
+     },
+     {
+      "text": "E-mail factures@electricite-",
+      "conf": 0.932,
+      "box": [
+       510,
+       2610,
+       837,
+       2648
+      ]
+     },
+     {
+      "text": "CHE-708.286.542 TVA",
+      "conf": 0.853,
+      "box": [
+       870,
+       2605,
+       1125,
+       2638
+      ]
+     },
+     {
+      "text": "No SIRET 68976904058948",
+      "conf": 0.85,
+      "box": [
+       1174,
+       2599,
+       1486,
+       2631
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 0.985,
+      "box": [
+       146,
+       2627,
+       182,
+       2654
+      ]
+     },
+     {
+      "text": "En cas de retard de paiement une indemnité forfaitaire de 40 €",
+      "conf": 0.67,
+      "box": [
+       1173,
+       2624,
+       1889,
+       2667
+      ]
+     },
+     {
+      "text": "92100 Boulogne-Billancourt",
+      "conf": 0.999,
+      "box": [
+       147,
+       2651,
+       469,
+       2689
+      ]
+     },
+     {
+      "text": "ile-de-france fr",
+      "conf": 0.9,
+      "box": [
+       511,
+       2647,
+       687,
+       2677
+      ]
+     },
+     {
+      "text": "www electricite-ile-de-",
+      "conf": 0.752,
+      "box": [
+       514,
+       2679,
+       776,
+       2711
+      ]
+     },
+     {
+      "text": "frais de recouvrement sera exigée.",
+      "conf": 0.905,
+      "box": [
+       1233,
+       2666,
+       1623,
+       2698
+      ]
+     },
+     {
+      "text": "france fr",
+      "conf": 0.98,
+      "box": [
+       514,
+       2716,
+       618,
+       2745
+      ]
+     },
+     {
+      "text": "Pas descompte pour paiement anticipé.",
+      "conf": 0.843,
+      "box": [
+       1173,
+       2696,
+       1624,
+       2736
+      ]
+     },
+     {
+      "text": "pces",
+      "conf": 1.0,
+      "box": [
+       1352,
+       1532,
+       1421,
+       1569
+      ]
+     },
+     {
+      "text": "mm?",
+      "conf": 0.985,
+      "box": [
+       780,
+       1781,
+       855,
+       1824
+      ]
+     },
+     {
+      "text": "pour",
+      "conf": 1.0,
+      "box": [
+       1171,
+       2669,
+       1236,
+       2705
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "ÉCHEANCE: 09/02/2026",
+     "BANQUE",
+     "COMPTE IBAN: FR76 1144 8331 0476 4485 7902 692",
+     "SWIFT: ZOBSFRVO",
+     "Avec nos meilleures salutations",
+     "Électricite Ile-de-France SNC Tel 04 35 90 92 38 N' IDE (CH): No TVA intracommunautaire FRo4952361582",
+     "23 Avenue Jean Jaures E-mail factures@electricite - CHE-708.286.542 TVA No SIRET 68976904058948",
+     "92100 Boulogne Billancourt ile-de-france fr En cas de retard de paiement une indemnité forfaitaire de 40 €",
+     "wwW electricite-ile-de- pour frais de recouvrement sera exigée.",
+     "france fr Pas descompte pour paiement anticipe."
+    ],
+    "words": [
+     {
+      "text": "ÉCHEANCE: 09/02/2026",
+      "conf": 0.577,
+      "box": [
+       122,
+       261,
+       453,
+       298
+      ]
+     },
+     {
+      "text": "BANQUE",
+      "conf": 0.999,
+      "box": [
+       125,
+       322,
+       255,
+       351
+      ]
+     },
+     {
+      "text": "COMPTE IBAN: FR76 1144 8331 0476 4485 7902 692",
+      "conf": 0.811,
+      "box": [
+       124,
+       353,
+       800,
+       395
+      ]
+     },
+     {
+      "text": "SWIFT: ZOBSFRVO",
+      "conf": 0.969,
+      "box": [
+       124,
+       393,
+       391,
+       432
+      ]
+     },
+     {
+      "text": "Avec nos meilleures salutations",
+      "conf": 0.987,
+      "box": [
+       131,
+       748,
+       540,
+       787
+      ]
+     },
+     {
+      "text": "Électricite Ile-de-France SNC",
+      "conf": 0.703,
+      "box": [
+       154,
+       2566,
+       491,
+       2602
+      ]
+     },
+     {
+      "text": "Tel 04 35 90 92 38",
+      "conf": 0.701,
+      "box": [
+       521,
+       2567,
+       737,
+       2599
+      ]
+     },
+     {
+      "text": "N' IDE (CH):",
+      "conf": 0.668,
+      "box": [
+       879,
+       2563,
+       1032,
+       2592
+      ]
+     },
+     {
+      "text": "No TVA intracommunautaire FRo4952361582",
+      "conf": 0.723,
+      "box": [
+       1182,
+       2551,
+       1698,
+       2588
+      ]
+     },
+     {
+      "text": "23 Avenue Jean Jaures",
+      "conf": 0.841,
+      "box": [
+       155,
+       2606,
+       413,
+       2638
+      ]
+     },
+     {
+      "text": "E-mail factures@electricite -",
+      "conf": 0.778,
+      "box": [
+       522,
+       2596,
+       846,
+       2634
+      ]
+     },
+     {
+      "text": "CHE-708.286.542 TVA",
+      "conf": 0.868,
+      "box": [
+       879,
+       2594,
+       1135,
+       2627
+      ]
+     },
+     {
+      "text": "No SIRET 68976904058948",
+      "conf": 0.902,
+      "box": [
+       1183,
+       2590,
+       1495,
+       2622
+      ]
+     },
+     {
+      "text": "Billancourt",
+      "conf": 0.978,
+      "box": [
+       345,
+       2638,
+       477,
+       2665
+      ]
+     },
+     {
+      "text": "ile-de-france fr",
+      "conf": 0.774,
+      "box": [
+       521,
+       2634,
+       696,
+       2663
+      ]
+     },
+     {
+      "text": "En cas de retard de paiement une indemnité forfaitaire de 40 €",
+      "conf": 0.627,
+      "box": [
+       1182,
+       2617,
+       1899,
+       2658
+      ]
+     },
+     {
+      "text": "92100 Boulogne",
+      "conf": 0.999,
+      "box": [
+       156,
+       2635,
+       346,
+       2673
+      ]
+     },
+     {
+      "text": "wwW electricite-ile-de-",
+      "conf": 0.442,
+      "box": [
+       523,
+       2668,
+       785,
+       2697
+      ]
+     },
+     {
+      "text": "pour frais de recouvrement sera exigée.",
+      "conf": 0.906,
+      "box": [
+       1182,
+       2653,
+       1635,
+       2693
+      ]
+     },
+     {
+      "text": "france fr",
+      "conf": 0.964,
+      "box": [
+       523,
+       2702,
+       627,
+       2731
+      ]
+     },
+     {
+      "text": "Pas descompte pour paiement anticipe.",
+      "conf": 0.741,
+      "box": [
+       1182,
+       2688,
+       1634,
+       2727
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

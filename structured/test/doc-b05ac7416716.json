@@ -1,0 +1,2493 @@
+{
+ "document": {
+  "id": "doc-b05ac7416716",
+  "file": "doc-b05ac7416716.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2338,
+     "height": 3118,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2457,
+     "height": 3276,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2025-08-19",
+  "due_date": "2025-09-08",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Mottier Machining Sàrl",
+  "address": {
+   "street": "Rue Saint-Pierre 32",
+   "postal_code": "1950",
+   "city": "Sion",
+   "country": "CH"
+  },
+  "phone": "+41 78 427 38 52",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-464.856.000",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Rescarch AG",
+  "department": "Austasse 39",
+  "address": {
+   "street": null,
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "MOT-941",
+   "description": "Setup costs",
+   "quantity": "1",
+   "unit": null,
+   "unit_price": "175.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "175.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOT-198",
+   "description": "Hardening and tempering 2'",
+   "quantity": "480.00",
+   "unit": "kg",
+   "unit_price": "3.10",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7688.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Powder coating RAL MoT-538",
+   "quantity": "7035",
+   "unit": null,
+   "unit_price": "125.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "31.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOT-685",
+   "description": "Wire EOM 2",
+   "quantity": "50",
+   "unit": null,
+   "unit_price": "91.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "228.75",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOT-685",
+   "description": "Wire EDM",
+   "quantity": "32.00",
+   "unit": null,
+   "unit_price": "91.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2928.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "10.08.2025 - Delivery na 894372 100 Wire EDM MoT-685",
+   "quantity": "8",
+   "unit": "L",
+   "unit_price": "91.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "91.50",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOT-369",
+   "description": "Turned part to drawing",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOT-369",
+   "description": "Turned part to drawing 1'",
+   "quantity": "000.00",
+   "unit": "pc",
+   "unit_price": "14.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "14500.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "29579.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "2395.90",
+  "total_including_tax": "31974.90",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Payment terms: 20 days net",
+  "iban": "CH8417381373112093304",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Mottier Machining Sàrl",
+  "reference": "RF95038505140381",
+  "additional_information": "Invoice 00101",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH8417381373112093304",
+   "creditor": {
+    "name": "Mottier Machining Sàrl",
+    "street": "Rue Saint-Pierre",
+    "house_number": "32",
+    "postal_code": "1950",
+    "city": "Sion",
+    "country": "CH"
+   },
+   "amount": "31974.90",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF95038505140381",
+   "message": "Invoice 00101",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel +41 78 427 38 52",
+   "page": 1,
+   "bbox": [
+    291,
+    330,
+    585,
+    368
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 20 days net",
+   "page": 1,
+   "bbox": [
+    344,
+    2436,
+    753,
+    2478
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ruc Saint Pierre 32",
+   "page": 1,
+   "bbox": [
+    351,
+    2714,
+    581,
+    2745
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail billing@mottier-machining ch"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "480.00 x 3.10 = 1488.00, the line shows 7688.00",
+    "candidates": [
+     "7688.00",
+     "1488.00"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7035 x 125.50 = 882892.50, the line shows 31.50",
+    "candidates": [
+     "31.50",
+     "882892.50"
+    ]
+   },
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "50 x 91.50 = 4575.00, the line shows 228.75",
+    "candidates": [
+     "228.75",
+     "4575.00"
+    ]
+   },
+   {
+    "field": "line_items[5].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "8 x 91.50 = 732.00, the line shows 91.50",
+    "candidates": [
+     "91.50",
+     "732.00"
+    ]
+   },
+   {
+    "field": "line_items[7].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "000.00 x 14.50 = 0.00, the line shows 14500.00",
+    "candidates": [
+     "14500.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 8 line amounts add up to 25643.75, the subtotal shows 29579.00",
+    "candidates": [
+     "29579.00",
+     "25643.75"
+    ]
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1176,
+    576,
+    1499,
+    614
+   ],
+   "raw_text": "Elsinore Rescarch AG",
+   "normalized_value": "Elsinore Rescarch AG",
+   "confidence": 0.965,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1178,
+    615,
+    1374,
+    653
+   ],
+   "raw_text": "Austasse 39",
+   "normalized_value": "Austasse 39",
+   "confidence": 0.974,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1178,
+    654,
+    1350,
+    692
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1178,
+    654,
+    1350,
+    692
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    309,
+    1033,
+    487,
+    1109
+   ],
+   "raw_text": "Issue date 19.08.2025",
+   "normalized_value": "2025-08-19",
+   "confidence": 0.714,
+   "extraction_method": "label_value:date_dmy ('issue date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    552,
+    1029,
+    770,
+    1104
+   ],
+   "raw_text": "Payment due 08.09.2025",
+   "normalized_value": "2025-09-08",
+   "confidence": 0.759,
+   "extraction_method": "label_value:date_dmy ('payment due')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1411,
+    325,
+    1770,
+    382
+   ],
+   "raw_text": "Mottier Machining Sàrl",
+   "normalized_value": "Mottier Machining Sàrl",
+   "confidence": 0.916,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1510,
+    374,
+    1767,
+    412
+   ],
+   "raw_text": "Rue Saint-Pierre 32",
+   "normalized_value": "Rue Saint-Pierre 32",
+   "confidence": 0.87,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    291,
+    330,
+    585,
+    368
+   ],
+   "raw_text": "Tel +41 78 427 38 52",
+   "normalized_value": "+41 78 427 38 52",
+   "confidence": 0.623,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1296,
+    2668,
+    1632,
+    2701
+   ],
+   "raw_text": "CHE464856000",
+   "normalized_value": "CHE-464.856.000",
+   "confidence": 0.226,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "1950",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Sion",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    329,
+    1276,
+    1996,
+    1339
+   ],
+   "raw_text": "Setup costs 1 00 175.00 / lump sum Fr175.00",
+   "normalized_value": "1",
+   "confidence": 0.402,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    329,
+    1276,
+    1996,
+    1339
+   ],
+   "raw_text": "Setup costs 1 00 175.00 / lump sum Fr175.00",
+   "normalized_value": "175.00",
+   "confidence": 0.402,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    329,
+    1276,
+    1996,
+    1339
+   ],
+   "raw_text": "Setup costs 1 00 175.00 / lump sum Fr175.00",
+   "normalized_value": "175.00",
+   "confidence": 0.402,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    329,
+    1276,
+    1996,
+    1339
+   ],
+   "raw_text": "Setup costs 1 00 175.00 / lump sum Fr175.00",
+   "normalized_value": "Setup costs",
+   "confidence": 0.402,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    332,
+    1359,
+    1998,
+    1419
+   ],
+   "raw_text": "Hardening and tempering 2'480.00 3.10 /kg Fr. 7'688.00",
+   "normalized_value": "480.00",
+   "confidence": 0.567,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    332,
+    1359,
+    1998,
+    1419
+   ],
+   "raw_text": "Hardening and tempering 2'480.00 3.10 /kg Fr. 7'688.00",
+   "normalized_value": "3.10",
+   "confidence": 0.567,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    332,
+    1359,
+    1998,
+    1419
+   ],
+   "raw_text": "Hardening and tempering 2'480.00 3.10 /kg Fr. 7'688.00",
+   "normalized_value": "7688.00",
+   "confidence": 0.567,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    332,
+    1359,
+    1998,
+    1419
+   ],
+   "raw_text": "Hardening and tempering 2'480.00 3.10 /kg Fr. 7'688.00",
+   "normalized_value": "Hardening and tempering 2'",
+   "confidence": 0.567,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    335,
+    1441,
+    2003,
+    1502
+   ],
+   "raw_text": "Powder coating RAL 7035 125.50 31.50 / sq m Fr.3'953.25",
+   "normalized_value": "7035",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    335,
+    1441,
+    2003,
+    1502
+   ],
+   "raw_text": "Powder coating RAL 7035 125.50 31.50 / sq m Fr.3'953.25",
+   "normalized_value": "125.50",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    335,
+    1441,
+    2003,
+    1502
+   ],
+   "raw_text": "Powder coating RAL 7035 125.50 31.50 / sq m Fr.3'953.25",
+   "normalized_value": "31.50",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    335,
+    1441,
+    2003,
+    1502
+   ],
+   "raw_text": "Powder coating RAL 7035 125.50 31.50 / sq m Fr.3'953.25",
+   "normalized_value": "Powder coating RAL MoT-538",
+   "confidence": 0.46,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    341,
+    1524,
+    2005,
+    1580
+   ],
+   "raw_text": "Wire EOM 2 50 91.50 /hr Fr 228.75",
+   "normalized_value": "50",
+   "confidence": 0.389,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    341,
+    1524,
+    2005,
+    1580
+   ],
+   "raw_text": "Wire EOM 2 50 91.50 /hr Fr 228.75",
+   "normalized_value": "91.50",
+   "confidence": 0.389,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    341,
+    1524,
+    2005,
+    1580
+   ],
+   "raw_text": "Wire EOM 2 50 91.50 /hr Fr 228.75",
+   "normalized_value": "228.75",
+   "confidence": 0.389,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    341,
+    1524,
+    2005,
+    1580
+   ],
+   "raw_text": "Wire EOM 2 50 91.50 /hr Fr 228.75",
+   "normalized_value": "Wire EOM 2",
+   "confidence": 0.389,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    341,
+    1651,
+    2010,
+    1709
+   ],
+   "raw_text": "Wire EDM 32.00 91.50 /hr Fr 2'928.00",
+   "normalized_value": "32.00",
+   "confidence": 0.541,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    341,
+    1651,
+    2010,
+    1709
+   ],
+   "raw_text": "Wire EDM 32.00 91.50 /hr Fr 2'928.00",
+   "normalized_value": "91.50",
+   "confidence": 0.541,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    341,
+    1651,
+    2010,
+    1709
+   ],
+   "raw_text": "Wire EDM 32.00 91.50 /hr Fr 2'928.00",
+   "normalized_value": "2928.00",
+   "confidence": 0.541,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    341,
+    1651,
+    2010,
+    1709
+   ],
+   "raw_text": "Wire EDM 32.00 91.50 /hr Fr 2'928.00",
+   "normalized_value": "Wire EDM",
+   "confidence": 0.541,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    338,
+    1748,
+    2015,
+    1823
+   ],
+   "raw_text": "10.08.2025 - Delivery na 8L894372 100 91.50 /hr Fr 91.50",
+   "normalized_value": "8",
+   "confidence": 0.235,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    338,
+    1748,
+    2015,
+    1823
+   ],
+   "raw_text": "10.08.2025 - Delivery na 8L894372 100 91.50 /hr Fr 91.50",
+   "normalized_value": "91.50",
+   "confidence": 0.235,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    338,
+    1748,
+    2015,
+    1823
+   ],
+   "raw_text": "10.08.2025 - Delivery na 8L894372 100 91.50 /hr Fr 91.50",
+   "normalized_value": "91.50",
+   "confidence": 0.235,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    338,
+    1748,
+    2015,
+    1823
+   ],
+   "raw_text": "10.08.2025 - Delivery na 8L894372 100 91.50 /hr Fr 91.50",
+   "normalized_value": "10.08.2025 - Delivery na 894372 100 Wire EDM MoT-685",
+   "confidence": 0.235,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    345,
+    1901,
+    2021,
+    1960
+   ],
+   "raw_text": "Turned part to drawing 1.00 1450/pc Fr 14 50",
+   "normalized_value": "1.00",
+   "confidence": 0.548,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    345,
+    1901,
+    2021,
+    1960
+   ],
+   "raw_text": "Turned part to drawing 1.00 1450/pc Fr 14 50",
+   "normalized_value": "Turned part to drawing",
+   "confidence": 0.548,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    350,
+    2029,
+    2025,
+    2087
+   ],
+   "raw_text": "Turned part to drawing 1'000.00 14.50 / pc Fr 14*500.00",
+   "normalized_value": "000.00",
+   "confidence": 0.44,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    350,
+    2029,
+    2025,
+    2087
+   ],
+   "raw_text": "Turned part to drawing 1'000.00 14.50 / pc Fr 14*500.00",
+   "normalized_value": "14.50",
+   "confidence": 0.44,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    350,
+    2029,
+    2025,
+    2087
+   ],
+   "raw_text": "Turned part to drawing 1'000.00 14.50 / pc Fr 14*500.00",
+   "normalized_value": "14500.00",
+   "confidence": 0.44,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    350,
+    2029,
+    2025,
+    2087
+   ],
+   "raw_text": "Turned part to drawing 1'000.00 14.50 / pc Fr 14*500.00",
+   "normalized_value": "Turned part to drawing 1'",
+   "confidence": 0.44,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    263,
+    2173,
+    630,
+    2214
+   ],
+   "raw_text": "CH84 1738 1373 1120 9330 4",
+   "normalized_value": "CH8417381373112093304",
+   "confidence": 0.549,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    260,
+    2347,
+    532,
+    2386
+   ],
+   "raw_text": "RF9S 0385 0514 0381",
+   "normalized_value": "RF95038505140381",
+   "confidence": 0.758,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    344,
+    2436,
+    753,
+    2478
+   ],
+   "raw_text": "Payment terms: 20 days net",
+   "normalized_value": "Payment terms: 20 days net",
+   "confidence": 0.763,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    840,
+    2193,
+    1288,
+    2651
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH8417381373112093304",
+    "amount": "31974.90",
+    "currency": "CHF",
+    "reference": "RF95038505140381"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Mottier Machining Sàrl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 00101",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1368,
+    2187,
+    2044,
+    2230
+   ],
+   "raw_text": "Net total 29*579.00",
+   "normalized_value": "29579.00",
+   "confidence": 0.801,
+   "extraction_method": "label_value ('net total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1373,
+    2241,
+    2047,
+    2286
+   ],
+   "raw_text": "VAT amount 2'395.90",
+   "normalized_value": "2395.90",
+   "confidence": 0.789,
+   "extraction_method": "label_value ('vat amount')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1390,
+    2307,
+    2030,
+    2354
+   ],
+   "raw_text": "Invoice total Fr. 31'974.90",
+   "normalized_value": "31974.90",
+   "confidence": 0.764,
+   "extraction_method": "label_value ('invoice total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-b05ac7416716.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 44
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 21
+   }
+  ],
+  "unassigned_segments": 39
+ },
+ "raw_ocr": {
+  "id": "doc-b05ac7416716",
+  "file": "doc-b05ac7416716.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Poge 12",
+     "Tel +41 78 427 38 52 Mottier Machining Sàrl",
+     "E-mail billing@mottier-machining ch Rue Saint-Pierre 32",
+     "wwwmotter-machining ch 1950 Sion",
+     "Switzerland",
+     "Elsinore Rescarch AG",
+     "Austasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Invoice",
+     "Issue date Payment due Documentino",
+     "19.08.2025 08.09.2025 00101",
+     "Period 0107.2025 = 3107.2025",
+     "Details Quantity Unit cost Total",
+     "Setup costs 1 00 175.00 / lump sum Fr175.00",
+     "MOT-941",
+     "Hardening and tempering 2'480.00 3.10 /kg Fr. 7'688.00",
+     "MOT-198",
+     "Powder coating RAL 7035 125.50 31.50 / sq m Fr.3'953.25",
+     "MoT-538",
+     "Wire EOM 2 50 91.50 /hr Fr 228.75",
+     "MOT-685",
+     "04.08.2025 - Deliveryno 8L449684",
+     "Wire EDM 32.00 91.50 /hr Fr 2'928.00",
+     "MOT-685",
+     "10.08.2025 - Delivery na 8L894372",
+     "Wire EDM 100 91.50 /hr Fr 91.50",
+     "MoT-685",
+     "09.08 2025   Delivry no 8L257428",
+     "Turned part to drawing 1.00 1450/pc Fr 14 50",
+     "MOT-369",
+     "06.08 2025 * Delivery na BL106105",
+     "Turned part to drawing 1'000.00 14.50 / pc Fr 14*500.00",
+     "MOT-369",
+     "06.08 2025 * Delivery no 8L462758",
+     "VATsummary Net total 29*579.00",
+     "VAT % Base VATamount VAT amount 2'395.90",
+     "8 196 29*57900 2'395.90",
+     "Invoice total Fr. 31'974.90",
+     "Payment terms: 20 days net",
+     "Kind regards",
+     "Motticr Machining Sar Tel41 784213862 VAT No CHE464856000 Puace ouunsdicton Sion",
+     "Ruc Saint Pierre 32 Eman bllio@motucr-machiningch",
+     "1960 Sion Mm mnotuci-machiningc"
+    ],
+    "words": [
+     {
+      "text": "Poge 12",
+      "conf": 0.203,
+      "box": [
+       1856,
+       219,
+       1966,
+       256
+      ]
+     },
+     {
+      "text": "Tel +41 78 427 38 52",
+      "conf": 0.623,
+      "box": [
+       291,
+       330,
+       585,
+       368
+      ]
+     },
+     {
+      "text": "Mottier Machining Sàrl",
+      "conf": 0.916,
+      "box": [
+       1411,
+       325,
+       1770,
+       382
+      ]
+     },
+     {
+      "text": "E-mail billing@mottier-machining ch",
+      "conf": 0.791,
+      "box": [
+       294,
+       364,
+       760,
+       406
+      ]
+     },
+     {
+      "text": "Rue Saint-Pierre 32",
+      "conf": 0.87,
+      "box": [
+       1510,
+       374,
+       1767,
+       412
+      ]
+     },
+     {
+      "text": "wwwmotter-machining ch",
+      "conf": 0.453,
+      "box": [
+       294,
+       399,
+       646,
+       436
+      ]
+     },
+     {
+      "text": "1950 Sion",
+      "conf": 0.997,
+      "box": [
+       1629,
+       408,
+       1769,
+       444
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.765,
+      "box": [
+       1610,
+       442,
+       1769,
+       478
+      ]
+     },
+     {
+      "text": "Elsinore Rescarch AG",
+      "conf": 0.965,
+      "box": [
+       1176,
+       576,
+       1499,
+       614
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.974,
+      "box": [
+       1178,
+       615,
+       1374,
+       653
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.999,
+      "box": [
+       1178,
+       654,
+       1350,
+       692
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.992,
+      "box": [
+       1179,
+       692,
+       1354,
+       725
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 0.999,
+      "box": [
+       303,
+       929,
+       463,
+       992
+      ]
+     },
+     {
+      "text": "Issue date",
+      "conf": 0.714,
+      "box": [
+       309,
+       1033,
+       482,
+       1066
+      ]
+     },
+     {
+      "text": "Payment due",
+      "conf": 0.993,
+      "box": [
+       552,
+       1029,
+       770,
+       1069
+      ]
+     },
+     {
+      "text": "Documentino",
+      "conf": 0.851,
+      "box": [
+       838,
+       1028,
+       1061,
+       1059
+      ]
+     },
+     {
+      "text": "19.08.2025",
+      "conf": 0.833,
+      "box": [
+       311,
+       1069,
+       487,
+       1109
+      ]
+     },
+     {
+      "text": "08.09.2025",
+      "conf": 0.759,
+      "box": [
+       552,
+       1066,
+       729,
+       1104
+      ]
+     },
+     {
+      "text": "00101",
+      "conf": 0.997,
+      "box": [
+       838,
+       1065,
+       942,
+       1098
+      ]
+     },
+     {
+      "text": "Period 0107.2025 = 3107.2025",
+      "conf": 0.62,
+      "box": [
+       313,
+       1156,
+       751,
+       1196
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 0.621,
+      "box": [
+       331,
+       1240,
+       440,
+       1273
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 1.0,
+      "box": [
+       1144,
+       1225,
+       1282,
+       1270
+      ]
+     },
+     {
+      "text": "Unit cost",
+      "conf": 0.925,
+      "box": [
+       1551,
+       1222,
+       1691,
+       1260
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1907,
+       1215,
+       1998,
+       1265
+      ]
+     },
+     {
+      "text": "1 00",
+      "conf": 0.402,
+      "box": [
+       1211,
+       1287,
+       1281,
+       1320
+      ]
+     },
+     {
+      "text": "175.00 / lump sum",
+      "conf": 0.97,
+      "box": [
+       1417,
+       1281,
+       1691,
+       1321
+      ]
+     },
+     {
+      "text": "Fr175.00",
+      "conf": 0.951,
+      "box": [
+       1841,
+       1276,
+       1996,
+       1313
+      ]
+     },
+     {
+      "text": "Setup costs",
+      "conf": 1.0,
+      "box": [
+       329,
+       1297,
+       504,
+       1339
+      ]
+     },
+     {
+      "text": "MOT-941",
+      "conf": 0.947,
+      "box": [
+       330,
+       1334,
+       456,
+       1372
+      ]
+     },
+     {
+      "text": "Hardening and tempering",
+      "conf": 1.0,
+      "box": [
+       332,
+       1375,
+       702,
+       1419
+      ]
+     },
+     {
+      "text": "2'480.00",
+      "conf": 0.865,
+      "box": [
+       1149,
+       1368,
+       1289,
+       1406
+      ]
+     },
+     {
+      "text": "3.10 /kg",
+      "conf": 0.567,
+      "box": [
+       1561,
+       1363,
+       1698,
+       1406
+      ]
+     },
+     {
+      "text": "Fr. 7'688.00",
+      "conf": 0.684,
+      "box": [
+       1817,
+       1359,
+       1998,
+       1399
+      ]
+     },
+     {
+      "text": "MOT-198",
+      "conf": 0.97,
+      "box": [
+       333,
+       1417,
+       461,
+       1457
+      ]
+     },
+     {
+      "text": "Powder coating RAL 7035",
+      "conf": 0.767,
+      "box": [
+       335,
+       1459,
+       719,
+       1502
+      ]
+     },
+     {
+      "text": "125.50",
+      "conf": 0.944,
+      "box": [
+       1178,
+       1451,
+       1292,
+       1489
+      ]
+     },
+     {
+      "text": "31.50 / sq m",
+      "conf": 0.46,
+      "box": [
+       1511,
+       1445,
+       1696,
+       1488
+      ]
+     },
+     {
+      "text": "Fr.3'953.25",
+      "conf": 0.672,
+      "box": [
+       1822,
+       1441,
+       2003,
+       1482
+      ]
+     },
+     {
+      "text": "MoT-538",
+      "conf": 0.496,
+      "box": [
+       335,
+       1500,
+       463,
+       1538
+      ]
+     },
+     {
+      "text": "2 50",
+      "conf": 0.389,
+      "box": [
+       1217,
+       1534,
+       1294,
+       1572
+      ]
+     },
+     {
+      "text": "91.50 /hr",
+      "conf": 0.575,
+      "box": [
+       1554,
+       1529,
+       1701,
+       1567
+      ]
+     },
+     {
+      "text": "Fr 228.75",
+      "conf": 0.82,
+      "box": [
+       1848,
+       1524,
+       2005,
+       1562
+      ]
+     },
+     {
+      "text": "Wire EOM",
+      "conf": 0.464,
+      "box": [
+       341,
+       1547,
+       494,
+       1580
+      ]
+     },
+     {
+      "text": "MOT-685",
+      "conf": 0.604,
+      "box": [
+       338,
+       1583,
+       465,
+       1625
+      ]
+     },
+     {
+      "text": "04.08.2025 - Deliveryno 8L449684",
+      "conf": 0.39,
+      "box": [
+       337,
+       1621,
+       761,
+       1670
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.904,
+      "box": [
+       1203,
+       1661,
+       1296,
+       1698
+      ]
+     },
+     {
+      "text": "91.50 /hr",
+      "conf": 0.541,
+      "box": [
+       1558,
+       1653,
+       1706,
+       1694
+      ]
+     },
+     {
+      "text": "Fr 2'928.00",
+      "conf": 0.651,
+      "box": [
+       1826,
+       1651,
+       2010,
+       1689
+      ]
+     },
+     {
+      "text": "Wire EDM",
+      "conf": 0.987,
+      "box": [
+       341,
+       1671,
+       497,
+       1709
+      ]
+     },
+     {
+      "text": "MOT-685",
+      "conf": 0.785,
+      "box": [
+       339,
+       1706,
+       469,
+       1756
+      ]
+     },
+     {
+      "text": "10.08.2025 - Delivery na 8L894372",
+      "conf": 0.235,
+      "box": [
+       338,
+       1748,
+       764,
+       1801
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.92,
+      "box": [
+       1227,
+       1785,
+       1301,
+       1823
+      ]
+     },
+     {
+      "text": "91.50 /hr",
+      "conf": 0.522,
+      "box": [
+       1561,
+       1780,
+       1711,
+       1820
+      ]
+     },
+     {
+      "text": "Fr 91.50",
+      "conf": 0.926,
+      "box": [
+       1878,
+       1778,
+       2015,
+       1815
+      ]
+     },
+     {
+      "text": "Wire EDM",
+      "conf": 0.837,
+      "box": [
+       345,
+       1797,
+       500,
+       1835
+      ]
+     },
+     {
+      "text": "MoT-685",
+      "conf": 0.563,
+      "box": [
+       343,
+       1834,
+       473,
+       1879
+      ]
+     },
+     {
+      "text": "09.08 2025   Delivry no 8L257428",
+      "conf": 0.249,
+      "box": [
+       342,
+       1870,
+       769,
+       1924
+      ]
+     },
+     {
+      "text": "Turned part to drawing",
+      "conf": 0.72,
+      "box": [
+       345,
+       1919,
+       683,
+       1960
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.548,
+      "box": [
+       1232,
+       1912,
+       1306,
+       1949
+      ]
+     },
+     {
+      "text": "1450/pc",
+      "conf": 0.966,
+      "box": [
+       1563,
+       1907,
+       1716,
+       1945
+      ]
+     },
+     {
+      "text": "Fr 14 50",
+      "conf": 0.652,
+      "box": [
+       1883,
+       1901,
+       2021,
+       1943
+      ]
+     },
+     {
+      "text": "MOT-369",
+      "conf": 0.938,
+      "box": [
+       345,
+       1958,
+       475,
+       2003
+      ]
+     },
+     {
+      "text": "06.08 2025 * Delivery na BL106105",
+      "conf": 0.232,
+      "box": [
+       344,
+       1998,
+       774,
+       2050
+      ]
+     },
+     {
+      "text": "Turned part to drawing",
+      "conf": 0.746,
+      "box": [
+       350,
+       2045,
+       686,
+       2087
+      ]
+     },
+     {
+      "text": "1'000.00",
+      "conf": 0.916,
+      "box": [
+       1171,
+       2038,
+       1309,
+       2076
+      ]
+     },
+     {
+      "text": "14.50 / pc",
+      "conf": 0.44,
+      "box": [
+       1568,
+       2034,
+       1720,
+       2074
+      ]
+     },
+     {
+      "text": "Fr 14*500.00",
+      "conf": 0.567,
+      "box": [
+       1822,
+       2029,
+       2025,
+       2069
+      ]
+     },
+     {
+      "text": "MOT-369",
+      "conf": 0.938,
+      "box": [
+       350,
+       2085,
+       478,
+       2130
+      ]
+     },
+     {
+      "text": "06.08 2025 * Delivery no 8L462758",
+      "conf": 0.315,
+      "box": [
+       346,
+       2125,
+       776,
+       2177
+      ]
+     },
+     {
+      "text": "VATsummary",
+      "conf": 0.869,
+      "box": [
+       816,
+       2193,
+       1016,
+       2224
+      ]
+     },
+     {
+      "text": "Net total",
+      "conf": 0.981,
+      "box": [
+       1368,
+       2194,
+       1504,
+       2230
+      ]
+     },
+     {
+      "text": "29*579.00",
+      "conf": 0.801,
+      "box": [
+       1885,
+       2187,
+       2044,
+       2225
+      ]
+     },
+     {
+      "text": "VAT %",
+      "conf": 0.698,
+      "box": [
+       835,
+       2238,
+       931,
+       2274
+      ]
+     },
+     {
+      "text": "Base",
+      "conf": 0.775,
+      "box": [
+       1023,
+       2237,
+       1091,
+       2268
+      ]
+     },
+     {
+      "text": "VATamount",
+      "conf": 0.96,
+      "box": [
+       1121,
+       2237,
+       1286,
+       2268
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.985,
+      "box": [
+       1373,
+       2248,
+       1560,
+       2286
+      ]
+     },
+     {
+      "text": "2'395.90",
+      "conf": 0.789,
+      "box": [
+       1907,
+       2241,
+       2047,
+       2281
+      ]
+     },
+     {
+      "text": "8 196",
+      "conf": 0.163,
+      "box": [
+       858,
+       2283,
+       930,
+       2314
+      ]
+     },
+     {
+      "text": "29*57900",
+      "conf": 0.837,
+      "box": [
+       960,
+       2281,
+       1093,
+       2312
+      ]
+     },
+     {
+      "text": "2'395.90",
+      "conf": 0.633,
+      "box": [
+       1169,
+       2277,
+       1292,
+       2320
+      ]
+     },
+     {
+      "text": "Invoice total",
+      "conf": 1.0,
+      "box": [
+       1390,
+       2311,
+       1606,
+       2354
+      ]
+     },
+     {
+      "text": "Fr. 31'974.90",
+      "conf": 0.764,
+      "box": [
+       1802,
+       2307,
+       2030,
+       2347
+      ]
+     },
+     {
+      "text": "Payment terms: 20 days net",
+      "conf": 0.763,
+      "box": [
+       344,
+       2436,
+       753,
+       2478
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 0.999,
+      "box": [
+       345,
+       2514,
+       537,
+       2553
+      ]
+     },
+     {
+      "text": "Motticr Machining Sar",
+      "conf": 0.344,
+      "box": [
+       350,
+       2677,
+       614,
+       2715
+      ]
+     },
+     {
+      "text": "Tel41 784213862",
+      "conf": 0.123,
+      "box": [
+       746,
+       2675,
+       1005,
+       2706
+      ]
+     },
+     {
+      "text": "VAT No CHE464856000",
+      "conf": 0.226,
+      "box": [
+       1296,
+       2668,
+       1632,
+       2701
+      ]
+     },
+     {
+      "text": "Puace ouunsdicton Sion",
+      "conf": 0.401,
+      "box": [
+       1764,
+       2666,
+       2058,
+       2699
+      ]
+     },
+     {
+      "text": "Ruc Saint Pierre 32",
+      "conf": 0.538,
+      "box": [
+       351,
+       2714,
+       581,
+       2745
+      ]
+     },
+     {
+      "text": "Eman bllio@motucr-machiningch",
+      "conf": 0.379,
+      "box": [
+       746,
+       2710,
+       1166,
+       2743
+      ]
+     },
+     {
+      "text": "1960 Sion",
+      "conf": 0.215,
+      "box": [
+       353,
+       2746,
+       477,
+       2777
+      ]
+     },
+     {
+      "text": "Mm mnotuci-machiningc",
+      "conf": 0.226,
+      "box": [
+       746,
+       2744,
+       1061,
+       2774
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Receipt Payment part",
+     "Account / Payableto Account / Payable to",
+     "CH84 1738 1373 1120 9330 4 CH84 1738 1373 1120 9330 4",
+     "Motuer Machining Sar Motuer Machining Sar",
+     "Rue Saint-Pilerre 32 Rue Saint Piere 32",
+     "8484",
+     "CH-1950 Sion CH-1950 Sion",
+     "Rolcrence Rclcrence",
+     "RF9S 0385 0514 0381 RF95 0385 0514 0381",
+     "Peyabio by",
+     "Elsinore Research AG Additional intormation",
+     "Austrasse 39 Invoice 00101",
+     "CH-4052 Basel",
+     "Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH- 4052 Basel",
+     "Curency Amount Currency Amount",
+     "Chf 31 97490",
+     "ChF 31 97490",
+     "Accrpuance point"
+    ],
+    "words": [
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       265,
+       2091,
+       394,
+       2133
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.99,
+      "box": [
+       848,
+       2108,
+       1062,
+       2152
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.911,
+      "box": [
+       1332,
+       2129,
+       1582,
+       2166
+      ]
+     },
+     {
+      "text": "Account / Payableto",
+      "conf": 0.35,
+      "box": [
+       268,
+       2144,
+       484,
+       2181
+      ]
+     },
+     {
+      "text": "CH84 1738 1373 1120 9330 4",
+      "conf": 0.549,
+      "box": [
+       263,
+       2173,
+       630,
+       2214
+      ]
+     },
+     {
+      "text": "CH84 1738 1373 1120 9330 4",
+      "conf": 0.738,
+      "box": [
+       1332,
+       2156,
+       1702,
+       2199
+      ]
+     },
+     {
+      "text": "Motuer",
+      "conf": 0.789,
+      "box": [
+       264,
+       2207,
+       352,
+       2237
+      ]
+     },
+     {
+      "text": "Machining Sar",
+      "conf": 0.835,
+      "box": [
+       347,
+       2201,
+       539,
+       2250
+      ]
+     },
+     {
+      "text": "Motuer",
+      "conf": 0.873,
+      "box": [
+       1334,
+       2194,
+       1422,
+       2224
+      ]
+     },
+     {
+      "text": "Machining Sar",
+      "conf": 0.638,
+      "box": [
+       1417,
+       2189,
+       1611,
+       2237
+      ]
+     },
+     {
+      "text": "Rue Saint-Pilerre 32",
+      "conf": 0.641,
+      "box": [
+       263,
+       2238,
+       504,
+       2280
+      ]
+     },
+     {
+      "text": "Rue Saint",
+      "conf": 0.944,
+      "box": [
+       1331,
+       2227,
+       1463,
+       2260
+      ]
+     },
+     {
+      "text": "32",
+      "conf": 1.0,
+      "box": [
+       1536,
+       2233,
+       1576,
+       2265
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.675,
+      "box": [
+       262,
+       2269,
+       438,
+       2307
+      ]
+     },
+     {
+      "text": "CH-1950 Sion",
+      "conf": 0.849,
+      "box": [
+       1330,
+       2257,
+       1508,
+       2294
+      ]
+     },
+     {
+      "text": "Rolcrence",
+      "conf": 0.248,
+      "box": [
+       263,
+       2319,
+       371,
+       2350
+      ]
+     },
+     {
+      "text": "8484",
+      "conf": 0.135,
+      "box": [
+       934,
+       2257,
+       1185,
+       2358
+      ]
+     },
+     {
+      "text": "Rclcrence",
+      "conf": 0.63,
+      "box": [
+       1329,
+       2322,
+       1453,
+       2352
+      ]
+     },
+     {
+      "text": "RF9S 0385 0514 0381",
+      "conf": 0.758,
+      "box": [
+       260,
+       2347,
+       532,
+       2386
+      ]
+     },
+     {
+      "text": "RF95 0385 0514 0381",
+      "conf": 0.664,
+      "box": [
+       1328,
+       2352,
+       1603,
+       2394
+      ]
+     },
+     {
+      "text": "Peyabio by",
+      "conf": 0.229,
+      "box": [
+       259,
+       2394,
+       378,
+       2423
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.978,
+      "box": [
+       257,
+       2420,
+       530,
+       2460
+      ]
+     },
+     {
+      "text": "Additional intormation",
+      "conf": 0.83,
+      "box": [
+       1325,
+       2416,
+       1593,
+       2456
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.587,
+      "box": [
+       256,
+       2453,
+       422,
+       2492
+      ]
+     },
+     {
+      "text": "Invoice 00101",
+      "conf": 0.748,
+      "box": [
+       1322,
+       2446,
+       1501,
+       2487
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.936,
+      "box": [
+       258,
+       2485,
+       448,
+       2524
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.951,
+      "box": [
+       1322,
+       2510,
+       1459,
+       2547
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.979,
+      "box": [
+       1321,
+       2540,
+       1597,
+       2583
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.997,
+      "box": [
+       1319,
+       2573,
+       1487,
+       2615
+      ]
+     },
+     {
+      "text": "CH- 4052 Basel",
+      "conf": 0.589,
+      "box": [
+       1319,
+       2605,
+       1513,
+       2645
+      ]
+     },
+     {
+      "text": "Curency",
+      "conf": 0.485,
+      "box": [
+       251,
+       2676,
+       357,
+       2712
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.645,
+      "box": [
+       368,
+       2685,
+       455,
+       2712
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.89,
+      "box": [
+       832,
+       2693,
+       1051,
+       2735
+      ]
+     },
+     {
+      "text": "Chf",
+      "conf": 0.306,
+      "box": [
+       254,
+       2719,
+       314,
+       2751
+      ]
+     },
+     {
+      "text": "31 97490",
+      "conf": 0.712,
+      "box": [
+       363,
+       2723,
+       491,
+       2760
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.214,
+      "box": [
+       835,
+       2742,
+       898,
+       2772
+      ]
+     },
+     {
+      "text": "31 97490",
+      "conf": 0.965,
+      "box": [
+       945,
+       2747,
+       1074,
+       2779
+      ]
+     },
+     {
+      "text": "Accrpuance point",
+      "conf": 0.446,
+      "box": [
+       562,
+       2823,
+       747,
+       2855
+      ]
+     },
+     {
+      "text": "Piere",
+      "conf": 0.516,
+      "box": [
+       1454,
+       2227,
+       1540,
+       2267
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

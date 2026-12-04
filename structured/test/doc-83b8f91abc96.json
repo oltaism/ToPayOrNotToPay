@@ -1,0 +1,1735 @@
+{
+ "document": {
+  "id": "doc-83b8f91abc96",
+  "file": "doc-83b8f91abc96.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2341,
+     "height": 3121,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2489,
+     "height": 3319,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0045/2025",
+  "issue_date": null,
+  "due_date": "2025-12-21",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "21.649",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Vogel Befestigungstechnik GmbH",
+  "address": {
+   "street": "Moosstrasse 71",
+   "postal_code": "4600",
+   "city": "Olten",
+   "country": "CH"
+  },
+  "phone": "+41 (0)53 543 98 15",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-249.058.711",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "21236.20",
+   "tax_amount": "1720.13"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "249058.711",
+  "total_including_tax": "21236.20",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "192382",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "81378-5",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "46598-7",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "33089-2",
+   "date": null
+  },
+  {
+   "type": "customer_reference",
+   "number": "PO-192382",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel. +41 (0)53 543 98 15",
+   "page": 1,
+   "bbox": [
+    1671,
+    415,
+    2028,
+    464
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+   "page": 1,
+   "bbox": [
+    293,
+    1395,
+    1375,
+    1482
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mng. Einh. | Stückpreis | Steuersatz Gesamt",
+   "page": 1,
+   "bbox": [
+    1238,
+    1521,
+    2034,
+    1589
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Trennscheiben 125 mm Inox; 25 Stück",
+   "page": 1,
+   "bbox": [
+    562,
+    1948,
+    1183,
+    2008
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Olten.",
+   "page": 1,
+   "bbox": [
+    1737,
+    2630,
+    2004,
+    2671
+   ]
+  },
+  {
+   "category": "other",
+   "text": "4600 Olten Moosstrasse 71",
+   "page": 2,
+   "bbox": [
+    350,
+    2701,
+    534,
+    2766
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E rechnungen@vogel-befestigungstechnik _ ch",
+   "page": 2,
+   "bbox": [
+    790,
+    2717,
+    1285,
+    2769
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 1720.13, the tax total shows 249058.711",
+    "candidates": [
+     "249058.711",
+     "1720.13"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    324,
+    677,
+    684,
+    729
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.996,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    321,
+    787,
+    543,
+    840
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.994,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    316,
+    840,
+    567,
+    891
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.993,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    316,
+    840,
+    567,
+    891
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.993,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    323,
+    728,
+    784,
+    796
+   ],
+   "raw_text": "2. Hd Kreditorenbuchhaltung",
+   "normalized_value": "CH",
+   "confidence": 0.889,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    298,
+    1278,
+    878,
+    1346
+   ],
+   "raw_text": "Rechnungsnummer 0045/2025",
+   "normalized_value": "0045/2025",
+   "confidence": 0.741,
+   "extraction_method": "label_value ('rechnungsnummer')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    302,
+    1219,
+    879,
+    1279
+   ],
+   "raw_text": "Fälligkeit 21.12.25",
+   "normalized_value": "2025-12-21",
+   "confidence": 0.664,
+   "extraction_method": "label_value:date_dmy ('falligkeit')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    1309,
+    773,
+    1839,
+    829
+   ],
+   "raw_text": "Kunden-Nr. 21.649",
+   "normalized_value": "21.649",
+   "confidence": 0.974,
+   "extraction_method": "label_value ('kunden-nr')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    1655,
+    726,
+    1842,
+    768
+   ],
+   "raw_text": "192382",
+   "normalized_value": "192382",
+   "confidence": 0.995,
+   "extraction_method": "label_value ('po')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    301,
+    1677,
+    712,
+    1722
+   ],
+   "raw_text": "81378-5",
+   "normalized_value": "81378-5",
+   "confidence": 0.62,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    295,
+    1859,
+    704,
+    1902
+   ],
+   "raw_text": "46598-7",
+   "normalized_value": "46598-7",
+   "confidence": 0.915,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    282,
+    2131,
+    696,
+    2176
+   ],
+   "raw_text": "33089-2",
+   "normalized_value": "33089-2",
+   "confidence": 0.733,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[4].number",
+   "page": 1,
+   "bbox": [
+    1311,
+    713,
+    1842,
+    768
+   ],
+   "raw_text": "PO-192382",
+   "normalized_value": "PO-192382",
+   "confidence": 0.995,
+   "extraction_method": "label_value ('ihre referenz')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    530,
+    380,
+    1277,
+    467
+   ],
+   "raw_text": "Vogel Befestigungstechnik GmbH",
+   "normalized_value": "Vogel Befestigungstechnik GmbH",
+   "confidence": 0.818,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    535,
+    454,
+    771,
+    498
+   ],
+   "raw_text": "Moosstrasse 71",
+   "normalized_value": "Moosstrasse 71",
+   "confidence": 0.672,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    531,
+    504,
+    753,
+    549
+   ],
+   "raw_text": "CH-4600 Olten",
+   "normalized_value": "4600",
+   "confidence": 0.811,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    531,
+    504,
+    753,
+    549
+   ],
+   "raw_text": "CH-4600 Olten",
+   "normalized_value": "Olten",
+   "confidence": 0.811,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    531,
+    504,
+    753,
+    549
+   ],
+   "raw_text": "CH-4600 Olten",
+   "normalized_value": "CH",
+   "confidence": 0.811,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1671,
+    415,
+    2028,
+    464
+   ],
+   "raw_text": "Tel. +41 (0)53 543 98 15",
+   "normalized_value": "+41 (0)53 543 98 15",
+   "confidence": 0.957,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1262,
+    2621,
+    1681,
+    2659
+   ],
+   "raw_text": "CHE-249.058.711",
+   "normalized_value": "CHE-249.058.711",
+   "confidence": 0.876,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1227,
+    521,
+    2150,
+    596
+   ],
+   "raw_text": "zuzüglich MWST 8.1 % auf 21'236.20 1'720.13",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "21236.20",
+    "tax_amount": "1720.13"
+   },
+   "confidence": 0.957,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1262,
+    2621,
+    2004,
+    2671
+   ],
+   "raw_text": "MWST-Nr : CHE-249.058.711 MWST Gerichtsstand ist Olten.",
+   "normalized_value": "249058.711",
+   "confidence": 0.72,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1229,
+    449,
+    2154,
+    526
+   ],
+   "raw_text": "Total exkl. MWST Fr. 21'236.20",
+   "normalized_value": "21236.20",
+   "confidence": 0.68,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-83b8f91abc96.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 31
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 8
+   }
+  ],
+  "unassigned_segments": 77
+ },
+ "raw_ocr": {
+  "id": "doc-83b8f91abc96",
+  "file": "doc-83b8f91abc96.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Vogel Befestigungstechnik GmbH Tel. +41 (0)53 543 98 15",
+     "Moosstrasse 71 Erechnungen@vogel-befestigungstechnik ch",
+     "CH-4600 Olten W wwwvogel-befestigungstechnik ch",
+     "Elsinore Research AG",
+     "2. Hd Kreditorenbuchhaltung Ihre Referenz PO-192382",
+     "Austrasse 39 Kunden-Nr. 21.649",
+     "CH-4052 Basel Sachbearbeitung M. Huber",
+     "Faktura 0045/2025",
+     "Fakturadatum 21.11.25",
+     "Fälligkeit 21.12.25",
+     "Rechnungsnummer 0045/2025",
+     "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+     "Artikelnummer | Bezeichnung Mng. Einh. | Stückpreis | Steuersatz Gesamt",
+     "VOG-519 Sicherheitsschuhe S3",
+     "5 Stk 140.00 8.1 % 700. 00",
+     "14.11.25 - Lieferschein 81378-5",
+     "VOG-519 Sicherheitsschuhe S3",
+     "36 Stk 140.00 8.1 % 5'040.00",
+     "19.11.25 Lieferschein 46598-7",
+     "VOG-324 Trennscheiben 125 mm Inox; 25 Stück 250 Stk 60.50 8.1 % 15'125.00",
+     "VOG-977 Schnittschutzhandschuhe; Paar",
+     "Stk 5.80 8.1 % 23.20",
+     "07.11.25 . Lieferschein 33089-2",
+     "VOG-977 Schnittschutzhandschuhe, Paar",
+     "12 Stk 5.80 8.1 % 69.60",
+     "18.11.25 - Lieferschein 85777-1",
+     "VOG-977 Schnittschutzhandschuhe; Paar 48 Stk 5.80 8.1 % 278.40",
+     "09.11.25 Lieferschein 85025-5",
+     "Vogel Befestigungstechnik GmbH Tel. +41 (0)53 543 98 15",
+     "Moosstrasse 71 Erechnungen@vogel-befestigungstechnik ch MWST-Nr : CHE-249.058.711 MWST Gerichtsstand ist Olten.",
+     "4600 Olten Wwww: vogel-befestigungstechnik ch"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 1.0,
+      "box": [
+       2039,
+       273,
+       2084,
+       302
+      ]
+     },
+     {
+      "text": "Vogel Befestigungstechnik GmbH",
+      "conf": 0.818,
+      "box": [
+       530,
+       380,
+       1277,
+       467
+      ]
+     },
+     {
+      "text": "Tel. +41 (0)53 543 98 15",
+      "conf": 0.957,
+      "box": [
+       1671,
+       415,
+       2028,
+       464
+      ]
+     },
+     {
+      "text": "Moosstrasse 71",
+      "conf": 0.672,
+      "box": [
+       535,
+       454,
+       771,
+       498
+      ]
+     },
+     {
+      "text": "Erechnungen@vogel-befestigungstechnik",
+      "conf": 0.994,
+      "box": [
+       1374,
+       453,
+       1986,
+       521
+      ]
+     },
+     {
+      "text": "ch",
+      "conf": 1.0,
+      "box": [
+       1980,
+       478,
+       2023,
+       511
+      ]
+     },
+     {
+      "text": "CH-4600 Olten",
+      "conf": 0.811,
+      "box": [
+       531,
+       504,
+       753,
+       549
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.983,
+      "box": [
+       1484,
+       509,
+       1522,
+       546
+      ]
+     },
+     {
+      "text": "wwwvogel-befestigungstechnik ch",
+      "conf": 0.836,
+      "box": [
+       1515,
+       504,
+       2024,
+       571
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.996,
+      "box": [
+       324,
+       677,
+       684,
+       729
+      ]
+     },
+     {
+      "text": "2. Hd",
+      "conf": 0.889,
+      "box": [
+       323,
+       738,
+       417,
+       776
+      ]
+     },
+     {
+      "text": "Kreditorenbuchhaltung",
+      "conf": 1.0,
+      "box": [
+       418,
+       728,
+       784,
+       796
+      ]
+     },
+     {
+      "text": "Ihre Referenz",
+      "conf": 0.998,
+      "box": [
+       1311,
+       713,
+       1563,
+       763
+      ]
+     },
+     {
+      "text": "PO-192382",
+      "conf": 0.995,
+      "box": [
+       1655,
+       726,
+       1842,
+       768
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.994,
+      "box": [
+       321,
+       787,
+       543,
+       840
+      ]
+     },
+     {
+      "text": "Kunden-Nr.",
+      "conf": 0.974,
+      "box": [
+       1309,
+       773,
+       1519,
+       824
+      ]
+     },
+     {
+      "text": "21.649",
+      "conf": 0.999,
+      "box": [
+       1718,
+       789,
+       1839,
+       829
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.993,
+      "box": [
+       316,
+       840,
+       567,
+       891
+      ]
+     },
+     {
+      "text": "Sachbearbeitung",
+      "conf": 1.0,
+      "box": [
+       1305,
+       831,
+       1623,
+       896
+      ]
+     },
+     {
+      "text": "M. Huber",
+      "conf": 0.512,
+      "box": [
+       1684,
+       850,
+       1839,
+       893
+      ]
+     },
+     {
+      "text": "Faktura 0045/2025",
+      "conf": 0.999,
+      "box": [
+       306,
+       1023,
+       881,
+       1111
+      ]
+     },
+     {
+      "text": "Fakturadatum",
+      "conf": 1.0,
+      "box": [
+       304,
+       1156,
+       568,
+       1208
+      ]
+     },
+     {
+      "text": "21.11.25",
+      "conf": 0.626,
+      "box": [
+       727,
+       1170,
+       881,
+       1215
+      ]
+     },
+     {
+      "text": "Fälligkeit",
+      "conf": 0.664,
+      "box": [
+       302,
+       1219,
+       482,
+       1274
+      ]
+     },
+     {
+      "text": "21.12.25",
+      "conf": 0.864,
+      "box": [
+       724,
+       1231,
+       879,
+       1279
+      ]
+     },
+     {
+      "text": "Rechnungsnummer",
+      "conf": 1.0,
+      "box": [
+       298,
+       1278,
+       662,
+       1346
+      ]
+     },
+     {
+      "text": "0045/2025",
+      "conf": 0.741,
+      "box": [
+       687,
+       1292,
+       878,
+       1341
+      ]
+     },
+     {
+      "text": "Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:",
+      "conf": 0.965,
+      "box": [
+       293,
+       1395,
+       1375,
+       1482
+      ]
+     },
+     {
+      "text": "Artikelnummer | Bezeichnung",
+      "conf": 0.993,
+      "box": [
+       308,
+       1494,
+       802,
+       1559
+      ]
+     },
+     {
+      "text": "Einh. | Stückpreis | Steuersatz",
+      "conf": 0.562,
+      "box": [
+       1351,
+       1526,
+       1850,
+       1587
+      ]
+     },
+     {
+      "text": "Gesamt",
+      "conf": 1.0,
+      "box": [
+       1894,
+       1541,
+       2034,
+       1589
+      ]
+     },
+     {
+      "text": "VOG-519",
+      "conf": 0.973,
+      "box": [
+       304,
+       1584,
+       458,
+       1632
+      ]
+     },
+     {
+      "text": "Sicherheitsschuhe S3",
+      "conf": 0.896,
+      "box": [
+       575,
+       1591,
+       930,
+       1645
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       1302,
+       1617,
+       1328,
+       1650
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1348,
+       1616,
+       1410,
+       1656
+      ]
+     },
+     {
+      "text": "140.00",
+      "conf": 0.996,
+      "box": [
+       1521,
+       1621,
+       1639,
+       1664
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.991,
+      "box": [
+       1748,
+       1628,
+       1839,
+       1666
+      ]
+     },
+     {
+      "text": "700.",
+      "conf": 0.986,
+      "box": [
+       1906,
+       1631,
+       1981,
+       1671
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.755,
+      "box": [
+       1975,
+       1633,
+       2027,
+       1673
+      ]
+     },
+     {
+      "text": "14.11.25 - Lieferschein 81378-5",
+      "conf": 0.62,
+      "box": [
+       301,
+       1677,
+       712,
+       1722
+      ]
+     },
+     {
+      "text": "VOG-519",
+      "conf": 0.996,
+      "box": [
+       299,
+       1765,
+       449,
+       1807
+      ]
+     },
+     {
+      "text": "Sicherheitsschuhe S3",
+      "conf": 0.996,
+      "box": [
+       568,
+       1770,
+       925,
+       1824
+      ]
+     },
+     {
+      "text": "36",
+      "conf": 1.0,
+      "box": [
+       1272,
+       1792,
+       1324,
+       1832
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1343,
+       1794,
+       1405,
+       1834
+      ]
+     },
+     {
+      "text": "140.00",
+      "conf": 0.666,
+      "box": [
+       1516,
+       1799,
+       1634,
+       1839
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.692,
+      "box": [
+       1740,
+       1806,
+       1834,
+       1844
+      ]
+     },
+     {
+      "text": "5'040.00",
+      "conf": 0.996,
+      "box": [
+       1877,
+       1809,
+       2020,
+       1851
+      ]
+     },
+     {
+      "text": "19.11.25",
+      "conf": 0.915,
+      "box": [
+       295,
+       1859,
+       416,
+       1892
+      ]
+     },
+     {
+      "text": "Lieferschein 46598-7",
+      "conf": 0.967,
+      "box": [
+       428,
+       1859,
+       704,
+       1902
+      ]
+     },
+     {
+      "text": "VOG-324",
+      "conf": 0.947,
+      "box": [
+       292,
+       1941,
+       446,
+       1989
+      ]
+     },
+     {
+      "text": "Trennscheiben 125 mm Inox; 25 Stück",
+      "conf": 0.704,
+      "box": [
+       562,
+       1948,
+       1183,
+       2008
+      ]
+     },
+     {
+      "text": "250",
+      "conf": 1.0,
+      "box": [
+       1245,
+       1970,
+       1317,
+       2010
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1336,
+       1970,
+       1398,
+       2012
+      ]
+     },
+     {
+      "text": "60.50",
+      "conf": 0.98,
+      "box": [
+       1528,
+       1977,
+       1627,
+       2017
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.738,
+      "box": [
+       1736,
+       1982,
+       1827,
+       2022
+      ]
+     },
+     {
+      "text": "15'125.00",
+      "conf": 0.806,
+      "box": [
+       1850,
+       1984,
+       2015,
+       2027
+      ]
+     },
+     {
+      "text": "VOG-977",
+      "conf": 0.991,
+      "box": [
+       288,
+       2037,
+       440,
+       2082
+      ]
+     },
+     {
+      "text": "Schnittschutzhandschuhe; Paar",
+      "conf": 0.875,
+      "box": [
+       557,
+       2039,
+       1075,
+       2103
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1333,
+       2067,
+       1395,
+       2107
+      ]
+     },
+     {
+      "text": "5.80",
+      "conf": 0.999,
+      "box": [
+       1545,
+       2072,
+       1624,
+       2112
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.799,
+      "box": [
+       1731,
+       2076,
+       1824,
+       2116
+      ]
+     },
+     {
+      "text": "23.20",
+      "conf": 0.998,
+      "box": [
+       1911,
+       2082,
+       2012,
+       2122
+      ]
+     },
+     {
+      "text": "07.11.25 . Lieferschein 33089-2",
+      "conf": 0.733,
+      "box": [
+       282,
+       2131,
+       696,
+       2176
+      ]
+     },
+     {
+      "text": "VOG-977",
+      "conf": 0.775,
+      "box": [
+       282,
+       2218,
+       432,
+       2259
+      ]
+     },
+     {
+      "text": "Schnittschutzhandschuhe, Paar",
+      "conf": 0.856,
+      "box": [
+       550,
+       2219,
+       1068,
+       2281
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1257,
+       2245,
+       1307,
+       2283
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1326,
+       2245,
+       1388,
+       2285
+      ]
+     },
+     {
+      "text": "5.80",
+      "conf": 0.905,
+      "box": [
+       1538,
+       2250,
+       1617,
+       2290
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.707,
+      "box": [
+       1726,
+       2255,
+       1820,
+       2295
+      ]
+     },
+     {
+      "text": "69.60",
+      "conf": 0.632,
+      "box": [
+       1906,
+       2260,
+       2005,
+       2300
+      ]
+     },
+     {
+      "text": "18.11.25 - Lieferschein 85777-1",
+      "conf": 0.669,
+      "box": [
+       277,
+       2309,
+       686,
+       2354
+      ]
+     },
+     {
+      "text": "VOG-977",
+      "conf": 0.983,
+      "box": [
+       273,
+       2394,
+       426,
+       2442
+      ]
+     },
+     {
+      "text": "Schnittschutzhandschuhe; Paar",
+      "conf": 0.965,
+      "box": [
+       542,
+       2397,
+       1063,
+       2459
+      ]
+     },
+     {
+      "text": "48",
+      "conf": 0.514,
+      "box": [
+       1250,
+       2421,
+       1300,
+       2461
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1318,
+       2423,
+       1383,
+       2464
+      ]
+     },
+     {
+      "text": "5.80",
+      "conf": 0.987,
+      "box": [
+       1533,
+       2428,
+       1612,
+       2468
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.929,
+      "box": [
+       1718,
+       2433,
+       1815,
+       2473
+      ]
+     },
+     {
+      "text": "278.40",
+      "conf": 0.762,
+      "box": [
+       1879,
+       2438,
+       2000,
+       2478
+      ]
+     },
+     {
+      "text": "09.11.25",
+      "conf": 0.908,
+      "box": [
+       270,
+       2487,
+       390,
+       2524
+      ]
+     },
+     {
+      "text": "Lieferschein 85025-5",
+      "conf": 0.999,
+      "box": [
+       401,
+       2492,
+       684,
+       2535
+      ]
+     },
+     {
+      "text": "Befestigungstechnik GmbH",
+      "conf": 0.76,
+      "box": [
+       318,
+       2596,
+       632,
+       2638
+      ]
+     },
+     {
+      "text": "Tel. +41 (0)53 543 98 15",
+      "conf": 0.523,
+      "box": [
+       694,
+       2606,
+       973,
+       2644
+      ]
+     },
+     {
+      "text": "Moosstrasse 71",
+      "conf": 0.961,
+      "box": [
+       247,
+       2627,
+       434,
+       2666
+      ]
+     },
+     {
+      "text": "MWST-Nr : CHE-249.058.711 MWST",
+      "conf": 0.876,
+      "box": [
+       1262,
+       2621,
+       1681,
+       2659
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Olten.",
+      "conf": 0.72,
+      "box": [
+       1737,
+       2630,
+       2004,
+       2671
+      ]
+     },
+     {
+      "text": "4600 Olten",
+      "conf": 0.999,
+      "box": [
+       246,
+       2661,
+       377,
+       2692
+      ]
+     },
+     {
+      "text": "Erechnungen@vogel-befestigungstechnik ch",
+      "conf": 0.918,
+      "box": [
+       690,
+       2634,
+       1201,
+       2687
+      ]
+     },
+     {
+      "text": "Wwww:",
+      "conf": 0.755,
+      "box": [
+       693,
+       2673,
+       787,
+       2702
+      ]
+     },
+     {
+      "text": "vogel-befestigungstechnik ch",
+      "conf": 0.732,
+      "box": [
+       779,
+       2672,
+       1115,
+       2715
+      ]
+     },
+     {
+      "text": "Mng.",
+      "conf": 0.614,
+      "box": [
+       1238,
+       1521,
+       1336,
+       1576
+      ]
+     },
+     {
+      "text": "Vogel",
+      "conf": 0.999,
+      "box": [
+       248,
+       2593,
+       323,
+       2632
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/2",
+     "Total exkl. MWST Fr. 21'236.20",
+     "zuzüglich MWST 8.1 % auf 21'236.20 1'720.13",
+     "Rechnungsbetrag Fr. 22'956.33",
+     "Mit freundlichen Grüssen",
+     "Vogel Befestigungstechnik GmbH Tel. +41 (0)53 543 98 15",
+     "Moosstrasse 71 E rechnungen@vogel-befestigungstechnik _ MWST-Nr : CHE-249.058.711 MWST Gerichtsstand ist Olten.",
+     "4600 Olten W www 'vogel-befestigungstechnik.ch ch"
+    ],
+    "words": [
+     {
+      "text": "2/2",
+      "conf": 0.96,
+      "box": [
+       2106,
+       363,
+       2154,
+       393
+      ]
+     },
+     {
+      "text": "Total exkl. MWST",
+      "conf": 0.68,
+      "box": [
+       1229,
+       449,
+       1518,
+       502
+      ]
+     },
+     {
+      "text": "Fr. 21'236.20",
+      "conf": 0.798,
+      "box": [
+       1938,
+       474,
+       2154,
+       526
+      ]
+     },
+     {
+      "text": "zuzüglich MWST 8.1 % auf 21'236.20",
+      "conf": 0.957,
+      "box": [
+       1227,
+       521,
+       1825,
+       586
+      ]
+     },
+     {
+      "text": "1'720.13",
+      "conf": 0.976,
+      "box": [
+       2004,
+       552,
+       2150,
+       596
+      ]
+     },
+     {
+      "text": "Rechnungsbetrag",
+      "conf": 1.0,
+      "box": [
+       1241,
+       601,
+       1578,
+       669
+      ]
+     },
+     {
+      "text": "Fr. 22'956.33",
+      "conf": 0.745,
+      "box": [
+       1886,
+       627,
+       2130,
+       682
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüssen",
+      "conf": 0.957,
+      "box": [
+       389,
+       702,
+       802,
+       763
+      ]
+     },
+     {
+      "text": "Vogel Befestigungstechnik GmbH",
+      "conf": 0.995,
+      "box": [
+       348,
+       2670,
+       729,
+       2715
+      ]
+     },
+     {
+      "text": "Tel. +41 (0)53 543 98 15",
+      "conf": 0.568,
+      "box": [
+       785,
+       2686,
+       1063,
+       2726
+      ]
+     },
+     {
+      "text": "Moosstrasse 71",
+      "conf": 0.999,
+      "box": [
+       351,
+       2701,
+       534,
+       2742
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.991,
+      "box": [
+       790,
+       2722,
+       807,
+       2747
+      ]
+     },
+     {
+      "text": "rechnungen@vogel-befestigungstechnik _",
+      "conf": 0.668,
+      "box": [
+       801,
+       2717,
+       1260,
+       2769
+      ]
+     },
+     {
+      "text": "MWST-Nr : CHE-249.058.711 MWST",
+      "conf": 0.674,
+      "box": [
+       1348,
+       2707,
+       1761,
+       2749
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Olten.",
+      "conf": 0.846,
+      "box": [
+       1816,
+       2722,
+       2081,
+       2763
+      ]
+     },
+     {
+      "text": "4600 Olten",
+      "conf": 0.998,
+      "box": [
+       350,
+       2734,
+       476,
+       2766
+      ]
+     },
+     {
+      "text": "ch",
+      "conf": 0.999,
+      "box": [
+       1250,
+       2737,
+       1285,
+       2764
+      ]
+     },
+     {
+      "text": "W www",
+      "conf": 0.747,
+      "box": [
+       786,
+       2752,
+       879,
+       2783
+      ]
+     },
+     {
+      "text": "'vogel-befestigungstechnik.ch",
+      "conf": 0.465,
+      "box": [
+       869,
+       2750,
+       1204,
+       2798
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

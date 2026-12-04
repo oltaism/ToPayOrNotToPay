@@ -1,0 +1,6815 @@
+{
+ "document": {
+  "id": "doc-6d77d14b3a9f",
+  "file": "doc-6d77d14b3a9f.pdf",
+  "type": "invoice",
+  "page_count": 4,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2387,
+     "height": 3182,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2542,
+     "height": 3390,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2522,
+     "height": 3363,
+     "source": "ocr"
+    },
+    {
+     "page": 4,
+     "width": 2579,
+     "height": 3439,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0014/2026",
+  "issue_date": "2026-04-07",
+  "due_date": "2026-05-07",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "W. Bugnon"
+ },
+ "supplier": {
+  "name": "Chablais Cargo SA",
+  "address": {
+   "street": "Rue du Simplon 19",
+   "postal_code": "1870",
+   "city": "Monthey",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-238.361.612",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "2026-03*21 Delivery note Storage per pallet space and month ChA-606 15 pc",
+   "quantity": "5230211",
+   "unit": null,
+   "unit_price": "31.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8108252.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "2026-03-24 Deliver note Advance notice and scheduled CHA 918 delivery fixed 20. 100 8.10% Advance notice and scheduled CHA-918 delivery",
+   "quantity": "6977652",
+   "unit": null,
+   "unit_price": "31.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "472.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1961704",
+     "date": "2026-03-16"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "fixed Advance 'notice and scheduled delivery CHA-918 fixed",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "4069246",
+     "date": "2026-03-18"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "2026 03-16 Delivery note CHA 918 Advance notice and scheduled delivery",
+   "quantity": "5184964",
+   "unit": null,
+   "unit_price": "20.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "2026-03-24 Delivery fixed note 3180435 Advance notice and scheduled CHA- 918 delivery",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "20.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "fixed CHA-918 Advance notice and scheduled delivery",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "6393366",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "fixed Details",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "20.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "9665773",
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA 896",
+   "description": "fixed Heavy vehicle fee surcharge",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "67.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "67.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "6220438",
+     "date": "2026-03-23"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA 896",
+   "description": "fixed Heavy vehicle fee surcharge",
+   "quantity": "67.00",
+   "unit": null,
+   "unit_price": "8.109",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "67.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "9017767",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA 395",
+   "description": "fixed Transport insurance",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "32.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "7244518",
+     "date": "2026-03-19"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA-395",
+   "description": "fixed Transport insurance",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "32.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "8448384",
+     "date": "2026-03-16"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "fixed Transport insurance ChA 395",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "32.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "7354517",
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA 395",
+   "description": "fixed Transport insurance",
+   "quantity": "32.00",
+   "unit": null,
+   "unit_price": "0.008",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "7452634",
+     "date": "2026-03-19"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA-395",
+   "description": "fixed Transport insurance",
+   "quantity": "32.00",
+   "unit": null,
+   "unit_price": "0.009",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "5257087",
+     "date": "2026-03-17"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA 395",
+   "description": "fixed Transport insurance",
+   "quantity": "32.00",
+   "unit": null,
+   "unit_price": "0.008",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1215686",
+     "date": "2026-03-23"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA 395",
+   "description": "fixed Transport insurance",
+   "quantity": "32.00",
+   "unit": null,
+   "unit_price": "0.008",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "4100549",
+     "date": "2026-03-24"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA 395",
+   "description": "fixed Transport insurance",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "32.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "4150464",
+     "date": "2026-03-22"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA-395",
+   "description": "fixed Transport insurance",
+   "quantity": "32.00",
+   "unit": null,
+   "unit_price": "0.009",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "8295163",
+     "date": "2026-03-16"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CHA-395",
+   "description": "fixed Transport insurance",
+   "quantity": "32.00",
+   "unit": null,
+   "unit_price": "0.009",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "32.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "6139293",
+     "date": "2026-03-26"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "6252.10",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "6252.10",
+  "total_including_tax": "6732.60",
+  "amount_paid": null,
+  "amount_due": "6732.60"
+ },
+ "payment": {
+  "terms": "Payment terms: 30 days net",
+  "iban": "CH7927800426989181440",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Chablais Cargo SA",
+  "reference": null,
+  "additional_information": "Invoice 0014/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7927800426989181440",
+   "creditor": {
+    "name": "Chablais Cargo SA",
+    "street": "Rue du Simplon",
+    "house_number": "19",
+    "postal_code": "1870",
+    "city": "Monthey",
+    "country": "CH"
+   },
+   "amount": "6732.60",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Invoice 0014/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "428000",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "5230211",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "1961704",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "4069246",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone 041 326 86 40",
+   "page": 1,
+   "bbox": [
+    383,
+    391,
+    664,
+    433
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Website www chablais-cargo ch Email office@chablais-cargo ch",
+   "page": 1,
+   "bbox": [
+    378,
+    427,
+    730,
+    512
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    329,
+    1430,
+    572,
+    1479
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We are pleased to invoice you for the following:",
+   "page": 1,
+   "bbox": [
+    325,
+    1499,
+    911,
+    1570
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Storage per pallet space and month",
+   "page": 1,
+   "bbox": [
+    331,
+    1650,
+    773,
+    1708
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-23 - Delivery note 1527206",
+   "page": 2,
+   "bbox": [
+    373,
+    618,
+    735,
+    669
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Advance notice and scheduled delivery",
+   "page": 2,
+   "bbox": [
+    377,
+    672,
+    865,
+    729
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-22 ' Delivery note 1655767",
+   "page": 2,
+   "bbox": [
+    380,
+    766,
+    737,
+    814
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2026-03-26 - Dellvery note 8377696",
+   "page": 2,
+   "bbox": [
+    385,
+    909,
+    746,
+    963
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-20 - Delivery note 4410993",
+   "page": 2,
+   "bbox": [
+    388,
+    1057,
+    749,
+    1108
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2026 03-16 Dellvery note 4215838",
+   "page": 2,
+   "bbox": [
+    395,
+    1207,
+    752,
+    1255
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-19 Delivery note 4251903",
+   "page": 2,
+   "bbox": [
+    398,
+    1356,
+    758,
+    1403
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026 03-15 * Delivery note 6510064",
+   "page": 2,
+   "bbox": [
+    403,
+    1503,
+    764,
+    1551
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-16 - Delivery note 9218114",
+   "page": 2,
+   "bbox": [
+    407,
+    1653,
+    764,
+    1701
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-20 Delivery note 9852758",
+   "page": 2,
+   "bbox": [
+    411,
+    1797,
+    772,
+    1850
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-25 Delivery note 5084110",
+   "page": 2,
+   "bbox": [
+    418,
+    1946,
+    780,
+    1997
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "03-26 - Delivery note 8905290",
+   "page": 2,
+   "bbox": [
+    478,
+    2092,
+    783,
+    2144
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026 03-21 Delivery note 7732598",
+   "page": 2,
+   "bbox": [
+    427,
+    2243,
+    787,
+    2293
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Heavy vehicle fee surcharge",
+   "page": 2,
+   "bbox": [
+    431,
+    2409,
+    788,
+    2465
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-26 - Delivery note 4130358",
+   "page": 2,
+   "bbox": [
+    433,
+    2494,
+    796,
+    2547
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2026 03-15 Deliver note 6509447",
+   "page": 2,
+   "bbox": [
+    437,
+    2639,
+    799,
+    2698
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "2026-03-25 Delivery note 4882433",
+   "page": 2,
+   "bbox": [
+    444,
+    2788,
+    805,
+    2845
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 30 days net",
+   "page": 3,
+   "bbox": [
+    422,
+    2708,
+    764,
+    2755
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business",
+   "page": 3,
+   "bbox": [
+    425,
+    2850,
+    778,
+    2892
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Place 0/ jurisdiction: Monthe;",
+   "page": 4,
+   "bbox": [
+    387,
+    537,
+    674,
+    569
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-238.361.612 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Website www chablais-cargo ch Email office@chablais-cargo ch"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "5230211 x 31.50 = 164751646.50, the line shows 8108252.00",
+    "candidates": [
+     "8108252.00",
+     "164751646.50"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "6977652 x 31.50 = 219796038.00, the line shows 472.50",
+    "candidates": [
+     "472.50",
+     "219796038.00"
+    ]
+   },
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "5184964 x 20.00 = 103699280.00, the line shows 20.00",
+    "candidates": [
+     "20.00",
+     "103699280.00"
+    ]
+   },
+   {
+    "field": "line_items[8].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "67.00 x 8.109 = 543.303, the line shows 67.00",
+    "candidates": [
+     "67.00",
+     "543.303"
+    ]
+   },
+   {
+    "field": "line_items[12].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "32.00 x 0.008 = 0.256, the line shows 32.00",
+    "candidates": [
+     "32.00",
+     "0.256"
+    ]
+   },
+   {
+    "field": "line_items[13].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "32.00 x 0.009 = 0.288, the line shows 32.00",
+    "candidates": [
+     "32.00",
+     "0.288"
+    ]
+   },
+   {
+    "field": "line_items[14].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "32.00 x 0.008 = 0.256, the line shows 32.00",
+    "candidates": [
+     "32.00",
+     "0.256"
+    ]
+   },
+   {
+    "field": "line_items[15].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "32.00 x 0.008 = 0.256, the line shows 32.00",
+    "candidates": [
+     "32.00",
+     "0.256"
+    ]
+   },
+   {
+    "field": "line_items[17].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "32.00 x 0.009 = 0.288, the line shows 32.00",
+    "candidates": [
+     "32.00",
+     "0.288"
+    ]
+   },
+   {
+    "field": "line_items[18].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "32.00 x 0.009 = 0.288, the line shows 32.00",
+    "candidates": [
+     "32.00",
+     "0.288"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 6252.10 + tax 6252.10 = 12504.20, the invoice shows 6732.60 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "6732.60",
+     "12504.20"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 19 line amounts add up to 8109278.50, the subtotal shows 6252.10",
+    "candidates": [
+     "6252.10",
+     "8109278.50"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1283,
+    721,
+    1563,
+    769
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1279,
+    760,
+    1532,
+    806
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1281,
+    806,
+    1452,
+    848
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.742,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1280,
+    847,
+    1425,
+    885
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.956,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1280,
+    847,
+    1425,
+    885
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.956,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    342,
+    1131,
+    715,
+    1185
+   ],
+   "raw_text": "Document no : 0014/2026",
+   "normalized_value": "0014/2026",
+   "confidence": 0.503,
+   "extraction_method": "label_value ('document no')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    341,
+    1182,
+    715,
+    1236
+   ],
+   "raw_text": "Date: 2026-04-07",
+   "normalized_value": "2026-04-07",
+   "confidence": 0.788,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    340,
+    1232,
+    712,
+    1283
+   ],
+   "raw_text": "Due date: 2026-05-07",
+   "normalized_value": "2026-05-07",
+   "confidence": 0.768,
+   "extraction_method": "label_value:date_dmy ('due date')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    338,
+    1278,
+    704,
+    1339
+   ],
+   "raw_text": "Contact: W. Bugnon",
+   "normalized_value": "W. Bugnon",
+   "confidence": 0.652,
+   "extraction_method": "label_value ('contact')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 10 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    336,
+    1328,
+    665,
+    1381
+   ],
+   "raw_text": "428000",
+   "normalized_value": "428000",
+   "confidence": 0.842,
+   "extraction_method": "label_value ('order no')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    332,
+    1742,
+    680,
+    1787
+   ],
+   "raw_text": "5230211",
+   "normalized_value": "5230211",
+   "confidence": 0.701,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    315,
+    2038,
+    670,
+    2088
+   ],
+   "raw_text": "1961704",
+   "normalized_value": "1961704",
+   "confidence": 0.728,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    307,
+    2187,
+    663,
+    2235
+   ],
+   "raw_text": "4069246",
+   "normalized_value": "4069246",
+   "confidence": 0.959,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1760,
+    442,
+    2114,
+    513
+   ],
+   "raw_text": "Chablais Cargo SA",
+   "normalized_value": "Chablais Cargo SA",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1894,
+    502,
+    2111,
+    545
+   ],
+   "raw_text": "Rue du Simplon 19",
+   "normalized_value": "Rue du Simplon 19",
+   "confidence": 0.834,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1944,
+    543,
+    2113,
+    586
+   ],
+   "raw_text": "1870 Monthey",
+   "normalized_value": "1870",
+   "confidence": 0.752,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1944,
+    543,
+    2113,
+    586
+   ],
+   "raw_text": "1870 Monthey",
+   "normalized_value": "Monthey",
+   "confidence": 0.752,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    1716,
+    617,
+    2107,
+    665
+   ],
+   "raw_text": "VAT No : CHE-238.361.612 MWST",
+   "normalized_value": "CH",
+   "confidence": 0.501,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1716,
+    617,
+    2107,
+    665
+   ],
+   "raw_text": "CHE-238.361.612",
+   "normalized_value": "CHE-238.361.612",
+   "confidence": 0.501,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    315,
+    2038,
+    2047,
+    2088
+   ],
+   "raw_text": "2026-03-16 Delivery note 1961704 20.00",
+   "normalized_value": {
+    "number": "1961704",
+    "date": "2026-03-16"
+   },
+   "confidence": 0.717,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    307,
+    2179,
+    2042,
+    2235
+   ],
+   "raw_text": "2026-03-18 Delivery note 4069246 8.10% 20.00",
+   "normalized_value": {
+    "number": "4069246",
+    "date": "2026-03-18"
+   },
+   "confidence": 0.658,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    284,
+    2634,
+    2028,
+    2688
+   ],
+   "raw_text": "2026 03-14 ` Delivery note 6393366 8.10% 20.00",
+   "normalized_value": {
+    "number": "6393366",
+    "date": null
+   },
+   "confidence": 0.369,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    381,
+    576,
+    735,
+    609
+   ],
+   "raw_text": "2026-03-15 : Delivery note 9665773",
+   "normalized_value": {
+    "number": "9665773",
+    "date": "2026-03-15"
+   },
+   "confidence": 0.501,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    385,
+    724,
+    741,
+    763
+   ],
+   "raw_text": "2026-03-23 - Delivery note 6220438",
+   "normalized_value": {
+    "number": "6220438",
+    "date": "2026-03-23"
+   },
+   "confidence": 0.658,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    388,
+    874,
+    744,
+    910
+   ],
+   "raw_text": "2026-03 25 - Delivery note 9017767",
+   "normalized_value": {
+    "number": "9017767",
+    "date": null
+   },
+   "confidence": 0.614,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    393,
+    1024,
+    746,
+    1060
+   ],
+   "raw_text": "2026-03-19 - Delivery note 7244518",
+   "normalized_value": {
+    "number": "7244518",
+    "date": "2026-03-19"
+   },
+   "confidence": 0.591,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[10].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    396,
+    1171,
+    752,
+    1209
+   ],
+   "raw_text": "2026-03-16 < Delivery note 8448384",
+   "normalized_value": {
+    "number": "8448384",
+    "date": "2026-03-16"
+   },
+   "confidence": 0.561,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    399,
+    1321,
+    754,
+    1357
+   ],
+   "raw_text": "2026-03-15 - Delivery note 7354517",
+   "normalized_value": {
+    "number": "7354517",
+    "date": "2026-03-15"
+   },
+   "confidence": 0.733,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[12].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    404,
+    1468,
+    757,
+    1504
+   ],
+   "raw_text": "2026-03-19 . Delivery note 7452634",
+   "normalized_value": {
+    "number": "7452634",
+    "date": "2026-03-19"
+   },
+   "confidence": 0.731,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    410,
+    1615,
+    759,
+    1651
+   ],
+   "raw_text": "2026-03-17 Delivery note 5257087",
+   "normalized_value": {
+    "number": "5257087",
+    "date": "2026-03-17"
+   },
+   "confidence": 0.857,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    412,
+    1760,
+    765,
+    1798
+   ],
+   "raw_text": "2026-03-23 < Delivery note 1215686",
+   "normalized_value": {
+    "number": "1215686",
+    "date": "2026-03-23"
+   },
+   "confidence": 0.646,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[15].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    414,
+    1907,
+    767,
+    1945
+   ],
+   "raw_text": "2026-03-24 - Delivery note 4100549",
+   "normalized_value": {
+    "number": "4100549",
+    "date": "2026-03-24"
+   },
+   "confidence": 0.636,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    420,
+    2054,
+    773,
+    2090
+   ],
+   "raw_text": "2026-03-22 ` Delivery note 4150464",
+   "normalized_value": {
+    "number": "4150464",
+    "date": "2026-03-22"
+   },
+   "confidence": 0.663,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[17].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    423,
+    2200,
+    774,
+    2233
+   ],
+   "raw_text": "2026-03-16 - Delivery note 8295163",
+   "normalized_value": {
+    "number": "8295163",
+    "date": "2026-03-16"
+   },
+   "confidence": 0.672,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[18].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    428,
+    2343,
+    778,
+    2379
+   ],
+   "raw_text": "2026-03-26 < Delivery note 6139293",
+   "normalized_value": {
+    "number": "6139293",
+    "date": "2026-03-26"
+   },
+   "confidence": 0.786,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    332,
+    1717,
+    2059,
+    1787
+   ],
+   "raw_text": "2026-03*21 Delivery note 5230211 31.50 8.108 252.00",
+   "normalized_value": "5230211",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    332,
+    1717,
+    2059,
+    1787
+   ],
+   "raw_text": "2026-03*21 Delivery note 5230211 31.50 8.108 252.00",
+   "normalized_value": "31.50",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    332,
+    1717,
+    2059,
+    1787
+   ],
+   "raw_text": "2026-03*21 Delivery note 5230211 31.50 8.108 252.00",
+   "normalized_value": "8108252.00",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    332,
+    1717,
+    2059,
+    1787
+   ],
+   "raw_text": "2026-03*21 Delivery note 5230211 31.50 8.108 252.00",
+   "normalized_value": "2026-03*21 Delivery note Storage per pallet space and month ChA-606 15 pc",
+   "confidence": 0.472,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    322,
+    1869,
+    2054,
+    1940
+   ],
+   "raw_text": "2026-03-24 Deliver note 6977652 31.50 8.10% 472.50",
+   "normalized_value": "6977652",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    322,
+    1869,
+    2054,
+    1940
+   ],
+   "raw_text": "2026-03-24 Deliver note 6977652 31.50 8.10% 472.50",
+   "normalized_value": "31.50",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    322,
+    1869,
+    2054,
+    1940
+   ],
+   "raw_text": "2026-03-24 Deliver note 6977652 31.50 8.10% 472.50",
+   "normalized_value": "472.50",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    322,
+    1869,
+    2054,
+    1940
+   ],
+   "raw_text": "2026-03-24 Deliver note 6977652 31.50 8.10% 472.50",
+   "normalized_value": "2026-03-24 Deliver note Advance notice and scheduled CHA 918 delivery fixed 20. 100 8.10% Advance notice and scheduled CHA-918 delivery",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    1231,
+    2149,
+    1634,
+    2206
+   ],
+   "raw_text": "fixed 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.985,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    1231,
+    2149,
+    1634,
+    2206
+   ],
+   "raw_text": "fixed 20.00",
+   "normalized_value": "fixed Advance 'notice and scheduled delivery CHA-918 fixed",
+   "confidence": 0.985,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    301,
+    2319,
+    2037,
+    2386
+   ],
+   "raw_text": "2026 03-16 Delivery note 5184964 20.00 8.10% 20.00",
+   "normalized_value": "5184964",
+   "confidence": 0.662,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    301,
+    2319,
+    2037,
+    2386
+   ],
+   "raw_text": "2026 03-16 Delivery note 5184964 20.00 8.10% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.662,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    301,
+    2319,
+    2037,
+    2386
+   ],
+   "raw_text": "2026 03-16 Delivery note 5184964 20.00 8.10% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.662,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    301,
+    2319,
+    2037,
+    2386
+   ],
+   "raw_text": "2026 03-16 Delivery note 5184964 20.00 8.10% 20.00",
+   "normalized_value": "2026 03-16 Delivery note CHA 918 Advance notice and scheduled delivery",
+   "confidence": 0.662,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    292,
+    2450,
+    2032,
+    2534
+   ],
+   "raw_text": "2026-03-24 Delivery fixed 20.00 8.10% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    292,
+    2450,
+    2032,
+    2534
+   ],
+   "raw_text": "2026-03-24 Delivery fixed 20.00 8.10% 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    292,
+    2450,
+    2032,
+    2534
+   ],
+   "raw_text": "2026-03-24 Delivery fixed 20.00 8.10% 20.00",
+   "normalized_value": "2026-03-24 Delivery fixed note 3180435 Advance notice and scheduled CHA- 918 delivery",
+   "confidence": 0.612,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    1211,
+    2602,
+    1616,
+    2661
+   ],
+   "raw_text": "fixed 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.975,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    1211,
+    2602,
+    1616,
+    2661
+   ],
+   "raw_text": "fixed 20.00",
+   "normalized_value": "fixed CHA-918 Advance notice and scheduled delivery",
+   "confidence": 0.975,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    1206,
+    2753,
+    1613,
+    2814
+   ],
+   "raw_text": "fixed 20.00",
+   "normalized_value": "20.00",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    1206,
+    2753,
+    1613,
+    2814
+   ],
+   "raw_text": "fixed 20.00",
+   "normalized_value": "fixed Details",
+   "confidence": 0.976,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 3,
+   "bbox": [
+    1305,
+    609,
+    2108,
+    660
+   ],
+   "raw_text": "fixed 67.00 8.10% 67.00",
+   "normalized_value": "67.00",
+   "confidence": 0.387,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 3,
+   "bbox": [
+    1305,
+    609,
+    2108,
+    660
+   ],
+   "raw_text": "fixed 67.00 8.10% 67.00",
+   "normalized_value": "67.00",
+   "confidence": 0.387,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 3,
+   "bbox": [
+    1305,
+    609,
+    2108,
+    660
+   ],
+   "raw_text": "fixed 67.00 8.10% 67.00",
+   "normalized_value": "fixed Heavy vehicle fee surcharge",
+   "confidence": 0.387,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 3,
+   "bbox": [
+    1309,
+    762,
+    2109,
+    806
+   ],
+   "raw_text": "fixed 67.00 8.109 67.00",
+   "normalized_value": "67.00",
+   "confidence": 0.448,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 3,
+   "bbox": [
+    1309,
+    762,
+    2109,
+    806
+   ],
+   "raw_text": "fixed 67.00 8.109 67.00",
+   "normalized_value": "8.109",
+   "confidence": 0.448,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 3,
+   "bbox": [
+    1309,
+    762,
+    2109,
+    806
+   ],
+   "raw_text": "fixed 67.00 8.109 67.00",
+   "normalized_value": "67.00",
+   "confidence": 0.448,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 3,
+   "bbox": [
+    1309,
+    762,
+    2109,
+    806
+   ],
+   "raw_text": "fixed 67.00 8.109 67.00",
+   "normalized_value": "fixed Heavy vehicle fee surcharge",
+   "confidence": 0.448,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 3,
+   "bbox": [
+    1311,
+    912,
+    2109,
+    959
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.707,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 3,
+   "bbox": [
+    1311,
+    912,
+    2109,
+    959
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.707,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 3,
+   "bbox": [
+    1311,
+    912,
+    2109,
+    959
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.707,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 3,
+   "bbox": [
+    1313,
+    1062,
+    2109,
+    1109
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.419,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 3,
+   "bbox": [
+    1313,
+    1062,
+    2109,
+    1109
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.419,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 3,
+   "bbox": [
+    1313,
+    1062,
+    2109,
+    1109
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.419,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 3,
+   "bbox": [
+    1314,
+    1208,
+    2113,
+    1255
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.432,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 3,
+   "bbox": [
+    1314,
+    1208,
+    2113,
+    1255
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.432,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 3,
+   "bbox": [
+    1314,
+    1208,
+    2113,
+    1255
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "fixed Transport insurance ChA 395",
+   "confidence": 0.432,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 3,
+   "bbox": [
+    1316,
+    1359,
+    2112,
+    1406
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 3,
+   "bbox": [
+    1316,
+    1359,
+    2112,
+    1406
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "0.008",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 3,
+   "bbox": [
+    1316,
+    1359,
+    2112,
+    1406
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 3,
+   "bbox": [
+    1316,
+    1359,
+    2112,
+    1406
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.642,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 3,
+   "bbox": [
+    1318,
+    1509,
+    2112,
+    1553
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.418,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 3,
+   "bbox": [
+    1318,
+    1509,
+    2112,
+    1553
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "0.009",
+   "confidence": 0.418,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 3,
+   "bbox": [
+    1318,
+    1509,
+    2112,
+    1553
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.418,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 3,
+   "bbox": [
+    1318,
+    1509,
+    2112,
+    1553
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.418,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 3,
+   "bbox": [
+    1322,
+    1656,
+    2115,
+    1699
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.512,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 3,
+   "bbox": [
+    1322,
+    1656,
+    2115,
+    1699
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "0.008",
+   "confidence": 0.512,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 3,
+   "bbox": [
+    1322,
+    1656,
+    2115,
+    1699
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.512,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 3,
+   "bbox": [
+    1322,
+    1656,
+    2115,
+    1699
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.512,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].quantity",
+   "page": 3,
+   "bbox": [
+    1324,
+    1803,
+    2117,
+    1847
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 3,
+   "bbox": [
+    1324,
+    1803,
+    2117,
+    1847
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "0.008",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 3,
+   "bbox": [
+    1324,
+    1803,
+    2117,
+    1847
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 3,
+   "bbox": [
+    1324,
+    1803,
+    2117,
+    1847
+   ],
+   "raw_text": "fixed 32.00 0.008 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 3,
+   "bbox": [
+    1326,
+    1950,
+    2117,
+    1995
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.489,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 3,
+   "bbox": [
+    1326,
+    1950,
+    2117,
+    1995
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.489,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 3,
+   "bbox": [
+    1326,
+    1950,
+    2117,
+    1995
+   ],
+   "raw_text": "fixed 32.00 0.00% 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.489,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].quantity",
+   "page": 3,
+   "bbox": [
+    1330,
+    2095,
+    2117,
+    2138
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.808,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].unit_price",
+   "page": 3,
+   "bbox": [
+    1330,
+    2095,
+    2117,
+    2138
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "0.009",
+   "confidence": 0.808,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].net_amount",
+   "page": 3,
+   "bbox": [
+    1330,
+    2095,
+    2117,
+    2138
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.808,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].description",
+   "page": 3,
+   "bbox": [
+    1330,
+    2095,
+    2117,
+    2138
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.808,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].quantity",
+   "page": 3,
+   "bbox": [
+    1333,
+    2242,
+    2120,
+    2283
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.592,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].unit_price",
+   "page": 3,
+   "bbox": [
+    1333,
+    2242,
+    2120,
+    2283
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "0.009",
+   "confidence": 0.592,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].net_amount",
+   "page": 3,
+   "bbox": [
+    1333,
+    2242,
+    2120,
+    2283
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "32.00",
+   "confidence": 0.592,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].description",
+   "page": 3,
+   "bbox": [
+    1333,
+    2242,
+    2120,
+    2283
+   ],
+   "raw_text": "fixed 32.00 0.009 32.00",
+   "normalized_value": "fixed Transport insurance",
+   "confidence": 0.592,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 3,
+   "bbox": [
+    421,
+    2761,
+    1318,
+    2813
+   ],
+   "raw_text": "CH79 2780 0426 9891 8144 0",
+   "normalized_value": "CH7927800426989181440",
+   "confidence": 0.766,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 3,
+   "bbox": [
+    422,
+    2708,
+    764,
+    2755
+   ],
+   "raw_text": "Payment terms: 30 days net",
+   "normalized_value": "Payment terms: 30 days net",
+   "confidence": 0.998,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 4,
+   "bbox": [
+    1418,
+    2259,
+    1653,
+    2299
+   ],
+   "raw_text": "Chablais Cargo SA",
+   "normalized_value": "Chablais Cargo SA",
+   "confidence": 0.995,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 4,
+   "bbox": [
+    1421,
+    2418,
+    1647,
+    2454
+   ],
+   "raw_text": "Invoice 0014/2026",
+   "normalized_value": "Invoice 0014/2026",
+   "confidence": 0.731,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 4,
+   "bbox": [
+    360,
+    2830,
+    1176,
+    2869
+   ],
+   "raw_text": "CHF 6 732.60 CHF 6 732.60",
+   "normalized_value": "6732.60",
+   "confidence": 0.789,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 4,
+   "bbox": [
+    941,
+    2280,
+    1385,
+    2716
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7927800426989181440",
+    "amount": "6732.60",
+    "currency": "CHF",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 3,
+   "bbox": [
+    1490,
+    2409,
+    2121,
+    2451
+   ],
+   "raw_text": "Total excl. VAT 6*252.10",
+   "normalized_value": "6252.10",
+   "confidence": 0.62,
+   "extraction_method": "label_value ('total excl')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 3,
+   "bbox": [
+    1490,
+    2409,
+    2121,
+    2451
+   ],
+   "raw_text": "Total excl. VAT 6*252.10",
+   "normalized_value": "6252.10",
+   "confidence": 0.62,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 3,
+   "bbox": [
+    1492,
+    2588,
+    2123,
+    2633
+   ],
+   "raw_text": "Balance due 6'732.60 CHF",
+   "normalized_value": "6732.60",
+   "confidence": 0.983,
+   "extraction_method": "label_value ('balance due')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "6732.60",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-6d77d14b3a9f.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 44
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 60
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 58
+   },
+   {
+    "page": 4,
+    "source": "ocr",
+    "rows": 17
+   }
+  ],
+  "unassigned_segments": 150
+ },
+ "raw_ocr": {
+  "id": "doc-6d77d14b3a9f",
+  "file": "doc-6d77d14b3a9f.pdf",
+  "n_pages": 4,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Telephone 041 326 86 40",
+     "Website www chablais-cargo ch Email office@chablais-cargo ch Chablais Cargo SA",
+     "Rue du Simplon 19",
+     "1870 Monthey",
+     "Switzerland",
+     "VAT No : CHE-238.361.612 MWST",
+     "Elsinore Research AG",
+     "Finance Department",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Invoice",
+     "Document no : 0014/2026",
+     "Date: 2026-04-07",
+     "Due date: 2026-05-07",
+     "Contact: W. Bugnon",
+     "Order no : 428000",
+     "Dear Sir or Madam,",
+     "We are pleased to invoice you for the following:",
+     "Details",
+     "Storage per pallet space and month Qty UoM Unit price CHF VAT rate Total CHF",
+     "Cha-606 8 pc",
+     "2026-03*21 Delivery 31.50 8.108 252.00",
+     "note 5230211",
+     "Storage per pallet space and month",
+     "ChA-606 15 pc",
+     "2026-03-24 Deliver 6977652 31.50 8.10% 472.50",
+     "note",
+     "Advance notice and scheduled delivery",
+     "CHA 918 fixed",
+     "2026-03-16 Delivery 20. 100 8.10% 20.00",
+     "note 1961704",
+     "Advance notice and scheduled delivery",
+     "CHA-918 fixed",
+     "2026-03-18 Delivery 20.00 8.10% 20.00",
+     "note 4069246",
+     "Advance 'notice and scheduled delivery",
+     "CHA-918 fixed",
+     "2026 03-16 Delivery note 5184964 20.00 8.10% 20.00",
+     "Advance notice and scheduled delivery",
+     "CHA 918 fixed",
+     "2026-03-24 Delivery note 3180435 20.00 8.10% 20.00",
+     "Advance notice and scheduled delivery",
+     "CHA- 918 fixed",
+     "2026 03-14 ` Delivery note 6393366 20.00 8.10% 20.00",
+     "Advance notice and scheduled delivery",
+     "CHA-918 fixed",
+     "20.00 8.108",
+     "20.00"
+    ],
+    "words": [
+     {
+      "text": "Telephone 041 326 86 40",
+      "conf": 0.996,
+      "box": [
+       383,
+       391,
+       664,
+       433
+      ]
+     },
+     {
+      "text": "Email office@chablais-cargo ch",
+      "conf": 0.984,
+      "box": [
+       382,
+       427,
+       726,
+       472
+      ]
+     },
+     {
+      "text": "Website www chablais-cargo ch",
+      "conf": 0.923,
+      "box": [
+       378,
+       463,
+       730,
+       512
+      ]
+     },
+     {
+      "text": "Chablais",
+      "conf": 1.0,
+      "box": [
+       1760,
+       442,
+       1940,
+       499
+      ]
+     },
+     {
+      "text": "SA",
+      "conf": 0.999,
+      "box": [
+       2056,
+       459,
+       2114,
+       502
+      ]
+     },
+     {
+      "text": "du Simplon 19",
+      "conf": 0.834,
+      "box": [
+       1944,
+       505,
+       2111,
+       545
+      ]
+     },
+     {
+      "text": "1870 Monthey",
+      "conf": 0.752,
+      "box": [
+       1944,
+       543,
+       2113,
+       586
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.999,
+      "box": [
+       1970,
+       580,
+       2110,
+       619
+      ]
+     },
+     {
+      "text": "VAT No : CHE-238.361.612 MWST",
+      "conf": 0.501,
+      "box": [
+       1716,
+       617,
+       2107,
+       665
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.997,
+      "box": [
+       1283,
+       721,
+       1563,
+       769
+      ]
+     },
+     {
+      "text": "Department",
+      "conf": 1.0,
+      "box": [
+       1382,
+       767,
+       1532,
+       806
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.742,
+      "box": [
+       1281,
+       806,
+       1452,
+       848
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.956,
+      "box": [
+       1280,
+       847,
+       1425,
+       885
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.999,
+      "box": [
+       1276,
+       886,
+       1431,
+       928
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 1.0,
+      "box": [
+       348,
+       1026,
+       539,
+       1089
+      ]
+     },
+     {
+      "text": "Document no :",
+      "conf": 0.503,
+      "box": [
+       342,
+       1131,
+       545,
+       1179
+      ]
+     },
+     {
+      "text": "0014/2026",
+      "conf": 0.998,
+      "box": [
+       570,
+       1143,
+       715,
+       1185
+      ]
+     },
+     {
+      "text": "Date:",
+      "conf": 0.911,
+      "box": [
+       341,
+       1182,
+       422,
+       1220
+      ]
+     },
+     {
+      "text": "2026-04-07",
+      "conf": 0.788,
+      "box": [
+       567,
+       1192,
+       715,
+       1236
+      ]
+     },
+     {
+      "text": "Due date:",
+      "conf": 0.998,
+      "box": [
+       340,
+       1232,
+       474,
+       1272
+      ]
+     },
+     {
+      "text": "2026-05-07",
+      "conf": 0.768,
+      "box": [
+       567,
+       1241,
+       712,
+       1283
+      ]
+     },
+     {
+      "text": "Contact:",
+      "conf": 0.999,
+      "box": [
+       338,
+       1278,
+       459,
+       1323
+      ]
+     },
+     {
+      "text": "W. Bugnon",
+      "conf": 0.652,
+      "box": [
+       565,
+       1291,
+       704,
+       1339
+      ]
+     },
+     {
+      "text": "Order no :",
+      "conf": 0.842,
+      "box": [
+       336,
+       1328,
+       475,
+       1368
+      ]
+     },
+     {
+      "text": "428000",
+      "conf": 0.998,
+      "box": [
+       562,
+       1338,
+       665,
+       1381
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam,",
+      "conf": 0.715,
+      "box": [
+       329,
+       1430,
+       572,
+       1479
+      ]
+     },
+     {
+      "text": "We are pleased to invoice you for the",
+      "conf": 0.728,
+      "box": [
+       325,
+       1499,
+       783,
+       1559
+      ]
+     },
+     {
+      "text": "following:",
+      "conf": 0.986,
+      "box": [
+       774,
+       1521,
+       911,
+       1570
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       339,
+       1585,
+       436,
+       1626
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.994,
+      "box": [
+       1183,
+       1630,
+       1236,
+       1674
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.661,
+      "box": [
+       1255,
+       1635,
+       1323,
+       1671
+      ]
+     },
+     {
+      "text": "Unit price CHF",
+      "conf": 0.903,
+      "box": [
+       1460,
+       1644,
+       1654,
+       1688
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.841,
+      "box": [
+       1730,
+       1658,
+       1790,
+       1696
+      ]
+     },
+     {
+      "text": "per pallet space and month",
+      "conf": 0.694,
+      "box": [
+       434,
+       1663,
+       773,
+       1708
+      ]
+     },
+     {
+      "text": "rate",
+      "conf": 0.975,
+      "box": [
+       1783,
+       1666,
+       1844,
+       1697
+      ]
+     },
+     {
+      "text": "Total CHF",
+      "conf": 1.0,
+      "box": [
+       1926,
+       1668,
+       2062,
+       1708
+      ]
+     },
+     {
+      "text": "Cha-606",
+      "conf": 0.48,
+      "box": [
+       331,
+       1691,
+       435,
+       1729
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       1206,
+       1701,
+       1230,
+       1732
+      ]
+     },
+     {
+      "text": "pc",
+      "conf": 0.766,
+      "box": [
+       1251,
+       1708,
+       1290,
+       1740
+      ]
+     },
+     {
+      "text": "2026-03*21",
+      "conf": 0.701,
+      "box": [
+       332,
+       1742,
+       450,
+       1778
+      ]
+     },
+     {
+      "text": "31.50",
+      "conf": 0.994,
+      "box": [
+       1568,
+       1717,
+       1651,
+       1758
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.472,
+      "box": [
+       1757,
+       1727,
+       1843,
+       1768
+      ]
+     },
+     {
+      "text": "252.00",
+      "conf": 0.983,
+      "box": [
+       1957,
+       1736,
+       2059,
+       1779
+      ]
+     },
+     {
+      "text": "note 5230211",
+      "conf": 0.941,
+      "box": [
+       540,
+       1758,
+       680,
+       1787
+      ]
+     },
+     {
+      "text": "per pallet space and month",
+      "conf": 0.873,
+      "box": [
+       426,
+       1811,
+       767,
+       1859
+      ]
+     },
+     {
+      "text": "ChA-606",
+      "conf": 0.391,
+      "box": [
+       326,
+       1843,
+       427,
+       1876
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       1186,
+       1850,
+       1222,
+       1881
+      ]
+     },
+     {
+      "text": "pc",
+      "conf": 0.959,
+      "box": [
+       1246,
+       1858,
+       1285,
+       1891
+      ]
+     },
+     {
+      "text": "2026-03-24",
+      "conf": 0.89,
+      "box": [
+       322,
+       1889,
+       443,
+       1925
+      ]
+     },
+     {
+      "text": "31.50",
+      "conf": 0.96,
+      "box": [
+       1563,
+       1869,
+       1646,
+       1907
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.642,
+      "box": [
+       1752,
+       1879,
+       1838,
+       1915
+      ]
+     },
+     {
+      "text": "472.50",
+      "conf": 0.982,
+      "box": [
+       1954,
+       1888,
+       2054,
+       1930
+      ]
+     },
+     {
+      "text": "note",
+      "conf": 0.88,
+      "box": [
+       535,
+       1910,
+       586,
+       1934
+      ]
+     },
+     {
+      "text": "6977652",
+      "conf": 0.999,
+      "box": [
+       579,
+       1902,
+       678,
+       1940
+      ]
+     },
+     {
+      "text": "Advance notice and scheduled",
+      "conf": 0.841,
+      "box": [
+       319,
+       1947,
+       704,
+       2008
+      ]
+     },
+     {
+      "text": "CHA 918",
+      "conf": 0.887,
+      "box": [
+       320,
+       1988,
+       420,
+       2024
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1237,
+       2001,
+       1308,
+       2037
+      ]
+     },
+     {
+      "text": "2026-03-16",
+      "conf": 0.728,
+      "box": [
+       315,
+       2038,
+       439,
+       2075
+      ]
+     },
+     {
+      "text": "note",
+      "conf": 0.964,
+      "box": [
+       525,
+       2054,
+       578,
+       2080
+      ]
+     },
+     {
+      "text": "20.",
+      "conf": 0.949,
+      "box": [
+       1558,
+       2018,
+       1604,
+       2054
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.603,
+      "box": [
+       1748,
+       2032,
+       1829,
+       2065
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.717,
+      "box": [
+       1966,
+       2041,
+       2047,
+       2079
+      ]
+     },
+     {
+      "text": "1961704",
+      "conf": 0.996,
+      "box": [
+       572,
+       2051,
+       670,
+       2088
+      ]
+     },
+     {
+      "text": "Advance notice and scheduled",
+      "conf": 0.995,
+      "box": [
+       311,
+       2093,
+       699,
+       2158
+      ]
+     },
+     {
+      "text": "CHA-918",
+      "conf": 0.805,
+      "box": [
+       311,
+       2139,
+       412,
+       2172
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1231,
+       2149,
+       1305,
+       2192
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.985,
+      "box": [
+       1553,
+       2167,
+       1634,
+       2206
+      ]
+     },
+     {
+      "text": "2026-03-18",
+      "conf": 0.998,
+      "box": [
+       307,
+       2187,
+       428,
+       2223
+      ]
+     },
+     {
+      "text": "note 4069246",
+      "conf": 0.959,
+      "box": [
+       517,
+       2203,
+       663,
+       2235
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.658,
+      "box": [
+       1741,
+       2179,
+       1827,
+       2219
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.955,
+      "box": [
+       1961,
+       2192,
+       2042,
+       2228
+      ]
+     },
+     {
+      "text": "'notice and scheduled delivery",
+      "conf": 0.889,
+      "box": [
+       413,
+       2252,
+       795,
+       2319
+      ]
+     },
+     {
+      "text": "CHA-918",
+      "conf": 0.681,
+      "box": [
+       303,
+       2283,
+       407,
+       2324
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1225,
+       2299,
+       1296,
+       2338
+      ]
+     },
+     {
+      "text": "2026 03-16",
+      "conf": 0.703,
+      "box": [
+       301,
+       2333,
+       424,
+       2373
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.993,
+      "box": [
+       1548,
+       2319,
+       1629,
+       2357
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.662,
+      "box": [
+       1734,
+       2331,
+       1822,
+       2371
+      ]
+     },
+     {
+      "text": "note 5184964",
+      "conf": 0.994,
+      "box": [
+       511,
+       2350,
+       655,
+       2386
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.982,
+      "box": [
+       1956,
+       2344,
+       2037,
+       2382
+      ]
+     },
+     {
+      "text": "Advance notice and scheduled",
+      "conf": 1.0,
+      "box": [
+       296,
+       2392,
+       682,
+       2456
+      ]
+     },
+     {
+      "text": "CHA 918",
+      "conf": 0.989,
+      "box": [
+       295,
+       2436,
+       400,
+       2475
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.989,
+      "box": [
+       1218,
+       2450,
+       1292,
+       2493
+      ]
+     },
+     {
+      "text": "2026-03-24",
+      "conf": 0.831,
+      "box": [
+       292,
+       2486,
+       413,
+       2522
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.98,
+      "box": [
+       1542,
+       2470,
+       1625,
+       2512
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.612,
+      "box": [
+       1730,
+       2483,
+       1815,
+       2519
+      ]
+     },
+     {
+      "text": "note 3180435",
+      "conf": 0.998,
+      "box": [
+       504,
+       2501,
+       651,
+       2538
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.966,
+      "box": [
+       1951,
+       2496,
+       2032,
+       2534
+      ]
+     },
+     {
+      "text": "Advance notice and scheduled",
+      "conf": 0.997,
+      "box": [
+       289,
+       2542,
+       677,
+       2607
+      ]
+     },
+     {
+      "text": "CHA-",
+      "conf": 0.932,
+      "box": [
+       290,
+       2585,
+       348,
+       2621
+      ]
+     },
+     {
+      "text": "2026 03-14 ` Delivery",
+      "conf": 0.369,
+      "box": [
+       284,
+       2634,
+       503,
+       2683
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1211,
+       2602,
+       1287,
+       2645
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.975,
+      "box": [
+       1536,
+       2622,
+       1616,
+       2661
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.552,
+      "box": [
+       1725,
+       2635,
+       1813,
+       2676
+      ]
+     },
+     {
+      "text": "note 6393366",
+      "conf": 0.734,
+      "box": [
+       496,
+       2650,
+       643,
+       2687
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.794,
+      "box": [
+       1945,
+       2646,
+       2028,
+       2688
+      ]
+     },
+     {
+      "text": "notice and scheduled",
+      "conf": 0.971,
+      "box": [
+       392,
+       2702,
+       669,
+       2757
+      ]
+     },
+     {
+      "text": "CHA-918",
+      "conf": 0.987,
+      "box": [
+       280,
+       2734,
+       383,
+       2773
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.997,
+      "box": [
+       1206,
+       2753,
+       1282,
+       2797
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.976,
+      "box": [
+       1529,
+       2773,
+       1613,
+       2814
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.749,
+      "box": [
+       1718,
+       2786,
+       1810,
+       2830
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.808,
+      "box": [
+       1941,
+       2802,
+       2024,
+       2842
+      ]
+     },
+     {
+      "text": "Cargo",
+      "conf": 1.0,
+      "box": [
+       1930,
+       450,
+       2060,
+       513
+      ]
+     },
+     {
+      "text": "Rue",
+      "conf": 1.0,
+      "box": [
+       1894,
+       502,
+       1948,
+       537
+      ]
+     },
+     {
+      "text": "Finance",
+      "conf": 1.0,
+      "box": [
+       1279,
+       760,
+       1387,
+       805
+      ]
+     },
+     {
+      "text": "Storage",
+      "conf": 1.0,
+      "box": [
+       331,
+       1650,
+       440,
+       1699
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.998,
+      "box": [
+       454,
+       1745,
+       546,
+       1786
+      ]
+     },
+     {
+      "text": "Storage",
+      "conf": 0.993,
+      "box": [
+       324,
+       1799,
+       433,
+       1848
+      ]
+     },
+     {
+      "text": "Deliver",
+      "conf": 0.676,
+      "box": [
+       447,
+       1895,
+       538,
+       1935
+      ]
+     },
+     {
+      "text": "delivery",
+      "conf": 0.999,
+      "box": [
+       693,
+       1967,
+       806,
+       2019
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.611,
+      "box": [
+       1588,
+       2017,
+       1642,
+       2058
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.935,
+      "box": [
+       440,
+       2044,
+       531,
+       2082
+      ]
+     },
+     {
+      "text": "delivery",
+      "conf": 1.0,
+      "box": [
+       685,
+       2113,
+       800,
+       2169
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.996,
+      "box": [
+       434,
+       2193,
+       524,
+       2234
+      ]
+     },
+     {
+      "text": "Advance",
+      "conf": 1.0,
+      "box": [
+       304,
+       2245,
+       422,
+       2292
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.906,
+      "box": [
+       426,
+       2340,
+       517,
+       2383
+      ]
+     },
+     {
+      "text": "delivery",
+      "conf": 1.0,
+      "box": [
+       672,
+       2414,
+       784,
+       2464
+      ]
+     },
+     {
+      "text": "Delivery",
+      "conf": 0.989,
+      "box": [
+       419,
+       2491,
+       509,
+       2532
+      ]
+     },
+     {
+      "text": "delivery",
+      "conf": 1.0,
+      "box": [
+       665,
+       2563,
+       780,
+       2620
+      ]
+     },
+     {
+      "text": "918",
+      "conf": 0.996,
+      "box": [
+       337,
+       2585,
+       393,
+       2625
+      ]
+     },
+     {
+      "text": "Advance",
+      "conf": 1.0,
+      "box": [
+       281,
+       2692,
+       400,
+       2743
+      ]
+     },
+     {
+      "text": "delivery",
+      "conf": 1.0,
+      "box": [
+       657,
+       2714,
+       775,
+       2771
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Unit price CHF VAT rate Total CHF",
+     "Qty UoM",
+     "Details",
+     "2026-03-23 - Delivery note 1527206 20.00 8.108 20.00",
+     "fixed",
+     "Advance notice and scheduled delivery",
+     "CHA 918",
+     "2026-03-22 ' Delivery note 1655767 20.00 8.108 20.00",
+     "fixed",
+     "Advance notice and scheduled delivery",
+     "CHA- 918",
+     "2026-03-26 - Dellvery note 8377696 0.465 8.109 238.22",
+     "512.3 kg",
+     "Groupage shipment",
+     "CHA 997",
+     "2026-03-20 - Delivery note 4410993 0.465 8.,10% 110.11",
+     "236.8 kg",
+     "Groupage shipment",
+     "CHA 997",
+     "2026 03-16 Dellvery note 4215838 0.465 8.109 1'153.20",
+     "2'*480 kg",
+     "Groupage shipment",
+     "CHA 997",
+     "2026-03-19 Delivery note 4251903 0,465 8.109 22.67",
+     "48.75 kg",
+     "Groupage shipment",
+     "CHA 997 581.25",
+     "2026 03-15 * Delivery note 6510064 0,465 8.10%",
+     "1'250 kg",
+     "Groupage shipment",
+     "CHA 997 0.56",
+     "2026-03-16 - Delivery note 9218114 0.465 8.108",
+     "1.2 kg",
+     "Groupage shipment",
+     "CHA 997 8.10% 186.00",
+     "2026-03-20 Delivery note 9852758 400 kg 0.465",
+     "Groupage shipment",
+     "CHA-997 8.108 238.22",
+     "2026-03-25 Delivery note 5084110 512.3 kg 0.465",
+     "Groupage shipment",
+     "CHA 997 3.37",
+     "03-26 - Delivery note 8905290 0.465 8.109",
+     "2026 7.25 kg",
+     "Groupage shipment",
+     "CHA-997 8.10% 2'*112.00",
+     "2026 03-21 Delivery note 7732598 88.00",
+     "24 pc",
+     "Pallet transport 67.00 8.108 67.00",
+     "CHA-311 fixed",
+     "Heavy vehicle fee surcharge",
+     "CHA-896 8.108 67.00",
+     "2026-03-26 - Delivery note 4130358 fixed 67.00",
+     "Heavy vehicle fee surcharge",
+     "CHA-896 8.108 67.00",
+     "2026 03-15 Deliver note 6509447 fixed 67.00",
+     "Heavy vehicle fee surcharge",
+     "CHA-896 67.00 8.108 67.00",
+     "2026-03-25 Delivery note 4882433 fixed",
+     "Heavy vehicle fee surcharge",
+     "CHA-896"
+    ],
+    "words": [
+     {
+      "text": "CHF",
+      "conf": 0.972,
+      "box": [
+       1623,
+       518,
+       1685,
+       554
+      ]
+     },
+     {
+      "text": "VAT rate",
+      "conf": 0.848,
+      "box": [
+       1758,
+       510,
+       1870,
+       546
+      ]
+     },
+     {
+      "text": "Total CHF",
+      "conf": 0.988,
+      "box": [
+       1949,
+       496,
+       2079,
+       538
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.985,
+      "box": [
+       1223,
+       540,
+       1277,
+       580
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.72,
+      "box": [
+       1293,
+       535,
+       1358,
+       568
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1500,
+       525,
+       1559,
+       558
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       374,
+       575,
+       473,
+       617
+      ]
+     },
+     {
+      "text": "2026-03-23 - Delivery note 1527206",
+      "conf": 0.494,
+      "box": [
+       373,
+       618,
+       735,
+       669
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.858,
+      "box": [
+       1610,
+       630,
+       1687,
+       667
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.395,
+      "box": [
+       1791,
+       623,
+       1874,
+       656
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.971,
+      "box": [
+       2003,
+       612,
+       2078,
+       645
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1297,
+       646,
+       1364,
+       683
+      ]
+     },
+     {
+      "text": "Advance notice and scheduled delivery",
+      "conf": 0.888,
+      "box": [
+       377,
+       672,
+       865,
+       729
+      ]
+     },
+     {
+      "text": "CHA 918",
+      "conf": 0.847,
+      "box": [
+       379,
+       731,
+       481,
+       764
+      ]
+     },
+     {
+      "text": "2026-03-22 ' Delivery note 1655767",
+      "conf": 0.737,
+      "box": [
+       380,
+       766,
+       737,
+       814
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.796,
+      "box": [
+       1614,
+       774,
+       1694,
+       814
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.497,
+      "box": [
+       1795,
+       767,
+       1878,
+       803
+      ]
+     },
+     {
+      "text": "20.00",
+      "conf": 0.961,
+      "box": [
+       2008,
+       758,
+       2084,
+       791
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1300,
+       791,
+       1369,
+       829
+      ]
+     },
+     {
+      "text": "Advance notice and scheduled delivery",
+      "conf": 0.993,
+      "box": [
+       381,
+       817,
+       872,
+       879
+      ]
+     },
+     {
+      "text": "CHA-",
+      "conf": 0.956,
+      "box": [
+       382,
+       878,
+       444,
+       915
+      ]
+     },
+     {
+      "text": "2026-03-26 - Dellvery note 8377696",
+      "conf": 0.38,
+      "box": [
+       385,
+       909,
+       746,
+       963
+      ]
+     },
+     {
+      "text": "0.465",
+      "conf": 0.786,
+      "box": [
+       1620,
+       921,
+       1698,
+       959
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.603,
+      "box": [
+       1802,
+       914,
+       1885,
+       947
+      ]
+     },
+     {
+      "text": "238.22",
+      "conf": 0.973,
+      "box": [
+       1995,
+       901,
+       2090,
+       942
+      ]
+     },
+     {
+      "text": "512.3",
+      "conf": 0.898,
+      "box": [
+       1211,
+       946,
+       1286,
+       979
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1305,
+       942,
+       1346,
+       980
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 0.915,
+      "box": [
+       389,
+       982,
+       638,
+       1025
+      ]
+     },
+     {
+      "text": "CHA 997",
+      "conf": 0.983,
+      "box": [
+       387,
+       1024,
+       490,
+       1063
+      ]
+     },
+     {
+      "text": "2026-03-20 - Delivery note 4410993",
+      "conf": 0.679,
+      "box": [
+       388,
+       1057,
+       749,
+       1108
+      ]
+     },
+     {
+      "text": "0.465",
+      "conf": 0.968,
+      "box": [
+       1626,
+       1067,
+       1703,
+       1105
+      ]
+     },
+     {
+      "text": "8.,10%",
+      "conf": 0.295,
+      "box": [
+       1806,
+       1059,
+       1889,
+       1097
+      ]
+     },
+     {
+      "text": "110.11",
+      "conf": 0.984,
+      "box": [
+       2003,
+       1049,
+       2092,
+       1082
+      ]
+     },
+     {
+      "text": "236.8",
+      "conf": 0.579,
+      "box": [
+       1211,
+       1090,
+       1294,
+       1130
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1311,
+       1088,
+       1351,
+       1128
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 1.0,
+      "box": [
+       393,
+       1126,
+       645,
+       1174
+      ]
+     },
+     {
+      "text": "CHA 997",
+      "conf": 0.517,
+      "box": [
+       395,
+       1174,
+       494,
+       1207
+      ]
+     },
+     {
+      "text": "03-16",
+      "conf": 0.997,
+      "box": [
+       451,
+       1221,
+       515,
+       1252
+      ]
+     },
+     {
+      "text": "Dellvery note 4215838",
+      "conf": 0.54,
+      "box": [
+       524,
+       1207,
+       752,
+       1248
+      ]
+     },
+     {
+      "text": "0.465",
+      "conf": 0.978,
+      "box": [
+       1631,
+       1212,
+       1709,
+       1250
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.683,
+      "box": [
+       1811,
+       1205,
+       1894,
+       1242
+      ]
+     },
+     {
+      "text": "1'153.20",
+      "conf": 0.956,
+      "box": [
+       1985,
+       1191,
+       2103,
+       1233
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 0.999,
+      "box": [
+       395,
+       1224,
+       457,
+       1255
+      ]
+     },
+     {
+      "text": "2'*480",
+      "conf": 0.645,
+      "box": [
+       1219,
+       1235,
+       1299,
+       1275
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1316,
+       1236,
+       1356,
+       1274
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 0.996,
+      "box": [
+       396,
+       1275,
+       650,
+       1323
+      ]
+     },
+     {
+      "text": "CHA 997",
+      "conf": 0.756,
+      "box": [
+       398,
+       1322,
+       500,
+       1355
+      ]
+     },
+     {
+      "text": "2026-03-19",
+      "conf": 0.956,
+      "box": [
+       398,
+       1370,
+       521,
+       1403
+      ]
+     },
+     {
+      "text": "Delivery note 4251903",
+      "conf": 0.889,
+      "box": [
+       529,
+       1356,
+       758,
+       1396
+      ]
+     },
+     {
+      "text": "0,465",
+      "conf": 0.829,
+      "box": [
+       1633,
+       1359,
+       1715,
+       1400
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.675,
+      "box": [
+       1817,
+       1350,
+       1899,
+       1388
+      ]
+     },
+     {
+      "text": "22.67",
+      "conf": 0.978,
+      "box": [
+       2029,
+       1341,
+       2105,
+       1374
+      ]
+     },
+     {
+      "text": "48.75",
+      "conf": 0.962,
+      "box": [
+       1224,
+       1386,
+       1302,
+       1419
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1321,
+       1382,
+       1364,
+       1425
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 0.742,
+      "box": [
+       401,
+       1423,
+       653,
+       1471
+      ]
+     },
+     {
+      "text": "CHA 997",
+      "conf": 0.902,
+      "box": [
+       402,
+       1469,
+       506,
+       1505
+      ]
+     },
+     {
+      "text": "03-15 * Delivery note 6510064",
+      "conf": 0.633,
+      "box": [
+       458,
+       1503,
+       764,
+       1551
+      ]
+     },
+     {
+      "text": "0,465",
+      "conf": 0.554,
+      "box": [
+       1638,
+       1505,
+       1721,
+       1545
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.757,
+      "box": [
+       1822,
+       1496,
+       1905,
+       1534
+      ]
+     },
+     {
+      "text": "581.25",
+      "conf": 0.817,
+      "box": [
+       2017,
+       1484,
+       2113,
+       1524
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 0.981,
+      "box": [
+       403,
+       1521,
+       465,
+       1551
+      ]
+     },
+     {
+      "text": "1'250",
+      "conf": 0.948,
+      "box": [
+       1230,
+       1529,
+       1310,
+       1569
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1326,
+       1530,
+       1367,
+       1568
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 1.0,
+      "box": [
+       403,
+       1569,
+       659,
+       1621
+      ]
+     },
+     {
+      "text": "CHA 997",
+      "conf": 0.975,
+      "box": [
+       408,
+       1619,
+       508,
+       1652
+      ]
+     },
+     {
+      "text": "note 9218114",
+      "conf": 0.765,
+      "box": [
+       623,
+       1653,
+       764,
+       1686
+      ]
+     },
+     {
+      "text": "0.465",
+      "conf": 0.957,
+      "box": [
+       1644,
+       1652,
+       1724,
+       1690
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.558,
+      "box": [
+       1828,
+       1645,
+       1909,
+       1678
+      ]
+     },
+     {
+      "text": "0.56",
+      "conf": 0.977,
+      "box": [
+       2053,
+       1632,
+       2116,
+       1665
+      ]
+     },
+     {
+      "text": "2026-03-16 - Delivery",
+      "conf": 0.74,
+      "box": [
+       407,
+       1663,
+       625,
+       1701
+      ]
+     },
+     {
+      "text": "1.2",
+      "conf": 0.959,
+      "box": [
+       1264,
+       1680,
+       1310,
+       1713
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1332,
+       1676,
+       1375,
+       1717
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 1.0,
+      "box": [
+       409,
+       1717,
+       664,
+       1768
+      ]
+     },
+     {
+      "text": "CHA 997",
+      "conf": 0.982,
+      "box": [
+       411,
+       1767,
+       513,
+       1800
+      ]
+     },
+     {
+      "text": "186.00",
+      "conf": 0.996,
+      "box": [
+       2028,
+       1777,
+       2122,
+       1815
+      ]
+     },
+     {
+      "text": "2026-03-20",
+      "conf": 0.919,
+      "box": [
+       411,
+       1811,
+       535,
+       1850
+      ]
+     },
+     {
+      "text": "Delivery note 9852758",
+      "conf": 0.866,
+      "box": [
+       542,
+       1797,
+       772,
+       1841
+      ]
+     },
+     {
+      "text": "0.465",
+      "conf": 0.959,
+      "box": [
+       1650,
+       1798,
+       1732,
+       1838
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.84,
+      "box": [
+       1831,
+       1787,
+       1917,
+       1829
+      ]
+     },
+     {
+      "text": "400",
+      "conf": 0.995,
+      "box": [
+       1263,
+       1824,
+       1317,
+       1860
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1337,
+       1822,
+       1375,
+       1862
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 1.0,
+      "box": [
+       414,
+       1865,
+       669,
+       1914
+      ]
+     },
+     {
+      "text": "CHA-997",
+      "conf": 0.935,
+      "box": [
+       415,
+       1915,
+       519,
+       1952
+      ]
+     },
+     {
+      "text": "238.22",
+      "conf": 0.994,
+      "box": [
+       2034,
+       1922,
+       2130,
+       1960
+      ]
+     },
+     {
+      "text": "2026-03-25",
+      "conf": 0.918,
+      "box": [
+       418,
+       1960,
+       540,
+       1997
+      ]
+     },
+     {
+      "text": "Delivery note 5084110",
+      "conf": 0.824,
+      "box": [
+       548,
+       1946,
+       780,
+       1989
+      ]
+     },
+     {
+      "text": "0.465",
+      "conf": 0.473,
+      "box": [
+       1655,
+       1946,
+       1738,
+       1987
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.615,
+      "box": [
+       1838,
+       1936,
+       1921,
+       1974
+      ]
+     },
+     {
+      "text": "512.3",
+      "conf": 0.822,
+      "box": [
+       1244,
+       1973,
+       1324,
+       2013
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1342,
+       1970,
+       1380,
+       2011
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 0.99,
+      "box": [
+       419,
+       2014,
+       674,
+       2065
+      ]
+     },
+     {
+      "text": "CHA 997",
+      "conf": 0.644,
+      "box": [
+       421,
+       2064,
+       521,
+       2097
+      ]
+     },
+     {
+      "text": "3.37",
+      "conf": 0.981,
+      "box": [
+       2067,
+       2067,
+       2132,
+       2107
+      ]
+     },
+     {
+      "text": "03-26 - Delivery note 8905290",
+      "conf": 0.532,
+      "box": [
+       478,
+       2092,
+       783,
+       2144
+      ]
+     },
+     {
+      "text": "0.465",
+      "conf": 0.954,
+      "box": [
+       1660,
+       2095,
+       1743,
+       2132
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.663,
+      "box": [
+       1844,
+       2085,
+       1925,
+       2118
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 0.985,
+      "box": [
+       424,
+       2114,
+       484,
+       2145
+      ]
+     },
+     {
+      "text": "7.25",
+      "conf": 0.82,
+      "box": [
+       1264,
+       2122,
+       1326,
+       2155
+      ]
+     },
+     {
+      "text": "kg",
+      "conf": 1.0,
+      "box": [
+       1348,
+       2119,
+       1388,
+       2159
+      ]
+     },
+     {
+      "text": "Groupage shipment",
+      "conf": 1.0,
+      "box": [
+       424,
+       2162,
+       677,
+       2215
+      ]
+     },
+     {
+      "text": "CHA-997",
+      "conf": 0.668,
+      "box": [
+       426,
+       2211,
+       527,
+       2249
+      ]
+     },
+     {
+      "text": "2'*112.00",
+      "conf": 0.498,
+      "box": [
+       2022,
+       2215,
+       2140,
+       2259
+      ]
+     },
+     {
+      "text": "03-21",
+      "conf": 0.881,
+      "box": [
+       482,
+       2260,
+       547,
+       2290
+      ]
+     },
+     {
+      "text": "Delivery note 7732598",
+      "conf": 0.954,
+      "box": [
+       555,
+       2243,
+       787,
+       2286
+      ]
+     },
+     {
+      "text": "88.00",
+      "conf": 0.978,
+      "box": [
+       1667,
+       2244,
+       1745,
+       2277
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.355,
+      "box": [
+       1847,
+       2228,
+       1932,
+       2268
+      ]
+     },
+     {
+      "text": "2026",
+      "conf": 1.0,
+      "box": [
+       427,
+       2263,
+       486,
+       2293
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 1.0,
+      "box": [
+       1293,
+       2271,
+       1331,
+       2304
+      ]
+     },
+     {
+      "text": "pc",
+      "conf": 0.922,
+      "box": [
+       1354,
+       2271,
+       1392,
+       2304
+      ]
+     },
+     {
+      "text": "Pallet transport",
+      "conf": 0.772,
+      "box": [
+       426,
+       2315,
+       633,
+       2364
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.526,
+      "box": [
+       1851,
+       2330,
+       1936,
+       2368
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.867,
+      "box": [
+       2062,
+       2316,
+       2142,
+       2356
+      ]
+     },
+     {
+      "text": "CHA-311",
+      "conf": 0.628,
+      "box": [
+       430,
+       2358,
+       533,
+       2398
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.998,
+      "box": [
+       1357,
+       2366,
+       1424,
+       2399
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.985,
+      "box": [
+       1669,
+       2341,
+       1750,
+       2383
+      ]
+     },
+     {
+      "text": "Heavy vehicle fee surcharge",
+      "conf": 0.985,
+      "box": [
+       431,
+       2409,
+       788,
+       2465
+      ]
+     },
+     {
+      "text": "CHA-896",
+      "conf": 0.89,
+      "box": [
+       434,
+       2463,
+       538,
+       2501
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.436,
+      "box": [
+       1857,
+       2480,
+       1941,
+       2513
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.681,
+      "box": [
+       2067,
+       2461,
+       2149,
+       2502
+      ]
+     },
+     {
+      "text": "2026-03-26 - Delivery note 4130358",
+      "conf": 0.675,
+      "box": [
+       433,
+       2494,
+       796,
+       2547
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1358,
+       2511,
+       1428,
+       2548
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.814,
+      "box": [
+       1672,
+       2487,
+       1755,
+       2529
+      ]
+     },
+     {
+      "text": "Heavy vehicle fee surcharge",
+      "conf": 1.0,
+      "box": [
+       434,
+       2557,
+       793,
+       2614
+      ]
+     },
+     {
+      "text": "CHA-896",
+      "conf": 0.972,
+      "box": [
+       436,
+       2611,
+       543,
+       2649
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.387,
+      "box": [
+       1862,
+       2625,
+       1947,
+       2662
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.974,
+      "box": [
+       2072,
+       2610,
+       2152,
+       2650
+      ]
+     },
+     {
+      "text": "2026 03-15",
+      "conf": 0.663,
+      "box": [
+       437,
+       2659,
+       561,
+       2698
+      ]
+     },
+     {
+      "text": "Deliver note",
+      "conf": 0.709,
+      "box": [
+       570,
+       2655,
+       706,
+       2685
+      ]
+     },
+     {
+      "text": "6509447",
+      "conf": 0.99,
+      "box": [
+       699,
+       2639,
+       799,
+       2680
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.998,
+      "box": [
+       1363,
+       2659,
+       1433,
+       2697
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.984,
+      "box": [
+       1678,
+       2636,
+       1760,
+       2677
+      ]
+     },
+     {
+      "text": "Heavy vehicle fee surcharge",
+      "conf": 0.987,
+      "box": [
+       438,
+       2705,
+       799,
+       2766
+      ]
+     },
+     {
+      "text": "CHA-896",
+      "conf": 0.841,
+      "box": [
+       443,
+       2763,
+       545,
+       2796
+      ]
+     },
+     {
+      "text": "8.108",
+      "conf": 0.83,
+      "box": [
+       1865,
+       2770,
+       1951,
+       2812
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.992,
+      "box": [
+       2078,
+       2756,
+       2160,
+       2796
+      ]
+     },
+     {
+      "text": "2026-03-25",
+      "conf": 0.977,
+      "box": [
+       444,
+       2807,
+       567,
+       2845
+      ]
+     },
+     {
+      "text": "Delivery note 4882433",
+      "conf": 0.761,
+      "box": [
+       573,
+       2788,
+       805,
+       2838
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.575,
+      "box": [
+       1367,
+       2803,
+       1441,
+       2848
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.969,
+      "box": [
+       1683,
+       2782,
+       1766,
+       2823
+      ]
+     },
+     {
+      "text": "Heavy vehicle fee surcharge",
+      "conf": 0.997,
+      "box": [
+       445,
+       2851,
+       805,
+       2911
+      ]
+     },
+     {
+      "text": "CHA-896",
+      "conf": 0.867,
+      "box": [
+       447,
+       2911,
+       551,
+       2948
+      ]
+     },
+     {
+      "text": "price",
+      "conf": 1.0,
+      "box": [
+       1551,
+       515,
+       1628,
+       563
+      ]
+     },
+     {
+      "text": "918",
+      "conf": 0.995,
+      "box": [
+       435,
+       875,
+       487,
+       912
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Qty UoM Unit price CHF VAT rate Total CHF",
+     "Details",
+     "2026-03-15 : Delivery note 9665773",
+     "Heavy vehicle fee surcharge fixed 67.00 8.10% 67.00",
+     "CHA 896",
+     "2026-03-23 - Delivery note 6220438",
+     "Heavy vehicle fee surcharge fixed 67.00 8.109 67.00",
+     "CHA 896",
+     "2026-03 25 - Delivery note 9017767",
+     "fixed 32.00 0.00% 32.00",
+     "Transport insurance",
+     "CHA 395",
+     "2026-03-19 - Delivery note 7244518",
+     "fixed 32.00 0.00% 32.00",
+     "Transport insurance",
+     "CHA-395",
+     "2026-03-16 < Delivery note 8448384",
+     "fixed 32.00 0.00% 32.00",
+     "Transport insurance",
+     "ChA 395",
+     "2026-03-15 - Delivery note 7354517",
+     "fixed 32.00 0.008 32.00",
+     "Transport insurance",
+     "CHA 395",
+     "2026-03-19 . Delivery note 7452634",
+     "fixed 32.00 0.009 32.00",
+     "Transport insurance",
+     "CHA-395",
+     "2026-03-17 Delivery note 5257087",
+     "fixed 32.00 0.008 32.00",
+     "Transport insurance",
+     "CHA 395",
+     "2026-03-23 < Delivery note 1215686",
+     "Transport insurance fixed 32.00 0.008 32.00",
+     "CHA 395",
+     "2026-03-24 - Delivery note 4100549",
+     "Transport insurance fixed 32.00 0.00% 32.00",
+     "CHA 395",
+     "2026-03-22 ` Delivery note 4150464",
+     "Transport insurance fixed 32.00 0.009 32.00",
+     "CHA-395",
+     "2026-03-16 - Delivery note 8295163",
+     "Transport insurance fixed 32.00 0.009 32.00",
+     "CHA-395",
+     "2026-03-26 < Delivery note 6139293",
+     "Total excl. VAT 6*252.10",
+     "Plus VAT 8.108 on 5'932.10 480.50",
+     "Plus VAT 0.003 on 320.00 0.00",
+     "Balance due 6'732.60 CHF",
+     "Payment terms: 30 days net",
+     "Kindly remit 6*732.60 CHF to CH79 2780 0426 9891 8144 0 by 2026-05-07 .",
+     "We appreciate your business"
+    ],
+    "words": [
+     {
+      "text": "Qty",
+      "conf": 0.978,
+      "box": [
+       1232,
+       509,
+       1285,
+       549
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.773,
+      "box": [
+       1304,
+       507,
+       1371,
+       540
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1514,
+       505,
+       1573,
+       535
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.927,
+      "box": [
+       1642,
+       498,
+       1706,
+       539
+      ]
+     },
+     {
+      "text": "VAT rate",
+      "conf": 0.998,
+      "box": [
+       1778,
+       497,
+       1896,
+       534
+      ]
+     },
+     {
+      "text": "Total CHF",
+      "conf": 1.0,
+      "box": [
+       1975,
+       490,
+       2109,
+       529
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       380,
+       522,
+       476,
+       560
+      ]
+     },
+     {
+      "text": "2026-03-15 : Delivery note 9665773",
+      "conf": 0.501,
+      "box": [
+       381,
+       576,
+       735,
+       609
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.99,
+      "box": [
+       1305,
+       622,
+       1374,
+       660
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.799,
+      "box": [
+       1627,
+       618,
+       1705,
+       651
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.387,
+      "box": [
+       1810,
+       614,
+       1897,
+       652
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.972,
+      "box": [
+       2028,
+       609,
+       2108,
+       646
+      ]
+     },
+     {
+      "text": "Heavy vehicle fee surcharge",
+      "conf": 0.972,
+      "box": [
+       380,
+       632,
+       735,
+       683
+      ]
+     },
+     {
+      "text": "CHA 896",
+      "conf": 0.644,
+      "box": [
+       384,
+       681,
+       485,
+       714
+      ]
+     },
+     {
+      "text": "2026-03-23 - Delivery note 6220438",
+      "conf": 0.658,
+      "box": [
+       385,
+       724,
+       741,
+       763
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.997,
+      "box": [
+       1309,
+       773,
+       1376,
+       806
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.855,
+      "box": [
+       1627,
+       768,
+       1705,
+       800
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.448,
+      "box": [
+       1814,
+       765,
+       1896,
+       798
+      ]
+     },
+     {
+      "text": "67.00",
+      "conf": 0.997,
+      "box": [
+       2029,
+       762,
+       2109,
+       795
+      ]
+     },
+     {
+      "text": "Heavy vehicle fee surcharge",
+      "conf": 0.903,
+      "box": [
+       387,
+       783,
+       739,
+       828
+      ]
+     },
+     {
+      "text": "CHA 896",
+      "conf": 0.985,
+      "box": [
+       389,
+       831,
+       488,
+       861
+      ]
+     },
+     {
+      "text": "2026-03 25 - Delivery note 9017767",
+      "conf": 0.614,
+      "box": [
+       388,
+       874,
+       744,
+       910
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1311,
+       922,
+       1380,
+       959
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.982,
+      "box": [
+       1627,
+       916,
+       1709,
+       955
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.707,
+      "box": [
+       1814,
+       912,
+       1898,
+       952
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.997,
+      "box": [
+       2032,
+       912,
+       2109,
+       945
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.747,
+      "box": [
+       391,
+       940,
+       644,
+       978
+      ]
+     },
+     {
+      "text": "CHA 395",
+      "conf": 0.734,
+      "box": [
+       392,
+       980,
+       493,
+       1011
+      ]
+     },
+     {
+      "text": "2026-03-19 - Delivery note 7244518",
+      "conf": 0.591,
+      "box": [
+       393,
+       1024,
+       746,
+       1060
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1313,
+       1071,
+       1382,
+       1109
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.994,
+      "box": [
+       1630,
+       1070,
+       1710,
+       1103
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.419,
+      "box": [
+       1816,
+       1067,
+       1899,
+       1097
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.903,
+      "box": [
+       2032,
+       1062,
+       2109,
+       1095
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.853,
+      "box": [
+       395,
+       1087,
+       646,
+       1129
+      ]
+     },
+     {
+      "text": "CHA-395",
+      "conf": 0.636,
+      "box": [
+       397,
+       1128,
+       498,
+       1158
+      ]
+     },
+     {
+      "text": "2026-03-16 < Delivery note 8448384",
+      "conf": 0.561,
+      "box": [
+       396,
+       1171,
+       752,
+       1209
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.998,
+      "box": [
+       1314,
+       1222,
+       1384,
+       1255
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.989,
+      "box": [
+       1632,
+       1217,
+       1712,
+       1250
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.432,
+      "box": [
+       1819,
+       1214,
+       1899,
+       1247
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.643,
+      "box": [
+       2033,
+       1208,
+       2113,
+       1246
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.97,
+      "box": [
+       397,
+       1234,
+       652,
+       1277
+      ]
+     },
+     {
+      "text": "ChA",
+      "conf": 0.447,
+      "box": [
+       400,
+       1277,
+       456,
+       1308
+      ]
+     },
+     {
+      "text": "2026-03-15 - Delivery note 7354517",
+      "conf": 0.733,
+      "box": [
+       399,
+       1321,
+       754,
+       1357
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1316,
+       1368,
+       1385,
+       1406
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.991,
+      "box": [
+       1635,
+       1367,
+       1712,
+       1400
+      ]
+     },
+     {
+      "text": "0.008",
+      "conf": 0.642,
+      "box": [
+       1819,
+       1364,
+       1902,
+       1397
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.986,
+      "box": [
+       2034,
+       1359,
+       2112,
+       1392
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.772,
+      "box": [
+       403,
+       1384,
+       654,
+       1423
+      ]
+     },
+     {
+      "text": "CHA 395",
+      "conf": 0.968,
+      "box": [
+       405,
+       1425,
+       503,
+       1455
+      ]
+     },
+     {
+      "text": "2026-03-19 . Delivery note 7452634",
+      "conf": 0.731,
+      "box": [
+       404,
+       1468,
+       757,
+       1504
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1318,
+       1516,
+       1388,
+       1553
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.936,
+      "box": [
+       1637,
+       1514,
+       1715,
+       1547
+      ]
+     },
+     {
+      "text": "0.009",
+      "conf": 0.418,
+      "box": [
+       1821,
+       1511,
+       1904,
+       1544
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.737,
+      "box": [
+       2037,
+       1509,
+       2112,
+       1542
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.984,
+      "box": [
+       406,
+       1531,
+       657,
+       1570
+      ]
+     },
+     {
+      "text": "CHA-395",
+      "conf": 0.767,
+      "box": [
+       407,
+       1572,
+       509,
+       1602
+      ]
+     },
+     {
+      "text": "2026-03-17",
+      "conf": 0.876,
+      "box": [
+       410,
+       1619,
+       524,
+       1649
+      ]
+     },
+     {
+      "text": "Delivery note 5257087",
+      "conf": 0.857,
+      "box": [
+       534,
+       1615,
+       759,
+       1651
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.994,
+      "box": [
+       1322,
+       1666,
+       1389,
+       1699
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.79,
+      "box": [
+       1640,
+       1661,
+       1718,
+       1694
+      ]
+     },
+     {
+      "text": "0.008",
+      "conf": 0.512,
+      "box": [
+       1824,
+       1658,
+       1904,
+       1691
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.983,
+      "box": [
+       2037,
+       1656,
+       2115,
+       1689
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.78,
+      "box": [
+       411,
+       1678,
+       662,
+       1718
+      ]
+     },
+     {
+      "text": "CHA 395",
+      "conf": 0.923,
+      "box": [
+       413,
+       1719,
+       511,
+       1749
+      ]
+     },
+     {
+      "text": "2026-03-23 < Delivery note 1215686",
+      "conf": 0.646,
+      "box": [
+       412,
+       1760,
+       765,
+       1798
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1324,
+       1810,
+       1393,
+       1847
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.979,
+      "box": [
+       1640,
+       1808,
+       1718,
+       1841
+      ]
+     },
+     {
+      "text": "0.008",
+      "conf": 0.434,
+      "box": [
+       1824,
+       1806,
+       1907,
+       1839
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.892,
+      "box": [
+       2040,
+       1803,
+       2117,
+       1836
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 1.0,
+      "box": [
+       414,
+       1823,
+       665,
+       1864
+      ]
+     },
+     {
+      "text": "CHA 395",
+      "conf": 0.814,
+      "box": [
+       415,
+       1863,
+       517,
+       1896
+      ]
+     },
+     {
+      "text": "2026-03-24 - Delivery note 4100549",
+      "conf": 0.636,
+      "box": [
+       414,
+       1907,
+       767,
+       1945
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1326,
+       1957,
+       1395,
+       1995
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.997,
+      "box": [
+       1643,
+       1955,
+       1720,
+       1988
+      ]
+     },
+     {
+      "text": "0.00%",
+      "conf": 0.489,
+      "box": [
+       1827,
+       1953,
+       1907,
+       1986
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.996,
+      "box": [
+       2040,
+       1950,
+       2117,
+       1983
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 1.0,
+      "box": [
+       419,
+       1970,
+       670,
+       2009
+      ]
+     },
+     {
+      "text": "CHA 395",
+      "conf": 0.84,
+      "box": [
+       418,
+       2011,
+       519,
+       2041
+      ]
+     },
+     {
+      "text": "2026-03-22 ` Delivery note 4150464",
+      "conf": 0.663,
+      "box": [
+       420,
+       2054,
+       773,
+       2090
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1330,
+       2105,
+       1397,
+       2138
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.994,
+      "box": [
+       1645,
+       2100,
+       1723,
+       2133
+      ]
+     },
+     {
+      "text": "0.009",
+      "conf": 0.808,
+      "box": [
+       1827,
+       2097,
+       1910,
+       2130
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.97,
+      "box": [
+       2040,
+       2095,
+       2117,
+       2128
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.823,
+      "box": [
+       422,
+       2114,
+       673,
+       2154
+      ]
+     },
+     {
+      "text": "CHA-395",
+      "conf": 0.776,
+      "box": [
+       423,
+       2155,
+       524,
+       2185
+      ]
+     },
+     {
+      "text": "2026-03-16 - Delivery note 8295163",
+      "conf": 0.672,
+      "box": [
+       423,
+       2200,
+       774,
+       2233
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 0.999,
+      "box": [
+       1333,
+       2250,
+       1400,
+       2283
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.592,
+      "box": [
+       1645,
+       2247,
+       1723,
+       2277
+      ]
+     },
+     {
+      "text": "0.009",
+      "conf": 0.674,
+      "box": [
+       1829,
+       2245,
+       1910,
+       2277
+      ]
+     },
+     {
+      "text": "32.00",
+      "conf": 0.695,
+      "box": [
+       2042,
+       2242,
+       2120,
+       2272
+      ]
+     },
+     {
+      "text": "Transport insurance",
+      "conf": 0.767,
+      "box": [
+       426,
+       2259,
+       675,
+       2302
+      ]
+     },
+     {
+      "text": "CHA-395",
+      "conf": 0.728,
+      "box": [
+       426,
+       2300,
+       527,
+       2330
+      ]
+     },
+     {
+      "text": "2026-03-26 < Delivery note 6139293",
+      "conf": 0.786,
+      "box": [
+       428,
+       2343,
+       778,
+       2379
+      ]
+     },
+     {
+      "text": "Total excl. VAT",
+      "conf": 0.767,
+      "box": [
+       1490,
+       2418,
+       1676,
+       2451
+      ]
+     },
+     {
+      "text": "6*252.10",
+      "conf": 0.62,
+      "box": [
+       2004,
+       2409,
+       2121,
+       2447
+      ]
+     },
+     {
+      "text": "Plus VAT 8.108 on 5'932.10",
+      "conf": 0.651,
+      "box": [
+       1489,
+       2470,
+       1837,
+       2507
+      ]
+     },
+     {
+      "text": "480.50",
+      "conf": 0.997,
+      "box": [
+       2026,
+       2468,
+       2120,
+       2501
+      ]
+     },
+     {
+      "text": "Plus VAT 0.003 on 320.00",
+      "conf": 0.448,
+      "box": [
+       1489,
+       2525,
+       1816,
+       2562
+      ]
+     },
+     {
+      "text": "0.00",
+      "conf": 0.978,
+      "box": [
+       2058,
+       2523,
+       2120,
+       2556
+      ]
+     },
+     {
+      "text": "Balance due",
+      "conf": 1.0,
+      "box": [
+       1492,
+       2593,
+       1669,
+       2633
+      ]
+     },
+     {
+      "text": "6'732.60 CHF",
+      "conf": 0.983,
+      "box": [
+       1926,
+       2588,
+       2123,
+       2628
+      ]
+     },
+     {
+      "text": "Payment terms: 30",
+      "conf": 0.998,
+      "box": [
+       422,
+       2711,
+       657,
+       2752
+      ]
+     },
+     {
+      "text": "net",
+      "conf": 1.0,
+      "box": [
+       715,
+       2715,
+       764,
+       2745
+      ]
+     },
+     {
+      "text": "Kindly remit 6*732.60 CHF to CH79 2780 0426 9891 8144 0 by 2026-05-07 .",
+      "conf": 0.766,
+      "box": [
+       421,
+       2761,
+       1318,
+       2813
+      ]
+     },
+     {
+      "text": "We appreciate your business",
+      "conf": 0.93,
+      "box": [
+       425,
+       2850,
+       778,
+       2892
+      ]
+     },
+     {
+      "text": "price",
+      "conf": 1.0,
+      "box": [
+       1569,
+       497,
+       1645,
+       542
+      ]
+     },
+     {
+      "text": "395",
+      "conf": 0.998,
+      "box": [
+       450,
+       1273,
+       502,
+       1308
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 1.0,
+      "box": [
+       649,
+       2708,
+       720,
+       2755
+      ]
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Place 0/ jurisdiction: Monthe;",
+     "Receipt Payment part Account / Payable to",
+     "CH79 2780 0426 9891 8144 0",
+     "Account / Payable to Chablais Cargo SA",
+     "CH79 2780 0426 9891 8144 0 Rue du Simplon 19",
+     "Chablais Cargo SA CH-1870 Monthey",
+     "Rue du Simplon 19",
+     "CH-1870 Monthey Additional information",
+     "Payable by Invoice 0014/2026",
+     "Elsinore Research AG",
+     "Austrasse 39 Payable by",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "CHF 6 732.60 CHF 6 732.60",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "Place 0/ jurisdiction: Monthe;",
+      "conf": 0.236,
+      "box": [
+       387,
+       537,
+       674,
+       569
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       346,
+       2203,
+       473,
+       2241
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.983,
+      "box": [
+       934,
+       2197,
+       1149,
+       2241
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.809,
+      "box": [
+       1422,
+       2199,
+       1660,
+       2229
+      ]
+     },
+     {
+      "text": "CH79 2780 0426 9891 8144 0",
+      "conf": 0.744,
+      "box": [
+       1417,
+       2228,
+       1781,
+       2259
+      ]
+     },
+     {
+      "text": "Account /",
+      "conf": 0.667,
+      "box": [
+       350,
+       2260,
+       453,
+       2286
+      ]
+     },
+     {
+      "text": "Payable to",
+      "conf": 0.829,
+      "box": [
+       447,
+       2252,
+       570,
+       2289
+      ]
+     },
+     {
+      "text": "Chablais Cargo SA",
+      "conf": 0.995,
+      "box": [
+       1418,
+       2259,
+       1653,
+       2299
+      ]
+     },
+     {
+      "text": "CH79 2780 0426 9891 8144 0",
+      "conf": 0.57,
+      "box": [
+       347,
+       2285,
+       716,
+       2318
+      ]
+     },
+     {
+      "text": "Rue du Simplon 19",
+      "conf": 0.938,
+      "box": [
+       1418,
+       2294,
+       1653,
+       2330
+      ]
+     },
+     {
+      "text": "Chablais Cargo SA",
+      "conf": 0.998,
+      "box": [
+       349,
+       2316,
+       586,
+       2356
+      ]
+     },
+     {
+      "text": "CH-1870 Monthey",
+      "conf": 0.995,
+      "box": [
+       1418,
+       2324,
+       1645,
+       2363
+      ]
+     },
+     {
+      "text": "Rue du Simplon 19",
+      "conf": 0.932,
+      "box": [
+       350,
+       2352,
+       587,
+       2385
+      ]
+     },
+     {
+      "text": "CH-1870 Monthey",
+      "conf": 0.997,
+      "box": [
+       349,
+       2381,
+       578,
+       2419
+      ]
+     },
+     {
+      "text": "Additional information",
+      "conf": 0.904,
+      "box": [
+       1422,
+       2389,
+       1684,
+       2420
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.893,
+      "box": [
+       350,
+       2432,
+       472,
+       2463
+      ]
+     },
+     {
+      "text": "Invoice 0014/2026",
+      "conf": 0.731,
+      "box": [
+       1421,
+       2418,
+       1647,
+       2454
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.979,
+      "box": [
+       351,
+       2458,
+       626,
+       2494
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.998,
+      "box": [
+       352,
+       2494,
+       518,
+       2525
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.962,
+      "box": [
+       1422,
+       2486,
+       1555,
+       2517
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.992,
+      "box": [
+       352,
+       2529,
+       544,
+       2560
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.738,
+      "box": [
+       1424,
+       2512,
+       1693,
+       2548
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.992,
+      "box": [
+       1425,
+       2548,
+       1587,
+       2579
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.825,
+      "box": [
+       1424,
+       2579,
+       1615,
+       2615
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       360,
+       2795,
+       462,
+       2827
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.997,
+      "box": [
+       476,
+       2798,
+       566,
+       2823
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.931,
+      "box": [
+       947,
+       2783,
+       1164,
+       2819
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.919,
+      "box": [
+       360,
+       2838,
+       423,
+       2869
+      ]
+     },
+     {
+      "text": "6 732.60",
+      "conf": 0.949,
+      "box": [
+       476,
+       2838,
+       587,
+       2869
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.789,
+      "box": [
+       949,
+       2830,
+       1012,
+       2861
+      ]
+     },
+     {
+      "text": "6 732.60",
+      "conf": 0.9,
+      "box": [
+       1064,
+       2830,
+       1176,
+       2861
+      ]
+     },
+     {
+      "text": "Acceptance",
+      "conf": 0.818,
+      "box": [
+       680,
+       2927,
+       805,
+       2952
+      ]
+     },
+     {
+      "text": "point",
+      "conf": 0.997,
+      "box": [
+       801,
+       2918,
+       868,
+       2953
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

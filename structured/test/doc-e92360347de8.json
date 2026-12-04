@@ -1,0 +1,1855 @@
+{
+ "document": {
+  "id": "doc-e92360347de8",
+  "file": "doc-e92360347de8.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00164",
+  "issue_date": "2026-04-21",
+  "due_date": "2026-05-21",
+  "order_date": "2026-03-09",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "C. Stucki"
+ },
+ "supplier": {
+  "name": "Weber Kunststoffe AG",
+  "address": {
+   "street": "Thurgauerstrasse 77 WK",
+   "postal_code": "8048",
+   "city": "Zürich",
+   "country": "CH"
+  },
+  "phone": "040 459 91 13",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-529.104.137",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "z.H. Finanzabteilung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "19.44",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "19.44",
+  "total_including_tax": "240.00",
+  "amount_paid": null,
+  "amount_due": "240.00"
+ },
+ "payment": {
+  "terms": "Zahlbar innert 30 Tagen netto.",
+  "iban": "CH5731967133140805166",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Weber Kunststoffe AG",
+  "reference": "863418844130648859038958394",
+  "additional_information": "Zahlbar durch",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH5731967133140805166",
+   "creditor": {
+    "name": "Weber Kunststoffe AG",
+    "street": "Thurgauerstrasse",
+    "house_number": "77",
+    "postal_code": "8048",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "amount": "240.00",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "863418844130648859038958394",
+   "message": "Rechnung 00164",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "57213-2",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "71024-6",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "76431-2",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T040 459 91 13",
+   "page": 1,
+   "bbox": [
+    159,
+    259,
+    418,
+    297
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:",
+   "page": 1,
+   "bbox": [
+    166,
+    1343,
+    1068,
+    1396
+   ]
+  },
+  {
+   "category": "other",
+   "text": "WEB-963 Zuschnitt auf Mass",
+   "page": 1,
+   "bbox": [
+    186,
+    1572,
+    702,
+    1617
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A = MwSt. 8.1 %",
+   "page": 1,
+   "bbox": [
+    169,
+    1850,
+    394,
+    1882
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MwSt. % Netto MwSt.-Betrag",
+   "page": 1,
+   "bbox": [
+    588,
+    1974,
+    1100,
+    2018
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 30 Tagen netto.",
+   "page": 1,
+   "bbox": [
+    169,
+    2199,
+    687,
+    2250
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag.",
+   "page": 1,
+   "bbox": [
+    174,
+    2353,
+    695,
+    2406
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Zürich.",
+   "page": 1,
+   "bbox": [
+    173,
+    2446,
+    486,
+    2478
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-Mail office@weber-kunststoffe ch"
+    ]
+   },
+   {
+    "field": "supplier.address.street",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "Thurgauerstrasse 77 WK",
+     "Thurgauerstrasse 77"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 19.44 + tax 19.44 = 38.88, the invoice shows 240.00 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "240.00",
+     "38.88"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1036,
+    556,
+    1419,
+    596
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.91,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1035,
+    601,
+    1386,
+    653
+   ],
+   "raw_text": "z.H. Finanzabteilung",
+   "normalized_value": "z.H. Finanzabteilung",
+   "confidence": 0.805,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1038,
+    659,
+    1266,
+    699
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1038,
+    709,
+    1305,
+    749
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.863,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1038,
+    709,
+    1305,
+    749
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.863,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1038,
+    709,
+    1305,
+    749
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.863,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1532,
+    1163,
+    1785,
+    1257
+   ],
+   "raw_text": "Rechnung Nr. 00164",
+   "normalized_value": "00164",
+   "confidence": 0.722,
+   "extraction_method": "label_value ('rechnung nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    172,
+    2263,
+    1743,
+    2312
+   ],
+   "raw_text": "Bitte überweisen Sie CHF 240. bis 21.05.26 auf unser Konto CH57 3196 7133 1408 0516 6.",
+   "normalized_value": "2026-05-21",
+   "confidence": 0.853,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    195,
+    1172,
+    476,
+    1266
+   ],
+   "raw_text": "Auftragsdatum 09.03.26",
+   "normalized_value": "2026-03-09",
+   "confidence": 0.997,
+   "extraction_method": "label_value:date_dmy ('auftragsdatum')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    1027,
+    1168,
+    1410,
+    1259
+   ],
+   "raw_text": "Ihr Ansprechpartner C. Stucki",
+   "normalized_value": "C. Stucki",
+   "confidence": 0.998,
+   "extraction_method": "label_value ('ihr ansprechpartner')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1596,
+    908,
+    1885,
+    951
+   ],
+   "raw_text": "Zürich, 21.04.26",
+   "normalized_value": "2026-04-21",
+   "confidence": 0.759,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 6 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    602,
+    1171,
+    903,
+    1261
+   ],
+   "raw_text": "57213-2",
+   "normalized_value": "57213-2",
+   "confidence": 0.673,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    185,
+    1632,
+    679,
+    1669
+   ],
+   "raw_text": "71024-6",
+   "normalized_value": "71024-6",
+   "confidence": 0.716,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    185,
+    1762,
+    683,
+    1799
+   ],
+   "raw_text": "76431-2",
+   "normalized_value": "76431-2",
+   "confidence": 0.813,
+   "extraction_method": "label_value ('lieferschein-nr')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1224,
+    255,
+    1699,
+    308
+   ],
+   "raw_text": "Weber Kunststoffe AG",
+   "normalized_value": "Weber Kunststoffe AG",
+   "confidence": 0.797,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1377,
+    317,
+    1861,
+    371
+   ],
+   "raw_text": "Thurgauerstrasse 77 WK",
+   "normalized_value": "Thurgauerstrasse 77 WK",
+   "confidence": 0.972,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    159,
+    259,
+    418,
+    297
+   ],
+   "raw_text": "T040 459 91 13",
+   "normalized_value": "040 459 91 13",
+   "confidence": 0.925,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1166,
+    419,
+    1700,
+    459
+   ],
+   "raw_text": "CHE-529.104.137",
+   "normalized_value": "CHE-529.104.137",
+   "confidence": 0.751,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "8048",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Zürich",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    172,
+    2263,
+    1743,
+    2312
+   ],
+   "raw_text": "CH57 3196 7133 1408 0516 6",
+   "normalized_value": "CH5731967133140805166",
+   "confidence": 0.853,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1157,
+    2187,
+    1624,
+    2223
+   ],
+   "raw_text": "86 34188 44130 64885 90389 58394",
+   "normalized_value": "863418844130648859038958394",
+   "confidence": 0.8,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    169,
+    2199,
+    687,
+    2250
+   ],
+   "raw_text": "Zahlbar innert 30 Tagen netto.",
+   "normalized_value": "Zahlbar innert 30 Tagen netto.",
+   "confidence": 0.713,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1156,
+    2018,
+    1444,
+    2056
+   ],
+   "raw_text": "Weber Kunststoffe AG",
+   "normalized_value": "Weber Kunststoffe AG",
+   "confidence": 0.896,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    45,
+    2270,
+    203,
+    2297
+   ],
+   "raw_text": "Zahlbar durch",
+   "normalized_value": "Zahlbar durch",
+   "confidence": 0.717,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    48,
+    2612,
+    870,
+    2650
+   ],
+   "raw_text": "CHF 240.00 CHF 240.00",
+   "normalized_value": "240.00",
+   "confidence": 0.983,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    659,
+    2040,
+    1114,
+    2492
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH5731967133140805166",
+    "amount": "240.00",
+    "currency": "CHF",
+    "reference": "863418844130648859038958394"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    588,
+    1974,
+    1100,
+    2064
+   ],
+   "raw_text": "MwSt. % Netto MwSt.-Betrag 19.44",
+   "normalized_value": "19.44",
+   "confidence": 0.579,
+   "extraction_method": "label_value ('netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    588,
+    1974,
+    1100,
+    2064
+   ],
+   "raw_text": "MwSt. % Netto MwSt.-Betrag 19.44",
+   "normalized_value": "19.44",
+   "confidence": 0.579,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "240.00",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "240.00",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-e92360347de8.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 28
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 41
+ },
+ "raw_ocr": {
+  "id": "doc-e92360347de8",
+  "file": "doc-e92360347de8.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "T040 459 91 13 Weber Kunststoffe AG",
+     "E-Mail office@weber-kunststoffe ch Thurgauerstrasse 77 WK",
+     "www.weber-kunststoffe ch CH-8048 Zürich",
+     "UID-Nr : CHE-529.104.137 MWST",
+     "Elsinore Research AG",
+     "z.H. Finanzabteilung",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Zürich, 21.04.26",
+     "Rechnung",
+     "Auftragsdatum Lieferschein-Nr. Ihr Ansprechpartner Rechnung Nr.",
+     "09.03.26 57213-2 C. Stucki 00164",
+     "Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:",
+     "Einzelpreis MwSt. Total",
+     "Art.Nr. Leistung Anzahl Einh. CHF % CHF",
+     "WEB-963 Zuschnitt auf Mass 1 Psch. 120.00 A 120",
+     "15.04.26 Lieferschein-Nr. 71024-6",
+     "WEB-963 Zuschnitt auf Mass 1 Psch 120.00 A 120 1",
+     "05.04.26 Lieferschein-Nr: 76431-2",
+     "A = MwSt. 8.1 %",
+     "MwSt.-Zusammenstellung Nettobetrag 240",
+     "MwSt. % Netto MwSt.-Betrag MwSt.-Betrag 19.44",
+     "8.1 % 240. 19.44",
+     "Totalbetrag CHF 240. ",
+     "Zahlbar innert 30 Tagen netto.",
+     "Bitte überweisen Sie CHF 240. bis 21.05.26 auf unser Konto CH57 3196 7133 1408 0516 6.",
+     "Besten Dank für Ihren Auftrag.",
+     "Gerichtsstand ist Zürich."
+    ],
+    "words": [
+     {
+      "text": "T040 459 91 13",
+      "conf": 0.925,
+      "box": [
+       159,
+       259,
+       418,
+       297
+      ]
+     },
+     {
+      "text": "Weber Kunststoffe AG",
+      "conf": 0.797,
+      "box": [
+       1224,
+       255,
+       1699,
+       308
+      ]
+     },
+     {
+      "text": "E-Mail office@weber-kunststoffe ch",
+      "conf": 0.834,
+      "box": [
+       159,
+       300,
+       706,
+       344
+      ]
+     },
+     {
+      "text": "77",
+      "conf": 1.0,
+      "box": [
+       1651,
+       320,
+       1697,
+       353
+      ]
+     },
+     {
+      "text": "Thurgauerstrasse",
+      "conf": 1.0,
+      "box": [
+       1377,
+       317,
+       1653,
+       367
+      ]
+     },
+     {
+      "text": "WK",
+      "conf": 0.972,
+      "box": [
+       1752,
+       318,
+       1861,
+       371
+      ]
+     },
+     {
+      "text": "www.weber-kunststoffe ch",
+      "conf": 0.724,
+      "box": [
+       159,
+       346,
+       574,
+       387
+      ]
+     },
+     {
+      "text": "CH-8048 Zürich",
+      "conf": 0.588,
+      "box": [
+       1447,
+       361,
+       1698,
+       403
+      ]
+     },
+     {
+      "text": "UID-Nr : CHE-529.104.137 MWST",
+      "conf": 0.751,
+      "box": [
+       1166,
+       419,
+       1700,
+       459
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.91,
+      "box": [
+       1036,
+       556,
+       1419,
+       596
+      ]
+     },
+     {
+      "text": "z.H. Finanzabteilung",
+      "conf": 0.805,
+      "box": [
+       1035,
+       601,
+       1386,
+       653
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1038,
+       659,
+       1266,
+       699
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.863,
+      "box": [
+       1038,
+       709,
+       1305,
+       749
+      ]
+     },
+     {
+      "text": "Zürich, 21.04.26",
+      "conf": 0.759,
+      "box": [
+       1596,
+       908,
+       1885,
+       951
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       157,
+       1027,
+       468,
+       1114
+      ]
+     },
+     {
+      "text": "Auftragsdatum",
+      "conf": 0.997,
+      "box": [
+       197,
+       1172,
+       476,
+       1221
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr.",
+      "conf": 0.673,
+      "box": [
+       602,
+       1171,
+       903,
+       1211
+      ]
+     },
+     {
+      "text": "Ihr Ansprechpartner",
+      "conf": 0.999,
+      "box": [
+       1027,
+       1168,
+       1410,
+       1213
+      ]
+     },
+     {
+      "text": "Rechnung Nr.",
+      "conf": 0.722,
+      "box": [
+       1532,
+       1163,
+       1785,
+       1212
+      ]
+     },
+     {
+      "text": "09.03.26",
+      "conf": 0.997,
+      "box": [
+       195,
+       1225,
+       359,
+       1266
+      ]
+     },
+     {
+      "text": "57213-2",
+      "conf": 0.689,
+      "box": [
+       604,
+       1221,
+       759,
+       1261
+      ]
+     },
+     {
+      "text": "C. Stucki",
+      "conf": 0.998,
+      "box": [
+       1027,
+       1219,
+       1181,
+       1259
+      ]
+     },
+     {
+      "text": "00164",
+      "conf": 1.0,
+      "box": [
+       1534,
+       1216,
+       1654,
+       1257
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:",
+      "conf": 0.674,
+      "box": [
+       166,
+       1343,
+       1068,
+       1396
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 0.961,
+      "box": [
+       1395,
+       1438,
+       1599,
+       1483
+      ]
+     },
+     {
+      "text": "MwSt.",
+      "conf": 0.953,
+      "box": [
+       1621,
+       1438,
+       1741,
+       1478
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1774,
+       1436,
+       1871,
+       1476
+      ]
+     },
+     {
+      "text": "Art.Nr.",
+      "conf": 0.671,
+      "box": [
+       186,
+       1472,
+       311,
+       1510
+      ]
+     },
+     {
+      "text": "Leistung",
+      "conf": 0.725,
+      "box": [
+       373,
+       1466,
+       537,
+       1519
+      ]
+     },
+     {
+      "text": "Anzahl",
+      "conf": 0.985,
+      "box": [
+       1123,
+       1465,
+       1252,
+       1506
+      ]
+     },
+     {
+      "text": "Einh.",
+      "conf": 0.873,
+      "box": [
+       1273,
+       1463,
+       1371,
+       1506
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.997,
+      "box": [
+       1516,
+       1490,
+       1597,
+       1528
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.999,
+      "box": [
+       1694,
+       1488,
+       1741,
+       1528
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       1790,
+       1488,
+       1871,
+       1526
+      ]
+     },
+     {
+      "text": "WEB-963",
+      "conf": 0.999,
+      "box": [
+       186,
+       1575,
+       354,
+       1615
+      ]
+     },
+     {
+      "text": "Zuschnitt auf Mass",
+      "conf": 0.999,
+      "box": [
+       375,
+       1572,
+       702,
+       1617
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.627,
+      "box": [
+       1222,
+       1571,
+       1246,
+       1605
+      ]
+     },
+     {
+      "text": "Psch.",
+      "conf": 0.885,
+      "box": [
+       1276,
+       1568,
+       1373,
+       1608
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.999,
+      "box": [
+       1468,
+       1568,
+       1599,
+       1606
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1708,
+       1569,
+       1735,
+       1601
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 1.0,
+      "box": [
+       1765,
+       1566,
+       1841,
+       1606
+      ]
+     },
+     {
+      "text": "15.04.26",
+      "conf": 0.716,
+      "box": [
+       185,
+       1638,
+       317,
+       1669
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr. 71024-6",
+      "conf": 0.808,
+      "box": [
+       330,
+       1632,
+       679,
+       1668
+      ]
+     },
+     {
+      "text": "WEB-963",
+      "conf": 0.739,
+      "box": [
+       188,
+       1705,
+       354,
+       1745
+      ]
+     },
+     {
+      "text": "Zuschnitt auf Mass",
+      "conf": 0.851,
+      "box": [
+       378,
+       1700,
+       702,
+       1744
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1222,
+       1699,
+       1246,
+       1733
+      ]
+     },
+     {
+      "text": "Psch",
+      "conf": 1.0,
+      "box": [
+       1276,
+       1698,
+       1366,
+       1739
+      ]
+     },
+     {
+      "text": "120.00",
+      "conf": 0.999,
+      "box": [
+       1470,
+       1696,
+       1599,
+       1736
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1711,
+       1697,
+       1738,
+       1728
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 1.0,
+      "box": [
+       1765,
+       1694,
+       1841,
+       1734
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.029,
+      "box": [
+       1844,
+       1709,
+       1865,
+       1723
+      ]
+     },
+     {
+      "text": "05.04.26",
+      "conf": 0.999,
+      "box": [
+       185,
+       1766,
+       319,
+       1799
+      ]
+     },
+     {
+      "text": "Lieferschein-Nr: 76431-2",
+      "conf": 0.813,
+      "box": [
+       332,
+       1762,
+       683,
+       1798
+      ]
+     },
+     {
+      "text": "A = MwSt. 8.1 %",
+      "conf": 0.622,
+      "box": [
+       169,
+       1850,
+       394,
+       1882
+      ]
+     },
+     {
+      "text": "MwSt.-Zusammenstellung",
+      "conf": 0.81,
+      "box": [
+       565,
+       1913,
+       978,
+       1953
+      ]
+     },
+     {
+      "text": "Nettobetrag",
+      "conf": 1.0,
+      "box": [
+       1212,
+       1920,
+       1428,
+       1973
+      ]
+     },
+     {
+      "text": "240",
+      "conf": 1.0,
+      "box": [
+       1762,
+       1925,
+       1839,
+       1962
+      ]
+     },
+     {
+      "text": "MwSt. %",
+      "conf": 0.969,
+      "box": [
+       588,
+       1977,
+       729,
+       2013
+      ]
+     },
+     {
+      "text": "Netto",
+      "conf": 1.0,
+      "box": [
+       763,
+       1978,
+       851,
+       2009
+      ]
+     },
+     {
+      "text": "MwSt.-Betrag",
+      "conf": 0.999,
+      "box": [
+       885,
+       1974,
+       1100,
+       2018
+      ]
+     },
+     {
+      "text": "MwSt.-Betrag",
+      "conf": 0.998,
+      "box": [
+       1213,
+       1988,
+       1456,
+       2040
+      ]
+     },
+     {
+      "text": "19.44",
+      "conf": 0.935,
+      "box": [
+       1760,
+       1988,
+       1869,
+       2029
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.983,
+      "box": [
+       636,
+       2032,
+       729,
+       2068
+      ]
+     },
+     {
+      "text": "240.",
+      "conf": 0.848,
+      "box": [
+       759,
+       2032,
+       829,
+       2068
+      ]
+     },
+     {
+      "text": "19.44",
+      "conf": 0.579,
+      "box": [
+       1005,
+       2031,
+       1096,
+       2064
+      ]
+     },
+     {
+      "text": "Totalbetrag",
+      "conf": 1.0,
+      "box": [
+       1212,
+       2064,
+       1450,
+       2119
+      ]
+     },
+     {
+      "text": "CHF 240.",
+      "conf": 0.709,
+      "box": [
+       1655,
+       2064,
+       1846,
+       2109
+      ]
+     },
+     {
+      "text": "",
+      "conf": 0.0,
+      "box": [
+       1840,
+       2082,
+       1862,
+       2098
+      ]
+     },
+     {
+      "text": "Zahlbar innert 30 Tagen netto.",
+      "conf": 0.713,
+      "box": [
+       169,
+       2199,
+       687,
+       2250
+      ]
+     },
+     {
+      "text": "Bitte überweisen Sie CHF 240.",
+      "conf": 0.986,
+      "box": [
+       172,
+       2269,
+       683,
+       2312
+      ]
+     },
+     {
+      "text": "bis 21.05.26 auf unser Konto CH57 3196 7133 1408 0516 6.",
+      "conf": 0.853,
+      "box": [
+       712,
+       2263,
+       1743,
+       2307
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag.",
+      "conf": 0.76,
+      "box": [
+       174,
+       2353,
+       695,
+       2406
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Zürich.",
+      "conf": 0.617,
+      "box": [
+       173,
+       2446,
+       486,
+       2478
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH57 3196 7133 1408 0516 6",
+     "Konto / Zahlbar an Weber Kunststoffe AG",
+     "CH57 3196 7133 1408 0516 6 Thurgauerstrasse 77",
+     "Weber Kunststoffe AG",
+     "CH-8048 Zürich",
+     "Thurgauerstrasse 77",
+     "CH-8048 Zürich Referenz",
+     "Referenz 86 34188 44130 64885 90389 58394",
+     "86 34188 44130 64885 90389 58394",
+     "Zusätzliche Informationen",
+     "Zahlbar durch",
+     "Elsinore Research AG Rechnung 00164",
+     "Austrasse 39",
+     "Zahlbar durch",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 240.00 CHF 240.00",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 0.766,
+      "box": [
+       45,
+       1950,
+       321,
+       1999
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       654,
+       1952,
+       784,
+       1988
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.985,
+      "box": [
+       1157,
+       1955,
+       1384,
+       1985
+      ]
+     },
+     {
+      "text": "CH57 3196 7133 1408 0516 6",
+      "conf": 0.84,
+      "box": [
+       1157,
+       1984,
+       1538,
+       2020
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.708,
+      "box": [
+       45,
+       2010,
+       248,
+       2037
+      ]
+     },
+     {
+      "text": "Weber Kunststoffe AG",
+      "conf": 0.896,
+      "box": [
+       1156,
+       2018,
+       1444,
+       2056
+      ]
+     },
+     {
+      "text": "CH57 3196 7133 1408 0516 6",
+      "conf": 0.786,
+      "box": [
+       45,
+       2040,
+       424,
+       2073
+      ]
+     },
+     {
+      "text": "Thurgauerstrasse 77",
+      "conf": 0.999,
+      "box": [
+       1157,
+       2055,
+       1421,
+       2095
+      ]
+     },
+     {
+      "text": "Weber Kunststoffe AG",
+      "conf": 0.79,
+      "box": [
+       48,
+       2074,
+       330,
+       2105
+      ]
+     },
+     {
+      "text": "CH-8048 Zürich",
+      "conf": 0.991,
+      "box": [
+       1158,
+       2090,
+       1363,
+       2121
+      ]
+     },
+     {
+      "text": "Thurgauerstrasse 77",
+      "conf": 1.0,
+      "box": [
+       44,
+       2109,
+       309,
+       2147
+      ]
+     },
+     {
+      "text": "CH-8048 Zürich",
+      "conf": 0.745,
+      "box": [
+       45,
+       2143,
+       248,
+       2174
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       1160,
+       2156,
+       1272,
+       2185
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       45,
+       2193,
+       148,
+       2220
+      ]
+     },
+     {
+      "text": "86 34188 44130 64885 90389 58394",
+      "conf": 0.8,
+      "box": [
+       1157,
+       2187,
+       1624,
+       2223
+      ]
+     },
+     {
+      "text": "86 34188 44130 64885 90389 58394",
+      "conf": 0.797,
+      "box": [
+       44,
+       2219,
+       510,
+       2257
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 1.0,
+      "box": [
+       1158,
+       2254,
+       1475,
+       2284
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.717,
+      "box": [
+       45,
+       2270,
+       203,
+       2297
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.957,
+      "box": [
+       47,
+       2299,
+       329,
+       2335
+      ]
+     },
+     {
+      "text": "Rechnung 00164",
+      "conf": 0.999,
+      "box": [
+       1158,
+       2285,
+       1380,
+       2324
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       46,
+       2335,
+       220,
+       2371
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.961,
+      "box": [
+       1158,
+       2353,
+       1333,
+       2382
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.735,
+      "box": [
+       47,
+       2370,
+       245,
+       2406
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.692,
+      "box": [
+       1159,
+       2383,
+       1444,
+       2419
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1160,
+       2421,
+       1331,
+       2453
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.826,
+      "box": [
+       1160,
+       2453,
+       1356,
+       2485
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 0.999,
+      "box": [
+       47,
+       2570,
+       153,
+       2602
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       166,
+       2571,
+       244,
+       2602
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.99,
+      "box": [
+       658,
+       2564,
+       864,
+       2601
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       48,
+       2618,
+       111,
+       2647
+      ]
+     },
+     {
+      "text": "240.00",
+      "conf": 0.983,
+      "box": [
+       166,
+       2614,
+       261,
+       2650
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.992,
+      "box": [
+       659,
+       2612,
+       724,
+       2645
+      ]
+     },
+     {
+      "text": "240.00",
+      "conf": 0.994,
+      "box": [
+       776,
+       2613,
+       870,
+       2642
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       404,
+       2707,
+       568,
+       2734
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

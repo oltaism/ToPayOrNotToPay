@@ -1,0 +1,6690 @@
+{
+ "document": {
+  "id": "doc-584dce41729a",
+  "file": "doc-584dce41729a.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0030",
+  "issue_date": "2025-07-16",
+  "due_date": "2025-08-30",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Hürlimann Connect GmbH",
+  "address": {
+   "street": null,
+   "postal_code": "8600",
+   "city": "Dübendorf",
+   "country": "CH"
+  },
+  "phone": "037 419 2371",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-903.278.447",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "HUR 493",
+   "description": "Machine IoT data SIM 1.00 mo.",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7.40",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-708938",
+     "date": "2025-06-30"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "HUR 493",
+   "description": "Machine IoT data SIM 2.00 mo.",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "14.80",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "469948",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 493",
+   "description": "Machine loT data SIM 1.00 mo",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7.40",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-736029",
+     "date": "2025-07-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 493",
+   "description": "Machine loT data SIM 1.00 mo. 26 June 2025 - Delivery no 1S 551331",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7.40",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "5",
+   "product_code": "HUR 493",
+   "description": "Machine IoT data SIM 1.00 mo",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7.40",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-545285",
+     "date": "2025-07-01"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 493",
+   "description": "Machine IoT data SIM 1.00 mo",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.196",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7.40",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-177901",
+     "date": "2025-06-30"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 493",
+   "description": "Machine loT data SIM 3.00 mo. 6 July 2025 - Delivery no LS*278935",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "22.20",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "No : CHE Page 2/3",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "903278.447",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 493",
+   "description": "1.00 mo. Machine loT data SIM",
+   "quantity": "7.40",
+   "unit": null,
+   "unit_price": "8.196",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7.40",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "657829",
+     "date": "2025-06-28"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR-804",
+   "description": "EU roaming charges 1.00 LS 5 July 2025 * Delivery no [S-296255",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "105.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 804",
+   "description": "1.00 LS 10 EU roaming charges",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "105.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "628112",
+     "date": "2025-07-02"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR-309",
+   "description": "3.00 mo 11 SIP trunk landline telephony",
+   "quantity": "82.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "247.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-218769",
+     "date": "2025-06-29"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 309",
+   "description": "SIP trunk landline telephony 1.00 mo. 12",
+   "quantity": "82.50",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "82.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-576512",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 309",
+   "description": "SIP trunk landline telephony 3.00 mo. 13",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "82.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "525959",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 695",
+   "description": "14 128 GB smartphone",
+   "quantity": "3.00",
+   "unit": "pcs",
+   "unit_price": "675.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-568991",
+     "date": "2025-07-06"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR-695",
+   "description": "15 128 GB smartphone",
+   "quantity": "6.00",
+   "unit": "pcs",
+   "unit_price": "675.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "959448",
+     "date": "2025-06-27"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR 695",
+   "description": "16 128 GB smartphone",
+   "quantity": "8.00",
+   "unit": "pcs",
+   "unit_price": "675.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-209496",
+     "date": "2025-06-25"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR-695",
+   "description": "17 128 GB smartphone",
+   "quantity": "2.00",
+   "unit": "pcs",
+   "unit_price": "675.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-968891",
+     "date": "2025-07-07"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR-695",
+   "description": "18 128 GB smartphone",
+   "quantity": "50.00",
+   "unit": "pcs",
+   "unit_price": "675.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "490115",
+     "date": "2025-06-30"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR-140",
+   "description": "1.00 mo 19 Site-to-site VPN",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "835.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-864523",
+     "date": "2025-07-03"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Site-to-site VPN 1.00 mo. 20 HUR-14o",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "835.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "201292",
+     "date": "2025-07-02"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR-140",
+   "description": "Site-to-site VPN 1.00 mo 21",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "835.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-181867",
+     "date": "2025-06-29"
+    }
+   ]
+  },
+  {
+   "line_number": "22",
+   "product_code": "HUR-140",
+   "description": "Site-to-site VPN 12.00 mo.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "835.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-990421",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "HUR140",
+   "description": "1.00 mo 23 Site-to-site VPN",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "835.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "329154",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "No : CHE Page 3/3",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "903278.447",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "24",
+   "product_code": "HUR 140",
+   "description": "Site-to-site VPN 12.00 mo.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "835.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-762085",
+     "date": "2025-06-27"
+    }
+   ]
+  },
+  {
+   "line_number": "25",
+   "product_code": "HUR-282",
+   "description": "Business unlimited mobile plan 1.00 mo.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "66.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-683961",
+     "date": "2025-07-05"
+    }
+   ]
+  },
+  {
+   "line_number": "26",
+   "product_code": null,
+   "description": "Business unlimited mobile plan 1.00 mo HUR- 282 30 June 2025 - Delivery no LS283752",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "66.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "27",
+   "product_code": "HUR 282",
+   "description": "Business unlimited mobile plan 3.00 mo.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "66.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-607678",
+     "date": "2025-06-26"
+    }
+   ]
+  },
+  {
+   "line_number": "28",
+   "product_code": "HUR-282",
+   "description": "Business unlimited mobile plan 6.00 mo.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "66.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.19",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-113000",
+     "date": "2025-07-05"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "71549.90",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "5795.54",
+  "total_including_tax": "71549.90",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH0321229884945706300",
+  "bic": null,
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": "RF12370557704684",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone 037 419 2371",
+   "page": 1,
+   "bbox": [
+    146,
+    393,
+    383,
+    422
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1 June 2025 30 June 2025",
+   "page": 1,
+   "bbox": [
+    365,
+    1174,
+    718,
+    1210
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Delivery no. LS-245627",
+   "page": 1,
+   "bbox": [
+    137,
+    1266,
+    505,
+    1308
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    136,
+    1373,
+    388,
+    1413
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order. We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    136,
+    1443,
+    798,
+    1485
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hürlimann Connect GmbH - Zelgstrasse 75 ' 8600 Dübendorf - Phone 037 419 23 71 Esales@huerlimann-connectch - Web www huerlimann-connectch VAT",
+   "page": 1,
+   "bbox": [
+    147,
+    2703,
+    1856,
+    2747
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hurlimann Connect GmbH - Zelgstrasse 75 * 8600 Dübendorf Phone 037 419 23 71 6 sales@huerlimann-connect ch Web www huerlimann-connectch VAT",
+   "page": 2,
+   "bbox": [
+    179,
+    2715,
+    1886,
+    2767
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Please pay within 45 days' ofthe invoice date.",
+   "page": 3,
+   "bbox": [
+    160,
+    1257,
+    737,
+    1300
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Account: CH03 2122 9884 9457 0630 0",
+   "page": 3,
+   "bbox": [
+    161,
+    1424,
+    660,
+    1460
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Remittance reference: RF12 3705 5770 4684",
+   "page": 3,
+   "bbox": [
+    163,
+    1465,
+    777,
+    1501
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 3,
+   "bbox": [
+    163,
+    1548,
+    539,
+    1587
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Hurlimann Connect GmbH - Zelgstrasse 75 * 8600 Dübendorf . Phone 037 419 23 71 E sales@huerlimann-connectch Web wwwhuerlimann connectch VAT",
+   "page": 3,
+   "bbox": [
+    192,
+    2694,
+    1898,
+    2731
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.19 = 60.606, the line shows 7.40",
+    "candidates": [
+     "7.40",
+     "60.606"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.19 = 60.606, the line shows 14.80",
+    "candidates": [
+     "14.80",
+     "60.606"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.19 = 60.606, the line shows 7.40",
+    "candidates": [
+     "7.40",
+     "60.606"
+    ]
+   },
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.19 = 60.606, the line shows 7.40",
+    "candidates": [
+     "7.40",
+     "60.606"
+    ]
+   },
+   {
+    "field": "line_items[4].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.19 = 60.606, the line shows 7.40",
+    "candidates": [
+     "7.40",
+     "60.606"
+    ]
+   },
+   {
+    "field": "line_items[5].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.196 = 60.6504, the line shows 7.40",
+    "candidates": [
+     "7.40",
+     "60.6504"
+    ]
+   },
+   {
+    "field": "line_items[6].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.19 = 60.606, the line shows 22.20",
+    "candidates": [
+     "22.20",
+     "60.606"
+    ]
+   },
+   {
+    "field": "line_items[8].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "7.40 x 8.196 = 60.6504, the line shows 7.40",
+    "candidates": [
+     "7.40",
+     "60.6504"
+    ]
+   },
+   {
+    "field": "line_items[11].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "82.50 x 8.19 = 675.675, the line shows 247.50",
+    "candidates": [
+     "247.50",
+     "675.675"
+    ]
+   },
+   {
+    "field": "line_items[12].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "82.50 x 8.19 = 675.675, the line shows 82.50",
+    "candidates": [
+     "82.50",
+     "675.675"
+    ]
+   },
+   {
+    "field": "line_items[14].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "3.00 x 675.00 = 2025.00, the line shows 8.19",
+    "candidates": [
+     "8.19",
+     "2025.00"
+    ]
+   },
+   {
+    "field": "line_items[15].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "6.00 x 675.00 = 4050.00, the line shows 8.19",
+    "candidates": [
+     "8.19",
+     "4050.00"
+    ]
+   },
+   {
+    "field": "line_items[16].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "8.00 x 675.00 = 5400.00, the line shows 8.19",
+    "candidates": [
+     "8.19",
+     "5400.00"
+    ]
+   },
+   {
+    "field": "line_items[17].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "2.00 x 675.00 = 1350.00, the line shows 8.19",
+    "candidates": [
+     "8.19",
+     "1350.00"
+    ]
+   },
+   {
+    "field": "line_items[18].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "50.00 x 675.00 = 33750.00, the line shows 8.19",
+    "candidates": [
+     "8.19",
+     "33750.00"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 71549.90 + tax 5795.54 = 77345.44, the invoice shows 71549.90",
+    "candidates": [
+     "71549.90",
+     "77345.44"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 30 line amounts add up to 1807115.714, the subtotal shows 71549.90",
+    "candidates": [
+     "71549.90",
+     "1807115.714"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    144,
+    550,
+    434,
+    590
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.858,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    142,
+    594,
+    407,
+    632
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": 0.997,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    142,
+    634,
+    311,
+    671
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.732,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    144,
+    678,
+    286,
+    711
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.83,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    144,
+    678,
+    286,
+    711
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.83,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    139,
+    1025,
+    506,
+    1062
+   ],
+   "raw_text": "Invoice # 2025-0030",
+   "normalized_value": "2025-0030",
+   "confidence": 0.98,
+   "extraction_method": "label_value ('invoice #')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    139,
+    1073,
+    532,
+    1113
+   ],
+   "raw_text": "Invoice date 16 July 2025",
+   "normalized_value": "2025-07-16",
+   "confidence": 0.948,
+   "extraction_method": "label_value:date_dmy ('invoice date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 3,
+   "bbox": [
+    161,
+    1319,
+    576,
+    1357
+   ],
+   "raw_text": "Payment due: 30 August 2025",
+   "normalized_value": "2025-08-30",
+   "confidence": 0.741,
+   "extraction_method": "label_value:date_dmy ('payment due')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    315,
+    176,
+    796,
+    226
+   ],
+   "raw_text": "Hürlimann Connect GmbH",
+   "normalized_value": "Hürlimann Connect GmbH",
+   "confidence": 0.781,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    312,
+    265,
+    508,
+    302
+   ],
+   "raw_text": "8600 Dübendorf",
+   "normalized_value": "8600",
+   "confidence": 0.673,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    312,
+    265,
+    508,
+    302
+   ],
+   "raw_text": "8600 Dübendorf",
+   "normalized_value": "Dübendorf",
+   "confidence": 0.673,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    416,
+    395,
+    1217,
+    431
+   ],
+   "raw_text": "Esales@huerlimann-connect ch Web wwwhuerlimann-connect ch",
+   "normalized_value": "CH",
+   "confidence": 0.68,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    146,
+    393,
+    383,
+    422
+   ],
+   "raw_text": "Phone 037 419 2371",
+   "normalized_value": "037 419 2371",
+   "confidence": 0.661,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    663,
+    2742,
+    1345,
+    2777
+   ],
+   "raw_text": "CHE-903.278.447",
+   "normalized_value": "CHE-903.278.447",
+   "confidence": 0.54,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    150,
+    1684,
+    537,
+    1721
+   ],
+   "raw_text": "30 June 2025 - Delivery no LS-708938",
+   "normalized_value": {
+    "number": "-708938",
+    "date": "2025-06-30"
+   },
+   "confidence": 0.482,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    164,
+    1830,
+    516,
+    1868
+   ],
+   "raw_text": "July 2025 * Delivery no LS 469948",
+   "normalized_value": {
+    "number": "469948",
+    "date": null
+   },
+   "confidence": 0.755,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    150,
+    1979,
+    516,
+    2016
+   ],
+   "raw_text": "3 July 2025 * Delivery no LS-736029",
+   "normalized_value": {
+    "number": "-736029",
+    "date": "2025-07-03"
+   },
+   "confidence": 0.66,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    147,
+    2274,
+    513,
+    2307
+   ],
+   "raw_text": "1 July 2025 * Delivery no. LS-545285",
+   "normalized_value": {
+    "number": "-545285",
+    "date": "2025-07-01"
+   },
+   "confidence": 0.452,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    146,
+    2420,
+    529,
+    2453
+   ],
+   "raw_text": "30 June 2025 * Delivery no LS-177901",
+   "normalized_value": {
+    "number": "-177901",
+    "date": "2025-06-30"
+   },
+   "confidence": 0.525,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    139,
+    377,
+    525,
+    409
+   ],
+   "raw_text": "28 June 2025 * Delivery no LS 657829",
+   "normalized_value": {
+    "number": "657829",
+    "date": "2025-06-28"
+   },
+   "confidence": 0.449,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[10].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    141,
+    670,
+    509,
+    703
+   ],
+   "raw_text": "2 July 2025 * Delivery no LS 628112",
+   "normalized_value": {
+    "number": "628112",
+    "date": "2025-07-02"
+   },
+   "confidence": 0.618,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    144,
+    818,
+    531,
+    850
+   ],
+   "raw_text": "29 June 2025 * Delivery no LS-218769",
+   "normalized_value": {
+    "number": "-218769",
+    "date": "2025-06-29"
+   },
+   "confidence": 0.739,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[12].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    162,
+    963,
+    514,
+    1000
+   ],
+   "raw_text": "July 2025 - Delivery no LS-576512",
+   "normalized_value": {
+    "number": "-576512",
+    "date": null
+   },
+   "confidence": 0.486,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    167,
+    1112,
+    515,
+    1144
+   ],
+   "raw_text": "July 2025 * Delivery no LS 525959",
+   "normalized_value": {
+    "number": "525959",
+    "date": null
+   },
+   "confidence": 0.573,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    151,
+    1258,
+    515,
+    1290
+   ],
+   "raw_text": "6 July 2025 - Delivery no LS-568991",
+   "normalized_value": {
+    "number": "-568991",
+    "date": "2025-07-06"
+   },
+   "confidence": 0.644,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[15].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    153,
+    1405,
+    541,
+    1437
+   ],
+   "raw_text": "27 June 2025 * Delivery no LS 959448",
+   "normalized_value": {
+    "number": "959448",
+    "date": "2025-06-27"
+   },
+   "confidence": 0.32,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    154,
+    1550,
+    544,
+    1586
+   ],
+   "raw_text": "25 June 2025 * Delivery no. LS-209496",
+   "normalized_value": {
+    "number": "-209496",
+    "date": "2025-06-25"
+   },
+   "confidence": 0.562,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[17].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    159,
+    1698,
+    523,
+    1734
+   ],
+   "raw_text": "7 July 2025 - Delivery no LS-968891",
+   "normalized_value": {
+    "number": "-968891",
+    "date": "2025-07-07"
+   },
+   "confidence": 0.56,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[18].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    160,
+    1846,
+    545,
+    1878
+   ],
+   "raw_text": "30 June 2025 * Delivery no LS 490115",
+   "normalized_value": {
+    "number": "490115",
+    "date": "2025-06-30"
+   },
+   "confidence": 0.691,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[19].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    159,
+    1991,
+    528,
+    2027
+   ],
+   "raw_text": "3 July 2025 * Delivery no LS-864523",
+   "normalized_value": {
+    "number": "-864523",
+    "date": "2025-07-03"
+   },
+   "confidence": 0.532,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[20].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    161,
+    2135,
+    531,
+    2173
+   ],
+   "raw_text": "2 July 2025 * Delivery no LS 201292",
+   "normalized_value": {
+    "number": "201292",
+    "date": "2025-07-02"
+   },
+   "confidence": 0.451,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[21].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    164,
+    2286,
+    550,
+    2318
+   ],
+   "raw_text": "29 June 2025 ` Delivery no LS-181867",
+   "normalized_value": {
+    "number": "-181867",
+    "date": "2025-06-29"
+   },
+   "confidence": 0.463,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[22].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    183,
+    2431,
+    532,
+    2468
+   ],
+   "raw_text": "July 2025 * Delivery no LS-990421",
+   "normalized_value": {
+    "number": "-990421",
+    "date": null
+   },
+   "confidence": 0.704,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[23].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    184,
+    2580,
+    537,
+    2616
+   ],
+   "raw_text": "July 2025 - Delivery no. LS 329154",
+   "normalized_value": {
+    "number": "329154",
+    "date": null
+   },
+   "confidence": 0.726,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[25].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    175,
+    339,
+    562,
+    376
+   ],
+   "raw_text": "27 June 2025 * Delivery no LS-762085",
+   "normalized_value": {
+    "number": "-762085",
+    "date": "2025-06-27"
+   },
+   "confidence": 0.673,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[26].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    175,
+    485,
+    542,
+    522
+   ],
+   "raw_text": "5 July 2025 - Delivery no. LS-683961",
+   "normalized_value": {
+    "number": "-683961",
+    "date": "2025-07-05"
+   },
+   "confidence": 0.519,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[28].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    175,
+    780,
+    564,
+    817
+   ],
+   "raw_text": "26 June 2025 - Delivery no LS-607678",
+   "normalized_value": {
+    "number": "-607678",
+    "date": "2025-06-26"
+   },
+   "confidence": 0.491,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[29].dispatch_notes[0]",
+   "page": 3,
+   "bbox": [
+    175,
+    926,
+    546,
+    963
+   ],
+   "raw_text": "5 July 2025 * Delivery no LS-113000",
+   "normalized_value": {
+    "number": "-113000",
+    "date": "2025-07-05"
+   },
+   "confidence": 0.378,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    261,
+    1598,
+    1877,
+    1644
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.546,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    261,
+    1598,
+    1877,
+    1644
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "8.19",
+   "confidence": 0.546,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    261,
+    1598,
+    1877,
+    1644
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.546,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    261,
+    1598,
+    1877,
+    1644
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "Machine IoT data SIM 1.00 mo.",
+   "confidence": 0.546,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    154,
+    1744,
+    1877,
+    1795
+   ],
+   "raw_text": "2 Machine IoT data SIM 2.00 mo. 7,40 8.19 14.80",
+   "normalized_value": "7.40",
+   "confidence": 0.646,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    154,
+    1744,
+    1877,
+    1795
+   ],
+   "raw_text": "2 Machine IoT data SIM 2.00 mo. 7,40 8.19 14.80",
+   "normalized_value": "8.19",
+   "confidence": 0.646,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    154,
+    1744,
+    1877,
+    1795
+   ],
+   "raw_text": "2 Machine IoT data SIM 2.00 mo. 7,40 8.19 14.80",
+   "normalized_value": "14.80",
+   "confidence": 0.646,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    154,
+    1744,
+    1877,
+    1795
+   ],
+   "raw_text": "2 Machine IoT data SIM 2.00 mo. 7,40 8.19 14.80",
+   "normalized_value": "Machine IoT data SIM 2.00 mo.",
+   "confidence": 0.646,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    259,
+    1893,
+    1875,
+    1939
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    259,
+    1893,
+    1875,
+    1939
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "8.19",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    259,
+    1893,
+    1875,
+    1939
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    259,
+    1893,
+    1875,
+    1939
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "Machine loT data SIM 1.00 mo",
+   "confidence": 0.473,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    259,
+    2041,
+    1872,
+    2088
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.659,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    259,
+    2041,
+    1872,
+    2088
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "8.19",
+   "confidence": 0.659,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    259,
+    2041,
+    1872,
+    2088
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.659,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    259,
+    2041,
+    1872,
+    2088
+   ],
+   "raw_text": "Machine loT data SIM 1.00 mo. 7,40 8.19 7.40",
+   "normalized_value": "Machine loT data SIM 1.00 mo. 26 June 2025 - Delivery no 1S 551331",
+   "confidence": 0.659,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    152,
+    2187,
+    1872,
+    2233
+   ],
+   "raw_text": "5 Machine IoT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.48,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    152,
+    2187,
+    1872,
+    2233
+   ],
+   "raw_text": "5 Machine IoT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "8.19",
+   "confidence": 0.48,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    152,
+    2187,
+    1872,
+    2233
+   ],
+   "raw_text": "5 Machine IoT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.48,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    152,
+    2187,
+    1872,
+    2233
+   ],
+   "raw_text": "5 Machine IoT data SIM 1.00 mo 7.40 8.19 7.40",
+   "normalized_value": "Machine IoT data SIM 1.00 mo",
+   "confidence": 0.48,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    256,
+    2331,
+    1870,
+    2380
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo 7.40 8.196 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    256,
+    2331,
+    1870,
+    2380
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo 7.40 8.196 7.40",
+   "normalized_value": "8.196",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    256,
+    2331,
+    1870,
+    2380
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo 7.40 8.196 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    256,
+    2331,
+    1870,
+    2380
+   ],
+   "raw_text": "Machine IoT data SIM 1.00 mo 7.40 8.196 7.40",
+   "normalized_value": "Machine IoT data SIM 1.00 mo",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    255,
+    2482,
+    1872,
+    2530
+   ],
+   "raw_text": "Machine loT data SIM 3.00 mo. 7.40 8.19 22.20",
+   "normalized_value": "7.40",
+   "confidence": 0.53,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    255,
+    2482,
+    1872,
+    2530
+   ],
+   "raw_text": "Machine loT data SIM 3.00 mo. 7.40 8.19 22.20",
+   "normalized_value": "8.19",
+   "confidence": 0.53,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    255,
+    2482,
+    1872,
+    2530
+   ],
+   "raw_text": "Machine loT data SIM 3.00 mo. 7.40 8.19 22.20",
+   "normalized_value": "22.20",
+   "confidence": 0.53,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    255,
+    2482,
+    1872,
+    2530
+   ],
+   "raw_text": "Machine loT data SIM 3.00 mo. 7.40 8.19 22.20",
+   "normalized_value": "Machine loT data SIM 3.00 mo. 6 July 2025 - Delivery no LS*278935",
+   "confidence": 0.53,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    663,
+    2742,
+    1345,
+    2777
+   ],
+   "raw_text": "No : CHE-903.278.447 MWST Place ofjurisdiction: Dubendort",
+   "normalized_value": "903278.447",
+   "confidence": 0.54,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    663,
+    2742,
+    1345,
+    2777
+   ],
+   "raw_text": "No : CHE-903.278.447 MWST Place ofjurisdiction: Dubendort",
+   "normalized_value": "No : CHE Page 2/3",
+   "confidence": 0.54,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 2,
+   "bbox": [
+    1160,
+    272,
+    1863,
+    310
+   ],
+   "raw_text": "1.00 mo. 7.40 8.196 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.703,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 2,
+   "bbox": [
+    1160,
+    272,
+    1863,
+    310
+   ],
+   "raw_text": "1.00 mo. 7.40 8.196 7.40",
+   "normalized_value": "8.196",
+   "confidence": 0.703,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 2,
+   "bbox": [
+    1160,
+    272,
+    1863,
+    310
+   ],
+   "raw_text": "1.00 mo. 7.40 8.196 7.40",
+   "normalized_value": "7.40",
+   "confidence": 0.703,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 2,
+   "bbox": [
+    1160,
+    272,
+    1863,
+    310
+   ],
+   "raw_text": "1.00 mo. 7.40 8.196 7.40",
+   "normalized_value": "1.00 mo. Machine loT data SIM",
+   "confidence": 0.703,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 2,
+   "bbox": [
+    250,
+    420,
+    1850,
+    476
+   ],
+   "raw_text": "EU roaming charges 1.00 LS 105.00 8.19 105.",
+   "normalized_value": "105.00",
+   "confidence": 0.627,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 2,
+   "bbox": [
+    250,
+    420,
+    1850,
+    476
+   ],
+   "raw_text": "EU roaming charges 1.00 LS 105.00 8.19 105.",
+   "normalized_value": "8.19",
+   "confidence": 0.627,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 2,
+   "bbox": [
+    250,
+    420,
+    1850,
+    476
+   ],
+   "raw_text": "EU roaming charges 1.00 LS 105.00 8.19 105.",
+   "normalized_value": "EU roaming charges 1.00 LS 5 July 2025 * Delivery no [S-296255",
+   "confidence": 0.627,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 2,
+   "bbox": [
+    1164,
+    564,
+    1847,
+    606
+   ],
+   "raw_text": "1.00 LS 105.00 8.19 105",
+   "normalized_value": "105.00",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 2,
+   "bbox": [
+    1164,
+    564,
+    1847,
+    606
+   ],
+   "raw_text": "1.00 LS 105.00 8.19 105",
+   "normalized_value": "8.19",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 2,
+   "bbox": [
+    1164,
+    564,
+    1847,
+    606
+   ],
+   "raw_text": "1.00 LS 105.00 8.19 105",
+   "normalized_value": "1.00 LS 10 EU roaming charges",
+   "confidence": 0.434,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    1167,
+    713,
+    1870,
+    751
+   ],
+   "raw_text": "3.00 mo 82.50 8.19 247.50",
+   "normalized_value": "82.50",
+   "confidence": 0.78,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    1167,
+    713,
+    1870,
+    751
+   ],
+   "raw_text": "3.00 mo 82.50 8.19 247.50",
+   "normalized_value": "8.19",
+   "confidence": 0.78,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    1167,
+    713,
+    1870,
+    751
+   ],
+   "raw_text": "3.00 mo 82.50 8.19 247.50",
+   "normalized_value": "247.50",
+   "confidence": 0.78,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    1167,
+    713,
+    1870,
+    751
+   ],
+   "raw_text": "3.00 mo 82.50 8.19 247.50",
+   "normalized_value": "3.00 mo 11 SIP trunk landline telephony",
+   "confidence": 0.78,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    254,
+    859,
+    1872,
+    918
+   ],
+   "raw_text": "SIP trunk landline telephony 1.00 mo. 82.50 8.19 82.50",
+   "normalized_value": "82.50",
+   "confidence": 0.742,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    254,
+    859,
+    1872,
+    918
+   ],
+   "raw_text": "SIP trunk landline telephony 1.00 mo. 82.50 8.19 82.50",
+   "normalized_value": "8.19",
+   "confidence": 0.742,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    254,
+    859,
+    1872,
+    918
+   ],
+   "raw_text": "SIP trunk landline telephony 1.00 mo. 82.50 8.19 82.50",
+   "normalized_value": "82.50",
+   "confidence": 0.742,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    254,
+    859,
+    1872,
+    918
+   ],
+   "raw_text": "SIP trunk landline telephony 1.00 mo. 82.50 8.19 82.50",
+   "normalized_value": "SIP trunk landline telephony 1.00 mo. 12",
+   "confidence": 0.742,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    257,
+    1004,
+    1876,
+    1060
+   ],
+   "raw_text": "SIP trunk landline telephony 3.00 mo. 82.50 8.19 247,.50",
+   "normalized_value": "82.50",
+   "confidence": 0.467,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    257,
+    1004,
+    1876,
+    1060
+   ],
+   "raw_text": "SIP trunk landline telephony 3.00 mo. 82.50 8.19 247,.50",
+   "normalized_value": "8.19",
+   "confidence": 0.467,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    257,
+    1004,
+    1876,
+    1060
+   ],
+   "raw_text": "SIP trunk landline telephony 3.00 mo. 82.50 8.19 247,.50",
+   "normalized_value": "SIP trunk landline telephony 3.00 mo. 13",
+   "confidence": 0.467,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 2,
+   "bbox": [
+    151,
+    1153,
+    1854,
+    1209
+   ],
+   "raw_text": "14 128 GB smartphone 3.00 pcs 675.00 8.19 2'025",
+   "normalized_value": "3.00",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    151,
+    1153,
+    1854,
+    1209
+   ],
+   "raw_text": "14 128 GB smartphone 3.00 pcs 675.00 8.19 2'025",
+   "normalized_value": "675.00",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    151,
+    1153,
+    1854,
+    1209
+   ],
+   "raw_text": "14 128 GB smartphone 3.00 pcs 675.00 8.19 2'025",
+   "normalized_value": "8.19",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    151,
+    1153,
+    1854,
+    1209
+   ],
+   "raw_text": "14 128 GB smartphone 3.00 pcs 675.00 8.19 2'025",
+   "normalized_value": "14 128 GB smartphone",
+   "confidence": 0.829,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].quantity",
+   "page": 2,
+   "bbox": [
+    153,
+    1300,
+    1875,
+    1356
+   ],
+   "raw_text": "15 128 GB smartphone 6.00 pcs 675.00 8.19 4050 =",
+   "normalized_value": "6.00",
+   "confidence": 0.414,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    153,
+    1300,
+    1875,
+    1356
+   ],
+   "raw_text": "15 128 GB smartphone 6.00 pcs 675.00 8.19 4050 =",
+   "normalized_value": "675.00",
+   "confidence": 0.414,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    153,
+    1300,
+    1875,
+    1356
+   ],
+   "raw_text": "15 128 GB smartphone 6.00 pcs 675.00 8.19 4050 =",
+   "normalized_value": "8.19",
+   "confidence": 0.414,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    153,
+    1300,
+    1875,
+    1356
+   ],
+   "raw_text": "15 128 GB smartphone 6.00 pcs 675.00 8.19 4050 =",
+   "normalized_value": "15 128 GB smartphone",
+   "confidence": 0.414,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].quantity",
+   "page": 2,
+   "bbox": [
+    1176,
+    1448,
+    1877,
+    1489
+   ],
+   "raw_text": "8.00 pcs 675.00 8.19 5'400 =",
+   "normalized_value": "8.00",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 2,
+   "bbox": [
+    1176,
+    1448,
+    1877,
+    1489
+   ],
+   "raw_text": "8.00 pcs 675.00 8.19 5'400 =",
+   "normalized_value": "675.00",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    1176,
+    1448,
+    1877,
+    1489
+   ],
+   "raw_text": "8.00 pcs 675.00 8.19 5'400 =",
+   "normalized_value": "8.19",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    1176,
+    1448,
+    1877,
+    1489
+   ],
+   "raw_text": "8.00 pcs 675.00 8.19 5'400 =",
+   "normalized_value": "16 128 GB smartphone",
+   "confidence": 0.457,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].quantity",
+   "page": 2,
+   "bbox": [
+    1179,
+    1594,
+    1879,
+    1635
+   ],
+   "raw_text": "2.00 pcs 675.00 8.19 1'350 =",
+   "normalized_value": "2.00",
+   "confidence": 0.308,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].unit_price",
+   "page": 2,
+   "bbox": [
+    1179,
+    1594,
+    1879,
+    1635
+   ],
+   "raw_text": "2.00 pcs 675.00 8.19 1'350 =",
+   "normalized_value": "675.00",
+   "confidence": 0.308,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].net_amount",
+   "page": 2,
+   "bbox": [
+    1179,
+    1594,
+    1879,
+    1635
+   ],
+   "raw_text": "2.00 pcs 675.00 8.19 1'350 =",
+   "normalized_value": "8.19",
+   "confidence": 0.308,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].description",
+   "page": 2,
+   "bbox": [
+    1179,
+    1594,
+    1879,
+    1635
+   ],
+   "raw_text": "2.00 pcs 675.00 8.19 1'350 =",
+   "normalized_value": "17 128 GB smartphone",
+   "confidence": 0.308,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].quantity",
+   "page": 2,
+   "bbox": [
+    160,
+    1740,
+    1882,
+    1802
+   ],
+   "raw_text": "18 128 GB smartphone 50.00 pcs 675.00 8.19 33'750.-",
+   "normalized_value": "50.00",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].unit_price",
+   "page": 2,
+   "bbox": [
+    160,
+    1740,
+    1882,
+    1802
+   ],
+   "raw_text": "18 128 GB smartphone 50.00 pcs 675.00 8.19 33'750.-",
+   "normalized_value": "675.00",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].net_amount",
+   "page": 2,
+   "bbox": [
+    160,
+    1740,
+    1882,
+    1802
+   ],
+   "raw_text": "18 128 GB smartphone 50.00 pcs 675.00 8.19 33'750.-",
+   "normalized_value": "8.19",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].description",
+   "page": 2,
+   "bbox": [
+    160,
+    1740,
+    1882,
+    1802
+   ],
+   "raw_text": "18 128 GB smartphone 50.00 pcs 675.00 8.19 33'750.-",
+   "normalized_value": "18 128 GB smartphone",
+   "confidence": 0.417,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].unit_price",
+   "page": 2,
+   "bbox": [
+    1183,
+    1889,
+    1866,
+    1926
+   ],
+   "raw_text": "1.00 mo 835.00 8.19 835",
+   "normalized_value": "835.00",
+   "confidence": 0.647,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].net_amount",
+   "page": 2,
+   "bbox": [
+    1183,
+    1889,
+    1866,
+    1926
+   ],
+   "raw_text": "1.00 mo 835.00 8.19 835",
+   "normalized_value": "8.19",
+   "confidence": 0.647,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].description",
+   "page": 2,
+   "bbox": [
+    1183,
+    1889,
+    1866,
+    1926
+   ],
+   "raw_text": "1.00 mo 835.00 8.19 835",
+   "normalized_value": "1.00 mo 19 Site-to-site VPN",
+   "confidence": 0.647,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].unit_price",
+   "page": 2,
+   "bbox": [
+    272,
+    2035,
+    1884,
+    2085
+   ],
+   "raw_text": "Site-to-site VPN 1.00 mo. 835.00 8.19 835. =",
+   "normalized_value": "835.00",
+   "confidence": 0.4,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].net_amount",
+   "page": 2,
+   "bbox": [
+    272,
+    2035,
+    1884,
+    2085
+   ],
+   "raw_text": "Site-to-site VPN 1.00 mo. 835.00 8.19 835. =",
+   "normalized_value": "8.19",
+   "confidence": 0.4,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].description",
+   "page": 2,
+   "bbox": [
+    272,
+    2035,
+    1884,
+    2085
+   ],
+   "raw_text": "Site-to-site VPN 1.00 mo. 835.00 8.19 835. =",
+   "normalized_value": "Site-to-site VPN 1.00 mo. 20 HUR-14o",
+   "confidence": 0.4,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].unit_price",
+   "page": 2,
+   "bbox": [
+    274,
+    2181,
+    1870,
+    2231
+   ],
+   "raw_text": "Site-to-site VPN 1.00 mo 835.00 8.19 835",
+   "normalized_value": "835.00",
+   "confidence": 0.38,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].net_amount",
+   "page": 2,
+   "bbox": [
+    274,
+    2181,
+    1870,
+    2231
+   ],
+   "raw_text": "Site-to-site VPN 1.00 mo 835.00 8.19 835",
+   "normalized_value": "8.19",
+   "confidence": 0.38,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[21].description",
+   "page": 2,
+   "bbox": [
+    274,
+    2181,
+    1870,
+    2231
+   ],
+   "raw_text": "Site-to-site VPN 1.00 mo 835.00 8.19 835",
+   "normalized_value": "Site-to-site VPN 1.00 mo 21",
+   "confidence": 0.38,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].unit_price",
+   "page": 2,
+   "bbox": [
+    167,
+    2328,
+    1877,
+    2381
+   ],
+   "raw_text": "22 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.",
+   "normalized_value": "835.00",
+   "confidence": 0.433,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].net_amount",
+   "page": 2,
+   "bbox": [
+    167,
+    2328,
+    1877,
+    2381
+   ],
+   "raw_text": "22 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.",
+   "normalized_value": "8.19",
+   "confidence": 0.433,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[22].description",
+   "page": 2,
+   "bbox": [
+    167,
+    2328,
+    1877,
+    2381
+   ],
+   "raw_text": "22 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.",
+   "normalized_value": "Site-to-site VPN 12.00 mo.",
+   "confidence": 0.433,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].unit_price",
+   "page": 2,
+   "bbox": [
+    1190,
+    2476,
+    1875,
+    2514
+   ],
+   "raw_text": "1.00 mo 835.00 8.19 835.",
+   "normalized_value": "835.00",
+   "confidence": 0.511,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].net_amount",
+   "page": 2,
+   "bbox": [
+    1190,
+    2476,
+    1875,
+    2514
+   ],
+   "raw_text": "1.00 mo 835.00 8.19 835.",
+   "normalized_value": "8.19",
+   "confidence": 0.511,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[23].description",
+   "page": 2,
+   "bbox": [
+    1190,
+    2476,
+    1875,
+    2514
+   ],
+   "raw_text": "1.00 mo 835.00 8.19 835.",
+   "normalized_value": "1.00 mo 23 Site-to-site VPN",
+   "confidence": 0.511,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].net_amount",
+   "page": 2,
+   "bbox": [
+    694,
+    2756,
+    1375,
+    2793
+   ],
+   "raw_text": "No : CHE 903.278.447 MWST Place of jurisdiction: Dübendorf",
+   "normalized_value": "903278.447",
+   "confidence": 0.318,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[24].description",
+   "page": 2,
+   "bbox": [
+    694,
+    2756,
+    1375,
+    2793
+   ],
+   "raw_text": "No : CHE 903.278.447 MWST Place of jurisdiction: Dübendorf",
+   "normalized_value": "No : CHE Page 3/3",
+   "confidence": 0.318,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[25].unit_price",
+   "page": 3,
+   "bbox": [
+    176,
+    250,
+    1900,
+    287
+   ],
+   "raw_text": "24 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.=",
+   "normalized_value": "835.00",
+   "confidence": 0.323,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[25].net_amount",
+   "page": 3,
+   "bbox": [
+    176,
+    250,
+    1900,
+    287
+   ],
+   "raw_text": "24 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.=",
+   "normalized_value": "8.19",
+   "confidence": 0.323,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[25].description",
+   "page": 3,
+   "bbox": [
+    176,
+    250,
+    1900,
+    287
+   ],
+   "raw_text": "24 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.=",
+   "normalized_value": "Site-to-site VPN 12.00 mo.",
+   "confidence": 0.323,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[26].unit_price",
+   "page": 3,
+   "bbox": [
+    176,
+    400,
+    1886,
+    439
+   ],
+   "raw_text": "25 Business unlimited mobile plan 1.00 mo. 66.00 8.19 66.",
+   "normalized_value": "66.00",
+   "confidence": 0.371,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[26].net_amount",
+   "page": 3,
+   "bbox": [
+    176,
+    400,
+    1886,
+    439
+   ],
+   "raw_text": "25 Business unlimited mobile plan 1.00 mo. 66.00 8.19 66.",
+   "normalized_value": "8.19",
+   "confidence": 0.371,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[26].description",
+   "page": 3,
+   "bbox": [
+    176,
+    400,
+    1886,
+    439
+   ],
+   "raw_text": "25 Business unlimited mobile plan 1.00 mo. 66.00 8.19 66.",
+   "normalized_value": "Business unlimited mobile plan 1.00 mo.",
+   "confidence": 0.371,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[27].unit_price",
+   "page": 3,
+   "bbox": [
+    178,
+    546,
+    1886,
+    583
+   ],
+   "raw_text": "26 Business unlimited mobile plan 1.00 mo 66.00 8.19 66.",
+   "normalized_value": "66.00",
+   "confidence": 0.76,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[27].net_amount",
+   "page": 3,
+   "bbox": [
+    178,
+    546,
+    1886,
+    583
+   ],
+   "raw_text": "26 Business unlimited mobile plan 1.00 mo 66.00 8.19 66.",
+   "normalized_value": "8.19",
+   "confidence": 0.76,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[27].description",
+   "page": 3,
+   "bbox": [
+    178,
+    546,
+    1886,
+    583
+   ],
+   "raw_text": "26 Business unlimited mobile plan 1.00 mo 66.00 8.19 66.",
+   "normalized_value": "Business unlimited mobile plan 1.00 mo HUR- 282 30 June 2025 - Delivery no LS283752",
+   "confidence": 0.76,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[28].unit_price",
+   "page": 3,
+   "bbox": [
+    178,
+    692,
+    1882,
+    734
+   ],
+   "raw_text": "27 Business unlimited mobile plan 3.00 mo. 66.00 8.19 198",
+   "normalized_value": "66.00",
+   "confidence": 0.564,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[28].net_amount",
+   "page": 3,
+   "bbox": [
+    178,
+    692,
+    1882,
+    734
+   ],
+   "raw_text": "27 Business unlimited mobile plan 3.00 mo. 66.00 8.19 198",
+   "normalized_value": "8.19",
+   "confidence": 0.564,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[28].description",
+   "page": 3,
+   "bbox": [
+    178,
+    692,
+    1882,
+    734
+   ],
+   "raw_text": "27 Business unlimited mobile plan 3.00 mo. 66.00 8.19 198",
+   "normalized_value": "Business unlimited mobile plan 3.00 mo.",
+   "confidence": 0.564,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[29].unit_price",
+   "page": 3,
+   "bbox": [
+    178,
+    840,
+    1886,
+    880
+   ],
+   "raw_text": "28 Business unlimited mobile plan 6.00 mo. 66.00 8.19 396.",
+   "normalized_value": "66.00",
+   "confidence": 0.685,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[29].net_amount",
+   "page": 3,
+   "bbox": [
+    178,
+    840,
+    1886,
+    880
+   ],
+   "raw_text": "28 Business unlimited mobile plan 6.00 mo. 66.00 8.19 396.",
+   "normalized_value": "8.19",
+   "confidence": 0.685,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[29].description",
+   "page": 3,
+   "bbox": [
+    178,
+    840,
+    1886,
+    880
+   ],
+   "raw_text": "28 Business unlimited mobile plan 6.00 mo. 66.00 8.19 396.",
+   "normalized_value": "Business unlimited mobile plan 6.00 mo.",
+   "confidence": 0.685,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 3,
+   "bbox": [
+    161,
+    1424,
+    660,
+    1460
+   ],
+   "raw_text": "CH03 2122 9884 9457 0630 0",
+   "normalized_value": "CH0321229884945706300",
+   "confidence": 0.713,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 3,
+   "bbox": [
+    163,
+    1465,
+    777,
+    1501
+   ],
+   "raw_text": "RF12 3705 5770 4684",
+   "normalized_value": "RF12370557704684",
+   "confidence": 0.739,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 3,
+   "bbox": [
+    162,
+    1377,
+    294,
+    1420
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 3,
+   "bbox": [
+    1244,
+    1015,
+    1901,
+    1051
+   ],
+   "raw_text": "Net amount 71'549.90",
+   "normalized_value": "71549.90",
+   "confidence": 0.68,
+   "extraction_method": "label_value ('net amount')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 3,
+   "bbox": [
+    1244,
+    1072,
+    1900,
+    1108
+   ],
+   "raw_text": "VAT 5'795.54",
+   "normalized_value": "5795.54",
+   "confidence": 0.855,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 3,
+   "bbox": [
+    1244,
+    1141,
+    1899,
+    1179
+   ],
+   "raw_text": "Total incl. VAT 71'549.90 Fr.",
+   "normalized_value": "71549.90",
+   "confidence": 0.896,
+   "extraction_method": "label_value ('total incl')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-584dce41729a.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 44
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 63
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 30
+   }
+  ],
+  "unassigned_segments": 51
+ },
+ "raw_ocr": {
+  "id": "doc-584dce41729a",
+  "file": "doc-584dce41729a.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 71/3",
+     "Hürlimann Connect GmbH",
+     "HC Zelgstrasse 75",
+     "8600 Dübendorf",
+     "Switzerland",
+     "Phone 037 419 2371 Esales@huerlimann-connect ch Web wwwhuerlimann-connect ch",
+     "Elsinore Research AG",
+     "Finance Department",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "VAT Invoice",
+     "Invoice # 2025-0030",
+     "Invoice date 16 July 2025",
+     "Your order ORD-814760",
+     "Period 1 June 2025 30 June 2025",
+     "Client ID K-18968",
+     "Delivery no. LS-245627",
+     "Dear Sir or Madam,",
+     "Thank you for your order. We invoice you as follows:",
+     "Line Details Quantity UoM Price Fr VAT Total Fr:.",
+     "Machine IoT data SIM 1.00 mo. 7,40 8.19 7.40",
+     "HUR 493",
+     "30 June 2025 - Delivery no LS-708938",
+     "2 Machine IoT data SIM 2.00 mo. 7,40 8.19 14.80",
+     "HUR 493",
+     "July 2025 * Delivery no LS 469948",
+     "Machine loT data SIM 1.00 mo 7.40 8.19 7.40",
+     "HUR 493",
+     "3 July 2025 * Delivery no LS-736029",
+     "Machine loT data SIM 1.00 mo. 7,40 8.19 7.40",
+     "HUR 493",
+     "26 June 2025 - Delivery no 1S 551331",
+     "5 Machine IoT data SIM 1.00 mo 7.40 8.19 7.40",
+     "HUR 493",
+     "1 July 2025 * Delivery no. LS-545285",
+     "Machine IoT data SIM 1.00 mo 7.40 8.196 7.40",
+     "HUR 493",
+     "30 June 2025 * Delivery no LS-177901",
+     "Machine loT data SIM 3.00 mo. 7.40 8.19 22.20",
+     "HUR 493",
+     "6 July 2025 - Delivery no LS*278935",
+     "Hürlimann Connect GmbH - Zelgstrasse 75 ' 8600 Dübendorf - Phone 037 419 23 71 Esales@huerlimann-connectch - Web www huerlimann-connectch VAT",
+     "No : CHE-903.278.447 MWST Place ofjurisdiction: Dubendort"
+    ],
+    "words": [
+     {
+      "text": "71/3",
+      "conf": 0.243,
+      "box": [
+       1864,
+       84,
+       1907,
+       111
+      ]
+     },
+     {
+      "text": "Hürlimann Connect GmbH",
+      "conf": 0.781,
+      "box": [
+       315,
+       176,
+       796,
+       226
+      ]
+     },
+     {
+      "text": "HC",
+      "conf": 0.959,
+      "box": [
+       176,
+       219,
+       255,
+       275
+      ]
+     },
+     {
+      "text": "Zelgstrasse 75",
+      "conf": 0.728,
+      "box": [
+       311,
+       229,
+       482,
+       271
+      ]
+     },
+     {
+      "text": "8600 Dübendorf",
+      "conf": 0.673,
+      "box": [
+       312,
+       265,
+       508,
+       302
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       313,
+       306,
+       456,
+       335
+      ]
+     },
+     {
+      "text": "Phone 037 419 2371",
+      "conf": 0.661,
+      "box": [
+       146,
+       393,
+       383,
+       422
+      ]
+     },
+     {
+      "text": "Esales@huerlimann-connect ch",
+      "conf": 0.68,
+      "box": [
+       416,
+       395,
+       790,
+       426
+      ]
+     },
+     {
+      "text": "Web wwwhuerlimann-connect ch",
+      "conf": 0.854,
+      "box": [
+       822,
+       400,
+       1217,
+       431
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.858,
+      "box": [
+       144,
+       550,
+       434,
+       590
+      ]
+     },
+     {
+      "text": "Finance Department",
+      "conf": 0.997,
+      "box": [
+       142,
+       594,
+       407,
+       632
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.732,
+      "box": [
+       142,
+       634,
+       311,
+       671
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.83,
+      "box": [
+       144,
+       678,
+       286,
+       711
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.997,
+      "box": [
+       142,
+       716,
+       302,
+       752
+      ]
+     },
+     {
+      "text": "VAT Invoice",
+      "conf": 0.579,
+      "box": [
+       139,
+       914,
+       422,
+       968
+      ]
+     },
+     {
+      "text": "Invoice #",
+      "conf": 0.98,
+      "box": [
+       139,
+       1025,
+       282,
+       1057
+      ]
+     },
+     {
+      "text": "2025-0030",
+      "conf": 0.997,
+      "box": [
+       366,
+       1026,
+       506,
+       1062
+      ]
+     },
+     {
+      "text": "Invoice date",
+      "conf": 0.999,
+      "box": [
+       139,
+       1073,
+       333,
+       1105
+      ]
+     },
+     {
+      "text": "16 July 2025",
+      "conf": 0.948,
+      "box": [
+       367,
+       1077,
+       532,
+       1113
+      ]
+     },
+     {
+      "text": "Your order",
+      "conf": 0.866,
+      "box": [
+       139,
+       1124,
+       305,
+       1155
+      ]
+     },
+     {
+      "text": "ORD-814760",
+      "conf": 0.999,
+      "box": [
+       367,
+       1125,
+       530,
+       1158
+      ]
+     },
+     {
+      "text": "Period",
+      "conf": 0.715,
+      "box": [
+       139,
+       1172,
+       244,
+       1203
+      ]
+     },
+     {
+      "text": "1 June 2025",
+      "conf": 0.834,
+      "box": [
+       365,
+       1176,
+       525,
+       1205
+      ]
+     },
+     {
+      "text": "30 June 2025",
+      "conf": 0.801,
+      "box": [
+       542,
+       1174,
+       718,
+       1210
+      ]
+     },
+     {
+      "text": "Client ID",
+      "conf": 0.888,
+      "box": [
+       139,
+       1220,
+       276,
+       1251
+      ]
+     },
+     {
+      "text": "K-18968",
+      "conf": 0.976,
+      "box": [
+       365,
+       1224,
+       474,
+       1253
+      ]
+     },
+     {
+      "text": "Delivery no.",
+      "conf": 0.998,
+      "box": [
+       137,
+       1266,
+       329,
+       1308
+      ]
+     },
+     {
+      "text": "LS-245627",
+      "conf": 0.842,
+      "box": [
+       364,
+       1271,
+       505,
+       1307
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam,",
+      "conf": 0.896,
+      "box": [
+       136,
+       1373,
+       388,
+       1413
+      ]
+     },
+     {
+      "text": "Thank you for your order. We invoice you as follows:",
+      "conf": 0.644,
+      "box": [
+       136,
+       1443,
+       798,
+       1485
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 1.0,
+      "box": [
+       151,
+       1530,
+       218,
+       1566
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       262,
+       1533,
+       362,
+       1564
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 1.0,
+      "box": [
+       1107,
+       1541,
+       1238,
+       1579
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.869,
+      "box": [
+       1258,
+       1542,
+       1326,
+       1575
+      ]
+     },
+     {
+      "text": "Price Fr",
+      "conf": 1.0,
+      "box": [
+       1439,
+       1539,
+       1554,
+       1579
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.964,
+      "box": [
+       1631,
+       1546,
+       1685,
+       1575
+      ]
+     },
+     {
+      "text": "Total Fr:.",
+      "conf": 0.57,
+      "box": [
+       1763,
+       1546,
+       1877,
+       1578
+      ]
+     },
+     {
+      "text": "Machine IoT data SIM",
+      "conf": 0.767,
+      "box": [
+       261,
+       1598,
+       539,
+       1636
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.546,
+      "box": [
+       1174,
+       1610,
+       1235,
+       1639
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.883,
+      "box": [
+       1258,
+       1615,
+       1313,
+       1642
+      ]
+     },
+     {
+      "text": "7,40",
+      "conf": 0.641,
+      "box": [
+       1494,
+       1613,
+       1555,
+       1642
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.923,
+      "box": [
+       1615,
+       1613,
+       1685,
+       1644
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.866,
+      "box": [
+       1816,
+       1615,
+       1877,
+       1644
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.96,
+      "box": [
+       260,
+       1640,
+       362,
+       1669
+      ]
+     },
+     {
+      "text": "30 June 2025 - Delivery no LS-708938",
+      "conf": 0.482,
+      "box": [
+       150,
+       1684,
+       537,
+       1721
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       154,
+       1751,
+       172,
+       1775
+      ]
+     },
+     {
+      "text": "Machine IoT data SIM",
+      "conf": 0.746,
+      "box": [
+       261,
+       1744,
+       537,
+       1785
+      ]
+     },
+     {
+      "text": "2.00",
+      "conf": 0.72,
+      "box": [
+       1174,
+       1756,
+       1233,
+       1786
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.883,
+      "box": [
+       1258,
+       1761,
+       1313,
+       1788
+      ]
+     },
+     {
+      "text": "7,40",
+      "conf": 0.646,
+      "box": [
+       1492,
+       1758,
+       1554,
+       1791
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.811,
+      "box": [
+       1613,
+       1761,
+       1685,
+       1790
+      ]
+     },
+     {
+      "text": "14.80",
+      "conf": 0.993,
+      "box": [
+       1800,
+       1763,
+       1877,
+       1795
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.963,
+      "box": [
+       260,
+       1786,
+       362,
+       1815
+      ]
+     },
+     {
+      "text": "July 2025 * Delivery no LS 469948",
+      "conf": 0.755,
+      "box": [
+       164,
+       1830,
+       516,
+       1868
+      ]
+     },
+     {
+      "text": "Machine loT data SIM",
+      "conf": 0.834,
+      "box": [
+       259,
+       1893,
+       537,
+       1931
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.921,
+      "box": [
+       1174,
+       1903,
+       1233,
+       1932
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.999,
+      "box": [
+       1256,
+       1907,
+       1310,
+       1934
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.542,
+      "box": [
+       1490,
+       1904,
+       1554,
+       1937
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.791,
+      "box": [
+       1613,
+       1907,
+       1685,
+       1939
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.473,
+      "box": [
+       1814,
+       1910,
+       1875,
+       1939
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.638,
+      "box": [
+       258,
+       1935,
+       360,
+       1964
+      ]
+     },
+     {
+      "text": "3 July 2025 * Delivery no LS-736029",
+      "conf": 0.66,
+      "box": [
+       150,
+       1979,
+       516,
+       2016
+      ]
+     },
+     {
+      "text": "Machine loT data SIM",
+      "conf": 0.659,
+      "box": [
+       259,
+       2041,
+       535,
+       2077
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.741,
+      "box": [
+       1172,
+       2051,
+       1230,
+       2080
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.716,
+      "box": [
+       1256,
+       2056,
+       1310,
+       2083
+      ]
+     },
+     {
+      "text": "7,40",
+      "conf": 0.75,
+      "box": [
+       1491,
+       2053,
+       1550,
+       2083
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.939,
+      "box": [
+       1609,
+       2052,
+       1684,
+       2088
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.835,
+      "box": [
+       1811,
+       2056,
+       1872,
+       2087
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.72,
+      "box": [
+       258,
+       2081,
+       360,
+       2110
+      ]
+     },
+     {
+      "text": "26 June 2025 - Delivery no 1S 551331",
+      "conf": 0.422,
+      "box": [
+       145,
+       2125,
+       532,
+       2162
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       152,
+       2192,
+       170,
+       2216
+      ]
+     },
+     {
+      "text": "Machine IoT data SIM",
+      "conf": 0.856,
+      "box": [
+       257,
+       2187,
+       532,
+       2223
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.48,
+      "box": [
+       1169,
+       2197,
+       1230,
+       2226
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.991,
+      "box": [
+       1254,
+       2202,
+       1308,
+       2229
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.953,
+      "box": [
+       1489,
+       2200,
+       1550,
+       2229
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.894,
+      "box": [
+       1610,
+       2200,
+       1681,
+       2231
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.874,
+      "box": [
+       1811,
+       2202,
+       1872,
+       2233
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.934,
+      "box": [
+       256,
+       2227,
+       358,
+       2256
+      ]
+     },
+     {
+      "text": "1 July 2025 * Delivery no. LS-545285",
+      "conf": 0.452,
+      "box": [
+       147,
+       2274,
+       513,
+       2307
+      ]
+     },
+     {
+      "text": "Machine IoT data SIM",
+      "conf": 0.748,
+      "box": [
+       256,
+       2331,
+       532,
+       2372
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.95,
+      "box": [
+       1169,
+       2344,
+       1228,
+       2375
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.998,
+      "box": [
+       1254,
+       2348,
+       1308,
+       2375
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.686,
+      "box": [
+       1487,
+       2348,
+       1548,
+       2377
+      ]
+     },
+     {
+      "text": "8.196",
+      "conf": 0.723,
+      "box": [
+       1608,
+       2348,
+       1678,
+       2377
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.902,
+      "box": [
+       1809,
+       2350,
+       1870,
+       2380
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.598,
+      "box": [
+       256,
+       2376,
+       358,
+       2402
+      ]
+     },
+     {
+      "text": "30 June 2025 * Delivery no LS-177901",
+      "conf": 0.525,
+      "box": [
+       146,
+       2420,
+       529,
+       2453
+      ]
+     },
+     {
+      "text": "Machine loT data SIM",
+      "conf": 0.768,
+      "box": [
+       255,
+       2482,
+       530,
+       2518
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.92,
+      "box": [
+       1167,
+       2492,
+       1226,
+       2521
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.908,
+      "box": [
+       1252,
+       2497,
+       1306,
+       2523
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.53,
+      "box": [
+       1487,
+       2494,
+       1548,
+       2526
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.775,
+      "box": [
+       1606,
+       2494,
+       1678,
+       2526
+      ]
+     },
+     {
+      "text": "22.20",
+      "conf": 0.995,
+      "box": [
+       1793,
+       2497,
+       1872,
+       2530
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.933,
+      "box": [
+       253,
+       2522,
+       356,
+       2551
+      ]
+     },
+     {
+      "text": "6 July 2025 - Delivery no LS*278935",
+      "conf": 0.545,
+      "box": [
+       145,
+       2566,
+       512,
+       2603
+      ]
+     },
+     {
+      "text": "Hürlimann Connect GmbH - Zelgstrasse 75 ' 8600 Dübendorf - Phone 037 419 23 71",
+      "conf": 0.333,
+      "box": [
+       147,
+       2703,
+       1044,
+       2745
+      ]
+     },
+     {
+      "text": "Esales@huerlimann-connectch - Web www huerlimann-connectch",
+      "conf": 0.602,
+      "box": [
+       1053,
+       2714,
+       1795,
+       2747
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.623,
+      "box": [
+       1804,
+       2720,
+       1856,
+       2747
+      ]
+     },
+     {
+      "text": "No : CHE-903.278.447 MWST",
+      "conf": 0.54,
+      "box": [
+       663,
+       2742,
+       981,
+       2774
+      ]
+     },
+     {
+      "text": "Place ofjurisdiction: Dubendort",
+      "conf": 0.758,
+      "box": [
+       991,
+       2746,
+       1345,
+       2777
+      ]
+     },
+     {
+      "text": "Page",
+      "conf": 0.871,
+      "box": [
+       1803,
+       79,
+       1870,
+       117
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 2/3",
+     "Quantity UoM Price Fr: VAT Total Fr:.",
+     "Line Details",
+     "Machine loT data SIM 1.00 mo. 7.40 8.196 7.40",
+     "HUR 493",
+     "28 June 2025 * Delivery no LS 657829",
+     "EU roaming charges 1.00 LS 105.00 8.19 105.",
+     "HUR-804",
+     "5 July 2025 * Delivery no [S-296255",
+     "10 EU roaming charges 1.00 LS 105.00 8.19 105",
+     "HUR 804",
+     "2 July 2025 * Delivery no LS 628112",
+     "SIP trunk landline telephony 3.00 mo 82.50 8.19 247.50",
+     "11",
+     "HUR-309",
+     "29 June 2025 * Delivery no LS-218769",
+     "SIP trunk landline telephony 1.00 mo. 82.50 8.19 82.50",
+     "12",
+     "HUR 309",
+     "July 2025 - Delivery no LS-576512",
+     "SIP trunk landline telephony 3.00 mo. 82.50 8.19 247,.50",
+     "13",
+     "HUR 309",
+     "July 2025 * Delivery no LS 525959",
+     "14 128 GB smartphone 3.00 pcs 675.00 8.19 2'025",
+     "HUR 695",
+     "6 July 2025 - Delivery no LS-568991",
+     "15 128 GB smartphone 6.00 pcs 675.00 8.19 4050 =",
+     "HUR-695",
+     "27 June 2025 * Delivery no LS 959448",
+     "128 GB smartphone 8.00 pcs 675.00 8.19 5'400 =",
+     "16",
+     "HUR 695",
+     "25 June 2025 * Delivery no. LS-209496",
+     "128 GB smartphone 2.00 pcs 675.00 8.19 1'350 =",
+     "17",
+     "HUR-695",
+     "7 July 2025 - Delivery no LS-968891",
+     "18 128 GB smartphone 50.00 pcs 675.00 8.19 33'750.-",
+     "HUR-695",
+     "30 June 2025 * Delivery no LS 490115",
+     "19 Site-to-site VPN 1.00 mo 835.00 8.19 835",
+     "HUR-140",
+     "3 July 2025 * Delivery no LS-864523",
+     "20 Site-to-site VPN 1.00 mo. 835.00 8.19 835. =",
+     "HUR-14o",
+     "2 July 2025 * Delivery no LS 201292",
+     "Site-to-site VPN 1.00 mo 835.00 8.19 835",
+     "21",
+     "HUR-140",
+     "29 June 2025 ` Delivery no LS-181867",
+     "22 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.",
+     "HUR-140",
+     "July 2025 * Delivery no LS-990421",
+     "Site-to-site VPN 1.00 mo 835.00 8.19 835.",
+     "23",
+     "HUR140",
+     "July 2025 - Delivery no. LS 329154",
+     "Hurlimann Connect GmbH - Zelgstrasse 75 * 8600 Dübendorf Phone 037 419 23 71 6 sales@huerlimann-connect ch Web www huerlimann-connectch VAT",
+     "No : CHE 903.278.447 MWST Place of jurisdiction: Dübendorf"
+    ],
+    "words": [
+     {
+      "text": "Page 2/3",
+      "conf": 0.661,
+      "box": [
+       1775,
+       76,
+       1880,
+       114
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 1.0,
+      "box": [
+       1093,
+       211,
+       1222,
+       249
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.926,
+      "box": [
+       1244,
+       209,
+       1314,
+       245
+      ]
+     },
+     {
+      "text": "Price Fr:",
+      "conf": 0.657,
+      "box": [
+       1425,
+       208,
+       1539,
+       239
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.996,
+      "box": [
+       1615,
+       205,
+       1669,
+       235
+      ]
+     },
+     {
+      "text": "Total Fr:.",
+      "conf": 0.284,
+      "box": [
+       1750,
+       203,
+       1861,
+       235
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 1.0,
+      "box": [
+       139,
+       224,
+       203,
+       255
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       249,
+       224,
+       346,
+       255
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.878,
+      "box": [
+       1160,
+       281,
+       1221,
+       310
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.703,
+      "box": [
+       1245,
+       283,
+       1301,
+       308
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.937,
+      "box": [
+       1480,
+       276,
+       1541,
+       305
+      ]
+     },
+     {
+      "text": "8.196",
+      "conf": 0.83,
+      "box": [
+       1601,
+       274,
+       1671,
+       303
+      ]
+     },
+     {
+      "text": "7.40",
+      "conf": 0.894,
+      "box": [
+       1802,
+       272,
+       1863,
+       301
+      ]
+     },
+     {
+      "text": "Machine loT data SIM",
+      "conf": 0.718,
+      "box": [
+       249,
+       287,
+       526,
+       328
+      ]
+     },
+     {
+      "text": "HUR 493",
+      "conf": 0.606,
+      "box": [
+       249,
+       331,
+       351,
+       360
+      ]
+     },
+     {
+      "text": "28 June 2025 * Delivery no LS 657829",
+      "conf": 0.449,
+      "box": [
+       139,
+       377,
+       525,
+       409
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.627,
+      "box": [
+       1161,
+       424,
+       1226,
+       460
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.974,
+      "box": [
+       1247,
+       425,
+       1288,
+       458
+      ]
+     },
+     {
+      "text": "105.00",
+      "conf": 0.991,
+      "box": [
+       1453,
+       422,
+       1543,
+       454
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.901,
+      "box": [
+       1603,
+       420,
+       1674,
+       452
+      ]
+     },
+     {
+      "text": "105.",
+      "conf": 0.996,
+      "box": [
+       1791,
+       420,
+       1850,
+       449
+      ]
+     },
+     {
+      "text": "EU roaming charges",
+      "conf": 0.848,
+      "box": [
+       250,
+       433,
+       513,
+       476
+      ]
+     },
+     {
+      "text": "HUR-804",
+      "conf": 0.842,
+      "box": [
+       251,
+       477,
+       353,
+       506
+      ]
+     },
+     {
+      "text": "5 July 2025 * Delivery no [S-296255",
+      "conf": 0.389,
+      "box": [
+       143,
+       522,
+       510,
+       558
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.963,
+      "box": [
+       1164,
+       572,
+       1227,
+       605
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.434,
+      "box": [
+       1248,
+       570,
+       1289,
+       606
+      ]
+     },
+     {
+      "text": "105.00",
+      "conf": 0.967,
+      "box": [
+       1455,
+       569,
+       1548,
+       600
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.755,
+      "box": [
+       1606,
+       566,
+       1676,
+       598
+      ]
+     },
+     {
+      "text": "105",
+      "conf": 1.0,
+      "box": [
+       1793,
+       564,
+       1847,
+       595
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.998,
+      "box": [
+       143,
+       586,
+       183,
+       622
+      ]
+     },
+     {
+      "text": "EU roaming charges",
+      "conf": 0.747,
+      "box": [
+       252,
+       580,
+       515,
+       622
+      ]
+     },
+     {
+      "text": "HUR 804",
+      "conf": 0.816,
+      "box": [
+       253,
+       626,
+       353,
+       655
+      ]
+     },
+     {
+      "text": "2 July 2025 * Delivery no LS 628112",
+      "conf": 0.618,
+      "box": [
+       141,
+       670,
+       509,
+       703
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.78,
+      "box": [
+       1167,
+       722,
+       1228,
+       751
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.992,
+      "box": [
+       1252,
+       724,
+       1306,
+       751
+      ]
+     },
+     {
+      "text": "82.50",
+      "conf": 0.982,
+      "box": [
+       1471,
+       717,
+       1548,
+       746
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.99,
+      "box": [
+       1608,
+       715,
+       1678,
+       746
+      ]
+     },
+     {
+      "text": "247.50",
+      "conf": 0.988,
+      "box": [
+       1777,
+       713,
+       1870,
+       744
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.372,
+      "box": [
+       146,
+       738,
+       180,
+       764
+      ]
+     },
+     {
+      "text": "SIP trunk landline telephony",
+      "conf": 0.996,
+      "box": [
+       252,
+       728,
+       626,
+       768
+      ]
+     },
+     {
+      "text": "HUR-309",
+      "conf": 0.636,
+      "box": [
+       253,
+       772,
+       356,
+       801
+      ]
+     },
+     {
+      "text": "29 June 2025 * Delivery no LS-218769",
+      "conf": 0.739,
+      "box": [
+       144,
+       818,
+       531,
+       850
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.81,
+      "box": [
+       1167,
+       865,
+       1231,
+       901
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.742,
+      "box": [
+       1254,
+       872,
+       1308,
+       897
+      ]
+     },
+     {
+      "text": "82.50",
+      "conf": 0.965,
+      "box": [
+       1473,
+       863,
+       1550,
+       895
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.96,
+      "box": [
+       1608,
+       861,
+       1681,
+       892
+      ]
+     },
+     {
+      "text": "82.50",
+      "conf": 0.834,
+      "box": [
+       1795,
+       859,
+       1872,
+       890
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       146,
+       884,
+       184,
+       913
+      ]
+     },
+     {
+      "text": "SIP trunk landline telephony",
+      "conf": 0.826,
+      "box": [
+       254,
+       870,
+       630,
+       918
+      ]
+     },
+     {
+      "text": "HUR 309",
+      "conf": 0.972,
+      "box": [
+       256,
+       918,
+       358,
+       947
+      ]
+     },
+     {
+      "text": "July 2025 - Delivery no LS-576512",
+      "conf": 0.486,
+      "box": [
+       162,
+       963,
+       514,
+       1000
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.689,
+      "box": [
+       1170,
+       1013,
+       1232,
+       1046
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.467,
+      "box": [
+       1256,
+       1019,
+       1310,
+       1043
+      ]
+     },
+     {
+      "text": "82.50",
+      "conf": 0.992,
+      "box": [
+       1474,
+       1008,
+       1554,
+       1044
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.957,
+      "box": [
+       1610,
+       1007,
+       1683,
+       1039
+      ]
+     },
+     {
+      "text": "247,.50",
+      "conf": 0.562,
+      "box": [
+       1781,
+       1004,
+       1876,
+       1040
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 0.593,
+      "box": [
+       151,
+       1030,
+       189,
+       1061
+      ]
+     },
+     {
+      "text": "SIP trunk landline telephony",
+      "conf": 0.795,
+      "box": [
+       257,
+       1020,
+       628,
+       1060
+      ]
+     },
+     {
+      "text": "HUR 309",
+      "conf": 0.98,
+      "box": [
+       258,
+       1064,
+       360,
+       1093
+      ]
+     },
+     {
+      "text": "July 2025 * Delivery no LS 525959",
+      "conf": 0.573,
+      "box": [
+       167,
+       1112,
+       515,
+       1144
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 0.999,
+      "box": [
+       151,
+       1176,
+       189,
+       1205
+      ]
+     },
+     {
+      "text": "128 GB smartphone",
+      "conf": 0.829,
+      "box": [
+       259,
+       1171,
+       519,
+       1209
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.984,
+      "box": [
+       1174,
+       1163,
+       1233,
+       1192
+      ]
+     },
+     {
+      "text": "pcs",
+      "conf": 0.997,
+      "box": [
+       1256,
+       1165,
+       1308,
+       1196
+      ]
+     },
+     {
+      "text": "675.00",
+      "conf": 0.918,
+      "box": [
+       1461,
+       1157,
+       1556,
+       1193
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.952,
+      "box": [
+       1611,
+       1153,
+       1687,
+       1189
+      ]
+     },
+     {
+      "text": "2'025",
+      "conf": 1.0,
+      "box": [
+       1777,
+       1153,
+       1854,
+       1185
+      ]
+     },
+     {
+      "text": "HUR 695",
+      "conf": 0.61,
+      "box": [
+       260,
+       1213,
+       362,
+       1242
+      ]
+     },
+     {
+      "text": "6 July 2025 - Delivery no LS-568991",
+      "conf": 0.644,
+      "box": [
+       151,
+       1258,
+       515,
+       1290
+      ]
+     },
+     {
+      "text": "6.00",
+      "conf": 0.913,
+      "box": [
+       1174,
+       1309,
+       1235,
+       1338
+      ]
+     },
+     {
+      "text": "pcs",
+      "conf": 0.999,
+      "box": [
+       1258,
+       1311,
+       1310,
+       1342
+      ]
+     },
+     {
+      "text": "675.00",
+      "conf": 0.936,
+      "box": [
+       1464,
+       1304,
+       1555,
+       1336
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.765,
+      "box": [
+       1615,
+       1302,
+       1685,
+       1333
+      ]
+     },
+     {
+      "text": "4050 =",
+      "conf": 0.414,
+      "box": [
+       1779,
+       1300,
+       1875,
+       1329
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       153,
+       1322,
+       191,
+       1352
+      ]
+     },
+     {
+      "text": "128 GB smartphone",
+      "conf": 0.762,
+      "box": [
+       261,
+       1315,
+       522,
+       1356
+      ]
+     },
+     {
+      "text": "HUR-695",
+      "conf": 0.934,
+      "box": [
+       262,
+       1359,
+       365,
+       1388
+      ]
+     },
+     {
+      "text": "27 June 2025 * Delivery no LS 959448",
+      "conf": 0.32,
+      "box": [
+       153,
+       1405,
+       541,
+       1437
+      ]
+     },
+     {
+      "text": "8.00",
+      "conf": 0.978,
+      "box": [
+       1176,
+       1457,
+       1237,
+       1486
+      ]
+     },
+     {
+      "text": "pcs",
+      "conf": 0.999,
+      "box": [
+       1261,
+       1460,
+       1313,
+       1489
+      ]
+     },
+     {
+      "text": "675.00",
+      "conf": 0.99,
+      "box": [
+       1466,
+       1450,
+       1557,
+       1482
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.898,
+      "box": [
+       1617,
+       1450,
+       1687,
+       1479
+      ]
+     },
+     {
+      "text": "5'400 =",
+      "conf": 0.457,
+      "box": [
+       1782,
+       1448,
+       1877,
+       1477
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 0.999,
+      "box": [
+       155,
+       1471,
+       193,
+       1500
+      ]
+     },
+     {
+      "text": "128 GB smartphone",
+      "conf": 1.0,
+      "box": [
+       264,
+       1462,
+       524,
+       1505
+      ]
+     },
+     {
+      "text": "HUR 695",
+      "conf": 0.89,
+      "box": [
+       265,
+       1505,
+       367,
+       1534
+      ]
+     },
+     {
+      "text": "25 June 2025 * Delivery no. LS-209496",
+      "conf": 0.562,
+      "box": [
+       154,
+       1550,
+       544,
+       1586
+      ]
+     },
+     {
+      "text": "2.00",
+      "conf": 0.69,
+      "box": [
+       1179,
+       1603,
+       1240,
+       1633
+      ]
+     },
+     {
+      "text": "pcs",
+      "conf": 0.999,
+      "box": [
+       1263,
+       1606,
+       1315,
+       1635
+      ]
+     },
+     {
+      "text": "675.00",
+      "conf": 0.996,
+      "box": [
+       1469,
+       1597,
+       1559,
+       1628
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.758,
+      "box": [
+       1619,
+       1597,
+       1690,
+       1626
+      ]
+     },
+     {
+      "text": "1'350 =",
+      "conf": 0.308,
+      "box": [
+       1784,
+       1594,
+       1879,
+       1623
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 1.0,
+      "box": [
+       157,
+       1617,
+       193,
+       1646
+      ]
+     },
+     {
+      "text": "128 GB smartphone",
+      "conf": 0.992,
+      "box": [
+       267,
+       1613,
+       522,
+       1646
+      ]
+     },
+     {
+      "text": "HUR-695",
+      "conf": 0.979,
+      "box": [
+       267,
+       1654,
+       369,
+       1683
+      ]
+     },
+     {
+      "text": "7 July 2025 - Delivery no LS-968891",
+      "conf": 0.56,
+      "box": [
+       159,
+       1698,
+       523,
+       1734
+      ]
+     },
+     {
+      "text": "50.00",
+      "conf": 0.634,
+      "box": [
+       1165,
+       1750,
+       1242,
+       1779
+      ]
+     },
+     {
+      "text": "pcs",
+      "conf": 0.99,
+      "box": [
+       1263,
+       1750,
+       1318,
+       1786
+      ]
+     },
+     {
+      "text": "675.00",
+      "conf": 0.995,
+      "box": [
+       1470,
+       1744,
+       1565,
+       1780
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.97,
+      "box": [
+       1622,
+       1743,
+       1692,
+       1774
+      ]
+     },
+     {
+      "text": "33'750.-",
+      "conf": 0.417,
+      "box": [
+       1770,
+       1740,
+       1882,
+       1772
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       160,
+       1763,
+       198,
+       1795
+      ]
+     },
+     {
+      "text": "128 GB smartphone",
+      "conf": 0.707,
+      "box": [
+       267,
+       1753,
+       528,
+       1802
+      ]
+     },
+     {
+      "text": "HUR-695",
+      "conf": 0.705,
+      "box": [
+       269,
+       1800,
+       372,
+       1829
+      ]
+     },
+     {
+      "text": "30 June 2025 * Delivery no LS 490115",
+      "conf": 0.691,
+      "box": [
+       160,
+       1846,
+       545,
+       1878
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.647,
+      "box": [
+       1183,
+       1896,
+       1244,
+       1925
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.99,
+      "box": [
+       1268,
+       1898,
+       1322,
+       1925
+      ]
+     },
+     {
+      "text": "835.00",
+      "conf": 0.996,
+      "box": [
+       1472,
+       1890,
+       1567,
+       1926
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.924,
+      "box": [
+       1624,
+       1889,
+       1694,
+       1920
+      ]
+     },
+     {
+      "text": "835",
+      "conf": 1.0,
+      "box": [
+       1809,
+       1889,
+       1866,
+       1918
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       162,
+       1910,
+       200,
+       1943
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.873,
+      "box": [
+       272,
+       1907,
+       477,
+       1939
+      ]
+     },
+     {
+      "text": "HUR-140",
+      "conf": 0.648,
+      "box": [
+       272,
+       1948,
+       372,
+       1975
+      ]
+     },
+     {
+      "text": "3 July 2025 * Delivery no LS-864523",
+      "conf": 0.532,
+      "box": [
+       159,
+       1991,
+       528,
+       2027
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.832,
+      "box": [
+       1185,
+       2044,
+       1244,
+       2073
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.659,
+      "box": [
+       1270,
+       2047,
+       1324,
+       2073
+      ]
+     },
+     {
+      "text": "835.00",
+      "conf": 0.711,
+      "box": [
+       1475,
+       2040,
+       1569,
+       2071
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.78,
+      "box": [
+       1624,
+       2037,
+       1697,
+       2067
+      ]
+     },
+     {
+      "text": "835. =",
+      "conf": 0.4,
+      "box": [
+       1811,
+       2035,
+       1884,
+       2064
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       162,
+       2056,
+       203,
+       2089
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.962,
+      "box": [
+       272,
+       2053,
+       479,
+       2085
+      ]
+     },
+     {
+      "text": "HUR-14o",
+      "conf": 0.538,
+      "box": [
+       272,
+       2095,
+       374,
+       2121
+      ]
+     },
+     {
+      "text": "2 July 2025 * Delivery no LS 201292",
+      "conf": 0.451,
+      "box": [
+       161,
+       2135,
+       531,
+       2173
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.886,
+      "box": [
+       1188,
+       2191,
+       1246,
+       2220
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.972,
+      "box": [
+       1272,
+       2193,
+       1326,
+       2220
+      ]
+     },
+     {
+      "text": "835.00",
+      "conf": 0.995,
+      "box": [
+       1475,
+       2186,
+       1569,
+       2217
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.793,
+      "box": [
+       1626,
+       2184,
+       1699,
+       2213
+      ]
+     },
+     {
+      "text": "835",
+      "conf": 0.38,
+      "box": [
+       1814,
+       2181,
+       1870,
+       2210
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 1.0,
+      "box": [
+       164,
+       2204,
+       203,
+       2236
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.911,
+      "box": [
+       274,
+       2200,
+       481,
+       2231
+      ]
+     },
+     {
+      "text": "HUR-140",
+      "conf": 0.694,
+      "box": [
+       274,
+       2241,
+       376,
+       2270
+      ]
+     },
+     {
+      "text": "29 June 2025 ` Delivery no LS-181867",
+      "conf": 0.463,
+      "box": [
+       164,
+       2286,
+       550,
+       2318
+      ]
+     },
+     {
+      "text": "12.00",
+      "conf": 0.905,
+      "box": [
+       1174,
+       2337,
+       1249,
+       2368
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.433,
+      "box": [
+       1274,
+       2341,
+       1329,
+       2366
+      ]
+     },
+     {
+      "text": "835.00",
+      "conf": 0.981,
+      "box": [
+       1477,
+       2331,
+       1572,
+       2367
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.758,
+      "box": [
+       1629,
+       2330,
+       1699,
+       2361
+      ]
+     },
+     {
+      "text": "10'020.",
+      "conf": 0.66,
+      "box": [
+       1779,
+       2328,
+       1877,
+       2359
+      ]
+     },
+     {
+      "text": "22",
+      "conf": 0.698,
+      "box": [
+       167,
+       2350,
+       205,
+       2380
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.874,
+      "box": [
+       275,
+       2345,
+       485,
+       2381
+      ]
+     },
+     {
+      "text": "HUR-140",
+      "conf": 0.926,
+      "box": [
+       276,
+       2387,
+       378,
+       2416
+      ]
+     },
+     {
+      "text": "July 2025 * Delivery no LS-990421",
+      "conf": 0.704,
+      "box": [
+       183,
+       2431,
+       532,
+       2468
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.645,
+      "box": [
+       1190,
+       2485,
+       1251,
+       2514
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.994,
+      "box": [
+       1277,
+       2487,
+       1331,
+       2514
+      ]
+     },
+     {
+      "text": "835.00",
+      "conf": 0.655,
+      "box": [
+       1480,
+       2481,
+       1571,
+       2510
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.974,
+      "box": [
+       1631,
+       2478,
+       1701,
+       2510
+      ]
+     },
+     {
+      "text": "835.",
+      "conf": 0.511,
+      "box": [
+       1818,
+       2476,
+       1875,
+       2505
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 1.0,
+      "box": [
+       169,
+       2499,
+       207,
+       2528
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.946,
+      "box": [
+       277,
+       2493,
+       485,
+       2531
+      ]
+     },
+     {
+      "text": "HUR140",
+      "conf": 0.991,
+      "box": [
+       278,
+       2535,
+       381,
+       2565
+      ]
+     },
+     {
+      "text": "July 2025 - Delivery no. LS 329154",
+      "conf": 0.726,
+      "box": [
+       184,
+       2580,
+       537,
+       2616
+      ]
+     },
+     {
+      "text": "Hurlimann Connect GmbH - Zelgstrasse 75 * 8600 Dübendorf",
+      "conf": 0.396,
+      "box": [
+       179,
+       2729,
+       836,
+       2767
+      ]
+     },
+     {
+      "text": "Phone 037 419 23 71",
+      "conf": 0.451,
+      "box": [
+       845,
+       2727,
+       1071,
+       2756
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.423,
+      "box": [
+       1086,
+       2731,
+       1102,
+       2753
+      ]
+     },
+     {
+      "text": "sales@huerlimann-connect ch",
+      "conf": 0.747,
+      "box": [
+       1097,
+       2719,
+       1440,
+       2760
+      ]
+     },
+     {
+      "text": "Web www huerlimann-connectch",
+      "conf": 0.938,
+      "box": [
+       1447,
+       2715,
+       1825,
+       2751
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.798,
+      "box": [
+       1834,
+       2716,
+       1886,
+       2743
+      ]
+     },
+     {
+      "text": "No : CHE 903.278.447 MWST",
+      "conf": 0.318,
+      "box": [
+       694,
+       2762,
+       1011,
+       2793
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Dübendorf",
+      "conf": 0.724,
+      "box": [
+       1020,
+       2756,
+       1375,
+       2792
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 3/3",
+     "Line Details Quantity UoM Price Fr VAT Total Fr.",
+     "24 Site-to-site VPN 12.00 mo. 835.00 8.19 10'020.=",
+     "HUR 140",
+     "27 June 2025 * Delivery no LS-762085",
+     "25 Business unlimited mobile plan 1.00 mo. 66.00 8.19 66.",
+     "HUR-282",
+     "5 July 2025 - Delivery no. LS-683961",
+     "26 Business unlimited mobile plan 1.00 mo 66.00 8.19 66.",
+     "HUR- 282",
+     "30 June 2025 - Delivery no LS283752",
+     "27 Business unlimited mobile plan 3.00 mo. 66.00 8.19 198",
+     "HUR 282",
+     "26 June 2025 - Delivery no LS-607678",
+     "28 Business unlimited mobile plan 6.00 mo. 66.00 8.19 396.",
+     "HUR-282",
+     "5 July 2025 * Delivery no LS-113000",
+     "VAT breakdown Net amount 71'549.90",
+     "VAT Base VaT",
+     "VAT 5'795.54",
+     "8.196 71'549.90 5'795.54",
+     "Total incl. VAT 71'549.90 Fr.",
+     "Please pay within 45 days' ofthe invoice date.",
+     "Payment due: 30 August 2025",
+     "Banking",
+     "Account: CH03 2122 9884 9457 0630 0",
+     "Remittance reference: RF12 3705 5770 4684",
+     "We appreciate your business.",
+     "Hurlimann Connect GmbH - Zelgstrasse 75 * 8600 Dübendorf . Phone 037 419 23 71 E sales@huerlimann-connectch Web wwwhuerlimann connectch VAT",
+     "No  ChE 903.278 447 MWST Place of jurisdiction: Dubendort."
+    ],
+    "words": [
+     {
+      "text": "Page 3/3",
+      "conf": 0.981,
+      "box": [
+       1816,
+       57,
+       1919,
+       95
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 1.0,
+      "box": [
+       176,
+       187,
+       239,
+       219
+      ]
+     },
+     {
+      "text": "Details",
+      "conf": 1.0,
+      "box": [
+       288,
+       187,
+       385,
+       219
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 1.0,
+      "box": [
+       1131,
+       182,
+       1262,
+       224
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.694,
+      "box": [
+       1284,
+       185,
+       1349,
+       216
+      ]
+     },
+     {
+      "text": "Price Fr",
+      "conf": 0.996,
+      "box": [
+       1464,
+       185,
+       1578,
+       214
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1654,
+       185,
+       1708,
+       214
+      ]
+     },
+     {
+      "text": "Total Fr.",
+      "conf": 0.738,
+      "box": [
+       1786,
+       185,
+       1900,
+       214
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 1.0,
+      "box": [
+       176,
+       256,
+       214,
+       285
+      ]
+     },
+     {
+      "text": "Site-to-site VPN",
+      "conf": 0.818,
+      "box": [
+       285,
+       256,
+       493,
+       287
+      ]
+     },
+     {
+      "text": "12.00",
+      "conf": 0.894,
+      "box": [
+       1183,
+       253,
+       1258,
+       282
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.323,
+      "box": [
+       1284,
+       258,
+       1338,
+       282
+      ]
+     },
+     {
+      "text": "835.00",
+      "conf": 0.985,
+      "box": [
+       1489,
+       253,
+       1580,
+       282
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.973,
+      "box": [
+       1639,
+       250,
+       1713,
+       286
+      ]
+     },
+     {
+      "text": "10'020.=",
+      "conf": 0.507,
+      "box": [
+       1788,
+       251,
+       1900,
+       282
+      ]
+     },
+     {
+      "text": "HUR 140",
+      "conf": 0.549,
+      "box": [
+       285,
+       294,
+       388,
+       324
+      ]
+     },
+     {
+      "text": "27 June 2025 * Delivery no LS-762085",
+      "conf": 0.673,
+      "box": [
+       175,
+       339,
+       562,
+       376
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       176,
+       404,
+       216,
+       436
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.832,
+      "box": [
+       287,
+       401,
+       692,
+       439
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.629,
+      "box": [
+       1199,
+       402,
+       1260,
+       431
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.371,
+      "box": [
+       1284,
+       406,
+       1338,
+       431
+      ]
+     },
+     {
+      "text": "66.00",
+      "conf": 0.985,
+      "box": [
+       1503,
+       400,
+       1580,
+       431
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.974,
+      "box": [
+       1640,
+       400,
+       1710,
+       429
+      ]
+     },
+     {
+      "text": "66.",
+      "conf": 0.998,
+      "box": [
+       1841,
+       400,
+       1886,
+       429
+      ]
+     },
+     {
+      "text": "HUR-282",
+      "conf": 0.867,
+      "box": [
+       285,
+       441,
+       388,
+       470
+      ]
+     },
+     {
+      "text": "5 July 2025 - Delivery no. LS-683961",
+      "conf": 0.519,
+      "box": [
+       175,
+       485,
+       542,
+       522
+      ]
+     },
+     {
+      "text": "26",
+      "conf": 1.0,
+      "box": [
+       178,
+       550,
+       216,
+       582
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.76,
+      "box": [
+       287,
+       547,
+       692,
+       583
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.799,
+      "box": [
+       1199,
+       548,
+       1260,
+       577
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.984,
+      "box": [
+       1284,
+       553,
+       1333,
+       577
+      ]
+     },
+     {
+      "text": "66.00",
+      "conf": 0.916,
+      "box": [
+       1505,
+       546,
+       1580,
+       577
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.928,
+      "box": [
+       1640,
+       546,
+       1710,
+       575
+      ]
+     },
+     {
+      "text": "66.",
+      "conf": 0.994,
+      "box": [
+       1843,
+       546,
+       1886,
+       575
+      ]
+     },
+     {
+      "text": "HUR- 282",
+      "conf": 0.739,
+      "box": [
+       288,
+       589,
+       388,
+       618
+      ]
+     },
+     {
+      "text": "30 June 2025 - Delivery no LS283752",
+      "conf": 0.4,
+      "box": [
+       178,
+       636,
+       563,
+       667
+      ]
+     },
+     {
+      "text": "27",
+      "conf": 1.0,
+      "box": [
+       178,
+       699,
+       214,
+       728
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.719,
+      "box": [
+       287,
+       696,
+       695,
+       734
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.805,
+      "box": [
+       1197,
+       692,
+       1262,
+       728
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.564,
+      "box": [
+       1284,
+       699,
+       1340,
+       723
+      ]
+     },
+     {
+      "text": "66.00",
+      "conf": 0.991,
+      "box": [
+       1505,
+       694,
+       1580,
+       723
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.906,
+      "box": [
+       1640,
+       692,
+       1710,
+       723
+      ]
+     },
+     {
+      "text": "198",
+      "conf": 1.0,
+      "box": [
+       1827,
+       694,
+       1882,
+       723
+      ]
+     },
+     {
+      "text": "HUR 282",
+      "conf": 0.704,
+      "box": [
+       288,
+       735,
+       390,
+       764
+      ]
+     },
+     {
+      "text": "26 June 2025 - Delivery no LS-607678",
+      "conf": 0.491,
+      "box": [
+       175,
+       780,
+       564,
+       817
+      ]
+     },
+     {
+      "text": "28",
+      "conf": 0.792,
+      "box": [
+       178,
+       845,
+       219,
+       876
+      ]
+     },
+     {
+      "text": "Business unlimited mobile plan",
+      "conf": 0.994,
+      "box": [
+       287,
+       842,
+       692,
+       880
+      ]
+     },
+     {
+      "text": "6.00",
+      "conf": 0.807,
+      "box": [
+       1201,
+       843,
+       1260,
+       872
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.712,
+      "box": [
+       1286,
+       847,
+       1340,
+       872
+      ]
+     },
+     {
+      "text": "66.00",
+      "conf": 0.685,
+      "box": [
+       1505,
+       840,
+       1580,
+       872
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.953,
+      "box": [
+       1640,
+       840,
+       1712,
+       872
+      ]
+     },
+     {
+      "text": "396.",
+      "conf": 0.777,
+      "box": [
+       1827,
+       840,
+       1886,
+       872
+      ]
+     },
+     {
+      "text": "HUR-282",
+      "conf": 0.745,
+      "box": [
+       288,
+       882,
+       390,
+       911
+      ]
+     },
+     {
+      "text": "5 July 2025 * Delivery no LS-113000",
+      "conf": 0.378,
+      "box": [
+       175,
+       926,
+       546,
+       963
+      ]
+     },
+     {
+      "text": "VAT breakdown",
+      "conf": 0.914,
+      "box": [
+       779,
+       1007,
+       981,
+       1034
+      ]
+     },
+     {
+      "text": "Net amount",
+      "conf": 0.968,
+      "box": [
+       1244,
+       1015,
+       1405,
+       1051
+      ]
+     },
+     {
+      "text": "71'549.90",
+      "conf": 0.68,
+      "box": [
+       1769,
+       1015,
+       1901,
+       1051
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.895,
+      "box": [
+       811,
+       1057,
+       858,
+       1084
+      ]
+     },
+     {
+      "text": "Base",
+      "conf": 1.0,
+      "box": [
+       941,
+       1057,
+       1002,
+       1084
+      ]
+     },
+     {
+      "text": "VaT",
+      "conf": 0.602,
+      "box": [
+       1083,
+       1055,
+       1130,
+       1084
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.997,
+      "box": [
+       1244,
+       1072,
+       1300,
+       1108
+      ]
+     },
+     {
+      "text": "5'795.54",
+      "conf": 0.855,
+      "box": [
+       1786,
+       1073,
+       1900,
+       1105
+      ]
+     },
+     {
+      "text": "8.196",
+      "conf": 0.532,
+      "box": [
+       797,
+       1101,
+       860,
+       1130
+      ]
+     },
+     {
+      "text": "71'549.90",
+      "conf": 0.535,
+      "box": [
+       891,
+       1101,
+       1002,
+       1130
+      ]
+     },
+     {
+      "text": "5'795.54",
+      "conf": 0.989,
+      "box": [
+       1032,
+       1101,
+       1130,
+       1130
+      ]
+     },
+     {
+      "text": "Total incl. VAT",
+      "conf": 0.978,
+      "box": [
+       1244,
+       1141,
+       1462,
+       1179
+      ]
+     },
+     {
+      "text": "71'549.90 Fr.",
+      "conf": 0.896,
+      "box": [
+       1698,
+       1141,
+       1899,
+       1179
+      ]
+     },
+     {
+      "text": "Please pay within 45",
+      "conf": 0.999,
+      "box": [
+       160,
+       1258,
+       430,
+       1300
+      ]
+     },
+     {
+      "text": "ofthe invoice date.",
+      "conf": 0.955,
+      "box": [
+       489,
+       1258,
+       737,
+       1290
+      ]
+     },
+     {
+      "text": "Payment due: 30 August 2025",
+      "conf": 0.741,
+      "box": [
+       161,
+       1319,
+       576,
+       1357
+      ]
+     },
+     {
+      "text": "Banking",
+      "conf": 1.0,
+      "box": [
+       162,
+       1377,
+       294,
+       1420
+      ]
+     },
+     {
+      "text": "Account: CH03 2122 9884 9457 0630 0",
+      "conf": 0.713,
+      "box": [
+       161,
+       1424,
+       660,
+       1460
+      ]
+     },
+     {
+      "text": "Remittance reference: RF12 3705 5770 4684",
+      "conf": 0.739,
+      "box": [
+       163,
+       1465,
+       777,
+       1501
+      ]
+     },
+     {
+      "text": "We appreciate your business.",
+      "conf": 0.72,
+      "box": [
+       163,
+       1548,
+       539,
+       1587
+      ]
+     },
+     {
+      "text": "Hurlimann Connect GmbH - Zelgstrasse 75 * 8600 Dübendorf . Phone 037 419 23 71",
+      "conf": 0.511,
+      "box": [
+       192,
+       2698,
+       1082,
+       2731
+      ]
+     },
+     {
+      "text": "E sales@huerlimann-connectch",
+      "conf": 0.868,
+      "box": [
+       1093,
+       2694,
+       1452,
+       2731
+      ]
+     },
+     {
+      "text": "Web wwwhuerlimann connectch",
+      "conf": 0.721,
+      "box": [
+       1460,
+       2698,
+       1836,
+       2724
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.837,
+      "box": [
+       1843,
+       2698,
+       1898,
+       2724
+      ]
+     },
+     {
+      "text": "No  ChE 903.278 447 MWST",
+      "conf": 0.687,
+      "box": [
+       703,
+       2732,
+       1023,
+       2761
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Dubendort.",
+      "conf": 0.502,
+      "box": [
+       1031,
+       2728,
+       1387,
+       2765
+      ]
+     },
+     {
+      "text": "days'",
+      "conf": 0.771,
+      "box": [
+       420,
+       1257,
+       496,
+       1298
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

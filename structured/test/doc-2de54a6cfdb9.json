@@ -1,0 +1,1905 @@
+{
+ "document": {
+  "id": "doc-2de54a6cfdb9",
+  "file": "doc-2de54a6cfdb9.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2026-05-21",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "28101",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Thurgau Technik AG",
+  "address": {
+   "street": "Feldstrasse 136",
+   "postal_code": "8580",
+   "city": "Amriswil",
+   "country": "CH"
+  },
+  "phone": "+41 27 984 97 34",
+  "email": "info@thurgau-technik.ch",
+  "website": null,
+  "vat_id": "CHE-778.082.660",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "THU-580",
+   "description": "Netzwerk-Switch 24 Ports",
+   "quantity": "250.00",
+   "unit": "Stk",
+   "unit_price": "1050.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "262500.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "THU-854",
+   "description": "Steuerleitung 5 x 1.5 mm? 25.00 Meter",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "3.80",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "95.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "THU-622",
+   "description": "Induktiver Näherungssensor",
+   "quantity": "250.00",
+   "unit": "Stk",
+   "unit_price": "100.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "25000.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "287595.00",
+   "tax_amount": "23295.20"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "287595.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "23295.20",
+  "total_including_tax": "310890.20",
+  "amount_paid": null,
+  "amount_due": "310890.20"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH1230507456209716072",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Thurgau Technik AG",
+  "reference": "972043631178745965933780883",
+  "additional_information": "Faktura 0001/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1230507456209716072",
+   "creditor": {
+    "name": "Thurgau Technik AG",
+    "street": "Feldstrasse",
+    "house_number": "136",
+    "postal_code": "8580",
+    "city": "Amriswil",
+    "country": "CH"
+   },
+   "amount": "310890.20",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "972043631178745965933780883",
+   "message": "Faktura 0001/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Seite 1 von 2",
+   "page": 1,
+   "bbox": [
+    1645,
+    48,
+    1804,
+    77
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    217,
+    1276,
+    760,
+    1330
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+   "page": 1,
+   "bbox": [
+    217,
+    1345,
+    1357,
+    1411
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Bitte begleichen Sie den Betrag innert 14 Tagen:",
+   "page": 1,
+   "bbox": [
+    233,
+    2113,
+    1032,
+    2169
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thurgau Technik AG Feldstrasse 136 8580 Amriswil Tel. +41 27 984 97 34 Mail info@thurgau-technik ch Internet",
+   "page": 1,
+   "bbox": [
+    318,
+    2622,
+    1781,
+    2681
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    981,
+    547,
+    1353,
+    592
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    983,
+    605,
+    1200,
+    649
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    986,
+    657,
+    1209,
+    699
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    985,
+    712,
+    1247,
+    754
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.825,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    985,
+    712,
+    1247,
+    754
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.825,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    985,
+    712,
+    1247,
+    754
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.825,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    215,
+    1147,
+    1481,
+    1221
+   ],
+   "raw_text": "Abrechnungsperiode 01.04.2026 30.04.2026 Ihre Kundennummer 28101",
+   "normalized_value": "28101",
+   "confidence": 0.878,
+   "extraction_method": "label_value ('kundennummer')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1476,
+    891,
+    1824,
+    940
+   ],
+   "raw_text": "Amriswil, 21.05.2026",
+   "normalized_value": "2026-05-21",
+   "confidence": 0.963,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 6 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    190,
+    160,
+    657,
+    237
+   ],
+   "raw_text": "Thurgau Technik AG",
+   "normalized_value": "Thurgau Technik AG",
+   "confidence": 0.818,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    198,
+    241,
+    437,
+    281
+   ],
+   "raw_text": "Feldstrasse 136",
+   "normalized_value": "Feldstrasse 136",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    197,
+    287,
+    481,
+    330
+   ],
+   "raw_text": "CH-8580 Amriswil",
+   "normalized_value": "8580",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    197,
+    287,
+    481,
+    330
+   ],
+   "raw_text": "CH-8580 Amriswil",
+   "normalized_value": "Amriswil",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    197,
+    287,
+    481,
+    330
+   ],
+   "raw_text": "CH-8580 Amriswil",
+   "normalized_value": "CH",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    200,
+    368,
+    1532,
+    430
+   ],
+   "raw_text": "Tel. +41 27 984 97 34",
+   "normalized_value": "+41 27 984 97 34",
+   "confidence": 0.794,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    200,
+    368,
+    1532,
+    430
+   ],
+   "raw_text": "info@thurgau-technik.ch",
+   "normalized_value": "info@thurgau-technik.ch",
+   "confidence": 0.794,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    673,
+    2659,
+    1428,
+    2709
+   ],
+   "raw_text": "CHE-778.082.660",
+   "normalized_value": "CHE-778.082.660",
+   "confidence": 0.84,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    243,
+    1522,
+    1821,
+    1592
+   ],
+   "raw_text": "1 Netzwerk-Switch 24 Ports THU-580 250.00 Stk. 1'050.00 CHF 262'500.00",
+   "normalized_value": "250.00",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    243,
+    1522,
+    1821,
+    1592
+   ],
+   "raw_text": "1 Netzwerk-Switch 24 Ports THU-580 250.00 Stk. 1'050.00 CHF 262'500.00",
+   "normalized_value": "1050.00",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    243,
+    1522,
+    1821,
+    1592
+   ],
+   "raw_text": "1 Netzwerk-Switch 24 Ports THU-580 250.00 Stk. 1'050.00 CHF 262'500.00",
+   "normalized_value": "262500.00",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    243,
+    1522,
+    1821,
+    1592
+   ],
+   "raw_text": "1 Netzwerk-Switch 24 Ports THU-580 250.00 Stk. 1'050.00 CHF 262'500.00",
+   "normalized_value": "Netzwerk-Switch 24 Ports",
+   "confidence": 0.616,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    240,
+    1615,
+    1823,
+    1687
+   ],
+   "raw_text": "2 Steuerleitung 5 x 1.5 mm? THU-854 25.00 Meter 3.80 CHF 95.00",
+   "normalized_value": "3.80",
+   "confidence": 0.553,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    240,
+    1615,
+    1823,
+    1687
+   ],
+   "raw_text": "2 Steuerleitung 5 x 1.5 mm? THU-854 25.00 Meter 3.80 CHF 95.00",
+   "normalized_value": "95.00",
+   "confidence": 0.553,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    240,
+    1615,
+    1823,
+    1687
+   ],
+   "raw_text": "2 Steuerleitung 5 x 1.5 mm? THU-854 25.00 Meter 3.80 CHF 95.00",
+   "normalized_value": "Steuerleitung 5 x 1.5 mm? 25.00 Meter",
+   "confidence": 0.553,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    244,
+    1710,
+    1825,
+    1775
+   ],
+   "raw_text": "3 Induktiver Näherungssensor THU-622 250.00 Stk. 100.00 CHF 25'000.00",
+   "normalized_value": "250.00",
+   "confidence": 0.573,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    244,
+    1710,
+    1825,
+    1775
+   ],
+   "raw_text": "3 Induktiver Näherungssensor THU-622 250.00 Stk. 100.00 CHF 25'000.00",
+   "normalized_value": "100.00",
+   "confidence": 0.573,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    244,
+    1710,
+    1825,
+    1775
+   ],
+   "raw_text": "3 Induktiver Näherungssensor THU-622 250.00 Stk. 100.00 CHF 25'000.00",
+   "normalized_value": "25000.00",
+   "confidence": 0.573,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    244,
+    1710,
+    1825,
+    1775
+   ],
+   "raw_text": "3 Induktiver Näherungssensor THU-622 250.00 Stk. 100.00 CHF 25'000.00",
+   "normalized_value": "Induktiver Näherungssensor",
+   "confidence": 0.573,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    609,
+    1945,
+    1053,
+    1988
+   ],
+   "raw_text": "8.10% 287'595.00 23'295.20",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "287595.00",
+    "tax_amount": "23295.20"
+   },
+   "confidence": 0.652,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1146,
+    2004,
+    1526,
+    2040
+   ],
+   "raw_text": "CH12 3050 7456 2097 1607 2",
+   "normalized_value": "CH1230507456209716072",
+   "confidence": 0.795,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1146,
+    2205,
+    1613,
+    2241
+   ],
+   "raw_text": "97 20436 31178 74596 59337 80883",
+   "normalized_value": "972043631178745965933780883",
+   "confidence": 0.656,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1145,
+    2039,
+    1412,
+    2078
+   ],
+   "raw_text": "Thurgau Technik AG",
+   "normalized_value": "Thurgau Technik AG",
+   "confidence": 0.819,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1147,
+    2307,
+    1388,
+    2338
+   ],
+   "raw_text": "Faktura 0001/2026",
+   "normalized_value": "Faktura 0001/2026",
+   "confidence": 0.988,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    34,
+    2631,
+    911,
+    2663
+   ],
+   "raw_text": "CHF 310 890.20 CHF 310 890.20",
+   "normalized_value": "310890.20",
+   "confidence": 0.722,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    648,
+    2058,
+    1108,
+    2510
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1230507456209716072",
+    "amount": "310890.20",
+    "currency": "CHF",
+    "reference": "972043631178745965933780883"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1146,
+    1819,
+    1841,
+    1871
+   ],
+   "raw_text": "Total netto 287'595.00",
+   "normalized_value": "287595.00",
+   "confidence": 0.9,
+   "extraction_method": "label_value ('total netto')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1148,
+    1968,
+    1847,
+    2024
+   ],
+   "raw_text": "Total CHF 310'890.20",
+   "normalized_value": "310890.20",
+   "confidence": 0.994,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "23295.20",
+   "confidence": null,
+   "extraction_method": "sum of tax_summary"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "310890.20",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-2de54a6cfdb9.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 27
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 21
+   }
+  ],
+  "unassigned_segments": 25
+ },
+ "raw_ocr": {
+  "id": "doc-2de54a6cfdb9",
+  "file": "doc-2de54a6cfdb9.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1 von 2",
+     "Thurgau Technik AG",
+     "Feldstrasse 136",
+     "CH-8580 Amriswil",
+     "Tel. +41 27 984 97 34 Mail info@thurgau-technik.ch Internet www. thurgau-technik.ch",
+     "Elsinore Research AG",
+     "Buchhaltung",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Amriswil, 21.05.2026",
+     "Faktura 000I/2026",
+     "Abrechnungsperiode 01.04.2026 30.04.2026 Ihre Kundennummer 28101",
+     "Sehr geehrte Damen und Herren",
+     "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+     "Nr. Leistung Artikelnummer Anz. Einzelpreis Total",
+     "Netzwerk-Switch 24 Ports THU-580 250.00 Stk. 1'050.00 CHF 262'500.00",
+     "1",
+     "Steuerleitung 5 x 1.5 mm? THU-854 25.00 Meter 3.80 CHF 95.00",
+     "2",
+     "3 Induktiver Näherungssensor THU-622 250.00 Stk. 100.00 CHF 25'000.00",
+     "MWST-Übersicht Total netto 287'595.00",
+     "MWST % Basis Steuer Steuer 23'295.20",
+     "8.10% 287'595.00 23'295.20",
+     "Total CHF 310'890.20",
+     "Bitte begleichen Sie den Betrag innert 14 Tagen:",
+     "Fälligkeitsdatum: 04.06.2026",
+     "Mit freundlichen Grüssen",
+     "Thurgau Technik AG Feldstrasse 136 8580 Amriswil Tel. +41 27 984 97 34 Mail info@thurgau-technik ch Internet",
+     "wwwthurgau-technik.ch UID-Nr : CHE-778.082.660 MWST"
+    ],
+    "words": [
+     {
+      "text": "Seite 1 von 2",
+      "conf": 0.887,
+      "box": [
+       1645,
+       48,
+       1804,
+       77
+      ]
+     },
+     {
+      "text": "Thurgau Technik AG",
+      "conf": 0.818,
+      "box": [
+       190,
+       160,
+       657,
+       237
+      ]
+     },
+     {
+      "text": "Feldstrasse 136",
+      "conf": 1.0,
+      "box": [
+       198,
+       241,
+       437,
+       281
+      ]
+     },
+     {
+      "text": "CH-8580 Amriswil",
+      "conf": 0.998,
+      "box": [
+       197,
+       287,
+       481,
+       330
+      ]
+     },
+     {
+      "text": "Tel. +41 27 984 97 34",
+      "conf": 0.794,
+      "box": [
+       200,
+       389,
+       530,
+       430
+      ]
+     },
+     {
+      "text": "Mail info@thurgau-technik.ch",
+      "conf": 0.859,
+      "box": [
+       560,
+       379,
+       1006,
+       430
+      ]
+     },
+     {
+      "text": "Internet www.",
+      "conf": 0.845,
+      "box": [
+       1035,
+       381,
+       1246,
+       413
+      ]
+     },
+     {
+      "text": "thurgau-technik.ch",
+      "conf": 0.889,
+      "box": [
+       1238,
+       368,
+       1532,
+       419
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.995,
+      "box": [
+       981,
+       547,
+       1353,
+       592
+      ]
+     },
+     {
+      "text": "Buchhaltung",
+      "conf": 1.0,
+      "box": [
+       983,
+       605,
+       1200,
+       649
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       986,
+       657,
+       1209,
+       699
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.825,
+      "box": [
+       985,
+       712,
+       1247,
+       754
+      ]
+     },
+     {
+      "text": "Amriswil, 21.05.2026",
+      "conf": 0.963,
+      "box": [
+       1476,
+       891,
+       1824,
+       940
+      ]
+     },
+     {
+      "text": "Faktura 000I/2026",
+      "conf": 0.896,
+      "box": [
+       213,
+       1027,
+       792,
+       1102
+      ]
+     },
+     {
+      "text": "Abrechnungsperiode 01.04.2026",
+      "conf": 0.878,
+      "box": [
+       215,
+       1160,
+       779,
+       1221
+      ]
+     },
+     {
+      "text": "30.04.2026",
+      "conf": 0.999,
+      "box": [
+       802,
+       1156,
+       1006,
+       1201
+      ]
+     },
+     {
+      "text": "Ihre Kundennummer 28101",
+      "conf": 0.948,
+      "box": [
+       1021,
+       1147,
+       1481,
+       1196
+      ]
+     },
+     {
+      "text": "Sehr geehrte Damen und Herren",
+      "conf": 0.787,
+      "box": [
+       217,
+       1276,
+       760,
+       1330
+      ]
+     },
+     {
+      "text": "Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:",
+      "conf": 0.823,
+      "box": [
+       217,
+       1345,
+       1357,
+       1411
+      ]
+     },
+     {
+      "text": "Artikelnummer",
+      "conf": 0.801,
+      "box": [
+       863,
+       1445,
+       1130,
+       1493
+      ]
+     },
+     {
+      "text": "Anz.",
+      "conf": 0.989,
+      "box": [
+       1265,
+       1448,
+       1338,
+       1479
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 1.0,
+      "box": [
+       1361,
+       1438,
+       1546,
+       1490
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1733,
+       1433,
+       1821,
+       1474
+      ]
+     },
+     {
+      "text": "Nr.",
+      "conf": 0.806,
+      "box": [
+       236,
+       1465,
+       295,
+       1503
+      ]
+     },
+     {
+      "text": "Leistung",
+      "conf": 1.0,
+      "box": [
+       312,
+       1458,
+       475,
+       1507
+      ]
+     },
+     {
+      "text": "24 Ports",
+      "conf": 0.982,
+      "box": [
+       609,
+       1545,
+       756,
+       1583
+      ]
+     },
+     {
+      "text": "THU-580",
+      "conf": 0.616,
+      "box": [
+       866,
+       1536,
+       1029,
+       1581
+      ]
+     },
+     {
+      "text": "250.00 Stk.",
+      "conf": 0.896,
+      "box": [
+       1159,
+       1532,
+       1339,
+       1572
+      ]
+     },
+     {
+      "text": "1'050.00",
+      "conf": 0.997,
+      "box": [
+       1404,
+       1527,
+       1544,
+       1567
+      ]
+     },
+     {
+      "text": "CHF 262'500.00",
+      "conf": 0.643,
+      "box": [
+       1566,
+       1522,
+       1821,
+       1563
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.956,
+      "box": [
+       243,
+       1559,
+       256,
+       1584
+      ]
+     },
+     {
+      "text": "Netzwerk-Switch",
+      "conf": 1.0,
+      "box": [
+       317,
+       1544,
+       609,
+       1592
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       240,
+       1647,
+       264,
+       1681
+      ]
+     },
+     {
+      "text": "Steuerleitung 5 x 1.5 mm?",
+      "conf": 0.801,
+      "box": [
+       317,
+       1630,
+       748,
+       1687
+      ]
+     },
+     {
+      "text": "THU-854",
+      "conf": 0.601,
+      "box": [
+       868,
+       1629,
+       1031,
+       1674
+      ]
+     },
+     {
+      "text": "25.00 Meter",
+      "conf": 0.553,
+      "box": [
+       1150,
+       1625,
+       1348,
+       1666
+      ]
+     },
+     {
+      "text": "3.80",
+      "conf": 0.904,
+      "box": [
+       1470,
+       1621,
+       1547,
+       1659
+      ]
+     },
+     {
+      "text": "CHF 95.00",
+      "conf": 0.997,
+      "box": [
+       1651,
+       1615,
+       1823,
+       1657
+      ]
+     },
+     {
+      "text": "THU-622",
+      "conf": 0.946,
+      "box": [
+       869,
+       1723,
+       1033,
+       1764
+      ]
+     },
+     {
+      "text": "250.00 Stk.",
+      "conf": 0.573,
+      "box": [
+       1164,
+       1719,
+       1341,
+       1759
+      ]
+     },
+     {
+      "text": "100.00",
+      "conf": 0.765,
+      "box": [
+       1433,
+       1714,
+       1549,
+       1755
+      ]
+     },
+     {
+      "text": "CHF 25'000.00",
+      "conf": 0.59,
+      "box": [
+       1589,
+       1710,
+       1825,
+       1750
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       244,
+       1740,
+       269,
+       1774
+      ]
+     },
+     {
+      "text": "Induktiver Näherungssensor",
+      "conf": 0.997,
+      "box": [
+       319,
+       1733,
+       793,
+       1775
+      ]
+     },
+     {
+      "text": "MWST-Übersicht",
+      "conf": 0.817,
+      "box": [
+       549,
+       1826,
+       807,
+       1870
+      ]
+     },
+     {
+      "text": "Total netto",
+      "conf": 0.998,
+      "box": [
+       1146,
+       1831,
+       1325,
+       1871
+      ]
+     },
+     {
+      "text": "287'595.00",
+      "conf": 0.9,
+      "box": [
+       1660,
+       1819,
+       1841,
+       1860
+      ]
+     },
+     {
+      "text": "MWST %",
+      "conf": 0.927,
+      "box": [
+       574,
+       1895,
+       695,
+       1931
+      ]
+     },
+     {
+      "text": "Basis",
+      "conf": 1.0,
+      "box": [
+       804,
+       1891,
+       881,
+       1923
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       957,
+       1889,
+       1050,
+       1920
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       1146,
+       1902,
+       1263,
+       1942
+      ]
+     },
+     {
+      "text": "23'295.20",
+      "conf": 0.998,
+      "box": [
+       1680,
+       1888,
+       1844,
+       1928
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.652,
+      "box": [
+       609,
+       1952,
+       699,
+       1988
+      ]
+     },
+     {
+      "text": "287'595.00",
+      "conf": 0.95,
+      "box": [
+       727,
+       1947,
+       884,
+       1987
+      ]
+     },
+     {
+      "text": "23'295.20",
+      "conf": 0.859,
+      "box": [
+       915,
+       1945,
+       1053,
+       1983
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1148,
+       1984,
+       1250,
+       2024
+      ]
+     },
+     {
+      "text": "CHF 310'890.20",
+      "conf": 0.994,
+      "box": [
+       1553,
+       1968,
+       1847,
+       2017
+      ]
+     },
+     {
+      "text": "Bitte begleichen Sie den Betrag innert 14 Tagen:",
+      "conf": 0.809,
+      "box": [
+       233,
+       2113,
+       1032,
+       2169
+      ]
+     },
+     {
+      "text": "Fälligkeitsdatum: 04.06.2026",
+      "conf": 0.938,
+      "box": [
+       233,
+       2191,
+       732,
+       2246
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüssen",
+      "conf": 0.892,
+      "box": [
+       239,
+       2288,
+       658,
+       2330
+      ]
+     },
+     {
+      "text": "Technik AG",
+      "conf": 0.968,
+      "box": [
+       429,
+       2643,
+       577,
+       2674
+      ]
+     },
+     {
+      "text": "Feldstrasse 136",
+      "conf": 1.0,
+      "box": [
+       590,
+       2637,
+       791,
+       2673
+      ]
+     },
+     {
+      "text": "8580 Amriswil",
+      "conf": 0.987,
+      "box": [
+       806,
+       2636,
+       991,
+       2667
+      ]
+     },
+     {
+      "text": "Tel. +41 27 984 97 34",
+      "conf": 0.62,
+      "box": [
+       1004,
+       2628,
+       1277,
+       2664
+      ]
+     },
+     {
+      "text": "Mail info@thurgau-technik ch",
+      "conf": 0.92,
+      "box": [
+       1294,
+       2623,
+       1663,
+       2661
+      ]
+     },
+     {
+      "text": "Internet",
+      "conf": 1.0,
+      "box": [
+       1677,
+       2622,
+       1781,
+       2651
+      ]
+     },
+     {
+      "text": "Thurgau",
+      "conf": 1.0,
+      "box": [
+       318,
+       2645,
+       430,
+       2681
+      ]
+     },
+     {
+      "text": "wwwthurgau-technik.ch",
+      "conf": 0.84,
+      "box": [
+       673,
+       2669,
+       982,
+       2709
+      ]
+     },
+     {
+      "text": "UID-Nr : CHE-778.082.660 MWST",
+      "conf": 0.845,
+      "box": [
+       997,
+       2659,
+       1428,
+       2698
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto Zahlbar an",
+     "CH12 3050 7456 2097 1607 2",
+     "Konto / Zahlbar an Thurgau Technik AG",
+     "CH12 3050 7456 2097 1607 2",
+     "Thurgau Technik AG Feldstrasse 136",
+     "Feldstrasse 136 CH-8580 Amriswil",
+     "CH-8580 Amriswil Referenz",
+     "Referenz 97 20436 31178 74596 59337 80883",
+     "97 20436 31178 74596 59337 80883",
+     "Zahlbar durch Zusätzliche Informationen",
+     "Elsinore Research AG Faktura 0001/2026",
+     "Austrasse 39",
+     "Zahlbar durch",
+     "CH-4052 Basel",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 310 890.20 CHF 310 890.20",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 0.947,
+      "box": [
+       35,
+       1968,
+       311,
+       2010
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       643,
+       1968,
+       770,
+       2006
+      ]
+     },
+     {
+      "text": "Konto",
+      "conf": 1.0,
+      "box": [
+       1147,
+       1973,
+       1226,
+       2003
+      ]
+     },
+     {
+      "text": "Zahlbar an",
+      "conf": 0.998,
+      "box": [
+       1238,
+       1973,
+       1372,
+       2003
+      ]
+     },
+     {
+      "text": "CH12 3050 7456 2097 1607 2",
+      "conf": 0.795,
+      "box": [
+       1146,
+       2004,
+       1526,
+       2040
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.989,
+      "box": [
+       34,
+       2026,
+       237,
+       2053
+      ]
+     },
+     {
+      "text": "CH12 3050 7456 2097 1607 2",
+      "conf": 0.53,
+      "box": [
+       34,
+       2056,
+       413,
+       2089
+      ]
+     },
+     {
+      "text": "Thurgau Technik AG",
+      "conf": 0.819,
+      "box": [
+       1145,
+       2039,
+       1412,
+       2078
+      ]
+     },
+     {
+      "text": "Feldstrasse 136",
+      "conf": 0.932,
+      "box": [
+       1147,
+       2076,
+       1354,
+       2108
+      ]
+     },
+     {
+      "text": "Thurgau Technik AG",
+      "conf": 1.0,
+      "box": [
+       34,
+       2087,
+       299,
+       2128
+      ]
+     },
+     {
+      "text": "CH-8580 Amriswil",
+      "conf": 0.968,
+      "box": [
+       1147,
+       2108,
+       1377,
+       2140
+      ]
+     },
+     {
+      "text": "Feldstrasse 136",
+      "conf": 0.852,
+      "box": [
+       33,
+       2123,
+       242,
+       2159
+      ]
+     },
+     {
+      "text": "CH-8580 Amriswil",
+      "conf": 0.974,
+      "box": [
+       34,
+       2159,
+       264,
+       2192
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.909,
+      "box": [
+       1147,
+       2175,
+       1260,
+       2204
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       34,
+       2209,
+       136,
+       2233
+      ]
+     },
+     {
+      "text": "97 20436 31178 74596 59337 80883",
+      "conf": 0.656,
+      "box": [
+       1146,
+       2205,
+       1613,
+       2241
+      ]
+     },
+     {
+      "text": "97 20436 31178 74596 59337 80883",
+      "conf": 0.536,
+      "box": [
+       33,
+       2235,
+       498,
+       2271
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.971,
+      "box": [
+       34,
+       2286,
+       189,
+       2313
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.979,
+      "box": [
+       1147,
+       2273,
+       1464,
+       2302
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.817,
+      "box": [
+       34,
+       2316,
+       317,
+       2349
+      ]
+     },
+     {
+      "text": "Faktura 0001/2026",
+      "conf": 0.988,
+      "box": [
+       1147,
+       2307,
+       1388,
+       2338
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.901,
+      "box": [
+       34,
+       2353,
+       205,
+       2384
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.962,
+      "box": [
+       1147,
+       2371,
+       1320,
+       2400
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.923,
+      "box": [
+       34,
+       2387,
+       230,
+       2416
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       1147,
+       2405,
+       1429,
+       2437
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.949,
+      "box": [
+       1149,
+       2439,
+       1317,
+       2471
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1147,
+       2474,
+       1342,
+       2505
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 1.0,
+      "box": [
+       32,
+       2582,
+       141,
+       2619
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       151,
+       2585,
+       232,
+       2618
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 1.0,
+      "box": [
+       644,
+       2580,
+       851,
+       2619
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.997,
+      "box": [
+       34,
+       2631,
+       97,
+       2661
+      ]
+     },
+     {
+      "text": "310 890.20",
+      "conf": 0.722,
+      "box": [
+       153,
+       2631,
+       301,
+       2663
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       646,
+       2631,
+       710,
+       2661
+      ]
+     },
+     {
+      "text": "310 890.20",
+      "conf": 0.999,
+      "box": [
+       763,
+       2631,
+       911,
+       2663
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       390,
+       2723,
+       554,
+       2750
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

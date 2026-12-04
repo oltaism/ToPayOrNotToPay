@@ -1,0 +1,4854 @@
+{
+ "document": {
+  "id": "doc-91f96ec766b8",
+  "file": "doc-91f96ec766b8.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2026-07-06",
+  "due_date": "2026-07-06",
+  "order_date": null,
+  "delivery_date": "2026-05-25",
+  "currency": null,
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Villa & Ferri S.n.c.",
+  "address": {
+   "street": "Via Alessandro Volta 1",
+   "postal_code": "41121",
+   "city": "Modena",
+   "country": "IT"
+  },
+  "phone": "094 600988",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-855.378.044",
+  "company_id": "1T93215640801"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": null
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "82.00",
+   "tax_amount": "82.00"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "31.50",
+   "tax_amount": "31.50"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "1158.50",
+   "tax_amount": "93.84"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "1158.50",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "855378.044",
+  "total_including_tax": "1252.34",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": "MSADITIR",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Villa & Ferri Sn.c. Via Alessandro Volta; 1 41121 Modena",
+   "page": 1,
+   "bbox": [
+    185,
+    532,
+    856,
+    570
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Documento di trasporto 99751-0",
+   "page": 1,
+   "bbox": [
+    1103,
+    613,
+    1736,
+    667
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Con la presente vi addebitiamo quanto segue:",
+   "page": 1,
+   "bbox": [
+    197,
+    1172,
+    961,
+    1227
+   ]
+  },
+  {
+   "category": "other",
+   "text": "18/05/2026 Documento di trasporto 60087-9",
+   "page": 1,
+   "bbox": [
+    218,
+    1504,
+    836,
+    1551
+   ]
+  },
+  {
+   "category": "other",
+   "text": "14/05/2026 Documento di trasporto 60726-0",
+   "page": 1,
+   "bbox": [
+    223,
+    1682,
+    839,
+    1729
+   ]
+  },
+  {
+   "category": "other",
+   "text": "25/05/2026 Documento di trasporto 82974-9",
+   "page": 1,
+   "bbox": [
+    227,
+    1861,
+    845,
+    1908
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22/05/2026 Documento di trasporto 85005-7",
+   "page": 1,
+   "bbox": [
+    231,
+    2039,
+    848,
+    2087
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22/05/2026 Documento di trasporto 43087-0",
+   "page": 1,
+   "bbox": [
+    234,
+    2217,
+    857,
+    2264
+   ]
+  },
+  {
+   "category": "other",
+   "text": "18/05/2026 Documento di trasporto 60634-6",
+   "page": 1,
+   "bbox": [
+    236,
+    2397,
+    857,
+    2445
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Villa & Ferri S.n.c",
+   "page": 1,
+   "bbox": [
+    226,
+    2604,
+    442,
+    2635
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Via Alessandro Volta; 1 600988",
+   "page": 1,
+   "bbox": [
+    227,
+    2634,
+    650,
+    2671
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Sede legale: Modena",
+   "page": 1,
+   "bbox": [
+    1527,
+    2645,
+    1792,
+    2682
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Società soggetta a direzione",
+   "page": 1,
+   "bbox": [
+    1527,
+    2676,
+    1885,
+    2716
+   ]
+  },
+  {
+   "category": "other",
+   "text": "20/05/2026 Documento di trasporto 62620-1",
+   "page": 2,
+   "bbox": [
+    227,
+    291,
+    845,
+    329
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13/05/2026 Documento di trasporto 95558-2",
+   "page": 2,
+   "bbox": [
+    227,
+    469,
+    843,
+    510
+   ]
+  },
+  {
+   "category": "other",
+   "text": "18/05/2026 Documento di trasporto 10952-0",
+   "page": 2,
+   "bbox": [
+    227,
+    648,
+    841,
+    686
+   ]
+  },
+  {
+   "category": "other",
+   "text": "20/05/2026 Documento di trasporto 13362-0",
+   "page": 2,
+   "bbox": [
+    230,
+    826,
+    848,
+    866
+   ]
+  },
+  {
+   "category": "other",
+   "text": "25/05/2026 Documento di trasporto 89766-2",
+   "page": 2,
+   "bbox": [
+    230,
+    1004,
+    850,
+    1044
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17/05/2026 Documento di trasporto 75861-2",
+   "page": 2,
+   "bbox": [
+    232,
+    1182,
+    839,
+    1221
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17/05/2026 Documento di trasporto 34189-0",
+   "page": 2,
+   "bbox": [
+    232,
+    1360,
+    841,
+    1401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "23/05/2026 Documento di trasporto 37840-2",
+   "page": 2,
+   "bbox": [
+    234,
+    1541,
+    854,
+    1579
+   ]
+  },
+  {
+   "category": "other",
+   "text": "21/05/2026 Documento di trasporto 41779-8",
+   "page": 2,
+   "bbox": [
+    234,
+    1719,
+    843,
+    1757
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "VIL-921 Preavviso e consegna su appuntamento",
+   "page": 2,
+   "bbox": [
+    341,
+    1800,
+    1174,
+    1853
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13/05/2026 Documento di trasporto 18399-0",
+   "page": 2,
+   "bbox": [
+    234,
+    1895,
+    848,
+    1935
+   ]
+  },
+  {
+   "category": "other",
+   "text": "25/05/2026 Documento di trasporto 22777-4",
+   "page": 2,
+   "bbox": [
+    237,
+    2075,
+    855,
+    2113
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13/05/2026 Documento di trasporto 55832-3",
+   "page": 2,
+   "bbox": [
+    236,
+    2253,
+    855,
+    2294
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13/05/2026 Documento di trasporto 17633-3",
+   "page": 2,
+   "bbox": [
+    236,
+    2434,
+    848,
+    2472
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Villa & Ferri S.nc",
+   "page": 2,
+   "bbox": [
+    222,
+    2585,
+    440,
+    2618
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15/05/2026 Documento di trasporto 32579-7",
+   "page": 3,
+   "bbox": [
+    200,
+    396,
+    811,
+    433
+   ]
+  },
+  {
+   "category": "other",
+   "text": "23/05/2026 Documento di trasporto 57105-7",
+   "page": 3,
+   "bbox": [
+    200,
+    572,
+    809,
+    614
+   ]
+  },
+  {
+   "category": "other",
+   "text": "22/05/2026 Documento di trasporto 91274-5",
+   "page": 3,
+   "bbox": [
+    201,
+    754,
+    811,
+    791
+   ]
+  },
+  {
+   "category": "other",
+   "text": "16/05/2026 Documento di trasporto 34338-3",
+   "page": 3,
+   "bbox": [
+    198,
+    931,
+    816,
+    969
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15/05/2026 Documento di trasporto 49754-8",
+   "page": 3,
+   "bbox": [
+    198,
+    1109,
+    811,
+    1147
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pagamento a 30 giorni data fattura.",
+   "page": 3,
+   "bbox": [
+    178,
+    1496,
+    762,
+    1545
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Villa & Ferri S.n c",
+   "page": 3,
+   "bbox": [
+    176,
+    2595,
+    392,
+    2624
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Iscrizione REA WG-576975",
+   "page": 3,
+   "bbox": [
+    1473,
+    2634,
+    1815,
+    2665
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email info@villa-ferri it"
+    ]
+   },
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "8.10% of 82.00 is 6.64, the invoice shows 82.00 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "82.00",
+     "6.64"
+    ]
+   },
+   {
+    "field": "tax_summary[1].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "8.10% of 31.50 is 2.55, the invoice shows 31.50 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "31.50",
+     "2.55"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 1158.50 + tax 855378.044 = 856536.544, the invoice shows 1252.34",
+    "candidates": [
+     "1252.34",
+     "856536.544"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 207.34, the tax total shows 855378.044",
+    "candidates": [
+     "855378.044",
+     "207.34"
+    ]
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    186,
+    602,
+    558,
+    647
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.98,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    191,
+    659,
+    414,
+    702
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.817,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    191,
+    716,
+    384,
+    754
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    191,
+    716,
+    384,
+    754
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1104,
+    548,
+    1797,
+    603
+   ],
+   "raw_text": "Data di scadenza 06/07/2026",
+   "normalized_value": "2026-07-06",
+   "confidence": 0.999,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    1104,
+    548,
+    1797,
+    603
+   ],
+   "raw_text": "Data di scadenza 06/07/2026",
+   "normalized_value": "2026-07-06",
+   "confidence": 0.999,
+   "extraction_method": "label_value:date_dmy ('data di scadenza')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    1106,
+    669,
+    1800,
+    731
+   ],
+   "raw_text": "Data prestazione 25/05/2026",
+   "normalized_value": "2026-05-25",
+   "confidence": 0.895,
+   "extraction_method": "label_value:date_dmy ('data prestazione')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    955,
+    183,
+    1351,
+    237
+   ],
+   "raw_text": "Villa & Ferri S.n.c.",
+   "normalized_value": "Villa & Ferri S.n.c.",
+   "confidence": 0.643,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    957,
+    245,
+    1301,
+    293
+   ],
+   "raw_text": "Via Alessandro Volta, 1",
+   "normalized_value": "Via Alessandro Volta 1",
+   "confidence": 0.769,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    962,
+    304,
+    1173,
+    337
+   ],
+   "raw_text": "41121 Modena",
+   "normalized_value": "41121",
+   "confidence": 0.994,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    962,
+    304,
+    1173,
+    337
+   ],
+   "raw_text": "41121 Modena",
+   "normalized_value": "Modena",
+   "confidence": 0.994,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    958,
+    353,
+    1037,
+    389
+   ],
+   "raw_text": "Italia",
+   "normalized_value": "IT",
+   "confidence": 0.997,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1554,
+    166,
+    1803,
+    207
+   ],
+   "raw_text": "Tel 094 600988",
+   "normalized_value": "094 600988",
+   "confidence": 0.99,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    759,
+    2608,
+    1867,
+    2660
+   ],
+   "raw_text": "CHE-855.378.044",
+   "normalized_value": "CHE-855.378.044",
+   "confidence": 0.616,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 2,
+   "bbox": [
+    1523,
+    2579,
+    1792,
+    2608
+   ],
+   "raw_text": "PIVA 1T93215640801",
+   "normalized_value": "1T93215640801",
+   "confidence": 0.636,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    325,
+    1392,
+    1860,
+    1464
+   ],
+   "raw_text": "VIL-906 Supplemento carburante 1 forf. 82,00 8,1 % 82,00",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "82.00",
+    "tax_amount": "82.00"
+   },
+   "confidence": 0.706,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 3,
+   "bbox": [
+    202,
+    304,
+    1843,
+    357
+   ],
+   "raw_text": "20 VIL-921 Preavviso e consegna su appuntamento 1 forf. 31,50 8,1 % 31,50",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "31.50",
+    "tax_amount": "31.50"
+   },
+   "confidence": 0.814,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[2]",
+   "page": 3,
+   "bbox": [
+    1440,
+    1328,
+    1832,
+    1366
+   ],
+   "raw_text": "8,1 % 1.158,50 93,84",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "1158.50",
+    "tax_amount": "93.84"
+   },
+   "confidence": 0.713,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    760,
+    2661,
+    1000,
+    2692
+   ],
+   "raw_text": "SWIFT: MSADITIR",
+   "normalized_value": "MSADITIR",
+   "confidence": 0.821,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 3,
+   "bbox": [
+    570,
+    1219,
+    1225,
+    1263
+   ],
+   "raw_text": "Totale imponibile € 1.158,50",
+   "normalized_value": "1158.50",
+   "confidence": 0.799,
+   "extraction_method": "label_value ('totale imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    759,
+    2586,
+    1867,
+    2660
+   ],
+   "raw_text": "IVA (CH): 1T23 D498 1014 4209 4590 2481 689 CHE-855.378.044 Iscrizione REA WG-576975",
+   "normalized_value": "855378.044",
+   "confidence": 0.616,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 3,
+   "bbox": [
+    570,
+    1370,
+    1224,
+    1423
+   ],
+   "raw_text": "Totale € 1.252,34",
+   "normalized_value": "1252.34",
+   "confidence": 0.774,
+   "extraction_method": "label_value ('totale')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-91f96ec766b8.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 40
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 37
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 28
+   }
+  ],
+  "unassigned_segments": 228
+ },
+ "raw_ocr": {
+  "id": "doc-91f96ec766b8",
+  "file": "doc-91f96ec766b8.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pag: 1/3",
+     "Villa & Ferri S.n.c. Tel 094 600988",
+     "Email info@villa-ferri it",
+     "Villa & Ferri Via Alessandro Volta, 1 Sito www.villa-ferri it",
+     "41121 Modena",
+     "Italia",
+     "Villa & Ferri Sn.c. Via Alessandro Volta; 1 41121 Modena 06/07/2026",
+     "Data di scadenza",
+     "Elsinore Research AG Documento di trasporto 99751-0",
+     "Austrasse 39 Data prestazione 25/05/2026",
+     "4052 Basel",
+     "N' documento 0018/2026",
+     "Svizzera",
+     "Modena, 06/06/2026",
+     "Fattura",
+     "Con la presente vi addebitiamo quanto segue:",
+     "Aliquota",
+     "Pos. Articolo Prestazione Q.tà UM PU. IVA Totale",
+     "VIL-906 Supplemento carburante 1 forf. 82,00 8,1 % 82,00",
+     "18/05/2026 Documento di trasporto 60087-9",
+     "2 VIL-906 Supplemento carburante 1 forf. 82,00 8,1 % 82,00",
+     "14/05/2026 Documento di trasporto 60726-0",
+     "VIL-906 Supplemento carburante 1 forf. 82,00 8,1 % 82,00",
+     "3",
+     "25/05/2026 Documento di trasporto 82974-9",
+     "4 VIL-906 Supplemento carburante forf: 82,00 8,1 % 82,00",
+     "22/05/2026 Documento di trasporto 85005-7",
+     "5 VIL-906 Supplemento carburante 1 forf. 82,00 8,1 % 82,00",
+     "22/05/2026 Documento di trasporto 43087-0",
+     "6 VIL-943 Supplemento TTPCP forf. 46,50 8,1 % 46,50",
+     "18/05/2026 Documento di trasporto 60634-6",
+     "VIL-943 Supplemento TTPCP forf. 46,50 8,1 % 46,50",
+     "7",
+     "Villa & Ferri S.n.c Tel 094 IBAN: IVA (CH): PIVA /793215640801",
+     "Via Alessandro Volta; 1 600988 1T23 D498 1014 4209 4590 2481 689 CHE-855.378.044 Iscrizione REA WG-576975",
+     "SWIFT: MSADITIR Sede legale: Modena",
+     "41121 Modena Email Società soggetta a direzione",
+     "info@villa - e coordinamento.",
+     "ferriit",
+     "Sito",
+     "WWW.villa -",
+     "ferriit"
+    ],
+    "words": [
+     {
+      "text": "1/3",
+      "conf": 1.0,
+      "box": [
+       1804,
+       39,
+       1847,
+       70
+      ]
+     },
+     {
+      "text": "Tel 094 600988",
+      "conf": 0.99,
+      "box": [
+       1554,
+       166,
+       1803,
+       207
+      ]
+     },
+     {
+      "text": "Villa & Ferri S.n.c.",
+      "conf": 0.643,
+      "box": [
+       955,
+       183,
+       1351,
+       237
+      ]
+     },
+     {
+      "text": "Email info@villa-ferri it",
+      "conf": 0.74,
+      "box": [
+       1460,
+       214,
+       1803,
+       258
+      ]
+     },
+     {
+      "text": "Villa & Ferri",
+      "conf": 0.999,
+      "box": [
+       228,
+       254,
+       607,
+       331
+      ]
+     },
+     {
+      "text": "Via Alessandro Volta, 1",
+      "conf": 0.769,
+      "box": [
+       957,
+       245,
+       1301,
+       293
+      ]
+     },
+     {
+      "text": "Sito www.villa-ferri it",
+      "conf": 0.712,
+      "box": [
+       1486,
+       264,
+       1803,
+       306
+      ]
+     },
+     {
+      "text": "41121 Modena",
+      "conf": 0.994,
+      "box": [
+       962,
+       304,
+       1173,
+       337
+      ]
+     },
+     {
+      "text": "Italia",
+      "conf": 0.997,
+      "box": [
+       958,
+       353,
+       1037,
+       389
+      ]
+     },
+     {
+      "text": "Villa & Ferri Sn.c.",
+      "conf": 0.871,
+      "box": [
+       185,
+       539,
+       394,
+       570
+      ]
+     },
+     {
+      "text": "Via Alessandro Volta; 1",
+      "conf": 0.84,
+      "box": [
+       409,
+       534,
+       678,
+       566
+      ]
+     },
+     {
+      "text": "41121 Modena",
+      "conf": 0.984,
+      "box": [
+       690,
+       532,
+       856,
+       559
+      ]
+     },
+     {
+      "text": "Data di scadenza",
+      "conf": 0.999,
+      "box": [
+       1104,
+       561,
+       1437,
+       603
+      ]
+     },
+     {
+      "text": "06/07/2026",
+      "conf": 1.0,
+      "box": [
+       1590,
+       548,
+       1797,
+       596
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.98,
+      "box": [
+       186,
+       602,
+       558,
+       647
+      ]
+     },
+     {
+      "text": "Documento di trasporto",
+      "conf": 0.88,
+      "box": [
+       1103,
+       616,
+       1562,
+       667
+      ]
+     },
+     {
+      "text": "99751-0",
+      "conf": 0.992,
+      "box": [
+       1593,
+       613,
+       1736,
+       654
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.817,
+      "box": [
+       191,
+       659,
+       414,
+       702
+      ]
+     },
+     {
+      "text": "25/05/2026",
+      "conf": 1.0,
+      "box": [
+       1594,
+       669,
+       1800,
+       720
+      ]
+     },
+     {
+      "text": "Data prestazione",
+      "conf": 0.895,
+      "box": [
+       1106,
+       677,
+       1437,
+       731
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.999,
+      "box": [
+       191,
+       716,
+       384,
+       754
+      ]
+     },
+     {
+      "text": "N' documento",
+      "conf": 0.68,
+      "box": [
+       1109,
+       745,
+       1385,
+       787
+      ]
+     },
+     {
+      "text": "0018/2026",
+      "conf": 1.0,
+      "box": [
+       1596,
+       737,
+       1782,
+       777
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       191,
+       771,
+       338,
+       809
+      ]
+     },
+     {
+      "text": "Modena, 06/06/2026",
+      "conf": 0.959,
+      "box": [
+       1505,
+       899,
+       1866,
+       949
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 1.0,
+      "box": [
+       196,
+       1057,
+       420,
+       1117
+      ]
+     },
+     {
+      "text": "Con la presente vi addebitiamo quanto segue:",
+      "conf": 0.792,
+      "box": [
+       197,
+       1172,
+       961,
+       1227
+      ]
+     },
+     {
+      "text": "Aliquota",
+      "conf": 1.0,
+      "box": [
+       1570,
+       1253,
+       1720,
+       1295
+      ]
+     },
+     {
+      "text": "Q.tà",
+      "conf": 0.994,
+      "box": [
+       1230,
+       1287,
+       1309,
+       1327
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 0.999,
+      "box": [
+       1333,
+       1287,
+       1412,
+       1325
+      ]
+     },
+     {
+      "text": "PU.",
+      "conf": 0.554,
+      "box": [
+       1470,
+       1285,
+       1540,
+       1323
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 1.0,
+      "box": [
+       1744,
+       1278,
+       1857,
+       1316
+      ]
+     },
+     {
+      "text": "Pos.",
+      "conf": 0.964,
+      "box": [
+       218,
+       1310,
+       299,
+       1348
+      ]
+     },
+     {
+      "text": "Articolo",
+      "conf": 1.0,
+      "box": [
+       323,
+       1305,
+       466,
+       1343
+      ]
+     },
+     {
+      "text": "Prestazione",
+      "conf": 1.0,
+      "box": [
+       487,
+       1299,
+       700,
+       1343
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 1.0,
+      "box": [
+       1653,
+       1308,
+       1720,
+       1346
+      ]
+     },
+     {
+      "text": "carburante",
+      "conf": 0.902,
+      "box": [
+       716,
+       1413,
+       905,
+       1453
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.947,
+      "box": [
+       1294,
+       1410,
+       1307,
+       1433
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.706,
+      "box": [
+       1333,
+       1401,
+       1405,
+       1439
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.999,
+      "box": [
+       1445,
+       1399,
+       1549,
+       1442
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.995,
+      "box": [
+       1628,
+       1395,
+       1723,
+       1437
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.937,
+      "box": [
+       1753,
+       1392,
+       1860,
+       1435
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.995,
+      "box": [
+       325,
+       1420,
+       466,
+       1460
+      ]
+     },
+     {
+      "text": "Supplemento",
+      "conf": 1.0,
+      "box": [
+       489,
+       1414,
+       719,
+       1464
+      ]
+     },
+     {
+      "text": "18/05/2026",
+      "conf": 0.981,
+      "box": [
+       218,
+       1513,
+       382,
+       1551
+      ]
+     },
+     {
+      "text": "Documento di trasporto 60087-9",
+      "conf": 0.848,
+      "box": [
+       394,
+       1504,
+       836,
+       1545
+      ]
+     },
+     {
+      "text": "carburante",
+      "conf": 0.993,
+      "box": [
+       718,
+       1590,
+       910,
+       1633
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.996,
+      "box": [
+       1296,
+       1588,
+       1312,
+       1613
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.938,
+      "box": [
+       1335,
+       1580,
+       1414,
+       1620
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.768,
+      "box": [
+       1447,
+       1577,
+       1554,
+       1620
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.86,
+      "box": [
+       1632,
+       1575,
+       1725,
+       1615
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.997,
+      "box": [
+       1756,
+       1569,
+       1866,
+       1618
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       224,
+       1603,
+       248,
+       1637
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.991,
+      "box": [
+       328,
+       1598,
+       469,
+       1638
+      ]
+     },
+     {
+      "text": "Supplemento",
+      "conf": 1.0,
+      "box": [
+       493,
+       1595,
+       721,
+       1644
+      ]
+     },
+     {
+      "text": "14/05/2026",
+      "conf": 0.881,
+      "box": [
+       223,
+       1692,
+       386,
+       1729
+      ]
+     },
+     {
+      "text": "Documento di trasporto 60726-0",
+      "conf": 0.942,
+      "box": [
+       399,
+       1682,
+       839,
+       1724
+      ]
+     },
+     {
+      "text": "carburante",
+      "conf": 1.0,
+      "box": [
+       722,
+       1768,
+       912,
+       1812
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.964,
+      "box": [
+       1301,
+       1767,
+       1314,
+       1791
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.638,
+      "box": [
+       1340,
+       1758,
+       1412,
+       1798
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.999,
+      "box": [
+       1452,
+       1755,
+       1556,
+       1800
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.903,
+      "box": [
+       1637,
+       1753,
+       1729,
+       1796
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.999,
+      "box": [
+       1760,
+       1751,
+       1867,
+       1793
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       228,
+       1784,
+       253,
+       1815
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 1.0,
+      "box": [
+       332,
+       1776,
+       473,
+       1816
+      ]
+     },
+     {
+      "text": "Supplemento",
+      "conf": 1.0,
+      "box": [
+       496,
+       1773,
+       725,
+       1822
+      ]
+     },
+     {
+      "text": "25/05/2026",
+      "conf": 1.0,
+      "box": [
+       227,
+       1870,
+       393,
+       1908
+      ]
+     },
+     {
+      "text": "Documento di trasporto 82974-9",
+      "conf": 0.676,
+      "box": [
+       407,
+       1861,
+       845,
+       1902
+      ]
+     },
+     {
+      "text": "carburante",
+      "conf": 0.936,
+      "box": [
+       727,
+       1947,
+       917,
+       1990
+      ]
+     },
+     {
+      "text": "forf:",
+      "conf": 0.711,
+      "box": [
+       1343,
+       1935,
+       1422,
+       1978
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.989,
+      "box": [
+       1454,
+       1932,
+       1562,
+       1981
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.999,
+      "box": [
+       1639,
+       1931,
+       1732,
+       1974
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.997,
+      "box": [
+       1765,
+       1929,
+       1869,
+       1972
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.991,
+      "box": [
+       233,
+       1962,
+       257,
+       1991
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.862,
+      "box": [
+       336,
+       1953,
+       476,
+       1997
+      ]
+     },
+     {
+      "text": "Supplemento",
+      "conf": 0.919,
+      "box": [
+       500,
+       1950,
+       728,
+       2001
+      ]
+     },
+     {
+      "text": "22/05/2026",
+      "conf": 1.0,
+      "box": [
+       231,
+       2045,
+       398,
+       2087
+      ]
+     },
+     {
+      "text": "Documento di trasporto 85005-7",
+      "conf": 0.904,
+      "box": [
+       410,
+       2039,
+       848,
+       2079
+      ]
+     },
+     {
+      "text": "carburante",
+      "conf": 1.0,
+      "box": [
+       729,
+       2125,
+       921,
+       2168
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1307,
+       2121,
+       1323,
+       2148
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.693,
+      "box": [
+       1347,
+       2114,
+       1419,
+       2154
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.998,
+      "box": [
+       1459,
+       2112,
+       1563,
+       2157
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.939,
+      "box": [
+       1644,
+       2110,
+       1736,
+       2152
+      ]
+     },
+     {
+      "text": "82,00",
+      "conf": 0.78,
+      "box": [
+       1767,
+       2103,
+       1875,
+       2152
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       235,
+       2138,
+       260,
+       2172
+      ]
+     },
+     {
+      "text": "VIL-906",
+      "conf": 0.756,
+      "box": [
+       339,
+       2132,
+       480,
+       2173
+      ]
+     },
+     {
+      "text": "Supplemento",
+      "conf": 1.0,
+      "box": [
+       504,
+       2130,
+       731,
+       2175
+      ]
+     },
+     {
+      "text": "22/05/2026",
+      "conf": 0.785,
+      "box": [
+       234,
+       2226,
+       402,
+       2264
+      ]
+     },
+     {
+      "text": "Documento di trasporto 43087-0",
+      "conf": 1.0,
+      "box": [
+       415,
+       2217,
+       857,
+       2259
+      ]
+     },
+     {
+      "text": "TTPCP",
+      "conf": 0.995,
+      "box": [
+       734,
+       2304,
+       859,
+       2344
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.605,
+      "box": [
+       1349,
+       2292,
+       1428,
+       2333
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 1.0,
+      "box": [
+       1463,
+       2290,
+       1567,
+       2335
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.958,
+      "box": [
+       1646,
+       2288,
+       1739,
+       2330
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.989,
+      "box": [
+       1774,
+       2285,
+       1876,
+       2328
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       240,
+       2318,
+       264,
+       2350
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.994,
+      "box": [
+       343,
+       2310,
+       485,
+       2353
+      ]
+     },
+     {
+      "text": "Supplemento",
+      "conf": 1.0,
+      "box": [
+       507,
+       2307,
+       735,
+       2357
+      ]
+     },
+     {
+      "text": "18/05/2026",
+      "conf": 1.0,
+      "box": [
+       236,
+       2404,
+       400,
+       2445
+      ]
+     },
+     {
+      "text": "Documento di trasporto 60634-6",
+      "conf": 0.754,
+      "box": [
+       412,
+       2397,
+       857,
+       2435
+      ]
+     },
+     {
+      "text": "TTPCP",
+      "conf": 0.587,
+      "box": [
+       739,
+       2484,
+       861,
+       2522
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.966,
+      "box": [
+       1353,
+       2473,
+       1430,
+       2511
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.74,
+      "box": [
+       1468,
+       2470,
+       1570,
+       2513
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.981,
+      "box": [
+       1650,
+       2466,
+       1743,
+       2508
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.992,
+      "box": [
+       1776,
+       2464,
+       1880,
+       2506
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       245,
+       2500,
+       263,
+       2527
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 1.0,
+      "box": [
+       344,
+       2486,
+       489,
+       2536
+      ]
+     },
+     {
+      "text": "Supplemento",
+      "conf": 1.0,
+      "box": [
+       510,
+       2489,
+       738,
+       2534
+      ]
+     },
+     {
+      "text": "IBAN:",
+      "conf": 0.998,
+      "box": [
+       758,
+       2595,
+       844,
+       2624
+      ]
+     },
+     {
+      "text": "IVA (CH):",
+      "conf": 0.921,
+      "box": [
+       1256,
+       2586,
+       1397,
+       2619
+      ]
+     },
+     {
+      "text": "PIVA /793215640801",
+      "conf": 0.842,
+      "box": [
+       1525,
+       2573,
+       1799,
+       2613
+      ]
+     },
+     {
+      "text": "Villa & Ferri S.n.c",
+      "conf": 0.736,
+      "box": [
+       226,
+       2604,
+       442,
+       2635
+      ]
+     },
+     {
+      "text": "Tel 094",
+      "conf": 0.994,
+      "box": [
+       546,
+       2599,
+       643,
+       2629
+      ]
+     },
+     {
+      "text": "2481 689",
+      "conf": 0.679,
+      "box": [
+       1105,
+       2622,
+       1226,
+       2651
+      ]
+     },
+     {
+      "text": "CHE-855.378.044",
+      "conf": 0.972,
+      "box": [
+       1257,
+       2614,
+       1490,
+       2650
+      ]
+     },
+     {
+      "text": "Iscrizione REA WG-576975",
+      "conf": 0.972,
+      "box": [
+       1524,
+       2608,
+       1867,
+       2647
+      ]
+     },
+     {
+      "text": "Via Alessandro Volta; 1",
+      "conf": 0.736,
+      "box": [
+       227,
+       2634,
+       514,
+       2671
+      ]
+     },
+     {
+      "text": "600988",
+      "conf": 1.0,
+      "box": [
+       546,
+       2634,
+       650,
+       2665
+      ]
+     },
+     {
+      "text": "1T23 D498 1014 4209 4590",
+      "conf": 0.616,
+      "box": [
+       759,
+       2621,
+       1107,
+       2660
+      ]
+     },
+     {
+      "text": "Modena",
+      "conf": 1.0,
+      "box": [
+       1688,
+       2645,
+       1792,
+       2674
+      ]
+     },
+     {
+      "text": "Email",
+      "conf": 1.0,
+      "box": [
+       546,
+       2668,
+       618,
+       2697
+      ]
+     },
+     {
+      "text": "SWIFT: MSADITIR",
+      "conf": 0.821,
+      "box": [
+       760,
+       2661,
+       1000,
+       2692
+      ]
+     },
+     {
+      "text": "Sede legale:",
+      "conf": 0.926,
+      "box": [
+       1527,
+       2646,
+       1686,
+       2682
+      ]
+     },
+     {
+      "text": "41121 Modena",
+      "conf": 0.875,
+      "box": [
+       228,
+       2673,
+       406,
+       2702
+      ]
+     },
+     {
+      "text": "Società soggetta a direzione",
+      "conf": 0.999,
+      "box": [
+       1527,
+       2676,
+       1885,
+       2716
+      ]
+     },
+     {
+      "text": "info@villa -",
+      "conf": 0.707,
+      "box": [
+       543,
+       2702,
+       682,
+       2734
+      ]
+     },
+     {
+      "text": "e coordinamento.",
+      "conf": 0.982,
+      "box": [
+       1528,
+       2716,
+       1751,
+       2745
+      ]
+     },
+     {
+      "text": "ferriit",
+      "conf": 1.0,
+      "box": [
+       546,
+       2734,
+       627,
+       2763
+      ]
+     },
+     {
+      "text": "Sito",
+      "conf": 1.0,
+      "box": [
+       548,
+       2768,
+       602,
+       2798
+      ]
+     },
+     {
+      "text": "WWW.villa -",
+      "conf": 0.411,
+      "box": [
+       548,
+       2803,
+       682,
+       2832
+      ]
+     },
+     {
+      "text": "ferriit",
+      "conf": 1.0,
+      "box": [
+       548,
+       2837,
+       630,
+       2866
+      ]
+     },
+     {
+      "text": "Pag:",
+      "conf": 0.883,
+      "box": [
+       1739,
+       38,
+       1804,
+       75
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pag. 2/3",
+     "Aliquota",
+     "Pos. Articolo Prestazione Q.tà UM. PU Totale",
+     "IVA",
+     "20/05/2026 Documento di trasporto 62620-1",
+     "8 VIL-943 Supplemento TTPCP 1 forf: 46,50 8,1 % 46,50",
+     "13/05/2026 Documento di trasporto 95558-2",
+     "9 VIL-943 Supplemento TTPCP 1 forf. 46,50 8,1 % 46,50",
+     "18/05/2026 Documento di trasporto 10952-0",
+     "10 VIL-943 Supplemento TTPCP forf. 46,50 8,1 % 46,50",
+     "20/05/2026 Documento di trasporto 13362-0",
+     "11 VIL-943 Supplemento TTPCP forf. 46,50 8,1 % 46,50",
+     "25/05/2026 Documento di trasporto 89766-2",
+     "12 VIL-943 Supplemento TTPCP 1 forf. 46,50 8,1 % 46,50",
+     "17/05/2026 Documento di trasporto 75861-2",
+     "13 VIL-943 Supplemento TTPCP 1 forf. 46,50 8,1 % 46,50",
+     "17/05/2026 Documento di trasporto 34189-0",
+     "14 VIL-943 Supplemento TTPCP forf. 46,50 8,1 % 46,50",
+     "23/05/2026 Documento di trasporto 37840-2",
+     "15 VIL-943 Supplemento TTPCP 1 forf. 46,50 8,1 % 46,50",
+     "21/05/2026 Documento di trasporto 41779-8",
+     "16 VIL-921 Preavviso e consegna su appuntamento forf: 31,50 8,1 % 31,50",
+     "13/05/2026 Documento di trasporto 18399-0",
+     "17 VIL-921 Preavviso e consegna su appuntamento forf. 31,50 8,1 % 31,50",
+     "25/05/2026 Documento di trasporto 22777-4",
+     "18 VIL-921 Preavviso e consegna su appuntamento forf. 31,50 8,1 % 31,50",
+     "13/05/2026 Documento di trasporto 55832-3",
+     "19 VIL-921 Preavviso e consegna su appuntamento 1 forf. 31,50 8,1 % 31,50",
+     "13/05/2026 Documento di trasporto 17633-3",
+     "Villa & Ferri S.nc Tel 094 IBAN: IVA (CH): PIVA 1T93215640801",
+     "Via Alessandro Volta; 1 600988 1T23 D498 1014 4209 4590 2481 689 CHE-855.378.044 Iscrizione REA WG-576975",
+     "41121 Modena Email SWIFT: MSADITIR Sede legale: Modena",
+     "info@villa Società soggetta a direzione",
+     "ferri it e coordinamento .",
+     "Sito",
+     "WWW villa-",
+     "ferriit"
+    ],
+    "words": [
+     {
+      "text": "Pag. 2/3",
+      "conf": 0.934,
+      "box": [
+       1767,
+       40,
+       1880,
+       77
+      ]
+     },
+     {
+      "text": "Aliquota",
+      "conf": 1.0,
+      "box": [
+       1580,
+       147,
+       1729,
+       190
+      ]
+     },
+     {
+      "text": "Pos.",
+      "conf": 0.982,
+      "box": [
+       227,
+       184,
+       309,
+       222
+      ]
+     },
+     {
+      "text": "Articolo",
+      "conf": 1.0,
+      "box": [
+       332,
+       182,
+       475,
+       220
+      ]
+     },
+     {
+      "text": "Prestazione",
+      "conf": 1.0,
+      "box": [
+       497,
+       179,
+       708,
+       220
+      ]
+     },
+     {
+      "text": "Q.tà",
+      "conf": 0.994,
+      "box": [
+       1241,
+       177,
+       1318,
+       215
+      ]
+     },
+     {
+      "text": "UM.",
+      "conf": 0.765,
+      "box": [
+       1342,
+       177,
+       1430,
+       215
+      ]
+     },
+     {
+      "text": "PU",
+      "conf": 0.882,
+      "box": [
+       1479,
+       177,
+       1549,
+       215
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 1.0,
+      "box": [
+       1753,
+       175,
+       1867,
+       213
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 1.0,
+      "box": [
+       1662,
+       200,
+       1729,
+       238
+      ]
+     },
+     {
+      "text": "20/05/2026",
+      "conf": 1.0,
+      "box": [
+       227,
+       293,
+       395,
+       329
+      ]
+     },
+     {
+      "text": "Documento di trasporto 62620-1",
+      "conf": 0.69,
+      "box": [
+       405,
+       291,
+       845,
+       327
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 0.59,
+      "box": [
+       228,
+       384,
+       253,
+       415
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.643,
+      "box": [
+       335,
+       380,
+       475,
+       418
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.997,
+      "box": [
+       498,
+       377,
+       849,
+       428
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.95,
+      "box": [
+       1301,
+       382,
+       1316,
+       407
+      ]
+     },
+     {
+      "text": "forf:",
+      "conf": 0.712,
+      "box": [
+       1342,
+       373,
+       1419,
+       414
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 1.0,
+      "box": [
+       1454,
+       373,
+       1558,
+       418
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.997,
+      "box": [
+       1637,
+       373,
+       1729,
+       416
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.997,
+      "box": [
+       1765,
+       373,
+       1867,
+       416
+      ]
+     },
+     {
+      "text": "13/05/2026",
+      "conf": 0.973,
+      "box": [
+       227,
+       472,
+       389,
+       510
+      ]
+     },
+     {
+      "text": "Documento di trasporto 95558-2",
+      "conf": 0.575,
+      "box": [
+       401,
+       469,
+       843,
+       509
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       231,
+       562,
+       255,
+       593
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.925,
+      "box": [
+       335,
+       558,
+       475,
+       596
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.961,
+      "box": [
+       498,
+       555,
+       851,
+       604
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.999,
+      "box": [
+       1303,
+       560,
+       1319,
+       585
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.932,
+      "box": [
+       1342,
+       554,
+       1419,
+       592
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 1.0,
+      "box": [
+       1456,
+       552,
+       1558,
+       596
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.896,
+      "box": [
+       1639,
+       552,
+       1732,
+       594
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.945,
+      "box": [
+       1765,
+       552,
+       1869,
+       594
+      ]
+     },
+     {
+      "text": "18/05/2026",
+      "conf": 1.0,
+      "box": [
+       227,
+       650,
+       391,
+       686
+      ]
+     },
+     {
+      "text": "Documento di trasporto 10952-0",
+      "conf": 0.922,
+      "box": [
+       403,
+       648,
+       841,
+       685
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.999,
+      "box": [
+       230,
+       739,
+       274,
+       777
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.989,
+      "box": [
+       335,
+       737,
+       478,
+       777
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.947,
+      "box": [
+       500,
+       733,
+       851,
+       782
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.842,
+      "box": [
+       1342,
+       732,
+       1421,
+       772
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.73,
+      "box": [
+       1459,
+       732,
+       1560,
+       775
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.978,
+      "box": [
+       1639,
+       730,
+       1732,
+       775
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.799,
+      "box": [
+       1767,
+       730,
+       1869,
+       772
+      ]
+     },
+     {
+      "text": "20/05/2026",
+      "conf": 0.57,
+      "box": [
+       230,
+       828,
+       398,
+       866
+      ]
+     },
+     {
+      "text": "Documento di trasporto 13362-0",
+      "conf": 0.887,
+      "box": [
+       410,
+       826,
+       848,
+       865
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.988,
+      "box": [
+       230,
+       917,
+       267,
+       953
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.638,
+      "box": [
+       337,
+       915,
+       478,
+       955
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.895,
+      "box": [
+       500,
+       911,
+       853,
+       963
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.951,
+      "box": [
+       1344,
+       910,
+       1421,
+       948
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.99,
+      "box": [
+       1459,
+       908,
+       1560,
+       953
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.99,
+      "box": [
+       1641,
+       908,
+       1734,
+       951
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.993,
+      "box": [
+       1767,
+       908,
+       1871,
+       951
+      ]
+     },
+     {
+      "text": "25/05/2026",
+      "conf": 0.98,
+      "box": [
+       230,
+       1006,
+       398,
+       1044
+      ]
+     },
+     {
+      "text": "Documento di trasporto 89766-2",
+      "conf": 0.942,
+      "box": [
+       410,
+       1004,
+       850,
+       1042
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       230,
+       1095,
+       274,
+       1133
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.998,
+      "box": [
+       337,
+       1093,
+       478,
+       1133
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.872,
+      "box": [
+       503,
+       1090,
+       853,
+       1139
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.999,
+      "box": [
+       1305,
+       1095,
+       1321,
+       1120
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.79,
+      "box": [
+       1344,
+       1088,
+       1421,
+       1129
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 1.0,
+      "box": [
+       1459,
+       1088,
+       1563,
+       1131
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.997,
+      "box": [
+       1641,
+       1086,
+       1734,
+       1129
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.91,
+      "box": [
+       1769,
+       1086,
+       1871,
+       1129
+      ]
+     },
+     {
+      "text": "17/05/2026",
+      "conf": 1.0,
+      "box": [
+       232,
+       1184,
+       391,
+       1220
+      ]
+     },
+     {
+      "text": "Documento di trasporto 75861-2",
+      "conf": 0.923,
+      "box": [
+       403,
+       1182,
+       839,
+       1221
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       232,
+       1273,
+       277,
+       1311
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.513,
+      "box": [
+       339,
+       1271,
+       480,
+       1311
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.985,
+      "box": [
+       502,
+       1270,
+       856,
+       1319
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1307,
+       1273,
+       1321,
+       1300
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.93,
+      "box": [
+       1347,
+       1267,
+       1423,
+       1307
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 1.0,
+      "box": [
+       1461,
+       1267,
+       1563,
+       1309
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.994,
+      "box": [
+       1641,
+       1267,
+       1736,
+       1309
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.987,
+      "box": [
+       1769,
+       1264,
+       1873,
+       1309
+      ]
+     },
+     {
+      "text": "17/05/2026",
+      "conf": 0.66,
+      "box": [
+       232,
+       1363,
+       393,
+       1401
+      ]
+     },
+     {
+      "text": "Documento di trasporto 34189-0",
+      "conf": 0.669,
+      "box": [
+       405,
+       1360,
+       841,
+       1398
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       232,
+       1452,
+       277,
+       1490
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.796,
+      "box": [
+       339,
+       1449,
+       480,
+       1490
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.99,
+      "box": [
+       502,
+       1448,
+       856,
+       1500
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.64,
+      "box": [
+       1347,
+       1445,
+       1423,
+       1485
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.999,
+      "box": [
+       1461,
+       1445,
+       1565,
+       1490
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.665,
+      "box": [
+       1644,
+       1445,
+       1736,
+       1487
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.744,
+      "box": [
+       1771,
+       1445,
+       1873,
+       1487
+      ]
+     },
+     {
+      "text": "23/05/2026",
+      "conf": 1.0,
+      "box": [
+       234,
+       1541,
+       400,
+       1579
+      ]
+     },
+     {
+      "text": "Documento di trasporto 37840-2",
+      "conf": 0.969,
+      "box": [
+       413,
+       1542,
+       854,
+       1575
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       234,
+       1630,
+       279,
+       1668
+      ]
+     },
+     {
+      "text": "VIL-943",
+      "conf": 0.939,
+      "box": [
+       341,
+       1628,
+       482,
+       1668
+      ]
+     },
+     {
+      "text": "Supplemento TTPCP",
+      "conf": 0.999,
+      "box": [
+       504,
+       1624,
+       858,
+       1676
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.896,
+      "box": [
+       1307,
+       1632,
+       1323,
+       1657
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.781,
+      "box": [
+       1349,
+       1623,
+       1426,
+       1663
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 0.738,
+      "box": [
+       1463,
+       1623,
+       1565,
+       1668
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.999,
+      "box": [
+       1644,
+       1623,
+       1739,
+       1666
+      ]
+     },
+     {
+      "text": "46,50",
+      "conf": 1.0,
+      "box": [
+       1771,
+       1621,
+       1873,
+       1666
+      ]
+     },
+     {
+      "text": "21/05/2026",
+      "conf": 0.672,
+      "box": [
+       234,
+       1721,
+       395,
+       1757
+      ]
+     },
+     {
+      "text": "Documento di trasporto 41779-8",
+      "conf": 0.767,
+      "box": [
+       410,
+       1719,
+       843,
+       1756
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       234,
+       1808,
+       279,
+       1846
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.905,
+      "box": [
+       341,
+       1808,
+       473,
+       1846
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su appuntamento",
+      "conf": 0.968,
+      "box": [
+       505,
+       1800,
+       1174,
+       1853
+      ]
+     },
+     {
+      "text": "forf:",
+      "conf": 0.341,
+      "box": [
+       1349,
+       1801,
+       1421,
+       1841
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.971,
+      "box": [
+       1470,
+       1801,
+       1565,
+       1844
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.772,
+      "box": [
+       1646,
+       1801,
+       1739,
+       1844
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.998,
+      "box": [
+       1778,
+       1801,
+       1876,
+       1841
+      ]
+     },
+     {
+      "text": "13/05/2026",
+      "conf": 1.0,
+      "box": [
+       234,
+       1897,
+       398,
+       1935
+      ]
+     },
+     {
+      "text": "Documento di trasporto 18399-0",
+      "conf": 0.844,
+      "box": [
+       410,
+       1895,
+       848,
+       1933
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 0.849,
+      "box": [
+       236,
+       1988,
+       277,
+       2024
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.962,
+      "box": [
+       344,
+       1986,
+       475,
+       2026
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su",
+      "conf": 0.996,
+      "box": [
+       508,
+       1984,
+       928,
+       2029
+      ]
+     },
+     {
+      "text": "appuntamento",
+      "conf": 1.0,
+      "box": [
+       924,
+       1978,
+       1176,
+       2032
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.926,
+      "box": [
+       1349,
+       1982,
+       1428,
+       2020
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 1.0,
+      "box": [
+       1470,
+       1979,
+       1567,
+       2024
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.991,
+      "box": [
+       1646,
+       1979,
+       1739,
+       2022
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.983,
+      "box": [
+       1781,
+       1979,
+       1876,
+       2022
+      ]
+     },
+     {
+      "text": "25/05/2026",
+      "conf": 0.916,
+      "box": [
+       237,
+       2079,
+       401,
+       2112
+      ]
+     },
+     {
+      "text": "Documento di trasporto 22777-4",
+      "conf": 0.937,
+      "box": [
+       415,
+       2075,
+       855,
+       2113
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       236,
+       2167,
+       281,
+       2205
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.967,
+      "box": [
+       344,
+       2164,
+       475,
+       2205
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su appuntamento",
+      "conf": 0.841,
+      "box": [
+       507,
+       2156,
+       1176,
+       2210
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.612,
+      "box": [
+       1351,
+       2160,
+       1423,
+       2198
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.96,
+      "box": [
+       1472,
+       2160,
+       1567,
+       2202
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.839,
+      "box": [
+       1646,
+       2158,
+       1741,
+       2200
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.999,
+      "box": [
+       1781,
+       2158,
+       1878,
+       2200
+      ]
+     },
+     {
+      "text": "13/05/2026",
+      "conf": 1.0,
+      "box": [
+       236,
+       2256,
+       400,
+       2294
+      ]
+     },
+     {
+      "text": "Documento di trasporto 55832-3",
+      "conf": 0.776,
+      "box": [
+       412,
+       2253,
+       855,
+       2293
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       239,
+       2343,
+       283,
+       2383
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.984,
+      "box": [
+       344,
+       2343,
+       478,
+       2383
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su appuntamento",
+      "conf": 0.93,
+      "box": [
+       509,
+       2334,
+       1178,
+       2388
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.887,
+      "box": [
+       1312,
+       2345,
+       1328,
+       2369
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.648,
+      "box": [
+       1351,
+       2338,
+       1430,
+       2376
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 1.0,
+      "box": [
+       1472,
+       2336,
+       1570,
+       2381
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.969,
+      "box": [
+       1648,
+       2336,
+       1741,
+       2378
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.802,
+      "box": [
+       1783,
+       2336,
+       1878,
+       2378
+      ]
+     },
+     {
+      "text": "13/05/2026",
+      "conf": 1.0,
+      "box": [
+       236,
+       2434,
+       400,
+       2472
+      ]
+     },
+     {
+      "text": "Documento di trasporto 17633-3",
+      "conf": 0.999,
+      "box": [
+       412,
+       2434,
+       848,
+       2470
+      ]
+     },
+     {
+      "text": "Villa & Ferri S.nc",
+      "conf": 0.932,
+      "box": [
+       222,
+       2585,
+       440,
+       2618
+      ]
+     },
+     {
+      "text": "Tel 094",
+      "conf": 0.718,
+      "box": [
+       541,
+       2583,
+       641,
+       2615
+      ]
+     },
+     {
+      "text": "IBAN:",
+      "conf": 1.0,
+      "box": [
+       756,
+       2583,
+       842,
+       2613
+      ]
+     },
+     {
+      "text": "IVA (CH):",
+      "conf": 0.808,
+      "box": [
+       1253,
+       2580,
+       1396,
+       2616
+      ]
+     },
+     {
+      "text": "PIVA 1T93215640801",
+      "conf": 0.636,
+      "box": [
+       1523,
+       2579,
+       1792,
+       2608
+      ]
+     },
+     {
+      "text": "Alessandro Volta; 1",
+      "conf": 0.655,
+      "box": [
+       272,
+       2619,
+       511,
+       2652
+      ]
+     },
+     {
+      "text": "600988",
+      "conf": 1.0,
+      "box": [
+       541,
+       2618,
+       648,
+       2649
+      ]
+     },
+     {
+      "text": "1T23 D498 1014 4209 4590 2481 689",
+      "conf": 0.578,
+      "box": [
+       755,
+       2614,
+       1225,
+       2650
+      ]
+     },
+     {
+      "text": "CHE-855.378.044",
+      "conf": 0.861,
+      "box": [
+       1255,
+       2611,
+       1485,
+       2647
+      ]
+     },
+     {
+      "text": "Iscrizione REA WG-576975",
+      "conf": 0.998,
+      "box": [
+       1522,
+       2608,
+       1865,
+       2644
+      ]
+     },
+     {
+      "text": "41121 Modena",
+      "conf": 0.944,
+      "box": [
+       224,
+       2654,
+       401,
+       2683
+      ]
+     },
+     {
+      "text": "Email",
+      "conf": 1.0,
+      "box": [
+       543,
+       2652,
+       616,
+       2681
+      ]
+     },
+     {
+      "text": "SWIFT: MSADITIR",
+      "conf": 0.996,
+      "box": [
+       758,
+       2650,
+       995,
+       2681
+      ]
+     },
+     {
+      "text": "Sede legale: Modena",
+      "conf": 0.773,
+      "box": [
+       1522,
+       2646,
+       1791,
+       2682
+      ]
+     },
+     {
+      "text": "info@villa",
+      "conf": 1.0,
+      "box": [
+       539,
+       2684,
+       670,
+       2721
+      ]
+     },
+     {
+      "text": "Società soggetta a direzione",
+      "conf": 0.966,
+      "box": [
+       1522,
+       2680,
+       1880,
+       2716
+      ]
+     },
+     {
+      "text": "ferri it",
+      "conf": 0.66,
+      "box": [
+       541,
+       2720,
+       623,
+       2750
+      ]
+     },
+     {
+      "text": "e",
+      "conf": 0.927,
+      "box": [
+       1527,
+       2721,
+       1545,
+       2742
+      ]
+     },
+     {
+      "text": "coordinamento .",
+      "conf": 0.785,
+      "box": [
+       1546,
+       2712,
+       1745,
+       2745
+      ]
+     },
+     {
+      "text": "Sito",
+      "conf": 1.0,
+      "box": [
+       543,
+       2755,
+       595,
+       2784
+      ]
+     },
+     {
+      "text": "WWW villa-",
+      "conf": 0.667,
+      "box": [
+       543,
+       2789,
+       678,
+       2816
+      ]
+     },
+     {
+      "text": "ferriit",
+      "conf": 1.0,
+      "box": [
+       541,
+       2821,
+       625,
+       2850
+      ]
+     },
+     {
+      "text": "Via",
+      "conf": 0.809,
+      "box": [
+       221,
+       2617,
+       271,
+       2653
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pag. 3/3",
+     "Pos. Articolo Prestazione Q.tà UM. PU. Aliquota Totale",
+     "IVA",
+     "20 VIL-921 Preavviso e consegna su appuntamento 1 forf. 31,50 8,1 % 31,50",
+     "15/05/2026 Documento di trasporto 32579-7",
+     "21 VIL-921 Preavviso e consegna su appuntamento 1 forf. 31,50 8,1 % 31,50",
+     "23/05/2026 Documento di trasporto 57105-7",
+     "22 VIL-921 Preavviso e consegna su appuntamento forf. 31,50 8,1 % 31,50",
+     "22/05/2026 Documento di trasporto 91274-5",
+     "23 VIL-921 Preavviso e consegna su appuntamento forf. 31,50 8,1 % 31,50",
+     "16/05/2026 Documento di trasporto 34338-3",
+     "24 VIL-921 Preavviso e consegna su appuntamento forf: 31,50 8,1 % 31,50",
+     "15/05/2026 Documento di trasporto 49754-8",
+     "Totale imponibile € 1.158,50 Dettaglio IVA",
+     "IVA 93,84 Aliquota IVA Imponibile IVA",
+     "8,1 % 1.158,50 93,84",
+     "Totale € 1.252,34",
+     "Pagamento a 30 giorni data fattura.",
+     "Scansiona per pagare",
+     "Cordiali saluti",
+     "Villa & Ferri S.n c Tel 094 IBAN: IVA (CH): PIVA 1T93215640801",
+     "Via Alessandro Volta, 600988 1T23 D498 1014 4209 4590 2481 689 CHE-855.378.044 Iscrizione REA WG-576975",
+     "41121 Modena Email SWIFT: MSADITIR Sede legale: Modena",
+     "info@villa - Società soggetta a direzione",
+     "ferriit e coordinamento.",
+     "Sito",
+     "WWW villa-",
+     "ferriit"
+    ],
+    "words": [
+     {
+      "text": "3/3",
+      "conf": 0.998,
+      "box": [
+       1807,
+       64,
+       1859,
+       97
+      ]
+     },
+     {
+      "text": "Aliquota",
+      "conf": 1.0,
+      "box": [
+       1554,
+       168,
+       1707,
+       210
+      ]
+     },
+     {
+      "text": "Pos.",
+      "conf": 0.991,
+      "box": [
+       202,
+       191,
+       283,
+       229
+      ]
+     },
+     {
+      "text": "Articolo",
+      "conf": 1.0,
+      "box": [
+       307,
+       188,
+       450,
+       229
+      ]
+     },
+     {
+      "text": "Prestazione",
+      "conf": 1.0,
+      "box": [
+       472,
+       191,
+       683,
+       231
+      ]
+     },
+     {
+      "text": "Q.tà",
+      "conf": 0.922,
+      "box": [
+       1216,
+       193,
+       1295,
+       233
+      ]
+     },
+     {
+      "text": "UM.",
+      "conf": 0.659,
+      "box": [
+       1317,
+       195,
+       1405,
+       233
+      ]
+     },
+     {
+      "text": "PU.",
+      "conf": 0.724,
+      "box": [
+       1454,
+       195,
+       1531,
+       236
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 1.0,
+      "box": [
+       1728,
+       195,
+       1841,
+       236
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 1.0,
+      "box": [
+       1637,
+       223,
+       1704,
+       261
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       202,
+       305,
+       254,
+       343
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.996,
+      "box": [
+       307,
+       305,
+       439,
+       345
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su appuntamento",
+      "conf": 0.94,
+      "box": [
+       471,
+       304,
+       1139,
+       354
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.99,
+      "box": [
+       1275,
+       316,
+       1291,
+       341
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.814,
+      "box": [
+       1315,
+       309,
+       1391,
+       347
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.999,
+      "box": [
+       1436,
+       309,
+       1533,
+       352
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.976,
+      "box": [
+       1612,
+       312,
+       1704,
+       352
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.994,
+      "box": [
+       1742,
+       308,
+       1843,
+       357
+      ]
+     },
+     {
+      "text": "15/05/2026",
+      "conf": 0.874,
+      "box": [
+       200,
+       396,
+       361,
+       432
+      ]
+     },
+     {
+      "text": "Documento di trasporto 32579-7",
+      "conf": 0.859,
+      "box": [
+       373,
+       396,
+       811,
+       433
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 1.0,
+      "box": [
+       200,
+       483,
+       245,
+       521
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 1.0,
+      "box": [
+       307,
+       483,
+       439,
+       523
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su",
+      "conf": 0.991,
+      "box": [
+       472,
+       485,
+       891,
+       530
+      ]
+     },
+     {
+      "text": "appuntamento",
+      "conf": 1.0,
+      "box": [
+       888,
+       481,
+       1140,
+       536
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.972,
+      "box": [
+       1273,
+       494,
+       1289,
+       519
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.921,
+      "box": [
+       1315,
+       488,
+       1391,
+       528
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.98,
+      "box": [
+       1436,
+       488,
+       1531,
+       530
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.984,
+      "box": [
+       1609,
+       490,
+       1704,
+       532
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.833,
+      "box": [
+       1744,
+       490,
+       1841,
+       532
+      ]
+     },
+     {
+      "text": "23/05/2026",
+      "conf": 1.0,
+      "box": [
+       200,
+       572,
+       368,
+       610
+      ]
+     },
+     {
+      "text": "Documento di trasporto 57105-7",
+      "conf": 0.788,
+      "box": [
+       380,
+       574,
+       809,
+       614
+      ]
+     },
+     {
+      "text": "22",
+      "conf": 0.613,
+      "box": [
+       200,
+       661,
+       251,
+       702
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 1.0,
+      "box": [
+       307,
+       661,
+       439,
+       702
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su",
+      "conf": 0.964,
+      "box": [
+       472,
+       664,
+       891,
+       708
+      ]
+     },
+     {
+      "text": "appuntamento",
+      "conf": 0.895,
+      "box": [
+       888,
+       660,
+       1140,
+       714
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.793,
+      "box": [
+       1312,
+       666,
+       1391,
+       706
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.92,
+      "box": [
+       1431,
+       664,
+       1533,
+       713
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.71,
+      "box": [
+       1609,
+       668,
+       1702,
+       711
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.782,
+      "box": [
+       1744,
+       668,
+       1839,
+       711
+      ]
+     },
+     {
+      "text": "22/05/2026",
+      "conf": 1.0,
+      "box": [
+       201,
+       754,
+       365,
+       787
+      ]
+     },
+     {
+      "text": "Documento di trasporto 91274-5",
+      "conf": 0.956,
+      "box": [
+       378,
+       755,
+       811,
+       791
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 0.969,
+      "box": [
+       200,
+       839,
+       251,
+       877
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 0.859,
+      "box": [
+       305,
+       839,
+       437,
+       880
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su appuntamento",
+      "conf": 0.954,
+      "box": [
+       471,
+       838,
+       1137,
+       891
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.673,
+      "box": [
+       1312,
+       844,
+       1385,
+       882
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.977,
+      "box": [
+       1433,
+       844,
+       1528,
+       889
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.969,
+      "box": [
+       1609,
+       846,
+       1702,
+       887
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.992,
+      "box": [
+       1742,
+       846,
+       1839,
+       889
+      ]
+     },
+     {
+      "text": "16/05/2026",
+      "conf": 1.0,
+      "box": [
+       198,
+       931,
+       359,
+       969
+      ]
+     },
+     {
+      "text": "Documento di trasporto 34338-3",
+      "conf": 0.875,
+      "box": [
+       373,
+       933,
+       816,
+       969
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 1.0,
+      "box": [
+       200,
+       1018,
+       249,
+       1058
+      ]
+     },
+     {
+      "text": "VIL-921",
+      "conf": 1.0,
+      "box": [
+       305,
+       1018,
+       437,
+       1058
+      ]
+     },
+     {
+      "text": "Preavviso e consegna su appuntamento",
+      "conf": 0.936,
+      "box": [
+       468,
+       1019,
+       1137,
+       1070
+      ]
+     },
+     {
+      "text": "forf:",
+      "conf": 0.731,
+      "box": [
+       1312,
+       1022,
+       1389,
+       1062
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.992,
+      "box": [
+       1433,
+       1024,
+       1528,
+       1067
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.984,
+      "box": [
+       1607,
+       1024,
+       1702,
+       1067
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 1.0,
+      "box": [
+       1742,
+       1024,
+       1839,
+       1067
+      ]
+     },
+     {
+      "text": "15/05/2026",
+      "conf": 1.0,
+      "box": [
+       198,
+       1109,
+       359,
+       1145
+      ]
+     },
+     {
+      "text": "Documento di trasporto 49754-8",
+      "conf": 0.609,
+      "box": [
+       371,
+       1111,
+       811,
+       1147
+      ]
+     },
+     {
+      "text": "Totale imponibile",
+      "conf": 0.995,
+      "box": [
+       570,
+       1219,
+       855,
+       1263
+      ]
+     },
+     {
+      "text": "€ 1.158,50",
+      "conf": 0.799,
+      "box": [
+       1054,
+       1221,
+       1225,
+       1263
+      ]
+     },
+     {
+      "text": "Dettaglio IVA",
+      "conf": 0.999,
+      "box": [
+       1317,
+       1210,
+       1531,
+       1250
+      ]
+     },
+     {
+      "text": "Aliquota IVA",
+      "conf": 0.974,
+      "box": [
+       1337,
+       1269,
+       1522,
+       1309
+      ]
+     },
+     {
+      "text": "Imponibile",
+      "conf": 0.989,
+      "box": [
+       1551,
+       1266,
+       1715,
+       1314
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 1.0,
+      "box": [
+       1774,
+       1271,
+       1832,
+       1307
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.953,
+      "box": [
+       568,
+       1289,
+       631,
+       1327
+      ]
+     },
+     {
+      "text": "93,84",
+      "conf": 1.0,
+      "box": [
+       1120,
+       1292,
+       1222,
+       1334
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.713,
+      "box": [
+       1440,
+       1328,
+       1522,
+       1364
+      ]
+     },
+     {
+      "text": "1.158,50",
+      "conf": 0.976,
+      "box": [
+       1593,
+       1328,
+       1713,
+       1366
+      ]
+     },
+     {
+      "text": "93,84",
+      "conf": 0.999,
+      "box": [
+       1742,
+       1328,
+       1832,
+       1366
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 1.0,
+      "box": [
+       570,
+       1372,
+       695,
+       1412
+      ]
+     },
+     {
+      "text": "€ 1.252,34",
+      "conf": 0.774,
+      "box": [
+       1012,
+       1370,
+       1224,
+       1423
+      ]
+     },
+     {
+      "text": "Pagamento a 30 giorni data fattura.",
+      "conf": 0.939,
+      "box": [
+       178,
+       1496,
+       762,
+       1545
+      ]
+     },
+     {
+      "text": "Scansiona per pagare",
+      "conf": 0.923,
+      "box": [
+       464,
+       1681,
+       759,
+       1718
+      ]
+     },
+     {
+      "text": "Cordiali saluti",
+      "conf": 1.0,
+      "box": [
+       179,
+       1879,
+       409,
+       1919
+      ]
+     },
+     {
+      "text": "Villa & Ferri S.n c",
+      "conf": 0.414,
+      "box": [
+       176,
+       2595,
+       392,
+       2624
+      ]
+     },
+     {
+      "text": "Tel 094",
+      "conf": 0.822,
+      "box": [
+       495,
+       2595,
+       593,
+       2624
+      ]
+     },
+     {
+      "text": "IBAN:",
+      "conf": 0.999,
+      "box": [
+       708,
+       2597,
+       794,
+       2626
+      ]
+     },
+     {
+      "text": "IVA (CH):",
+      "conf": 0.953,
+      "box": [
+       1206,
+       2599,
+       1347,
+       2631
+      ]
+     },
+     {
+      "text": "PIVA 1T93215640801",
+      "conf": 0.663,
+      "box": [
+       1475,
+       2599,
+       1747,
+       2631
+      ]
+     },
+     {
+      "text": "Alessandro Volta,",
+      "conf": 0.771,
+      "box": [
+       223,
+       2625,
+       447,
+       2662
+      ]
+     },
+     {
+      "text": "600988",
+      "conf": 1.0,
+      "box": [
+       493,
+       2629,
+       598,
+       2658
+      ]
+     },
+     {
+      "text": "1T23 D498 1014 4209 4590 2481 689",
+      "conf": 0.709,
+      "box": [
+       708,
+       2629,
+       1176,
+       2661
+      ]
+     },
+     {
+      "text": "CHE-855.378.044",
+      "conf": 0.98,
+      "box": [
+       1208,
+       2631,
+       1436,
+       2661
+      ]
+     },
+     {
+      "text": "Iscrizione REA WG-576975",
+      "conf": 0.999,
+      "box": [
+       1473,
+       2634,
+       1815,
+       2665
+      ]
+     },
+     {
+      "text": "41121 Modena",
+      "conf": 0.937,
+      "box": [
+       176,
+       2661,
+       353,
+       2692
+      ]
+     },
+     {
+      "text": "Email",
+      "conf": 0.929,
+      "box": [
+       493,
+       2663,
+       568,
+       2692
+      ]
+     },
+     {
+      "text": "SWIFT: MSADITIR",
+      "conf": 0.955,
+      "box": [
+       710,
+       2663,
+       947,
+       2692
+      ]
+     },
+     {
+      "text": "Sede legale: Modena",
+      "conf": 0.964,
+      "box": [
+       1475,
+       2668,
+       1740,
+       2699
+      ]
+     },
+     {
+      "text": "info@villa -",
+      "conf": 0.997,
+      "box": [
+       491,
+       2698,
+       630,
+       2729
+      ]
+     },
+     {
+      "text": "Società soggetta a direzione",
+      "conf": 0.641,
+      "box": [
+       1474,
+       2698,
+       1832,
+       2737
+      ]
+     },
+     {
+      "text": "ferriit",
+      "conf": 0.834,
+      "box": [
+       491,
+       2730,
+       575,
+       2759
+      ]
+     },
+     {
+      "text": "e coordinamento.",
+      "conf": 0.844,
+      "box": [
+       1475,
+       2736,
+       1697,
+       2763
+      ]
+     },
+     {
+      "text": "Sito",
+      "conf": 1.0,
+      "box": [
+       493,
+       2764,
+       547,
+       2793
+      ]
+     },
+     {
+      "text": "WWW villa-",
+      "conf": 0.733,
+      "box": [
+       493,
+       2800,
+       627,
+       2827
+      ]
+     },
+     {
+      "text": "ferriit",
+      "conf": 1.0,
+      "box": [
+       491,
+       2830,
+       575,
+       2862
+      ]
+     },
+     {
+      "text": "Pag.",
+      "conf": 0.55,
+      "box": [
+       1741,
+       60,
+       1809,
+       101
+      ]
+     },
+     {
+      "text": "Via",
+      "conf": 0.999,
+      "box": [
+       173,
+       2624,
+       223,
+       2660
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

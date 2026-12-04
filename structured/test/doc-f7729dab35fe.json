@@ -1,0 +1,1089 @@
+{
+ "document": {
+  "id": "doc-f7729dab35fe",
+  "file": "doc-f7729dab35fe.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0011/2024",
+  "issue_date": "2024-10-21",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Automatisme Perret SA",
+  "address": {
+   "street": "Rue du Nord 120",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-507.488.237",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Àlatt. de la comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "50400.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "8.1096",
+  "total_including_tax": "54482.40",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": "RF96067867535063",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "878190",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone 034 374 96 25",
+   "page": 1,
+   "bbox": [
+    1525,
+    211,
+    1855,
+    249
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Site www automatisme-perret ch",
+   "page": 1,
+   "bbox": [
+    1411,
+    306,
+    1854,
+    346
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ne DE COMMANDE PO-878190",
+   "page": 1,
+   "bbox": [
+    268,
+    616,
+    765,
+    654
+   ]
+  },
+  {
+   "category": "other",
+   "text": "AUT-325 Servomoteur 1,5 kW",
+   "page": 1,
+   "bbox": [
+    234,
+    1315,
+    686,
+    1355
+   ]
+  },
+  {
+   "category": "other",
+   "text": "TVA BASE IMPOSABLE MONTANT TVA",
+   "page": 1,
+   "bbox": [
+    516,
+    1634,
+    1062,
+    1670
+   ]
+  },
+  {
+   "category": "other",
+   "text": "RÉF. DE PAIEMENT: RF96 0678 6753 5063",
+   "page": 1,
+   "bbox": [
+    220,
+    1922,
+    845,
+    1962
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Automatisme Peret SA Rue duNord 120 129o Verson  Telephone 0343749625 Eadmin@automatisme perretch- Site mwautomatisme",
+   "page": 1,
+   "bbox": [
+    262,
+    2711,
+    1804,
+    2743
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 50400.00 + tax 8.1096 = 50408.1096, the invoice shows 54482.40",
+    "candidates": [
+     "54482.40",
+     "50408.1096"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1006,
+    517,
+    1337,
+    555
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.758,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1007,
+    568,
+    1552,
+    619
+   ],
+   "raw_text": "Àlatt. de la comptabilité fournisseurs",
+   "normalized_value": "Àlatt. de la comptabilité fournisseurs",
+   "confidence": 0.671,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1008,
+    626,
+    1197,
+    666
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1006,
+    682,
+    1170,
+    718
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.938,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1006,
+    682,
+    1170,
+    718
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.938,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    364,
+    552,
+    759,
+    596
+   ],
+   "raw_text": "Ne FACTURE 0011/2024",
+   "normalized_value": "0011/2024",
+   "confidence": 0.634,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1567,
+    905,
+    1855,
+    949
+   ],
+   "raw_text": "Versoix, 21.10.2024",
+   "normalized_value": "2024-10-21",
+   "confidence": 0.801,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    268,
+    616,
+    765,
+    654
+   ],
+   "raw_text": "878190",
+   "normalized_value": "878190",
+   "confidence": 0.607,
+   "extraction_method": "label_value ('po')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    525,
+    215,
+    1009,
+    266
+   ],
+   "raw_text": "Automatisme Perret SA",
+   "normalized_value": "Automatisme Perret SA",
+   "confidence": 0.768,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    524,
+    284,
+    752,
+    320
+   ],
+   "raw_text": "Rue du Nord 120",
+   "normalized_value": "Rue du Nord 120",
+   "confidence": 0.954,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    726,
+    2746,
+    1345,
+    2777
+   ],
+   "raw_text": "ChE507488.237",
+   "normalized_value": "CHE-507.488.237",
+   "confidence": 0.245,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 1,
+   "bbox": [
+    220,
+    1922,
+    845,
+    1962
+   ],
+   "raw_text": "RF96 0678 6753 5063",
+   "normalized_value": "RF96067867535063",
+   "confidence": 0.894,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1175,
+    1584,
+    1832,
+    1624
+   ],
+   "raw_text": "TOTAL HORS TVA CHF 50'400.00",
+   "normalized_value": "50400.00",
+   "confidence": 0.826,
+   "extraction_method": "label_value ('total hors tva')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    219,
+    1503,
+    390,
+    1532
+   ],
+   "raw_text": "A = TVA 8.1096",
+   "normalized_value": "8.1096",
+   "confidence": 0.346,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1175,
+    1737,
+    1832,
+    1777
+   ],
+   "raw_text": "TOTAL CHF 54'482.40",
+   "normalized_value": "54482.40",
+   "confidence": 0.849,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-f7729dab35fe.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 29
+   }
+  ],
+  "unassigned_segments": 40
+ },
+ "raw_ocr": {
+  "id": "doc-f7729dab35fe",
+  "file": "doc-f7729dab35fe.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Automatisme Perret SA Telephone 034 374 96 25",
+     "Eadmin@automatisme-perret ch",
+     "Rue du Nord 120",
+     "Site www automatisme-perret ch",
+     "1290 Versoix",
+     "Suisse",
+     "Elsinore Research AG",
+     "Ne FACTURE 0011/2024 Àlatt. de la comptabilité fournisseurs",
+     "Ne DE COMMANDE PO-878190 Austrasse 39",
+     "RÉF CLIENT 40.856 4052 Basel",
+     "À PAYER AVANT LE 20.11.2024 Suisse",
+     "Versoix, 21.10.2024",
+     "Facture",
+     "PRIX MONTANT",
+     "RÉF DÉSIGNATION QTÉ. U. TVA",
+     "UNITAIRE HT",
+     "AUT-325 Servomoteur 1,5 kW 48.00 pièce(s) 1'050.00 50'400.00",
+     "08.10.2024 Bon delivraison 20801 8",
+     "A = TVA 8.1096",
+     "detail TVA TOTAL HORS TVA CHF 50'400.00",
+     "TVA BASE IMPOSABLE MONTANT TVA",
+     "MONTANT TVA 4'082.40",
+     "8.1096 50'400.00 4*082.40",
+     "TOTAL CHF 54'482.40",
+     "COORDONNÉES BANCAIRES",
+     "RÉF. DE PAIEMENT: RF96 0678 6753 5063",
+     "Meilleures salutations",
+     "Automatisme Peret SA Rue duNord 120 129o Verson  Telephone 0343749625 Eadmin@automatisme perretch- Site mwautomatisme",
+     "perretch IDEChE507488.237 Focjuridique : Versoik"
+    ],
+    "words": [
+     {
+      "text": "Automatisme Perret SA",
+      "conf": 0.768,
+      "box": [
+       525,
+       215,
+       1009,
+       266
+      ]
+     },
+     {
+      "text": "Telephone 034 374 96 25",
+      "conf": 0.631,
+      "box": [
+       1525,
+       211,
+       1855,
+       249
+      ]
+     },
+     {
+      "text": "Eadmin@automatisme-perret ch",
+      "conf": 0.932,
+      "box": [
+       1408,
+       259,
+       1853,
+       296
+      ]
+     },
+     {
+      "text": "Rue du Nord 120",
+      "conf": 0.954,
+      "box": [
+       524,
+       284,
+       752,
+       320
+      ]
+     },
+     {
+      "text": "Site www automatisme-perret ch",
+      "conf": 0.81,
+      "box": [
+       1411,
+       306,
+       1854,
+       346
+      ]
+     },
+     {
+      "text": "1290 Versoix",
+      "conf": 0.977,
+      "box": [
+       524,
+       332,
+       697,
+       368
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       524,
+       380,
+       619,
+       416
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.758,
+      "box": [
+       1006,
+       517,
+       1337,
+       555
+      ]
+     },
+     {
+      "text": "Ne FACTURE",
+      "conf": 0.634,
+      "box": [
+       364,
+       554,
+       567,
+       592
+      ]
+     },
+     {
+      "text": "0011/2024",
+      "conf": 1.0,
+      "box": [
+       597,
+       552,
+       759,
+       596
+      ]
+     },
+     {
+      "text": "Àlatt. de la comptabilité fournisseurs",
+      "conf": 0.671,
+      "box": [
+       1007,
+       568,
+       1552,
+       619
+      ]
+     },
+     {
+      "text": "Ne DE COMMANDE",
+      "conf": 0.607,
+      "box": [
+       268,
+       616,
+       567,
+       654
+      ]
+     },
+     {
+      "text": "PO-878190",
+      "conf": 0.993,
+      "box": [
+       597,
+       618,
+       765,
+       654
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1008,
+       626,
+       1197,
+       666
+      ]
+     },
+     {
+      "text": "RÉF CLIENT",
+      "conf": 0.418,
+      "box": [
+       360,
+       675,
+       567,
+       715
+      ]
+     },
+     {
+      "text": "40.856",
+      "conf": 0.999,
+      "box": [
+       601,
+       681,
+       703,
+       714
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.938,
+      "box": [
+       1006,
+       682,
+       1170,
+       718
+      ]
+     },
+     {
+      "text": "À PAYER AVANT LE",
+      "conf": 0.588,
+      "box": [
+       259,
+       737,
+       567,
+       777
+      ]
+     },
+     {
+      "text": "20.11.2024",
+      "conf": 0.999,
+      "box": [
+       597,
+       739,
+       763,
+       777
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1006,
+       734,
+       1110,
+       772
+      ]
+     },
+     {
+      "text": "Versoix, 21.10.2024",
+      "conf": 0.801,
+      "box": [
+       1567,
+       905,
+       1855,
+       949
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.783,
+      "box": [
+       216,
+       1032,
+       439,
+       1092
+      ]
+     },
+     {
+      "text": "PRIX",
+      "conf": 0.998,
+      "box": [
+       1469,
+       1172,
+       1550,
+       1205
+      ]
+     },
+     {
+      "text": "MONTANT",
+      "conf": 0.999,
+      "box": [
+       1679,
+       1172,
+       1838,
+       1205
+      ]
+     },
+     {
+      "text": "RÉF",
+      "conf": 0.999,
+      "box": [
+       233,
+       1192,
+       311,
+       1237
+      ]
+     },
+     {
+      "text": "DÉSIGNATION",
+      "conf": 0.999,
+      "box": [
+       383,
+       1191,
+       605,
+       1242
+      ]
+     },
+     {
+      "text": "QTÉ.",
+      "conf": 0.935,
+      "box": [
+       1118,
+       1191,
+       1206,
+       1240
+      ]
+     },
+     {
+      "text": "U.",
+      "conf": 0.55,
+      "box": [
+       1223,
+       1198,
+       1263,
+       1234
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.982,
+      "box": [
+       1570,
+       1198,
+       1636,
+       1234
+      ]
+     },
+     {
+      "text": "UNITAIRE",
+      "conf": 0.999,
+      "box": [
+       1395,
+       1223,
+       1551,
+       1261
+      ]
+     },
+     {
+      "text": "HT",
+      "conf": 0.493,
+      "box": [
+       1787,
+       1225,
+       1839,
+       1261
+      ]
+     },
+     {
+      "text": "AUT-325",
+      "conf": 0.861,
+      "box": [
+       234,
+       1315,
+       366,
+       1353
+      ]
+     },
+     {
+      "text": "Servomoteur 1,5 kW",
+      "conf": 0.813,
+      "box": [
+       383,
+       1315,
+       686,
+       1355
+      ]
+     },
+     {
+      "text": "48.00",
+      "conf": 0.88,
+      "box": [
+       1114,
+       1317,
+       1204,
+       1353
+      ]
+     },
+     {
+      "text": "pièce(s)",
+      "conf": 0.993,
+      "box": [
+       1219,
+       1311,
+       1347,
+       1359
+      ]
+     },
+     {
+      "text": "1'050.00",
+      "conf": 0.962,
+      "box": [
+       1417,
+       1315,
+       1551,
+       1353
+      ]
+     },
+     {
+      "text": "50'400.00",
+      "conf": 0.938,
+      "box": [
+       1692,
+       1315,
+       1841,
+       1353
+      ]
+     },
+     {
+      "text": "08.10.2024",
+      "conf": 0.415,
+      "box": [
+       235,
+       1409,
+       367,
+       1438
+      ]
+     },
+     {
+      "text": "Bon delivraison 20801 8",
+      "conf": 0.546,
+      "box": [
+       377,
+       1407,
+       669,
+       1438
+      ]
+     },
+     {
+      "text": "A = TVA 8.1096",
+      "conf": 0.346,
+      "box": [
+       219,
+       1503,
+       390,
+       1532
+      ]
+     },
+     {
+      "text": "detail TVA",
+      "conf": 0.314,
+      "box": [
+       469,
+       1570,
+       635,
+       1608
+      ]
+     },
+     {
+      "text": "TOTAL HORS TVA",
+      "conf": 0.826,
+      "box": [
+       1175,
+       1584,
+       1430,
+       1624
+      ]
+     },
+     {
+      "text": "CHF 50'400.00",
+      "conf": 0.975,
+      "box": [
+       1616,
+       1586,
+       1832,
+       1624
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.889,
+      "box": [
+       516,
+       1635,
+       573,
+       1667
+      ]
+     },
+     {
+      "text": "BASE IMPOSABLE",
+      "conf": 0.936,
+      "box": [
+       604,
+       1634,
+       839,
+       1670
+      ]
+     },
+     {
+      "text": "MONTANT TVA",
+      "conf": 0.904,
+      "box": [
+       869,
+       1634,
+       1062,
+       1670
+      ]
+     },
+     {
+      "text": "MONTANT TVA",
+      "conf": 0.965,
+      "box": [
+       1175,
+       1657,
+       1394,
+       1693
+      ]
+     },
+     {
+      "text": "4'082.40",
+      "conf": 0.83,
+      "box": [
+       1701,
+       1655,
+       1832,
+       1693
+      ]
+     },
+     {
+      "text": "8.1096",
+      "conf": 0.746,
+      "box": [
+       489,
+       1693,
+       573,
+       1722
+      ]
+     },
+     {
+      "text": "50'400.00",
+      "conf": 0.937,
+      "box": [
+       713,
+       1693,
+       840,
+       1724
+      ]
+     },
+     {
+      "text": "4*082.40",
+      "conf": 0.611,
+      "box": [
+       952,
+       1693,
+       1061,
+       1724
+      ]
+     },
+     {
+      "text": "TOTAL",
+      "conf": 0.999,
+      "box": [
+       1175,
+       1737,
+       1293,
+       1777
+      ]
+     },
+     {
+      "text": "CHF 54'482.40",
+      "conf": 0.849,
+      "box": [
+       1577,
+       1737,
+       1832,
+       1777
+      ]
+     },
+     {
+      "text": "COORDONNÉES BANCAIRES",
+      "conf": 0.842,
+      "box": [
+       220,
+       1861,
+       676,
+       1903
+      ]
+     },
+     {
+      "text": "RÉF. DE PAIEMENT: RF96 0678 6753 5063",
+      "conf": 0.894,
+      "box": [
+       220,
+       1922,
+       845,
+       1962
+      ]
+     },
+     {
+      "text": "Meilleures salutations",
+      "conf": 0.985,
+      "box": [
+       220,
+       2018,
+       546,
+       2056
+      ]
+     },
+     {
+      "text": "Automatisme Peret SA",
+      "conf": 0.761,
+      "box": [
+       262,
+       2714,
+       522,
+       2740
+      ]
+     },
+     {
+      "text": "Rue duNord 120",
+      "conf": 0.533,
+      "box": [
+       530,
+       2714,
+       719,
+       2743
+      ]
+     },
+     {
+      "text": "129o Verson  Telephone 0343749625",
+      "conf": 0.43,
+      "box": [
+       726,
+       2714,
+       1153,
+       2743
+      ]
+     },
+     {
+      "text": "Eadmin@automatisme perretch- Site mwautomatisme",
+      "conf": 0.106,
+      "box": [
+       1160,
+       2711,
+       1804,
+       2743
+      ]
+     },
+     {
+      "text": "perretch IDEChE507488.237",
+      "conf": 0.299,
+      "box": [
+       726,
+       2746,
+       1087,
+       2777
+      ]
+     },
+     {
+      "text": "Focjuridique : Versoik",
+      "conf": 0.245,
+      "box": [
+       1096,
+       2746,
+       1345,
+       2777
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

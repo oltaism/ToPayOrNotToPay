@@ -1,0 +1,3739 @@
+{
+ "document": {
+  "id": "doc-a12796eb32ea",
+  "file": "doc-a12796eb32ea.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2448,
+     "height": 3265,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2449,
+     "height": 3266,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0014/2025",
+  "issue_date": "2025-06-17",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": "2025-06-17",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Logistique Dufour SARL",
+  "address": {
+   "street": "Rue Anatole France 129",
+   "postal_code": "69007",
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-277.813.921",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Service comptabilité",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "49681.75",
+   "tax_amount": "4024.22"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "49681.75",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "49681.75",
+  "total_including_tax": "53705.97",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Délai de paiement 20 jours.",
+  "iban": "FR7645979659295449783106697",
+  "bic": "GZJNFRGH",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Téléphone 03 95 31 83 00",
+   "page": 1,
+   "bbox": [
+    1673,
+    606,
+    2041,
+    651
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable jusqu'au",
+   "page": 1,
+   "bbox": [
+    436,
+    1054,
+    736,
+    1103
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous nous permettons de vous facturer :",
+   "page": 1,
+   "bbox": [
+    433,
+    1372,
+    1080,
+    1428
+   ]
+  },
+  {
+   "category": "other",
+   "text": "LOG-254 Stockage par emplacement de palette et",
+   "page": 1,
+   "bbox": [
+    512,
+    1761,
+    1316,
+    1830
+   ]
+  },
+  {
+   "category": "other",
+   "text": "16/06/2025 BL n LS-217256",
+   "page": 1,
+   "bbox": [
+    444,
+    1860,
+    810,
+    1897
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13/06/2025 BL n' LS-477917",
+   "page": 1,
+   "bbox": [
+    440,
+    2017,
+    809,
+    2060
+   ]
+  },
+  {
+   "category": "other",
+   "text": "LOG-254   Stockage par emplacement de palette et",
+   "page": 1,
+   "bbox": [
+    507,
+    2078,
+    1311,
+    2146
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13/06/2025 BL n' LS-419877",
+   "page": 1,
+   "bbox": [
+    440,
+    2175,
+    807,
+    2219
+   ]
+  },
+  {
+   "category": "other",
+   "text": "07/06/2025 BL n' LS-744364",
+   "page": 1,
+   "bbox": [
+    435,
+    2334,
+    806,
+    2378
+   ]
+  },
+  {
+   "category": "other",
+   "text": "LOG-448   Transport camion 40 t",
+   "page": 1,
+   "bbox": [
+    506,
+    2399,
+    1016,
+    2452
+   ]
+  },
+  {
+   "category": "other",
+   "text": "14/06/2025 BL n' LS-961331",
+   "page": 1,
+   "bbox": [
+    435,
+    2448,
+    800,
+    2489
+   ]
+  },
+  {
+   "category": "other",
+   "text": "LOG-448 Transport camion 40 t",
+   "page": 1,
+   "bbox": [
+    504,
+    2511,
+    1016,
+    2565
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17/06/2025 BL n' LS-328389",
+   "page": 1,
+   "bbox": [
+    435,
+    2561,
+    804,
+    2605
+   ]
+  },
+  {
+   "category": "other",
+   "text": "10/06/2025 BL n' LS-784787",
+   "page": 1,
+   "bbox": [
+    434,
+    2679,
+    802,
+    2720
+   ]
+  },
+  {
+   "category": "other",
+   "text": "10 LOG-448 Transport camion 40 t",
+   "page": 1,
+   "bbox": [
+    435,
+    2737,
+    1011,
+    2792
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Logistique Dufour SARL Web www logistique-dufourfr 129 Rue Anatole France 69007 Lyon - Téléphone 03 95 31 83 00 Courriel factures@logistique-dufourfr",
+   "page": 1,
+   "bbox": [
+    429,
+    2833,
+    1967,
+    2912
+   ]
+  },
+  {
+   "category": "other",
+   "text": "trois fois le taux dintérêt légal.",
+   "page": 1,
+   "bbox": [
+    1061,
+    2918,
+    1434,
+    2962
+   ]
+  },
+  {
+   "category": "other",
+   "text": "10/06/2025 BL n 15-417143",
+   "page": 2,
+   "bbox": [
+    393,
+    513,
+    764,
+    564
+   ]
+  },
+  {
+   "category": "other",
+   "text": "11 LOG-448 Transport camion 40t",
+   "page": 2,
+   "bbox": [
+    398,
+    566,
+    982,
+    630
+   ]
+  },
+  {
+   "category": "other",
+   "text": "11/06/2025 BL n\" LS-260816",
+   "page": 2,
+   "bbox": [
+    399,
+    629,
+    769,
+    678
+   ]
+  },
+  {
+   "category": "other",
+   "text": "12 LOG-448 Transport camion 40 t",
+   "page": 2,
+   "bbox": [
+    405,
+    682,
+    986,
+    745
+   ]
+  },
+  {
+   "category": "other",
+   "text": "07/06/2025 BL n' LS-248395",
+   "page": 2,
+   "bbox": [
+    404,
+    745,
+    774,
+    795
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13 LOG-448 Transport camion 40 t",
+   "page": 2,
+   "bbox": [
+    413,
+    799,
+    991,
+    860
+   ]
+  },
+  {
+   "category": "other",
+   "text": "07/06/2025 BL n' LS-947971",
+   "page": 2,
+   "bbox": [
+    412,
+    864,
+    778,
+    909
+   ]
+  },
+  {
+   "category": "other",
+   "text": "14 LOG-448 Transport camion 40 t",
+   "page": 2,
+   "bbox": [
+    419,
+    914,
+    996,
+    977
+   ]
+  },
+  {
+   "category": "other",
+   "text": "13/06/2025 BL n\" LS-275185",
+   "page": 2,
+   "bbox": [
+    419,
+    976,
+    787,
+    1025
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15 LOG-448 Transport camion 40 t",
+   "page": 2,
+   "bbox": [
+    423,
+    1032,
+    1001,
+    1092
+   ]
+  },
+  {
+   "category": "other",
+   "text": "06/06/2025 BL n' LS-195078",
+   "page": 2,
+   "bbox": [
+    426,
+    1094,
+    791,
+    1137
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "16 LOG-635 Livraison express",
+   "page": 2,
+   "bbox": [
+    430,
+    1155,
+    933,
+    1207
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17/06/2025 BL n' LS-270033",
+   "page": 2,
+   "bbox": [
+    430,
+    1208,
+    797,
+    1255
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "17 LOG-635 Livraison express",
+   "page": 2,
+   "bbox": [
+    436,
+    1269,
+    938,
+    1320
+   ]
+  },
+  {
+   "category": "other",
+   "text": "08/06/2025 BL n' LS-649914",
+   "page": 2,
+   "bbox": [
+    437,
+    1322,
+    805,
+    1369
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "18 LOG-635 Livraison express",
+   "page": 2,
+   "bbox": [
+    441,
+    1384,
+    945,
+    1434
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17/06/2025 BL n' LS-858823",
+   "page": 2,
+   "bbox": [
+    442,
+    1439,
+    809,
+    1484
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "19 LOG-635 Livraison express",
+   "page": 2,
+   "bbox": [
+    448,
+    1498,
+    951,
+    1551
+   ]
+  },
+  {
+   "category": "other",
+   "text": "17/06/2025 BL n\" LS-931207",
+   "page": 2,
+   "bbox": [
+    450,
+    1551,
+    815,
+    1598
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "20 LOG-635 Livraison express",
+   "page": 2,
+   "bbox": [
+    453,
+    1613,
+    956,
+    1664
+   ]
+  },
+  {
+   "category": "other",
+   "text": "15/06/2025 BL n' LS-887647",
+   "page": 2,
+   "bbox": [
+    455,
+    1668,
+    819,
+    1712
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "21 LOG-635 Livraison express",
+   "page": 2,
+   "bbox": [
+    458,
+    1728,
+    960,
+    1776
+   ]
+  },
+  {
+   "category": "other",
+   "text": "06/06/2025 BL n' LS-641833",
+   "page": 2,
+   "bbox": [
+    460,
+    1783,
+    827,
+    1826
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A = TVA 8,1 %",
+   "page": 2,
+   "bbox": [
+    450,
+    1864,
+    623,
+    1900
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Délai de paiement 20 jours.",
+   "page": 2,
+   "bbox": [
+    468,
+    2179,
+    911,
+    2228
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Logistique Dufour SARL 129 Rue Anatole France 69007 Lyon - Téléphone 03 95 31 83 00 SIRET 19390968606503 Courriel factures@logistique-dufour fr Pénalités de",
+   "page": 2,
+   "bbox": [
+    516,
+    2832,
+    2042,
+    2901
+   ]
+  },
+  {
+   "category": "other",
+   "text": "retard trois fois le taux dintérêt légal.",
+   "page": 2,
+   "bbox": [
+    1052,
+    2905,
+    1516,
+    2943
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Courriel factures@logistique-dufourfr"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 49681.75 + tax 49681.75 = 99363.50, the invoice shows 53705.97",
+    "candidates": [
+     "53705.97",
+     "99363.50"
+    ]
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country FR"
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 4024.22, the tax total shows 49681.75",
+    "candidates": [
+     "49681.75",
+     "4024.22"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1207,
+    803,
+    1565,
+    853
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.653,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1204,
+    850,
+    1515,
+    901
+   ],
+   "raw_text": "Service comptabilité",
+   "normalized_value": "Service comptabilité",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1205,
+    896,
+    1416,
+    940
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1205,
+    940,
+    1439,
+    984
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.957,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1205,
+    940,
+    1439,
+    984
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.957,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1205,
+    940,
+    1439,
+    984
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.957,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1205,
+    996,
+    1662,
+    1045
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.855,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    440,
+    790,
+    980,
+    843
+   ],
+   "raw_text": "Réf. facture 0014/2025",
+   "normalized_value": "0014/2025",
+   "confidence": 0.883,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    438,
+    842,
+    992,
+    898
+   ],
+   "raw_text": "Date de prestation 17/06/2025",
+   "normalized_value": "2025-06-17",
+   "confidence": 0.911,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    438,
+    842,
+    992,
+    898
+   ],
+   "raw_text": "Date de prestation 17/06/2025",
+   "normalized_value": "2025-06-17",
+   "confidence": 0.911,
+   "extraction_method": "label_value:date_dmy ('date de prestation')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1240,
+    418,
+    1849,
+    495
+   ],
+   "raw_text": "Logistique Dufour SARL",
+   "normalized_value": "Logistique Dufour SARL",
+   "confidence": 0.983,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1246,
+    483,
+    1590,
+    532
+   ],
+   "raw_text": "129 Rue Anatole France",
+   "normalized_value": "Rue Anatole France 129",
+   "confidence": 0.921,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1247,
+    525,
+    1442,
+    569
+   ],
+   "raw_text": "F-69007 Lyon",
+   "normalized_value": "69007",
+   "confidence": 0.915,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1247,
+    525,
+    1442,
+    569
+   ],
+   "raw_text": "F-69007 Lyon",
+   "normalized_value": "Lyon",
+   "confidence": 0.915,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    1246,
+    483,
+    1590,
+    532
+   ],
+   "raw_text": "129 Rue Anatole France",
+   "normalized_value": "FR",
+   "confidence": 0.921,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    831,
+    2877,
+    1949,
+    2946
+   ],
+   "raw_text": "CHE-277.813.921",
+   "normalized_value": "CHE-277.813.921",
+   "confidence": 0.602,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1351,
+    1954,
+    2037,
+    2015
+   ],
+   "raw_text": "TVA 8,1 % de 49 681,75 4 024,22",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "49681.75",
+    "tax_amount": "4024.22"
+   },
+   "confidence": 0.657,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    474,
+    2211,
+    1989,
+    2292
+   ],
+   "raw_text": "FR76 4597 9659 2954 4978 3106 697",
+   "normalized_value": "FR7645979659295449783106697",
+   "confidence": 0.658,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    468,
+    2179,
+    911,
+    2228
+   ],
+   "raw_text": "Délai de paiement 20 jours.",
+   "normalized_value": "Délai de paiement 20 jours.",
+   "confidence": 0.955,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    478,
+    2354,
+    727,
+    2402
+   ],
+   "raw_text": "BIC: GZJNFRGH",
+   "normalized_value": "GZJNFRGH",
+   "confidence": 0.997,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1352,
+    1895,
+    2037,
+    1950
+   ],
+   "raw_text": "Montant hors TVA 49 681,75 €",
+   "normalized_value": "49681.75",
+   "confidence": 0.886,
+   "extraction_method": "label_value ('montant hors tva')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1352,
+    1895,
+    2037,
+    1950
+   ],
+   "raw_text": "Montant hors TVA 49 681,75 €",
+   "normalized_value": "49681.75",
+   "confidence": 0.886,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1373,
+    2027,
+    2022,
+    2089
+   ],
+   "raw_text": "Montant total 53 705,97 €",
+   "normalized_value": "53705.97",
+   "confidence": 0.938,
+   "extraction_method": "label_value ('montant total')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-a12796eb32ea.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 46
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 44
+   }
+  ],
+  "unassigned_segments": 162
+ },
+ "raw_ocr": {
+  "id": "doc-a12796eb32ea",
+  "file": "doc-a12796eb32ea.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Logistique Dufour Logistique Dufour SARL",
+     "129 Rue Anatole France",
+     "F-69007 Lyon",
+     "Téléphone 03 95 31 83 00",
+     "Courriel factures@logistique-dufourfr",
+     "Web www logistique-dufourfr",
+     "Réf. facture 0014/2025 Elsinore Research AG",
+     "Date de prestation 17/06/2025 Service comptabilité",
+     "BL n' LS-253792 Austrasse 39",
+     "N' de commande 54746/15 CH-4052 Basel",
+     "Date 18/06/2025 Votre n' IDE: CHE-030.006.295",
+     "Payable jusqu'au 08/07/2025",
+     "Facture",
+     "Madame, Monsieur;",
+     "Nous nous permettons de vous facturer :",
+     "No Article Désignation",
+     "Qté PU TVA Total",
+     "1 LOG-164 Matériel d'emballage 200,00 pc 31,50",
+     "A 6300,00",
+     "13/06/2025 BL n' LS-585787",
+     "2 LOG-164 Matériel demballage",
+     "09/06/2025 12,00 pc 31,50 378,00",
+     "BL n\" LS-335847",
+     "Stockage par emplacement de palette et",
+     "3 LOG-254",
+     "mois 4,00 pc 23,00 A 92,00",
+     "16/06/2025 BL n LS-217256",
+     "4 LOG-254 Stockage par emplacement de palette et",
+     "6,00 pc 23,00 A 138,00",
+     "mois",
+     "13/06/2025 BL n' LS-477917",
+     "5 LOG-254   Stockage par emplacement de palette et 1000,00 pc 23,00 A 23 000,00",
+     "mois",
+     "13/06/2025 BL n' LS-419877",
+     "6 LOG-254 Stockage par emplacement de palette et",
+     "mois 10,00 pC 23,00 A 230,00",
+     "07/06/2025 BL n' LS-744364",
+     "7 LOG-448   Transport camion 40 t",
+     "14/06/2025 46,50 km 3,50 A 162,75",
+     "BL n' LS-961331",
+     "8 LOG-448 Transport camion 40 t",
+     "17/06/2025 BL n' LS-328389 8,00 km 3,50 A 28,00",
+     "9 LOG-448   Transport camion 40 t",
+     "10/06/2025 BL n' LS-784787 12,50 km 3,50 43,7 75",
+     "10 LOG-448 Transport camion 40 t",
+     "75,00 km 3,50 A 262,50",
+     "Logistique Dufour SARL 129 Rue Anatole France 69007 Lyon - Téléphone 03 95 31",
+     "Web www logistique-dufourfr IDE suisse: CHE-277.813.921 83 00 Courriel factures@logistique-dufourfr",
+     "retard trois fois le taux dintérêt légal. N\" TVA FR15474176450 - SIRET 19390968606503 Pénalités de"
+    ],
+    "words": [
+     {
+      "text": "Logistique Dufour",
+      "conf": 1.0,
+      "box": [
+       521,
+       431,
+       1029,
+       521
+      ]
+     },
+     {
+      "text": "Logistique Dufour SARL",
+      "conf": 0.983,
+      "box": [
+       1240,
+       418,
+       1849,
+       495
+      ]
+     },
+     {
+      "text": "129 Rue Anatole France",
+      "conf": 0.921,
+      "box": [
+       1246,
+       483,
+       1590,
+       532
+      ]
+     },
+     {
+      "text": "F-69007 Lyon",
+      "conf": 0.915,
+      "box": [
+       1247,
+       525,
+       1442,
+       569
+      ]
+     },
+     {
+      "text": "Téléphone 03 95 31 83 00",
+      "conf": 0.751,
+      "box": [
+       1673,
+       606,
+       2041,
+       651
+      ]
+     },
+     {
+      "text": "Courriel factures@logistique-dufourfr",
+      "conf": 0.82,
+      "box": [
+       1495,
+       641,
+       2040,
+       693
+      ]
+     },
+     {
+      "text": "Web www logistique-dufourfr",
+      "conf": 0.96,
+      "box": [
+       1612,
+       688,
+       2039,
+       730
+      ]
+     },
+     {
+      "text": "Réf. facture",
+      "conf": 0.883,
+      "box": [
+       440,
+       790,
+       649,
+       832
+      ]
+     },
+     {
+      "text": "0014/2025",
+      "conf": 0.987,
+      "box": [
+       805,
+       798,
+       980,
+       843
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.653,
+      "box": [
+       1207,
+       803,
+       1565,
+       853
+      ]
+     },
+     {
+      "text": "Date de prestation",
+      "conf": 0.911,
+      "box": [
+       438,
+       842,
+       772,
+       892
+      ]
+     },
+     {
+      "text": "17/06/2025",
+      "conf": 1.0,
+      "box": [
+       803,
+       849,
+       992,
+       898
+      ]
+     },
+     {
+      "text": "Service comptabilité",
+      "conf": 0.999,
+      "box": [
+       1204,
+       850,
+       1515,
+       901
+      ]
+     },
+     {
+      "text": "BL n'",
+      "conf": 0.653,
+      "box": [
+       440,
+       897,
+       538,
+       936
+      ]
+     },
+     {
+      "text": "LS-253792",
+      "conf": 0.809,
+      "box": [
+       801,
+       902,
+       974,
+       951
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1205,
+       896,
+       1416,
+       940
+      ]
+     },
+     {
+      "text": "N' de commande",
+      "conf": 0.908,
+      "box": [
+       440,
+       948,
+       745,
+       993
+      ]
+     },
+     {
+      "text": "54746/15",
+      "conf": 1.0,
+      "box": [
+       802,
+       957,
+       960,
+       1002
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.957,
+      "box": [
+       1205,
+       940,
+       1439,
+       984
+      ]
+     },
+     {
+      "text": "Date",
+      "conf": 1.0,
+      "box": [
+       437,
+       1003,
+       527,
+       1042
+      ]
+     },
+     {
+      "text": "18/06/2025",
+      "conf": 1.0,
+      "box": [
+       802,
+       1010,
+       988,
+       1055
+      ]
+     },
+     {
+      "text": "Votre n' IDE: CHE-030.006.295",
+      "conf": 0.855,
+      "box": [
+       1205,
+       996,
+       1662,
+       1045
+      ]
+     },
+     {
+      "text": "Payable jusqu'au",
+      "conf": 1.0,
+      "box": [
+       436,
+       1054,
+       736,
+       1103
+      ]
+     },
+     {
+      "text": "08/07/2025",
+      "conf": 0.988,
+      "box": [
+       798,
+       1061,
+       989,
+       1109
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.824,
+      "box": [
+       430,
+       1181,
+       687,
+       1262
+      ]
+     },
+     {
+      "text": "Madame, Monsieur;",
+      "conf": 0.674,
+      "box": [
+       436,
+       1297,
+       750,
+       1349
+      ]
+     },
+     {
+      "text": "Nous nous permettons de vous facturer :",
+      "conf": 0.841,
+      "box": [
+       433,
+       1372,
+       1080,
+       1428
+      ]
+     },
+     {
+      "text": "No",
+      "conf": 0.496,
+      "box": [
+       449,
+       1462,
+       497,
+       1494
+      ]
+     },
+     {
+      "text": "Article",
+      "conf": 1.0,
+      "box": [
+       517,
+       1464,
+       635,
+       1505
+      ]
+     },
+     {
+      "text": "Désignation",
+      "conf": 1.0,
+      "box": [
+       678,
+       1463,
+       890,
+       1520
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 0.998,
+      "box": [
+       1507,
+       1489,
+       1579,
+       1528
+      ]
+     },
+     {
+      "text": "PU",
+      "conf": 0.99,
+      "box": [
+       1642,
+       1494,
+       1712,
+       1531
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 0.999,
+      "box": [
+       1732,
+       1497,
+       1809,
+       1533
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1920,
+       1499,
+       2011,
+       1541
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       453,
+       1537,
+       467,
+       1562
+      ]
+     },
+     {
+      "text": "LOG-164",
+      "conf": 0.866,
+      "box": [
+       516,
+       1531,
+       662,
+       1575
+      ]
+     },
+     {
+      "text": "Matériel d'emballage",
+      "conf": 0.929,
+      "box": [
+       678,
+       1532,
+       1019,
+       1594
+      ]
+     },
+     {
+      "text": "200,00 pc",
+      "conf": 0.957,
+      "box": [
+       1409,
+       1555,
+       1585,
+       1603
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.999,
+      "box": [
+       1612,
+       1561,
+       1712,
+       1602
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.996,
+      "box": [
+       1778,
+       1569,
+       1803,
+       1599
+      ]
+     },
+     {
+      "text": "6300,00",
+      "conf": 0.994,
+      "box": [
+       1849,
+       1568,
+       2008,
+       1610
+      ]
+     },
+     {
+      "text": "13/06/2025",
+      "conf": 1.0,
+      "box": [
+       447,
+       1587,
+       593,
+       1619
+      ]
+     },
+     {
+      "text": "BL n' LS-585787",
+      "conf": 0.558,
+      "box": [
+       607,
+       1592,
+       813,
+       1624
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       447,
+       1648,
+       471,
+       1680
+      ]
+     },
+     {
+      "text": "LOG-164",
+      "conf": 0.662,
+      "box": [
+       514,
+       1646,
+       659,
+       1690
+      ]
+     },
+     {
+      "text": "Matériel demballage",
+      "conf": 0.968,
+      "box": [
+       675,
+       1646,
+       1017,
+       1709
+      ]
+     },
+     {
+      "text": "12,00 pc",
+      "conf": 0.752,
+      "box": [
+       1438,
+       1673,
+       1579,
+       1715
+      ]
+     },
+     {
+      "text": "31,50",
+      "conf": 0.983,
+      "box": [
+       1609,
+       1678,
+       1709,
+       1717
+      ]
+     },
+     {
+      "text": "378,00",
+      "conf": 0.924,
+      "box": [
+       1880,
+       1683,
+       2005,
+       1725
+      ]
+     },
+     {
+      "text": "09/06/2025",
+      "conf": 1.0,
+      "box": [
+       442,
+       1698,
+       595,
+       1736
+      ]
+     },
+     {
+      "text": "BL n\" LS-335847",
+      "conf": 0.392,
+      "box": [
+       607,
+       1707,
+       813,
+       1739
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       444,
+       1763,
+       471,
+       1795
+      ]
+     },
+     {
+      "text": "LOG-254",
+      "conf": 0.994,
+      "box": [
+       512,
+       1765,
+       656,
+       1801
+      ]
+     },
+     {
+      "text": "Stockage par emplacement de palette et",
+      "conf": 0.936,
+      "box": [
+       670,
+       1761,
+       1316,
+       1830
+      ]
+     },
+     {
+      "text": "4,00 pc",
+      "conf": 0.661,
+      "box": [
+       1453,
+       1788,
+       1579,
+       1829
+      ]
+     },
+     {
+      "text": "23,00",
+      "conf": 0.99,
+      "box": [
+       1601,
+       1790,
+       1707,
+       1832
+      ]
+     },
+     {
+      "text": "mois",
+      "conf": 1.0,
+      "box": [
+       678,
+       1813,
+       760,
+       1850
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.997,
+      "box": [
+       1777,
+       1802,
+       1797,
+       1830
+      ]
+     },
+     {
+      "text": "92,00",
+      "conf": 0.85,
+      "box": [
+       1897,
+       1800,
+       2003,
+       1842
+      ]
+     },
+     {
+      "text": "16/06/2025",
+      "conf": 0.864,
+      "box": [
+       444,
+       1860,
+       591,
+       1892
+      ]
+     },
+     {
+      "text": "BL n LS-217256",
+      "conf": 0.913,
+      "box": [
+       605,
+       1865,
+       810,
+       1897
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       448,
+       1927,
+       467,
+       1952
+      ]
+     },
+     {
+      "text": "LOG-254",
+      "conf": 1.0,
+      "box": [
+       512,
+       1923,
+       656,
+       1962
+      ]
+     },
+     {
+      "text": "Stockage par emplacement de palette et",
+      "conf": 0.804,
+      "box": [
+       668,
+       1918,
+       1313,
+       1985
+      ]
+     },
+     {
+      "text": "6,00 pc",
+      "conf": 0.985,
+      "box": [
+       1448,
+       1948,
+       1577,
+       1990
+      ]
+     },
+     {
+      "text": "23,00",
+      "conf": 0.98,
+      "box": [
+       1599,
+       1951,
+       1704,
+       1993
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.996,
+      "box": [
+       1771,
+       1960,
+       1795,
+       1989
+      ]
+     },
+     {
+      "text": "mois",
+      "conf": 1.0,
+      "box": [
+       676,
+       1975,
+       757,
+       2007
+      ]
+     },
+     {
+      "text": "138,00",
+      "conf": 0.998,
+      "box": [
+       1872,
+       1956,
+       2003,
+       2007
+      ]
+     },
+     {
+      "text": "13/06/2025",
+      "conf": 1.0,
+      "box": [
+       440,
+       2017,
+       592,
+       2054
+      ]
+     },
+     {
+      "text": "BL n' LS-477917",
+      "conf": 0.648,
+      "box": [
+       601,
+       2022,
+       809,
+       2060
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       441,
+       2080,
+       466,
+       2114
+      ]
+     },
+     {
+      "text": "LOG-254   Stockage par emplacement de palette et",
+      "conf": 0.803,
+      "box": [
+       507,
+       2078,
+       1311,
+       2146
+      ]
+     },
+     {
+      "text": "1000,00 pc",
+      "conf": 0.911,
+      "box": [
+       1372,
+       2101,
+       1575,
+       2149
+      ]
+     },
+     {
+      "text": "23,00",
+      "conf": 0.987,
+      "box": [
+       1596,
+       2109,
+       1702,
+       2151
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1768,
+       2118,
+       1793,
+       2147
+      ]
+     },
+     {
+      "text": "mois",
+      "conf": 1.0,
+      "box": [
+       673,
+       2132,
+       755,
+       2169
+      ]
+     },
+     {
+      "text": "23 000,00",
+      "conf": 0.951,
+      "box": [
+       1817,
+       2115,
+       1998,
+       2160
+      ]
+     },
+     {
+      "text": "13/06/2025",
+      "conf": 1.0,
+      "box": [
+       440,
+       2175,
+       590,
+       2213
+      ]
+     },
+     {
+      "text": "BL n' LS-419877",
+      "conf": 0.644,
+      "box": [
+       599,
+       2182,
+       807,
+       2219
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       439,
+       2240,
+       466,
+       2272
+      ]
+     },
+     {
+      "text": "LOG-254",
+      "conf": 0.923,
+      "box": [
+       506,
+       2238,
+       651,
+       2280
+      ]
+     },
+     {
+      "text": "Stockage par emplacement de palette et",
+      "conf": 0.847,
+      "box": [
+       666,
+       2239,
+       1308,
+       2304
+      ]
+     },
+     {
+      "text": "10,00",
+      "conf": 0.946,
+      "box": [
+       1425,
+       2265,
+       1528,
+       2307
+      ]
+     },
+     {
+      "text": "mois",
+      "conf": 1.0,
+      "box": [
+       670,
+       2290,
+       753,
+       2327
+      ]
+     },
+     {
+      "text": "pC",
+      "conf": 0.715,
+      "box": [
+       1523,
+       2276,
+       1568,
+       2306
+      ]
+     },
+     {
+      "text": "23,00",
+      "conf": 0.742,
+      "box": [
+       1594,
+       2270,
+       1699,
+       2312
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1763,
+       2276,
+       1790,
+       2308
+      ]
+     },
+     {
+      "text": "230,00",
+      "conf": 0.929,
+      "box": [
+       1862,
+       2275,
+       1997,
+       2323
+      ]
+     },
+     {
+      "text": "07/06/2025",
+      "conf": 1.0,
+      "box": [
+       435,
+       2334,
+       588,
+       2373
+      ]
+     },
+     {
+      "text": "BL n' LS-744364",
+      "conf": 0.796,
+      "box": [
+       599,
+       2341,
+       806,
+       2378
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.693,
+      "box": [
+       442,
+       2402,
+       460,
+       2427
+      ]
+     },
+     {
+      "text": "LOG-448   Transport camion 40 t",
+      "conf": 0.977,
+      "box": [
+       506,
+       2399,
+       1016,
+       2452
+      ]
+     },
+     {
+      "text": "14/06/2025",
+      "conf": 0.976,
+      "box": [
+       435,
+       2448,
+       587,
+       2486
+      ]
+     },
+     {
+      "text": "BL",
+      "conf": 0.997,
+      "box": [
+       597,
+       2455,
+       637,
+       2484
+      ]
+     },
+     {
+      "text": "46,50 km",
+      "conf": 0.904,
+      "box": [
+       1410,
+       2423,
+       1569,
+       2467
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 0.989,
+      "box": [
+       1612,
+       2431,
+       1694,
+       2470
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1761,
+       2437,
+       1788,
+       2469
+      ]
+     },
+     {
+      "text": "162,75",
+      "conf": 0.742,
+      "box": [
+       1870,
+       2434,
+       1992,
+       2482
+      ]
+     },
+     {
+      "text": "n' LS-961331",
+      "conf": 0.831,
+      "box": [
+       635,
+       2457,
+       800,
+       2489
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       436,
+       2513,
+       463,
+       2545
+      ]
+     },
+     {
+      "text": "LOG-448",
+      "conf": 0.998,
+      "box": [
+       504,
+       2511,
+       646,
+       2552
+      ]
+     },
+     {
+      "text": "Transport camion 40 t",
+      "conf": 0.709,
+      "box": [
+       663,
+       2516,
+       1016,
+       2565
+      ]
+     },
+     {
+      "text": "17/06/2025",
+      "conf": 1.0,
+      "box": [
+       435,
+       2561,
+       585,
+       2599
+      ]
+     },
+     {
+      "text": "8,00 km",
+      "conf": 0.944,
+      "box": [
+       1428,
+       2538,
+       1564,
+       2580
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 1.0,
+      "box": [
+       1609,
+       2543,
+       1694,
+       2585
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.997,
+      "box": [
+       1761,
+       2554,
+       1785,
+       2581
+      ]
+     },
+     {
+      "text": "28,00",
+      "conf": 0.996,
+      "box": [
+       1882,
+       2551,
+       1988,
+       2592
+      ]
+     },
+     {
+      "text": "BL n' LS-328389",
+      "conf": 0.611,
+      "box": [
+       594,
+       2568,
+       804,
+       2605
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 1.0,
+      "box": [
+       434,
+       2626,
+       461,
+       2658
+      ]
+     },
+     {
+      "text": "LOG-448   Transport camion 40 t",
+      "conf": 0.774,
+      "box": [
+       503,
+       2626,
+       1014,
+       2679
+      ]
+     },
+     {
+      "text": "12,50 km",
+      "conf": 0.71,
+      "box": [
+       1410,
+       2653,
+       1562,
+       2692
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 0.596,
+      "box": [
+       1609,
+       2658,
+       1692,
+       2700
+      ]
+     },
+     {
+      "text": "75",
+      "conf": 1.0,
+      "box": [
+       1936,
+       2668,
+       1985,
+       2707
+      ]
+     },
+     {
+      "text": "10/06/2025",
+      "conf": 1.0,
+      "box": [
+       434,
+       2679,
+       581,
+       2711
+      ]
+     },
+     {
+      "text": "BL n' LS-784787",
+      "conf": 0.715,
+      "box": [
+       594,
+       2681,
+       802,
+       2720
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.999,
+      "box": [
+       435,
+       2737,
+       480,
+       2773
+      ]
+     },
+     {
+      "text": "LOG-448",
+      "conf": 1.0,
+      "box": [
+       501,
+       2738,
+       644,
+       2779
+      ]
+     },
+     {
+      "text": "Transport camion 40 t",
+      "conf": 0.614,
+      "box": [
+       660,
+       2743,
+       1011,
+       2792
+      ]
+     },
+     {
+      "text": "75,00 km",
+      "conf": 0.998,
+      "box": [
+       1405,
+       2765,
+       1562,
+       2807
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 1.0,
+      "box": [
+       1607,
+       2773,
+       1689,
+       2812
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1759,
+       2782,
+       1779,
+       2810
+      ]
+     },
+     {
+      "text": "262,50",
+      "conf": 0.996,
+      "box": [
+       1859,
+       2780,
+       1985,
+       2822
+      ]
+     },
+     {
+      "text": "Logistique Dufour SARL",
+      "conf": 0.951,
+      "box": [
+       429,
+       2833,
+       719,
+       2871
+      ]
+     },
+     {
+      "text": "129 Rue Anatole France",
+      "conf": 0.785,
+      "box": [
+       731,
+       2841,
+       1020,
+       2886
+      ]
+     },
+     {
+      "text": "69007 Lyon - Téléphone 03 95 31",
+      "conf": 0.808,
+      "box": [
+       1030,
+       2852,
+       1424,
+       2894
+      ]
+     },
+     {
+      "text": "Web www logistique-dufourfr",
+      "conf": 0.78,
+      "box": [
+       463,
+       2867,
+       824,
+       2910
+      ]
+     },
+     {
+      "text": "IDE suisse: CHE-277.813.921",
+      "conf": 0.751,
+      "box": [
+       831,
+       2877,
+       1190,
+       2920
+      ]
+     },
+     {
+      "text": "83 00",
+      "conf": 0.561,
+      "box": [
+       1421,
+       2865,
+       1497,
+       2895
+      ]
+     },
+     {
+      "text": "Courriel",
+      "conf": 0.997,
+      "box": [
+       1508,
+       2868,
+       1612,
+       2898
+      ]
+     },
+     {
+      "text": "factures@logistique-dufourfr",
+      "conf": 0.997,
+      "box": [
+       1606,
+       2867,
+       1967,
+       2912
+      ]
+     },
+     {
+      "text": "N\" TVA FR15474176450 - SIRET 19390968606503",
+      "conf": 0.602,
+      "box": [
+       1202,
+       2889,
+       1785,
+       2940
+      ]
+     },
+     {
+      "text": "retard",
+      "conf": 0.705,
+      "box": [
+       970,
+       2916,
+       1050,
+       2946
+      ]
+     },
+     {
+      "text": "trois fois le taux dintérêt légal.",
+      "conf": 0.875,
+      "box": [
+       1061,
+       2918,
+       1434,
+       2962
+      ]
+     },
+     {
+      "text": "Pénalités de",
+      "conf": 0.899,
+      "box": [
+       1792,
+       2907,
+       1949,
+       2943
+      ]
+     },
+     {
+      "text": "43,7",
+      "conf": 0.649,
+      "box": [
+       1881,
+       2662,
+       1950,
+       2709
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Qté. PU. TVA Total",
+     "N? Article Désignation",
+     "10/06/2025 BL n 15-417143 38,00 km 3,50 A 133,00",
+     "11 LOG-448 Transport camion 40t",
+     "11/06/2025 BL n\" LS-260816 24,00 km 3,50 A 84,00",
+     "12 LOG-448 Transport camion 40 t",
+     "07/06/2025 BL n' LS-248395 3,50 28,00",
+     "8,00 km",
+     "13 LOG-448 Transport camion 40 t",
+     "07/06/2025 BL n' LS-947971 3,50 43,75",
+     "LOG-448 Transport camion 40 t 12,50 km",
+     "14",
+     "13/06/2025 BL n\" LS-275185 3,50 518,00",
+     "Transport camion 40 t 148,00 km",
+     "15 LOG-448",
+     "06/06/2025 BL n' LS-195078 7 200,00",
+     "120,00 pc 60,00",
+     "16 LOG-635 Livraison express",
+     "17/06/2025 BL n' LS-270033 60,00 A 3600,00",
+     "60,00 pc",
+     "17 LOG-635 Livraison express",
+     "08/06/2025 BL n' LS-649914 60,00",
+     "1,00 pc 60,00 A",
+     "18 LOG-635 Livraison express",
+     "17/06/2025 BL n' LS-858823 7 200,00",
+     "120,00 pc 60,00 A",
+     "19 LOG-635 Livraison express",
+     "17/06/2025 BL n\" LS-931207 120,00",
+     "2,00 pc 60,00 A",
+     "20 LOG-635 Livraison express",
+     "15/06/2025 BL n' LS-887647",
+     "1,00 pc 60,00 A 60,00",
+     "21 LOG-635 Livraison express",
+     "06/06/2025 BL n' LS-641833",
+     "A = TVA 8,1 %",
+     "Montant hors TVA 49 681,75 €",
+     "TVA 8,1 % de 49 681,75 4 024,22",
+     "Montant total 53 705,97 €",
+     "Délai de paiement 20 jours.",
+     "Veuillez régler 53 705,97 € avant le 08/07/2025 sur le compte FR76 4597 9659 2954 4978 3106 697.",
+     "Coordonnées de paiement",
+     "BIC: GZJNFRGH",
+     "Cordialement",
+     "Logistique Dufour SARL 129 Rue Anatole France 69007 Lyon - Téléphone 03 95 31 83 00 Courriel factures@logistique-dufour fr",
+     "Web www_logistique-dufourfr - IDE suisse: CHE-277.813.921 Ne TVA FR15474176450 SIRET 19390968606503 Pénalités de",
+     "retard trois fois le taux dintérêt légal."
+    ],
+    "words": [
+     {
+      "text": "Qté.",
+      "conf": 0.95,
+      "box": [
+       1452,
+       419,
+       1535,
+       462
+      ]
+     },
+     {
+      "text": "PU.",
+      "conf": 0.438,
+      "box": [
+       1592,
+       415,
+       1659,
+       454
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       1680,
+       409,
+       1762,
+       453
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1872,
+       400,
+       1965,
+       442
+      ]
+     },
+     {
+      "text": "N?",
+      "conf": 0.344,
+      "box": [
+       392,
+       471,
+       442,
+       508
+      ]
+     },
+     {
+      "text": "Article",
+      "conf": 0.987,
+      "box": [
+       461,
+       466,
+       579,
+       508
+      ]
+     },
+     {
+      "text": "Désignation",
+      "conf": 1.0,
+      "box": [
+       620,
+       453,
+       834,
+       509
+      ]
+     },
+     {
+      "text": "10/06/2025",
+      "conf": 0.774,
+      "box": [
+       393,
+       521,
+       545,
+       564
+      ]
+     },
+     {
+      "text": "BL n 15-417143",
+      "conf": 0.608,
+      "box": [
+       555,
+       513,
+       764,
+       554
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 0.554,
+      "box": [
+       1582,
+       535,
+       1667,
+       577
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1736,
+       533,
+       1760,
+       566
+      ]
+     },
+     {
+      "text": "133,00",
+      "conf": 0.864,
+      "box": [
+       1844,
+       522,
+       1968,
+       564
+      ]
+     },
+     {
+      "text": "38,00 km",
+      "conf": 0.972,
+      "box": [
+       1375,
+       543,
+       1539,
+       587
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 1.0,
+      "box": [
+       398,
+       595,
+       438,
+       624
+      ]
+     },
+     {
+      "text": "LOG-448",
+      "conf": 0.561,
+      "box": [
+       464,
+       580,
+       612,
+       630
+      ]
+     },
+     {
+      "text": "Transport camion 40t",
+      "conf": 0.973,
+      "box": [
+       625,
+       566,
+       982,
+       627
+      ]
+     },
+     {
+      "text": "11/06/2025",
+      "conf": 1.0,
+      "box": [
+       399,
+       639,
+       550,
+       678
+      ]
+     },
+     {
+      "text": "BL n\" LS-260816",
+      "conf": 0.709,
+      "box": [
+       561,
+       629,
+       769,
+       671
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.997,
+      "box": [
+       1738,
+       651,
+       1765,
+       683
+      ]
+     },
+     {
+      "text": "84,00",
+      "conf": 0.965,
+      "box": [
+       1865,
+       640,
+       1973,
+       681
+      ]
+     },
+     {
+      "text": "24,00 km",
+      "conf": 0.963,
+      "box": [
+       1380,
+       660,
+       1542,
+       702
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 0.846,
+      "box": [
+       1587,
+       652,
+       1672,
+       694
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       405,
+       706,
+       452,
+       745
+      ]
+     },
+     {
+      "text": "LOG-448",
+      "conf": 0.996,
+      "box": [
+       471,
+       697,
+       620,
+       745
+      ]
+     },
+     {
+      "text": "Transport camion 40 t",
+      "conf": 0.835,
+      "box": [
+       633,
+       682,
+       986,
+       738
+      ]
+     },
+     {
+      "text": "07/06/2025",
+      "conf": 1.0,
+      "box": [
+       404,
+       754,
+       557,
+       795
+      ]
+     },
+     {
+      "text": "BL n' LS-248395",
+      "conf": 0.746,
+      "box": [
+       566,
+       745,
+       774,
+       786
+      ]
+     },
+     {
+      "text": "28,00",
+      "conf": 0.999,
+      "box": [
+       1870,
+       757,
+       1978,
+       799
+      ]
+     },
+     {
+      "text": "8,00 km",
+      "conf": 0.641,
+      "box": [
+       1405,
+       778,
+       1547,
+       819
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 0.847,
+      "box": [
+       1592,
+       770,
+       1677,
+       812
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       413,
+       823,
+       459,
+       860
+      ]
+     },
+     {
+      "text": "LOG-448",
+      "conf": 0.954,
+      "box": [
+       478,
+       814,
+       621,
+       857
+      ]
+     },
+     {
+      "text": "Transport camion 40 t",
+      "conf": 0.969,
+      "box": [
+       638,
+       799,
+       991,
+       855
+      ]
+     },
+     {
+      "text": "07/06/2025",
+      "conf": 0.865,
+      "box": [
+       412,
+       870,
+       562,
+       909
+      ]
+     },
+     {
+      "text": "BL n' LS-947971",
+      "conf": 0.604,
+      "box": [
+       573,
+       864,
+       778,
+       901
+      ]
+     },
+     {
+      "text": "43,75",
+      "conf": 1.0,
+      "box": [
+       1880,
+       875,
+       1983,
+       916
+      ]
+     },
+     {
+      "text": "12,50 km",
+      "conf": 0.922,
+      "box": [
+       1398,
+       895,
+       1552,
+       937
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 0.898,
+      "box": [
+       1597,
+       887,
+       1682,
+       929
+      ]
+     },
+     {
+      "text": "14",
+      "conf": 1.0,
+      "box": [
+       419,
+       939,
+       461,
+       971
+      ]
+     },
+     {
+      "text": "LOG-448",
+      "conf": 0.999,
+      "box": [
+       482,
+       928,
+       630,
+       977
+      ]
+     },
+     {
+      "text": "Transport camion 40 t",
+      "conf": 0.87,
+      "box": [
+       643,
+       914,
+       996,
+       970
+      ]
+     },
+     {
+      "text": "13/06/2025",
+      "conf": 1.0,
+      "box": [
+       419,
+       985,
+       568,
+       1025
+      ]
+     },
+     {
+      "text": "BL n\" LS-275185",
+      "conf": 0.737,
+      "box": [
+       578,
+       976,
+       787,
+       1016
+      ]
+     },
+     {
+      "text": "148,00 km",
+      "conf": 0.988,
+      "box": [
+       1377,
+       1012,
+       1557,
+       1054
+      ]
+     },
+     {
+      "text": "3,50",
+      "conf": 0.989,
+      "box": [
+       1602,
+       1005,
+       1684,
+       1046
+      ]
+     },
+     {
+      "text": "518,00",
+      "conf": 0.948,
+      "box": [
+       1862,
+       994,
+       1986,
+       1036
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 1.0,
+      "box": [
+       423,
+       1053,
+       470,
+       1092
+      ]
+     },
+     {
+      "text": "LOG-448",
+      "conf": 0.796,
+      "box": [
+       490,
+       1046,
+       635,
+       1088
+      ]
+     },
+     {
+      "text": "Transport camion 40 t",
+      "conf": 0.605,
+      "box": [
+       651,
+       1032,
+       1001,
+       1085
+      ]
+     },
+     {
+      "text": "06/06/2025",
+      "conf": 1.0,
+      "box": [
+       426,
+       1105,
+       573,
+       1137
+      ]
+     },
+     {
+      "text": "BL n' LS-195078",
+      "conf": 0.603,
+      "box": [
+       586,
+       1094,
+       791,
+       1133
+      ]
+     },
+     {
+      "text": "120,00 pc",
+      "conf": 0.808,
+      "box": [
+       1395,
+       1127,
+       1565,
+       1169
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.71,
+      "box": [
+       1582,
+       1122,
+       1690,
+       1164
+      ]
+     },
+     {
+      "text": "7 200,00",
+      "conf": 0.848,
+      "box": [
+       1832,
+       1109,
+       1991,
+       1154
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       430,
+       1168,
+       477,
+       1207
+      ]
+     },
+     {
+      "text": "LOG-635",
+      "conf": 0.989,
+      "box": [
+       497,
+       1163,
+       641,
+       1202
+      ]
+     },
+     {
+      "text": "Livraison express",
+      "conf": 0.867,
+      "box": [
+       657,
+       1155,
+       933,
+       1197
+      ]
+     },
+     {
+      "text": "17/06/2025",
+      "conf": 1.0,
+      "box": [
+       430,
+       1216,
+       580,
+       1255
+      ]
+     },
+     {
+      "text": "BL n' LS-270033",
+      "conf": 0.685,
+      "box": [
+       591,
+       1208,
+       797,
+       1248
+      ]
+     },
+     {
+      "text": "60,00 pc",
+      "conf": 0.605,
+      "box": [
+       1416,
+       1245,
+       1570,
+       1286
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.881,
+      "box": [
+       1587,
+       1237,
+       1695,
+       1281
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1764,
+       1235,
+       1788,
+       1267
+      ]
+     },
+     {
+      "text": "3600,00",
+      "conf": 0.678,
+      "box": [
+       1832,
+       1224,
+       1998,
+       1273
+      ]
+     },
+     {
+      "text": "17",
+      "conf": 1.0,
+      "box": [
+       436,
+       1283,
+       480,
+       1320
+      ]
+     },
+     {
+      "text": "LOG-635",
+      "conf": 0.642,
+      "box": [
+       504,
+       1278,
+       648,
+       1317
+      ]
+     },
+     {
+      "text": "Livraison express",
+      "conf": 0.98,
+      "box": [
+       664,
+       1269,
+       938,
+       1312
+      ]
+     },
+     {
+      "text": "08/06/2025",
+      "conf": 0.806,
+      "box": [
+       437,
+       1331,
+       588,
+       1369
+      ]
+     },
+     {
+      "text": "BL n' LS-649914",
+      "conf": 0.409,
+      "box": [
+       596,
+       1322,
+       805,
+       1363
+      ]
+     },
+     {
+      "text": "1,00 pc",
+      "conf": 0.98,
+      "box": [
+       1445,
+       1357,
+       1572,
+       1402
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.989,
+      "box": [
+       1592,
+       1354,
+       1700,
+       1396
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1769,
+       1353,
+       1793,
+       1382
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.724,
+      "box": [
+       1890,
+       1344,
+       2001,
+       1383
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       441,
+       1398,
+       487,
+       1434
+      ]
+     },
+     {
+      "text": "LOG-635",
+      "conf": 0.826,
+      "box": [
+       510,
+       1393,
+       653,
+       1432
+      ]
+     },
+     {
+      "text": "Livraison express",
+      "conf": 1.0,
+      "box": [
+       669,
+       1384,
+       945,
+       1427
+      ]
+     },
+     {
+      "text": "17/06/2025",
+      "conf": 1.0,
+      "box": [
+       442,
+       1445,
+       593,
+       1484
+      ]
+     },
+     {
+      "text": "BL n' LS-858823",
+      "conf": 0.814,
+      "box": [
+       604,
+       1439,
+       809,
+       1478
+      ]
+     },
+     {
+      "text": "120,00 pc",
+      "conf": 0.996,
+      "box": [
+       1410,
+       1474,
+       1577,
+       1516
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.994,
+      "box": [
+       1597,
+       1469,
+       1705,
+       1511
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.718,
+      "box": [
+       1771,
+       1468,
+       1798,
+       1500
+      ]
+     },
+     {
+      "text": "7 200,00",
+      "conf": 0.707,
+      "box": [
+       1847,
+       1459,
+       2004,
+       1501
+      ]
+     },
+     {
+      "text": "19",
+      "conf": 1.0,
+      "box": [
+       448,
+       1513,
+       495,
+       1549
+      ]
+     },
+     {
+      "text": "LOG-635",
+      "conf": 0.976,
+      "box": [
+       512,
+       1502,
+       661,
+       1551
+      ]
+     },
+     {
+      "text": "Livraison express",
+      "conf": 0.983,
+      "box": [
+       675,
+       1498,
+       951,
+       1542
+      ]
+     },
+     {
+      "text": "17/06/2025",
+      "conf": 1.0,
+      "box": [
+       450,
+       1559,
+       598,
+       1598
+      ]
+     },
+     {
+      "text": "BL n\" LS-931207",
+      "conf": 0.592,
+      "box": [
+       609,
+       1551,
+       815,
+       1590
+      ]
+     },
+     {
+      "text": "2,00 pc",
+      "conf": 0.679,
+      "box": [
+       1454,
+       1589,
+       1582,
+       1631
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.997,
+      "box": [
+       1602,
+       1584,
+       1710,
+       1626
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1776,
+       1583,
+       1803,
+       1615
+      ]
+     },
+     {
+      "text": "120,00",
+      "conf": 0.993,
+      "box": [
+       1885,
+       1574,
+       2009,
+       1616
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       453,
+       1625,
+       500,
+       1664
+      ]
+     },
+     {
+      "text": "LOG-635",
+      "conf": 0.965,
+      "box": [
+       522,
+       1620,
+       664,
+       1659
+      ]
+     },
+     {
+      "text": "Livraison express",
+      "conf": 0.999,
+      "box": [
+       681,
+       1613,
+       956,
+       1656
+      ]
+     },
+     {
+      "text": "15/06/2025",
+      "conf": 1.0,
+      "box": [
+       455,
+       1673,
+       603,
+       1712
+      ]
+     },
+     {
+      "text": "BL n' LS-887647",
+      "conf": 0.413,
+      "box": [
+       614,
+       1668,
+       819,
+       1705
+      ]
+     },
+     {
+      "text": "1,00 pc",
+      "conf": 0.967,
+      "box": [
+       1462,
+       1707,
+       1585,
+       1748
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.998,
+      "box": [
+       1607,
+       1701,
+       1715,
+       1743
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1784,
+       1702,
+       1809,
+       1732
+      ]
+     },
+     {
+      "text": "60,00",
+      "conf": 0.851,
+      "box": [
+       1906,
+       1691,
+       2014,
+       1733
+      ]
+     },
+     {
+      "text": "21",
+      "conf": 1.0,
+      "box": [
+       458,
+       1740,
+       503,
+       1776
+      ]
+     },
+     {
+      "text": "LOG-635",
+      "conf": 0.997,
+      "box": [
+       526,
+       1731,
+       673,
+       1775
+      ]
+     },
+     {
+      "text": "Livraison express",
+      "conf": 1.0,
+      "box": [
+       688,
+       1728,
+       960,
+       1769
+      ]
+     },
+     {
+      "text": "06/06/2025",
+      "conf": 1.0,
+      "box": [
+       460,
+       1788,
+       611,
+       1826
+      ]
+     },
+     {
+      "text": "BL n' LS-641833",
+      "conf": 0.572,
+      "box": [
+       619,
+       1783,
+       827,
+       1820
+      ]
+     },
+     {
+      "text": "A = TVA 8,1 %",
+      "conf": 0.536,
+      "box": [
+       450,
+       1864,
+       623,
+       1900
+      ]
+     },
+     {
+      "text": "Montant hors TVA",
+      "conf": 0.991,
+      "box": [
+       1352,
+       1908,
+       1636,
+       1950
+      ]
+     },
+     {
+      "text": "49 681,75 €",
+      "conf": 0.886,
+      "box": [
+       1839,
+       1895,
+       2037,
+       1940
+      ]
+     },
+     {
+      "text": "TVA 8,1 % de 49 681,75",
+      "conf": 0.785,
+      "box": [
+       1351,
+       1966,
+       1719,
+       2015
+      ]
+     },
+     {
+      "text": "4 024,22",
+      "conf": 0.657,
+      "box": [
+       1888,
+       1954,
+       2037,
+       1996
+      ]
+     },
+     {
+      "text": "Montant total",
+      "conf": 1.0,
+      "box": [
+       1373,
+       2037,
+       1646,
+       2089
+      ]
+     },
+     {
+      "text": "53 705,97 €",
+      "conf": 0.938,
+      "box": [
+       1787,
+       2027,
+       2022,
+       2076
+      ]
+     },
+     {
+      "text": "Délai de paiement",
+      "conf": 0.992,
+      "box": [
+       468,
+       2179,
+       760,
+       2228
+      ]
+     },
+     {
+      "text": "20 jours.",
+      "conf": 0.955,
+      "box": [
+       770,
+       2181,
+       911,
+       2220
+      ]
+     },
+     {
+      "text": "53 705,97 € avant le 08/07/2025 sur le compte FR76 4597 9659 2954 4978 3106 697.",
+      "conf": 0.658,
+      "box": [
+       693,
+       2211,
+       1989,
+       2287
+      ]
+     },
+     {
+      "text": "Veuillez régler",
+      "conf": 1.0,
+      "box": [
+       474,
+       2248,
+       699,
+       2292
+      ]
+     },
+     {
+      "text": "Coordonnées de paiement",
+      "conf": 0.997,
+      "box": [
+       475,
+       2294,
+       955,
+       2351
+      ]
+     },
+     {
+      "text": "BIC: GZJNFRGH",
+      "conf": 0.997,
+      "box": [
+       478,
+       2354,
+       727,
+       2402
+      ]
+     },
+     {
+      "text": "Cordialement",
+      "conf": 0.863,
+      "box": [
+       484,
+       2442,
+       699,
+       2478
+      ]
+     },
+     {
+      "text": "Logistique Dufour SARL",
+      "conf": 0.898,
+      "box": [
+       516,
+       2851,
+       802,
+       2894
+      ]
+     },
+     {
+      "text": "129 Rue Anatole France",
+      "conf": 1.0,
+      "box": [
+       813,
+       2849,
+       1098,
+       2885
+      ]
+     },
+     {
+      "text": "69007 Lyon - Téléphone 03 95 31 83 00",
+      "conf": 0.834,
+      "box": [
+       1107,
+       2840,
+       1572,
+       2882
+      ]
+     },
+     {
+      "text": "Courriel factures@logistique-dufour fr",
+      "conf": 0.806,
+      "box": [
+       1581,
+       2832,
+       2042,
+       2874
+      ]
+     },
+     {
+      "text": "Web www_logistique-dufourfr - IDE suisse: CHE-277.813.921",
+      "conf": 0.759,
+      "box": [
+       549,
+       2875,
+       1269,
+       2923
+      ]
+     },
+     {
+      "text": "Ne TVA FR15474176450",
+      "conf": 0.393,
+      "box": [
+       1280,
+       2870,
+       1565,
+       2907
+      ]
+     },
+     {
+      "text": "SIRET 19390968606503",
+      "conf": 0.993,
+      "box": [
+       1575,
+       2869,
+       1860,
+       2901
+      ]
+     },
+     {
+      "text": "Pénalités de",
+      "conf": 0.834,
+      "box": [
+       1871,
+       2866,
+       2026,
+       2896
+      ]
+     },
+     {
+      "text": "retard",
+      "conf": 1.0,
+      "box": [
+       1052,
+       2912,
+       1132,
+       2942
+      ]
+     },
+     {
+      "text": "trois fois le taux dintérêt légal.",
+      "conf": 0.847,
+      "box": [
+       1143,
+       2905,
+       1516,
+       2943
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

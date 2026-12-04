@@ -1,0 +1,2766 @@
+{
+ "document": {
+  "id": "doc-925207d920f1",
+  "file": "doc-925207d920f1.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0011/2025",
+  "issue_date": null,
+  "due_date": "2025-04-02",
+  "order_date": null,
+  "delivery_date": "2025-02-23",
+  "currency": "CHF",
+  "customer_account_number": "48441",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Marti AG",
+  "address": {
+   "street": "Badenerstrasse 76",
+   "postal_code": "8005",
+   "city": "Zürich",
+   "country": "CH"
+  },
+  "phone": "+41 (0)19 223 39 79",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "MAR-768",
+   "description": "Leasing Lieferwagen 1 Monatle)",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "585.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "585.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS958888",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "MAR-768",
+   "description": "Leasing Lieferwagen (e)",
+   "quantity": "12",
+   "unit": "Monat",
+   "unit_price": "585.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7020.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-370775",
+     "date": "2025-02-23"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "MAR-768",
+   "description": "Leasing Lieferwagen (e)",
+   "quantity": "12",
+   "unit": "Monat",
+   "unit_price": "585.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "7020.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-772673",
+     "date": "2025-02-16"
+    }
+   ]
+  },
+  {
+   "line_number": "4",
+   "product_code": "MAR-768",
+   "description": "Leasing Lieferwagen (e)",
+   "quantity": "3",
+   "unit": "Monat",
+   "unit_price": "585.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1755.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-312445",
+     "date": "2025-02-19"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "MAR-214",
+   "description": "Winterreifen 215/65 RI6 €",
+   "quantity": "25",
+   "unit": "Stk",
+   "unit_price": "210.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "5250.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-489638",
+     "date": "2025-02-12"
+    }
+   ]
+  },
+  {
+   "line_number": "6",
+   "product_code": "MAR-214",
+   "description": "Winterreifen 215/65 RIG",
+   "quantity": "120",
+   "unit": "Stk",
+   "unit_price": "210.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "25200.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-429659",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Mehrwertsteuer Zwischensumme",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "46830.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "46830.00",
+   "tax_amount": "3793.23"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "3793.23",
+  "total_including_tax": "50623.23",
+  "amount_paid": null,
+  "amount_due": "50623.23"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2531916623386023055",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Marti AG",
+  "reference": "491300062564215250289668353",
+  "additional_information": "Rechnung 0011/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH2531916623386023055",
+   "creditor": {
+    "name": "Marti AG",
+    "street": "Badenerstrasse",
+    "house_number": "76",
+    "postal_code": "8005",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "amount": "50623.23",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "491300062564215250289668353",
+   "message": "Rechnung 0011/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "936009",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-370775",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-772673",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-312445",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel. +41 (0)19 223 39 79",
+   "page": 1,
+   "bbox": [
+    1473,
+    142,
+    1825,
+    183
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Marti AG Badenerstrasse 76 8005 Zurich",
+   "page": 1,
+   "bbox": [
+    987,
+    363,
+    1505,
+    392
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    203,
+    833,
+    789,
+    884
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag.",
+   "page": 1,
+   "bbox": [
+    208,
+    1921,
+    743,
+    1971
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel. +41 (0/19 223 39 79",
+   "page": 1,
+   "bbox": [
+    542,
+    2605,
+    834,
+    2641
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Zürich",
+   "page": 1,
+   "bbox": [
+    1508,
+    2598,
+    1828,
+    2635
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-Mail verkauf@martich"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    986,
+    421,
+    1380,
+    459
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.99,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    986,
+    463,
+    1211,
+    503
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    986,
+    506,
+    1250,
+    544
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.732,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    986,
+    506,
+    1250,
+    544
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.732,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    986,
+    506,
+    1250,
+    544
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.732,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    261,
+    421,
+    692,
+    462
+   ],
+   "raw_text": "Faktura-Nr. 0011/2025",
+   "normalized_value": "0011/2025",
+   "confidence": 0.975,
+   "extraction_method": "label_value ('faktura-nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    208,
+    1839,
+    1804,
+    1888
+   ],
+   "raw_text": "Bitte überweisen Sie 50'623.23 CHF bis 02.04.2025 auf unser Konto CH2531916623386023055.",
+   "normalized_value": "2025-04-02",
+   "confidence": 0.78,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    241,
+    522,
+    706,
+    562
+   ],
+   "raw_text": "Lieferdatum 23.02.2025",
+   "normalized_value": "2025-02-23",
+   "confidence": 0.785,
+   "extraction_method": "label_value:date_dmy ('lieferdatum')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    259,
+    470,
+    631,
+    512
+   ],
+   "raw_text": "Kunden-Nr. 48441",
+   "normalized_value": "48441",
+   "confidence": 0.577,
+   "extraction_method": "label_value ('kunden-nr')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    244,
+    568,
+    656,
+    618
+   ],
+   "raw_text": "936009",
+   "normalized_value": "936009",
+   "confidence": 0.997,
+   "extraction_method": "label_value ('auftrags-nr')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    219,
+    1135,
+    710,
+    1164
+   ],
+   "raw_text": "LS-370775",
+   "normalized_value": "LS-370775",
+   "confidence": 0.705,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    219,
+    1233,
+    705,
+    1265
+   ],
+   "raw_text": "LS-772673",
+   "normalized_value": "LS-772673",
+   "confidence": 0.887,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "related_documents[3].number",
+   "page": 1,
+   "bbox": [
+    219,
+    1332,
+    701,
+    1363
+   ],
+   "raw_text": "LS-312445",
+   "normalized_value": "LS-312445",
+   "confidence": 0.747,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    291,
+    154,
+    489,
+    199
+   ],
+   "raw_text": "Marti AG",
+   "normalized_value": "Marti AG",
+   "confidence": 0.99,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    291,
+    204,
+    587,
+    240
+   ],
+   "raw_text": "Badenerstrasse 76",
+   "normalized_value": "Badenerstrasse 76",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    289,
+    241,
+    546,
+    279
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "8005",
+   "confidence": 0.891,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    289,
+    241,
+    546,
+    279
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "Zürich",
+   "confidence": 0.891,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    289,
+    241,
+    546,
+    279
+   ],
+   "raw_text": "CH-8005 Zürich",
+   "normalized_value": "CH",
+   "confidence": 0.891,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1473,
+    142,
+    1825,
+    183
+   ],
+   "raw_text": "Tel. +41 (0)19 223 39 79",
+   "normalized_value": "+41 (0)19 223 39 79",
+   "confidence": 0.366,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    219,
+    1033,
+    714,
+    1066
+   ],
+   "raw_text": "2202.2025 Lieferschein LS 958888",
+   "normalized_value": {
+    "number": "LS958888",
+    "date": null
+   },
+   "confidence": 0.828,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    219,
+    1135,
+    710,
+    1164
+   ],
+   "raw_text": "23.02.2025 Lieferschein LS-370775",
+   "normalized_value": {
+    "number": "LS-370775",
+    "date": "2025-02-23"
+   },
+   "confidence": 0.705,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    219,
+    1233,
+    705,
+    1265
+   ],
+   "raw_text": "16.02.2025 Lieferschein LS-772673",
+   "normalized_value": {
+    "number": "LS-772673",
+    "date": "2025-02-16"
+   },
+   "confidence": 0.887,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    219,
+    1332,
+    701,
+    1363
+   ],
+   "raw_text": "19.02.2025 Lieferschein LS-312445",
+   "normalized_value": {
+    "number": "LS-312445",
+    "date": "2025-02-19"
+   },
+   "confidence": 0.747,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    219,
+    1430,
+    712,
+    1461
+   ],
+   "raw_text": "12.02.2025 Lieferschein LS-489638",
+   "normalized_value": {
+    "number": "LS-489638",
+    "date": "2025-02-12"
+   },
+   "confidence": 0.706,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    219,
+    1527,
+    711,
+    1563
+   ],
+   "raw_text": "19,02.2025 Lieferschein LS-429659",
+   "normalized_value": {
+    "number": "LS-429659",
+    "date": null
+   },
+   "confidence": 0.79,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    220,
+    979,
+    1814,
+    1031
+   ],
+   "raw_text": "1 MAR-768 Leasing Lieferwagen 1 Monatle) 585.00 585.00",
+   "normalized_value": "585.00",
+   "confidence": 0.649,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    220,
+    979,
+    1814,
+    1031
+   ],
+   "raw_text": "1 MAR-768 Leasing Lieferwagen 1 Monatle) 585.00 585.00",
+   "normalized_value": "585.00",
+   "confidence": 0.649,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    220,
+    979,
+    1814,
+    1031
+   ],
+   "raw_text": "1 MAR-768 Leasing Lieferwagen 1 Monatle) 585.00 585.00",
+   "normalized_value": "Leasing Lieferwagen 1 Monatle)",
+   "confidence": 0.649,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    219,
+    1079,
+    1814,
+    1129
+   ],
+   "raw_text": "2 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "12",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    219,
+    1079,
+    1814,
+    1129
+   ],
+   "raw_text": "2 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "585.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    219,
+    1079,
+    1814,
+    1129
+   ],
+   "raw_text": "2 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "7020.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    219,
+    1079,
+    1814,
+    1129
+   ],
+   "raw_text": "2 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "Leasing Lieferwagen (e)",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    221,
+    1177,
+    1814,
+    1228
+   ],
+   "raw_text": "3 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "12",
+   "confidence": 0.941,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    221,
+    1177,
+    1814,
+    1228
+   ],
+   "raw_text": "3 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "585.00",
+   "confidence": 0.941,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    221,
+    1177,
+    1814,
+    1228
+   ],
+   "raw_text": "3 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "7020.00",
+   "confidence": 0.941,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    221,
+    1177,
+    1814,
+    1228
+   ],
+   "raw_text": "3 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+   "normalized_value": "Leasing Lieferwagen (e)",
+   "confidence": 0.941,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    224,
+    1274,
+    1814,
+    1327
+   ],
+   "raw_text": "4 MAR-768 Leasing Lieferwagen 3 Monat(e) 585.00 1'755.00",
+   "normalized_value": "3",
+   "confidence": 0.928,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    224,
+    1274,
+    1814,
+    1327
+   ],
+   "raw_text": "4 MAR-768 Leasing Lieferwagen 3 Monat(e) 585.00 1'755.00",
+   "normalized_value": "585.00",
+   "confidence": 0.928,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    224,
+    1274,
+    1814,
+    1327
+   ],
+   "raw_text": "4 MAR-768 Leasing Lieferwagen 3 Monat(e) 585.00 1'755.00",
+   "normalized_value": "1755.00",
+   "confidence": 0.928,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    224,
+    1274,
+    1814,
+    1327
+   ],
+   "raw_text": "4 MAR-768 Leasing Lieferwagen 3 Monat(e) 585.00 1'755.00",
+   "normalized_value": "Leasing Lieferwagen (e)",
+   "confidence": 0.928,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    221,
+    1374,
+    1814,
+    1417
+   ],
+   "raw_text": "5 MAR-214 Winterreifen 215/65 RI6 € 25 Stk 210.00 5'250.00",
+   "normalized_value": "25",
+   "confidence": 0.752,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    221,
+    1374,
+    1814,
+    1417
+   ],
+   "raw_text": "5 MAR-214 Winterreifen 215/65 RI6 € 25 Stk 210.00 5'250.00",
+   "normalized_value": "210.00",
+   "confidence": 0.752,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    221,
+    1374,
+    1814,
+    1417
+   ],
+   "raw_text": "5 MAR-214 Winterreifen 215/65 RI6 € 25 Stk 210.00 5'250.00",
+   "normalized_value": "5250.00",
+   "confidence": 0.752,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    221,
+    1374,
+    1814,
+    1417
+   ],
+   "raw_text": "5 MAR-214 Winterreifen 215/65 RI6 € 25 Stk 210.00 5'250.00",
+   "normalized_value": "Winterreifen 215/65 RI6 €",
+   "confidence": 0.752,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    221,
+    1472,
+    1814,
+    1516
+   ],
+   "raw_text": "6 MAR-214 Winterreifen 215/65 RIG C 120 Stk. 210.00 25'200.00",
+   "normalized_value": "120",
+   "confidence": 0.654,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    221,
+    1472,
+    1814,
+    1516
+   ],
+   "raw_text": "6 MAR-214 Winterreifen 215/65 RIG C 120 Stk. 210.00 25'200.00",
+   "normalized_value": "210.00",
+   "confidence": 0.654,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    221,
+    1472,
+    1814,
+    1516
+   ],
+   "raw_text": "6 MAR-214 Winterreifen 215/65 RIG C 120 Stk. 210.00 25'200.00",
+   "normalized_value": "25200.00",
+   "confidence": 0.654,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    221,
+    1472,
+    1814,
+    1516
+   ],
+   "raw_text": "6 MAR-214 Winterreifen 215/65 RIG C 120 Stk. 210.00 25'200.00",
+   "normalized_value": "Winterreifen 215/65 RIG",
+   "confidence": 0.654,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    503,
+    1597,
+    1809,
+    1645
+   ],
+   "raw_text": "Mehrwertsteuer Zwischensumme 46'830.00 CHF",
+   "normalized_value": "46830.00",
+   "confidence": 0.992,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    503,
+    1597,
+    1809,
+    1645
+   ],
+   "raw_text": "Mehrwertsteuer Zwischensumme 46'830.00 CHF",
+   "normalized_value": "Mehrwertsteuer Zwischensumme",
+   "confidence": 0.992,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    628,
+    1695,
+    1043,
+    1728
+   ],
+   "raw_text": "8.1 % 46'830.00 3'793.23",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "46830.00",
+    "tax_amount": "3793.23"
+   },
+   "confidence": 0.884,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    208,
+    1839,
+    1804,
+    1888
+   ],
+   "raw_text": "CH2531916623386023055",
+   "normalized_value": "CH2531916623386023055",
+   "confidence": 0.78,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    49,
+    2203,
+    516,
+    2243
+   ],
+   "raw_text": "49 13000 62564 21525 02896 68353",
+   "normalized_value": "491300062564215250289668353",
+   "confidence": 0.855,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1167,
+    2024,
+    1283,
+    2055
+   ],
+   "raw_text": "Marti AG",
+   "normalized_value": "Marti AG",
+   "confidence": 0.989,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1160,
+    2284,
+    1437,
+    2327
+   ],
+   "raw_text": "Rechnung 0011/2025",
+   "normalized_value": "Rechnung 0011/2025",
+   "confidence": 1.0,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    45,
+    2596,
+    906,
+    2640
+   ],
+   "raw_text": "CHF 50 623.23 CHF 50 623.23",
+   "normalized_value": "50623.23",
+   "confidence": 0.696,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    659,
+    2033,
+    1118,
+    2493
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH2531916623386023055",
+    "amount": "50623.23",
+    "currency": "CHF",
+    "reference": "491300062564215250289668353"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1152,
+    1728,
+    1812,
+    1773
+   ],
+   "raw_text": "Zu bezahlen 50'623.23 CHF",
+   "normalized_value": "50623.23",
+   "confidence": 0.412,
+   "extraction_method": "label_value ('zu bezahlen')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "3793.23",
+   "confidence": null,
+   "extraction_method": "sum of tax_summary"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "50623.23",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-925207d920f1.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 35
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 30
+ },
+ "raw_ocr": {
+  "id": "doc-925207d920f1",
+  "file": "doc-925207d920f1.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Seite 1/2",
+     "Marti AG Tel. +41 (0)19 223 39 79",
+     "E-Mail verkauf@martich",
+     "Badenerstrasse 76 Web wwwmartich",
+     "CH-8005 Zürich",
+     "Fakturadatum 03.03.2025 Marti AG Badenerstrasse 76 8005 Zurich",
+     "Faktura-Nr. 0011/2025 Elsinore Research AG",
+     "Kunden-Nr. 48441 Austrasse 39",
+     "Lieferdatum 23.02.2025 CH-4052 Basel",
+     "Auftrags-Nr. 936009",
+     "Rechnung 0011/2025",
+     "Sehr geehrte Damen und Herren",
+     "Pos Art.-Nr. Artikelbezeichnung Mng. Einh. Einzelpreis Betrag",
+     "1 MAR-768 Leasing Lieferwagen 1 Monatle) 585.00 585.00",
+     "2202.2025 Lieferschein LS 958888",
+     "2 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+     "23.02.2025 Lieferschein LS-370775",
+     "3 MAR-768 Leasing Lieferwagen 12 Monat(e) 585.00 7'020.00",
+     "16.02.2025 Lieferschein LS-772673",
+     "4 MAR-768 Leasing Lieferwagen 3 Monat(e) 585.00 1'755.00",
+     "19.02.2025 Lieferschein LS-312445",
+     "5 MAR-214 Winterreifen 215/65 RI6 € 25 Stk 210.00 5'250.00",
+     "12.02.2025 Lieferschein LS-489638",
+     "6 MAR-214 Winterreifen 215/65 RIG C 120 Stk. 210.00 25'200.00",
+     "19,02.2025 Lieferschein LS-429659",
+     "Mehrwertsteuer Zwischensumme 46'830.00 CHF",
+     "MWST-Satz Netto Steuer Steuer 3'793.23",
+     "8.1 % 46'830.00 3'793.23",
+     "Zu bezahlen 50'623.23 CHF",
+     "Bitte überweisen Sie 50'623.23 CHF bis 02.04.2025 auf unser Konto CH2531916623386023055.",
+     "Besten Dank für Ihren Auftrag.",
+     "Marti AG Tel. +41 (0/19 223 39 79 MWST Gerichtsstand ist Zürich",
+     "Badenerstrasse 76 E-Mail verkauf@marti ch",
+     "8005 Zürich Web wwwmartich"
+    ],
+    "words": [
+     {
+      "text": "Seite 1/2",
+      "conf": 0.72,
+      "box": [
+       1711,
+       59,
+       1822,
+       86
+      ]
+     },
+     {
+      "text": "Tel. +41 (0)19 223 39 79",
+      "conf": 0.366,
+      "box": [
+       1473,
+       142,
+       1825,
+       183
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.99,
+      "box": [
+       291,
+       154,
+       489,
+       199
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@martich",
+      "conf": 0.965,
+      "box": [
+       1433,
+       179,
+       1826,
+       224
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.998,
+      "box": [
+       291,
+       204,
+       587,
+       240
+      ]
+     },
+     {
+      "text": "Web wwwmartich",
+      "conf": 0.725,
+      "box": [
+       1518,
+       218,
+       1823,
+       254
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.891,
+      "box": [
+       289,
+       241,
+       546,
+       279
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.998,
+      "box": [
+       987,
+       365,
+       1098,
+       392
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.989,
+      "box": [
+       1110,
+       363,
+       1340,
+       392
+      ]
+     },
+     {
+      "text": "8005 Zurich",
+      "conf": 0.905,
+      "box": [
+       1352,
+       363,
+       1505,
+       392
+      ]
+     },
+     {
+      "text": "Fakturadatum",
+      "conf": 0.837,
+      "box": [
+       202,
+       373,
+       482,
+       411
+      ]
+     },
+     {
+      "text": "03.03.2025",
+      "conf": 0.785,
+      "box": [
+       517,
+       373,
+       708,
+       411
+      ]
+     },
+     {
+      "text": "Faktura-Nr.",
+      "conf": 0.975,
+      "box": [
+       261,
+       424,
+       487,
+       462
+      ]
+     },
+     {
+      "text": "0011/2025",
+      "conf": 0.981,
+      "box": [
+       517,
+       421,
+       692,
+       462
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.99,
+      "box": [
+       986,
+       421,
+       1380,
+       459
+      ]
+     },
+     {
+      "text": "Kunden-Nr.",
+      "conf": 0.896,
+      "box": [
+       259,
+       470,
+       487,
+       512
+      ]
+     },
+     {
+      "text": "48441",
+      "conf": 0.577,
+      "box": [
+       520,
+       472,
+       631,
+       510
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       986,
+       463,
+       1211,
+       503
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.732,
+      "box": [
+       986,
+       506,
+       1250,
+       544
+      ]
+     },
+     {
+      "text": "Lieferdatum",
+      "conf": 0.785,
+      "box": [
+       241,
+       522,
+       485,
+       562
+      ]
+     },
+     {
+      "text": "23.02.2025",
+      "conf": 0.854,
+      "box": [
+       517,
+       522,
+       706,
+       560
+      ]
+     },
+     {
+      "text": "Auftrags-Nr.",
+      "conf": 0.997,
+      "box": [
+       244,
+       568,
+       484,
+       618
+      ]
+     },
+     {
+      "text": "936009",
+      "conf": 1.0,
+      "box": [
+       517,
+       570,
+       656,
+       608
+      ]
+     },
+     {
+      "text": "Rechnung 0011/2025",
+      "conf": 0.789,
+      "box": [
+       198,
+       723,
+       790,
+       802
+      ]
+     },
+     {
+      "text": "Sehr geehrte Damen und Herren",
+      "conf": 0.936,
+      "box": [
+       203,
+       833,
+       789,
+       884
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 1.0,
+      "box": [
+       220,
+       926,
+       295,
+       962
+      ]
+     },
+     {
+      "text": "Art.-Nr.",
+      "conf": 0.779,
+      "box": [
+       316,
+       924,
+       455,
+       960
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.99,
+      "box": [
+       502,
+       914,
+       872,
+       968
+      ]
+     },
+     {
+      "text": "Einh.",
+      "conf": 0.969,
+      "box": [
+       1223,
+       919,
+       1325,
+       957
+      ]
+     },
+     {
+      "text": "Einzelpreis",
+      "conf": 0.998,
+      "box": [
+       1411,
+       917,
+       1620,
+       962
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 0.809,
+      "box": [
+       1680,
+       915,
+       1814,
+       964
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.649,
+      "box": [
+       220,
+       992,
+       236,
+       1015
+      ]
+     },
+     {
+      "text": "MAR-768",
+      "conf": 0.763,
+      "box": [
+       319,
+       986,
+       482,
+       1024
+      ]
+     },
+     {
+      "text": "Leasing Lieferwagen",
+      "conf": 0.968,
+      "box": [
+       504,
+       979,
+       872,
+       1031
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.844,
+      "box": [
+       1184,
+       988,
+       1200,
+       1012
+      ]
+     },
+     {
+      "text": "Monatle)",
+      "conf": 0.811,
+      "box": [
+       1228,
+       981,
+       1389,
+       1024
+      ]
+     },
+     {
+      "text": "585.00",
+      "conf": 0.997,
+      "box": [
+       1495,
+       981,
+       1618,
+       1019
+      ]
+     },
+     {
+      "text": "585.00",
+      "conf": 0.995,
+      "box": [
+       1689,
+       979,
+       1814,
+       1017
+      ]
+     },
+     {
+      "text": "2202.2025",
+      "conf": 0.828,
+      "box": [
+       219,
+       1037,
+       369,
+       1066
+      ]
+     },
+     {
+      "text": "Lieferschein",
+      "conf": 1.0,
+      "box": [
+       384,
+       1037,
+       559,
+       1066
+      ]
+     },
+     {
+      "text": "958888",
+      "conf": 1.0,
+      "box": [
+       603,
+       1035,
+       714,
+       1066
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       219,
+       1087,
+       246,
+       1119
+      ]
+     },
+     {
+      "text": "MAR-768",
+      "conf": 0.991,
+      "box": [
+       319,
+       1084,
+       485,
+       1122
+      ]
+     },
+     {
+      "text": "Leasing Lieferwagen",
+      "conf": 0.956,
+      "box": [
+       504,
+       1079,
+       875,
+       1129
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       1163,
+       1083,
+       1203,
+       1116
+      ]
+     },
+     {
+      "text": "Monat(e)",
+      "conf": 0.686,
+      "box": [
+       1228,
+       1079,
+       1389,
+       1122
+      ]
+     },
+     {
+      "text": "585.00",
+      "conf": 0.934,
+      "box": [
+       1495,
+       1079,
+       1618,
+       1117
+      ]
+     },
+     {
+      "text": "7'020.00",
+      "conf": 0.978,
+      "box": [
+       1657,
+       1079,
+       1814,
+       1117
+      ]
+     },
+     {
+      "text": "23.02.2025",
+      "conf": 0.795,
+      "box": [
+       219,
+       1135,
+       372,
+       1164
+      ]
+     },
+     {
+      "text": "Lieferschein LS-370775",
+      "conf": 0.705,
+      "box": [
+       386,
+       1135,
+       710,
+       1164
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       221,
+       1185,
+       246,
+       1217
+      ]
+     },
+     {
+      "text": "MAR-768",
+      "conf": 0.95,
+      "box": [
+       319,
+       1182,
+       485,
+       1220
+      ]
+     },
+     {
+      "text": "Leasing Lieferwagen",
+      "conf": 0.994,
+      "box": [
+       504,
+       1177,
+       875,
+       1228
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 0.998,
+      "box": [
+       1162,
+       1180,
+       1204,
+       1218
+      ]
+     },
+     {
+      "text": "Monat(e)",
+      "conf": 0.986,
+      "box": [
+       1228,
+       1180,
+       1389,
+       1220
+      ]
+     },
+     {
+      "text": "585.00",
+      "conf": 0.995,
+      "box": [
+       1495,
+       1178,
+       1620,
+       1216
+      ]
+     },
+     {
+      "text": "7'020.00",
+      "conf": 0.941,
+      "box": [
+       1657,
+       1178,
+       1814,
+       1216
+      ]
+     },
+     {
+      "text": "16.02.2025",
+      "conf": 0.887,
+      "box": [
+       219,
+       1236,
+       367,
+       1265
+      ]
+     },
+     {
+      "text": "Lieferschein LS-772673",
+      "conf": 0.906,
+      "box": [
+       381,
+       1233,
+       705,
+       1262
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       224,
+       1284,
+       248,
+       1313
+      ]
+     },
+     {
+      "text": "MAR-768",
+      "conf": 0.997,
+      "box": [
+       319,
+       1280,
+       485,
+       1318
+      ]
+     },
+     {
+      "text": "Leasing Lieferwagen",
+      "conf": 1.0,
+      "box": [
+       503,
+       1274,
+       875,
+       1327
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1176,
+       1279,
+       1203,
+       1313
+      ]
+     },
+     {
+      "text": "Monat(e)",
+      "conf": 0.933,
+      "box": [
+       1228,
+       1278,
+       1389,
+       1321
+      ]
+     },
+     {
+      "text": "585.00",
+      "conf": 0.994,
+      "box": [
+       1495,
+       1276,
+       1620,
+       1314
+      ]
+     },
+     {
+      "text": "1'755.00",
+      "conf": 0.928,
+      "box": [
+       1671,
+       1276,
+       1814,
+       1314
+      ]
+     },
+     {
+      "text": "19.02.2025",
+      "conf": 0.777,
+      "box": [
+       219,
+       1334,
+       367,
+       1363
+      ]
+     },
+     {
+      "text": "Lieferschein LS-312445",
+      "conf": 0.747,
+      "box": [
+       381,
+       1332,
+       701,
+       1363
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       221,
+       1382,
+       246,
+       1413
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 1.0,
+      "box": [
+       319,
+       1381,
+       475,
+       1417
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 €",
+      "conf": 0.752,
+      "box": [
+       506,
+       1376,
+       948,
+       1417
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1157,
+       1376,
+       1206,
+       1414
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.95,
+      "box": [
+       1225,
+       1376,
+       1295,
+       1414
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.982,
+      "box": [
+       1502,
+       1376,
+       1620,
+       1414
+      ]
+     },
+     {
+      "text": "5'250.00",
+      "conf": 0.963,
+      "box": [
+       1662,
+       1374,
+       1814,
+       1412
+      ]
+     },
+     {
+      "text": "12.02.2025",
+      "conf": 0.706,
+      "box": [
+       219,
+       1432,
+       367,
+       1461
+      ]
+     },
+     {
+      "text": "Lieferschein LS-489638",
+      "conf": 0.988,
+      "box": [
+       381,
+       1430,
+       712,
+       1461
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       221,
+       1480,
+       248,
+       1511
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 1.0,
+      "box": [
+       319,
+       1477,
+       478,
+       1515
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RIG C",
+      "conf": 0.72,
+      "box": [
+       508,
+       1472,
+       948,
+       1516
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 0.998,
+      "box": [
+       1141,
+       1474,
+       1206,
+       1512
+      ]
+     },
+     {
+      "text": "Stk.",
+      "conf": 0.654,
+      "box": [
+       1225,
+       1474,
+       1295,
+       1512
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.992,
+      "box": [
+       1502,
+       1472,
+       1620,
+       1510
+      ]
+     },
+     {
+      "text": "25'200.00",
+      "conf": 0.995,
+      "box": [
+       1639,
+       1472,
+       1814,
+       1510
+      ]
+     },
+     {
+      "text": "19,02.2025",
+      "conf": 0.79,
+      "box": [
+       219,
+       1530,
+       367,
+       1559
+      ]
+     },
+     {
+      "text": "Lieferschein LS-429659",
+      "conf": 0.844,
+      "box": [
+       380,
+       1527,
+       711,
+       1563
+      ]
+     },
+     {
+      "text": "Mehrwertsteuer",
+      "conf": 1.0,
+      "box": [
+       503,
+       1597,
+       773,
+       1634
+      ]
+     },
+     {
+      "text": "Zwischensumme",
+      "conf": 1.0,
+      "box": [
+       1150,
+       1605,
+       1462,
+       1645
+      ]
+     },
+     {
+      "text": "46'830.00 CHF",
+      "conf": 0.992,
+      "box": [
+       1550,
+       1602,
+       1809,
+       1643
+      ]
+     },
+     {
+      "text": "MWST-Satz",
+      "conf": 1.0,
+      "box": [
+       523,
+       1649,
+       703,
+       1678
+      ]
+     },
+     {
+      "text": "Netto",
+      "conf": 1.0,
+      "box": [
+       795,
+       1647,
+       886,
+       1678
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       932,
+       1647,
+       1041,
+       1678
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 1.0,
+      "box": [
+       1152,
+       1664,
+       1275,
+       1702
+      ]
+     },
+     {
+      "text": "3'793.23",
+      "conf": 0.998,
+      "box": [
+       1664,
+       1662,
+       1812,
+       1700
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.884,
+      "box": [
+       628,
+       1695,
+       705,
+       1728
+      ]
+     },
+     {
+      "text": "46'830.00",
+      "conf": 0.952,
+      "box": [
+       738,
+       1695,
+       888,
+       1728
+      ]
+     },
+     {
+      "text": "3'793.23",
+      "conf": 0.998,
+      "box": [
+       918,
+       1695,
+       1043,
+       1728
+      ]
+     },
+     {
+      "text": "Zu bezahlen",
+      "conf": 1.0,
+      "box": [
+       1152,
+       1730,
+       1410,
+       1773
+      ]
+     },
+     {
+      "text": "50'623.23 CHF",
+      "conf": 0.412,
+      "box": [
+       1520,
+       1728,
+       1812,
+       1771
+      ]
+     },
+     {
+      "text": "Bitte überweisen Sie 50'623.23 CHF bis 02.04.2025 auf unser Konto CH2531916623386023055.",
+      "conf": 0.78,
+      "box": [
+       208,
+       1839,
+       1804,
+       1888
+      ]
+     },
+     {
+      "text": "Besten Dank für Ihren Auftrag.",
+      "conf": 0.597,
+      "box": [
+       208,
+       1921,
+       743,
+       1971
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.807,
+      "box": [
+       212,
+       2609,
+       330,
+       2638
+      ]
+     },
+     {
+      "text": "Tel. +41 (0/19 223 39 79",
+      "conf": 0.624,
+      "box": [
+       542,
+       2605,
+       834,
+       2641
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.998,
+      "box": [
+       962,
+       2606,
+       1055,
+       2633
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Zürich",
+      "conf": 0.683,
+      "box": [
+       1508,
+       2598,
+       1828,
+       2635
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.958,
+      "box": [
+       212,
+       2641,
+       456,
+       2670
+      ]
+     },
+     {
+      "text": "E-Mail verkauf@marti ch",
+      "conf": 0.71,
+      "box": [
+       546,
+       2641,
+       870,
+       2672
+      ]
+     },
+     {
+      "text": "8005 Zürich",
+      "conf": 0.997,
+      "box": [
+       210,
+       2675,
+       372,
+       2704
+      ]
+     },
+     {
+      "text": "Web wwwmartich",
+      "conf": 0.999,
+      "box": [
+       546,
+       2673,
+       799,
+       2704
+      ]
+     },
+     {
+      "text": "Mng.",
+      "conf": 0.701,
+      "box": [
+       1101,
+       916,
+       1209,
+       968
+      ]
+     },
+     {
+      "text": "LS",
+      "conf": 0.965,
+      "box": [
+       558,
+       1033,
+       603,
+       1066
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "Konto / Zahlbar an CH25 3191 6623 3860 2305 5",
+     "CH25 3191 6623 3860 2305 5 Marti AG",
+     "Marti AG Badenerstrasse 76",
+     "Badenerstrasse 76 CH-8005 Zürich",
+     "CH-8005 Zürich",
+     "Referenz",
+     "Referenz",
+     "49 13000 62564 21525 02896 68353 49 13000 62564 21525 02896 68353",
+     "Zahlbar durch Zusätzliche Informationen",
+     "Elsinore Research AG Rechnung 0011/2025",
+     "Austrasse 39",
+     "CH-4052 Basel Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 50 623.23 CHF 50 623.23",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 1.0,
+      "box": [
+       54,
+       1936,
+       329,
+       1978
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       664,
+       1943,
+       791,
+       1981
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.67,
+      "box": [
+       1164,
+       1954,
+       1393,
+       1987
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.756,
+      "box": [
+       52,
+       1992,
+       255,
+       2021
+      ]
+     },
+     {
+      "text": "CH25 3191 6623 3860 2305 5",
+      "conf": 0.911,
+      "box": [
+       1164,
+       1986,
+       1544,
+       2024
+      ]
+     },
+     {
+      "text": "CH25 3191 6623 3860 2305 5",
+      "conf": 0.723,
+      "box": [
+       51,
+       2023,
+       432,
+       2061
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.989,
+      "box": [
+       1167,
+       2024,
+       1283,
+       2055
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.931,
+      "box": [
+       55,
+       2058,
+       168,
+       2089
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.999,
+      "box": [
+       1163,
+       2056,
+       1407,
+       2094
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.818,
+      "box": [
+       51,
+       2090,
+       295,
+       2127
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.984,
+      "box": [
+       1165,
+       2092,
+       1365,
+       2124
+      ]
+     },
+     {
+      "text": "CH-8005 Zürich",
+      "conf": 0.964,
+      "box": [
+       52,
+       2127,
+       255,
+       2160
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       1165,
+       2156,
+       1276,
+       2185
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       50,
+       2175,
+       152,
+       2201
+      ]
+     },
+     {
+      "text": "49 13000 62564 21525 02896 68353",
+      "conf": 0.855,
+      "box": [
+       49,
+       2203,
+       516,
+       2243
+      ]
+     },
+     {
+      "text": "49 13000 62564 21525 02896 68353",
+      "conf": 0.826,
+      "box": [
+       1162,
+       2190,
+       1629,
+       2227
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.863,
+      "box": [
+       50,
+       2252,
+       205,
+       2281
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.935,
+      "box": [
+       1159,
+       2253,
+       1479,
+       2290
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.844,
+      "box": [
+       50,
+       2284,
+       330,
+       2316
+      ]
+     },
+     {
+      "text": "Rechnung 0011/2025",
+      "conf": 1.0,
+      "box": [
+       1160,
+       2284,
+       1437,
+       2327
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       48,
+       2317,
+       220,
+       2353
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.92,
+      "box": [
+       48,
+       2353,
+       244,
+       2386
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.788,
+      "box": [
+       1160,
+       2355,
+       1333,
+       2384
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.938,
+      "box": [
+       1159,
+       2385,
+       1444,
+       2422
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1160,
+       2424,
+       1329,
+       2453
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.756,
+      "box": [
+       1160,
+       2455,
+       1356,
+       2487
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 0.997,
+      "box": [
+       43,
+       2548,
+       152,
+       2587
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       163,
+       2553,
+       243,
+       2586
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.793,
+      "box": [
+       653,
+       2555,
+       863,
+       2596
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       45,
+       2599,
+       109,
+       2629
+      ]
+     },
+     {
+      "text": "50 623.23",
+      "conf": 0.93,
+      "box": [
+       163,
+       2596,
+       297,
+       2634
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       655,
+       2606,
+       719,
+       2635
+      ]
+     },
+     {
+      "text": "50 623.23",
+      "conf": 0.696,
+      "box": [
+       774,
+       2609,
+       906,
+       2640
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       400,
+       2695,
+       563,
+       2722
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

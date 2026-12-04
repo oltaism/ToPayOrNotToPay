@@ -1,0 +1,2935 @@
+{
+ "document": {
+  "id": "doc-d5fd1498ba7b",
+  "file": "doc-d5fd1498ba7b.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2024-0004",
+  "issue_date": "2024-07-01",
+  "due_date": null,
+  "order_date": "2024-05-26",
+  "delivery_date": null,
+  "currency": null,
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+3902 41619340",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Ufficio contabilità",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "MOR 978",
+   "description": "Scarpe antinfortunistiche S3",
+   "quantity": "15",
+   "unit": "pezzi",
+   "unit_price": "96.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1440.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR-188",
+   "description": "Calibro digitale 150 mm",
+   "quantity": "36",
+   "unit": "pezzi",
+   "unit_price": "135.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "4860.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-203139",
+     "date": "2024-06-17"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR188",
+   "description": "Calibro digitale 150 mm 135,00",
+   "quantity": "15",
+   "unit": "pezzi",
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "2025.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-148477",
+     "date": "2024-06-20"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR402",
+   "description": "Tappi auricolari, 200 paia 19 giugno 2024 Documento di trasporto LS*338793",
+   "quantity": "30",
+   "unit": "pezzi",
+   "unit_price": "58.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1740.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Tappi auricolari, 200 paia MOR.402 18 giugno 2024 Documento ditrasporto 1S-778574",
+   "quantity": "24",
+   "unit": "pezzi",
+   "unit_price": "58.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "1392.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR-402",
+   "description": "Tappi auricolari, 200 paia",
+   "quantity": "60",
+   "unit": "pezzi",
+   "unit_price": "58.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "3480.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "985414",
+     "date": "2024-06-15"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR-171",
+   "description": "Inserto CNMG 120408 7,55",
+   "quantity": "40",
+   "unit": "pezzi",
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "302.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR-344",
+   "description": "Chiave dinamometrica 20-100 Nm",
+   "quantity": "1",
+   "unit": "pezzi",
+   "unit_price": "105.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "105.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-196911",
+     "date": "2024-06-27"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR 344",
+   "description": "Chiave dinamometrica 20-100 Nm 26 giugno 2024 Documento di trasporto 1S-686830",
+   "quantity": "2",
+   "unit": "pezzi",
+   "unit_price": "105.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "210.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "MOR-344",
+   "description": "Chiave dinamometrica 20-100 Nm Pagina 2di 2",
+   "quantity": "150",
+   "unit": "pezzi",
+   "unit_price": "105.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "15750.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-262760",
+     "date": "2024-06-23"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "31304.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "31304.00",
+  "total_including_tax": "33839.62",
+  "amount_paid": null,
+  "amount_due": "33839.62"
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": "YMZYITUA",
+  "bank_name": null,
+  "payee": null,
+  "reference": "RF78816415548218",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Via dei Mille; 94",
+   "page": 1,
+   "bbox": [
+    940,
+    303,
+    1138,
+    339
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E-mail ufficio@morettiit Sito www morettiit",
+   "page": 1,
+   "bbox": [
+    877,
+    459,
+    1465,
+    500
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Pagabile entro il 15 luglio 2024",
+   "page": 1,
+   "bbox": [
+    154,
+    641,
+    609,
+    691
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Conto: [196 0885 8904 0043 4085 0556 761",
+   "page": 1,
+   "bbox": [
+    859,
+    2558,
+    1329,
+    2587
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Via dei Mille  94",
+   "page": 1,
+   "bbox": [
+    164,
+    2595,
+    337,
+    2624
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Numero REA UQ434708",
+   "page": 1,
+   "bbox": [
+    1453,
+    2590,
+    1722,
+    2619
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Riferimento: RF78 8164 1554 8218",
+   "page": 1,
+   "bbox": [
+    859,
+    2625,
+    1219,
+    2654
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Societa soggetta a direzione € coordinamento.",
+   "page": 1,
+   "bbox": [
+    1452,
+    2621,
+    1935,
+    2657
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pagamento a 14 giorni data fattura.",
+   "page": 2,
+   "bbox": [
+    112,
+    507,
+    581,
+    556
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Conto: 1T96 Q885 8904 0043 4085 0556 761",
+   "page": 2,
+   "bbox": [
+    846,
+    2553,
+    1318,
+    2591
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Numero REA UQ-434708",
+   "page": 2,
+   "bbox": [
+    1444,
+    2578,
+    1711,
+    2610
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Societa soggetta a direzione coordinamento",
+   "page": 2,
+   "bbox": [
+    1444,
+    2609,
+    1923,
+    2649
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail ufficio@morettiit Sito www morettiit"
+    ]
+   },
+   {
+    "field": "line_items[2].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "15 x 8.19 = 122.85, the line shows 2025.00",
+    "candidates": [
+     "2025.00",
+     "122.85"
+    ]
+   },
+   {
+    "field": "line_items[6].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "40 x 8.19 = 327.60, the line shows 302.00",
+    "candidates": [
+     "302.00",
+     "327.60"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 31304.00 + tax 31304.00 = 62608.00, the invoice shows 33839.62",
+    "candidates": [
+     "33839.62",
+     "62608.00"
+    ]
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1079,
+    588,
+    1385,
+    624
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.979,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1082,
+    626,
+    1310,
+    670
+   ],
+   "raw_text": "Ufficio contabilità",
+   "normalized_value": "Ufficio contabilità",
+   "confidence": 0.756,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1083,
+    671,
+    1256,
+    703
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.993,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1083,
+    710,
+    1231,
+    743
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1083,
+    710,
+    1231,
+    743
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    156,
+    949,
+    667,
+    1017
+   ],
+   "raw_text": "Fattura 2024-0004",
+   "normalized_value": "2024-0004",
+   "confidence": 0.999,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    313,
+    597,
+    592,
+    640
+   ],
+   "raw_text": "Data 1 luglio 2024",
+   "normalized_value": "2024-07-01",
+   "confidence": 0.959,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    156,
+    1052,
+    1558,
+    1096
+   ],
+   "raw_text": "Consegnato il 27 giugno 2024 Cod. cliente 18.683 Ordine del 26 maggio 2024 - Documento di trasporto LS-981756",
+   "normalized_value": "2024-05-26",
+   "confidence": 0.727,
+   "extraction_method": "label_value:date_dmy ('ordine del')"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    619,
+    466,
+    844,
+    495
+   ],
+   "raw_text": "T+3902 41619340",
+   "normalized_value": "+3902 41619340",
+   "confidence": 0.688,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    176,
+    1370,
+    726,
+    1406
+   ],
+   "raw_text": "17 giugno 2024 Documento di trasporto LS-203139",
+   "normalized_value": {
+    "number": "-203139",
+    "date": "2024-06-17"
+   },
+   "confidence": 0.587,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    176,
+    1503,
+    732,
+    1537
+   ],
+   "raw_text": "20 giugno 2024 Documento di trasporto LS-148477",
+   "normalized_value": {
+    "number": "-148477",
+    "date": "2024-06-20"
+   },
+   "confidence": 0.534,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    177,
+    1896,
+    730,
+    1933
+   ],
+   "raw_text": "15 giugno 2024 Documento di trasporto LS 985414",
+   "normalized_value": {
+    "number": "985414",
+    "date": "2024-06-15"
+   },
+   "confidence": 0.656,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    179,
+    2115,
+    723,
+    2152
+   ],
+   "raw_text": "27 giugno 2024 Documento di trasporto LS-196911",
+   "normalized_value": {
+    "number": "-196911",
+    "date": "2024-06-27"
+   },
+   "confidence": 0.516,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    180,
+    2378,
+    737,
+    2412
+   ],
+   "raw_text": "23 giugno 2024 Documento di trasporto LS-262760",
+   "normalized_value": {
+    "number": "-262760",
+    "date": "2024-06-23"
+   },
+   "confidence": 0.826,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    173,
+    1197,
+    1911,
+    1243
+   ],
+   "raw_text": "Scarpe antinfortunistiche S3 15 pezzi 96,00 8,1 % 1.440,00",
+   "normalized_value": "15",
+   "confidence": 0.538,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    173,
+    1197,
+    1911,
+    1243
+   ],
+   "raw_text": "Scarpe antinfortunistiche S3 15 pezzi 96,00 8,1 % 1.440,00",
+   "normalized_value": "96.00",
+   "confidence": 0.538,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    173,
+    1197,
+    1911,
+    1243
+   ],
+   "raw_text": "Scarpe antinfortunistiche S3 15 pezzi 96,00 8,1 % 1.440,00",
+   "normalized_value": "1440.00",
+   "confidence": 0.538,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    173,
+    1197,
+    1911,
+    1243
+   ],
+   "raw_text": "Scarpe antinfortunistiche S3 15 pezzi 96,00 8,1 % 1.440,00",
+   "normalized_value": "Scarpe antinfortunistiche S3",
+   "confidence": 0.538,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    177,
+    1281,
+    1911,
+    1330
+   ],
+   "raw_text": "Calibro digitale 150 mm 36 pezzi 135,00 8,1 % 4.860,00",
+   "normalized_value": "36",
+   "confidence": 0.901,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    177,
+    1281,
+    1911,
+    1330
+   ],
+   "raw_text": "Calibro digitale 150 mm 36 pezzi 135,00 8,1 % 4.860,00",
+   "normalized_value": "135.00",
+   "confidence": 0.901,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    177,
+    1281,
+    1911,
+    1330
+   ],
+   "raw_text": "Calibro digitale 150 mm 36 pezzi 135,00 8,1 % 4.860,00",
+   "normalized_value": "4860.00",
+   "confidence": 0.901,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    177,
+    1281,
+    1911,
+    1330
+   ],
+   "raw_text": "Calibro digitale 150 mm 36 pezzi 135,00 8,1 % 4.860,00",
+   "normalized_value": "Calibro digitale 150 mm",
+   "confidence": 0.901,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    177,
+    1413,
+    1912,
+    1460
+   ],
+   "raw_text": "Calibro digitale 150 mm 15 pezzi 135,00 8,19 2.025,00",
+   "normalized_value": "15",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    177,
+    1413,
+    1912,
+    1460
+   ],
+   "raw_text": "Calibro digitale 150 mm 15 pezzi 135,00 8,19 2.025,00",
+   "normalized_value": "8.19",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    177,
+    1413,
+    1912,
+    1460
+   ],
+   "raw_text": "Calibro digitale 150 mm 15 pezzi 135,00 8,19 2.025,00",
+   "normalized_value": "2025.00",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    177,
+    1413,
+    1912,
+    1460
+   ],
+   "raw_text": "Calibro digitale 150 mm 15 pezzi 135,00 8,19 2.025,00",
+   "normalized_value": "Calibro digitale 150 mm 135,00",
+   "confidence": 0.509,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    177,
+    1543,
+    1913,
+    1592
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 30 pezzi 58,00 8,1 % 1.740,00",
+   "normalized_value": "30",
+   "confidence": 0.896,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    177,
+    1543,
+    1913,
+    1592
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 30 pezzi 58,00 8,1 % 1.740,00",
+   "normalized_value": "58.00",
+   "confidence": 0.896,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    177,
+    1543,
+    1913,
+    1592
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 30 pezzi 58,00 8,1 % 1.740,00",
+   "normalized_value": "1740.00",
+   "confidence": 0.896,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    177,
+    1543,
+    1913,
+    1592
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 30 pezzi 58,00 8,1 % 1.740,00",
+   "normalized_value": "Tappi auricolari, 200 paia 19 giugno 2024 Documento di trasporto LS*338793",
+   "confidence": 0.896,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    177,
+    1677,
+    1914,
+    1723
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 24 pezzi 58,00 8,1% 1.392,00",
+   "normalized_value": "24",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    177,
+    1677,
+    1914,
+    1723
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 24 pezzi 58,00 8,1% 1.392,00",
+   "normalized_value": "58.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    177,
+    1677,
+    1914,
+    1723
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 24 pezzi 58,00 8,1% 1.392,00",
+   "normalized_value": "1392.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    177,
+    1677,
+    1914,
+    1723
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 24 pezzi 58,00 8,1% 1.392,00",
+   "normalized_value": "Tappi auricolari, 200 paia MOR.402 18 giugno 2024 Documento ditrasporto 1S-778574",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    179,
+    1807,
+    1914,
+    1855
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 60 pezzi 58,00 8,1% 3.480,00",
+   "normalized_value": "60",
+   "confidence": 0.565,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    179,
+    1807,
+    1914,
+    1855
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 60 pezzi 58,00 8,1% 3.480,00",
+   "normalized_value": "58.00",
+   "confidence": 0.565,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    179,
+    1807,
+    1914,
+    1855
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 60 pezzi 58,00 8,1% 3.480,00",
+   "normalized_value": "3480.00",
+   "confidence": 0.565,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    179,
+    1807,
+    1914,
+    1855
+   ],
+   "raw_text": "Tappi auricolari, 200 paia 60 pezzi 58,00 8,1% 3.480,00",
+   "normalized_value": "Tappi auricolari, 200 paia",
+   "confidence": 0.565,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    180,
+    1939,
+    1914,
+    1979
+   ],
+   "raw_text": "Inserto CNMG 120408 40 pezzi 7,55 8,19 302,00",
+   "normalized_value": "40",
+   "confidence": 0.554,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    180,
+    1939,
+    1914,
+    1979
+   ],
+   "raw_text": "Inserto CNMG 120408 40 pezzi 7,55 8,19 302,00",
+   "normalized_value": "8.19",
+   "confidence": 0.554,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    180,
+    1939,
+    1914,
+    1979
+   ],
+   "raw_text": "Inserto CNMG 120408 40 pezzi 7,55 8,19 302,00",
+   "normalized_value": "302.00",
+   "confidence": 0.554,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    180,
+    1939,
+    1914,
+    1979
+   ],
+   "raw_text": "Inserto CNMG 120408 40 pezzi 7,55 8,19 302,00",
+   "normalized_value": "Inserto CNMG 120408 7,55",
+   "confidence": 0.554,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    178,
+    2026,
+    1914,
+    2067
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 1 pezzi 105,00 8,1% 105,00",
+   "normalized_value": "1",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    178,
+    2026,
+    1914,
+    2067
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 1 pezzi 105,00 8,1% 105,00",
+   "normalized_value": "105.00",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    178,
+    2026,
+    1914,
+    2067
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 1 pezzi 105,00 8,1% 105,00",
+   "normalized_value": "105.00",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    178,
+    2026,
+    1914,
+    2067
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 1 pezzi 105,00 8,1% 105,00",
+   "normalized_value": "Chiave dinamometrica 20-100 Nm",
+   "confidence": 0.772,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 1,
+   "bbox": [
+    182,
+    2156,
+    1914,
+    2198
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 2 pezzi 105,00 8,1 % 210,00",
+   "normalized_value": "2",
+   "confidence": 0.527,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 1,
+   "bbox": [
+    182,
+    2156,
+    1914,
+    2198
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 2 pezzi 105,00 8,1 % 210,00",
+   "normalized_value": "105.00",
+   "confidence": 0.527,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    182,
+    2156,
+    1914,
+    2198
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 2 pezzi 105,00 8,1 % 210,00",
+   "normalized_value": "210.00",
+   "confidence": 0.527,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    182,
+    2156,
+    1914,
+    2198
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 2 pezzi 105,00 8,1 % 210,00",
+   "normalized_value": "Chiave dinamometrica 20-100 Nm 26 giugno 2024 Documento di trasporto 1S-686830",
+   "confidence": 0.527,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 1,
+   "bbox": [
+    182,
+    2289,
+    1916,
+    2329
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 150 pezzi 105,00 8,1 % 15.750,00",
+   "normalized_value": "150",
+   "confidence": 0.796,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 1,
+   "bbox": [
+    182,
+    2289,
+    1916,
+    2329
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 150 pezzi 105,00 8,1 % 15.750,00",
+   "normalized_value": "105.00",
+   "confidence": 0.796,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    182,
+    2289,
+    1916,
+    2329
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 150 pezzi 105,00 8,1 % 15.750,00",
+   "normalized_value": "15750.00",
+   "confidence": 0.796,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    182,
+    2289,
+    1916,
+    2329
+   ],
+   "raw_text": "Chiave dinamometrica 20-100 Nm 150 pezzi 105,00 8,1 % 15.750,00",
+   "normalized_value": "Chiave dinamometrica 20-100 Nm Pagina 2di 2",
+   "confidence": 0.796,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 1,
+   "bbox": [
+    859,
+    2625,
+    1219,
+    2654
+   ],
+   "raw_text": "RF78 8164 1554 8218",
+   "normalized_value": "RF78816415548218",
+   "confidence": 0.512,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    859,
+    2590,
+    1194,
+    2622
+   ],
+   "raw_text": "BICISWIFT: YMZYITUA",
+   "normalized_value": "YMZYITUA",
+   "confidence": 0.918,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1179,
+    245,
+    1880,
+    295
+   ],
+   "raw_text": "Totale imponibile 31.304,00",
+   "normalized_value": "31304.00",
+   "confidence": 0.937,
+   "extraction_method": "label_value ('totale imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    726,
+    308,
+    955,
+    383
+   ],
+   "raw_text": "96 IVA 8,1 96 31.304,00",
+   "normalized_value": "31304.00",
+   "confidence": 0.449,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1203,
+    367,
+    1866,
+    422
+   ],
+   "raw_text": "Totale da pagare €33.839,62",
+   "normalized_value": "33839.62",
+   "confidence": 0.991,
+   "extraction_method": "label_value ('totale')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    1203,
+    367,
+    1866,
+    422
+   ],
+   "raw_text": "Totale da pagare €33.839,62",
+   "normalized_value": "33839.62",
+   "confidence": 0.991,
+   "extraction_method": "label_value ('totale da pagare')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-d5fd1498ba7b.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 45
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 10
+   }
+  ],
+  "unassigned_segments": 49
+ },
+ "raw_ocr": {
+  "id": "doc-d5fd1498ba7b",
+  "file": "doc-d5fd1498ba7b.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina Idi 2",
+     "Moretti Srls.",
+     "Via dei Mille; 94",
+     "48121 Ravenna",
+     "Icalia",
+     "T+3902 41619340 E-mail ufficio@morettiit Sito www morettiit",
+     "Data 1 luglio 2024 Elsinore Research AG",
+     "Pagabile entro il 15 luglio 2024 Ufficio contabilità",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "Fattura 2024-0004",
+     "Consegnato il 27 giugno 2024 Cod. cliente 18.683 Ordine del 26 maggio 2024 - Documento di trasporto LS-981756",
+     "Descrizione Qtà PU. € % IVA Totale €",
+     "Scarpe antinfortunistiche S3 15 pezzi 96,00 8,1 % 1.440,00",
+     "MOR 978",
+     "Calibro digitale 150 mm 36 pezzi 135,00 8,1 % 4.860,00",
+     "MOR-188",
+     "17 giugno 2024 Documento di trasporto LS-203139",
+     "Calibro digitale 150 mm 15 pezzi 135,00 8,19 2.025,00",
+     "MOR188",
+     "20 giugno 2024 Documento di trasporto LS-148477",
+     "Tappi auricolari, 200 paia 30 pezzi 58,00 8,1 % 1.740,00",
+     "MOR402",
+     "19 giugno 2024 Documento di trasporto LS*338793",
+     "Tappi auricolari, 200 paia 24 pezzi 58,00 8,1% 1.392,00",
+     "MOR.402",
+     "18 giugno 2024 Documento ditrasporto 1S-778574",
+     "Tappi auricolari, 200 paia 60 pezzi 58,00 8,1% 3.480,00",
+     "MOR-402",
+     "15 giugno 2024 Documento di trasporto LS 985414",
+     "Inserto CNMG 120408 40 pezzi 7,55 8,19 302,00",
+     "MOR-171",
+     "Chiave dinamometrica 20-100 Nm 1 pezzi 105,00 8,1% 105,00",
+     "MOR-344",
+     "27 giugno 2024 Documento di trasporto LS-196911",
+     "Chiave dinamometrica 20-100 Nm 2 pezzi 105,00 8,1 % 210,00",
+     "MOR 344",
+     "26 giugno 2024 Documento di trasporto 1S-686830",
+     "Chiave dinamometrica 20-100 Nm 150 pezzi 105,00 8,1 % 15.750,00",
+     "MOR-344",
+     "23 giugno 2024 Documento di trasporto LS-262760",
+     "Moretti $ rlse T39 0241619340 Conto: [196 0885 8904 0043 4085 0556 761 Partita IVA [[89726390530",
+     "Via dei Mille  94 E-mail ufficio@morettiit Codice BICISWIFT: YMZYITUA Numero REA UQ434708",
+     "48121 Ravenna Sito www morettiit Riferimento: RF78 8164 1554 8218 Societa soggetta a direzione € coordinamento."
+    ],
+    "words": [
+     {
+      "text": "Pagina Idi 2",
+      "conf": 0.776,
+      "box": [
+       1788,
+       103,
+       1923,
+       134
+      ]
+     },
+     {
+      "text": "Moretti Srls.",
+      "conf": 0.668,
+      "box": [
+       901,
+       255,
+       1181,
+       299
+      ]
+     },
+     {
+      "text": "Via dei Mille; 94",
+      "conf": 0.717,
+      "box": [
+       940,
+       303,
+       1138,
+       339
+      ]
+     },
+     {
+      "text": "48121 Ravenna",
+      "conf": 0.998,
+      "box": [
+       950,
+       342,
+       1128,
+       372
+      ]
+     },
+     {
+      "text": "Icalia",
+      "conf": 0.833,
+      "box": [
+       1003,
+       377,
+       1073,
+       406
+      ]
+     },
+     {
+      "text": "T+3902 41619340",
+      "conf": 0.688,
+      "box": [
+       619,
+       466,
+       844,
+       495
+      ]
+     },
+     {
+      "text": "E-mail ufficio@morettiit",
+      "conf": 0.87,
+      "box": [
+       877,
+       464,
+       1187,
+       497
+      ]
+     },
+     {
+      "text": "Sito www morettiit",
+      "conf": 0.743,
+      "box": [
+       1214,
+       459,
+       1465,
+       500
+      ]
+     },
+     {
+      "text": "Data",
+      "conf": 0.991,
+      "box": [
+       313,
+       601,
+       385,
+       630
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.972,
+      "box": [
+       419,
+       604,
+       437,
+       629
+      ]
+     },
+     {
+      "text": "luglio 2024",
+      "conf": 0.959,
+      "box": [
+       431,
+       597,
+       592,
+       640
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.979,
+      "box": [
+       1079,
+       588,
+       1385,
+       624
+      ]
+     },
+     {
+      "text": "Pagabile entro il",
+      "conf": 0.973,
+      "box": [
+       154,
+       642,
+       387,
+       691
+      ]
+     },
+     {
+      "text": "15 luglio 2024",
+      "conf": 0.973,
+      "box": [
+       414,
+       641,
+       609,
+       689
+      ]
+     },
+     {
+      "text": "Ufficio contabilità",
+      "conf": 0.756,
+      "box": [
+       1082,
+       626,
+       1310,
+       670
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.993,
+      "box": [
+       1083,
+       671,
+       1256,
+       703
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.999,
+      "box": [
+       1083,
+       710,
+       1231,
+       743
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.874,
+      "box": [
+       1083,
+       749,
+       1196,
+       780
+      ]
+     },
+     {
+      "text": "Fattura 2024-0004",
+      "conf": 0.999,
+      "box": [
+       156,
+       949,
+       667,
+       1017
+      ]
+     },
+     {
+      "text": "Consegnato il 27 giugno 2024",
+      "conf": 0.812,
+      "box": [
+       156,
+       1056,
+       523,
+       1096
+      ]
+     },
+     {
+      "text": "Cod. cliente 18.683",
+      "conf": 0.751,
+      "box": [
+       532,
+       1057,
+       769,
+       1087
+      ]
+     },
+     {
+      "text": "Ordine del 26 maggio 2024 - Documento di trasporto LS-981756",
+      "conf": 0.727,
+      "box": [
+       778,
+       1052,
+       1558,
+       1095
+      ]
+     },
+     {
+      "text": "Descrizione",
+      "conf": 1.0,
+      "box": [
+       176,
+       1140,
+       349,
+       1173
+      ]
+     },
+     {
+      "text": "Qtà",
+      "conf": 0.988,
+      "box": [
+       1156,
+       1137,
+       1212,
+       1169
+      ]
+     },
+     {
+      "text": "PU. €",
+      "conf": 0.882,
+      "box": [
+       1336,
+       1137,
+       1432,
+       1169
+      ]
+     },
+     {
+      "text": "% IVA",
+      "conf": 0.887,
+      "box": [
+       1542,
+       1137,
+       1628,
+       1167
+      ]
+     },
+     {
+      "text": "Totale €",
+      "conf": 0.785,
+      "box": [
+       1786,
+       1135,
+       1911,
+       1164
+      ]
+     },
+     {
+      "text": "Scarpe antinfortunistiche S3",
+      "conf": 0.94,
+      "box": [
+       173,
+       1200,
+       560,
+       1243
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.855,
+      "box": [
+       1103,
+       1201,
+       1139,
+       1230
+      ]
+     },
+     {
+      "text": "96,00",
+      "conf": 0.978,
+      "box": [
+       1345,
+       1199,
+       1429,
+       1230
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.538,
+      "box": [
+       1555,
+       1199,
+       1630,
+       1228
+      ]
+     },
+     {
+      "text": "1.440,00",
+      "conf": 0.656,
+      "box": [
+       1788,
+       1197,
+       1911,
+       1228
+      ]
+     },
+     {
+      "text": "MOR 978",
+      "conf": 0.858,
+      "box": [
+       178,
+       1240,
+       292,
+       1269
+      ]
+     },
+     {
+      "text": "Calibro digitale 150 mm",
+      "conf": 0.901,
+      "box": [
+       177,
+       1287,
+       496,
+       1330
+      ]
+     },
+     {
+      "text": "36 pezzi",
+      "conf": 0.994,
+      "box": [
+       1100,
+       1284,
+       1217,
+       1324
+      ]
+     },
+     {
+      "text": "135,00",
+      "conf": 0.996,
+      "box": [
+       1334,
+       1286,
+       1429,
+       1317
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.909,
+      "box": [
+       1556,
+       1281,
+       1632,
+       1317
+      ]
+     },
+     {
+      "text": "4.860,00",
+      "conf": 0.988,
+      "box": [
+       1784,
+       1284,
+       1911,
+       1315
+      ]
+     },
+     {
+      "text": "MOR-188",
+      "conf": 0.973,
+      "box": [
+       178,
+       1327,
+       292,
+       1356
+      ]
+     },
+     {
+      "text": "17 giugno 2024",
+      "conf": 0.889,
+      "box": [
+       176,
+       1375,
+       342,
+       1406
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS-203139",
+      "conf": 0.587,
+      "box": [
+       352,
+       1370,
+       726,
+       1402
+      ]
+     },
+     {
+      "text": "Calibro digitale 150 mm",
+      "conf": 0.749,
+      "box": [
+       177,
+       1420,
+       498,
+       1460
+      ]
+     },
+     {
+      "text": "15",
+      "conf": 0.905,
+      "box": [
+       1105,
+       1418,
+       1141,
+       1450
+      ]
+     },
+     {
+      "text": "135,00",
+      "conf": 0.995,
+      "box": [
+       1336,
+       1416,
+       1429,
+       1448
+      ]
+     },
+     {
+      "text": "8,19",
+      "conf": 0.509,
+      "box": [
+       1558,
+       1416,
+       1630,
+       1445
+      ]
+     },
+     {
+      "text": "2.025,00",
+      "conf": 0.56,
+      "box": [
+       1787,
+       1413,
+       1912,
+       1449
+      ]
+     },
+     {
+      "text": "MOR188",
+      "conf": 0.962,
+      "box": [
+       178,
+       1460,
+       292,
+       1486
+      ]
+     },
+     {
+      "text": "20 giugno 2024",
+      "conf": 0.996,
+      "box": [
+       176,
+       1505,
+       349,
+       1537
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS-148477",
+      "conf": 0.534,
+      "box": [
+       358,
+       1503,
+       732,
+       1534
+      ]
+     },
+     {
+      "text": "Tappi auricolari, 200",
+      "conf": 0.896,
+      "box": [
+       177,
+       1550,
+       464,
+       1592
+      ]
+     },
+     {
+      "text": "30 pezzi",
+      "conf": 0.992,
+      "box": [
+       1098,
+       1547,
+       1218,
+       1587
+      ]
+     },
+     {
+      "text": "58,00",
+      "conf": 0.994,
+      "box": [
+       1348,
+       1549,
+       1432,
+       1580
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.901,
+      "box": [
+       1558,
+       1546,
+       1633,
+       1578
+      ]
+     },
+     {
+      "text": "1.740,00",
+      "conf": 0.943,
+      "box": [
+       1792,
+       1543,
+       1913,
+       1581
+      ]
+     },
+     {
+      "text": "MOR402",
+      "conf": 0.975,
+      "box": [
+       180,
+       1590,
+       296,
+       1619
+      ]
+     },
+     {
+      "text": "19 giugno 2024",
+      "conf": 0.761,
+      "box": [
+       175,
+       1634,
+       345,
+       1670
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS*338793",
+      "conf": 0.518,
+      "box": [
+       354,
+       1635,
+       730,
+       1665
+      ]
+     },
+     {
+      "text": "Tappi auricolari, 200",
+      "conf": 0.686,
+      "box": [
+       177,
+       1682,
+       462,
+       1723
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 1.0,
+      "box": [
+       1101,
+       1679,
+       1141,
+       1710
+      ]
+     },
+     {
+      "text": "58,00",
+      "conf": 0.897,
+      "box": [
+       1348,
+       1679,
+       1432,
+       1710
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.803,
+      "box": [
+       1560,
+       1679,
+       1633,
+       1708
+      ]
+     },
+     {
+      "text": "1.392,00",
+      "conf": 0.907,
+      "box": [
+       1793,
+       1677,
+       1914,
+       1708
+      ]
+     },
+     {
+      "text": "MOR.402",
+      "conf": 0.512,
+      "box": [
+       180,
+       1722,
+       296,
+       1749
+      ]
+     },
+     {
+      "text": "18 giugno 2024",
+      "conf": 0.999,
+      "box": [
+       178,
+       1768,
+       346,
+       1799
+      ]
+     },
+     {
+      "text": "Documento ditrasporto 1S-778574",
+      "conf": 0.541,
+      "box": [
+       356,
+       1766,
+       730,
+       1798
+      ]
+     },
+     {
+      "text": "Tappi auricolari, 200",
+      "conf": 0.986,
+      "box": [
+       179,
+       1813,
+       464,
+       1855
+      ]
+     },
+     {
+      "text": "60 pezzi",
+      "conf": 0.999,
+      "box": [
+       1100,
+       1809,
+       1220,
+       1849
+      ]
+     },
+     {
+      "text": "58,00",
+      "conf": 0.994,
+      "box": [
+       1348,
+       1811,
+       1432,
+       1843
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.565,
+      "box": [
+       1560,
+       1809,
+       1633,
+       1840
+      ]
+     },
+     {
+      "text": "3.480,00",
+      "conf": 0.851,
+      "box": [
+       1786,
+       1807,
+       1914,
+       1840
+      ]
+     },
+     {
+      "text": "MOR-402",
+      "conf": 0.995,
+      "box": [
+       180,
+       1852,
+       296,
+       1882
+      ]
+     },
+     {
+      "text": "15 giugno 2024",
+      "conf": 0.852,
+      "box": [
+       177,
+       1897,
+       345,
+       1933
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS 985414",
+      "conf": 0.656,
+      "box": [
+       354,
+       1896,
+       730,
+       1927
+      ]
+     },
+     {
+      "text": "Inserto CNMG 120408",
+      "conf": 0.694,
+      "box": [
+       180,
+       1946,
+       484,
+       1977
+      ]
+     },
+     {
+      "text": "40",
+      "conf": 1.0,
+      "box": [
+       1101,
+       1944,
+       1141,
+       1973
+      ]
+     },
+     {
+      "text": "7,55",
+      "conf": 0.554,
+      "box": [
+       1373,
+       1942,
+       1434,
+       1975
+      ]
+     },
+     {
+      "text": "8,19",
+      "conf": 0.617,
+      "box": [
+       1560,
+       1942,
+       1633,
+       1971
+      ]
+     },
+     {
+      "text": "302,00",
+      "conf": 0.987,
+      "box": [
+       1814,
+       1939,
+       1914,
+       1971
+      ]
+     },
+     {
+      "text": "MOR-171",
+      "conf": 0.557,
+      "box": [
+       180,
+       1985,
+       285,
+       2012
+      ]
+     },
+     {
+      "text": "Chiave dinamometrica 20-100 Nm",
+      "conf": 0.772,
+      "box": [
+       178,
+       2028,
+       648,
+       2067
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.958,
+      "box": [
+       1127,
+       2034,
+       1145,
+       2056
+      ]
+     },
+     {
+      "text": "105,00",
+      "conf": 0.821,
+      "box": [
+       1336,
+       2028,
+       1432,
+       2060
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.797,
+      "box": [
+       1560,
+       2028,
+       1633,
+       2057
+      ]
+     },
+     {
+      "text": "105,00",
+      "conf": 0.843,
+      "box": [
+       1818,
+       2026,
+       1914,
+       2057
+      ]
+     },
+     {
+      "text": "MOR-344",
+      "conf": 0.717,
+      "box": [
+       183,
+       2069,
+       296,
+       2099
+      ]
+     },
+     {
+      "text": "27 giugno 2024",
+      "conf": 0.777,
+      "box": [
+       179,
+       2116,
+       350,
+       2152
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS-196911",
+      "conf": 0.516,
+      "box": [
+       358,
+       2115,
+       723,
+       2147
+      ]
+     },
+     {
+      "text": "Chiave dinamometrica 20-100 Nm",
+      "conf": 0.915,
+      "box": [
+       182,
+       2162,
+       647,
+       2198
+      ]
+     },
+     {
+      "text": "2 pezzi",
+      "conf": 1.0,
+      "box": [
+       1120,
+       2157,
+       1221,
+       2197
+      ]
+     },
+     {
+      "text": "105,00",
+      "conf": 0.856,
+      "box": [
+       1336,
+       2159,
+       1434,
+       2190
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.527,
+      "box": [
+       1560,
+       2159,
+       1635,
+       2190
+      ]
+     },
+     {
+      "text": "210,00",
+      "conf": 0.959,
+      "box": [
+       1818,
+       2156,
+       1914,
+       2188
+      ]
+     },
+     {
+      "text": "MOR 344",
+      "conf": 0.759,
+      "box": [
+       183,
+       2202,
+       296,
+       2231
+      ]
+     },
+     {
+      "text": "26 giugno 2024",
+      "conf": 0.962,
+      "box": [
+       180,
+       2248,
+       351,
+       2281
+      ]
+     },
+     {
+      "text": "Documento di trasporto 1S-686830",
+      "conf": 0.768,
+      "box": [
+       361,
+       2248,
+       744,
+       2279
+      ]
+     },
+     {
+      "text": "Chiave dinamometrica 20-100 Nm",
+      "conf": 0.941,
+      "box": [
+       182,
+       2291,
+       647,
+       2327
+      ]
+     },
+     {
+      "text": "150 pezzi",
+      "conf": 0.996,
+      "box": [
+       1088,
+       2289,
+       1222,
+       2329
+      ]
+     },
+     {
+      "text": "105,00",
+      "conf": 0.989,
+      "box": [
+       1336,
+       2291,
+       1434,
+       2322
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.796,
+      "box": [
+       1562,
+       2289,
+       1637,
+       2322
+      ]
+     },
+     {
+      "text": "15.750,00",
+      "conf": 0.967,
+      "box": [
+       1782,
+       2289,
+       1916,
+       2320
+      ]
+     },
+     {
+      "text": "MOR-344",
+      "conf": 0.993,
+      "box": [
+       183,
+       2331,
+       300,
+       2362
+      ]
+     },
+     {
+      "text": "23 giugno 2024",
+      "conf": 0.974,
+      "box": [
+       180,
+       2380,
+       351,
+       2412
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS-262760",
+      "conf": 0.826,
+      "box": [
+       360,
+       2378,
+       737,
+       2409
+      ]
+     },
+     {
+      "text": "Moretti $ rlse",
+      "conf": 0.255,
+      "box": [
+       167,
+       2563,
+       317,
+       2590
+      ]
+     },
+     {
+      "text": "T39 0241619340",
+      "conf": 0.736,
+      "box": [
+       464,
+       2561,
+       664,
+       2587
+      ]
+     },
+     {
+      "text": "Conto: [196 0885 8904 0043 4085 0556 761",
+      "conf": 0.383,
+      "box": [
+       859,
+       2558,
+       1329,
+       2587
+      ]
+     },
+     {
+      "text": "Partita IVA [[89726390530",
+      "conf": 0.361,
+      "box": [
+       1453,
+       2556,
+       1742,
+       2583
+      ]
+     },
+     {
+      "text": "Via dei Mille  94",
+      "conf": 0.42,
+      "box": [
+       164,
+       2595,
+       337,
+       2624
+      ]
+     },
+     {
+      "text": "E-mail ufficio@morettiit",
+      "conf": 0.818,
+      "box": [
+       463,
+       2590,
+       736,
+       2627
+      ]
+     },
+     {
+      "text": "Codice BICISWIFT: YMZYITUA",
+      "conf": 0.918,
+      "box": [
+       859,
+       2590,
+       1194,
+       2622
+      ]
+     },
+     {
+      "text": "Numero REA UQ434708",
+      "conf": 0.733,
+      "box": [
+       1453,
+       2590,
+       1722,
+       2619
+      ]
+     },
+     {
+      "text": "48121 Ravenna",
+      "conf": 0.932,
+      "box": [
+       167,
+       2631,
+       324,
+       2656
+      ]
+     },
+     {
+      "text": "Sito www morettiit",
+      "conf": 0.438,
+      "box": [
+       461,
+       2627,
+       680,
+       2656
+      ]
+     },
+     {
+      "text": "Riferimento: RF78 8164 1554 8218",
+      "conf": 0.512,
+      "box": [
+       859,
+       2625,
+       1219,
+       2654
+      ]
+     },
+     {
+      "text": "Societa soggetta a direzione € coordinamento.",
+      "conf": 0.678,
+      "box": [
+       1452,
+       2621,
+       1935,
+       2657
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 0.996,
+      "box": [
+       1135,
+       1198,
+       1215,
+       1236
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 0.997,
+      "box": [
+       1135,
+       1415,
+       1216,
+       1454
+      ]
+     },
+     {
+      "text": "paia",
+      "conf": 0.984,
+      "box": [
+       456,
+       1547,
+       524,
+       1589
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 1.0,
+      "box": [
+       1137,
+       1677,
+       1217,
+       1716
+      ]
+     },
+     {
+      "text": "paia",
+      "conf": 0.912,
+      "box": [
+       456,
+       1678,
+       525,
+       1722
+      ]
+     },
+     {
+      "text": "paia",
+      "conf": 0.973,
+      "box": [
+       456,
+       1810,
+       526,
+       1852
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 0.99,
+      "box": [
+       1138,
+       1940,
+       1219,
+       1979
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 0.999,
+      "box": [
+       1139,
+       2027,
+       1219,
+       2065
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina 2di 2",
+     "Castelletto IVA Totale imponibile 31.304,00",
+     "96 IVA Netto Imposta Imposta 2.535,62",
+     "8,1 96 31.304,00 2.535,62",
+     "Totale da pagare €33.839,62",
+     "Pagamento a 14 giorni data fattura.",
+     "Conto: 1T96 Q885 8904 0043 4085 0556 761 Partica IVA 1189726390530",
+     "Moretu S rls T*3902 41619340 Numero REA UQ-434708",
+     "Via dei Mille; 94 E-mail ufficio@morettiit Codice BICISWIFT: YMZYITUA Societa soggetta a direzione coordinamento",
+     "48121 Ravenna Sito wwwmorettiit Riferimento: RF78 8164 1554 8218"
+    ],
+    "words": [
+     {
+      "text": "Pagina 2di 2",
+      "conf": 0.882,
+      "box": [
+       1735,
+       90,
+       1876,
+       126
+      ]
+     },
+     {
+      "text": "Castelletto IVA",
+      "conf": 0.718,
+      "box": [
+       706,
+       253,
+       889,
+       289
+      ]
+     },
+     {
+      "text": "Totale imponibile",
+      "conf": 0.993,
+      "box": [
+       1179,
+       250,
+       1422,
+       295
+      ]
+     },
+     {
+      "text": "31.304,00",
+      "conf": 0.937,
+      "box": [
+       1739,
+       245,
+       1880,
+       283
+      ]
+     },
+     {
+      "text": "96 IVA",
+      "conf": 0.449,
+      "box": [
+       726,
+       308,
+       801,
+       335
+      ]
+     },
+     {
+      "text": "Netto",
+      "conf": 0.692,
+      "box": [
+       879,
+       304,
+       954,
+       333
+      ]
+     },
+     {
+      "text": "Imposta",
+      "conf": 1.0,
+      "box": [
+       984,
+       304,
+       1091,
+       335
+      ]
+     },
+     {
+      "text": "2.535,62",
+      "conf": 0.794,
+      "box": [
+       1760,
+       300,
+       1878,
+       336
+      ]
+     },
+     {
+      "text": "Imposta",
+      "conf": 1.0,
+      "box": [
+       1181,
+       314,
+       1300,
+       351
+      ]
+     },
+     {
+      "text": "8,1 96",
+      "conf": 0.471,
+      "box": [
+       739,
+       351,
+       805,
+       383
+      ]
+     },
+     {
+      "text": "31.304,00",
+      "conf": 0.997,
+      "box": [
+       835,
+       347,
+       955,
+       379
+      ]
+     },
+     {
+      "text": "2.535,62",
+      "conf": 0.715,
+      "box": [
+       991,
+       347,
+       1091,
+       376
+      ]
+     },
+     {
+      "text": "Totale da pagare",
+      "conf": 0.997,
+      "box": [
+       1203,
+       378,
+       1472,
+       422
+      ]
+     },
+     {
+      "text": "€33.839,62",
+      "conf": 0.991,
+      "box": [
+       1667,
+       367,
+       1866,
+       415
+      ]
+     },
+     {
+      "text": "Pagamento a 14 giorni data fattura.",
+      "conf": 0.952,
+      "box": [
+       112,
+       507,
+       581,
+       556
+      ]
+     },
+     {
+      "text": "41619340",
+      "conf": 0.997,
+      "box": [
+       546,
+       2567,
+       653,
+       2594
+      ]
+     },
+     {
+      "text": "Conto: 1T96 Q885 8904 0043 4085 0556 761",
+      "conf": 0.658,
+      "box": [
+       846,
+       2553,
+       1318,
+       2591
+      ]
+     },
+     {
+      "text": "Partica IVA 1189726390530",
+      "conf": 0.823,
+      "box": [
+       1441,
+       2547,
+       1731,
+       2576
+      ]
+     },
+     {
+      "text": "Moretu S rls",
+      "conf": 0.502,
+      "box": [
+       154,
+       2574,
+       305,
+       2605
+      ]
+     },
+     {
+      "text": "T*3902",
+      "conf": 0.539,
+      "box": [
+       450,
+       2570,
+       550,
+       2597
+      ]
+     },
+     {
+      "text": "Numero REA UQ-434708",
+      "conf": 0.688,
+      "box": [
+       1444,
+       2578,
+       1711,
+       2610
+      ]
+     },
+     {
+      "text": "Via dei Mille; 94",
+      "conf": 0.501,
+      "box": [
+       155,
+       2606,
+       328,
+       2638
+      ]
+     },
+     {
+      "text": "E-mail ufficio@morettiit",
+      "conf": 0.727,
+      "box": [
+       450,
+       2598,
+       724,
+       2634
+      ]
+     },
+     {
+      "text": "Codice BICISWIFT: YMZYITUA",
+      "conf": 0.659,
+      "box": [
+       849,
+       2588,
+       1186,
+       2625
+      ]
+     },
+     {
+      "text": "direzione",
+      "conf": 0.996,
+      "box": [
+       1633,
+       2613,
+       1740,
+       2642
+      ]
+     },
+     {
+      "text": "coordinamento",
+      "conf": 0.953,
+      "box": [
+       1752,
+       2609,
+       1923,
+       2640
+      ]
+     },
+     {
+      "text": "Riferimento: RF78 8164 1554 8218",
+      "conf": 0.79,
+      "box": [
+       850,
+       2625,
+       1210,
+       2656
+      ]
+     },
+     {
+      "text": "Societa soggetta a",
+      "conf": 0.686,
+      "box": [
+       1444,
+       2618,
+       1635,
+       2649
+      ]
+     },
+     {
+      "text": "48121 Ravenna",
+      "conf": 0.584,
+      "box": [
+       155,
+       2643,
+       314,
+       2670
+      ]
+     },
+     {
+      "text": "Sito wwwmorettiit",
+      "conf": 0.979,
+      "box": [
+       451,
+       2631,
+       670,
+       2668
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

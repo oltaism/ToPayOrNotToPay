@@ -1,0 +1,2504 @@
+{
+ "document": {
+  "id": "doc-6f31e8a53f59",
+  "file": "doc-6f31e8a53f59.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0026/2025",
+  "issue_date": "2025-09-12",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": "2025-09-12",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Logistique Dufour SARL",
+  "address": {
+   "street": "Rue Anatole France 129",
+   "postal_code": "69007",
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "phone": null,
+  "email": "factures@logistique-dufour.fr",
+  "website": "www.logistique-dufour.fr",
+  "vat_id": "CHE-277.813.921",
+  "company_id": "FR15474176450"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Service comptabilité",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "LOG-198",
+   "description": "Assurance transport",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "28.50",
+   "discount_amount": null,
+   "tax_code": "B",
+   "tax_rate_percent": null,
+   "net_amount": "28.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-763596",
+     "date": "2025-09-03"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "LOG-198",
+   "description": "Assurance transport",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "28.50",
+   "discount_amount": null,
+   "tax_code": "B",
+   "tax_rate_percent": null,
+   "net_amount": "28.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-661787",
+     "date": "2025-09-07"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "LOG-164",
+   "description": "Matériel d'emballage",
+   "quantity": "6.00",
+   "unit": "pc",
+   "unit_price": "31.50",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "189.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-494328",
+     "date": "2025-09-01"
+    }
+   ]
+  },
+  {
+   "line_number": "4",
+   "product_code": "LOG-164",
+   "description": "Matériel d'emballage",
+   "quantity": "5.00",
+   "unit": "pc",
+   "unit_price": "31.50",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "157.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-281811",
+     "date": "2025-09-06"
+    }
+   ]
+  },
+  {
+   "line_number": "5",
+   "product_code": "LOG-164",
+   "description": "Matériel d'emballage",
+   "quantity": "200.00",
+   "unit": "pc",
+   "unit_price": "31.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "6300.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-919074",
+     "date": "2025-09-04"
+    }
+   ]
+  },
+  {
+   "line_number": "6",
+   "product_code": "LOG-164",
+   "description": "Matériel d'emballage",
+   "quantity": "15.00",
+   "unit": "pc",
+   "unit_price": "31.50",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "472.50",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-820629",
+     "date": "2025-09-05"
+    }
+   ]
+  },
+  {
+   "line_number": "7",
+   "product_code": "LOG-164",
+   "description": "Matériel d'emballage",
+   "quantity": "48.00",
+   "unit": "pc",
+   "unit_price": "31.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1512.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-690093",
+     "date": "2025-09-01"
+    }
+   ]
+  },
+  {
+   "line_number": "8",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "1.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "23.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-992480",
+     "date": "2025-09-12"
+    }
+   ]
+  },
+  {
+   "line_number": "9",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "1.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "23.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-754792",
+     "date": "2025-09-04"
+    }
+   ]
+  },
+  {
+   "line_number": "10",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois · 129 Rue Anatole France · · · ·",
+   "quantity": "25.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "575.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-419575",
+     "date": "2025-09-06"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Web www.logistique-dufour.fr · IDE suisse : CHE retard : trois fois le taux d'intérêt légal.",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "277813.921",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "11",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "150.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "3450.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-252188",
+     "date": "2025-09-04"
+    }
+   ]
+  },
+  {
+   "line_number": "12",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "12.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "276.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-265691",
+     "date": "2025-09-01"
+    }
+   ]
+  },
+  {
+   "line_number": "13",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "25.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "575.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-300317",
+     "date": "2025-09-06"
+    }
+   ]
+  },
+  {
+   "line_number": "14",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "10.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "230.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-809690",
+     "date": "2025-09-08"
+    }
+   ]
+  },
+  {
+   "line_number": "15",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "2.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "46.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-708951",
+     "date": "2025-09-04"
+    }
+   ]
+  },
+  {
+   "line_number": "16",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois",
+   "quantity": "12.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "net_amount": "276.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-656033",
+     "date": "2025-09-02"
+    }
+   ]
+  },
+  {
+   "line_number": "17",
+   "product_code": "LOG-254",
+   "description": "Stockage par emplacement de palette et mois A = TVA 8,1 % B = TVA 0 %",
+   "quantity": "500.00",
+   "unit": "pc",
+   "unit_price": "23.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "11500.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "-467332",
+     "date": "2025-09-04"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Montant hors TVA",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "25662.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "TVA 0 % de",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "57.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "net_amount": "0.00",
+   "currency": null,
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "TVA de",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "25605.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "2074.01",
+   "currency": null,
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "0.00",
+   "taxable_amount": "57.00",
+   "tax_amount": "0.00"
+  },
+  {
+   "tax_code": "A",
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "25605.00",
+   "tax_amount": "2074.01"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "25662.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "25662.00",
+  "total_including_tax": "27736.01",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Délai de paiement : 20 jours.",
+  "iban": "FR7645979659295449783106697",
+  "bic": "GZJNFRGH",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "82885/69",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "L o g i s t i q u e D u fo fo u r",
+   "page": 1,
+   "bbox": [
+    316,
+    275,
+    806,
+    331
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Téléphone 03 95 31 83 00",
+   "page": 1,
+   "bbox": [
+    1477,
+    413,
+    1839,
+    444
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable jusqu'au",
+   "page": 1,
+   "bbox": [
+    229,
+    898,
+    520,
+    932
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous nous permettons de vous facturer :",
+   "page": 1,
+   "bbox": [
+    229,
+    1223,
+    875,
+    1257
+   ]
+  },
+  {
+   "category": "other",
+   "text": "69007 Lyon Téléphone 03 95 31 83 00 Courriel factures@logistique-dufour.fr",
+   "page": 1,
+   "bbox": [
+    859,
+    2725,
+    1811,
+    2751
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Délai de paiement : 20 jours.",
+   "page": 2,
+   "bbox": [
+    229,
+    1881,
+    676,
+    1915
+   ]
+  },
+  {
+   "category": "other",
+   "text": "129 Rue Anatole France",
+   "page": 2,
+   "bbox": [
+    552,
+    2725,
+    836,
+    2745
+   ]
+  },
+  {
+   "category": "other",
+   "text": "retard : trois fois le taux d'intérêt légal.",
+   "page": 2,
+   "bbox": [
+    799,
+    2792,
+    1267,
+    2819
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 25662.00 + tax 25662.00 = 51324.00, the invoice shows 27736.01",
+    "candidates": [
+     "27736.01",
+     "51324.00"
+    ]
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country FR"
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 21 line amounts add up to 331211.931, the subtotal shows 25662.00",
+    "candidates": [
+     "25662.00",
+     "331211.931"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 2074.01, the tax total shows 25662.00",
+    "candidates": [
+     "25662.00",
+     "2074.01"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1012,
+    626,
+    1359,
+    653
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1009,
+    672,
+    1309,
+    706
+   ],
+   "raw_text": "Service comptabilité",
+   "normalized_value": "Service comptabilité",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1009,
+    719,
+    1209,
+    744
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1009,
+    819,
+    1460,
+    842
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": null,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    229,
+    630,
+    763,
+    657
+   ],
+   "raw_text": "Réf. facture 0026/2025",
+   "normalized_value": "0026/2025",
+   "confidence": null,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    229,
+    684,
+    776,
+    718
+   ],
+   "raw_text": "Date de prestation 12/09/2025",
+   "normalized_value": "2025-09-12",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    229,
+    684,
+    776,
+    718
+   ],
+   "raw_text": "Date de prestation 12/09/2025",
+   "normalized_value": "2025-09-12",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('date de prestation')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    229,
+    791,
+    744,
+    817
+   ],
+   "raw_text": "82885/69",
+   "normalized_value": "82885/69",
+   "confidence": null,
+   "extraction_method": "label_value ('n° de commande')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1044,
+    239,
+    1637,
+    289
+   ],
+   "raw_text": "Logistique Dufour SARL",
+   "normalized_value": "Logistique Dufour SARL",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1046,
+    301,
+    1378,
+    325
+   ],
+   "raw_text": "129 Rue Anatole France",
+   "normalized_value": "Rue Anatole France 129",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1046,
+    344,
+    1230,
+    373
+   ],
+   "raw_text": "F-69007 Lyon",
+   "normalized_value": "69007",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1046,
+    344,
+    1230,
+    373
+   ],
+   "raw_text": "F-69007 Lyon",
+   "normalized_value": "Lyon",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    1046,
+    301,
+    1378,
+    325
+   ],
+   "raw_text": "129 Rue Anatole France",
+   "normalized_value": "FR",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1301,
+    454,
+    1840,
+    485
+   ],
+   "raw_text": "Courriel factures@logistique-dufour.fr",
+   "normalized_value": "factures@logistique-dufour.fr",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1415,
+    495,
+    1840,
+    526
+   ],
+   "raw_text": "www.logistique-dufour.fr",
+   "normalized_value": "www.logistique-dufour.fr",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    657,
+    2759,
+    1011,
+    2779
+   ],
+   "raw_text": "CHE-277.813.921",
+   "normalized_value": "CHE-277.813.921",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 1,
+   "bbox": [
+    1039,
+    2759,
+    1319,
+    2779
+   ],
+   "raw_text": "N° TVA FR15474176450",
+   "normalized_value": "FR15474176450",
+   "confidence": null,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    1440,
+    610,
+    1460
+   ],
+   "raw_text": "03/09/2025 · BL n° LS-763596",
+   "normalized_value": {
+    "number": "-763596",
+    "date": "2025-09-03"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    1558,
+    610,
+    1578
+   ],
+   "raw_text": "07/09/2025 · BL n° LS-661787",
+   "normalized_value": {
+    "number": "-661787",
+    "date": "2025-09-07"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    1675,
+    610,
+    1696
+   ],
+   "raw_text": "01/09/2025 · BL n° LS-494328",
+   "normalized_value": {
+    "number": "-494328",
+    "date": "2025-09-01"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    1793,
+    605,
+    1813
+   ],
+   "raw_text": "06/09/2025 · BL n° LS-281811",
+   "normalized_value": {
+    "number": "-281811",
+    "date": "2025-09-06"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    1911,
+    610,
+    1931
+   ],
+   "raw_text": "04/09/2025 · BL n° LS-919074",
+   "normalized_value": {
+    "number": "-919074",
+    "date": "2025-09-04"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    2029,
+    610,
+    2049
+   ],
+   "raw_text": "05/09/2025 · BL n° LS-820629",
+   "normalized_value": {
+    "number": "-820629",
+    "date": "2025-09-05"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    2146,
+    609,
+    2166
+   ],
+   "raw_text": "01/09/2025 · BL n° LS-690093",
+   "normalized_value": {
+    "number": "-690093",
+    "date": "2025-09-01"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    243,
+    2310,
+    610,
+    2330
+   ],
+   "raw_text": "12/09/2025 · BL n° LS-992480",
+   "normalized_value": {
+    "number": "-992480",
+    "date": "2025-09-12"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    2473,
+    610,
+    2493
+   ],
+   "raw_text": "04/09/2025 · BL n° LS-754792",
+   "normalized_value": {
+    "number": "-754792",
+    "date": "2025-09-04"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    2636,
+    609,
+    2657
+   ],
+   "raw_text": "06/09/2025 · BL n° LS-419575",
+   "normalized_value": {
+    "number": "-419575",
+    "date": "2025-09-06"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    242,
+    428,
+    610,
+    448
+   ],
+   "raw_text": "04/09/2025 · BL n° LS-252188",
+   "normalized_value": {
+    "number": "-252188",
+    "date": "2025-09-04"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[12].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    242,
+    591,
+    605,
+    612
+   ],
+   "raw_text": "01/09/2025 · BL n° LS-265691",
+   "normalized_value": {
+    "number": "-265691",
+    "date": "2025-09-01"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    242,
+    755,
+    610,
+    775
+   ],
+   "raw_text": "06/09/2025 · BL n° LS-300317",
+   "normalized_value": {
+    "number": "-300317",
+    "date": "2025-09-06"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    242,
+    918,
+    610,
+    938
+   ],
+   "raw_text": "08/09/2025 · BL n° LS-809690",
+   "normalized_value": {
+    "number": "-809690",
+    "date": "2025-09-08"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[15].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    242,
+    1082,
+    605,
+    1102
+   ],
+   "raw_text": "04/09/2025 · BL n° LS-708951",
+   "normalized_value": {
+    "number": "-708951",
+    "date": "2025-09-04"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    242,
+    1245,
+    609,
+    1265
+   ],
+   "raw_text": "02/09/2025 · BL n° LS-656033",
+   "normalized_value": {
+    "number": "-656033",
+    "date": "2025-09-02"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[17].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    242,
+    1408,
+    610,
+    1429
+   ],
+   "raw_text": "04/09/2025 · BL n° LS-467332",
+   "normalized_value": {
+    "number": "-467332",
+    "date": "2025-09-04"
+   },
+   "confidence": null,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    244,
+    1383,
+    1823,
+    1418
+   ],
+   "raw_text": "1 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    244,
+    1383,
+    1823,
+    1418
+   ],
+   "raw_text": "1 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "28.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    244,
+    1383,
+    1823,
+    1418
+   ],
+   "raw_text": "1 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "28.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    244,
+    1383,
+    1823,
+    1418
+   ],
+   "raw_text": "1 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "Assurance transport",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    242,
+    1501,
+    1823,
+    1535
+   ],
+   "raw_text": "2 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    242,
+    1501,
+    1823,
+    1535
+   ],
+   "raw_text": "2 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "28.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    242,
+    1501,
+    1823,
+    1535
+   ],
+   "raw_text": "2 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "28.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    242,
+    1501,
+    1823,
+    1535
+   ],
+   "raw_text": "2 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+   "normalized_value": "Assurance transport",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    242,
+    1618,
+    1823,
+    1653
+   ],
+   "raw_text": "3 LOG-164 Matériel d'emballage 6,00 pc 31,50 A 189,00",
+   "normalized_value": "6.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    242,
+    1618,
+    1823,
+    1653
+   ],
+   "raw_text": "3 LOG-164 Matériel d'emballage 6,00 pc 31,50 A 189,00",
+   "normalized_value": "31.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    242,
+    1618,
+    1823,
+    1653
+   ],
+   "raw_text": "3 LOG-164 Matériel d'emballage 6,00 pc 31,50 A 189,00",
+   "normalized_value": "189.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    242,
+    1618,
+    1823,
+    1653
+   ],
+   "raw_text": "3 LOG-164 Matériel d'emballage 6,00 pc 31,50 A 189,00",
+   "normalized_value": "Matériel d'emballage",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    241,
+    1736,
+    1823,
+    1771
+   ],
+   "raw_text": "4 LOG-164 Matériel d'emballage 5,00 pc 31,50 A 157,50",
+   "normalized_value": "5.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    241,
+    1736,
+    1823,
+    1771
+   ],
+   "raw_text": "4 LOG-164 Matériel d'emballage 5,00 pc 31,50 A 157,50",
+   "normalized_value": "31.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    241,
+    1736,
+    1823,
+    1771
+   ],
+   "raw_text": "4 LOG-164 Matériel d'emballage 5,00 pc 31,50 A 157,50",
+   "normalized_value": "157.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    241,
+    1736,
+    1823,
+    1771
+   ],
+   "raw_text": "4 LOG-164 Matériel d'emballage 5,00 pc 31,50 A 157,50",
+   "normalized_value": "Matériel d'emballage",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    243,
+    1854,
+    1823,
+    1889
+   ],
+   "raw_text": "5 LOG-164 Matériel d'emballage 200,00 pc 31,50 A 6 300,00",
+   "normalized_value": "200.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    243,
+    1854,
+    1823,
+    1889
+   ],
+   "raw_text": "5 LOG-164 Matériel d'emballage 200,00 pc 31,50 A 6 300,00",
+   "normalized_value": "31.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    243,
+    1854,
+    1823,
+    1889
+   ],
+   "raw_text": "5 LOG-164 Matériel d'emballage 200,00 pc 31,50 A 6 300,00",
+   "normalized_value": "6300.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    243,
+    1854,
+    1823,
+    1889
+   ],
+   "raw_text": "5 LOG-164 Matériel d'emballage 200,00 pc 31,50 A 6 300,00",
+   "normalized_value": "Matériel d'emballage",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    243,
+    1971,
+    1823,
+    2006
+   ],
+   "raw_text": "6 LOG-164 Matériel d'emballage 15,00 pc 31,50 A 472,50",
+   "normalized_value": "15.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    243,
+    1971,
+    1823,
+    2006
+   ],
+   "raw_text": "6 LOG-164 Matériel d'emballage 15,00 pc 31,50 A 472,50",
+   "normalized_value": "31.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    243,
+    1971,
+    1823,
+    2006
+   ],
+   "raw_text": "6 LOG-164 Matériel d'emballage 15,00 pc 31,50 A 472,50",
+   "normalized_value": "472.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    243,
+    1971,
+    1823,
+    2006
+   ],
+   "raw_text": "6 LOG-164 Matériel d'emballage 15,00 pc 31,50 A 472,50",
+   "normalized_value": "Matériel d'emballage",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    242,
+    2089,
+    1823,
+    2124
+   ],
+   "raw_text": "7 LOG-164 Matériel d'emballage 48,00 pc 31,50 A 1 512,00",
+   "normalized_value": "48.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    242,
+    2089,
+    1823,
+    2124
+   ],
+   "raw_text": "7 LOG-164 Matériel d'emballage 48,00 pc 31,50 A 1 512,00",
+   "normalized_value": "31.50",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    242,
+    2089,
+    1823,
+    2124
+   ],
+   "raw_text": "7 LOG-164 Matériel d'emballage 48,00 pc 31,50 A 1 512,00",
+   "normalized_value": "1512.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    242,
+    2089,
+    1823,
+    2124
+   ],
+   "raw_text": "7 LOG-164 Matériel d'emballage 48,00 pc 31,50 A 1 512,00",
+   "normalized_value": "Matériel d'emballage",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 1,
+   "bbox": [
+    242,
+    2207,
+    1823,
+    2242
+   ],
+   "raw_text": "8 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].unit_price",
+   "page": 1,
+   "bbox": [
+    242,
+    2207,
+    1823,
+    2242
+   ],
+   "raw_text": "8 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    242,
+    2207,
+    1823,
+    2242
+   ],
+   "raw_text": "8 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    242,
+    2207,
+    1823,
+    2242
+   ],
+   "raw_text": "8 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 1,
+   "bbox": [
+    242,
+    2370,
+    1823,
+    2405
+   ],
+   "raw_text": "9 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "1.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 1,
+   "bbox": [
+    242,
+    2370,
+    1823,
+    2405
+   ],
+   "raw_text": "9 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 1,
+   "bbox": [
+    242,
+    2370,
+    1823,
+    2405
+   ],
+   "raw_text": "9 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 1,
+   "bbox": [
+    242,
+    2370,
+    1823,
+    2405
+   ],
+   "raw_text": "9 LOG-254 Stockage par emplacement de palette et 1,00 pc 23,00 A 23,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 1,
+   "bbox": [
+    244,
+    2534,
+    1823,
+    2568
+   ],
+   "raw_text": "10 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "25.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 1,
+   "bbox": [
+    244,
+    2534,
+    1823,
+    2568
+   ],
+   "raw_text": "10 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 1,
+   "bbox": [
+    244,
+    2534,
+    1823,
+    2568
+   ],
+   "raw_text": "10 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "575.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 1,
+   "bbox": [
+    244,
+    2534,
+    1823,
+    2568
+   ],
+   "raw_text": "10 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "Stockage par emplacement de palette et mois · 129 Rue Anatole France · · · ·",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 1,
+   "bbox": [
+    272,
+    2758,
+    1792,
+    2785
+   ],
+   "raw_text": "Web www.logistique-dufour.fr · IDE suisse : CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de",
+   "normalized_value": "277813.921",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 1,
+   "bbox": [
+    272,
+    2758,
+    1792,
+    2785
+   ],
+   "raw_text": "Web www.logistique-dufour.fr · IDE suisse : CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de",
+   "normalized_value": "Web www.logistique-dufour.fr · IDE suisse : CHE retard : trois fois le taux d'intérêt légal.",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    244,
+    325,
+    1823,
+    360
+   ],
+   "raw_text": "11 LOG-254 Stockage par emplacement de palette et 150,00 pc 23,00 A 3 450,00",
+   "normalized_value": "150.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    244,
+    325,
+    1823,
+    360
+   ],
+   "raw_text": "11 LOG-254 Stockage par emplacement de palette et 150,00 pc 23,00 A 3 450,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    244,
+    325,
+    1823,
+    360
+   ],
+   "raw_text": "11 LOG-254 Stockage par emplacement de palette et 150,00 pc 23,00 A 3 450,00",
+   "normalized_value": "3450.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    244,
+    325,
+    1823,
+    360
+   ],
+   "raw_text": "11 LOG-254 Stockage par emplacement de palette et 150,00 pc 23,00 A 3 450,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    244,
+    488,
+    1823,
+    523
+   ],
+   "raw_text": "12 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "12.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    244,
+    488,
+    1823,
+    523
+   ],
+   "raw_text": "12 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    244,
+    488,
+    1823,
+    523
+   ],
+   "raw_text": "12 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "276.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    244,
+    488,
+    1823,
+    523
+   ],
+   "raw_text": "12 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 2,
+   "bbox": [
+    244,
+    652,
+    1823,
+    687
+   ],
+   "raw_text": "13 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "25.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    244,
+    652,
+    1823,
+    687
+   ],
+   "raw_text": "13 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    244,
+    652,
+    1823,
+    687
+   ],
+   "raw_text": "13 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "575.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    244,
+    652,
+    1823,
+    687
+   ],
+   "raw_text": "13 LOG-254 Stockage par emplacement de palette et 25,00 pc 23,00 A 575,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 2,
+   "bbox": [
+    244,
+    815,
+    1823,
+    850
+   ],
+   "raw_text": "14 LOG-254 Stockage par emplacement de palette et 10,00 pc 23,00 A 230,00",
+   "normalized_value": "10.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    244,
+    815,
+    1823,
+    850
+   ],
+   "raw_text": "14 LOG-254 Stockage par emplacement de palette et 10,00 pc 23,00 A 230,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    244,
+    815,
+    1823,
+    850
+   ],
+   "raw_text": "14 LOG-254 Stockage par emplacement de palette et 10,00 pc 23,00 A 230,00",
+   "normalized_value": "230.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    244,
+    815,
+    1823,
+    850
+   ],
+   "raw_text": "14 LOG-254 Stockage par emplacement de palette et 10,00 pc 23,00 A 230,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].quantity",
+   "page": 2,
+   "bbox": [
+    244,
+    979,
+    1823,
+    1014
+   ],
+   "raw_text": "15 LOG-254 Stockage par emplacement de palette et 2,00 pc 23,00 A 46,00",
+   "normalized_value": "2.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    244,
+    979,
+    1823,
+    1014
+   ],
+   "raw_text": "15 LOG-254 Stockage par emplacement de palette et 2,00 pc 23,00 A 46,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    244,
+    979,
+    1823,
+    1014
+   ],
+   "raw_text": "15 LOG-254 Stockage par emplacement de palette et 2,00 pc 23,00 A 46,00",
+   "normalized_value": "46.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    244,
+    979,
+    1823,
+    1014
+   ],
+   "raw_text": "15 LOG-254 Stockage par emplacement de palette et 2,00 pc 23,00 A 46,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].quantity",
+   "page": 2,
+   "bbox": [
+    244,
+    1142,
+    1823,
+    1177
+   ],
+   "raw_text": "16 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "12.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 2,
+   "bbox": [
+    244,
+    1142,
+    1823,
+    1177
+   ],
+   "raw_text": "16 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    244,
+    1142,
+    1823,
+    1177
+   ],
+   "raw_text": "16 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "276.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    244,
+    1142,
+    1823,
+    1177
+   ],
+   "raw_text": "16 LOG-254 Stockage par emplacement de palette et 12,00 pc 23,00 A 276,00",
+   "normalized_value": "Stockage par emplacement de palette et mois",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].quantity",
+   "page": 2,
+   "bbox": [
+    244,
+    1305,
+    1823,
+    1340
+   ],
+   "raw_text": "17 LOG-254 Stockage par emplacement de palette et 500,00 pc 23,00 A 11 500,00",
+   "normalized_value": "500.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].unit_price",
+   "page": 2,
+   "bbox": [
+    244,
+    1305,
+    1823,
+    1340
+   ],
+   "raw_text": "17 LOG-254 Stockage par emplacement de palette et 500,00 pc 23,00 A 11 500,00",
+   "normalized_value": "23.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].net_amount",
+   "page": 2,
+   "bbox": [
+    244,
+    1305,
+    1823,
+    1340
+   ],
+   "raw_text": "17 LOG-254 Stockage par emplacement de palette et 500,00 pc 23,00 A 11 500,00",
+   "normalized_value": "11500.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].description",
+   "page": 2,
+   "bbox": [
+    244,
+    1305,
+    1823,
+    1340
+   ],
+   "raw_text": "17 LOG-254 Stockage par emplacement de palette et 500,00 pc 23,00 A 11 500,00",
+   "normalized_value": "Stockage par emplacement de palette et mois A = TVA 8,1 % B = TVA 0 %",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].net_amount",
+   "page": 2,
+   "bbox": [
+    1154,
+    1561,
+    1839,
+    1591
+   ],
+   "raw_text": "Montant hors TVA 25 662,00 €",
+   "normalized_value": "25662.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].description",
+   "page": 2,
+   "bbox": [
+    1154,
+    1561,
+    1839,
+    1591
+   ],
+   "raw_text": "Montant hors TVA 25 662,00 €",
+   "normalized_value": "Montant hors TVA",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].unit_price",
+   "page": 2,
+   "bbox": [
+    1151,
+    1622,
+    1838,
+    1653
+   ],
+   "raw_text": "TVA 0 % de 57,00 0,00",
+   "normalized_value": "57.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].net_amount",
+   "page": 2,
+   "bbox": [
+    1151,
+    1622,
+    1838,
+    1653
+   ],
+   "raw_text": "TVA 0 % de 57,00 0,00",
+   "normalized_value": "0.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[19].description",
+   "page": 2,
+   "bbox": [
+    1151,
+    1622,
+    1838,
+    1653
+   ],
+   "raw_text": "TVA 0 % de 57,00 0,00",
+   "normalized_value": "TVA 0 % de",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].unit_price",
+   "page": 2,
+   "bbox": [
+    1151,
+    1683,
+    1839,
+    1715
+   ],
+   "raw_text": "TVA 8,1 % de 25 605,00 2 074,01",
+   "normalized_value": "25605.00",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].net_amount",
+   "page": 2,
+   "bbox": [
+    1151,
+    1683,
+    1839,
+    1715
+   ],
+   "raw_text": "TVA 8,1 % de 25 605,00 2 074,01",
+   "normalized_value": "2074.01",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[20].description",
+   "page": 2,
+   "bbox": [
+    1151,
+    1683,
+    1839,
+    1715
+   ],
+   "raw_text": "TVA 8,1 % de 25 605,00 2 074,01",
+   "normalized_value": "TVA de",
+   "confidence": null,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1151,
+    1622,
+    1838,
+    1653
+   ],
+   "raw_text": "TVA 0 % de 57,00 0,00",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "0.00",
+    "taxable_amount": "57.00",
+    "tax_amount": "0.00"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 2,
+   "bbox": [
+    1151,
+    1683,
+    1839,
+    1715
+   ],
+   "raw_text": "TVA 8,1 % de 25 605,00 2 074,01",
+   "normalized_value": {
+    "tax_code": "A",
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "25605.00",
+    "tax_amount": "2074.01"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    226,
+    1946,
+    1780,
+    1981
+   ],
+   "raw_text": "FR76 4597 9659 2954 4978 3106 697",
+   "normalized_value": "FR7645979659295449783106697",
+   "confidence": null,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    229,
+    1881,
+    676,
+    1915
+   ],
+   "raw_text": "Délai de paiement : 20 jours.",
+   "normalized_value": "Délai de paiement : 20 jours.",
+   "confidence": null,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    229,
+    2064,
+    469,
+    2095
+   ],
+   "raw_text": "BIC : GZJNFRGH",
+   "normalized_value": "GZJNFRGH",
+   "confidence": null,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1154,
+    1561,
+    1839,
+    1591
+   ],
+   "raw_text": "Montant hors TVA 25 662,00 €",
+   "normalized_value": "25662.00",
+   "confidence": null,
+   "extraction_method": "label_value ('montant hors tva')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1154,
+    1561,
+    1839,
+    1591
+   ],
+   "raw_text": "Montant hors TVA 25 662,00 €",
+   "normalized_value": "25662.00",
+   "confidence": null,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1174,
+    1756,
+    1819,
+    1791
+   ],
+   "raw_text": "Montant total 27 736,01 €",
+   "normalized_value": "27736.01",
+   "confidence": null,
+   "extraction_method": "label_value ('montant total')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-6f31e8a53f59.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 46
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 36
+   }
+  ],
+  "unassigned_segments": 58
+ },
+ "raw_ocr": {
+  "id": "doc-6f31e8a53f59",
+  "file": "doc-6f31e8a53f59.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Logistique Dufour SARL",
+     "129 Rue Anatole France",
+     "F-69007 Lyon",
+     "Téléphone 03 95 31 83 00",
+     "Courriel factures@logistique-dufour.fr",
+     "Web www.logistique-dufour.fr",
+     "Réf. facture 0026/2025",
+     "Date de prestation 12/09/2025",
+     "BL n° LS-810298",
+     "N° de commande 82885/69",
+     "Date 18/09/2025",
+     "Payable jusqu'au 08/10/2025",
+     "Elsinore Research AG",
+     "Service comptabilité",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Votre n° IDE: CHE-030.006.295",
+     "Facture",
+     "Madame, Monsieur,",
+     "Nous nous permettons de vous facturer :",
+     "N° Article Désignation Qté. P.U. TVA Total",
+     "1 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+     "03/09/2025 · BL n° LS-763596",
+     "2 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50",
+     "07/09/2025 · BL n° LS-661787",
+     "3 LOG-164 Matériel d'emballage 6,00 pc 31,50 A 189,00",
+     "01/09/2025 · BL n° LS-494328",
+     "4 LOG-164 Matériel d'emballage 5,00 pc 31,50 A 157,50",
+     "06/09/2025 · BL n° LS-281811",
+     "5 LOG-164 Matériel d'emballage 200,00 pc 31,50 A 6 300,00",
+     "04/09/2025 · BL n° LS-919074",
+     "6 LOG-164 Matériel d'emballage 15,00 pc 31,50 A 472,50",
+     "05/09/2025 · BL n° LS-820629",
+     "7 LOG-164 Matériel d'emballage 48,00 pc 31,50 A 1 512,00",
+     "01/09/2025 · BL n° LS-690093",
+     "8 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "1,00 pc 23,00 A 23,00",
+     "12/09/2025 · BL n° LS-992480",
+     "9 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "1,00 pc 23,00 A 23,00",
+     "04/09/2025 · BL n° LS-754792",
+     "10 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "25,00 pc 23,00 A 575,00",
+     "06/09/2025 · BL n° LS-419575",
+     "Logistique Dufour",
+     "Logistique Dufour SARL · 129 Rue Anatole France · 69007 Lyon · Téléphone 03 95 31 83 00 · Courriel factures@logistique-dufour.fr · ",
+     "Web www.logistique-dufour.fr · IDE suisse: CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de",
+     "retard : trois fois le taux d'intérêt légal."
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "N° Article Désignation Qté. P.U. TVA Total",
+     "11 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "150,00 pc 23,00 A 3 450,00",
+     "04/09/2025 · BL n° LS-252188",
+     "12 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "12,00 pc 23,00 A 276,00",
+     "01/09/2025 · BL n° LS-265691",
+     "13 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "25,00 pc 23,00 A 575,00",
+     "06/09/2025 · BL n° LS-300317",
+     "14 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "10,00 pc 23,00 A 230,00",
+     "08/09/2025 · BL n° LS-809690",
+     "15 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "2,00 pc 23,00 A 46,00",
+     "04/09/2025 · BL n° LS-708951",
+     "16 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "12,00 pc 23,00 A 276,00",
+     "02/09/2025 · BL n° LS-656033",
+     "17 LOG-254 Stockage par emplacement de palette et",
+     "mois",
+     "500,00 pc 23,00 A 11 500,00",
+     "04/09/2025 · BL n° LS-467332",
+     "A = TVA 8,1 % B = TVA 0 %",
+     "Montant hors TVA 25 662,00 €",
+     "TVA 0 % de 57,00 0,00",
+     "TVA 8,1 % de 25 605,00 2 074,01",
+     "Montant total 27 736,01 €",
+     "Délai de paiement : 20 jours.",
+     "Veuillez régler 27 736,01 € avant le 08/10/2025 sur le compte FR76 4597 9659 2954 4978 3106 697.",
+     "Coordonnées de paiement",
+     "BIC: GZJNFRGH",
+     "Cordialement",
+     "Logistique Dufour SARL · 129 Rue Anatole France · 69007 Lyon · Téléphone 03 95 31 83 00 · Courriel factures@logistique-dufour.fr · ",
+     "Web www.logistique-dufour.fr · IDE suisse: CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de",
+     "retard : trois fois le taux d'intérêt légal."
+    ],
+    "words": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,2897 @@
+{
+ "document": {
+  "id": "doc-278800cf576c",
+  "file": "doc-278800cf576c.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00049",
+  "issue_date": "2025-05-17",
+  "due_date": "2025-05-27",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "80.613",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Energie Quadri Sagl",
+  "address": {
+   "street": "Via Prati 32",
+   "postal_code": "6942",
+   "city": "Savosa",
+   "country": "CH"
+  },
+  "phone": "+41 (0)42 678 64 11",
+  "email": "info@energie-quadri.ch",
+  "website": null,
+  "vat_id": "CHE-613.345.573",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Ufficio contabilità",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "138333.75",
+   "tax_amount": "11205.03"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "11205.03",
+  "discount_amount": null,
+  "shipping_amount": "17.05",
+  "other_charges": null,
+  "tax_amount": "138333.75",
+  "total_including_tax": "138333.75",
+  "amount_paid": null,
+  "amount_due": "149538.78"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH9030976488320715263",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Energie Quadri Sagl",
+  "reference": "050412484146399984914329307",
+  "additional_information": "Fattura 00049",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9030976488320715263",
+   "creditor": {
+    "name": "Energie Quadri Sagl",
+    "street": "Via Prati",
+    "house_number": "32",
+    "postal_code": "6942",
+    "city": "Savosa",
+    "country": "CH"
+   },
+   "amount": "149538.78",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "050412484146399984914329307",
+   "message": "Fattura 00049",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefono +41 (0)42 678 64 11 E-mail info@energie-quadri.ch W wwwenergie-quadri.ch",
+   "page": 1,
+   "bbox": [
+    399,
+    568,
+    1604,
+    628
+   ]
+  },
+  {
+   "category": "other",
+   "text": "DOCUMENTO DI TRASPORTO BL841482",
+   "page": 1,
+   "bbox": [
+    763,
+    1178,
+    1433,
+    1228
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Con la presente vi addebitiamo quanto segue:",
+   "page": 1,
+   "bbox": [
+    192,
+    1396,
+    878,
+    1448
+   ]
+  },
+  {
+   "category": "other",
+   "text": "ENE-272 Energia tariffa bassa",
+   "page": 1,
+   "bbox": [
+    220,
+    1899,
+    686,
+    1944
+   ]
+  },
+  {
+   "category": "other",
+   "text": "ENE-274 Energia tariffa alta",
+   "page": 1,
+   "bbox": [
+    230,
+    2351,
+    666,
+    2402
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telefono +41 (0)42 678 64 11",
+   "page": 1,
+   "bbox": [
+    816,
+    2549,
+    1172,
+    2589
+   ]
+  },
+  {
+   "category": "other",
+   "text": "ENE-446 Tassa di base contatore",
+   "page": 2,
+   "bbox": [
+    192,
+    467,
+    700,
+    511
+   ]
+  },
+  {
+   "category": "other",
+   "text": "ALIQUOTA IVA IMPONIBILE IMPORTO IVA",
+   "page": 2,
+   "bbox": [
+    428,
+    758,
+    1041,
+    800
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Termine di pagamento: 10 giorni netti",
+   "page": 2,
+   "bbox": [
+    181,
+    966,
+    748,
+    1018
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.vat_id",
+    "type": "check_digit_invalid",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "UID CHE-613.345.573 fails its mod-11 check digit (low OCR confidence: re-read advised)"
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 11205.03 + tax 138333.75 = 149555.83, the invoice shows 138333.75",
+    "candidates": [
+     "138333.75",
+     "149555.83"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 11205.03, the tax total shows 138333.75",
+    "candidates": [
+     "138333.75",
+     "11205.03"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    986,
+    706,
+    1318,
+    749
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.846,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    985,
+    748,
+    1242,
+    798
+   ],
+   "raw_text": "Ufficio contabilità",
+   "normalized_value": "Ufficio contabilità",
+   "confidence": 0.978,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    989,
+    795,
+    1183,
+    828
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.964,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    988,
+    837,
+    1154,
+    875
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.774,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    988,
+    837,
+    1154,
+    875
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.774,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    188,
+    1197,
+    634,
+    1241
+   ],
+   "raw_text": "FATTURA N. 00049",
+   "normalized_value": "00049",
+   "confidence": 0.645,
+   "extraction_method": "label_value ('fattura n.')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    766,
+    1228,
+    1433,
+    1277
+   ],
+   "raw_text": "DATA 17.05.25",
+   "normalized_value": "2025-05-17",
+   "confidence": 0.999,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    763,
+    1278,
+    1435,
+    1329
+   ],
+   "raw_text": "SCADENZA 27.05.25",
+   "normalized_value": "2025-05-27",
+   "confidence": 0.886,
+   "extraction_method": "label_value:date_dmy ('scadenza')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    188,
+    1246,
+    635,
+    1289
+   ],
+   "raw_text": "CODICE CLIENTE 80.613",
+   "normalized_value": "80.613",
+   "confidence": 0.978,
+   "extraction_method": "label_value ('codice cliente')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    783,
+    355,
+    1211,
+    423
+   ],
+   "raw_text": "Energie Quadri Sagl",
+   "normalized_value": "Energie Quadri Sagl",
+   "confidence": 0.941,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    919,
+    417,
+    1076,
+    453
+   ],
+   "raw_text": "Via Prati 32",
+   "normalized_value": "Via Prati 32",
+   "confidence": 0.982,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    914,
+    457,
+    1082,
+    490
+   ],
+   "raw_text": "6942 Savosa",
+   "normalized_value": "6942",
+   "confidence": 0.982,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    914,
+    457,
+    1082,
+    490
+   ],
+   "raw_text": "6942 Savosa",
+   "normalized_value": "Savosa",
+   "confidence": 0.982,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    399,
+    568,
+    1604,
+    628
+   ],
+   "raw_text": "Telefono +41 (0)42 678 64 11",
+   "normalized_value": "+41 (0)42 678 64 11",
+   "confidence": 0.684,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    399,
+    568,
+    1604,
+    628
+   ],
+   "raw_text": "E-mail info@energie-quadri.ch",
+   "normalized_value": "info@energie-quadri.ch",
+   "confidence": 0.684,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1548,
+    2535,
+    1867,
+    2572
+   ],
+   "raw_text": "CHE-613.345.573",
+   "normalized_value": "CHE-613.345.573",
+   "confidence": 0.632,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    550,
+    804,
+    1043,
+    840
+   ],
+   "raw_text": "8.1 % 138333.75 11205.03",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "138333.75",
+    "tax_amount": "11205.03"
+   },
+   "confidence": 0.634,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1146,
+    1982,
+    1526,
+    2020
+   ],
+   "raw_text": "CH9O 3097 6488 3207 1526 3",
+   "normalized_value": "CH9030976488320715263",
+   "confidence": 0.88,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1148,
+    2183,
+    1613,
+    2221
+   ],
+   "raw_text": "05 04124 84146 39998 49143 29307",
+   "normalized_value": "050412484146399984914329307",
+   "confidence": 0.929,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1146,
+    2017,
+    1407,
+    2056
+   ],
+   "raw_text": "Energie Quadri Sagl",
+   "normalized_value": "Energie Quadri Sagl",
+   "confidence": 0.915,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1151,
+    2286,
+    1331,
+    2318
+   ],
+   "raw_text": "Fattura 00049",
+   "normalized_value": "Fattura 00049",
+   "confidence": 0.881,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    43,
+    2613,
+    919,
+    2658
+   ],
+   "raw_text": "CHF 149 538.78 CHF 149 538.78",
+   "normalized_value": "149538.78",
+   "confidence": 0.571,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    647,
+    2038,
+    1108,
+    2497
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9030976488320715263",
+    "amount": "149538.78",
+    "currency": "CHF",
+    "reference": "050412484146399984914329307"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    428,
+    758,
+    1043,
+    835
+   ],
+   "raw_text": "ALIQUOTA IVA IMPONIBILE IMPORTO IVA 11205.03",
+   "normalized_value": "11205.03",
+   "confidence": 0.634,
+   "extraction_method": "label_value ('imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1134,
+    705,
+    1832,
+    749
+   ],
+   "raw_text": "TOTALE ESCL. IVA 138333.75",
+   "normalized_value": "138333.75",
+   "confidence": 0.789,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1134,
+    705,
+    1832,
+    749
+   ],
+   "raw_text": "TOTALE ESCL. IVA 138333.75",
+   "normalized_value": "138333.75",
+   "confidence": 0.789,
+   "extraction_method": "label_value ('totale')"
+  },
+  {
+   "field_path": "totals.shipping_amount",
+   "page": 1,
+   "bbox": [
+    763,
+    1178,
+    1433,
+    1266
+   ],
+   "raw_text": "DOCUMENTO DI TRASPORTO BL841482 17.05.25",
+   "normalized_value": "17.05",
+   "confidence": 0.886,
+   "extraction_method": "label_value ('trasporto')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "149538.78",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-278800cf576c.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 48
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 37
+   }
+  ],
+  "unassigned_segments": 100
+ },
+ "raw_ocr": {
+  "id": "doc-278800cf576c",
+  "file": "doc-278800cf576c.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Energie Quadri Sagl",
+     "Via Prati 32",
+     "6942 Savosa",
+     "Svizzera",
+     "Telefono +41 (0)42 678 64 11 E-mail info@energie-quadri.ch W wwwenergie-quadri.ch",
+     "Elsinore Research AG",
+     "Ufficio contabilità",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "Fattura",
+     "FATTURA N. 00049 DOCUMENTO DI TRASPORTO BL841482",
+     "CODICE CLIENTE 80.613 DATA 17.05.25",
+     "CONSEGNATO IL 07.05.25 SCADENZA 27.05.25",
+     "Con la presente vi addebitiamo quanto segue:",
+     "QTÀ UM PREZZO UN. IMPONIBILE",
+     "CODICE ARTICOLO",
+     "3250.00 kWh 0.17 552.50 Fr",
+     "ENE-503 Teleriscaldamento",
+     "27.04.25 Documento di trasporto BL714331",
+     "Teleriscaldamento 5600.00 kWh 0.17 952. 2 Fr:",
+     "ENE-503",
+     "06.05.25 Documento di trasporto BL837881",
+     "Teleriscaldamento 24300.00 kWh 0.17 4131.- Fr",
+     "ENE-503",
+     "28.04.25 Documento di trasporto BL714403",
+     "210500.00 kWh 0.23 48415.- Fr",
+     "ENE-272 Energia tariffa bassa",
+     "25.04.25 Documento di trasporto BL830557",
+     "Energia tariffa bassa 24300.00 kWh 0.23 5589. Fr:",
+     "ENE-272",
+     "07.05.25 Documento di trasporto BL577174",
+     "Energia tariffa bassa 5600.00 kWh 0.23 1288.- Fr:",
+     "ENE-272",
+     "03.05.25 Documento di trasporto BL740027",
+     "Energia tariffa bassa 87500.00 kWh 0.23 20125. Fr",
+     "ENE-272",
+     "25.04.25 Documento di trasporto BL480278",
+     "Energia tariffa alta 87500.00 kWh 0.315 27562.50 Fr",
+     "ENE-274",
+     "29.04.25 Documento di trasporto BL251532",
+     "ENE-274 Energia tariffa alta 3250.00 kWh 0.315 1023.75 Fr",
+     "Telefono +41 (0)42 678 64 11 IDI: CHE-613.345.573 IVA",
+     "Energie Quadri Sagl E-mail info@energie-quadri.ch",
+     "Via Prati 32 W www energie-quadri.ch",
+     "6942 Savosa"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 1.0,
+      "box": [
+       1770,
+       66,
+       1815,
+       93
+      ]
+     },
+     {
+      "text": "Energie Quadri Sagl",
+      "conf": 0.941,
+      "box": [
+       783,
+       355,
+       1211,
+       423
+      ]
+     },
+     {
+      "text": "Via Prati 32",
+      "conf": 0.982,
+      "box": [
+       919,
+       417,
+       1076,
+       453
+      ]
+     },
+     {
+      "text": "6942 Savosa",
+      "conf": 0.982,
+      "box": [
+       914,
+       457,
+       1082,
+       490
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       941,
+       495,
+       1055,
+       525
+      ]
+     },
+     {
+      "text": "Telefono +41 (0)42 678 64 11",
+      "conf": 0.684,
+      "box": [
+       399,
+       590,
+       779,
+       628
+      ]
+     },
+     {
+      "text": "E-mail info@energie-quadri.ch",
+      "conf": 0.865,
+      "box": [
+       814,
+       578,
+       1223,
+       622
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.996,
+      "box": [
+       1254,
+       580,
+       1288,
+       609
+      ]
+     },
+     {
+      "text": "wwwenergie-quadri.ch",
+      "conf": 0.697,
+      "box": [
+       1285,
+       568,
+       1604,
+       620
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.846,
+      "box": [
+       986,
+       706,
+       1318,
+       749
+      ]
+     },
+     {
+      "text": "Ufficio contabilità",
+      "conf": 0.978,
+      "box": [
+       985,
+       748,
+       1242,
+       798
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.964,
+      "box": [
+       989,
+       795,
+       1183,
+       828
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.774,
+      "box": [
+       988,
+       837,
+       1154,
+       875
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       989,
+       884,
+       1112,
+       915
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 0.833,
+      "box": [
+       185,
+       1092,
+       401,
+       1146
+      ]
+     },
+     {
+      "text": "FATTURA N.",
+      "conf": 0.645,
+      "box": [
+       188,
+       1200,
+       391,
+       1241
+      ]
+     },
+     {
+      "text": "00049",
+      "conf": 0.899,
+      "box": [
+       537,
+       1197,
+       634,
+       1230
+      ]
+     },
+     {
+      "text": "DOCUMENTO DI TRASPORTO",
+      "conf": 0.937,
+      "box": [
+       763,
+       1180,
+       1247,
+       1228
+      ]
+     },
+     {
+      "text": "BL841482",
+      "conf": 0.886,
+      "box": [
+       1277,
+       1178,
+       1433,
+       1218
+      ]
+     },
+     {
+      "text": "CODICE CLIENTE",
+      "conf": 0.994,
+      "box": [
+       188,
+       1247,
+       471,
+       1289
+      ]
+     },
+     {
+      "text": "80.613",
+      "conf": 0.978,
+      "box": [
+       529,
+       1246,
+       635,
+       1282
+      ]
+     },
+     {
+      "text": "DATA",
+      "conf": 1.0,
+      "box": [
+       766,
+       1241,
+       857,
+       1277
+      ]
+     },
+     {
+      "text": "17.05.25",
+      "conf": 0.999,
+      "box": [
+       1301,
+       1228,
+       1433,
+       1266
+      ]
+     },
+     {
+      "text": "CONSEGNATO IL",
+      "conf": 0.799,
+      "box": [
+       191,
+       1299,
+       469,
+       1339
+      ]
+     },
+     {
+      "text": "07.05.25",
+      "conf": 0.936,
+      "box": [
+       504,
+       1294,
+       638,
+       1332
+      ]
+     },
+     {
+      "text": "SCADENZA",
+      "conf": 1.0,
+      "box": [
+       763,
+       1287,
+       949,
+       1329
+      ]
+     },
+     {
+      "text": "27.05.25",
+      "conf": 0.886,
+      "box": [
+       1301,
+       1278,
+       1435,
+       1316
+      ]
+     },
+     {
+      "text": "Con la presente vi addebitiamo quanto segue:",
+      "conf": 0.903,
+      "box": [
+       192,
+       1396,
+       878,
+       1448
+      ]
+     },
+     {
+      "text": "QTÀ",
+      "conf": 1.0,
+      "box": [
+       1192,
+       1469,
+       1270,
+       1514
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 1.0,
+      "box": [
+       1292,
+       1472,
+       1353,
+       1508
+      ]
+     },
+     {
+      "text": "PREZZO UN.",
+      "conf": 0.708,
+      "box": [
+       1411,
+       1468,
+       1597,
+       1506
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 0.994,
+      "box": [
+       1629,
+       1461,
+       1831,
+       1504
+      ]
+     },
+     {
+      "text": "CODICE",
+      "conf": 1.0,
+      "box": [
+       209,
+       1493,
+       336,
+       1531
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.864,
+      "box": [
+       367,
+       1490,
+       532,
+       1528
+      ]
+     },
+     {
+      "text": "3250.00",
+      "conf": 0.861,
+      "box": [
+       1148,
+       1543,
+       1273,
+       1581
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1293,
+       1540,
+       1370,
+       1580
+      ]
+     },
+     {
+      "text": "0.17",
+      "conf": 0.887,
+      "box": [
+       1533,
+       1537,
+       1601,
+       1569
+      ]
+     },
+     {
+      "text": "552.50 Fr",
+      "conf": 0.999,
+      "box": [
+       1685,
+       1532,
+       1832,
+       1570
+      ]
+     },
+     {
+      "text": "ENE-503",
+      "conf": 0.999,
+      "box": [
+       214,
+       1561,
+       343,
+       1602
+      ]
+     },
+     {
+      "text": "Teleriscaldamento",
+      "conf": 1.0,
+      "box": [
+       367,
+       1559,
+       644,
+       1597
+      ]
+     },
+     {
+      "text": "27.04.25",
+      "conf": 0.993,
+      "box": [
+       212,
+       1617,
+       319,
+       1646
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL714331",
+      "conf": 0.734,
+      "box": [
+       330,
+       1607,
+       740,
+       1647
+      ]
+     },
+     {
+      "text": "5600.00",
+      "conf": 0.994,
+      "box": [
+       1150,
+       1657,
+       1275,
+       1695
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1296,
+       1655,
+       1369,
+       1693
+      ]
+     },
+     {
+      "text": "0.17",
+      "conf": 0.63,
+      "box": [
+       1535,
+       1651,
+       1603,
+       1683
+      ]
+     },
+     {
+      "text": "952.",
+      "conf": 0.996,
+      "box": [
+       1705,
+       1646,
+       1773,
+       1684
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.367,
+      "box": [
+       1764,
+       1659,
+       1789,
+       1677
+      ]
+     },
+     {
+      "text": "Fr:",
+      "conf": 0.662,
+      "box": [
+       1792,
+       1646,
+       1835,
+       1682
+      ]
+     },
+     {
+      "text": "ENE-503",
+      "conf": 0.936,
+      "box": [
+       214,
+       1676,
+       345,
+       1716
+      ]
+     },
+     {
+      "text": "Teleriscaldamento",
+      "conf": 0.999,
+      "box": [
+       368,
+       1668,
+       649,
+       1712
+      ]
+     },
+     {
+      "text": "06.05.25",
+      "conf": 0.539,
+      "box": [
+       215,
+       1731,
+       321,
+       1760
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL837881",
+      "conf": 0.718,
+      "box": [
+       335,
+       1721,
+       743,
+       1759
+      ]
+     },
+     {
+      "text": "24300.00",
+      "conf": 0.999,
+      "box": [
+       1134,
+       1771,
+       1277,
+       1809
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1297,
+       1768,
+       1372,
+       1808
+      ]
+     },
+     {
+      "text": "0.17",
+      "conf": 0.944,
+      "box": [
+       1537,
+       1766,
+       1607,
+       1799
+      ]
+     },
+     {
+      "text": "4131.- Fr",
+      "conf": 0.86,
+      "box": [
+       1692,
+       1760,
+       1837,
+       1796
+      ]
+     },
+     {
+      "text": "ENE-503",
+      "conf": 1.0,
+      "box": [
+       217,
+       1790,
+       347,
+       1831
+      ]
+     },
+     {
+      "text": "Teleriscaldamento",
+      "conf": 0.944,
+      "box": [
+       370,
+       1781,
+       653,
+       1830
+      ]
+     },
+     {
+      "text": "28.04.25",
+      "conf": 0.519,
+      "box": [
+       217,
+       1846,
+       324,
+       1875
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL714403",
+      "conf": 0.751,
+      "box": [
+       336,
+       1835,
+       747,
+       1875
+      ]
+     },
+     {
+      "text": "210500.00",
+      "conf": 0.932,
+      "box": [
+       1118,
+       1886,
+       1279,
+       1924
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1300,
+       1883,
+       1374,
+       1922
+      ]
+     },
+     {
+      "text": "0.23",
+      "conf": 0.998,
+      "box": [
+       1541,
+       1879,
+       1611,
+       1915
+      ]
+     },
+     {
+      "text": "48415.-",
+      "conf": 0.996,
+      "box": [
+       1676,
+       1874,
+       1784,
+       1912
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 1.0,
+      "box": [
+       1797,
+       1874,
+       1839,
+       1910
+      ]
+     },
+     {
+      "text": "ENE-272",
+      "conf": 0.679,
+      "box": [
+       220,
+       1906,
+       350,
+       1944
+      ]
+     },
+     {
+      "text": "Energia tariffa bassa",
+      "conf": 0.793,
+      "box": [
+       376,
+       1899,
+       686,
+       1944
+      ]
+     },
+     {
+      "text": "25.04.25",
+      "conf": 0.668,
+      "box": [
+       219,
+       1960,
+       326,
+       1989
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL830557",
+      "conf": 0.759,
+      "box": [
+       339,
+       1950,
+       749,
+       1990
+      ]
+     },
+     {
+      "text": "24300.00",
+      "conf": 0.744,
+      "box": [
+       1138,
+       1998,
+       1282,
+       2038
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.773,
+      "box": [
+       1303,
+       1998,
+       1378,
+       2036
+      ]
+     },
+     {
+      "text": "0.23",
+      "conf": 0.747,
+      "box": [
+       1543,
+       1993,
+       1613,
+       2029
+      ]
+     },
+     {
+      "text": "5589.",
+      "conf": 1.0,
+      "box": [
+       1696,
+       1988,
+       1780,
+       2026
+      ]
+     },
+     {
+      "text": "Fr:",
+      "conf": 0.507,
+      "box": [
+       1799,
+       1988,
+       1841,
+       2024
+      ]
+     },
+     {
+      "text": "ENE-272",
+      "conf": 1.0,
+      "box": [
+       223,
+       2018,
+       352,
+       2056
+      ]
+     },
+     {
+      "text": "Energia tariffa bassa",
+      "conf": 0.957,
+      "box": [
+       377,
+       2009,
+       689,
+       2059
+      ]
+     },
+     {
+      "text": "07.05.25",
+      "conf": 0.858,
+      "box": [
+       221,
+       2072,
+       328,
+       2103
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL577174",
+      "conf": 0.826,
+      "box": [
+       341,
+       2064,
+       754,
+       2102
+      ]
+     },
+     {
+      "text": "5600.00",
+      "conf": 0.997,
+      "box": [
+       1159,
+       2114,
+       1284,
+       2152
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1304,
+       2110,
+       1381,
+       2151
+      ]
+     },
+     {
+      "text": "0.23",
+      "conf": 0.909,
+      "box": [
+       1545,
+       2107,
+       1618,
+       2143
+      ]
+     },
+     {
+      "text": "1288.- Fr:",
+      "conf": 0.672,
+      "box": [
+       1699,
+       2104,
+       1843,
+       2137
+      ]
+     },
+     {
+      "text": "ENE-272",
+      "conf": 1.0,
+      "box": [
+       224,
+       2132,
+       355,
+       2173
+      ]
+     },
+     {
+      "text": "Energia tariffa bassa",
+      "conf": 0.798,
+      "box": [
+       379,
+       2125,
+       691,
+       2174
+      ]
+     },
+     {
+      "text": "03.05.25",
+      "conf": 0.623,
+      "box": [
+       224,
+       2188,
+       330,
+       2217
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL740027",
+      "conf": 0.663,
+      "box": [
+       343,
+       2178,
+       754,
+       2218
+      ]
+     },
+     {
+      "text": "87500.00",
+      "conf": 0.973,
+      "box": [
+       1143,
+       2228,
+       1286,
+       2266
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1308,
+       2226,
+       1380,
+       2264
+      ]
+     },
+     {
+      "text": "0.23",
+      "conf": 0.99,
+      "box": [
+       1548,
+       2221,
+       1618,
+       2257
+      ]
+     },
+     {
+      "text": "20125.",
+      "conf": 0.996,
+      "box": [
+       1682,
+       2217,
+       1784,
+       2255
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 1.0,
+      "box": [
+       1803,
+       2217,
+       1846,
+       2253
+      ]
+     },
+     {
+      "text": "ENE-272",
+      "conf": 1.0,
+      "box": [
+       227,
+       2247,
+       357,
+       2287
+      ]
+     },
+     {
+      "text": "Energia tariffa bassa",
+      "conf": 0.933,
+      "box": [
+       382,
+       2239,
+       693,
+       2288
+      ]
+     },
+     {
+      "text": "25.04.25",
+      "conf": 0.985,
+      "box": [
+       226,
+       2300,
+       333,
+       2332
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL480278",
+      "conf": 0.736,
+      "box": [
+       346,
+       2292,
+       756,
+       2331
+      ]
+     },
+     {
+      "text": "87500.00",
+      "conf": 0.998,
+      "box": [
+       1146,
+       2343,
+       1289,
+       2381
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1310,
+       2340,
+       1385,
+       2376
+      ]
+     },
+     {
+      "text": "0.315",
+      "conf": 0.834,
+      "box": [
+       1532,
+       2333,
+       1622,
+       2371
+      ]
+     },
+     {
+      "text": "27562.50 Fr",
+      "conf": 0.965,
+      "box": [
+       1664,
+       2331,
+       1848,
+       2369
+      ]
+     },
+     {
+      "text": "ENE-274",
+      "conf": 0.947,
+      "box": [
+       230,
+       2361,
+       359,
+       2399
+      ]
+     },
+     {
+      "text": "Energia tariffa alta",
+      "conf": 1.0,
+      "box": [
+       384,
+       2351,
+       666,
+       2402
+      ]
+     },
+     {
+      "text": "29.04.25",
+      "conf": 0.953,
+      "box": [
+       228,
+       2414,
+       335,
+       2446
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL251532",
+      "conf": 0.748,
+      "box": [
+       348,
+       2407,
+       759,
+       2444
+      ]
+     },
+     {
+      "text": "3250.00",
+      "conf": 0.996,
+      "box": [
+       1166,
+       2457,
+       1291,
+       2495
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1311,
+       2453,
+       1388,
+       2493
+      ]
+     },
+     {
+      "text": "0.315",
+      "conf": 0.998,
+      "box": [
+       1534,
+       2450,
+       1624,
+       2488
+      ]
+     },
+     {
+      "text": "1023.75 Fr",
+      "conf": 0.896,
+      "box": [
+       1687,
+       2445,
+       1851,
+       2483
+      ]
+     },
+     {
+      "text": "ENE-274",
+      "conf": 1.0,
+      "box": [
+       231,
+       2474,
+       362,
+       2516
+      ]
+     },
+     {
+      "text": "Energia tariffa alta",
+      "conf": 1.0,
+      "box": [
+       387,
+       2470,
+       667,
+       2515
+      ]
+     },
+     {
+      "text": "Telefono +41 (0)42 678 64 11",
+      "conf": 0.849,
+      "box": [
+       816,
+       2549,
+       1172,
+       2589
+      ]
+     },
+     {
+      "text": "IDI: CHE-613.345.573 IVA",
+      "conf": 0.632,
+      "box": [
+       1548,
+       2535,
+       1867,
+       2572
+      ]
+     },
+     {
+      "text": "Energie Quadri Sagl",
+      "conf": 0.974,
+      "box": [
+       216,
+       2563,
+       469,
+       2604
+      ]
+     },
+     {
+      "text": "Via Prati 32",
+      "conf": 0.715,
+      "box": [
+       217,
+       2602,
+       360,
+       2633
+      ]
+     },
+     {
+      "text": "E-mail info@energie-quadri.ch",
+      "conf": 0.834,
+      "box": [
+       819,
+       2582,
+       1198,
+       2625
+      ]
+     },
+     {
+      "text": "6942 Savosa",
+      "conf": 0.988,
+      "box": [
+       217,
+       2636,
+       376,
+       2665
+      ]
+     },
+     {
+      "text": "W www energie-quadri.ch",
+      "conf": 0.737,
+      "box": [
+       819,
+       2616,
+       1143,
+       2659
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "2/2",
+     "CODICE ARTICOLO QTÀ UM PREZZO UN. IMPONIBILE",
+     "05.05.25 Documento di trasporto BL252655",
+     "ENE-274 Energia tariffa alta 87500.00 kWh 0.315 27562.50 Fr",
+     "03.05.25 Documento di trasporto BL668853",
+     "ENE-446 Tassa di base contatore 12.00 mese 75.50 906. Fr",
+     "04.05.25 Documento di trasporto BL341754",
+     "ENE-446 Tassa di base contatore 3.00 mese 75.50 226.50 Fr:",
+     "05.05.25 Documento di trasporto BL626537",
+     "DETTAGLIO IVA TOTALE ESCL. IVA 138333.75",
+     "ALIQUOTA IVA IMPONIBILE IMPORTO IVA IMPORTO IVA 11205.03",
+     "8.1 % 138333.75 11205.03",
+     "TOTALE IVA INCL 149538.78 Fr:",
+     "Termine di pagamento: 10 giorni netti",
+     "Cordiali saluti",
+     "Energie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-613.345.573 IVA",
+     "Via Prati 32 E-mail info@energie-quadri ch",
+     "6942 Savosa W wwwenergie-quadrich",
+     "Ricevuta Sezione pagamento Conto / Pagabile a",
+     "CH9O 3097 6488 3207 1526 3",
+     "Conto / Pagabile a Energie Quadri Sagl",
+     "CH9O 3097 6488 3207 1526 3 Via Prati 32",
+     "Energie Quadri Sagl CH-6942 Savosa",
+     "Via Prati 32",
+     "CH-6942 Savosa Riferimento",
+     "05 04124 84146 39998 49143 29307",
+     "Riferimento",
+     "05 04124 84146 39998 49143 29307",
+     "Informazioni supplementari",
+     "Pagabile da Fattura 00049",
+     "Elsinore Research AG",
+     "Austrasse 39 Pagabile da",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Valuta Importo Valuta Importo",
+     "CHF 149 538.78 CHF 149 538.78",
+     "Punto di accettazione"
+    ],
+    "words": [
+     {
+      "text": "2/2",
+      "conf": 1.0,
+      "box": [
+       1775,
+       77,
+       1820,
+       107
+      ]
+     },
+     {
+      "text": "CODICE",
+      "conf": 1.0,
+      "box": [
+       188,
+       241,
+       315,
+       279
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.886,
+      "box": [
+       346,
+       239,
+       512,
+       277
+      ]
+     },
+     {
+      "text": "QTÀ",
+      "conf": 1.0,
+      "box": [
+       1171,
+       224,
+       1249,
+       269
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 0.999,
+      "box": [
+       1271,
+       227,
+       1332,
+       265
+      ]
+     },
+     {
+      "text": "PREZZO UN.",
+      "conf": 0.855,
+      "box": [
+       1390,
+       225,
+       1583,
+       263
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 1.0,
+      "box": [
+       1607,
+       220,
+       1810,
+       261
+      ]
+     },
+     {
+      "text": "05.05.25",
+      "conf": 0.69,
+      "box": [
+       189,
+       297,
+       296,
+       326
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL252655",
+      "conf": 0.824,
+      "box": [
+       307,
+       289,
+       720,
+       328
+      ]
+     },
+     {
+      "text": "ENE-274",
+      "conf": 1.0,
+      "box": [
+       191,
+       357,
+       322,
+       395
+      ]
+     },
+     {
+      "text": "Energia tariffa alta",
+      "conf": 0.865,
+      "box": [
+       348,
+       353,
+       626,
+       398
+      ]
+     },
+     {
+      "text": "87500.00",
+      "conf": 0.794,
+      "box": [
+       1107,
+       346,
+       1252,
+       382
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 1.0,
+      "box": [
+       1272,
+       343,
+       1347,
+       382
+      ]
+     },
+     {
+      "text": "0.315",
+      "conf": 0.995,
+      "box": [
+       1493,
+       341,
+       1583,
+       377
+      ]
+     },
+     {
+      "text": "27562.50 Fr",
+      "conf": 1.0,
+      "box": [
+       1628,
+       339,
+       1812,
+       377
+      ]
+     },
+     {
+      "text": "03.05.25",
+      "conf": 0.995,
+      "box": [
+       189,
+       411,
+       298,
+       442
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL668853",
+      "conf": 0.99,
+      "box": [
+       309,
+       405,
+       722,
+       442
+      ]
+     },
+     {
+      "text": "ENE-446",
+      "conf": 0.962,
+      "box": [
+       192,
+       470,
+       325,
+       511
+      ]
+     },
+     {
+      "text": "Tassa di base contatore",
+      "conf": 0.893,
+      "box": [
+       348,
+       467,
+       700,
+       507
+      ]
+     },
+     {
+      "text": "12.00",
+      "conf": 0.996,
+      "box": [
+       1164,
+       460,
+       1252,
+       496
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 1.0,
+      "box": [
+       1277,
+       464,
+       1361,
+       490
+      ]
+     },
+     {
+      "text": "75.50",
+      "conf": 0.999,
+      "box": [
+       1496,
+       457,
+       1585,
+       490
+      ]
+     },
+     {
+      "text": "906.",
+      "conf": 0.998,
+      "box": [
+       1685,
+       453,
+       1750,
+       489
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 1.0,
+      "box": [
+       1769,
+       451,
+       1812,
+       487
+      ]
+     },
+     {
+      "text": "04.05.25",
+      "conf": 0.876,
+      "box": [
+       192,
+       525,
+       301,
+       557
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL341754",
+      "conf": 0.879,
+      "box": [
+       313,
+       521,
+       723,
+       554
+      ]
+     },
+     {
+      "text": "ENE-446",
+      "conf": 0.897,
+      "box": [
+       195,
+       584,
+       325,
+       624
+      ]
+     },
+     {
+      "text": "Tassa di base contatore",
+      "conf": 0.999,
+      "box": [
+       351,
+       584,
+       702,
+       622
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.999,
+      "box": [
+       1182,
+       574,
+       1254,
+       610
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 0.893,
+      "box": [
+       1277,
+       578,
+       1361,
+       605
+      ]
+     },
+     {
+      "text": "75.50",
+      "conf": 0.976,
+      "box": [
+       1498,
+       571,
+       1585,
+       602
+      ]
+     },
+     {
+      "text": "226.50 Fr:",
+      "conf": 0.58,
+      "box": [
+       1666,
+       565,
+       1814,
+       603
+      ]
+     },
+     {
+      "text": "05.05.25",
+      "conf": 0.594,
+      "box": [
+       194,
+       639,
+       301,
+       669
+      ]
+     },
+     {
+      "text": "Documento di trasporto BL626537",
+      "conf": 0.894,
+      "box": [
+       312,
+       634,
+       724,
+       671
+      ]
+     },
+     {
+      "text": "DETTAGLIO IVA",
+      "conf": 0.857,
+      "box": [
+       407,
+       711,
+       628,
+       747
+      ]
+     },
+     {
+      "text": "TOTALE ESCL. IVA",
+      "conf": 0.789,
+      "box": [
+       1134,
+       712,
+       1394,
+       749
+      ]
+     },
+     {
+      "text": "138333.75",
+      "conf": 1.0,
+      "box": [
+       1671,
+       705,
+       1832,
+       743
+      ]
+     },
+     {
+      "text": "ALIQUOTA IVA",
+      "conf": 0.997,
+      "box": [
+       428,
+       764,
+       624,
+       800
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 1.0,
+      "box": [
+       654,
+       759,
+       827,
+       795
+      ]
+     },
+     {
+      "text": "IMPORTO IVA",
+      "conf": 0.999,
+      "box": [
+       856,
+       758,
+       1041,
+       790
+      ]
+     },
+     {
+      "text": "IMPORTO IVA",
+      "conf": 0.999,
+      "box": [
+       1134,
+       771,
+       1341,
+       809
+      ]
+     },
+     {
+      "text": "11205.03",
+      "conf": 0.999,
+      "box": [
+       1692,
+       764,
+       1832,
+       802
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.996,
+      "box": [
+       550,
+       811,
+       623,
+       840
+      ]
+     },
+     {
+      "text": "138333.75",
+      "conf": 0.997,
+      "box": [
+       692,
+       808,
+       826,
+       838
+      ]
+     },
+     {
+      "text": "11205.03",
+      "conf": 0.634,
+      "box": [
+       923,
+       804,
+       1043,
+       835
+      ]
+     },
+     {
+      "text": "TOTALE IVA INCL",
+      "conf": 0.977,
+      "box": [
+       1154,
+       837,
+       1464,
+       881
+      ]
+     },
+     {
+      "text": "149538.78 Fr:",
+      "conf": 0.697,
+      "box": [
+       1586,
+       833,
+       1814,
+       873
+      ]
+     },
+     {
+      "text": "Termine di pagamento: 10 giorni netti",
+      "conf": 0.947,
+      "box": [
+       181,
+       966,
+       748,
+       1018
+      ]
+     },
+     {
+      "text": "Cordiali saluti",
+      "conf": 0.959,
+      "box": [
+       184,
+       1054,
+       393,
+       1092
+      ]
+     },
+     {
+      "text": "Quadri Sagl",
+      "conf": 0.997,
+      "box": [
+       290,
+       1690,
+       443,
+       1727
+      ]
+     },
+     {
+      "text": "Telefono +41 (0)42 678 64 11",
+      "conf": 0.94,
+      "box": [
+       794,
+       1682,
+       1147,
+       1718
+      ]
+     },
+     {
+      "text": "IDI: CHE-613.345.573 IVA",
+      "conf": 0.883,
+      "box": [
+       1522,
+       1672,
+       1844,
+       1708
+      ]
+     },
+     {
+      "text": "Energie",
+      "conf": 1.0,
+      "box": [
+       192,
+       1695,
+       292,
+       1728
+      ]
+     },
+     {
+      "text": "Prati 32",
+      "conf": 0.966,
+      "box": [
+       237,
+       1727,
+       337,
+       1758
+      ]
+     },
+     {
+      "text": "E-mail info@energie-quadri ch",
+      "conf": 0.831,
+      "box": [
+       794,
+       1714,
+       1175,
+       1754
+      ]
+     },
+     {
+      "text": "6942 Savosa",
+      "conf": 0.995,
+      "box": [
+       194,
+       1761,
+       351,
+       1792
+      ]
+     },
+     {
+      "text": "W wwwenergie-quadrich",
+      "conf": 0.747,
+      "box": [
+       796,
+       1746,
+       1120,
+       1791
+      ]
+     },
+     {
+      "text": "Ricevuta",
+      "conf": 1.0,
+      "box": [
+       33,
+       1963,
+       181,
+       1999
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.997,
+      "box": [
+       642,
+       1947,
+       968,
+       1999
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.959,
+      "box": [
+       1144,
+       1953,
+       1370,
+       1984
+      ]
+     },
+     {
+      "text": "CH9O 3097 6488 3207 1526 3",
+      "conf": 0.88,
+      "box": [
+       1146,
+       1982,
+       1526,
+       2020
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.938,
+      "box": [
+       33,
+       2014,
+       233,
+       2051
+      ]
+     },
+     {
+      "text": "Energie Quadri Sagl",
+      "conf": 0.915,
+      "box": [
+       1146,
+       2017,
+       1407,
+       2056
+      ]
+     },
+     {
+      "text": "CH9O 3097 6488 3207 1526 3",
+      "conf": 0.878,
+      "box": [
+       33,
+       2046,
+       414,
+       2084
+      ]
+     },
+     {
+      "text": "Via Prati 32",
+      "conf": 0.563,
+      "box": [
+       1147,
+       2056,
+       1299,
+       2087
+      ]
+     },
+     {
+      "text": "Energie Quadri Sagl",
+      "conf": 0.952,
+      "box": [
+       35,
+       2081,
+       295,
+       2120
+      ]
+     },
+     {
+      "text": "CH-6942 Savosa",
+      "conf": 0.766,
+      "box": [
+       1149,
+       2090,
+       1365,
+       2121
+      ]
+     },
+     {
+      "text": "Via Prati 32",
+      "conf": 0.987,
+      "box": [
+       36,
+       2120,
+       187,
+       2151
+      ]
+     },
+     {
+      "text": "CH-6942 Savosa",
+      "conf": 0.807,
+      "box": [
+       36,
+       2152,
+       253,
+       2185
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.973,
+      "box": [
+       1149,
+       2154,
+       1294,
+       2183
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 1.0,
+      "box": [
+       36,
+       2202,
+       166,
+       2229
+      ]
+     },
+     {
+      "text": "05 04124 84146 39998 49143 29307",
+      "conf": 0.929,
+      "box": [
+       1148,
+       2183,
+       1613,
+       2221
+      ]
+     },
+     {
+      "text": "05 04124 84146 39998 49143 29307",
+      "conf": 0.852,
+      "box": [
+       35,
+       2225,
+       500,
+       2264
+      ]
+     },
+     {
+      "text": "Informazioni supplementari",
+      "conf": 0.997,
+      "box": [
+       1148,
+       2249,
+       1486,
+       2286
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.994,
+      "box": [
+       35,
+       2277,
+       169,
+       2314
+      ]
+     },
+     {
+      "text": "Fattura 00049",
+      "conf": 0.881,
+      "box": [
+       1151,
+       2286,
+       1331,
+       2318
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.806,
+      "box": [
+       38,
+       2306,
+       320,
+       2342
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.951,
+      "box": [
+       39,
+       2346,
+       209,
+       2377
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.998,
+      "box": [
+       1151,
+       2353,
+       1297,
+       2384
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.966,
+      "box": [
+       38,
+       2379,
+       235,
+       2412
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       1150,
+       2381,
+       1433,
+       2417
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.921,
+      "box": [
+       1153,
+       2419,
+       1322,
+       2450
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1151,
+       2453,
+       1347,
+       2482
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       40,
+       2580,
+       116,
+       2609
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       157,
+       2581,
+       248,
+       2608
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 0.998,
+      "box": [
+       651,
+       2572,
+       733,
+       2599
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       766,
+       2568,
+       871,
+       2604
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.571,
+      "box": [
+       43,
+       2627,
+       107,
+       2658
+      ]
+     },
+     {
+      "text": "149 538.78",
+      "conf": 0.895,
+      "box": [
+       160,
+       2622,
+       305,
+       2654
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       653,
+       2618,
+       714,
+       2647
+      ]
+     },
+     {
+      "text": "149 538.78",
+      "conf": 0.93,
+      "box": [
+       767,
+       2613,
+       919,
+       2649
+      ]
+     },
+     {
+      "text": "Punto di accettazione",
+      "conf": 0.777,
+      "box": [
+       326,
+       2710,
+       564,
+       2742
+      ]
+     },
+     {
+      "text": "Via",
+      "conf": 1.0,
+      "box": [
+       188,
+       1724,
+       237,
+       1760
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

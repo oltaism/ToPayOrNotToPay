@@ -1,0 +1,1950 @@
+{
+ "document": {
+  "id": "doc-654b96a3507b",
+  "file": "doc-654b96a3507b.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0013/2026",
+  "issue_date": "2026-02-26",
+  "due_date": "2026-02-26",
+  "order_date": null,
+  "delivery_date": "2026-02-06",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Communication Perret Sàrl",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "phone": "060 963 55 76",
+  "email": "factures@communication-perret.ch",
+  "website": null,
+  "vat_id": "CHE-964.095.031",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "PLA-707",
+   "description": "Collaborateur temporaire mécanicien",
+   "quantity": "80.00",
+   "unit": "h",
+   "unit_price": "75.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "6000.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "PLA-707",
+   "description": "Collaborateur temporaire mécanicien",
+   "quantity": "8.00",
+   "unit": "h",
+   "unit_price": "75.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "600.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "PLA-707",
+   "description": "Collaborateur temporaire mécanicien",
+   "quantity": "2.00",
+   "unit": "h",
+   "unit_price": "75.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "150.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "PLA-707",
+   "description": "Collaborateur temporaire mécanicien",
+   "quantity": "1.00",
+   "unit": "h",
+   "unit_price": "75.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "75.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "PLA-707",
+   "description": "Collaborateur temporaire mécanicien",
+   "quantity": "0.25",
+   "unit": "h",
+   "unit_price": "75.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "18.75",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "80.00",
+   "tax_amount": "75.00"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "6843.75",
+   "tax_amount": "554.34"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "6843.75",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "554.34",
+  "total_including_tax": "7398.09",
+  "amount_paid": null,
+  "amount_due": "7398.09"
+ },
+ "payment": {
+  "terms": "Délai de paiement 20 jours.",
+  "iban": "CH9219583487449125964",
+  "bic": null,
+  "bank_name": "Banque",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tél 060 963 55 76",
+   "page": 1,
+   "bbox": [
+    1573,
+    140,
+    1837,
+    178
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Délai de paiement 20 jours.",
+   "page": 1,
+   "bbox": [
+    206,
+    2134,
+    660,
+    2183
+   ]
+  },
+  {
+   "category": "other",
+   "text": "N' de compte (IBAN): CH92 1958 3487 4491 2596 4",
+   "page": 1,
+   "bbox": [
+    207,
+    2251,
+    1051,
+    2296
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous remercions de votre confiance.",
+   "page": 1,
+   "bbox": [
+    204,
+    2621,
+    864,
+    2664
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "For juridique Delémont.",
+   "page": 1,
+   "bbox": [
+    201,
+    2702,
+    491,
+    2736
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "8.10% of 80.00 is 6.48, the invoice shows 75.00 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "75.00",
+     "6.48"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 629.34, the tax total shows 554.34",
+    "candidates": [
+     "554.34",
+     "629.34"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    997,
+    474,
+    1350,
+    516
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.915,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    998,
+    516,
+    1411,
+    564
+   ],
+   "raw_text": "Comptabilité fournisseurs",
+   "normalized_value": "Comptabilité fournisseurs",
+   "confidence": 0.885,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    998,
+    562,
+    1213,
+    607
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.794,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    997,
+    609,
+    1247,
+    647
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    997,
+    609,
+    1247,
+    647
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    997,
+    609,
+    1247,
+    647
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    215,
+    987,
+    542,
+    1073
+   ],
+   "raw_text": "Numéro de facture 0013/2026",
+   "normalized_value": "0013/2026",
+   "confidence": 0.536,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    611,
+    990,
+    907,
+    1074
+   ],
+   "raw_text": "Date d'échéance 26.02.26",
+   "normalized_value": "2026-02-26",
+   "confidence": 0.704,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    611,
+    990,
+    907,
+    1074
+   ],
+   "raw_text": "Date d'échéance 26.02.26",
+   "normalized_value": "2026-02-26",
+   "confidence": 0.704,
+   "extraction_method": "label_value:date_dmy ('date d'echeance')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    976,
+    994,
+    1298,
+    1078
+   ],
+   "raw_text": "Date de prestation 06.02.26",
+   "normalized_value": "2026-02-06",
+   "confidence": 0.638,
+   "extraction_method": "label_value:date_dmy ('date de prestation')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    998,
+    416,
+    1662,
+    447
+   ],
+   "raw_text": "Communication Perret Sàrl Grand-Rue 53 2800 Delemont",
+   "normalized_value": "Communication Perret Sàrl",
+   "confidence": 0.517,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    998,
+    562,
+    1213,
+    607
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.794,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    997,
+    609,
+    1247,
+    647
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    997,
+    609,
+    1247,
+    647
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    997,
+    609,
+    1247,
+    647
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1573,
+    140,
+    1837,
+    178
+   ],
+   "raw_text": "Tél 060 963 55 76",
+   "normalized_value": "060 963 55 76",
+   "confidence": 0.912,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1301,
+    179,
+    1835,
+    220
+   ],
+   "raw_text": "E factures@communication-perret.ch",
+   "normalized_value": "factures@communication-perret.ch",
+   "confidence": 0.931,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    526,
+    282,
+    900,
+    320
+   ],
+   "raw_text": "CHE-964.095.031",
+   "normalized_value": "CHE-964.095.031",
+   "confidence": 0.673,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    230,
+    1265,
+    1812,
+    1319
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 80.00 h 75.00 8.1 % 6'000.00",
+   "normalized_value": "80.00",
+   "confidence": 0.794,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    230,
+    1265,
+    1812,
+    1319
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 80.00 h 75.00 8.1 % 6'000.00",
+   "normalized_value": "75.00",
+   "confidence": 0.794,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    230,
+    1265,
+    1812,
+    1319
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 80.00 h 75.00 8.1 % 6'000.00",
+   "normalized_value": "6000.00",
+   "confidence": 0.794,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    230,
+    1265,
+    1812,
+    1319
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 80.00 h 75.00 8.1 % 6'000.00",
+   "normalized_value": "Collaborateur temporaire mécanicien",
+   "confidence": 0.794,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    230,
+    1384,
+    1809,
+    1437
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 8.00 h 75.00 8.1 % 600.00",
+   "normalized_value": "8.00",
+   "confidence": 0.938,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    230,
+    1384,
+    1809,
+    1437
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 8.00 h 75.00 8.1 % 600.00",
+   "normalized_value": "75.00",
+   "confidence": 0.938,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    230,
+    1384,
+    1809,
+    1437
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 8.00 h 75.00 8.1 % 600.00",
+   "normalized_value": "600.00",
+   "confidence": 0.938,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    230,
+    1384,
+    1809,
+    1437
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 8.00 h 75.00 8.1 % 600.00",
+   "normalized_value": "Collaborateur temporaire mécanicien",
+   "confidence": 0.938,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    227,
+    1503,
+    1809,
+    1554
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 2.00 h 75.00 8.1 % 150.00",
+   "normalized_value": "2.00",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    227,
+    1503,
+    1809,
+    1554
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 2.00 h 75.00 8.1 % 150.00",
+   "normalized_value": "75.00",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    227,
+    1503,
+    1809,
+    1554
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 2.00 h 75.00 8.1 % 150.00",
+   "normalized_value": "150.00",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    227,
+    1503,
+    1809,
+    1554
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 2.00 h 75.00 8.1 % 150.00",
+   "normalized_value": "Collaborateur temporaire mécanicien",
+   "confidence": 0.497,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    227,
+    1622,
+    1808,
+    1672
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 1.00 h 75.00 8.1 % 75.00",
+   "normalized_value": "1.00",
+   "confidence": 0.579,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    227,
+    1622,
+    1808,
+    1672
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 1.00 h 75.00 8.1 % 75.00",
+   "normalized_value": "75.00",
+   "confidence": 0.579,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    227,
+    1622,
+    1808,
+    1672
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 1.00 h 75.00 8.1 % 75.00",
+   "normalized_value": "75.00",
+   "confidence": 0.579,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    227,
+    1622,
+    1808,
+    1672
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 1.00 h 75.00 8.1 % 75.00",
+   "normalized_value": "Collaborateur temporaire mécanicien",
+   "confidence": 0.579,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    227,
+    1739,
+    1807,
+    1791
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 0.25 h 75.00 8.1 % 18.75",
+   "normalized_value": "0.25",
+   "confidence": 0.451,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    227,
+    1739,
+    1807,
+    1791
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 0.25 h 75.00 8.1 % 18.75",
+   "normalized_value": "75.00",
+   "confidence": 0.451,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    227,
+    1739,
+    1807,
+    1791
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 0.25 h 75.00 8.1 % 18.75",
+   "normalized_value": "18.75",
+   "confidence": 0.451,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    227,
+    1739,
+    1807,
+    1791
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 0.25 h 75.00 8.1 % 18.75",
+   "normalized_value": "Collaborateur temporaire mécanicien",
+   "confidence": 0.451,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    230,
+    1265,
+    1812,
+    1319
+   ],
+   "raw_text": "PLA-707 Collaborateur temporaire mécanicien 80.00 h 75.00 8.1 % 6'000.00",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "80.00",
+    "tax_amount": "75.00"
+   },
+   "confidence": 0.794,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 1,
+   "bbox": [
+    1143,
+    1955,
+    1798,
+    1999
+   ],
+   "raw_text": "TVA 8.1 % de 6'843.75 554.34",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "6843.75",
+    "tax_amount": "554.34"
+   },
+   "confidence": 0.984,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    207,
+    2251,
+    1051,
+    2296
+   ],
+   "raw_text": "CH92 1958 3487 4491 2596 4",
+   "normalized_value": "CH9219583487449125964",
+   "confidence": 0.809,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    206,
+    2134,
+    660,
+    2183
+   ],
+   "raw_text": "Délai de paiement 20 jours.",
+   "normalized_value": "Délai de paiement 20 jours.",
+   "confidence": 0.972,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 1,
+   "bbox": [
+    204,
+    2201,
+    345,
+    2249
+   ],
+   "raw_text": "Banque",
+   "normalized_value": "Banque",
+   "confidence": 0.969,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1145,
+    1894,
+    1800,
+    1937
+   ],
+   "raw_text": "Montant net 6'843.75",
+   "normalized_value": "6843.75",
+   "confidence": 0.972,
+   "extraction_method": "label_value ('montant net')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1143,
+    1955,
+    1504,
+    1997
+   ],
+   "raw_text": "TVA 8.1 % de 6'843.75",
+   "normalized_value": "554.34",
+   "confidence": 0.984,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1142,
+    2026,
+    1798,
+    2078
+   ],
+   "raw_text": "Total à payer EUR 7'398.09",
+   "normalized_value": "7398.09",
+   "confidence": 0.898,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1142,
+    2026,
+    1798,
+    2078
+   ],
+   "raw_text": "Total à payer EUR 7'398.09",
+   "normalized_value": "7398.09",
+   "confidence": 0.898,
+   "extraction_method": "label_value ('total a payer')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-654b96a3507b.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 34
+   }
+  ],
+  "unassigned_segments": 40
+ },
+ "raw_ocr": {
+  "id": "doc-654b96a3507b",
+  "file": "doc-654b96a3507b.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Communication Perret SàrI Tél 060 963 55 76",
+     "CP Grand-Rue 53 E factures@communication-perret.ch",
+     "CH-2800 Delémont Site www. communication-perret.ch",
+     "N' IDE: CHE-964.095.031",
+     "Communication Perret Sàrl Grand-Rue 53 2800 Delemont",
+     "Elsinore Research AG",
+     "Comptabilité fournisseurs",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Delémont, 06.02.26",
+     "Facture",
+     "Numéro de facture Date d'échéance Date de prestation BL n' Code client",
+     "0013/2026 26.02.26 06.02.26 BL527906 88.856",
+     "Réf. Désignation Qté Unité Prix % Montant",
+     "EUR TVA HT EUR",
+     "PLA-707 Collaborateur temporaire mécanicien 80.00 h 75.00 8.1 % 6'000.00",
+     "31.01.26 BL n' BL293285",
+     "PLA-707 Collaborateur temporaire mécanicien 8.00 h 75.00 8.1 % 600.00",
+     "01.02.26 BL n' BL457870",
+     "PLA-707 Collaborateur temporaire mécanicien 2.00 h 75.00 8.1 % 150.00",
+     "06.02.26 BL n' BL984013",
+     "PLA-707 Collaborateur temporaire mécanicien 1.00 h 75.00 8.1 % 75.00",
+     "03.02.26 BL n' BL240307",
+     "PLA-707 Collaborateur temporaire mécanicien 0.25 h 75.00 8.1 % 18.75",
+     "26.01.26 BL n' BL883155",
+     "Montant net 6'843.75",
+     "TVA 8.1 % de 6'843.75 554.34",
+     "Total à payer EUR 7'398.09",
+     "Délai de paiement 20 jours.",
+     "Banque",
+     "N' de compte (IBAN): CH92 1958 3487 4491 2596 4",
+     "Scannez pour payer",
+     "Nous vous remercions de votre confiance.",
+     "For juridique Delémont."
+    ],
+    "words": [
+     {
+      "text": "Communication Perret SàrI",
+      "conf": 0.892,
+      "box": [
+       525,
+       135,
+       1125,
+       186
+      ]
+     },
+     {
+      "text": "Tél 060 963 55 76",
+      "conf": 0.912,
+      "box": [
+       1573,
+       140,
+       1837,
+       178
+      ]
+     },
+     {
+      "text": "CP",
+      "conf": 1.0,
+      "box": [
+       343,
+       172,
+       465,
+       252
+      ]
+     },
+     {
+      "text": "Grand-Rue 53",
+      "conf": 0.997,
+      "box": [
+       529,
+       193,
+       736,
+       229
+      ]
+     },
+     {
+      "text": "E factures@communication-perret.ch",
+      "conf": 0.931,
+      "box": [
+       1301,
+       179,
+       1835,
+       220
+      ]
+     },
+     {
+      "text": "CH-2800 Delémont",
+      "conf": 0.921,
+      "box": [
+       529,
+       232,
+       811,
+       270
+      ]
+     },
+     {
+      "text": "Site www. communication-perret.ch",
+      "conf": 0.578,
+      "box": [
+       1327,
+       217,
+       1835,
+       262
+      ]
+     },
+     {
+      "text": "N' IDE: CHE-964.095.031",
+      "conf": 0.673,
+      "box": [
+       526,
+       282,
+       900,
+       320
+      ]
+     },
+     {
+      "text": "Communication Perret Sàrl",
+      "conf": 0.517,
+      "box": [
+       998,
+       416,
+       1301,
+       445
+      ]
+     },
+     {
+      "text": "Grand-Rue 53",
+      "conf": 0.955,
+      "box": [
+       1311,
+       418,
+       1473,
+       445
+      ]
+     },
+     {
+      "text": "2800 Delemont",
+      "conf": 0.789,
+      "box": [
+       1485,
+       418,
+       1662,
+       447
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.915,
+      "box": [
+       997,
+       474,
+       1350,
+       516
+      ]
+     },
+     {
+      "text": "Comptabilité fournisseurs",
+      "conf": 0.885,
+      "box": [
+       998,
+       516,
+       1411,
+       564
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.794,
+      "box": [
+       998,
+       562,
+       1213,
+       607
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       997,
+       609,
+       1247,
+       647
+      ]
+     },
+     {
+      "text": "Delémont, 06.02.26",
+      "conf": 0.843,
+      "box": [
+       1514,
+       770,
+       1834,
+       819
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.646,
+      "box": [
+       215,
+       873,
+       446,
+       939
+      ]
+     },
+     {
+      "text": "Numéro de facture",
+      "conf": 0.998,
+      "box": [
+       216,
+       987,
+       542,
+       1030
+      ]
+     },
+     {
+      "text": "Date d'échéance",
+      "conf": 0.704,
+      "box": [
+       613,
+       990,
+       907,
+       1030
+      ]
+     },
+     {
+      "text": "Date de prestation",
+      "conf": 0.801,
+      "box": [
+       976,
+       994,
+       1298,
+       1038
+      ]
+     },
+     {
+      "text": "BL n'",
+      "conf": 0.849,
+      "box": [
+       1369,
+       997,
+       1465,
+       1035
+      ]
+     },
+     {
+      "text": "Code client",
+      "conf": 0.986,
+      "box": [
+       1609,
+       999,
+       1812,
+       1037
+      ]
+     },
+     {
+      "text": "0013/2026",
+      "conf": 0.536,
+      "box": [
+       215,
+       1031,
+       394,
+       1073
+      ]
+     },
+     {
+      "text": "26.02.26",
+      "conf": 0.994,
+      "box": [
+       611,
+       1036,
+       759,
+       1074
+      ]
+     },
+     {
+      "text": "06.02.26",
+      "conf": 0.638,
+      "box": [
+       976,
+       1038,
+       1126,
+       1078
+      ]
+     },
+     {
+      "text": "BL527906",
+      "conf": 0.996,
+      "box": [
+       1369,
+       1043,
+       1538,
+       1081
+      ]
+     },
+     {
+      "text": "88.856",
+      "conf": 0.819,
+      "box": [
+       1607,
+       1045,
+       1727,
+       1083
+      ]
+     },
+     {
+      "text": "Réf.",
+      "conf": 0.949,
+      "box": [
+       230,
+       1173,
+       302,
+       1209
+      ]
+     },
+     {
+      "text": "Désignation",
+      "conf": 1.0,
+      "box": [
+       394,
+       1173,
+       596,
+       1218
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 1.0,
+      "box": [
+       1150,
+       1180,
+       1216,
+       1218
+      ]
+     },
+     {
+      "text": "Unité",
+      "conf": 0.994,
+      "box": [
+       1237,
+       1180,
+       1332,
+       1220
+      ]
+     },
+     {
+      "text": "Prix",
+      "conf": 1.0,
+      "box": [
+       1397,
+       1162,
+       1469,
+       1200
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.999,
+      "box": [
+       1550,
+       1164,
+       1590,
+       1200
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 1.0,
+      "box": [
+       1669,
+       1164,
+       1814,
+       1202
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1395,
+       1205,
+       1469,
+       1243
+      ]
+     },
+     {
+      "text": "TVA",
+      "conf": 1.0,
+      "box": [
+       1516,
+       1207,
+       1590,
+       1243
+      ]
+     },
+     {
+      "text": "HT EUR",
+      "conf": 0.963,
+      "box": [
+       1682,
+       1207,
+       1812,
+       1245
+      ]
+     },
+     {
+      "text": "PLA-707",
+      "conf": 0.957,
+      "box": [
+       230,
+       1267,
+       370,
+       1305
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire mécanicien",
+      "conf": 0.794,
+      "box": [
+       392,
+       1265,
+       981,
+       1315
+      ]
+     },
+     {
+      "text": "80.00",
+      "conf": 0.997,
+      "box": [
+       1116,
+       1273,
+       1216,
+       1311
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 1.0,
+      "box": [
+       1236,
+       1277,
+       1262,
+       1310
+      ]
+     },
+     {
+      "text": "75.00",
+      "conf": 0.987,
+      "box": [
+       1372,
+       1276,
+       1469,
+       1314
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.979,
+      "box": [
+       1500,
+       1278,
+       1590,
+       1316
+      ]
+     },
+     {
+      "text": "6'000.00",
+      "conf": 0.996,
+      "box": [
+       1659,
+       1277,
+       1812,
+       1319
+      ]
+     },
+     {
+      "text": "31.01.26",
+      "conf": 0.922,
+      "box": [
+       231,
+       1322,
+       337,
+       1352
+      ]
+     },
+     {
+      "text": "BL n' BL293285",
+      "conf": 0.626,
+      "box": [
+       354,
+       1325,
+       563,
+       1354
+      ]
+     },
+     {
+      "text": "PLA-707",
+      "conf": 0.995,
+      "box": [
+       230,
+       1385,
+       370,
+       1423
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire mécanicien",
+      "conf": 0.978,
+      "box": [
+       390,
+       1384,
+       979,
+       1434
+      ]
+     },
+     {
+      "text": "8.00",
+      "conf": 0.938,
+      "box": [
+       1134,
+       1392,
+       1218,
+       1430
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 1.0,
+      "box": [
+       1231,
+       1396,
+       1260,
+       1427
+      ]
+     },
+     {
+      "text": "75.00",
+      "conf": 0.998,
+      "box": [
+       1369,
+       1395,
+       1467,
+       1433
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.999,
+      "box": [
+       1500,
+       1397,
+       1588,
+       1435
+      ]
+     },
+     {
+      "text": "600.00",
+      "conf": 0.997,
+      "box": [
+       1689,
+       1397,
+       1809,
+       1437
+      ]
+     },
+     {
+      "text": "01.02.26",
+      "conf": 0.809,
+      "box": [
+       228,
+       1441,
+       342,
+       1470
+      ]
+     },
+     {
+      "text": "BL n' BL457870",
+      "conf": 0.56,
+      "box": [
+       358,
+       1444,
+       566,
+       1473
+      ]
+     },
+     {
+      "text": "PLA-707",
+      "conf": 0.497,
+      "box": [
+       227,
+       1504,
+       368,
+       1542
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire mécanicien",
+      "conf": 0.992,
+      "box": [
+       390,
+       1503,
+       979,
+       1552
+      ]
+     },
+     {
+      "text": "2.00",
+      "conf": 0.998,
+      "box": [
+       1134,
+       1511,
+       1216,
+       1549
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 1.0,
+      "box": [
+       1231,
+       1514,
+       1260,
+       1546
+      ]
+     },
+     {
+      "text": "75.00",
+      "conf": 0.998,
+      "box": [
+       1369,
+       1513,
+       1467,
+       1551
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.965,
+      "box": [
+       1500,
+       1516,
+       1588,
+       1554
+      ]
+     },
+     {
+      "text": "150.00",
+      "conf": 0.694,
+      "box": [
+       1696,
+       1518,
+       1809,
+       1554
+      ]
+     },
+     {
+      "text": "06.02.26",
+      "conf": 0.607,
+      "box": [
+       228,
+       1560,
+       346,
+       1589
+      ]
+     },
+     {
+      "text": "BL n' BL984013",
+      "conf": 0.667,
+      "box": [
+       363,
+       1562,
+       570,
+       1594
+      ]
+     },
+     {
+      "text": "PLA-707",
+      "conf": 0.993,
+      "box": [
+       227,
+       1623,
+       368,
+       1661
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire mécanicien",
+      "conf": 0.86,
+      "box": [
+       388,
+       1622,
+       977,
+       1672
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.739,
+      "box": [
+       1139,
+       1632,
+       1216,
+       1668
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 1.0,
+      "box": [
+       1229,
+       1633,
+       1260,
+       1667
+      ]
+     },
+     {
+      "text": "75.00",
+      "conf": 0.998,
+      "box": [
+       1367,
+       1632,
+       1465,
+       1670
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.579,
+      "box": [
+       1497,
+       1634,
+       1586,
+       1670
+      ]
+     },
+     {
+      "text": "75.00",
+      "conf": 0.891,
+      "box": [
+       1713,
+       1638,
+       1808,
+       1671
+      ]
+     },
+     {
+      "text": "03.02.26",
+      "conf": 0.863,
+      "box": [
+       226,
+       1679,
+       344,
+       1708
+      ]
+     },
+     {
+      "text": "BL n' BL240307",
+      "conf": 0.791,
+      "box": [
+       361,
+       1679,
+       570,
+       1710
+      ]
+     },
+     {
+      "text": "PLA-707",
+      "conf": 0.807,
+      "box": [
+       227,
+       1739,
+       366,
+       1777
+      ]
+     },
+     {
+      "text": "Collaborateur temporaire mécanicien",
+      "conf": 0.845,
+      "box": [
+       388,
+       1739,
+       977,
+       1788
+      ]
+     },
+     {
+      "text": "0.25",
+      "conf": 1.0,
+      "box": [
+       1132,
+       1749,
+       1211,
+       1787
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 1.0,
+      "box": [
+       1231,
+       1752,
+       1258,
+       1783
+      ]
+     },
+     {
+      "text": "75.00",
+      "conf": 0.997,
+      "box": [
+       1367,
+       1751,
+       1465,
+       1789
+      ]
+     },
+     {
+      "text": "8.1 %",
+      "conf": 0.451,
+      "box": [
+       1495,
+       1751,
+       1586,
+       1789
+      ]
+     },
+     {
+      "text": "18.75",
+      "conf": 0.949,
+      "box": [
+       1717,
+       1753,
+       1807,
+       1791
+      ]
+     },
+     {
+      "text": "26.01.26",
+      "conf": 0.987,
+      "box": [
+       224,
+       1794,
+       339,
+       1830
+      ]
+     },
+     {
+      "text": "BL n' BL883155",
+      "conf": 0.729,
+      "box": [
+       353,
+       1795,
+       558,
+       1831
+      ]
+     },
+     {
+      "text": "Montant net",
+      "conf": 0.998,
+      "box": [
+       1145,
+       1894,
+       1341,
+       1935
+      ]
+     },
+     {
+      "text": "6'843.75",
+      "conf": 0.972,
+      "box": [
+       1650,
+       1899,
+       1800,
+       1937
+      ]
+     },
+     {
+      "text": "TVA 8.1 % de 6'843.75",
+      "conf": 0.984,
+      "box": [
+       1143,
+       1955,
+       1504,
+       1997
+      ]
+     },
+     {
+      "text": "554.34",
+      "conf": 0.996,
+      "box": [
+       1680,
+       1959,
+       1798,
+       1999
+      ]
+     },
+     {
+      "text": "Total à payer",
+      "conf": 0.898,
+      "box": [
+       1142,
+       2026,
+       1386,
+       2078
+      ]
+     },
+     {
+      "text": "EUR 7'398.09",
+      "conf": 0.999,
+      "box": [
+       1543,
+       2032,
+       1798,
+       2074
+      ]
+     },
+     {
+      "text": "Délai de paiement",
+      "conf": 0.995,
+      "box": [
+       206,
+       2134,
+       498,
+       2183
+      ]
+     },
+     {
+      "text": "20 jours.",
+      "conf": 0.972,
+      "box": [
+       515,
+       2139,
+       660,
+       2182
+      ]
+     },
+     {
+      "text": "Banque",
+      "conf": 0.969,
+      "box": [
+       204,
+       2201,
+       345,
+       2249
+      ]
+     },
+     {
+      "text": "N' de compte (IBAN): CH92 1958 3487 4491 2596 4",
+      "conf": 0.809,
+      "box": [
+       207,
+       2251,
+       1051,
+       2296
+      ]
+     },
+     {
+      "text": "Scannez pour payer",
+      "conf": 0.999,
+      "box": [
+       486,
+       2428,
+       747,
+       2468
+      ]
+     },
+     {
+      "text": "Nous vous remercions de votre confiance.",
+      "conf": 0.739,
+      "box": [
+       204,
+       2621,
+       864,
+       2664
+      ]
+     },
+     {
+      "text": "For juridique",
+      "conf": 1.0,
+      "box": [
+       201,
+       2702,
+       356,
+       2734
+      ]
+     },
+     {
+      "text": "Delémont.",
+      "conf": 0.943,
+      "box": [
+       367,
+       2703,
+       491,
+       2736
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

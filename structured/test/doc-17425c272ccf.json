@@ -1,0 +1,1884 @@
+{
+ "document": {
+  "id": "doc-17425c272ccf",
+  "file": "doc-17425c272ccf.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2361,
+     "height": 3148,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2441,
+     "height": 3255,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0012",
+  "issue_date": "2025-02-05",
+  "due_date": null,
+  "order_date": "2025-02-05",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Imprimerie JJura Sàrl",
+  "address": {
+   "street": "Route de Lausanne 55",
+   "postal_code": "2800",
+   "city": "Delémont",
+   "country": "CH"
+  },
+  "phone": "032 030 87 57",
+  "email": "info@imprimerie-jjura.ch",
+  "website": null,
+  "vat_id": "CHE-056.603.067",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "À l'att. de la comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "IMP-693",
+   "description": "Cartes de visite, 500 pièces 100 pces",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "46.50",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "4650.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "81299-7",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "IMP-353",
+   "description": "Annonce revue spécialisée, demi-page forfait",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "920.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "920.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "52913-0",
+     "date": "2025-02-20"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "5570.00",
+   "tax_amount": "451.17"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "5570.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "5570.00",
+  "total_including_tax": "4650.00",
+  "amount_paid": null,
+  "amount_due": "6021.17"
+ },
+ "payment": {
+  "terms": "Paiement à 45 jours date de facture",
+  "iban": "CH4430069030664798862",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Imprimerie JJura Sàrl",
+  "reference": "245237195470271308645070153",
+  "additional_information": "Facture 2025-0012",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH4430069030664798862",
+   "creditor": {
+    "name": "Imprimerie JJura Sàrl",
+    "street": "Route de Lausanne",
+    "house_number": "55",
+    "postal_code": "2800",
+    "city": "Delémont",
+    "country": "CH"
+   },
+   "amount": "6021.17",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "245237195470271308645070153",
+   "message": "Facture 2025-0012",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "81299-7",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "52913-0",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T 032 030 87 57 E-mail info@imprimerie-jjura.ch Site www imprimerie-jjura ch",
+   "page": 1,
+   "bbox": [
+    324,
+    528,
+    1432,
+    586
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Payable jusqu'au",
+   "page": 1,
+   "bbox": [
+    340,
+    1257,
+    617,
+    1309
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Paiement à 45 jours date de facture",
+   "page": 1,
+   "bbox": [
+    296,
+    2010,
+    837,
+    2060
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T032 030 87 57",
+   "page": 1,
+   "bbox": [
+    733,
+    2694,
+    909,
+    2725
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Route de Lausanne 55",
+   "page": 1,
+   "bbox": [
+    281,
+    2714,
+    544,
+    2753
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "For juridique Delemont.",
+   "page": 1,
+   "bbox": [
+    1742,
+    2716,
+    2038,
+    2752
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Site www imprimerie-jjura ch",
+   "page": 1,
+   "bbox": [
+    728,
+    2755,
+    1075,
+    2797
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 5570.00 + tax 5570.00 = 11140.00, the invoice shows 4650.00",
+    "candidates": [
+     "4650.00",
+     "11140.00"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 451.17, the tax total shows 5570.00",
+    "candidates": [
+     "5570.00",
+     "451.17"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1242,
+    700,
+    1571,
+    749
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1240,
+    741,
+    1817,
+    795
+   ],
+   "raw_text": "À l'att. de la comptabilité fournisseurs",
+   "normalized_value": "À l'att. de la comptabilité fournisseurs",
+   "confidence": 0.769,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1243,
+    785,
+    1439,
+    827
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1241,
+    823,
+    1464,
+    865
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.957,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1241,
+    823,
+    1464,
+    865
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.957,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1241,
+    823,
+    1464,
+    865
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.957,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    309,
+    1133,
+    867,
+    1208
+   ],
+   "raw_text": "Facture 2025-0012",
+   "normalized_value": "2025-0012",
+   "confidence": 0.88,
+   "extraction_method": "label_value ('facture')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    306,
+    1411,
+    733,
+    1454
+   ],
+   "raw_text": "Date de commande 05.02.2025",
+   "normalized_value": "2025-02-05",
+   "confidence": 0.653,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    306,
+    1411,
+    733,
+    1454
+   ],
+   "raw_text": "Date de commande 05.02.2025",
+   "normalized_value": "2025-02-05",
+   "confidence": 0.653,
+   "extraction_method": "label_value:date_dmy ('date de commande')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    320,
+    1603,
+    753,
+    1641
+   ],
+   "raw_text": "81299-7",
+   "normalized_value": "81299-7",
+   "confidence": 0.624,
+   "extraction_method": "label_value ('bon de livraison')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    317,
+    1700,
+    759,
+    1740
+   ],
+   "raw_text": "52913-0",
+   "normalized_value": "52913-0",
+   "confidence": 0.935,
+   "extraction_method": "label_value ('bon de livraison')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    520,
+    347,
+    973,
+    402
+   ],
+   "raw_text": "Imprimerie JJura Sàrl",
+   "normalized_value": "Imprimerie JJura Sàrl",
+   "confidence": 0.852,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    521,
+    395,
+    822,
+    433
+   ],
+   "raw_text": "Route de Lausanne 55",
+   "normalized_value": "Route de Lausanne 55",
+   "confidence": 0.762,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    518,
+    427,
+    778,
+    468
+   ],
+   "raw_text": "CH-2800 Delémont",
+   "normalized_value": "2800",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    518,
+    427,
+    778,
+    468
+   ],
+   "raw_text": "CH-2800 Delémont",
+   "normalized_value": "Delémont",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    518,
+    427,
+    778,
+    468
+   ],
+   "raw_text": "CH-2800 Delémont",
+   "normalized_value": "CH",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    324,
+    528,
+    1432,
+    586
+   ],
+   "raw_text": "T 032 030 87 57",
+   "normalized_value": "032 030 87 57",
+   "confidence": 0.614,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    324,
+    528,
+    1432,
+    586
+   ],
+   "raw_text": "E-mail info@imprimerie-jjura.ch",
+   "normalized_value": "info@imprimerie-jjura.ch",
+   "confidence": 0.614,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1303,
+    2705,
+    1552,
+    2741
+   ],
+   "raw_text": "CHE-056.603.067",
+   "normalized_value": "CHE-056.603.067",
+   "confidence": 0.611,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    320,
+    1603,
+    753,
+    1641
+   ],
+   "raw_text": "17,.02.2025 Bon de livraison 81299-7",
+   "normalized_value": {
+    "number": "81299-7",
+    "date": null
+   },
+   "confidence": 0.624,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    317,
+    1700,
+    759,
+    1740
+   ],
+   "raw_text": "20.02.2025 Bon de livraison 52913-0",
+   "normalized_value": {
+    "number": "52913-0",
+    "date": "2025-02-20"
+   },
+   "confidence": 0.935,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    319,
+    1551,
+    2044,
+    1624
+   ],
+   "raw_text": "IMP-693 Cartes de visite, 500 pièces 100 pces 46.50 4'650.00",
+   "normalized_value": "46.50",
+   "confidence": 0.904,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    319,
+    1551,
+    2044,
+    1624
+   ],
+   "raw_text": "IMP-693 Cartes de visite, 500 pièces 100 pces 46.50 4'650.00",
+   "normalized_value": "4650.00",
+   "confidence": 0.904,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    319,
+    1551,
+    2044,
+    1624
+   ],
+   "raw_text": "IMP-693 Cartes de visite, 500 pièces 100 pces 46.50 4'650.00",
+   "normalized_value": "Cartes de visite, 500 pièces 100 pces",
+   "confidence": 0.904,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    318,
+    1646,
+    2042,
+    1722
+   ],
+   "raw_text": "IMP-353 Annonce revue spécialisée, demi-page forfait 920.00 920.00",
+   "normalized_value": "920.00",
+   "confidence": 0.632,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    318,
+    1646,
+    2042,
+    1722
+   ],
+   "raw_text": "IMP-353 Annonce revue spécialisée, demi-page forfait 920.00 920.00",
+   "normalized_value": "920.00",
+   "confidence": 0.632,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    318,
+    1646,
+    2042,
+    1722
+   ],
+   "raw_text": "IMP-353 Annonce revue spécialisée, demi-page forfait 920.00 920.00",
+   "normalized_value": "Annonce revue spécialisée, demi-page forfait",
+   "confidence": 0.632,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1385,
+    1855,
+    2030,
+    1908
+   ],
+   "raw_text": "TVA à 8.1% sur 5'570.00 451.17",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "5570.00",
+    "tax_amount": "451.17"
+   },
+   "confidence": 0.904,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    231,
+    2156,
+    605,
+    2200
+   ],
+   "raw_text": "CH44 3006 9030 6647 9886 2",
+   "normalized_value": "CH4430069030664798862",
+   "confidence": 0.983,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    223,
+    2334,
+    682,
+    2378
+   ],
+   "raw_text": "24 52371 95470 27130 86450 70153",
+   "normalized_value": "245237195470271308645070153",
+   "confidence": 0.956,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    296,
+    2010,
+    837,
+    2060
+   ],
+   "raw_text": "Paiement à 45 jours date de facture",
+   "normalized_value": "Paiement à 45 jours date de facture",
+   "confidence": 0.947,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    228,
+    2192,
+    499,
+    2228
+   ],
+   "raw_text": "Imprimerie JJura Sàrl",
+   "normalized_value": "Imprimerie JJura Sàrl",
+   "confidence": 0.968,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1301,
+    2431,
+    1534,
+    2470
+   ],
+   "raw_text": "Facture 2025-0012",
+   "normalized_value": "Facture 2025-0012",
+   "confidence": 0.93,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    211,
+    2714,
+    1034,
+    2766
+   ],
+   "raw_text": "CHF 6 021.17 CHF 6 021.17",
+   "normalized_value": "6021.17",
+   "confidence": 0.82,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    817,
+    2179,
+    1270,
+    2629
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH4430069030664798862",
+    "amount": "6021.17",
+    "currency": "CHF",
+    "reference": "245237195470271308645070153"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1388,
+    1799,
+    2035,
+    1853
+   ],
+   "raw_text": "Total hors TVA CHF 5'570.00",
+   "normalized_value": "5570.00",
+   "confidence": 0.817,
+   "extraction_method": "label_value ('total hors tva')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1388,
+    1799,
+    2035,
+    1853
+   ],
+   "raw_text": "Total hors TVA CHF 5'570.00",
+   "normalized_value": "5570.00",
+   "confidence": 0.817,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1860,
+    1523,
+    2045,
+    1624
+   ],
+   "raw_text": "Total ligne 4'650.00",
+   "normalized_value": "4650.00",
+   "confidence": 0.761,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1385,
+    1921,
+    2030,
+    1978
+   ],
+   "raw_text": "Montant dû CHF 6'021.17",
+   "normalized_value": "6021.17",
+   "confidence": 0.919,
+   "extraction_method": "label_value ('montant du')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-17425c272ccf.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 27
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 18
+   }
+  ],
+  "unassigned_segments": 28
+ },
+ "raw_ocr": {
+  "id": "doc-17425c272ccf",
+  "file": "doc-17425c272ccf.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "IJ Imprimerie JJura Sàrl",
+     "Route de Lausanne 55",
+     "CH-2800 Delémont",
+     "T 032 030 87 57 E-mail info@imprimerie-jjura.ch Site www imprimerie-jjura ch",
+     "Elsinore Research AG",
+     "À l'att. de la comptabilité fournisseurs",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Delémont, 07.03.2025",
+     "Facture 2025-0012",
+     "Payable jusqu'au N' facture",
+     "21.04.2025 2025-0012",
+     "Date de commande 05.02.2025",
+     "Réf: Libellé Qté. Unité Prix Total ligne",
+     "IMP-693 Cartes de visite, 500 pièces 100 pces 46.50 4'650.00",
+     "17,.02.2025 Bon de livraison 81299-7",
+     "IMP-353 Annonce revue spécialisée, demi-page forfait 920.00 920.00",
+     "20.02.2025 Bon de livraison 52913-0",
+     "Total hors TVA CHF 5'570.00",
+     "TVA à 8.1% sur 5'570.00 451.17",
+     "Montant dû CHF 6'021.17",
+     "Paiement à 45 jours date de facture",
+     "Meilleures salutations",
+     "Imprimerie Jlura Sàrl T032 030 87 57 IDE: CHE-056.603.067",
+     "Route de Lausanne 55 E-mail info@imprimerie-jjura.ch For juridique Delemont.",
+     "2800 Delemont Site www imprimerie-jjura ch"
+    ],
+    "words": [
+     {
+      "text": "IJ",
+      "conf": 0.76,
+      "box": [
+       382,
+       362,
+       432,
+       429
+      ]
+     },
+     {
+      "text": "Imprimerie JJura Sàrl",
+      "conf": 0.852,
+      "box": [
+       520,
+       347,
+       973,
+       402
+      ]
+     },
+     {
+      "text": "Route de Lausanne 55",
+      "conf": 0.762,
+      "box": [
+       521,
+       395,
+       822,
+       433
+      ]
+     },
+     {
+      "text": "CH-2800 Delémont",
+      "conf": 0.998,
+      "box": [
+       518,
+       427,
+       778,
+       468
+      ]
+     },
+     {
+      "text": "T 032 030 87 57",
+      "conf": 0.686,
+      "box": [
+       324,
+       528,
+       529,
+       566
+      ]
+     },
+     {
+      "text": "E-mail",
+      "conf": 0.614,
+      "box": [
+       561,
+       536,
+       653,
+       567
+      ]
+     },
+     {
+      "text": "info@imprimerie-jjura.ch",
+      "conf": 0.85,
+      "box": [
+       649,
+       531,
+       1005,
+       585
+      ]
+     },
+     {
+      "text": "Site www imprimerie-jjura ch",
+      "conf": 0.627,
+      "box": [
+       1032,
+       543,
+       1432,
+       586
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.995,
+      "box": [
+       1242,
+       700,
+       1571,
+       749
+      ]
+     },
+     {
+      "text": "À l'att. de la comptabilité fournisseurs",
+      "conf": 0.769,
+      "box": [
+       1240,
+       741,
+       1817,
+       795
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1243,
+       785,
+       1439,
+       827
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.957,
+      "box": [
+       1241,
+       823,
+       1464,
+       865
+      ]
+     },
+     {
+      "text": "Delémont, 07.03.2025",
+      "conf": 0.755,
+      "box": [
+       1744,
+       1056,
+       2070,
+       1106
+      ]
+     },
+     {
+      "text": "Facture 2025-0012",
+      "conf": 0.88,
+      "box": [
+       309,
+       1133,
+       867,
+       1208
+      ]
+     },
+     {
+      "text": "Payable jusqu'au",
+      "conf": 1.0,
+      "box": [
+       340,
+       1257,
+       617,
+       1309
+      ]
+     },
+     {
+      "text": "N' facture",
+      "conf": 0.597,
+      "box": [
+       1263,
+       1275,
+       1433,
+       1317
+      ]
+     },
+     {
+      "text": "21.04.2025",
+      "conf": 0.957,
+      "box": [
+       338,
+       1296,
+       500,
+       1339
+      ]
+     },
+     {
+      "text": "2025-0012",
+      "conf": 1.0,
+      "box": [
+       1260,
+       1314,
+       1420,
+       1357
+      ]
+     },
+     {
+      "text": "Date de commande 05.02.2025",
+      "conf": 0.653,
+      "box": [
+       306,
+       1411,
+       733,
+       1454
+      ]
+     },
+     {
+      "text": "Réf:",
+      "conf": 0.982,
+      "box": [
+       321,
+       1490,
+       389,
+       1528
+      ]
+     },
+     {
+      "text": "Libellé",
+      "conf": 0.999,
+      "box": [
+       521,
+       1492,
+       635,
+       1533
+      ]
+     },
+     {
+      "text": "Qté.",
+      "conf": 0.868,
+      "box": [
+       1342,
+       1512,
+       1415,
+       1552
+      ]
+     },
+     {
+      "text": "Unité",
+      "conf": 1.0,
+      "box": [
+       1441,
+       1509,
+       1533,
+       1552
+      ]
+     },
+     {
+      "text": "Prix",
+      "conf": 1.0,
+      "box": [
+       1693,
+       1518,
+       1770,
+       1561
+      ]
+     },
+     {
+      "text": "Total ligne",
+      "conf": 0.761,
+      "box": [
+       1860,
+       1523,
+       2045,
+       1571
+      ]
+     },
+     {
+      "text": "IMP-693",
+      "conf": 0.954,
+      "box": [
+       319,
+       1551,
+       445,
+       1587
+      ]
+     },
+     {
+      "text": "Cartes de visite, 500 pièces",
+      "conf": 0.904,
+      "box": [
+       520,
+       1554,
+       936,
+       1605
+      ]
+     },
+     {
+      "text": "100",
+      "conf": 0.996,
+      "box": [
+       1355,
+       1573,
+       1420,
+       1611
+      ]
+     },
+     {
+      "text": "pces",
+      "conf": 1.0,
+      "box": [
+       1441,
+       1578,
+       1518,
+       1614
+      ]
+     },
+     {
+      "text": "46.50",
+      "conf": 0.977,
+      "box": [
+       1674,
+       1581,
+       1769,
+       1619
+      ]
+     },
+     {
+      "text": "4'650.00",
+      "conf": 0.988,
+      "box": [
+       1903,
+       1583,
+       2044,
+       1624
+      ]
+     },
+     {
+      "text": "17,.02.2025",
+      "conf": 0.624,
+      "box": [
+       320,
+       1604,
+       444,
+       1635
+      ]
+     },
+     {
+      "text": "Bon de livraison 81299-7",
+      "conf": 0.857,
+      "box": [
+       457,
+       1603,
+       753,
+       1641
+      ]
+     },
+     {
+      "text": "IMP-353",
+      "conf": 0.632,
+      "box": [
+       318,
+       1646,
+       444,
+       1689
+      ]
+     },
+     {
+      "text": "Annonce revue spécialisée, demi-page",
+      "conf": 0.669,
+      "box": [
+       517,
+       1651,
+       1103,
+       1708
+      ]
+     },
+     {
+      "text": "forfait",
+      "conf": 1.0,
+      "box": [
+       1436,
+       1669,
+       1543,
+       1710
+      ]
+     },
+     {
+      "text": "20.02.2025",
+      "conf": 0.966,
+      "box": [
+       317,
+       1700,
+       447,
+       1731
+      ]
+     },
+     {
+      "text": "Bon de livraison 52913-0",
+      "conf": 0.935,
+      "box": [
+       459,
+       1701,
+       759,
+       1740
+      ]
+     },
+     {
+      "text": "920.00",
+      "conf": 0.846,
+      "box": [
+       1652,
+       1677,
+       1764,
+       1715
+      ]
+     },
+     {
+      "text": "920.00",
+      "conf": 0.997,
+      "box": [
+       1928,
+       1682,
+       2042,
+       1722
+      ]
+     },
+     {
+      "text": "Total hors TVA",
+      "conf": 0.817,
+      "box": [
+       1388,
+       1799,
+       1611,
+       1841
+      ]
+     },
+     {
+      "text": "CHF 5'570.00",
+      "conf": 0.856,
+      "box": [
+       1822,
+       1812,
+       2035,
+       1853
+      ]
+     },
+     {
+      "text": "TVA à 8.1% sur 5'570.00",
+      "conf": 0.907,
+      "box": [
+       1385,
+       1855,
+       1736,
+       1904
+      ]
+     },
+     {
+      "text": "451.17",
+      "conf": 0.904,
+      "box": [
+       1917,
+       1867,
+       2030,
+       1908
+      ]
+     },
+     {
+      "text": "Montant dû",
+      "conf": 1.0,
+      "box": [
+       1385,
+       1921,
+       1590,
+       1970
+      ]
+     },
+     {
+      "text": "CHF 6'021.17",
+      "conf": 0.919,
+      "box": [
+       1792,
+       1935,
+       2030,
+       1978
+      ]
+     },
+     {
+      "text": "Paiement à 45 jours date de facture",
+      "conf": 0.947,
+      "box": [
+       296,
+       2010,
+       837,
+       2060
+      ]
+     },
+     {
+      "text": "Meilleures salutations",
+      "conf": 0.993,
+      "box": [
+       294,
+       2090,
+       633,
+       2133
+      ]
+     },
+     {
+      "text": "Imprimerie Jlura Sàrl",
+      "conf": 0.677,
+      "box": [
+       279,
+       2683,
+       531,
+       2719
+      ]
+     },
+     {
+      "text": "T032 030 87 57",
+      "conf": 0.594,
+      "box": [
+       733,
+       2694,
+       909,
+       2725
+      ]
+     },
+     {
+      "text": "Route de Lausanne 55",
+      "conf": 0.785,
+      "box": [
+       281,
+       2714,
+       544,
+       2753
+      ]
+     },
+     {
+      "text": "E-mail",
+      "conf": 0.993,
+      "box": [
+       733,
+       2726,
+       813,
+       2757
+      ]
+     },
+     {
+      "text": "IDE: CHE-056.603.067",
+      "conf": 0.611,
+      "box": [
+       1303,
+       2705,
+       1552,
+       2741
+      ]
+     },
+     {
+      "text": "For juridique",
+      "conf": 0.997,
+      "box": [
+       1742,
+       2716,
+       1898,
+       2747
+      ]
+     },
+     {
+      "text": "Delemont.",
+      "conf": 0.779,
+      "box": [
+       1910,
+       2716,
+       2038,
+       2752
+      ]
+     },
+     {
+      "text": "info@imprimerie-jjura.ch",
+      "conf": 0.854,
+      "box": [
+       810,
+       2724,
+       1114,
+       2767
+      ]
+     },
+     {
+      "text": "2800 Delemont",
+      "conf": 0.85,
+      "box": [
+       279,
+       2748,
+       466,
+       2784
+      ]
+     },
+     {
+      "text": "Site www imprimerie-jjura ch",
+      "conf": 0.617,
+      "box": [
+       728,
+       2755,
+       1075,
+       2797
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Récépissé Section paiement",
+     "Compte Payable à Compte Payable",
+     "CH44 3006 9030 6647 9886 2 CH44 3006 9030 6647 9886 2",
+     "Imprimerie JJura Sàrl Imprimerie JJura Sàrl",
+     "Route de Lausanne 55 Route de Lausanne 55",
+     "CH-2800 Delémont CH-2800 Delémont",
+     "Référence Référence",
+     "24 52371 95470 27130 86450 70153 24 52371 95470 27130 86450 70153",
+     "Payable par",
+     "Elsinore Research AG Informations supplémentaires",
+     "Austrasse 39 Facture 2025-0012",
+     "CH-4052 Basel Payable par",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Monnaie Montant Monnaie Montant",
+     "CHF 6 021.17 CHF 6 021.17",
+     "Point de dépôt"
+    ],
+    "words": [
+     {
+      "text": "Récépissé",
+      "conf": 1.0,
+      "box": [
+       236,
+       2072,
+       407,
+       2116
+      ]
+     },
+     {
+      "text": "Section paiement",
+      "conf": 0.913,
+      "box": [
+       832,
+       2092,
+       1109,
+       2137
+      ]
+     },
+     {
+      "text": "Compte",
+      "conf": 1.0,
+      "box": [
+       229,
+       2124,
+       324,
+       2162
+      ]
+     },
+     {
+      "text": "Payable à",
+      "conf": 0.997,
+      "box": [
+       331,
+       2132,
+       442,
+       2161
+      ]
+     },
+     {
+      "text": "Compte",
+      "conf": 1.0,
+      "box": [
+       1316,
+       2115,
+       1415,
+       2151
+      ]
+     },
+     {
+      "text": "Payable",
+      "conf": 1.0,
+      "box": [
+       1423,
+       2117,
+       1525,
+       2155
+      ]
+     },
+     {
+      "text": "CH44 3006 9030 6647 9886 2",
+      "conf": 0.983,
+      "box": [
+       231,
+       2156,
+       605,
+       2200
+      ]
+     },
+     {
+      "text": "CH44 3006 9030 6647 9886 2",
+      "conf": 0.8,
+      "box": [
+       1314,
+       2146,
+       1679,
+       2188
+      ]
+     },
+     {
+      "text": "Imprimerie JJura Sàrl",
+      "conf": 0.968,
+      "box": [
+       228,
+       2192,
+       499,
+       2228
+      ]
+     },
+     {
+      "text": "Imprimerie JJura Sàrl",
+      "conf": 0.651,
+      "box": [
+       1311,
+       2178,
+       1575,
+       2218
+      ]
+     },
+     {
+      "text": "Route de Lausanne 55",
+      "conf": 0.967,
+      "box": [
+       227,
+       2224,
+       514,
+       2264
+      ]
+     },
+     {
+      "text": "Route de Lausanne 55",
+      "conf": 0.771,
+      "box": [
+       1312,
+       2212,
+       1590,
+       2252
+      ]
+     },
+     {
+      "text": "CH-2800 Delémont",
+      "conf": 0.972,
+      "box": [
+       228,
+       2255,
+       474,
+       2297
+      ]
+     },
+     {
+      "text": "CH-2800 Delémont",
+      "conf": 0.994,
+      "box": [
+       1311,
+       2242,
+       1550,
+       2283
+      ]
+     },
+     {
+      "text": "Référence",
+      "conf": 0.994,
+      "box": [
+       225,
+       2301,
+       342,
+       2337
+      ]
+     },
+     {
+      "text": "Référence",
+      "conf": 0.999,
+      "box": [
+       1308,
+       2305,
+       1433,
+       2341
+      ]
+     },
+     {
+      "text": "24 52371 95470 27130 86450 70153",
+      "conf": 0.956,
+      "box": [
+       223,
+       2334,
+       682,
+       2378
+      ]
+     },
+     {
+      "text": "24 52371 95470 27130 86450 70153",
+      "conf": 0.971,
+      "box": [
+       1307,
+       2337,
+       1750,
+       2381
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.999,
+      "box": [
+       221,
+       2380,
+       355,
+       2413
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       222,
+       2407,
+       499,
+       2450
+      ]
+     },
+     {
+      "text": "Informations supplémentaires",
+      "conf": 0.687,
+      "box": [
+       1301,
+       2399,
+       1651,
+       2439
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       219,
+       2443,
+       389,
+       2482
+      ]
+     },
+     {
+      "text": "Facture 2025-0012",
+      "conf": 0.93,
+      "box": [
+       1301,
+       2431,
+       1534,
+       2470
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       218,
+       2477,
+       415,
+       2513
+      ]
+     },
+     {
+      "text": "Payable par",
+      "conf": 0.999,
+      "box": [
+       1299,
+       2494,
+       1442,
+       2531
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       1298,
+       2524,
+       1567,
+       2563
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.952,
+      "box": [
+       1295,
+       2557,
+       1460,
+       2595
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       1293,
+       2588,
+       1486,
+       2626
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 1.0,
+      "box": [
+       213,
+       2673,
+       310,
+       2701
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 1.0,
+      "box": [
+       327,
+       2673,
+       424,
+       2704
+      ]
+     },
+     {
+      "text": "Monnaie",
+      "conf": 1.0,
+      "box": [
+       808,
+       2683,
+       915,
+       2716
+      ]
+     },
+     {
+      "text": "Montant",
+      "conf": 1.0,
+      "box": [
+       923,
+       2689,
+       1027,
+       2716
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       211,
+       2714,
+       274,
+       2744
+      ]
+     },
+     {
+      "text": "6 021.17",
+      "conf": 0.82,
+      "box": [
+       326,
+       2717,
+       442,
+       2749
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.995,
+      "box": [
+       806,
+       2729,
+       871,
+       2759
+      ]
+     },
+     {
+      "text": "6 021.17",
+      "conf": 0.999,
+      "box": [
+       920,
+       2729,
+       1034,
+       2766
+      ]
+     },
+     {
+      "text": "Point de dépôt",
+      "conf": 0.983,
+      "box": [
+       557,
+       2811,
+       719,
+       2843
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

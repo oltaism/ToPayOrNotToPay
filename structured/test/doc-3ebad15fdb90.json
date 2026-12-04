@@ -1,0 +1,1525 @@
+{
+ "document": {
+  "id": "doc-3ebad15fdb90",
+  "file": "doc-3ebad15fdb90.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2026-05-16",
+  "due_date": "2026-06-24",
+  "order_date": null,
+  "delivery_date": "2026-05-16",
+  "currency": "CHF",
+  "customer_account_number": "94.681",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Baselbiet Films AG",
+  "address": {
+   "street": "Feldstrasse 43",
+   "postal_code": "4133",
+   "city": "Pratteln",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "BAS-633",
+   "description": "pcs",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "19.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "19.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN388494",
+     "date": "2026-05-09"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "19.00",
+   "tax_amount": "1.54"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "19.00",
+  "total_including_tax": "19.00",
+  "amount_paid": null,
+  "amount_due": "20.54"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH1730595523668969578",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Baselbiet Films AG",
+  "reference": "540957109351834524153302368",
+  "additional_information": "Tax Invoice 000O1",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1730595523668969578",
+   "creditor": {
+    "name": "Baselbiet Films AG",
+    "street": "Feldstrasse",
+    "house_number": "43",
+    "postal_code": "4133",
+    "city": "Pratteln",
+    "country": "CH"
+   },
+   "amount": "20.54",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "540957109351834524153302368",
+   "message": "Tax Invoice 00001",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "To46 853 43 95",
+   "page": 1,
+   "bbox": [
+    1714,
+    140,
+    1892,
+    176
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Stretch film 500 mm x 300 m",
+   "page": 1,
+   "bbox": [
+    243,
+    1047,
+    619,
+    1088
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your business.",
+   "page": 1,
+   "bbox": [
+    218,
+    1504,
+    591,
+    1549
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Feldstrasse 43 Baselbiet Films AG",
+   "page": 1,
+   "bbox": [
+    215,
+    1667,
+    423,
+    1736
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "E-mail sales@baselbiet-films ch"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 1.54, the tax total shows 19.00",
+    "candidates": [
+     "19.00",
+     "1.54"
+    ]
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1040,
+    370,
+    1330,
+    411
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.977,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1038,
+    409,
+    1245,
+    446
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": 0.72,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1037,
+    446,
+    1204,
+    487
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.833,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1037,
+    483,
+    1234,
+    523
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.801,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1037,
+    483,
+    1234,
+    523
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.801,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1037,
+    483,
+    1234,
+    523
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.801,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1035,
+    530,
+    1513,
+    575
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.661,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    231,
+    912,
+    1194,
+    963
+   ],
+   "raw_text": "ACCOUNT MANAGER N. Aebi - DELIVERY DATE 16.05.26 - CUSTOMER NO. 94.681",
+   "normalized_value": "2026-05-16",
+   "confidence": 0.666,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    220,
+    1427,
+    457,
+    1465
+   ],
+   "raw_text": "DUE BY: 24.06.26",
+   "normalized_value": "2026-06-24",
+   "confidence": 0.843,
+   "extraction_method": "label_value:date_dmy ('due by')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    231,
+    912,
+    1194,
+    963
+   ],
+   "raw_text": "ACCOUNT MANAGER N. Aebi - DELIVERY DATE 16.05.26 - CUSTOMER NO. 94.681",
+   "normalized_value": "2026-05-16",
+   "confidence": 0.666,
+   "extraction_method": "label_value:date_dmy ('delivery date')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    231,
+    912,
+    1194,
+    963
+   ],
+   "raw_text": "ACCOUNT MANAGER N. Aebi - DELIVERY DATE 16.05.26 - CUSTOMER NO. 94.681",
+   "normalized_value": "94.681",
+   "confidence": 0.666,
+   "extraction_method": "label_value ('customer no')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    435,
+    138,
+    770,
+    183
+   ],
+   "raw_text": "Baselbiet Films AG",
+   "normalized_value": "Baselbiet Films AG",
+   "confidence": 0.655,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    432,
+    180,
+    601,
+    219
+   ],
+   "raw_text": "Feldstrasse 43",
+   "normalized_value": "Feldstrasse 43",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    432,
+    216,
+    633,
+    253
+   ],
+   "raw_text": "CH-4133 Pratteln",
+   "normalized_value": "4133",
+   "confidence": 0.746,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    432,
+    216,
+    633,
+    253
+   ],
+   "raw_text": "CH-4133 Pratteln",
+   "normalized_value": "Pratteln",
+   "confidence": 0.746,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    432,
+    216,
+    633,
+    253
+   ],
+   "raw_text": "CH-4133 Pratteln",
+   "normalized_value": "CH",
+   "confidence": 0.746,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    242,
+    1131,
+    609,
+    1162
+   ],
+   "raw_text": "09.05.26 . Dispatch note DN 388494",
+   "normalized_value": {
+    "number": "DN388494",
+    "date": "2026-05-09"
+   },
+   "confidence": 0.662,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    244,
+    1069,
+    1856,
+    1116
+   ],
+   "raw_text": "BAS-633 pcs 19.00 19.00",
+   "normalized_value": "19.00",
+   "confidence": 0.621,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    244,
+    1069,
+    1856,
+    1116
+   ],
+   "raw_text": "BAS-633 pcs 19.00 19.00",
+   "normalized_value": "19.00",
+   "confidence": 0.621,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    244,
+    1069,
+    1856,
+    1116
+   ],
+   "raw_text": "BAS-633 pcs 19.00 19.00",
+   "normalized_value": "pcs",
+   "confidence": 0.621,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1171,
+    1276,
+    1868,
+    1322
+   ],
+   "raw_text": "PLUS VAT 8.1% ON 19.00 1.54",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "19.00",
+    "tax_amount": "1.54"
+   },
+   "confidence": 0.801,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    1155,
+    1991,
+    1535,
+    2031
+   ],
+   "raw_text": "CH17 3059 5523 6689 6957 8",
+   "normalized_value": "CH1730595523668969578",
+   "confidence": 0.802,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 1,
+   "bbox": [
+    38,
+    2199,
+    505,
+    2241
+   ],
+   "raw_text": "54 09571 09351 83452 41533 02368",
+   "normalized_value": "540957109351834524153302368",
+   "confidence": 0.819,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 1,
+   "bbox": [
+    1154,
+    2025,
+    1398,
+    2063
+   ],
+   "raw_text": "Baselbiet Films AG",
+   "normalized_value": "Baselbiet Films AG",
+   "confidence": 0.866,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 1,
+   "bbox": [
+    1148,
+    2292,
+    1385,
+    2330
+   ],
+   "raw_text": "Tax Invoice 000O1",
+   "normalized_value": "Tax Invoice 000O1",
+   "confidence": 0.613,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 1,
+   "bbox": [
+    32,
+    2595,
+    838,
+    2642
+   ],
+   "raw_text": "CHF 20.54 CHF 20.54",
+   "normalized_value": "20.54",
+   "confidence": 0.942,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 1,
+   "bbox": [
+    646,
+    2033,
+    1108,
+    2501
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1730595523668969578",
+    "amount": "20.54",
+    "currency": "CHF",
+    "reference": "540957109351834524153302368"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1171,
+    1223,
+    1870,
+    1269
+   ],
+   "raw_text": "TOTAL BEFORE VAT 19.00 CHF",
+   "normalized_value": "19.00",
+   "confidence": 0.833,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1171,
+    1223,
+    1870,
+    1269
+   ],
+   "raw_text": "TOTAL BEFORE VAT 19.00 CHF",
+   "normalized_value": "19.00",
+   "confidence": 0.833,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1168,
+    1338,
+    1869,
+    1389
+   ],
+   "raw_text": "TOTAL DUE 20.54 CHF",
+   "normalized_value": "20.54",
+   "confidence": 0.943,
+   "extraction_method": "label_value ('total due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-3ebad15fdb90.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 41
+   }
+  ],
+  "unassigned_segments": 26
+ },
+ "raw_ocr": {
+  "id": "doc-3ebad15fdb90",
+  "file": "doc-3ebad15fdb90.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Baselbiet Films AG To46 853 43 95",
+     "Feldstrasse 43 E-mail sales@baselbiet-films ch",
+     "CH-4133 Pratteln W wwwbaselbiet-flms ch",
+     "INVOICE NUMBER OOOOI Elsinore Research AG",
+     "Accounts Payable",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "CUSTOMER VAT NO : CHE-030.006.295",
+     "Pratteln, 25.05.26",
+     "Tax Invoice",
+     "ACCOUNT MANAGER N. Aebi - DELIVERY DATE 16.05.26 - CUSTOMER NO. 94.681",
+     "DESCRIPTION QTY UNITS UNIT PRICE AMOUNT",
+     "Stretch film 500 mm x 300 m",
+     "BAS-633 pcs 19.00 19.00",
+     "09.05.26 . Dispatch note DN 388494",
+     "TOTAL BEFORE VAT 19.00 CHF",
+     "PLUS VAT 8.1% ON 19.00 1.54",
+     "TOTAL DUE 20.54 CHF",
+     "DUE BY: 24.06.26",
+     "Thank you for your business.",
+     "Baselbiet Films AG To46 853 43 95 UID: CHE-080",
+     "Feldstrasse 43 E-mail sales@baselbiet ~filmsch 2476.390 Place ofjurisdiction: Pratteln.",
+     "4133 Pratteln Wwww baselbiet-films ch",
+     "Receipt Payment part Account / Payable to",
+     "Account / Payable to CH17 3059 5523 6689 6957 8",
+     "CH17 3059 5523 6689 6957 8 Baselbiet Films AG",
+     "Baselbiet Films AG Feldstrasse 43",
+     "Feldstrasse 43 CH-4133 Pratteln",
+     "CH-4133 Pratteln",
+     "Reference Reference",
+     "54 09571 09351 83452 41533 02368 54 09571 09351 83452 41533 02368",
+     "Payable by Additional information",
+     "Elsinore Research AG Tax Invoice 000O1",
+     "Austrasse 39",
+     "CH-4052 Basel Payable by",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "CHF 20.54 CHF 20.54",
+     "Acceptance point"
+    ],
+    "words": [
+     {
+      "text": "Baselbiet Films AG",
+      "conf": 0.655,
+      "box": [
+       435,
+       138,
+       770,
+       183
+      ]
+     },
+     {
+      "text": "To46 853 43 95",
+      "conf": 0.985,
+      "box": [
+       1714,
+       140,
+       1892,
+       176
+      ]
+     },
+     {
+      "text": "Feldstrasse 43",
+      "conf": 0.999,
+      "box": [
+       432,
+       180,
+       601,
+       219
+      ]
+     },
+     {
+      "text": "E-mail sales@baselbiet-films ch",
+      "conf": 0.711,
+      "box": [
+       1513,
+       168,
+       1889,
+       208
+      ]
+     },
+     {
+      "text": "CH-4133 Pratteln",
+      "conf": 0.746,
+      "box": [
+       432,
+       216,
+       633,
+       253
+      ]
+     },
+     {
+      "text": "W wwwbaselbiet-flms ch",
+      "conf": 0.74,
+      "box": [
+       1580,
+       204,
+       1889,
+       240
+      ]
+     },
+     {
+      "text": "INVOICE NUMBER",
+      "conf": 0.708,
+      "box": [
+       243,
+       360,
+       510,
+       398
+      ]
+     },
+     {
+      "text": "OOOOI",
+      "conf": 0.626,
+      "box": [
+       539,
+       370,
+       623,
+       397
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.977,
+      "box": [
+       1040,
+       370,
+       1330,
+       411
+      ]
+     },
+     {
+      "text": "Accounts Payable",
+      "conf": 0.72,
+      "box": [
+       1038,
+       409,
+       1245,
+       446
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.833,
+      "box": [
+       1037,
+       446,
+       1204,
+       487
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.801,
+      "box": [
+       1037,
+       483,
+       1234,
+       523
+      ]
+     },
+     {
+      "text": "CUSTOMER VAT NO : CHE-030.006.295",
+      "conf": 0.661,
+      "box": [
+       1035,
+       530,
+       1513,
+       575
+      ]
+     },
+     {
+      "text": "Pratteln, 25.05.26",
+      "conf": 0.996,
+      "box": [
+       1645,
+       734,
+       1880,
+       778
+      ]
+     },
+     {
+      "text": "Tax Invoice",
+      "conf": 0.717,
+      "box": [
+       229,
+       812,
+       511,
+       869
+      ]
+     },
+     {
+      "text": "ACCOUNT MANAGER N. Aebi - DELIVERY DATE 16.05.26 - CUSTOMER NO. 94.681",
+      "conf": 0.666,
+      "box": [
+       231,
+       912,
+       1194,
+       963
+      ]
+     },
+     {
+      "text": "DESCRIPTION",
+      "conf": 1.0,
+      "box": [
+       243,
+       989,
+       455,
+       1029
+      ]
+     },
+     {
+      "text": "QTY",
+      "conf": 0.987,
+      "box": [
+       1037,
+       1009,
+       1109,
+       1041
+      ]
+     },
+     {
+      "text": "UNITS",
+      "conf": 0.998,
+      "box": [
+       1127,
+       1008,
+       1229,
+       1044
+      ]
+     },
+     {
+      "text": "UNIT PRICE",
+      "conf": 0.999,
+      "box": [
+       1433,
+       1015,
+       1608,
+       1051
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 0.982,
+      "box": [
+       1721,
+       1020,
+       1862,
+       1056
+      ]
+     },
+     {
+      "text": "Stretch film 500 mm x 300 m",
+      "conf": 0.58,
+      "box": [
+       243,
+       1047,
+       619,
+       1088
+      ]
+     },
+     {
+      "text": "BAS-633",
+      "conf": 0.621,
+      "box": [
+       244,
+       1085,
+       342,
+       1116
+      ]
+     },
+     {
+      "text": "pcs",
+      "conf": 0.794,
+      "box": [
+       1126,
+       1069,
+       1181,
+       1105
+      ]
+     },
+     {
+      "text": "19.00",
+      "conf": 0.988,
+      "box": [
+       1528,
+       1078,
+       1605,
+       1107
+      ]
+     },
+     {
+      "text": "19.00",
+      "conf": 0.956,
+      "box": [
+       1779,
+       1085,
+       1856,
+       1112
+      ]
+     },
+     {
+      "text": "09.05.26 . Dispatch note DN 388494",
+      "conf": 0.662,
+      "box": [
+       242,
+       1131,
+       609,
+       1162
+      ]
+     },
+     {
+      "text": "TOTAL BEFORE VAT",
+      "conf": 0.975,
+      "box": [
+       1171,
+       1223,
+       1446,
+       1261
+      ]
+     },
+     {
+      "text": "19.00 CHF",
+      "conf": 0.833,
+      "box": [
+       1724,
+       1236,
+       1870,
+       1269
+      ]
+     },
+     {
+      "text": "PLUS VAT 8.1% ON 19.00",
+      "conf": 0.949,
+      "box": [
+       1171,
+       1276,
+       1494,
+       1314
+      ]
+     },
+     {
+      "text": "1.54",
+      "conf": 0.801,
+      "box": [
+       1809,
+       1293,
+       1868,
+       1322
+      ]
+     },
+     {
+      "text": "TOTAL DUE",
+      "conf": 0.951,
+      "box": [
+       1168,
+       1338,
+       1355,
+       1379
+      ]
+     },
+     {
+      "text": "20.54 CHF",
+      "conf": 0.943,
+      "box": [
+       1710,
+       1353,
+       1869,
+       1389
+      ]
+     },
+     {
+      "text": "DUE BY: 24.06.26",
+      "conf": 0.843,
+      "box": [
+       220,
+       1427,
+       457,
+       1465
+      ]
+     },
+     {
+      "text": "Thank you for your business.",
+      "conf": 0.797,
+      "box": [
+       218,
+       1504,
+       591,
+       1549
+      ]
+     },
+     {
+      "text": "Baselbiet Films AG",
+      "conf": 0.998,
+      "box": [
+       216,
+       1667,
+       423,
+       1703
+      ]
+     },
+     {
+      "text": "To46 853 43 95",
+      "conf": 0.928,
+      "box": [
+       594,
+       1677,
+       755,
+       1710
+      ]
+     },
+     {
+      "text": "UID: CHE-080",
+      "conf": 0.903,
+      "box": [
+       1112,
+       1688,
+       1278,
+       1717
+      ]
+     },
+     {
+      "text": "Feldstrasse 43",
+      "conf": 0.904,
+      "box": [
+       215,
+       1699,
+       370,
+       1736
+      ]
+     },
+     {
+      "text": "E-mail sales@baselbiet",
+      "conf": 0.913,
+      "box": [
+       593,
+       1709,
+       848,
+       1746
+      ]
+     },
+     {
+      "text": "2476.390",
+      "conf": 0.395,
+      "box": [
+       1274,
+       1695,
+       1365,
+       1722
+      ]
+     },
+     {
+      "text": "Place ofjurisdiction: Pratteln.",
+      "conf": 0.857,
+      "box": [
+       1534,
+       1694,
+       1858,
+       1732
+      ]
+     },
+     {
+      "text": "~filmsch",
+      "conf": 0.55,
+      "box": [
+       845,
+       1711,
+       939,
+       1748
+      ]
+     },
+     {
+      "text": "4133 Pratteln",
+      "conf": 0.997,
+      "box": [
+       215,
+       1738,
+       356,
+       1767
+      ]
+     },
+     {
+      "text": "Wwww baselbiet-films ch",
+      "conf": 0.477,
+      "box": [
+       594,
+       1745,
+       879,
+       1776
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       44,
+       1931,
+       177,
+       1975
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.999,
+      "box": [
+       653,
+       1944,
+       880,
+       1992
+      ]
+     },
+     {
+      "text": "Account /",
+      "conf": 0.931,
+      "box": [
+       1158,
+       1960,
+       1274,
+       1989
+      ]
+     },
+     {
+      "text": "Payable to",
+      "conf": 0.926,
+      "box": [
+       1275,
+       1961,
+       1410,
+       1999
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.781,
+      "box": [
+       41,
+       1985,
+       270,
+       2024
+      ]
+     },
+     {
+      "text": "CH17 3059 5523 6689 6957 8",
+      "conf": 0.802,
+      "box": [
+       1155,
+       1991,
+       1535,
+       2031
+      ]
+     },
+     {
+      "text": "CH17 3059 5523 6689 6957 8",
+      "conf": 0.887,
+      "box": [
+       42,
+       2018,
+       423,
+       2058
+      ]
+     },
+     {
+      "text": "Baselbiet Films AG",
+      "conf": 0.866,
+      "box": [
+       1154,
+       2025,
+       1398,
+       2063
+      ]
+     },
+     {
+      "text": "Baselbiet Films AG",
+      "conf": 0.829,
+      "box": [
+       42,
+       2052,
+       288,
+       2090
+      ]
+     },
+     {
+      "text": "Feldstrasse 43",
+      "conf": 0.891,
+      "box": [
+       1156,
+       2063,
+       1345,
+       2094
+      ]
+     },
+     {
+      "text": "Feldstrasse 43",
+      "conf": 0.999,
+      "box": [
+       39,
+       2086,
+       231,
+       2127
+      ]
+     },
+     {
+      "text": "CH-4133 Pratteln",
+      "conf": 0.956,
+      "box": [
+       1152,
+       2096,
+       1376,
+       2132
+      ]
+     },
+     {
+      "text": "CH-4133 Pratteln",
+      "conf": 0.745,
+      "box": [
+       39,
+       2120,
+       264,
+       2159
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 1.0,
+      "box": [
+       38,
+       2169,
+       155,
+       2201
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 1.0,
+      "box": [
+       1153,
+       2160,
+       1281,
+       2193
+      ]
+     },
+     {
+      "text": "54 09571 09351 83452 41533 02368",
+      "conf": 0.819,
+      "box": [
+       38,
+       2199,
+       505,
+       2241
+      ]
+     },
+     {
+      "text": "54 09571 09351 83452 41533 02368",
+      "conf": 0.826,
+      "box": [
+       1150,
+       2194,
+       1618,
+       2237
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.987,
+      "box": [
+       39,
+       2250,
+       161,
+       2281
+      ]
+     },
+     {
+      "text": "Additional information",
+      "conf": 1.0,
+      "box": [
+       1150,
+       2260,
+       1424,
+       2298
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       37,
+       2277,
+       320,
+       2317
+      ]
+     },
+     {
+      "text": "Tax Invoice 000O1",
+      "conf": 0.613,
+      "box": [
+       1148,
+       2292,
+       1385,
+       2330
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.997,
+      "box": [
+       35,
+       2315,
+       208,
+       2351
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.983,
+      "box": [
+       35,
+       2347,
+       233,
+       2383
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.998,
+      "box": [
+       1149,
+       2360,
+       1285,
+       2393
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1147,
+       2389,
+       1430,
+       2426
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.747,
+      "box": [
+       1145,
+       2424,
+       1318,
+       2463
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.999,
+      "box": [
+       1146,
+       2459,
+       1344,
+       2496
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       31,
+       2548,
+       137,
+       2581
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.732,
+      "box": [
+       151,
+       2551,
+       241,
+       2578
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.838,
+      "box": [
+       640,
+       2558,
+       864,
+       2596
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       32,
+       2595,
+       97,
+       2626
+      ]
+     },
+     {
+      "text": "20.54",
+      "conf": 0.998,
+      "box": [
+       148,
+       2597,
+       225,
+       2629
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       642,
+       2606,
+       705,
+       2635
+      ]
+     },
+     {
+      "text": "20.54",
+      "conf": 0.942,
+      "box": [
+       758,
+       2609,
+       838,
+       2642
+      ]
+     },
+     {
+      "text": "Acceptance point",
+      "conf": 1.0,
+      "box": [
+       352,
+       2691,
+       551,
+       2728
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

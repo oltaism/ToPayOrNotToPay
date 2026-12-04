@@ -1,0 +1,1627 @@
+{
+ "document": {
+  "id": "doc-36d7bfb166c7",
+  "file": "doc-36d7bfb166c7.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00177",
+  "issue_date": "2026-06-30",
+  "due_date": "2026-07-30",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "D327062",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Brunner Repairs AG",
+  "address": {
+   "street": "Birkenweg 16",
+   "postal_code": "6060",
+   "city": "Sarnen",
+   "country": "CH"
+  },
+  "phone": "+41 49 049 97 41",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-795.122.289",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "BRU-971",
+   "description": "Emergency call-out surcharge",
+   "quantity": "1",
+   "unit": "flat",
+   "unit_price": "315.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "315.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN370838",
+     "date": "2026-06-10"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "BRU-971",
+   "description": "Emergency call-out surcharge",
+   "quantity": "1",
+   "unit": "flat",
+   "unit_price": "315.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "315.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN487078",
+     "date": "2026-06-18"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "BRU-971",
+   "description": "Emergency call-out surcharge VAT breakdown",
+   "quantity": "1",
+   "unit": "flat",
+   "unit_price": "315.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "315.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "DN662116",
+     "date": "2026-06-22"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "945.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "76.55",
+  "total_including_tax": "1021.55",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH7320871503856307617",
+  "bic": null,
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone +41 49 049 97 41 Email invoices@brunner-repairs ch Website www brunner-repairs ch",
+   "page": 1,
+   "bbox": [
+    355,
+    493,
+    1758,
+    557
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dispatch note DN 161881",
+   "page": 1,
+   "bbox": [
+    299,
+    630,
+    772,
+    679
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Account manager F Kunz",
+   "page": 1,
+   "bbox": [
+    232,
+    685,
+    712,
+    739
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order. We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    220,
+    1333,
+    1054,
+    1390
+   ]
+  },
+  {
+   "category": "other",
+   "text": "VAT rate Taxable amount VAT amount",
+   "page": 1,
+   "bbox": [
+    453,
+    2075,
+    1062,
+    2120
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IBAN: CH73 2087 1503 8563 0761 7",
+   "page": 1,
+   "bbox": [
+    199,
+    2343,
+    796,
+    2393
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Brunner Repairs AG Birkenweg 16 6060 Sarnen Phone +41 49 049 97 41 Email invoices@brunner-repairs ch Website www brunner -",
+   "page": 1,
+   "bbox": [
+    206,
+    2687,
+    1824,
+    2745
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Phone +41 49 049 97 41 Email invoices@brunner-repairs ch Website www brunner-repairs ch"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1031,
+    642,
+    1412,
+    687
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.808,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1027,
+    688,
+    1366,
+    741
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": 0.972,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    223,
+    1111,
+    644,
+    1156
+   ],
+   "raw_text": "Invoice number 00177",
+   "normalized_value": "00177",
+   "confidence": 1.0,
+   "extraction_method": "label_value ('invoice number')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    280,
+    1168,
+    722,
+    1213
+   ],
+   "raw_text": "Invoice date 30.06.2026",
+   "normalized_value": "2026-06-30",
+   "confidence": 0.47,
+   "extraction_method": "label_value:date_dmy ('invoice date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    264,
+    1222,
+    722,
+    1273
+   ],
+   "raw_text": "Payment due 30.07.2026",
+   "normalized_value": "2026-07-30",
+   "confidence": 0.795,
+   "extraction_method": "label_value:date_dmy ('payment due')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    302,
+    800,
+    734,
+    847
+   ],
+   "raw_text": "Customer no. D327062",
+   "normalized_value": "D327062",
+   "confidence": 0.883,
+   "extraction_method": "label_value ('customer no')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    826,
+    301,
+    1293,
+    366
+   ],
+   "raw_text": "Brunner Repairs AG",
+   "normalized_value": "Brunner Repairs AG",
+   "confidence": 0.993,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    955,
+    362,
+    1164,
+    414
+   ],
+   "raw_text": "Birkenweg 16",
+   "normalized_value": "Birkenweg 16",
+   "confidence": 0.975,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    933,
+    407,
+    1184,
+    448
+   ],
+   "raw_text": "CH-6060 Sarnen",
+   "normalized_value": "6060",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    933,
+    407,
+    1184,
+    448
+   ],
+   "raw_text": "CH-6060 Sarnen",
+   "normalized_value": "Sarnen",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    933,
+    407,
+    1184,
+    448
+   ],
+   "raw_text": "CH-6060 Sarnen",
+   "normalized_value": "CH",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    355,
+    493,
+    1758,
+    557
+   ],
+   "raw_text": "Phone +41 49 049 97 41",
+   "normalized_value": "+41 49 049 97 41",
+   "confidence": 0.745,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    574,
+    2727,
+    1452,
+    2772
+   ],
+   "raw_text": "CHE-795.122.289",
+   "normalized_value": "CHE-795.122.289",
+   "confidence": 0.762,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    230,
+    1602,
+    734,
+    1645
+   ],
+   "raw_text": "10.06.2026 Dispatch note DN 370838",
+   "normalized_value": {
+    "number": "DN370838",
+    "date": "2026-06-10"
+   },
+   "confidence": 0.867,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    225,
+    1767,
+    731,
+    1809
+   ],
+   "raw_text": "18.06.2026 Dispatch note DN 487078",
+   "normalized_value": {
+    "number": "DN487078",
+    "date": "2026-06-18"
+   },
+   "confidence": 0.882,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    224,
+    1935,
+    725,
+    1974
+   ],
+   "raw_text": "22.06.2026 Dispatch note DN 662116",
+   "normalized_value": {
+    "number": "DN662116",
+    "date": "2026-06-22"
+   },
+   "confidence": 0.605,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    236,
+    1502,
+    1846,
+    1570
+   ],
+   "raw_text": "1 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "1",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    236,
+    1502,
+    1846,
+    1570
+   ],
+   "raw_text": "1 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "315.00",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    236,
+    1502,
+    1846,
+    1570
+   ],
+   "raw_text": "1 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "315.00",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    236,
+    1502,
+    1846,
+    1570
+   ],
+   "raw_text": "1 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "Emergency call-out surcharge",
+   "confidence": 0.631,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    231,
+    1667,
+    1844,
+    1734
+   ],
+   "raw_text": "2 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "1",
+   "confidence": 0.856,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    231,
+    1667,
+    1844,
+    1734
+   ],
+   "raw_text": "2 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "315.00",
+   "confidence": 0.856,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    231,
+    1667,
+    1844,
+    1734
+   ],
+   "raw_text": "2 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "315.00",
+   "confidence": 0.856,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    231,
+    1667,
+    1844,
+    1734
+   ],
+   "raw_text": "2 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "Emergency call-out surcharge",
+   "confidence": 0.856,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    229,
+    1836,
+    1841,
+    1901
+   ],
+   "raw_text": "3 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "1",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    229,
+    1836,
+    1841,
+    1901
+   ],
+   "raw_text": "3 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "315.00",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    229,
+    1836,
+    1841,
+    1901
+   ],
+   "raw_text": "3 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "315.00",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    229,
+    1836,
+    1841,
+    1901
+   ],
+   "raw_text": "3 Emergency call-out surcharge 1 flat 315.00 315.00",
+   "normalized_value": "Emergency call-out surcharge VAT breakdown",
+   "confidence": 0.872,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    199,
+    2343,
+    796,
+    2393
+   ],
+   "raw_text": "CH73 2087 1503 8563 0761 7",
+   "normalized_value": "CH7320871503856307617",
+   "confidence": 0.873,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 1,
+   "bbox": [
+    198,
+    2280,
+    361,
+    2341
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1151,
+    2039,
+    1851,
+    2093
+   ],
+   "raw_text": "Net amount Fr. 945.00",
+   "normalized_value": "945.00",
+   "confidence": 0.45,
+   "extraction_method": "label_value ('net amount')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    453,
+    2075,
+    1062,
+    2173
+   ],
+   "raw_text": "VAT rate Taxable amount VAT amount 76.55",
+   "normalized_value": "76.55",
+   "confidence": 0.853,
+   "extraction_method": "label_value ('vat amount')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1171,
+    2183,
+    1830,
+    2234
+   ],
+   "raw_text": "Total Fr. 1'021.55",
+   "normalized_value": "1021.55",
+   "confidence": 0.704,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-36d7bfb166c7.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 34
+   }
+  ],
+  "unassigned_segments": 27
+ },
+ "raw_ocr": {
+  "id": "doc-36d7bfb166c7",
+  "file": "doc-36d7bfb166c7.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 of 1",
+     "Brunner Repairs AG",
+     "Birkenweg 16",
+     "CH-6060 Sarnen",
+     "Phone +41 49 049 97 41 Email invoices@brunner-repairs ch Website www brunner-repairs ch",
+     "Dispatch note DN 161881 Elsinore Research AG",
+     "Account manager F Kunz Finance Department",
+     "Billing period 01.05.2026 31.05.2026 Austrasse 39",
+     "Customer no. D327062 CH-4052 Basel",
+     "VAT Invoice",
+     "Invoice number 00177",
+     "Invoice date 30.06.2026",
+     "Payment due 30.07.2026",
+     "Thank you for your order. We invoice you as follows:",
+     "No. Description Quantity Rate Line total",
+     "1 Emergency call-out surcharge 1 flat 315.00 315.00",
+     "BRU-971",
+     "10.06.2026 Dispatch note DN 370838",
+     "2 Emergency call-out surcharge 1 flat 315.00 315.00",
+     "BRU-971",
+     "18.06.2026 Dispatch note DN 487078",
+     "3 Emergency call-out surcharge 1 flat 315.00 315.00",
+     "BRU-971",
+     "22.06.2026 Dispatch note DN 662116",
+     "VAT breakdown",
+     "Net amount Fr. 945.00",
+     "VAT rate Taxable amount VAT amount",
+     "8.19 945.00 76.55 VAT amount 76.55",
+     "Total Fr. 1'021.55",
+     "Banking",
+     "IBAN: CH73 2087 1503 8563 0761 7",
+     "Kind regards",
+     "Brunner Repairs AG Birkenweg 16 6060 Sarnen Phone +41 49 049 97 41 Email invoices@brunner-repairs ch",
+     "repairs ch VAT No : CHE-795.122.289 VAT Place of jurisdiction: Sarnen. Website www brunner -"
+    ],
+    "words": [
+     {
+      "text": "Page 1 of 1",
+      "conf": 0.638,
+      "box": [
+       1743,
+       85,
+       1885,
+       121
+      ]
+     },
+     {
+      "text": "Brunner Repairs AG",
+      "conf": 0.993,
+      "box": [
+       826,
+       301,
+       1293,
+       366
+      ]
+     },
+     {
+      "text": "Birkenweg 16",
+      "conf": 0.975,
+      "box": [
+       955,
+       362,
+       1164,
+       414
+      ]
+     },
+     {
+      "text": "CH-6060 Sarnen",
+      "conf": 0.999,
+      "box": [
+       933,
+       407,
+       1184,
+       448
+      ]
+     },
+     {
+      "text": "Phone +41 49 049 97 41",
+      "conf": 0.745,
+      "box": [
+       355,
+       493,
+       718,
+       537
+      ]
+     },
+     {
+      "text": "Email invoices@brunner-repairs ch",
+      "conf": 0.909,
+      "box": [
+       747,
+       500,
+       1258,
+       548
+      ]
+     },
+     {
+      "text": "Website www brunner-repairs ch",
+      "conf": 0.776,
+      "box": [
+       1285,
+       509,
+       1758,
+       557
+      ]
+     },
+     {
+      "text": "Dispatch note",
+      "conf": 0.679,
+      "box": [
+       299,
+       630,
+       554,
+       679
+      ]
+     },
+     {
+      "text": "DN 161881",
+      "conf": 1.0,
+      "box": [
+       584,
+       638,
+       772,
+       679
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.808,
+      "box": [
+       1031,
+       642,
+       1412,
+       687
+      ]
+     },
+     {
+      "text": "Account manager",
+      "conf": 0.942,
+      "box": [
+       232,
+       685,
+       555,
+       739
+      ]
+     },
+     {
+      "text": "F Kunz",
+      "conf": 0.827,
+      "box": [
+       584,
+       693,
+       712,
+       734
+      ]
+     },
+     {
+      "text": "Finance Department",
+      "conf": 0.972,
+      "box": [
+       1027,
+       688,
+       1366,
+       741
+      ]
+     },
+     {
+      "text": "period",
+      "conf": 1.0,
+      "box": [
+       426,
+       742,
+       553,
+       793
+      ]
+     },
+     {
+      "text": "01.05.2026",
+      "conf": 0.913,
+      "box": [
+       581,
+       750,
+       770,
+       788
+      ]
+     },
+     {
+      "text": "31.05.2026",
+      "conf": 0.899,
+      "box": [
+       798,
+       753,
+       987,
+       793
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1027,
+       735,
+       1246,
+       785
+      ]
+     },
+     {
+      "text": "Customer no.",
+      "conf": 0.909,
+      "box": [
+       302,
+       800,
+       550,
+       842
+      ]
+     },
+     {
+      "text": "D327062",
+      "conf": 0.883,
+      "box": [
+       581,
+       803,
+       734,
+       847
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.788,
+      "box": [
+       1027,
+       787,
+       1279,
+       827
+      ]
+     },
+     {
+      "text": "VAT Invoice",
+      "conf": 0.798,
+      "box": [
+       229,
+       985,
+       596,
+       1058
+      ]
+     },
+     {
+      "text": "Invoice number",
+      "conf": 1.0,
+      "box": [
+       223,
+       1111,
+       508,
+       1155
+      ]
+     },
+     {
+      "text": "00177",
+      "conf": 1.0,
+      "box": [
+       536,
+       1118,
+       644,
+       1156
+      ]
+     },
+     {
+      "text": "Invoice date",
+      "conf": 0.873,
+      "box": [
+       280,
+       1168,
+       506,
+       1212
+      ]
+     },
+     {
+      "text": "30.06.2026",
+      "conf": 0.47,
+      "box": [
+       536,
+       1173,
+       722,
+       1213
+      ]
+     },
+     {
+      "text": "Payment due",
+      "conf": 0.795,
+      "box": [
+       264,
+       1222,
+       504,
+       1273
+      ]
+     },
+     {
+      "text": "30.07.2026",
+      "conf": 0.944,
+      "box": [
+       533,
+       1228,
+       722,
+       1268
+      ]
+     },
+     {
+      "text": "Thank",
+      "conf": 1.0,
+      "box": [
+       220,
+       1333,
+       329,
+       1373
+      ]
+     },
+     {
+      "text": "for your order. We invoice you as follows:",
+      "conf": 0.708,
+      "box": [
+       393,
+       1334,
+       1054,
+       1390
+      ]
+     },
+     {
+      "text": "No.",
+      "conf": 0.895,
+      "box": [
+       232,
+       1425,
+       299,
+       1464
+      ]
+     },
+     {
+      "text": "Description",
+      "conf": 1.0,
+      "box": [
+       341,
+       1429,
+       546,
+       1474
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 1.0,
+      "box": [
+       1175,
+       1439,
+       1334,
+       1491
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 1.0,
+      "box": [
+       1463,
+       1449,
+       1551,
+       1487
+      ]
+     },
+     {
+      "text": "Line total",
+      "conf": 0.679,
+      "box": [
+       1677,
+       1450,
+       1848,
+       1493
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.933,
+      "box": [
+       236,
+       1508,
+       254,
+       1533
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.821,
+      "box": [
+       339,
+       1502,
+       825,
+       1559
+      ]
+     },
+     {
+      "text": "1 flat",
+      "conf": 0.631,
+      "box": [
+       1241,
+       1522,
+       1332,
+       1560
+      ]
+     },
+     {
+      "text": "315.00",
+      "conf": 0.984,
+      "box": [
+       1429,
+       1525,
+       1549,
+       1563
+      ]
+     },
+     {
+      "text": "315.00",
+      "conf": 0.98,
+      "box": [
+       1726,
+       1529,
+       1846,
+       1570
+      ]
+     },
+     {
+      "text": "BRU-971",
+      "conf": 0.998,
+      "box": [
+       339,
+       1549,
+       471,
+       1588
+      ]
+     },
+     {
+      "text": "10.06.2026",
+      "conf": 0.996,
+      "box": [
+       230,
+       1602,
+       384,
+       1638
+      ]
+     },
+     {
+      "text": "Dispatch note DN 370838",
+      "conf": 0.867,
+      "box": [
+       398,
+       1604,
+       734,
+       1645
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.898,
+      "box": [
+       231,
+       1670,
+       255,
+       1701
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.99,
+      "box": [
+       336,
+       1667,
+       822,
+       1727
+      ]
+     },
+     {
+      "text": "1 flat",
+      "conf": 0.999,
+      "box": [
+       1239,
+       1687,
+       1330,
+       1725
+      ]
+     },
+     {
+      "text": "315.00",
+      "conf": 0.856,
+      "box": [
+       1427,
+       1689,
+       1547,
+       1729
+      ]
+     },
+     {
+      "text": "315.00",
+      "conf": 0.997,
+      "box": [
+       1723,
+       1696,
+       1844,
+       1734
+      ]
+     },
+     {
+      "text": "BRU-971",
+      "conf": 0.978,
+      "box": [
+       338,
+       1718,
+       465,
+       1751
+      ]
+     },
+     {
+      "text": "18.06.2026",
+      "conf": 0.882,
+      "box": [
+       225,
+       1767,
+       379,
+       1803
+      ]
+     },
+     {
+      "text": "Dispatch note DN 487078",
+      "conf": 0.999,
+      "box": [
+       394,
+       1771,
+       731,
+       1809
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       229,
+       1837,
+       249,
+       1867
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.968,
+      "box": [
+       332,
+       1836,
+       818,
+       1890
+      ]
+     },
+     {
+      "text": "1 flat",
+      "conf": 0.872,
+      "box": [
+       1237,
+       1854,
+       1327,
+       1892
+      ]
+     },
+     {
+      "text": "315.00",
+      "conf": 0.878,
+      "box": [
+       1424,
+       1856,
+       1542,
+       1894
+      ]
+     },
+     {
+      "text": "315.00",
+      "conf": 0.968,
+      "box": [
+       1721,
+       1861,
+       1841,
+       1901
+      ]
+     },
+     {
+      "text": "BRU-971",
+      "conf": 0.718,
+      "box": [
+       333,
+       1884,
+       463,
+       1916
+      ]
+     },
+     {
+      "text": "22.06.2026",
+      "conf": 0.948,
+      "box": [
+       224,
+       1935,
+       376,
+       1968
+      ]
+     },
+     {
+      "text": "Dispatch note DN 662116",
+      "conf": 0.605,
+      "box": [
+       392,
+       1938,
+       725,
+       1974
+      ]
+     },
+     {
+      "text": "VAT breakdown",
+      "conf": 1.0,
+      "box": [
+       435,
+       2018,
+       672,
+       2054
+      ]
+     },
+     {
+      "text": "Net amount",
+      "conf": 0.849,
+      "box": [
+       1151,
+       2039,
+       1348,
+       2084
+      ]
+     },
+     {
+      "text": "Fr. 945.00",
+      "conf": 0.45,
+      "box": [
+       1680,
+       2052,
+       1851,
+       2093
+      ]
+     },
+     {
+      "text": "VAT rate",
+      "conf": 1.0,
+      "box": [
+       453,
+       2075,
+       580,
+       2111
+      ]
+     },
+     {
+      "text": "Taxable amount",
+      "conf": 0.942,
+      "box": [
+       610,
+       2077,
+       850,
+       2116
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.853,
+      "box": [
+       881,
+       2082,
+       1062,
+       2120
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.889,
+      "box": [
+       501,
+       2128,
+       583,
+       2164
+      ]
+     },
+     {
+      "text": "945.00",
+      "conf": 0.974,
+      "box": [
+       746,
+       2132,
+       850,
+       2168
+      ]
+     },
+     {
+      "text": "76.55",
+      "conf": 0.999,
+      "box": [
+       976,
+       2135,
+       1062,
+       2173
+      ]
+     },
+     {
+      "text": "VAT amount",
+      "conf": 0.999,
+      "box": [
+       1152,
+       2107,
+       1355,
+       2148
+      ]
+     },
+     {
+      "text": "76.55",
+      "conf": 0.967,
+      "box": [
+       1751,
+       2116,
+       1851,
+       2157
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1171,
+       2183,
+       1273,
+       2223
+      ]
+     },
+     {
+      "text": "Fr. 1'021.55",
+      "conf": 0.704,
+      "box": [
+       1605,
+       2192,
+       1830,
+       2234
+      ]
+     },
+     {
+      "text": "Banking",
+      "conf": 1.0,
+      "box": [
+       198,
+       2280,
+       361,
+       2341
+      ]
+     },
+     {
+      "text": "IBAN: CH73 2087 1503 8563 0761 7",
+      "conf": 0.873,
+      "box": [
+       199,
+       2343,
+       796,
+       2393
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 0.972,
+      "box": [
+       199,
+       2431,
+       413,
+       2479
+      ]
+     },
+     {
+      "text": "Brunner Repairs AG",
+      "conf": 0.762,
+      "box": [
+       206,
+       2687,
+       448,
+       2723
+      ]
+     },
+     {
+      "text": "Birkenweg 16",
+      "conf": 0.804,
+      "box": [
+       461,
+       2689,
+       631,
+       2729
+      ]
+     },
+     {
+      "text": "6060 Sarnen",
+      "conf": 1.0,
+      "box": [
+       644,
+       2695,
+       801,
+       2727
+      ]
+     },
+     {
+      "text": "Phone +41 49 049 97 41",
+      "conf": 0.591,
+      "box": [
+       817,
+       2699,
+       1110,
+       2735
+      ]
+     },
+     {
+      "text": "Email invoices@brunner-repairs ch",
+      "conf": 0.909,
+      "box": [
+       1125,
+       2703,
+       1540,
+       2745
+      ]
+     },
+     {
+      "text": "Website www brunner -",
+      "conf": 0.675,
+      "box": [
+       1555,
+       2714,
+       1824,
+       2745
+      ]
+     },
+     {
+      "text": "repairs ch",
+      "conf": 0.954,
+      "box": [
+       574,
+       2727,
+       702,
+       2764
+      ]
+     },
+     {
+      "text": "VAT No : CHE-795.122.289 VAT",
+      "conf": 0.81,
+      "box": [
+       714,
+       2731,
+       1101,
+       2767
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Sarnen.",
+      "conf": 0.762,
+      "box": [
+       1115,
+       2739,
+       1452,
+       2772
+      ]
+     },
+     {
+      "text": "Billing",
+      "conf": 0.946,
+      "box": [
+       300,
+       735,
+       431,
+       794
+      ]
+     },
+     {
+      "text": "you",
+      "conf": 0.999,
+      "box": [
+       324,
+       1336,
+       396,
+       1381
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

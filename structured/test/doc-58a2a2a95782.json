@@ -1,0 +1,3755 @@
+{
+ "document": {
+  "id": "doc-58a2a2a95782",
+  "file": "doc-58a2a2a95782.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2500,
+     "height": 3333,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2397,
+     "height": 3196,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": "2024-06-20",
+  "due_date": "2024-08-28",
+  "order_date": "2024-05-18",
+  "delivery_date": "2024-06-20",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+39 02 97728094",
+  "email": "amministrazione@telecom-bianchi.it",
+  "website": null,
+  "vat_id": "CHE-130.686.112",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Smartphone 128 GB 500 1 TEL-579",
+   "quantity": "00",
+   "unit": "n.",
+   "unit_price": "335.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "167.50",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "TEL-314",
+   "description": "Costi di roaming UE",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "115.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "115.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "TEL-314",
+   "description": "Costi di roaming UE",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "115.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "115.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "4",
+   "product_code": "TEL-314",
+   "description": "Costi di roaming UE",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "115.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "115.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "5",
+   "product_code": "TEL-314",
+   "description": "Costi di roaming UE",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "115.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "115.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "6",
+   "product_code": "TEL-718",
+   "description": "Collegamento sedi VPN",
+   "quantity": "3.00",
+   "unit": "mese",
+   "unit_price": "240.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "720.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": "TEL-456",
+   "description": "Costi di attivazione Conto: N IVA SVIZZERA: P IVA",
+   "quantity": "1.00",
+   "unit": "forf.",
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "165.00",
+   "currency": "EUR",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Telecom Bianchi S.p.A. Tel . 439 02*97728094 CHE bianchi.it PLKLITNP Lecco Web WMM .telecom -= bianchi it Pagina 2 di 2",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "130686.112",
+   "currency": "EUR",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "169010.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "8.19",
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Termini di pagamento: 60 giorni netto",
+  "iban": null,
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BL349230",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "BL926001",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "TEL-314",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Pagina 1 di 2",
+   "page": 1,
+   "bbox": [
+    1928,
+    276,
+    2140,
+    318
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel +39 02 97728094 E-mail amministrazione@telecom-bianchi.it",
+   "page": 1,
+   "bbox": [
+    610,
+    754,
+    1893,
+    831
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Web WWW . telecom-bianchi.it",
+   "page": 1,
+   "bbox": [
+    982,
+    816,
+    1517,
+    866
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P.U . ALIQUOTA TOTALE EUR",
+   "page": 1,
+   "bbox": [
+    1559,
+    1709,
+    2125,
+    1776
+   ]
+  },
+  {
+   "category": "other",
+   "text": "POS . ARTICOLO ARTICOLO",
+   "page": 1,
+   "bbox": [
+    382,
+    1762,
+    898,
+    1832
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "REA AY-645292",
+   "page": 1,
+   "bbox": [
+    1928,
+    2850,
+    2132,
+    2880
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Sede legale:",
+   "page": 1,
+   "bbox": [
+    1927,
+    2878,
+    2119,
+    2919
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Bolla n . BL477882",
+   "page": 2,
+   "bbox": [
+    542,
+    624,
+    846,
+    661
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Termini di pagamento: 60 giorni netto",
+   "page": 2,
+   "bbox": [
+    304,
+    941,
+    1132,
+    1015
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telecom Bianchi S.p.A .",
+   "page": 2,
+   "bbox": [
+    346,
+    2756,
+    691,
+    2795
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Via Milano , 150",
+   "page": 2,
+   "bbox": [
+    350,
+    2792,
+    586,
+    2827
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 335.00 = 0.00, the line shows 167.50",
+    "candidates": [
+     "167.50",
+     "0.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 8 line amounts add up to 132198.612, the subtotal shows 169010.00",
+    "candidates": [
+     "169010.00",
+     "132198.612"
+    ]
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1308,
+    945,
+    1768,
+    997
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.84,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1306,
+    992,
+    1787,
+    1054
+   ],
+   "raw_text": "Contabilità fornitori",
+   "normalized_value": "Contabilità fornitori",
+   "confidence": 0.955,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1309,
+    1054,
+    1586,
+    1096
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1309,
+    1101,
+    1542,
+    1149
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1309,
+    1101,
+    1542,
+    1149
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1374,
+    1201,
+    2051,
+    1256
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.988,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    365,
+    968,
+    1057,
+    1030
+   ],
+   "raw_text": "DATA PRESTAZIONE: 20/06/2024",
+   "normalized_value": "2024-06-20",
+   "confidence": 0.977,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    1021,
+    1458,
+    1678,
+    1523
+   ],
+   "raw_text": "DATA DI SCADENZA 28/08/2024",
+   "normalized_value": "2024-08-28",
+   "confidence": 0.866,
+   "extraction_method": "label_value:date_dmy ('data di scadenza')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    365,
+    1088,
+    1055,
+    1147
+   ],
+   "raw_text": "ORDINE DEL: 18/05/2024",
+   "normalized_value": "2024-05-18",
+   "confidence": 0.998,
+   "extraction_method": "label_value:date_dmy ('ordine del')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    365,
+    968,
+    1057,
+    1030
+   ],
+   "raw_text": "DATA PRESTAZIONE: 20/06/2024",
+   "normalized_value": "2024-06-20",
+   "confidence": 0.977,
+   "extraction_method": "label_value:date_dmy ('data prestazione')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    613,
+    1991,
+    925,
+    2033
+   ],
+   "raw_text": "BL349230",
+   "normalized_value": "BL349230",
+   "confidence": 0.445,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    615,
+    2117,
+    925,
+    2156
+   ],
+   "raw_text": "BL926001",
+   "normalized_value": "BL926001",
+   "confidence": 0.139,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    502,
+    2242,
+    925,
+    2355
+   ],
+   "raw_text": "TEL-314",
+   "normalized_value": "TEL-314",
+   "confidence": 0.277,
+   "extraction_method": "label_value ('bolla n')"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    610,
+    754,
+    1893,
+    831
+   ],
+   "raw_text": "Tel +39 02 97728094",
+   "normalized_value": "+39 02 97728094",
+   "confidence": 0.554,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    610,
+    754,
+    1893,
+    831
+   ],
+   "raw_text": "E-mail amministrazione@telecom-bianchi.it",
+   "normalized_value": "amministrazione@telecom-bianchi.it",
+   "confidence": 0.554,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1594,
+    2813,
+    2134,
+    2854
+   ],
+   "raw_text": "CHE-130.686.112",
+   "normalized_value": "CHE-130.686.112",
+   "confidence": 0.799,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    706,
+    1833,
+    2123,
+    1912
+   ],
+   "raw_text": "Smartphone 128 GB 500 ,00 n. 335,00 A 167.500 00",
+   "normalized_value": "00",
+   "confidence": 0.812,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    706,
+    1833,
+    2123,
+    1912
+   ],
+   "raw_text": "Smartphone 128 GB 500 ,00 n. 335,00 A 167.500 00",
+   "normalized_value": "335.00",
+   "confidence": 0.812,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    706,
+    1833,
+    2123,
+    1912
+   ],
+   "raw_text": "Smartphone 128 GB 500 ,00 n. 335,00 A 167.500 00",
+   "normalized_value": "167.50",
+   "confidence": 0.812,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    706,
+    1833,
+    2123,
+    1912
+   ],
+   "raw_text": "Smartphone 128 GB 500 ,00 n. 335,00 A 167.500 00",
+   "normalized_value": "Smartphone 128 GB 500 1 TEL-579",
+   "confidence": 0.812,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    383,
+    1906,
+    2125,
+    1981
+   ],
+   "raw_text": "2 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "1.00",
+   "confidence": 0.622,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    383,
+    1906,
+    2125,
+    1981
+   ],
+   "raw_text": "2 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "115.00",
+   "confidence": 0.622,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    383,
+    1906,
+    2125,
+    1981
+   ],
+   "raw_text": "2 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "115.00",
+   "confidence": 0.622,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    383,
+    1906,
+    2125,
+    1981
+   ],
+   "raw_text": "2 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "Costi di roaming UE",
+   "confidence": 0.622,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    386,
+    2030,
+    2126,
+    2106
+   ],
+   "raw_text": "3 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "1.00",
+   "confidence": 0.731,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    386,
+    2030,
+    2126,
+    2106
+   ],
+   "raw_text": "3 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "115.00",
+   "confidence": 0.731,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    386,
+    2030,
+    2126,
+    2106
+   ],
+   "raw_text": "3 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "115.00",
+   "confidence": 0.731,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    386,
+    2030,
+    2126,
+    2106
+   ],
+   "raw_text": "3 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+   "normalized_value": "Costi di roaming UE",
+   "confidence": 0.731,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    386,
+    2155,
+    2124,
+    2231
+   ],
+   "raw_text": "4 TEL-314 Costi di roaming UE 1,00 forf. 115,00 115,00",
+   "normalized_value": "1.00",
+   "confidence": 0.717,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    386,
+    2155,
+    2124,
+    2231
+   ],
+   "raw_text": "4 TEL-314 Costi di roaming UE 1,00 forf. 115,00 115,00",
+   "normalized_value": "115.00",
+   "confidence": 0.717,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    386,
+    2155,
+    2124,
+    2231
+   ],
+   "raw_text": "4 TEL-314 Costi di roaming UE 1,00 forf. 115,00 115,00",
+   "normalized_value": "115.00",
+   "confidence": 0.717,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    386,
+    2155,
+    2124,
+    2231
+   ],
+   "raw_text": "4 TEL-314 Costi di roaming UE 1,00 forf. 115,00 115,00",
+   "normalized_value": "Costi di roaming UE",
+   "confidence": 0.717,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    386,
+    2283,
+    2123,
+    2356
+   ],
+   "raw_text": "5 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 115 ,00",
+   "normalized_value": "1.00",
+   "confidence": 0.66,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    386,
+    2283,
+    2123,
+    2356
+   ],
+   "raw_text": "5 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 115 ,00",
+   "normalized_value": "115.00",
+   "confidence": 0.66,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    386,
+    2283,
+    2123,
+    2356
+   ],
+   "raw_text": "5 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 115 ,00",
+   "normalized_value": "115.00",
+   "confidence": 0.66,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    386,
+    2283,
+    2123,
+    2356
+   ],
+   "raw_text": "5 TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 115 ,00",
+   "normalized_value": "Costi di roaming UE",
+   "confidence": 0.66,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    386,
+    2408,
+    2123,
+    2483
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi 3,00 mese 240 ,00 720,00",
+   "normalized_value": "3.00",
+   "confidence": 0.801,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    386,
+    2408,
+    2123,
+    2483
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi 3,00 mese 240 ,00 720,00",
+   "normalized_value": "240.00",
+   "confidence": 0.801,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    386,
+    2408,
+    2123,
+    2483
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi 3,00 mese 240 ,00 720,00",
+   "normalized_value": "720.00",
+   "confidence": 0.801,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    386,
+    2408,
+    2123,
+    2483
+   ],
+   "raw_text": "6 TEL-718 Collegamento sedi 3,00 mese 240 ,00 720,00",
+   "normalized_value": "Collegamento sedi VPN",
+   "confidence": 0.801,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].quantity",
+   "page": 1,
+   "bbox": [
+    501,
+    2532,
+    2124,
+    2606
+   ],
+   "raw_text": "TEL-456 Costi di 1,00 forf. 165,00 165,00",
+   "normalized_value": "1.00",
+   "confidence": 0.887,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    501,
+    2532,
+    2124,
+    2606
+   ],
+   "raw_text": "TEL-456 Costi di 1,00 forf. 165,00 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.887,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    501,
+    2532,
+    2124,
+    2606
+   ],
+   "raw_text": "TEL-456 Costi di 1,00 forf. 165,00 165,00",
+   "normalized_value": "165.00",
+   "confidence": 0.887,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    501,
+    2532,
+    2124,
+    2606
+   ],
+   "raw_text": "TEL-456 Costi di 1,00 forf. 165,00 165,00",
+   "normalized_value": "Costi di attivazione Conto: N IVA SVIZZERA: P IVA",
+   "confidence": 0.887,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 1,
+   "bbox": [
+    369,
+    2805,
+    2134,
+    2854
+   ],
+   "raw_text": "Telecom Bianchi S.p.A. Tel . 439 02*97728094 CHE-130.686.112 IVA It17400050914",
+   "normalized_value": "130686.112",
+   "confidence": 0.661,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 1,
+   "bbox": [
+    369,
+    2805,
+    2134,
+    2854
+   ],
+   "raw_text": "Telecom Bianchi S.p.A. Tel . 439 02*97728094 CHE-130.686.112 IVA It17400050914",
+   "normalized_value": "Telecom Bianchi S.p.A. Tel . 439 02*97728094 CHE bianchi.it PLKLITNP Lecco Web WMM .telecom -= bianchi it Pagina 2 di 2",
+   "confidence": 0.661,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    304,
+    941,
+    1132,
+    1015
+   ],
+   "raw_text": "Termini di pagamento: 60 giorni netto",
+   "normalized_value": "Termini di pagamento: 60 giorni netto",
+   "confidence": 0.922,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1269,
+    740,
+    2047,
+    804
+   ],
+   "raw_text": "IMPONIBILE 169.010,00",
+   "normalized_value": "169010.00",
+   "confidence": 0.847,
+   "extraction_method": "label_value ('imponibile')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    302,
+    714,
+    519,
+    748
+   ],
+   "raw_text": "A 1 IVA 8 , 19",
+   "normalized_value": "8.19",
+   "confidence": 0.14,
+   "extraction_method": "label_value ('iva')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-58a2a2a95782.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 43
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 69
+ },
+ "raw_ocr": {
+  "id": "doc-58a2a2a95782",
+  "file": "doc-58a2a2a95782.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina 1 di 2",
+     "Telecom Bianchi",
+     "Telecom Bianchi S.p.A",
+     "Via Milano, 150",
+     "23900 Lecco",
+     "Italia",
+     "Tel +39 02 97728094 E-mail amministrazione@telecom-bianchi.it",
+     "Web WWW . telecom-bianchi.it",
+     "PRESTAZIONE: 20/06/2024 Elsinore Research AG",
+     "DATA Contabilità fornitori",
+     "VS RIFERIMENTO: 4537190226 Austrasse 39",
+     "ORDINE DEL: 18/05/2024 4052 Basel",
+     "Svizzera",
+     "N IVA CLIENTE: CHE-030.006.295 IVA",
+     "Fattura",
+     "EMISSIONE 29/06/2024 DATA DI SCADENZA 28/08/2024 NUMERO FATTURA",
+     "DATA",
+     "00029",
+     "Gentili Signori",
+     "DESCRIZIONE QUANTITÀ UM P.U . ALIQUOTA TOTALE EUR",
+     "POS . ARTICOLO ARTICOLO EUR IVA",
+     "Smartphone 128 GB 500 ,00 n. 335,00 A 167.500 00",
+     "1 TEL-579",
+     "TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+     "2",
+     "12/06/2024 Bolla n . BL349230",
+     "TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 A 115 ,00",
+     "3",
+     "16/06/2024 Bolla n . BL926001",
+     "TEL-314 Costi di roaming UE 1,00 forf. 115,00 115,00",
+     "4",
+     "14/06/2024 Bolla n, BL761312",
+     "TEL-314 Costi di roaming UE 1,00 forf. 115 ,00 115 ,00",
+     "5",
+     "13/06/2024 Bolla 0 . BL376367",
+     "6 TEL-718 Collegamento sedi 3,00 mese 240 ,00 720,00",
+     "VPN",
+     "TEL-456 Costi di 1,00 forf. 165,00 165,00",
+     "attivazione",
+     "18/06/2024 Bolla n . BL531009",
+     "Conto: N IVA SVIZZERA: P IVA",
+     "Telecom Bianchi S.p.A. Tel . 439 02*97728094 1t37h9320287526839284227463 CHE-130.686.112 IVA It17400050914",
+     "Via Milano, 150 E-mail REA AY-645292",
+     "23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: Sede legale:",
+     "bianchi.it PLKLITNP",
+     "Lecco",
+     "Web WMM .telecom -=",
+     "bianchi it"
+    ],
+    "words": [
+     {
+      "text": "Pagina",
+      "conf": 1.0,
+      "box": [
+       1928,
+       276,
+       2033,
+       318
+      ]
+     },
+     {
+      "text": "1 di 2",
+      "conf": 0.971,
+      "box": [
+       2040,
+       276,
+       2140,
+       306
+      ]
+     },
+     {
+      "text": "Telecom Bianchi",
+      "conf": 0.957,
+      "box": [
+       905,
+       403,
+       1382,
+       482
+      ]
+     },
+     {
+      "text": "Telecom Bianchi S.p.A",
+      "conf": 0.66,
+      "box": [
+       960,
+       508,
+       1540,
+       581
+      ]
+     },
+     {
+      "text": "Via Milano,",
+      "conf": 0.999,
+      "box": [
+       1093,
+       584,
+       1321,
+       625
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 1.0,
+      "box": [
+       1335,
+       583,
+       1406,
+       622
+      ]
+     },
+     {
+      "text": "23900",
+      "conf": 1.0,
+      "box": [
+       1135,
+       632,
+       1245,
+       672
+      ]
+     },
+     {
+      "text": "Lecco",
+      "conf": 1.0,
+      "box": [
+       1256,
+       633,
+       1364,
+       666
+      ]
+     },
+     {
+      "text": "Italia",
+      "conf": 1.0,
+      "box": [
+       1183,
+       672,
+       1314,
+       716
+      ]
+     },
+     {
+      "text": "Tel",
+      "conf": 0.554,
+      "box": [
+       610,
+       789,
+       686,
+       831
+      ]
+     },
+     {
+      "text": "+39",
+      "conf": 0.957,
+      "box": [
+       714,
+       792,
+       780,
+       825
+      ]
+     },
+     {
+      "text": "02",
+      "conf": 1.0,
+      "box": [
+       792,
+       789,
+       840,
+       822
+      ]
+     },
+     {
+      "text": "97728094",
+      "conf": 1.0,
+      "box": [
+       851,
+       783,
+       1021,
+       820
+      ]
+     },
+     {
+      "text": "E-mail amministrazione@telecom-bianchi.it",
+      "conf": 0.714,
+      "box": [
+       1051,
+       754,
+       1893,
+       821
+      ]
+     },
+     {
+      "text": "Web",
+      "conf": 1.0,
+      "box": [
+       982,
+       834,
+       1049,
+       866
+      ]
+     },
+     {
+      "text": "WWW . telecom-bianchi.it",
+      "conf": 0.881,
+      "box": [
+       1061,
+       816,
+       1517,
+       866
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.84,
+      "box": [
+       1308,
+       945,
+       1700,
+       997
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.891,
+      "box": [
+       1713,
+       945,
+       1768,
+       987
+      ]
+     },
+     {
+      "text": "DATA",
+      "conf": 1.0,
+      "box": [
+       365,
+       985,
+       472,
+       1030
+      ]
+     },
+     {
+      "text": "PRESTAZIONE:",
+      "conf": 0.999,
+      "box": [
+       489,
+       975,
+       788,
+       1028
+      ]
+     },
+     {
+      "text": "20/06/2024",
+      "conf": 0.977,
+      "box": [
+       821,
+       968,
+       1057,
+       1021
+      ]
+     },
+     {
+      "text": "Contabilità fornitori",
+      "conf": 0.955,
+      "box": [
+       1306,
+       992,
+       1787,
+       1054
+      ]
+     },
+     {
+      "text": "VS",
+      "conf": 0.853,
+      "box": [
+       369,
+       1046,
+       430,
+       1086
+      ]
+     },
+     {
+      "text": "RIFERIMENTO:",
+      "conf": 0.988,
+      "box": [
+       464,
+       1035,
+       765,
+       1087
+      ]
+     },
+     {
+      "text": "4537190226",
+      "conf": 1.0,
+      "box": [
+       820,
+       1026,
+       1059,
+       1077
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 1.0,
+      "box": [
+       1309,
+       1059,
+       1516,
+       1096
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       1533,
+       1054,
+       1586,
+       1094
+      ]
+     },
+     {
+      "text": "ORDINE",
+      "conf": 0.999,
+      "box": [
+       365,
+       1099,
+       523,
+       1147
+      ]
+     },
+     {
+      "text": "DEL:",
+      "conf": 0.998,
+      "box": [
+       538,
+       1101,
+       638,
+       1138
+      ]
+     },
+     {
+      "text": "18/05/2024",
+      "conf": 1.0,
+      "box": [
+       822,
+       1088,
+       1055,
+       1133
+      ]
+     },
+     {
+      "text": "4052",
+      "conf": 1.0,
+      "box": [
+       1309,
+       1109,
+       1406,
+       1149
+      ]
+     },
+     {
+      "text": "Basel",
+      "conf": 1.0,
+      "box": [
+       1419,
+       1101,
+       1542,
+       1149
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       1309,
+       1156,
+       1495,
+       1199
+      ]
+     },
+     {
+      "text": "N",
+      "conf": 0.985,
+      "box": [
+       1308,
+       1222,
+       1340,
+       1252
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.996,
+      "box": [
+       1374,
+       1215,
+       1448,
+       1255
+      ]
+     },
+     {
+      "text": "CLIENTE: CHE-030.006.295",
+      "conf": 0.988,
+      "box": [
+       1461,
+       1201,
+       1975,
+       1256
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.999,
+      "box": [
+       1985,
+       1201,
+       2051,
+       1234
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 1.0,
+      "box": [
+       362,
+       1365,
+       621,
+       1445
+      ]
+     },
+     {
+      "text": "29/06/2024",
+      "conf": 0.796,
+      "box": [
+       734,
+       1484,
+       966,
+       1529
+      ]
+     },
+     {
+      "text": "DATA",
+      "conf": 1.0,
+      "box": [
+       1021,
+       1475,
+       1130,
+       1523
+      ]
+     },
+     {
+      "text": "DI",
+      "conf": 1.0,
+      "box": [
+       1145,
+       1476,
+       1203,
+       1516
+      ]
+     },
+     {
+      "text": "SCADENZA 28/08/2024",
+      "conf": 0.866,
+      "box": [
+       1218,
+       1458,
+       1678,
+       1518
+      ]
+     },
+     {
+      "text": "NUMERO",
+      "conf": 0.999,
+      "box": [
+       1731,
+       1458,
+       1888,
+       1500
+      ]
+     },
+     {
+      "text": "FATTURA",
+      "conf": 1.0,
+      "box": [
+       1907,
+       1450,
+       2088,
+       1499
+      ]
+     },
+     {
+      "text": "DATA",
+      "conf": 1.0,
+      "box": [
+       366,
+       1494,
+       472,
+       1538
+      ]
+     },
+     {
+      "text": "EMISSIONE",
+      "conf": 1.0,
+      "box": [
+       490,
+       1485,
+       721,
+       1536
+      ]
+     },
+     {
+      "text": "00029",
+      "conf": 0.588,
+      "box": [
+       366,
+       1546,
+       490,
+       1586
+      ]
+     },
+     {
+      "text": "Gentili Signori",
+      "conf": 0.782,
+      "box": [
+       365,
+       1644,
+       713,
+       1699
+      ]
+     },
+     {
+      "text": "DESCRIZIONE",
+      "conf": 1.0,
+      "box": [
+       706,
+       1731,
+       963,
+       1782
+      ]
+     },
+     {
+      "text": "P.U .",
+      "conf": 0.387,
+      "box": [
+       1559,
+       1718,
+       1654,
+       1755
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 1.0,
+      "box": [
+       1677,
+       1709,
+       1872,
+       1761
+      ]
+     },
+     {
+      "text": "TOTALE",
+      "conf": 0.622,
+      "box": [
+       1889,
+       1731,
+       2035,
+       1776
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.998,
+      "box": [
+       2046,
+       1731,
+       2125,
+       1771
+      ]
+     },
+     {
+      "text": "POS .",
+      "conf": 0.775,
+      "box": [
+       382,
+       1770,
+       474,
+       1808
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.999,
+      "box": [
+       497,
+       1762,
+       692,
+       1811
+      ]
+     },
+     {
+      "text": "QUANTITÀ",
+      "conf": 0.962,
+      "box": [
+       1162,
+       1738,
+       1358,
+       1802
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 0.998,
+      "box": [
+       1374,
+       1747,
+       1430,
+       1787
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 1.0,
+      "box": [
+       1583,
+       1768,
+       1662,
+       1808
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.99,
+      "box": [
+       1789,
+       1758,
+       1872,
+       1806
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.999,
+      "box": [
+       706,
+       1782,
+       898,
+       1832
+      ]
+     },
+     {
+      "text": "128",
+      "conf": 1.0,
+      "box": [
+       955,
+       1859,
+       1029,
+       1899
+      ]
+     },
+     {
+      "text": "GB",
+      "conf": 1.0,
+      "box": [
+       1041,
+       1856,
+       1096,
+       1896
+      ]
+     },
+     {
+      "text": "500 ,00",
+      "conf": 0.812,
+      "box": [
+       1213,
+       1851,
+       1357,
+       1896
+      ]
+     },
+     {
+      "text": "n.",
+      "conf": 0.97,
+      "box": [
+       1375,
+       1855,
+       1421,
+       1885
+      ]
+     },
+     {
+      "text": "335,00",
+      "conf": 1.0,
+      "box": [
+       1515,
+       1843,
+       1659,
+       1888
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1839,
+       1839,
+       1866,
+       1872
+      ]
+     },
+     {
+      "text": "167.500",
+      "conf": 0.999,
+      "box": [
+       1890,
+       1833,
+       2060,
+       1875
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.997,
+      "box": [
+       2070,
+       1833,
+       2123,
+       1873
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       389,
+       1882,
+       407,
+       1907
+      ]
+     },
+     {
+      "text": "TEL-579",
+      "conf": 1.0,
+      "box": [
+       499,
+       1869,
+       664,
+       1907
+      ]
+     },
+     {
+      "text": "Smartphone",
+      "conf": 1.0,
+      "box": [
+       706,
+       1857,
+       940,
+       1912
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       708,
+       1934,
+       823,
+       1977
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       840,
+       1934,
+       891,
+       1974
+      ]
+     },
+     {
+      "text": "roaming",
+      "conf": 1.0,
+      "box": [
+       909,
+       1926,
+       1075,
+       1976
+      ]
+     },
+     {
+      "text": "UE",
+      "conf": 1.0,
+      "box": [
+       1088,
+       1929,
+       1141,
+       1969
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1257,
+       1924,
+       1357,
+       1966
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.979,
+      "box": [
+       1377,
+       1919,
+       1490,
+       1959
+      ]
+     },
+     {
+      "text": "115 ,00",
+      "conf": 0.622,
+      "box": [
+       1517,
+       1915,
+       1660,
+       1965
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.996,
+      "box": [
+       1839,
+       1915,
+       1864,
+       1945
+      ]
+     },
+     {
+      "text": "115 ,00",
+      "conf": 0.895,
+      "box": [
+       1979,
+       1906,
+       2125,
+       1951
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 0.971,
+      "box": [
+       383,
+       1948,
+       410,
+       1981
+      ]
+     },
+     {
+      "text": "TEL-314",
+      "conf": 0.683,
+      "box": [
+       499,
+       1942,
+       664,
+       1979
+      ]
+     },
+     {
+      "text": "12/06/2024",
+      "conf": 0.998,
+      "box": [
+       383,
+       2003,
+       567,
+       2036
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 1.0,
+      "box": [
+       613,
+       1995,
+       712,
+       2033
+      ]
+     },
+     {
+      "text": "n .",
+      "conf": 0.445,
+      "box": [
+       724,
+       2003,
+       759,
+       2028
+      ]
+     },
+     {
+      "text": "BL349230",
+      "conf": 0.569,
+      "box": [
+       775,
+       1991,
+       925,
+       2029
+      ]
+     },
+     {
+      "text": "TEL-314",
+      "conf": 0.87,
+      "box": [
+       502,
+       2067,
+       664,
+       2104
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       707,
+       2061,
+       824,
+       2103
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       840,
+       2059,
+       893,
+       2099
+      ]
+     },
+     {
+      "text": "roaming",
+      "conf": 1.0,
+      "box": [
+       909,
+       2051,
+       1077,
+       2103
+      ]
+     },
+     {
+      "text": "UE",
+      "conf": 1.0,
+      "box": [
+       1088,
+       2054,
+       1141,
+       2094
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1257,
+       2049,
+       1357,
+       2094
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.985,
+      "box": [
+       1377,
+       2044,
+       1490,
+       2084
+      ]
+     },
+     {
+      "text": "115 ,00",
+      "conf": 0.779,
+      "box": [
+       1514,
+       2040,
+       1660,
+       2090
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1843,
+       2043,
+       1863,
+       2071
+      ]
+     },
+     {
+      "text": "115 ,00",
+      "conf": 0.731,
+      "box": [
+       1978,
+       2030,
+       2126,
+       2079
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       386,
+       2073,
+       413,
+       2106
+      ]
+     },
+     {
+      "text": "16/06/2024",
+      "conf": 1.0,
+      "box": [
+       380,
+       2120,
+       570,
+       2168
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.997,
+      "box": [
+       615,
+       2123,
+       710,
+       2156
+      ]
+     },
+     {
+      "text": "n .",
+      "conf": 0.139,
+      "box": [
+       725,
+       2132,
+       758,
+       2152
+      ]
+     },
+     {
+      "text": "BL926001",
+      "conf": 0.968,
+      "box": [
+       775,
+       2117,
+       925,
+       2154
+      ]
+     },
+     {
+      "text": "TEL-314",
+      "conf": 0.918,
+      "box": [
+       501,
+       2189,
+       665,
+       2231
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       706,
+       2184,
+       824,
+       2229
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       840,
+       2184,
+       891,
+       2224
+      ]
+     },
+     {
+      "text": "roaming",
+      "conf": 1.0,
+      "box": [
+       909,
+       2174,
+       1078,
+       2229
+      ]
+     },
+     {
+      "text": "UE",
+      "conf": 1.0,
+      "box": [
+       1088,
+       2179,
+       1141,
+       2219
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1257,
+       2174,
+       1357,
+       2216
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.983,
+      "box": [
+       1377,
+       2169,
+       1490,
+       2209
+      ]
+     },
+     {
+      "text": "115,00",
+      "conf": 0.999,
+      "box": [
+       1512,
+       2163,
+       1660,
+       2213
+      ]
+     },
+     {
+      "text": "115,00",
+      "conf": 0.717,
+      "box": [
+       1978,
+       2155,
+       2124,
+       2204
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.991,
+      "box": [
+       386,
+       2198,
+       413,
+       2229
+      ]
+     },
+     {
+      "text": "14/06/2024",
+      "conf": 1.0,
+      "box": [
+       381,
+       2248,
+       569,
+       2291
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.961,
+      "box": [
+       615,
+       2248,
+       710,
+       2281
+      ]
+     },
+     {
+      "text": "n,",
+      "conf": 0.277,
+      "box": [
+       725,
+       2257,
+       758,
+       2277
+      ]
+     },
+     {
+      "text": "BL761312",
+      "conf": 0.996,
+      "box": [
+       775,
+       2242,
+       925,
+       2280
+      ]
+     },
+     {
+      "text": "TEL-314",
+      "conf": 1.0,
+      "box": [
+       502,
+       2317,
+       664,
+       2355
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       706,
+       2309,
+       824,
+       2354
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       840,
+       2309,
+       893,
+       2349
+      ]
+     },
+     {
+      "text": "roaming",
+      "conf": 1.0,
+      "box": [
+       909,
+       2301,
+       1075,
+       2351
+      ]
+     },
+     {
+      "text": "UE",
+      "conf": 1.0,
+      "box": [
+       1088,
+       2304,
+       1141,
+       2344
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.999,
+      "box": [
+       1257,
+       2299,
+       1354,
+       2344
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.996,
+      "box": [
+       1376,
+       2293,
+       1490,
+       2338
+      ]
+     },
+     {
+      "text": "115 ,00",
+      "conf": 0.736,
+      "box": [
+       1515,
+       2294,
+       1659,
+       2339
+      ]
+     },
+     {
+      "text": "115 ,00",
+      "conf": 0.66,
+      "box": [
+       1979,
+       2283,
+       2123,
+       2328
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       386,
+       2323,
+       413,
+       2356
+      ]
+     },
+     {
+      "text": "13/06/2024",
+      "conf": 0.699,
+      "box": [
+       381,
+       2374,
+       568,
+       2414
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 1.0,
+      "box": [
+       613,
+       2370,
+       712,
+       2408
+      ]
+     },
+     {
+      "text": "0 .",
+      "conf": 0.311,
+      "box": [
+       725,
+       2382,
+       758,
+       2402
+      ]
+     },
+     {
+      "text": "BL376367",
+      "conf": 0.94,
+      "box": [
+       776,
+       2370,
+       924,
+       2400
+      ]
+     },
+     {
+      "text": "3,00",
+      "conf": 0.999,
+      "box": [
+       1257,
+       2424,
+       1354,
+       2469
+      ]
+     },
+     {
+      "text": "mese",
+      "conf": 1.0,
+      "box": [
+       1375,
+       2428,
+       1471,
+       2460
+      ]
+     },
+     {
+      "text": "240 ,00",
+      "conf": 0.801,
+      "box": [
+       1512,
+       2413,
+       1660,
+       2463
+      ]
+     },
+     {
+      "text": "720,00",
+      "conf": 1.0,
+      "box": [
+       1979,
+       2408,
+       2123,
+       2451
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.993,
+      "box": [
+       386,
+       2446,
+       413,
+       2481
+      ]
+     },
+     {
+      "text": "TEL-718",
+      "conf": 1.0,
+      "box": [
+       501,
+       2438,
+       665,
+       2481
+      ]
+     },
+     {
+      "text": "Collegamento",
+      "conf": 1.0,
+      "box": [
+       707,
+       2433,
+       985,
+       2483
+      ]
+     },
+     {
+      "text": "VPN",
+      "conf": 0.998,
+      "box": [
+       708,
+       2489,
+       784,
+       2526
+      ]
+     },
+     {
+      "text": "TEL-456",
+      "conf": 0.999,
+      "box": [
+       501,
+       2562,
+       667,
+       2606
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       706,
+       2557,
+       828,
+       2605
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       840,
+       2557,
+       893,
+       2599
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.972,
+      "box": [
+       1257,
+       2549,
+       1354,
+       2592
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.98,
+      "box": [
+       1377,
+       2544,
+       1490,
+       2584
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.887,
+      "box": [
+       1514,
+       2540,
+       1660,
+       2590
+      ]
+     },
+     {
+      "text": "165,00",
+      "conf": 0.988,
+      "box": [
+       1978,
+       2532,
+       2124,
+       2580
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 1.0,
+      "box": [
+       706,
+       2603,
+       960,
+       2652
+      ]
+     },
+     {
+      "text": "18/06/2024",
+      "conf": 1.0,
+      "box": [
+       381,
+       2670,
+       569,
+       2713
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 1.0,
+      "box": [
+       615,
+       2673,
+       710,
+       2705
+      ]
+     },
+     {
+      "text": "n .",
+      "conf": 0.414,
+      "box": [
+       724,
+       2678,
+       759,
+       2703
+      ]
+     },
+     {
+      "text": "BL531009",
+      "conf": 0.972,
+      "box": [
+       776,
+       2667,
+       924,
+       2700
+      ]
+     },
+     {
+      "text": "Conto:",
+      "conf": 0.42,
+      "box": [
+       1144,
+       2800,
+       1247,
+       2830
+      ]
+     },
+     {
+      "text": "N",
+      "conf": 0.927,
+      "box": [
+       1594,
+       2792,
+       1622,
+       2820
+      ]
+     },
+     {
+      "text": "IVA SVIZZERA:",
+      "conf": 0.724,
+      "box": [
+       1643,
+       2785,
+       1868,
+       2822
+      ]
+     },
+     {
+      "text": "P",
+      "conf": 0.379,
+      "box": [
+       1928,
+       2787,
+       1952,
+       2812
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.877,
+      "box": [
+       1972,
+       2785,
+       2025,
+       2815
+      ]
+     },
+     {
+      "text": "Telecom Bianchi",
+      "conf": 0.995,
+      "box": [
+       369,
+       2809,
+       602,
+       2847
+      ]
+     },
+     {
+      "text": "S.p.A.",
+      "conf": 0.707,
+      "box": [
+       615,
+       2816,
+       707,
+       2843
+      ]
+     },
+     {
+      "text": "Tel .",
+      "conf": 0.798,
+      "box": [
+       740,
+       2808,
+       806,
+       2838
+      ]
+     },
+     {
+      "text": "439",
+      "conf": 0.92,
+      "box": [
+       818,
+       2808,
+       869,
+       2835
+      ]
+     },
+     {
+      "text": "02*97728094",
+      "conf": 0.661,
+      "box": [
+       878,
+       2805,
+       1051,
+       2835
+      ]
+     },
+     {
+      "text": "CHE-130.686.112",
+      "conf": 0.971,
+      "box": [
+       1594,
+       2821,
+       1830,
+       2854
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.996,
+      "box": [
+       1839,
+       2821,
+       1893,
+       2848
+      ]
+     },
+     {
+      "text": "It17400050914",
+      "conf": 0.799,
+      "box": [
+       1926,
+       2813,
+       2134,
+       2850
+      ]
+     },
+     {
+      "text": "Via Milano,",
+      "conf": 0.936,
+      "box": [
+       369,
+       2845,
+       543,
+       2881
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 1.0,
+      "box": [
+       552,
+       2844,
+       603,
+       2874
+      ]
+     },
+     {
+      "text": "E-mail",
+      "conf": 0.986,
+      "box": [
+       739,
+       2839,
+       838,
+       2872
+      ]
+     },
+     {
+      "text": "1t37h9320287526839284227463",
+      "conf": 0.864,
+      "box": [
+       1142,
+       2824,
+       1566,
+       2866
+      ]
+     },
+     {
+      "text": "REA AY-645292",
+      "conf": 0.828,
+      "box": [
+       1928,
+       2850,
+       2132,
+       2880
+      ]
+     },
+     {
+      "text": "23900 Lecco",
+      "conf": 0.987,
+      "box": [
+       367,
+       2881,
+       543,
+       2911
+      ]
+     },
+     {
+      "text": "amministrazione@telecom-",
+      "conf": 0.983,
+      "box": [
+       738,
+       2865,
+       1113,
+       2907
+      ]
+     },
+     {
+      "text": "CODICE",
+      "conf": 0.896,
+      "box": [
+       1144,
+       2865,
+       1249,
+       2895
+      ]
+     },
+     {
+      "text": "BIC/SWIFT:",
+      "conf": 0.976,
+      "box": [
+       1261,
+       2863,
+       1431,
+       2893
+      ]
+     },
+     {
+      "text": "Sede legale:",
+      "conf": 0.904,
+      "box": [
+       1927,
+       2878,
+       2119,
+       2919
+      ]
+     },
+     {
+      "text": "bianchi.it",
+      "conf": 0.951,
+      "box": [
+       738,
+       2903,
+       904,
+       2939
+      ]
+     },
+     {
+      "text": "PLKLITNP",
+      "conf": 0.998,
+      "box": [
+       1144,
+       2897,
+       1273,
+       2927
+      ]
+     },
+     {
+      "text": "Lecco",
+      "conf": 0.969,
+      "box": [
+       1928,
+       2920,
+       2012,
+       2947
+      ]
+     },
+     {
+      "text": "Web",
+      "conf": 0.999,
+      "box": [
+       740,
+       2941,
+       793,
+       2971
+      ]
+     },
+     {
+      "text": "WMM .telecom -=",
+      "conf": 0.124,
+      "box": [
+       802,
+       2938,
+       989,
+       2968
+      ]
+     },
+     {
+      "text": "bianchi",
+      "conf": 1.0,
+      "box": [
+       738,
+       2970,
+       855,
+       3006
+      ]
+     },
+     {
+      "text": "it",
+      "conf": 0.997,
+      "box": [
+       862,
+       2972,
+       900,
+       2999
+      ]
+     },
+     {
+      "text": "sedi",
+      "conf": 0.999,
+      "box": [
+       995,
+       2426,
+       1092,
+       2472
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina 2 di 2",
+     "DESCRIZIONE QUANTITÀ UM P.U . ALIQUOTA TOTALE EUR",
+     "POS . ARTICOLO ARTICOLO EUR IVA",
+     "1,00 forf. 165 ,00 A 165 ,00",
+     "8 TEL-456 Costi di",
+     "attivazione",
+     "13/06/2024 Bolla n . BL477882",
+     "A 1 IVA 8 , 19",
+     "IMPONIBILE 169.010,00",
+     "IVA 8 ,19 DI 169.010 00 13.689 ,81",
+     "Termini di pagamento: 60 giorni netto",
+     "Distinti saluti",
+     "39 02 97728094 ConTO: N IVA SVIZZERA: P . IVA",
+     "Telecom Bianchi S.p.A . Tel It37h9320287526839284227463 CHE-130.686.112 IVA It17400050914",
+     "Via Milano , 150 E-mail BIC/SWIFT: REA AY-645292",
+     "23900 Lecco amministrazione@telecom- CODICE Sede legale:",
+     "bianchi.it PLKLITNP Lecco",
+     "Web WW .telecom-",
+     "bianchi it"
+    ],
+    "words": [
+     {
+      "text": "Pagina 2 di",
+      "conf": 0.982,
+      "box": [
+       1817,
+       239,
+       1991,
+       277
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       1999,
+       243,
+       2019,
+       268
+      ]
+     },
+     {
+      "text": "P.U .",
+      "conf": 0.288,
+      "box": [
+       1463,
+       374,
+       1554,
+       410
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 1.0,
+      "box": [
+       1576,
+       360,
+       1765,
+       414
+      ]
+     },
+     {
+      "text": "TOTALE",
+      "conf": 0.996,
+      "box": [
+       1783,
+       380,
+       1930,
+       428
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.999,
+      "box": [
+       1940,
+       381,
+       2016,
+       420
+      ]
+     },
+     {
+      "text": "DESCRIZIONE",
+      "conf": 0.741,
+      "box": [
+       624,
+       390,
+       879,
+       442
+      ]
+     },
+     {
+      "text": "QUANTITÀ",
+      "conf": 0.998,
+      "box": [
+       1071,
+       395,
+       1265,
+       458
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 0.98,
+      "box": [
+       1280,
+       404,
+       1336,
+       442
+      ]
+     },
+     {
+      "text": "EUR",
+      "conf": 0.999,
+      "box": [
+       1488,
+       421,
+       1564,
+       460
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.96,
+      "box": [
+       1691,
+       411,
+       1769,
+       455
+      ]
+     },
+     {
+      "text": "POS .",
+      "conf": 0.563,
+      "box": [
+       309,
+       436,
+       400,
+       472
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.999,
+      "box": [
+       422,
+       424,
+       611,
+       473
+      ]
+     },
+     {
+      "text": "ARTICOLO",
+      "conf": 0.999,
+      "box": [
+       626,
+       442,
+       816,
+       491
+      ]
+     },
+     {
+      "text": "1,00",
+      "conf": 0.998,
+      "box": [
+       1168,
+       504,
+       1266,
+       547
+      ]
+     },
+     {
+      "text": "forf.",
+      "conf": 0.994,
+      "box": [
+       1287,
+       495,
+       1399,
+       538
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.6,
+      "box": [
+       1425,
+       494,
+       1566,
+       537
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1744,
+       493,
+       1764,
+       518
+      ]
+     },
+     {
+      "text": "165 ,00",
+      "conf": 0.731,
+      "box": [
+       1877,
+       479,
+       2018,
+       522
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       312,
+       534,
+       339,
+       566
+      ]
+     },
+     {
+      "text": "TEL-456",
+      "conf": 1.0,
+      "box": [
+       425,
+       523,
+       588,
+       567
+      ]
+     },
+     {
+      "text": "Costi",
+      "conf": 1.0,
+      "box": [
+       628,
+       519,
+       744,
+       559
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       761,
+       516,
+       809,
+       557
+      ]
+     },
+     {
+      "text": "attivazione",
+      "conf": 1.0,
+      "box": [
+       629,
+       562,
+       881,
+       611
+      ]
+     },
+     {
+      "text": "13/06/2024",
+      "conf": 0.813,
+      "box": [
+       313,
+       633,
+       498,
+       673
+      ]
+     },
+     {
+      "text": "Bolla",
+      "conf": 0.718,
+      "box": [
+       542,
+       629,
+       636,
+       661
+      ]
+     },
+     {
+      "text": "n .",
+      "conf": 0.18,
+      "box": [
+       650,
+       638,
+       682,
+       657
+      ]
+     },
+     {
+      "text": "BL477882",
+      "conf": 0.999,
+      "box": [
+       699,
+       624,
+       846,
+       656
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.972,
+      "box": [
+       302,
+       719,
+       329,
+       748
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.14,
+      "box": [
+       338,
+       725,
+       360,
+       742
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.998,
+      "box": [
+       370,
+       714,
+       429,
+       746
+      ]
+     },
+     {
+      "text": "8 , 19",
+      "conf": 0.372,
+      "box": [
+       442,
+       714,
+       519,
+       746
+      ]
+     },
+     {
+      "text": "IMPONIBILE",
+      "conf": 0.847,
+      "box": [
+       1269,
+       754,
+       1503,
+       804
+      ]
+     },
+     {
+      "text": "169.010,00",
+      "conf": 0.997,
+      "box": [
+       1814,
+       740,
+       2047,
+       788
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.856,
+      "box": [
+       1271,
+       825,
+       1350,
+       869
+      ]
+     },
+     {
+      "text": "8 ,19",
+      "conf": 0.5,
+      "box": [
+       1363,
+       823,
+       1461,
+       867
+      ]
+     },
+     {
+      "text": "DI",
+      "conf": 1.0,
+      "box": [
+       1473,
+       821,
+       1524,
+       859
+      ]
+     },
+     {
+      "text": "169.010",
+      "conf": 0.999,
+      "box": [
+       1539,
+       814,
+       1707,
+       858
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.995,
+      "box": [
+       1715,
+       813,
+       1768,
+       854
+      ]
+     },
+     {
+      "text": "13.689 ,81",
+      "conf": 0.776,
+      "box": [
+       1840,
+       806,
+       2046,
+       849
+      ]
+     },
+     {
+      "text": "Termini",
+      "conf": 1.0,
+      "box": [
+       304,
+       962,
+       469,
+       1014
+      ]
+     },
+     {
+      "text": "di",
+      "conf": 1.0,
+      "box": [
+       484,
+       966,
+       532,
+       1004
+      ]
+     },
+     {
+      "text": "pagamento:",
+      "conf": 0.922,
+      "box": [
+       545,
+       955,
+       778,
+       1015
+      ]
+     },
+     {
+      "text": "60",
+      "conf": 1.0,
+      "box": [
+       791,
+       956,
+       844,
+       997
+      ]
+     },
+     {
+      "text": "netto",
+      "conf": 1.0,
+      "box": [
+       1010,
+       947,
+       1132,
+       991
+      ]
+     },
+     {
+      "text": "Distinti",
+      "conf": 1.0,
+      "box": [
+       307,
+       1049,
+       494,
+       1101
+      ]
+     },
+     {
+      "text": "saluti",
+      "conf": 1.0,
+      "box": [
+       506,
+       1046,
+       647,
+       1094
+      ]
+     },
+     {
+      "text": "N",
+      "conf": 0.97,
+      "box": [
+       1586,
+       2735,
+       1615,
+       2761
+      ]
+     },
+     {
+      "text": "IVA SVIZZERA:",
+      "conf": 0.912,
+      "box": [
+       1637,
+       2725,
+       1864,
+       2762
+      ]
+     },
+     {
+      "text": "P .",
+      "conf": 0.794,
+      "box": [
+       1926,
+       2727,
+       1960,
+       2754
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.999,
+      "box": [
+       1971,
+       2725,
+       2022,
+       2751
+      ]
+     },
+     {
+      "text": "Telecom Bianchi",
+      "conf": 0.995,
+      "box": [
+       346,
+       2756,
+       584,
+       2795
+      ]
+     },
+     {
+      "text": "S.p.A .",
+      "conf": 0.558,
+      "box": [
+       594,
+       2757,
+       691,
+       2789
+      ]
+     },
+     {
+      "text": "Tel",
+      "conf": 0.999,
+      "box": [
+       724,
+       2755,
+       781,
+       2784
+      ]
+     },
+     {
+      "text": "39 02 97728094",
+      "conf": 0.685,
+      "box": [
+       816,
+       2745,
+       1040,
+       2782
+      ]
+     },
+     {
+      "text": "ConTO:",
+      "conf": 0.282,
+      "box": [
+       1130,
+       2740,
+       1239,
+       2776
+      ]
+     },
+     {
+      "text": "CHE-130.686.112 IVA",
+      "conf": 0.915,
+      "box": [
+       1587,
+       2759,
+       1891,
+       2798
+      ]
+     },
+     {
+      "text": "It17400050914",
+      "conf": 0.715,
+      "box": [
+       1924,
+       2751,
+       2134,
+       2790
+      ]
+     },
+     {
+      "text": "Via Milano ,",
+      "conf": 0.694,
+      "box": [
+       350,
+       2794,
+       524,
+       2827
+      ]
+     },
+     {
+      "text": "150",
+      "conf": 1.0,
+      "box": [
+       534,
+       2792,
+       586,
+       2821
+      ]
+     },
+     {
+      "text": "E-mail",
+      "conf": 0.885,
+      "box": [
+       724,
+       2787,
+       823,
+       2816
+      ]
+     },
+     {
+      "text": "It37h9320287526839284227463",
+      "conf": 0.768,
+      "box": [
+       1132,
+       2767,
+       1559,
+       2809
+      ]
+     },
+     {
+      "text": "REA AY-645292",
+      "conf": 0.906,
+      "box": [
+       1925,
+       2786,
+       2135,
+       2822
+      ]
+     },
+     {
+      "text": "23900 Lecco",
+      "conf": 0.708,
+      "box": [
+       348,
+       2828,
+       527,
+       2864
+      ]
+     },
+     {
+      "text": "amministrazione@telecom-",
+      "conf": 0.999,
+      "box": [
+       725,
+       2812,
+       1102,
+       2854
+      ]
+     },
+     {
+      "text": "CODICE",
+      "conf": 0.983,
+      "box": [
+       1134,
+       2810,
+       1243,
+       2841
+      ]
+     },
+     {
+      "text": "BIC/SWIFT:",
+      "conf": 0.992,
+      "box": [
+       1253,
+       2802,
+       1427,
+       2840
+      ]
+     },
+     {
+      "text": "Sede legale:",
+      "conf": 0.963,
+      "box": [
+       1927,
+       2820,
+       2119,
+       2859
+      ]
+     },
+     {
+      "text": "bianchi.it",
+      "conf": 0.963,
+      "box": [
+       725,
+       2851,
+       889,
+       2888
+      ]
+     },
+     {
+      "text": "PLKLITNP",
+      "conf": 0.997,
+      "box": [
+       1135,
+       2841,
+       1267,
+       2877
+      ]
+     },
+     {
+      "text": "Lecco",
+      "conf": 0.995,
+      "box": [
+       1931,
+       2862,
+       2015,
+       2889
+      ]
+     },
+     {
+      "text": "Web",
+      "conf": 0.866,
+      "box": [
+       727,
+       2890,
+       781,
+       2919
+      ]
+     },
+     {
+      "text": "WW .telecom-",
+      "conf": 0.466,
+      "box": [
+       789,
+       2887,
+       981,
+       2919
+      ]
+     },
+     {
+      "text": "bianchi",
+      "conf": 1.0,
+      "box": [
+       729,
+       2922,
+       843,
+       2954
+      ]
+     },
+     {
+      "text": "it",
+      "conf": 0.997,
+      "box": [
+       852,
+       2922,
+       891,
+       2951
+      ]
+     },
+     {
+      "text": "giorni",
+      "conf": 1.0,
+      "box": [
+       853,
+       941,
+       996,
+       1003
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

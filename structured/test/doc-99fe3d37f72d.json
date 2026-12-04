@@ -1,0 +1,4965 @@
+{
+ "document": {
+  "id": "doc-99fe3d37f72d",
+  "file": "doc-99fe3d37f72d.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2569,
+     "height": 3426,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2543,
+     "height": 3391,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2442,
+     "height": 3257,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0oo22",
+  "issue_date": "2026-04-01",
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Lee Precision Ltd",
+  "address": {
+   "street": "Castle Street 86",
+   "postal_code": null,
+   "city": null,
+   "country": "IE"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-147.011.230",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "CER-341",
+   "description": "Natural gas 3, 250 . 0.10",
+   "quantity": "00",
+   "unit": "kWh",
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "341.25",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-427864",
+     "date": "2026-03-28"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Natural gas CeR-341 156 , 000 . 0 . 10",
+   "quantity": "00",
+   "unit": "kWh",
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "380.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-811795",
+     "date": "2026-03-26"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Natural gas 210,",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "500.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-873887",
+     "date": "2026-03-24"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Cer 341 Natural gas 210, 500 . 0.105",
+   "quantity": "00",
+   "unit": "kwh",
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "102.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-531042",
+     "date": "2026-03-23"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Green electricity guarantee of origin Cer-492 1, 840 . 0 .00925",
+   "quantity": "00",
+   "unit": "kWh",
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "17.02",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-507663",
+     "date": "2026-03-28"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Green electricity guarantee of origin Cer 492 48 , 250",
+   "quantity": "00",
+   "unit": "kwh",
+   "unit_price": "0.00925",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "446.31",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-224596",
+     "date": "2026-03-29"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Green electricity guarantee of origin Cer-492 48 Lee Precision Ltd Telephone +353 (0)13 298 4515 Cork Tl2 p928 Website wwwlee-precisionie Company No 555124 Registered offico Cork Directors: N Hughes",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "250.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "446.31",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-779974",
+     "date": "2026-03-22"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CER 492",
+   "description": "Green electricity guarantee of origin 5, 600 0 .00925 8 . 1*",
+   "quantity": "00",
+   "unit": "kwh",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "51.80",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-908133",
+     "date": "2026-03-17"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CER-381",
+   "description": "Drinking water 410 . 2.05",
+   "quantity": "00",
+   "unit": "m",
+   "unit_price": "2.68",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "840.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-952268",
+     "date": "2026-03-28"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Meter base fee 1.00 mo. Cer-967",
+   "quantity": "18.00",
+   "unit": null,
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "18.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS339407",
+     "date": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CER-967",
+   "description": "Meter base fee 3.00 mo: 18",
+   "quantity": "00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "54.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-963506",
+     "date": "2026-03-29"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Meter base fee 1.00 mo 18 CeR-967",
+   "quantity": "00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "18.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-588259",
+     "date": "2026-03-26"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CER-803",
+   "description": "Energy. peak tariff 156, 000 . 0",
+   "quantity": "00",
+   "unit": "kwh",
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "31200.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-724697",
+     "date": "2026-03-29"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Energy. peak tariff 210, 500 0 . 2 Cer-803",
+   "quantity": "00",
+   "unit": "kwh",
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "42100.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS478309",
+     "date": "2026-03-19"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Energy. peak tariff 64 , 0 . 2 Cer-803",
+   "quantity": "100.00",
+   "unit": "kWh",
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "12820.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS351637",
+     "date": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Energy peak tariff 36 , 800 . 0 Cer 803",
+   "quantity": "00",
+   "unit": "kWh",
+   "unit_price": "8.18",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "360.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-899615",
+     "date": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": "CER-313",
+   "description": "District heating 1,840",
+   "quantity": "00",
+   "unit": "kWh",
+   "unit_price": "0.175",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "322.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "1S-272102",
+     "date": "2026-03-21"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "District heating 64 , 100 Cer 313",
+   "quantity": "00",
+   "unit": "kWh",
+   "unit_price": "0.175",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "11217.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS-101627",
+     "date": "2026-03-26"
+    }
+   ]
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "District heating 156, 000 . 00 kw Cer 313",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "0.175",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "27300.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "194297.19",
+   "tax_amount": "738.07"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "840.50",
+   "tax_amount": "21.85"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "137.69",
+  "total_including_tax": "137.69",
+  "amount_paid": null,
+  "amount_due": "897.61"
+ },
+ "payment": {
+  "terms": null,
+  "iban": null,
+  "bic": "KSXYGRQU",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-348415",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-427864",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-811795",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +353 (0)13 298 4515",
+   "page": 1,
+   "bbox": [
+    1757,
+    556,
+    2155,
+    599
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    410,
+    1430,
+    684,
+    1473
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Please find below our invoice for the following:",
+   "page": 1,
+   "bbox": [
+    408,
+    1498,
+    1061,
+    1560
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Your contactL Flynn Dispatch note LS-348415",
+   "page": 1,
+   "bbox": [
+    410,
+    1571,
+    1031,
+    1616
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telephone +353 (0)13 288 4515",
+   "page": 2,
+   "bbox": [
+    774,
+    2793,
+    1136,
+    2824
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 3,
+   "bbox": [
+    267,
+    449,
+    687,
+    510
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telephone 4353 (0)13 298 4515",
+   "page": 3,
+   "bbox": [
+    820,
+    2700,
+    1173,
+    2743
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Email finance@lee-precisionie"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.18 = 0.00, the line shows 341.25",
+    "candidates": [
+     "341.25",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[1].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.18 = 0.00, the line shows 380.00",
+    "candidates": [
+     "380.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[3].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.19 = 0.00, the line shows 102.50",
+    "candidates": [
+     "102.50",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[4].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.18 = 0.00, the line shows 17.02",
+    "candidates": [
+     "17.02",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[5].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 0.00925 = 0.00, the line shows 446.31",
+    "candidates": [
+     "446.31",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[8].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 2.68 = 0.00, the line shows 840.50",
+    "candidates": [
+     "840.50",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[9].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "18.00 x 8.18 = 147.24, the line shows 18.00",
+    "candidates": [
+     "18.00",
+     "147.24"
+    ]
+   },
+   {
+    "field": "line_items[10].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.19 = 0.00, the line shows 54.00",
+    "candidates": [
+     "54.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[11].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.19 = 0.00, the line shows 18.00",
+    "candidates": [
+     "18.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[12].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.18 = 0.00, the line shows 31200.00",
+    "candidates": [
+     "31200.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[13].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.18 = 0.00, the line shows 42100.00",
+    "candidates": [
+     "42100.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[14].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "100.00 x 8.18 = 818.00, the line shows 12820.00",
+    "candidates": [
+     "12820.00",
+     "818.00"
+    ]
+   },
+   {
+    "field": "line_items[15].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 8.18 = 0.00, the line shows 360.00",
+    "candidates": [
+     "360.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[16].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 0.175 = 0.00, the line shows 322.00",
+    "candidates": [
+     "322.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[17].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "00 x 0.175 = 0.00, the line shows 11217.50",
+    "candidates": [
+     "11217.50",
+     "0.00"
+    ]
+   },
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "8.10% of 194297.19 is 15738.07, the invoice shows 738.07",
+    "candidates": [
+     "738.07",
+     "15738.07"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 759.92, the tax total shows 137.69",
+    "candidates": [
+     "137.69",
+     "759.92"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    421,
+    832,
+    733,
+    873
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    420,
+    877,
+    717,
+    918
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.925,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    419,
+    916,
+    610,
+    953
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.965,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    421,
+    959,
+    631,
+    992
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.724,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    421,
+    959,
+    631,
+    992
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.724,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    421,
+    959,
+    631,
+    992
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.724,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    412,
+    1296,
+    558,
+    1368
+   ],
+   "raw_text": "Invoice # 0oo22",
+   "normalized_value": "0oo22",
+   "confidence": 0.295,
+   "extraction_method": "label_value ('invoice #')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    627,
+    1297,
+    836,
+    1372
+   ],
+   "raw_text": "Date of issue 01/04/2026",
+   "normalized_value": "2026-04-01",
+   "confidence": 0.878,
+   "extraction_method": "label_value:date_dmy ('date of issue')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    410,
+    1571,
+    1031,
+    1616
+   ],
+   "raw_text": "LS-348415",
+   "normalized_value": "LS-348415",
+   "confidence": 0.779,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    420,
+    1801,
+    854,
+    1839
+   ],
+   "raw_text": "LS-427864",
+   "normalized_value": "LS-427864",
+   "confidence": 0.46,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    416,
+    1941,
+    841,
+    1981
+   ],
+   "raw_text": "LS-811795",
+   "normalized_value": "LS-811795",
+   "confidence": 0.675,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1184,
+    555,
+    1535,
+    603
+   ],
+   "raw_text": "Lee Precision Ltd",
+   "normalized_value": "Lee Precision Ltd",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1183,
+    607,
+    1396,
+    644
+   ],
+   "raw_text": "86 Castle Street",
+   "normalized_value": "Castle Street 86",
+   "confidence": 0.985,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "IE",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1359,
+    2794,
+    1661,
+    2833
+   ],
+   "raw_text": "CHE-147011230",
+   "normalized_value": "CHE-147.011.230",
+   "confidence": 0.398,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    420,
+    1801,
+    854,
+    1839
+   ],
+   "raw_text": "28/03/2026 - Dispatch note LS-427864",
+   "normalized_value": {
+    "number": "LS-427864",
+    "date": "2026-03-28"
+   },
+   "confidence": 0.46,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    416,
+    1941,
+    841,
+    1981
+   ],
+   "raw_text": "26/03/2026 - Dispatch note LS-811795",
+   "normalized_value": {
+    "number": "LS-811795",
+    "date": "2026-03-26"
+   },
+   "confidence": 0.675,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    414,
+    2082,
+    849,
+    2123
+   ],
+   "raw_text": "24/03/2026 - Dispatch note LS-873887",
+   "normalized_value": {
+    "number": "LS-873887",
+    "date": "2026-03-24"
+   },
+   "confidence": 0.823,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    413,
+    2224,
+    843,
+    2265
+   ],
+   "raw_text": "23/03/2026 - Dispatch note LS-531042",
+   "normalized_value": {
+    "number": "LS-531042",
+    "date": "2026-03-23"
+   },
+   "confidence": 0.928,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[4].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    411,
+    2366,
+    843,
+    2405
+   ],
+   "raw_text": "28/03/2026 - Dispatch note LS-507663",
+   "normalized_value": {
+    "number": "LS-507663",
+    "date": "2026-03-28"
+   },
+   "confidence": 0.383,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[5].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    409,
+    2505,
+    843,
+    2546
+   ],
+   "raw_text": "29/03/2026 - Dispatch note LS-224596",
+   "normalized_value": {
+    "number": "LS-224596",
+    "date": "2026-03-29"
+   },
+   "confidence": 0.586,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[6].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    406,
+    2645,
+    832,
+    2687
+   ],
+   "raw_text": "22/03/2026 - Dispatch note LS-779974",
+   "normalized_value": {
+    "number": "LS-779974",
+    "date": "2026-03-22"
+   },
+   "confidence": 0.761,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[7].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    399,
+    638,
+    843,
+    676
+   ],
+   "raw_text": "17/03/2026 . Dispatch note LS-908133",
+   "normalized_value": {
+    "number": "LS-908133",
+    "date": "2026-03-17"
+   },
+   "confidence": 0.581,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[8].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    399,
+    786,
+    853,
+    823
+   ],
+   "raw_text": "28/03/2026 . Dispatch note LS-952268",
+   "normalized_value": {
+    "number": "LS-952268",
+    "date": "2026-03-28"
+   },
+   "confidence": 0.55,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[9].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    398,
+    936,
+    847,
+    969
+   ],
+   "raw_text": "20/03/2026 - Dispatch note LS 339407",
+   "normalized_value": {
+    "number": "LS339407",
+    "date": "2026-03-20"
+   },
+   "confidence": 0.543,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[10].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    398,
+    1084,
+    847,
+    1117
+   ],
+   "raw_text": "29/03/2026 - Dispatch note LS-963506",
+   "normalized_value": {
+    "number": "LS-963506",
+    "date": "2026-03-29"
+   },
+   "confidence": 0.558,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[11].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    394,
+    1229,
+    845,
+    1266
+   ],
+   "raw_text": "26/03/2026 - Dispatch note LS-588259",
+   "normalized_value": {
+    "number": "LS-588259",
+    "date": "2026-03-26"
+   },
+   "confidence": 0.794,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[12].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    392,
+    1376,
+    836,
+    1409
+   ],
+   "raw_text": "29/03/2026 . Dispatch note LS-724697",
+   "normalized_value": {
+    "number": "LS-724697",
+    "date": "2026-03-29"
+   },
+   "confidence": 0.489,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[13].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    390,
+    1521,
+    831,
+    1554
+   ],
+   "raw_text": "19/03/2026 - Dispatch note LS 478309",
+   "normalized_value": {
+    "number": "LS478309",
+    "date": "2026-03-19"
+   },
+   "confidence": 0.514,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[14].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    390,
+    1669,
+    828,
+    1702
+   ],
+   "raw_text": "20/03/2026 - Dispatch note LS 351637",
+   "normalized_value": {
+    "number": "LS351637",
+    "date": "2026-03-20"
+   },
+   "confidence": 0.551,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[15].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    387,
+    1815,
+    831,
+    1848
+   ],
+   "raw_text": "20/03/2026 - Dispatch note LS-899615",
+   "normalized_value": {
+    "number": "LS-899615",
+    "date": "2026-03-20"
+   },
+   "confidence": 0.801,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[16].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    384,
+    1961,
+    818,
+    1994
+   ],
+   "raw_text": "21/03/2026 - Dispatch note 1S-272102",
+   "normalized_value": {
+    "number": "1S-272102",
+    "date": "2026-03-21"
+   },
+   "confidence": 0.43,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[17].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    382,
+    2104,
+    815,
+    2137
+   ],
+   "raw_text": "26/03/2026 ` Dispatch note LS-101627",
+   "normalized_value": {
+    "number": "LS-101627",
+    "date": "2026-03-26"
+   },
+   "confidence": 0.69,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    421,
+    1718,
+    2152,
+    1786
+   ],
+   "raw_text": "CER-341 Natural gas 3, 250 . 00 kWh 0.105 8 . 18 341 .25",
+   "normalized_value": "00",
+   "confidence": 0.529,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    421,
+    1718,
+    2152,
+    1786
+   ],
+   "raw_text": "CER-341 Natural gas 3, 250 . 00 kWh 0.105 8 . 18 341 .25",
+   "normalized_value": "8.18",
+   "confidence": 0.529,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    421,
+    1718,
+    2152,
+    1786
+   ],
+   "raw_text": "CER-341 Natural gas 3, 250 . 00 kWh 0.105 8 . 18 341 .25",
+   "normalized_value": "341.25",
+   "confidence": 0.529,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    421,
+    1718,
+    2152,
+    1786
+   ],
+   "raw_text": "CER-341 Natural gas 3, 250 . 00 kWh 0.105 8 . 18 341 .25",
+   "normalized_value": "Natural gas 3, 250 . 0.10",
+   "confidence": 0.529,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    419,
+    1857,
+    2147,
+    1930
+   ],
+   "raw_text": "Natural gas CeR-341 156 , 000 . 00 kWh 0 . 105 8 . 18 16, 380 .00",
+   "normalized_value": "00",
+   "confidence": 0.305,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    419,
+    1857,
+    2147,
+    1930
+   ],
+   "raw_text": "Natural gas CeR-341 156 , 000 . 00 kWh 0 . 105 8 . 18 16, 380 .00",
+   "normalized_value": "8.18",
+   "confidence": 0.305,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    419,
+    1857,
+    2147,
+    1930
+   ],
+   "raw_text": "Natural gas CeR-341 156 , 000 . 00 kWh 0 . 105 8 . 18 16, 380 .00",
+   "normalized_value": "380.00",
+   "confidence": 0.305,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    419,
+    1857,
+    2147,
+    1930
+   ],
+   "raw_text": "Natural gas CeR-341 156 , 000 . 00 kWh 0 . 105 8 . 18 16, 380 .00",
+   "normalized_value": "Natural gas CeR-341 156 , 000 . 0 . 10",
+   "confidence": 0.305,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    414,
+    1999,
+    2141,
+    2072
+   ],
+   "raw_text": "Natural gas 210, 500 .00 kwh 0 .105 8 . 1* 22, 102 50",
+   "normalized_value": "500.00",
+   "confidence": 0.263,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    414,
+    1999,
+    2141,
+    2072
+   ],
+   "raw_text": "Natural gas 210, 500 .00 kwh 0 .105 8 . 1* 22, 102 50",
+   "normalized_value": "Natural gas 210,",
+   "confidence": 0.263,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].quantity",
+   "page": 1,
+   "bbox": [
+    415,
+    2144,
+    2139,
+    2215
+   ],
+   "raw_text": "Cer 341 Natural gas 210, 500 .00 kwh 0.105 8 . 19 22, 102.50",
+   "normalized_value": "00",
+   "confidence": 0.608,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    415,
+    2144,
+    2139,
+    2215
+   ],
+   "raw_text": "Cer 341 Natural gas 210, 500 .00 kwh 0.105 8 . 19 22, 102.50",
+   "normalized_value": "8.19",
+   "confidence": 0.608,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    415,
+    2144,
+    2139,
+    2215
+   ],
+   "raw_text": "Cer 341 Natural gas 210, 500 .00 kwh 0.105 8 . 19 22, 102.50",
+   "normalized_value": "102.50",
+   "confidence": 0.608,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    415,
+    2144,
+    2139,
+    2215
+   ],
+   "raw_text": "Cer 341 Natural gas 210, 500 .00 kwh 0.105 8 . 19 22, 102.50",
+   "normalized_value": "Cer 341 Natural gas 210, 500 . 0.105",
+   "confidence": 0.608,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    412,
+    2280,
+    2134,
+    2357
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer-492 1, 840 .00 kWh 0 .00925 8 . 18 17.02",
+   "normalized_value": "00",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    412,
+    2280,
+    2134,
+    2357
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer-492 1, 840 .00 kWh 0 .00925 8 . 18 17.02",
+   "normalized_value": "8.18",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    412,
+    2280,
+    2134,
+    2357
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer-492 1, 840 .00 kWh 0 .00925 8 . 18 17.02",
+   "normalized_value": "17.02",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    412,
+    2280,
+    2134,
+    2357
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer-492 1, 840 .00 kWh 0 .00925 8 . 18 17.02",
+   "normalized_value": "Green electricity guarantee of origin Cer-492 1, 840 . 0 .00925",
+   "confidence": 0.386,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].quantity",
+   "page": 1,
+   "bbox": [
+    408,
+    2420,
+    2128,
+    2498
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer 492 48 , 250 .00 kwh 0.00925 8 . 1* 446 .31",
+   "normalized_value": "00",
+   "confidence": 0.517,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].unit_price",
+   "page": 1,
+   "bbox": [
+    408,
+    2420,
+    2128,
+    2498
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer 492 48 , 250 .00 kwh 0.00925 8 . 1* 446 .31",
+   "normalized_value": "0.00925",
+   "confidence": 0.517,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].net_amount",
+   "page": 1,
+   "bbox": [
+    408,
+    2420,
+    2128,
+    2498
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer 492 48 , 250 .00 kwh 0.00925 8 . 1* 446 .31",
+   "normalized_value": "446.31",
+   "confidence": 0.517,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[5].description",
+   "page": 1,
+   "bbox": [
+    408,
+    2420,
+    2128,
+    2498
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer 492 48 , 250 .00 kwh 0.00925 8 . 1* 446 .31",
+   "normalized_value": "Green electricity guarantee of origin Cer 492 48 , 250",
+   "confidence": 0.517,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].unit_price",
+   "page": 1,
+   "bbox": [
+    407,
+    2558,
+    2123,
+    2640
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer-492 48 , 250 . 00 kWh 0 .00925 8 . 1% 446 . 31",
+   "normalized_value": "250.00",
+   "confidence": 0.373,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].net_amount",
+   "page": 1,
+   "bbox": [
+    407,
+    2558,
+    2123,
+    2640
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer-492 48 , 250 . 00 kWh 0 .00925 8 . 1% 446 . 31",
+   "normalized_value": "446.31",
+   "confidence": 0.373,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[6].description",
+   "page": 1,
+   "bbox": [
+    407,
+    2558,
+    2123,
+    2640
+   ],
+   "raw_text": "Green electricity guarantee of origin Cer-492 48 , 250 . 00 kWh 0 .00925 8 . 1% 446 . 31",
+   "normalized_value": "Green electricity guarantee of origin Cer-492 48 Lee Precision Ltd Telephone +353 (0)13 298 4515 Cork Tl2 p928 Website wwwlee-precisionie Company No 555124 Registered offico Cork Directors: N Hughes",
+   "confidence": 0.373,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].quantity",
+   "page": 2,
+   "bbox": [
+    401,
+    544,
+    2172,
+    606
+   ],
+   "raw_text": "Green electricity guarantee of origin 5, 600 00 kwh 0 .00925 8 . 1* 51 .80",
+   "normalized_value": "00",
+   "confidence": 0.393,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].net_amount",
+   "page": 2,
+   "bbox": [
+    401,
+    544,
+    2172,
+    606
+   ],
+   "raw_text": "Green electricity guarantee of origin 5, 600 00 kwh 0 .00925 8 . 1* 51 .80",
+   "normalized_value": "51.80",
+   "confidence": 0.393,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[7].description",
+   "page": 2,
+   "bbox": [
+    401,
+    544,
+    2172,
+    606
+   ],
+   "raw_text": "Green electricity guarantee of origin 5, 600 00 kwh 0 .00925 8 . 1* 51 .80",
+   "normalized_value": "Green electricity guarantee of origin 5, 600 0 .00925 8 . 1*",
+   "confidence": 0.393,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].quantity",
+   "page": 2,
+   "bbox": [
+    399,
+    694,
+    2169,
+    751
+   ],
+   "raw_text": "Drinking water 410 .00 m 2.05 2 . 68 840 .50",
+   "normalized_value": "00",
+   "confidence": 0.558,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].unit_price",
+   "page": 2,
+   "bbox": [
+    399,
+    694,
+    2169,
+    751
+   ],
+   "raw_text": "Drinking water 410 .00 m 2.05 2 . 68 840 .50",
+   "normalized_value": "2.68",
+   "confidence": 0.558,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].net_amount",
+   "page": 2,
+   "bbox": [
+    399,
+    694,
+    2169,
+    751
+   ],
+   "raw_text": "Drinking water 410 .00 m 2.05 2 . 68 840 .50",
+   "normalized_value": "840.50",
+   "confidence": 0.558,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[8].description",
+   "page": 2,
+   "bbox": [
+    399,
+    694,
+    2169,
+    751
+   ],
+   "raw_text": "Drinking water 410 .00 m 2.05 2 . 68 840 .50",
+   "normalized_value": "Drinking water 410 . 2.05",
+   "confidence": 0.558,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].quantity",
+   "page": 2,
+   "bbox": [
+    403,
+    851,
+    2168,
+    901
+   ],
+   "raw_text": "Meter base fee 1.00 mo. 18.00 8 . 18 18.00",
+   "normalized_value": "18.00",
+   "confidence": 0.436,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].unit_price",
+   "page": 2,
+   "bbox": [
+    403,
+    851,
+    2168,
+    901
+   ],
+   "raw_text": "Meter base fee 1.00 mo. 18.00 8 . 18 18.00",
+   "normalized_value": "8.18",
+   "confidence": 0.436,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].net_amount",
+   "page": 2,
+   "bbox": [
+    403,
+    851,
+    2168,
+    901
+   ],
+   "raw_text": "Meter base fee 1.00 mo. 18.00 8 . 18 18.00",
+   "normalized_value": "18.00",
+   "confidence": 0.436,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[9].description",
+   "page": 2,
+   "bbox": [
+    403,
+    851,
+    2168,
+    901
+   ],
+   "raw_text": "Meter base fee 1.00 mo. 18.00 8 . 18 18.00",
+   "normalized_value": "Meter base fee 1.00 mo. Cer-967",
+   "confidence": 0.436,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].quantity",
+   "page": 2,
+   "bbox": [
+    398,
+    994,
+    2161,
+    1043
+   ],
+   "raw_text": "Meter base fee 3.00 mo: 18 .00 8 . 19 54 .00",
+   "normalized_value": "00",
+   "confidence": 0.374,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].unit_price",
+   "page": 2,
+   "bbox": [
+    398,
+    994,
+    2161,
+    1043
+   ],
+   "raw_text": "Meter base fee 3.00 mo: 18 .00 8 . 19 54 .00",
+   "normalized_value": "8.19",
+   "confidence": 0.374,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].net_amount",
+   "page": 2,
+   "bbox": [
+    398,
+    994,
+    2161,
+    1043
+   ],
+   "raw_text": "Meter base fee 3.00 mo: 18 .00 8 . 19 54 .00",
+   "normalized_value": "54.00",
+   "confidence": 0.374,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[10].description",
+   "page": 2,
+   "bbox": [
+    398,
+    994,
+    2161,
+    1043
+   ],
+   "raw_text": "Meter base fee 3.00 mo: 18 .00 8 . 19 54 .00",
+   "normalized_value": "Meter base fee 3.00 mo: 18",
+   "confidence": 0.374,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].quantity",
+   "page": 2,
+   "bbox": [
+    398,
+    1143,
+    2159,
+    1189
+   ],
+   "raw_text": "Meter base fee 1.00 mo 18 .00 8 . 19 18.00",
+   "normalized_value": "00",
+   "confidence": 0.482,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].unit_price",
+   "page": 2,
+   "bbox": [
+    398,
+    1143,
+    2159,
+    1189
+   ],
+   "raw_text": "Meter base fee 1.00 mo 18 .00 8 . 19 18.00",
+   "normalized_value": "8.19",
+   "confidence": 0.482,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].net_amount",
+   "page": 2,
+   "bbox": [
+    398,
+    1143,
+    2159,
+    1189
+   ],
+   "raw_text": "Meter base fee 1.00 mo 18 .00 8 . 19 18.00",
+   "normalized_value": "18.00",
+   "confidence": 0.482,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[11].description",
+   "page": 2,
+   "bbox": [
+    398,
+    1143,
+    2159,
+    1189
+   ],
+   "raw_text": "Meter base fee 1.00 mo 18 .00 8 . 19 18.00",
+   "normalized_value": "Meter base fee 1.00 mo 18 CeR-967",
+   "confidence": 0.482,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].quantity",
+   "page": 2,
+   "bbox": [
+    392,
+    1288,
+    2157,
+    1339
+   ],
+   "raw_text": "Energy. peak tariff 156, 000 . 00 kwh 0 . 20 8 . 18 31,200.00",
+   "normalized_value": "00",
+   "confidence": 0.325,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].unit_price",
+   "page": 2,
+   "bbox": [
+    392,
+    1288,
+    2157,
+    1339
+   ],
+   "raw_text": "Energy. peak tariff 156, 000 . 00 kwh 0 . 20 8 . 18 31,200.00",
+   "normalized_value": "8.18",
+   "confidence": 0.325,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].net_amount",
+   "page": 2,
+   "bbox": [
+    392,
+    1288,
+    2157,
+    1339
+   ],
+   "raw_text": "Energy. peak tariff 156, 000 . 00 kwh 0 . 20 8 . 18 31,200.00",
+   "normalized_value": "31200.00",
+   "confidence": 0.325,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[12].description",
+   "page": 2,
+   "bbox": [
+    392,
+    1288,
+    2157,
+    1339
+   ],
+   "raw_text": "Energy. peak tariff 156, 000 . 00 kwh 0 . 20 8 . 18 31,200.00",
+   "normalized_value": "Energy. peak tariff 156, 000 . 0",
+   "confidence": 0.325,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].quantity",
+   "page": 2,
+   "bbox": [
+    390,
+    1434,
+    2152,
+    1484
+   ],
+   "raw_text": "Energy. peak tariff 210, 500 00 kwh 0 . 20 8 , 18 42,100 .00",
+   "normalized_value": "00",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].unit_price",
+   "page": 2,
+   "bbox": [
+    390,
+    1434,
+    2152,
+    1484
+   ],
+   "raw_text": "Energy. peak tariff 210, 500 00 kwh 0 . 20 8 , 18 42,100 .00",
+   "normalized_value": "8.18",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].net_amount",
+   "page": 2,
+   "bbox": [
+    390,
+    1434,
+    2152,
+    1484
+   ],
+   "raw_text": "Energy. peak tariff 210, 500 00 kwh 0 . 20 8 , 18 42,100 .00",
+   "normalized_value": "42100.00",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[13].description",
+   "page": 2,
+   "bbox": [
+    390,
+    1434,
+    2152,
+    1484
+   ],
+   "raw_text": "Energy. peak tariff 210, 500 00 kwh 0 . 20 8 , 18 42,100 .00",
+   "normalized_value": "Energy. peak tariff 210, 500 0 . 2 Cer-803",
+   "confidence": 0.406,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].quantity",
+   "page": 2,
+   "bbox": [
+    390,
+    1580,
+    2149,
+    1627
+   ],
+   "raw_text": "Energy. peak tariff 64 , 100.00 kWh 0 . 20 8 . 18 12,820 .00",
+   "normalized_value": "100.00",
+   "confidence": 0.549,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].unit_price",
+   "page": 2,
+   "bbox": [
+    390,
+    1580,
+    2149,
+    1627
+   ],
+   "raw_text": "Energy. peak tariff 64 , 100.00 kWh 0 . 20 8 . 18 12,820 .00",
+   "normalized_value": "8.18",
+   "confidence": 0.549,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].net_amount",
+   "page": 2,
+   "bbox": [
+    390,
+    1580,
+    2149,
+    1627
+   ],
+   "raw_text": "Energy. peak tariff 64 , 100.00 kWh 0 . 20 8 . 18 12,820 .00",
+   "normalized_value": "12820.00",
+   "confidence": 0.549,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[14].description",
+   "page": 2,
+   "bbox": [
+    390,
+    1580,
+    2149,
+    1627
+   ],
+   "raw_text": "Energy. peak tariff 64 , 100.00 kWh 0 . 20 8 . 18 12,820 .00",
+   "normalized_value": "Energy. peak tariff 64 , 0 . 2 Cer-803",
+   "confidence": 0.549,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].quantity",
+   "page": 2,
+   "bbox": [
+    386,
+    1725,
+    2144,
+    1774
+   ],
+   "raw_text": "Energy peak tariff 36 , 800 . 00 kWh 0 .20 8 . 18 7, 360 .00",
+   "normalized_value": "00",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].unit_price",
+   "page": 2,
+   "bbox": [
+    386,
+    1725,
+    2144,
+    1774
+   ],
+   "raw_text": "Energy peak tariff 36 , 800 . 00 kWh 0 .20 8 . 18 7, 360 .00",
+   "normalized_value": "8.18",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].net_amount",
+   "page": 2,
+   "bbox": [
+    386,
+    1725,
+    2144,
+    1774
+   ],
+   "raw_text": "Energy peak tariff 36 , 800 . 00 kWh 0 .20 8 . 18 7, 360 .00",
+   "normalized_value": "360.00",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[15].description",
+   "page": 2,
+   "bbox": [
+    386,
+    1725,
+    2144,
+    1774
+   ],
+   "raw_text": "Energy peak tariff 36 , 800 . 00 kWh 0 .20 8 . 18 7, 360 .00",
+   "normalized_value": "Energy peak tariff 36 , 800 . 0 Cer 803",
+   "confidence": 0.392,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].quantity",
+   "page": 2,
+   "bbox": [
+    385,
+    1868,
+    2140,
+    1918
+   ],
+   "raw_text": "District heating 1,840 .00 kWh 0.175 8 . 1* 322.00",
+   "normalized_value": "00",
+   "confidence": 0.343,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].unit_price",
+   "page": 2,
+   "bbox": [
+    385,
+    1868,
+    2140,
+    1918
+   ],
+   "raw_text": "District heating 1,840 .00 kWh 0.175 8 . 1* 322.00",
+   "normalized_value": "0.175",
+   "confidence": 0.343,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].net_amount",
+   "page": 2,
+   "bbox": [
+    385,
+    1868,
+    2140,
+    1918
+   ],
+   "raw_text": "District heating 1,840 .00 kWh 0.175 8 . 1* 322.00",
+   "normalized_value": "322.00",
+   "confidence": 0.343,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[16].description",
+   "page": 2,
+   "bbox": [
+    385,
+    1868,
+    2140,
+    1918
+   ],
+   "raw_text": "District heating 1,840 .00 kWh 0.175 8 . 1* 322.00",
+   "normalized_value": "District heating 1,840",
+   "confidence": 0.343,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].quantity",
+   "page": 2,
+   "bbox": [
+    382,
+    2015,
+    2138,
+    2064
+   ],
+   "raw_text": "District heating 64 , 100 .00 kWh 0.175 8 . 1* 11,217.50",
+   "normalized_value": "00",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].unit_price",
+   "page": 2,
+   "bbox": [
+    382,
+    2015,
+    2138,
+    2064
+   ],
+   "raw_text": "District heating 64 , 100 .00 kWh 0.175 8 . 1* 11,217.50",
+   "normalized_value": "0.175",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].net_amount",
+   "page": 2,
+   "bbox": [
+    382,
+    2015,
+    2138,
+    2064
+   ],
+   "raw_text": "District heating 64 , 100 .00 kWh 0.175 8 . 1* 11,217.50",
+   "normalized_value": "11217.50",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[17].description",
+   "page": 2,
+   "bbox": [
+    382,
+    2015,
+    2138,
+    2064
+   ],
+   "raw_text": "District heating 64 , 100 .00 kWh 0.175 8 . 1* 11,217.50",
+   "normalized_value": "District heating 64 , 100 Cer 313",
+   "confidence": 0.365,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].unit_price",
+   "page": 2,
+   "bbox": [
+    382,
+    2158,
+    2133,
+    2207
+   ],
+   "raw_text": "District heating 156, 000 . 00 kwh 0.175 8 . 1* 27,300 .00",
+   "normalized_value": "0.175",
+   "confidence": 0.35,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].net_amount",
+   "page": 2,
+   "bbox": [
+    382,
+    2158,
+    2133,
+    2207
+   ],
+   "raw_text": "District heating 156, 000 . 00 kwh 0.175 8 . 1* 27,300 .00",
+   "normalized_value": "27300.00",
+   "confidence": 0.35,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[18].description",
+   "page": 2,
+   "bbox": [
+    382,
+    2158,
+    2133,
+    2207
+   ],
+   "raw_text": "District heating 156, 000 . 00 kwh 0.175 8 . 1* 27,300 .00",
+   "normalized_value": "District heating 156, 000 . 00 kw Cer 313",
+   "confidence": 0.35,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    366,
+    2392,
+    2138,
+    2430
+   ],
+   "raw_text": "VAT 8.1% on 194,297.19 15, 738.07",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "194297.19",
+    "tax_amount": "738.07"
+   },
+   "confidence": 0.652,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 2,
+   "bbox": [
+    363,
+    2449,
+    2141,
+    2494
+   ],
+   "raw_text": "VAT 2.6% on 840.50 21.85",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "840.50",
+    "tax_amount": "21.85"
+   },
+   "confidence": 0.589,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    361,
+    2735,
+    587,
+    2768
+   ],
+   "raw_text": "BIC: KSXYGRQU",
+   "normalized_value": "KSXYGRQU",
+   "confidence": 0.908,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    366,
+    2335,
+    2144,
+    2372
+   ],
+   "raw_text": "Total before VAT Fr. 195, 137 . 69",
+   "normalized_value": "137.69",
+   "confidence": 0.598,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    366,
+    2335,
+    2144,
+    2372
+   ],
+   "raw_text": "Total before VAT Fr. 195, 137 . 69",
+   "normalized_value": "137.69",
+   "confidence": 0.598,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    363,
+    2517,
+    2141,
+    2557
+   ],
+   "raw_text": "Total due Fr. 210, 897 . 61",
+   "normalized_value": "897.61",
+   "confidence": 0.814,
+   "extraction_method": "label_value ('total due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-99fe3d37f72d.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 35
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 48
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 6
+   }
+  ],
+  "unassigned_segments": 56
+ },
+ "raw_ocr": {
+  "id": "doc-99fe3d37f72d",
+  "file": "doc-99fe3d37f72d.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Lee Precision Ltd Telephone +353 (0)13 298 4515",
+     "Lee Precision 86 Castle Street Email finance@lee-precisionie",
+     "Cork Tl2 P928 Website www lce-precisionie",
+     "Ireland",
+     "Elsinore Research AG",
+     "Attn: Accounts Payable",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Invoice",
+     "Invoice # Date of issue",
+     "0oo22 01/04/2026",
+     "Dear Sir or Madam,",
+     "Please find below our invoice for the following:",
+     "Your contactL Flynn Dispatch note LS-348415",
+     "Particulars",
+     "Qty UoM Rate Vat Line total",
+     "CER-341 Natural gas 3, 250 . 00 kWh 0.105 8 . 18 341 .25",
+     "28/03/2026 - Dispatch note LS-427864",
+     "Natural gas CeR-341 156 , 000 . 00 kWh 0 . 105 8 . 18 16, 380 .00",
+     "26/03/2026 - Dispatch note LS-811795",
+     "Natural gas 210, 500 .00 kwh 0 .105 8 . 1* 22, 102 50",
+     "24/03/2026 - Dispatch note LS-873887",
+     "Cer 341 Natural gas 210, 500 .00 kwh 0.105 8 . 19 22, 102.50",
+     "23/03/2026 - Dispatch note LS-531042",
+     "Green electricity guarantee of origin Cer-492 1, 840 .00 kWh 0 .00925 8 . 18 17.02",
+     "28/03/2026 - Dispatch note LS-507663",
+     "Green electricity guarantee of origin Cer 492 48 , 250 .00 kwh 0.00925 8 . 1* 446 .31",
+     "29/03/2026 - Dispatch note LS-224596",
+     "Green electricity guarantee of origin Cer-492 48 , 250 . 00 kWh 0 .00925 8 . 1% 446 . 31",
+     "22/03/2026 - Dispatch note LS-779974",
+     "Lee Precision Ltd Telephone +353 (0)13 298 4515",
+     "86 Castle Strcet Emall finance@lee-precisionie UiD (CH): CHE-147011230 VaT No 1e4417470w",
+     "Cork Tl2 p928 Website wwwlee-precisionie Company No 555124",
+     "Registered offico Cork",
+     "Directors: N Hughes"
+    ],
+    "words": [
+     {
+      "text": "Lee Precision Ltd",
+      "conf": 0.998,
+      "box": [
+       1184,
+       555,
+       1535,
+       603
+      ]
+     },
+     {
+      "text": "Telephone +353 (0)13 298 4515",
+      "conf": 0.771,
+      "box": [
+       1757,
+       556,
+       2155,
+       599
+      ]
+     },
+     {
+      "text": "Lee Precision",
+      "conf": 1.0,
+      "box": [
+       549,
+       589,
+       924,
+       657
+      ]
+     },
+     {
+      "text": "86 Castle Street",
+      "conf": 0.985,
+      "box": [
+       1183,
+       607,
+       1396,
+       644
+      ]
+     },
+     {
+      "text": "Email finance@lee-precisionie",
+      "conf": 0.977,
+      "box": [
+       1750,
+       596,
+       2153,
+       637
+      ]
+     },
+     {
+      "text": "Cork Tl2 P928",
+      "conf": 0.881,
+      "box": [
+       1184,
+       645,
+       1364,
+       676
+      ]
+     },
+     {
+      "text": "Website www lce-precisionie",
+      "conf": 0.639,
+      "box": [
+       1777,
+       636,
+       2152,
+       672
+      ]
+     },
+     {
+      "text": "Ireland",
+      "conf": 0.994,
+      "box": [
+       1181,
+       683,
+       1279,
+       714
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       421,
+       832,
+       733,
+       873
+      ]
+     },
+     {
+      "text": "Attn: Accounts Payable",
+      "conf": 0.925,
+      "box": [
+       420,
+       877,
+       717,
+       918
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.965,
+      "box": [
+       419,
+       916,
+       610,
+       953
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.724,
+      "box": [
+       421,
+       959,
+       631,
+       992
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 1.0,
+      "box": [
+       414,
+       1186,
+       616,
+       1248
+      ]
+     },
+     {
+      "text": "Invoice #",
+      "conf": 0.858,
+      "box": [
+       412,
+       1296,
+       558,
+       1327
+      ]
+     },
+     {
+      "text": "Date of issue",
+      "conf": 0.943,
+      "box": [
+       627,
+       1297,
+       836,
+       1336
+      ]
+     },
+     {
+      "text": "0oo22",
+      "conf": 0.295,
+      "box": [
+       414,
+       1332,
+       511,
+       1368
+      ]
+     },
+     {
+      "text": "01/04/2026",
+      "conf": 0.878,
+      "box": [
+       629,
+       1339,
+       797,
+       1372
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam,",
+      "conf": 0.904,
+      "box": [
+       410,
+       1430,
+       684,
+       1473
+      ]
+     },
+     {
+      "text": "Please find below our invoice for the following:",
+      "conf": 0.827,
+      "box": [
+       408,
+       1498,
+       1061,
+       1560
+      ]
+     },
+     {
+      "text": "Your contactL",
+      "conf": 0.779,
+      "box": [
+       410,
+       1572,
+       615,
+       1605
+      ]
+     },
+     {
+      "text": "Dispatch note LS-348415",
+      "conf": 0.859,
+      "box": [
+       695,
+       1576,
+       1031,
+       1616
+      ]
+     },
+     {
+      "text": "Particulars",
+      "conf": 0.897,
+      "box": [
+       422,
+       1651,
+       592,
+       1687
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.999,
+      "box": [
+       1386,
+       1670,
+       1451,
+       1708
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.491,
+      "box": [
+       1470,
+       1674,
+       1541,
+       1704
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 0.999,
+      "box": [
+       1679,
+       1673,
+       1763,
+       1711
+      ]
+     },
+     {
+      "text": "Vat",
+      "conf": 0.703,
+      "box": [
+       1826,
+       1679,
+       1889,
+       1710
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 0.999,
+      "box": [
+       1960,
+       1682,
+       2042,
+       1715
+      ]
+     },
+     {
+      "text": "total",
+      "conf": 0.987,
+      "box": [
+       2053,
+       1683,
+       2152,
+       1719
+      ]
+     },
+     {
+      "text": "Natural gas",
+      "conf": 0.991,
+      "box": [
+       422,
+       1718,
+       592,
+       1756
+      ]
+     },
+     {
+      "text": "CER-341",
+      "conf": 0.887,
+      "box": [
+       421,
+       1754,
+       524,
+       1785
+      ]
+     },
+     {
+      "text": "3, 250 . 00",
+      "conf": 0.529,
+      "box": [
+       1292,
+       1734,
+       1448,
+       1770
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.553,
+      "box": [
+       1467,
+       1740,
+       1538,
+       1771
+      ]
+     },
+     {
+      "text": "0.105",
+      "conf": 0.999,
+      "box": [
+       1660,
+       1743,
+       1758,
+       1774
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.617,
+      "box": [
+       1805,
+       1746,
+       1889,
+       1777
+      ]
+     },
+     {
+      "text": "341 .25",
+      "conf": 0.881,
+      "box": [
+       2031,
+       1750,
+       2152,
+       1786
+      ]
+     },
+     {
+      "text": "28/03/2026 - Dispatch note LS-427864",
+      "conf": 0.46,
+      "box": [
+       420,
+       1801,
+       854,
+       1839
+      ]
+     },
+     {
+      "text": "Natural gas",
+      "conf": 1.0,
+      "box": [
+       419,
+       1857,
+       589,
+       1901
+      ]
+     },
+     {
+      "text": "156 , 000 . 00",
+      "conf": 0.724,
+      "box": [
+       1252,
+       1876,
+       1446,
+       1914
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.947,
+      "box": [
+       1462,
+       1880,
+       1535,
+       1918
+      ]
+     },
+     {
+      "text": "0 . 105",
+      "conf": 0.754,
+      "box": [
+       1657,
+       1885,
+       1755,
+       1918
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.305,
+      "box": [
+       1802,
+       1890,
+       1884,
+       1921
+      ]
+     },
+     {
+      "text": "CeR-341",
+      "conf": 0.592,
+      "box": [
+       421,
+       1898,
+       521,
+       1927
+      ]
+     },
+     {
+      "text": "16, 380 .00",
+      "conf": 0.804,
+      "box": [
+       1972,
+       1892,
+       2147,
+       1930
+      ]
+     },
+     {
+      "text": "26/03/2026 - Dispatch note LS-811795",
+      "conf": 0.675,
+      "box": [
+       416,
+       1941,
+       841,
+       1981
+      ]
+     },
+     {
+      "text": "Natural gas",
+      "conf": 0.618,
+      "box": [
+       414,
+       1999,
+       589,
+       2072
+      ]
+     },
+     {
+      "text": "210, 500 .00",
+      "conf": 0.851,
+      "box": [
+       1249,
+       2018,
+       1443,
+       2056
+      ]
+     },
+     {
+      "text": "kwh",
+      "conf": 0.571,
+      "box": [
+       1462,
+       2027,
+       1530,
+       2058
+      ]
+     },
+     {
+      "text": "0 .105",
+      "conf": 0.567,
+      "box": [
+       1652,
+       2027,
+       1752,
+       2060
+      ]
+     },
+     {
+      "text": "8 . 1*",
+      "conf": 0.263,
+      "box": [
+       1797,
+       2032,
+       1881,
+       2063
+      ]
+     },
+     {
+      "text": "22, 102",
+      "conf": 0.578,
+      "box": [
+       1970,
+       2034,
+       2088,
+       2072
+      ]
+     },
+     {
+      "text": "50",
+      "conf": 0.999,
+      "box": [
+       2097,
+       2038,
+       2141,
+       2068
+      ]
+     },
+     {
+      "text": "24/03/2026 - Dispatch note LS-873887",
+      "conf": 0.823,
+      "box": [
+       414,
+       2082,
+       849,
+       2123
+      ]
+     },
+     {
+      "text": "Natural gas",
+      "conf": 0.999,
+      "box": [
+       417,
+       2144,
+       583,
+       2185
+      ]
+     },
+     {
+      "text": "210, 500 .00",
+      "conf": 0.772,
+      "box": [
+       1247,
+       2160,
+       1438,
+       2198
+      ]
+     },
+     {
+      "text": "kwh",
+      "conf": 0.948,
+      "box": [
+       1457,
+       2169,
+       1528,
+       2200
+      ]
+     },
+     {
+      "text": "0.105",
+      "conf": 0.919,
+      "box": [
+       1649,
+       2172,
+       1747,
+       2202
+      ]
+     },
+     {
+      "text": "8 . 19",
+      "conf": 0.893,
+      "box": [
+       1794,
+       2174,
+       1876,
+       2205
+      ]
+     },
+     {
+      "text": "Cer 341",
+      "conf": 0.608,
+      "box": [
+       415,
+       2180,
+       516,
+       2210
+      ]
+     },
+     {
+      "text": "22, 102.50",
+      "conf": 0.754,
+      "box": [
+       1962,
+       2174,
+       2139,
+       2215
+      ]
+     },
+     {
+      "text": "23/03/2026 - Dispatch note LS-531042",
+      "conf": 0.928,
+      "box": [
+       413,
+       2224,
+       843,
+       2265
+      ]
+     },
+     {
+      "text": "Green electricity guarantee of origin",
+      "conf": 0.983,
+      "box": [
+       412,
+       2280,
+       911,
+       2335
+      ]
+     },
+     {
+      "text": "1, 840 .00",
+      "conf": 0.536,
+      "box": [
+       1279,
+       2302,
+       1435,
+       2340
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.467,
+      "box": [
+       1454,
+       2311,
+       1525,
+       2341
+      ]
+     },
+     {
+      "text": "0 .00925",
+      "conf": 0.701,
+      "box": [
+       1609,
+       2311,
+       1744,
+       2344
+      ]
+     },
+     {
+      "text": "Cer-492",
+      "conf": 0.537,
+      "box": [
+       412,
+       2321,
+       521,
+       2352
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.386,
+      "box": [
+       1791,
+       2319,
+       1870,
+       2350
+      ]
+     },
+     {
+      "text": "17.02",
+      "conf": 0.972,
+      "box": [
+       2032,
+       2319,
+       2134,
+       2357
+      ]
+     },
+     {
+      "text": "28/03/2026 - Dispatch note LS-507663",
+      "conf": 0.383,
+      "box": [
+       411,
+       2366,
+       843,
+       2405
+      ]
+     },
+     {
+      "text": "Green electricity guarantee of origin",
+      "conf": 0.912,
+      "box": [
+       408,
+       2420,
+       908,
+       2475
+      ]
+     },
+     {
+      "text": "48 , 250 .00",
+      "conf": 0.572,
+      "box": [
+       1260,
+       2444,
+       1432,
+       2482
+      ]
+     },
+     {
+      "text": "kwh",
+      "conf": 0.875,
+      "box": [
+       1451,
+       2453,
+       1520,
+       2483
+      ]
+     },
+     {
+      "text": "0.00925",
+      "conf": 0.989,
+      "box": [
+       1606,
+       2450,
+       1741,
+       2490
+      ]
+     },
+     {
+      "text": "Cer 492",
+      "conf": 0.675,
+      "box": [
+       410,
+       2461,
+       518,
+       2494
+      ]
+     },
+     {
+      "text": "8 . 1*",
+      "conf": 0.517,
+      "box": [
+       1784,
+       2456,
+       1870,
+       2494
+      ]
+     },
+     {
+      "text": "446 .31",
+      "conf": 0.883,
+      "box": [
+       2013,
+       2462,
+       2128,
+       2498
+      ]
+     },
+     {
+      "text": "29/03/2026 - Dispatch note LS-224596",
+      "conf": 0.586,
+      "box": [
+       409,
+       2505,
+       843,
+       2546
+      ]
+     },
+     {
+      "text": "Green electricity guarantee of origin",
+      "conf": 0.774,
+      "box": [
+       407,
+       2558,
+       906,
+       2614
+      ]
+     },
+     {
+      "text": "48 , 250 . 00",
+      "conf": 0.387,
+      "box": [
+       1255,
+       2585,
+       1427,
+       2621
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.617,
+      "box": [
+       1449,
+       2592,
+       1517,
+       2623
+      ]
+     },
+     {
+      "text": "Cer-492",
+      "conf": 0.373,
+      "box": [
+       408,
+       2600,
+       517,
+       2636
+      ]
+     },
+     {
+      "text": "0 .00925",
+      "conf": 0.452,
+      "box": [
+       1601,
+       2595,
+       1736,
+       2628
+      ]
+     },
+     {
+      "text": "8 . 1%",
+      "conf": 0.395,
+      "box": [
+       1779,
+       2598,
+       1867,
+       2636
+      ]
+     },
+     {
+      "text": "446 . 31",
+      "conf": 0.611,
+      "box": [
+       2007,
+       2604,
+       2123,
+       2640
+      ]
+     },
+     {
+      "text": "22/03/2026 - Dispatch note LS-779974",
+      "conf": 0.761,
+      "box": [
+       406,
+       2645,
+       832,
+       2687
+      ]
+     },
+     {
+      "text": "Lee Precision Ltd",
+      "conf": 0.48,
+      "box": [
+       394,
+       2771,
+       591,
+       2802
+      ]
+     },
+     {
+      "text": "Telephone +353 (0)13 298 4515",
+      "conf": 0.648,
+      "box": [
+       790,
+       2776,
+       1148,
+       2818
+      ]
+     },
+     {
+      "text": "86 Castle Strcet",
+      "conf": 0.738,
+      "box": [
+       390,
+       2799,
+       584,
+       2837
+      ]
+     },
+     {
+      "text": "Emall finance@lee-precisionie",
+      "conf": 0.649,
+      "box": [
+       792,
+       2809,
+       1154,
+       2851
+      ]
+     },
+     {
+      "text": "UiD (CH): CHE-147011230",
+      "conf": 0.398,
+      "box": [
+       1359,
+       2794,
+       1661,
+       2833
+      ]
+     },
+     {
+      "text": "VaT No 1e4417470w",
+      "conf": 0.382,
+      "box": [
+       1865,
+       2808,
+       2097,
+       2845
+      ]
+     },
+     {
+      "text": "Cork Tl2 p928",
+      "conf": 0.379,
+      "box": [
+       391,
+       2833,
+       556,
+       2864
+      ]
+     },
+     {
+      "text": "Website wwwlee-precisionie",
+      "conf": 0.633,
+      "box": [
+       791,
+       2841,
+       1130,
+       2881
+      ]
+     },
+     {
+      "text": "Company No 555124",
+      "conf": 0.762,
+      "box": [
+       1864,
+       2839,
+       2110,
+       2879
+      ]
+     },
+     {
+      "text": "Registered offico Cork",
+      "conf": 0.721,
+      "box": [
+       1863,
+       2873,
+       2131,
+       2910
+      ]
+     },
+     {
+      "text": "Directors: N Hughes",
+      "conf": 0.768,
+      "box": [
+       1864,
+       2906,
+       2105,
+       2948
+      ]
+     },
+     {
+      "text": "Flynn",
+      "conf": 0.993,
+      "box": [
+       606,
+       1571,
+       692,
+       1614
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Particulars Qty UoM Rate Vat Line total",
+     "Green electricity guarantee of origin 5, 600 00 kwh 0 .00925 8 . 1* 51 .80",
+     "CER 492",
+     "17/03/2026 . Dispatch note LS-908133",
+     "Drinking water 410 .00 m 2.05 2 . 68 840 .50",
+     "CER-381",
+     "28/03/2026 . Dispatch note LS-952268",
+     "Meter base fee 1.00 mo. 18.00 8 . 18 18.00",
+     "Cer-967",
+     "20/03/2026 - Dispatch note LS 339407",
+     "Meter base fee 3.00 mo: 18 .00 8 . 19 54 .00",
+     "CER-967",
+     "29/03/2026 - Dispatch note LS-963506",
+     "Meter base fee 1.00 mo 18 .00 8 . 19 18.00",
+     "CeR-967",
+     "26/03/2026 - Dispatch note LS-588259",
+     "Energy. peak tariff 156, 000 . 00 kwh 0 . 20 8 . 18 31,200.00",
+     "CER-803",
+     "29/03/2026 . Dispatch note LS-724697",
+     "Energy. peak tariff 210, 500 00 kwh 0 . 20 8 , 18 42,100 .00",
+     "Cer-803",
+     "19/03/2026 - Dispatch note LS 478309",
+     "Energy. peak tariff 64 , 100.00 kWh 0 . 20 8 . 18 12,820 .00",
+     "Cer-803",
+     "20/03/2026 - Dispatch note LS 351637",
+     "Energy peak tariff 36 , 800 . 00 kWh 0 .20 8 . 18 7, 360 .00",
+     "Cer 803",
+     "20/03/2026 - Dispatch note LS-899615",
+     "District heating 1,840 .00 kWh 0.175 8 . 1* 322.00",
+     "CER-313",
+     "21/03/2026 - Dispatch note 1S-272102",
+     "District heating 64 , 100 .00 kWh 0.175 8 . 1* 11,217.50",
+     "Cer 313",
+     "26/03/2026 ` Dispatch note LS-101627",
+     "District heating 156, 000 . 00 kwh 0.175 8 . 1* 27,300 .00",
+     "Cer 313",
+     "25/03/2026 Dispatch noto 1S-584937",
+     "Total before VAT Fr. 195, 137 . 69",
+     "VAT 8.1% on 194,297.19 15, 738.07",
+     "VAT 2.6% on 840.50 21.85",
+     "Total due Fr. 210, 897 . 61",
+     "Kindly remit Fr. 210,897.61 to GRGI 0161 6900 8624 5731 9013 052 by 15/04/2026.",
+     "Remit to",
+     "BIC: KSXYGRQU",
+     "Lco Prccision Ltd Telephone +353 (0)13 288 4515 Uid (Ch)eChe-14701 230 VaT No ie44i747ow",
+     "86 Castle Street Email finance@lee-precisionio Company No 555124",
+     "Cork Tl2 P928 Website wwwlce-precisionie Registerod olfice Cork",
+     "Directors N Hughes"
+    ],
+    "words": [
+     {
+      "text": "Particulars",
+      "conf": 1.0,
+      "box": [
+       402,
+       481,
+       578,
+       519
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.999,
+      "box": [
+       1398,
+       497,
+       1465,
+       538
+      ]
+     },
+     {
+      "text": "UoM",
+      "conf": 0.789,
+      "box": [
+       1483,
+       497,
+       1558,
+       533
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 0.966,
+      "box": [
+       1696,
+       501,
+       1780,
+       534
+      ]
+     },
+     {
+      "text": "Vat",
+      "conf": 0.676,
+      "box": [
+       1845,
+       504,
+       1907,
+       534
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 0.998,
+      "box": [
+       1982,
+       504,
+       2063,
+       537
+      ]
+     },
+     {
+      "text": "total",
+      "conf": 0.757,
+      "box": [
+       2075,
+       504,
+       2175,
+       537
+      ]
+     },
+     {
+      "text": "Green electricity guarantee of origin",
+      "conf": 0.961,
+      "box": [
+       401,
+       544,
+       923,
+       597
+      ]
+     },
+     {
+      "text": "5, 600",
+      "conf": 0.592,
+      "box": [
+       1303,
+       561,
+       1407,
+       599
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.877,
+      "box": [
+       1415,
+       565,
+       1462,
+       595
+      ]
+     },
+     {
+      "text": "kwh",
+      "conf": 0.518,
+      "box": [
+       1484,
+       567,
+       1552,
+       598
+      ]
+     },
+     {
+      "text": "0 .00925",
+      "conf": 0.918,
+      "box": [
+       1641,
+       567,
+       1777,
+       600
+      ]
+     },
+     {
+      "text": "8 . 1*",
+      "conf": 0.393,
+      "box": [
+       1823,
+       570,
+       1907,
+       600
+      ]
+     },
+     {
+      "text": "51 .80",
+      "conf": 0.608,
+      "box": [
+       2072,
+       573,
+       2172,
+       606
+      ]
+     },
+     {
+      "text": "CER 492",
+      "conf": 0.421,
+      "box": [
+       403,
+       591,
+       513,
+       622
+      ]
+     },
+     {
+      "text": "17/03/2026 . Dispatch note LS-908133",
+      "conf": 0.581,
+      "box": [
+       399,
+       638,
+       843,
+       676
+      ]
+     },
+     {
+      "text": "Drinking water",
+      "conf": 0.992,
+      "box": [
+       399,
+       694,
+       624,
+       744
+      ]
+     },
+     {
+      "text": "410 .00",
+      "conf": 0.592,
+      "box": [
+       1337,
+       709,
+       1460,
+       745
+      ]
+     },
+     {
+      "text": "m",
+      "conf": 0.996,
+      "box": [
+       1482,
+       716,
+       1528,
+       746
+      ]
+     },
+     {
+      "text": "2.05",
+      "conf": 0.963,
+      "box": [
+       1694,
+       716,
+       1774,
+       746
+      ]
+     },
+     {
+      "text": "2 . 68",
+      "conf": 0.558,
+      "box": [
+       1821,
+       716,
+       1904,
+       749
+      ]
+     },
+     {
+      "text": "840 .50",
+      "conf": 0.762,
+      "box": [
+       2051,
+       718,
+       2169,
+       751
+      ]
+     },
+     {
+      "text": "CER-381",
+      "conf": 0.854,
+      "box": [
+       400,
+       740,
+       508,
+       770
+      ]
+     },
+     {
+      "text": "28/03/2026 . Dispatch note LS-952268",
+      "conf": 0.55,
+      "box": [
+       399,
+       786,
+       853,
+       823
+      ]
+     },
+     {
+      "text": "Meter base fee",
+      "conf": 0.816,
+      "box": [
+       403,
+       851,
+       616,
+       881
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.947,
+      "box": [
+       1373,
+       856,
+       1454,
+       889
+      ]
+     },
+     {
+      "text": "mo.",
+      "conf": 0.436,
+      "box": [
+       1479,
+       867,
+       1533,
+       892
+      ]
+     },
+     {
+      "text": "18.00",
+      "conf": 0.956,
+      "box": [
+       1670,
+       859,
+       1772,
+       892
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.491,
+      "box": [
+       1817,
+       860,
+       1903,
+       896
+      ]
+     },
+     {
+      "text": "18.00",
+      "conf": 0.982,
+      "box": [
+       2064,
+       863,
+       2168,
+       901
+      ]
+     },
+     {
+      "text": "Cer-967",
+      "conf": 0.558,
+      "box": [
+       400,
+       888,
+       508,
+       918
+      ]
+     },
+     {
+      "text": "20/03/2026 - Dispatch note LS 339407",
+      "conf": 0.543,
+      "box": [
+       398,
+       936,
+       847,
+       969
+      ]
+     },
+     {
+      "text": "Meter base fee",
+      "conf": 0.991,
+      "box": [
+       398,
+       994,
+       615,
+       1034
+      ]
+     },
+     {
+      "text": "3.00",
+      "conf": 0.929,
+      "box": [
+       1370,
+       1005,
+       1451,
+       1035
+      ]
+     },
+     {
+      "text": "mo:",
+      "conf": 0.374,
+      "box": [
+       1474,
+       1012,
+       1531,
+       1040
+      ]
+     },
+     {
+      "text": "18 .00",
+      "conf": 0.62,
+      "box": [
+       1667,
+       1007,
+       1769,
+       1040
+      ]
+     },
+     {
+      "text": "8 . 19",
+      "conf": 0.491,
+      "box": [
+       1813,
+       1007,
+       1896,
+       1040
+      ]
+     },
+     {
+      "text": "54 .00",
+      "conf": 0.844,
+      "box": [
+       2062,
+       1010,
+       2161,
+       1043
+      ]
+     },
+     {
+      "text": "CER-967",
+      "conf": 0.57,
+      "box": [
+       398,
+       1036,
+       505,
+       1067
+      ]
+     },
+     {
+      "text": "29/03/2026 - Dispatch note LS-963506",
+      "conf": 0.558,
+      "box": [
+       398,
+       1084,
+       847,
+       1117
+      ]
+     },
+     {
+      "text": "Meter base",
+      "conf": 0.72,
+      "box": [
+       398,
+       1145,
+       561,
+       1175
+      ]
+     },
+     {
+      "text": "1.00",
+      "conf": 0.945,
+      "box": [
+       1368,
+       1150,
+       1448,
+       1181
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.999,
+      "box": [
+       1474,
+       1158,
+       1528,
+       1186
+      ]
+     },
+     {
+      "text": "18 .00",
+      "conf": 0.758,
+      "box": [
+       1664,
+       1153,
+       1764,
+       1186
+      ]
+     },
+     {
+      "text": "8 . 19",
+      "conf": 0.482,
+      "box": [
+       1810,
+       1156,
+       1894,
+       1186
+      ]
+     },
+     {
+      "text": "18.00",
+      "conf": 0.914,
+      "box": [
+       2057,
+       1156,
+       2159,
+       1189
+      ]
+     },
+     {
+      "text": "CeR-967",
+      "conf": 0.825,
+      "box": [
+       395,
+       1182,
+       502,
+       1213
+      ]
+     },
+     {
+      "text": "26/03/2026 - Dispatch note LS-588259",
+      "conf": 0.794,
+      "box": [
+       394,
+       1229,
+       845,
+       1266
+      ]
+     },
+     {
+      "text": "Energy. peak tariff",
+      "conf": 0.89,
+      "box": [
+       392,
+       1288,
+       662,
+       1332
+      ]
+     },
+     {
+      "text": "156, 000 . 00",
+      "conf": 0.747,
+      "box": [
+       1253,
+       1295,
+       1447,
+       1333
+      ]
+     },
+     {
+      "text": "kwh",
+      "conf": 0.367,
+      "box": [
+       1468,
+       1299,
+       1539,
+       1329
+      ]
+     },
+     {
+      "text": "0 . 20",
+      "conf": 0.934,
+      "box": [
+       1680,
+       1299,
+       1761,
+       1332
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.325,
+      "box": [
+       1807,
+       1301,
+       1891,
+       1332
+      ]
+     },
+     {
+      "text": "31,200.00",
+      "conf": 0.994,
+      "box": [
+       1977,
+       1299,
+       2157,
+       1339
+      ]
+     },
+     {
+      "text": "CER-803",
+      "conf": 0.887,
+      "box": [
+       392,
+       1328,
+       505,
+       1358
+      ]
+     },
+     {
+      "text": "29/03/2026 . Dispatch note LS-724697",
+      "conf": 0.489,
+      "box": [
+       392,
+       1376,
+       836,
+       1409
+      ]
+     },
+     {
+      "text": "Energy. peak tariff",
+      "conf": 0.647,
+      "box": [
+       390,
+       1434,
+       660,
+       1479
+      ]
+     },
+     {
+      "text": "210, 500",
+      "conf": 0.911,
+      "box": [
+       1250,
+       1441,
+       1388,
+       1479
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.825,
+      "box": [
+       1399,
+       1442,
+       1443,
+       1475
+      ]
+     },
+     {
+      "text": "kwh",
+      "conf": 0.608,
+      "box": [
+       1466,
+       1444,
+       1533,
+       1475
+      ]
+     },
+     {
+      "text": "0 . 20",
+      "conf": 0.607,
+      "box": [
+       1674,
+       1443,
+       1759,
+       1479
+      ]
+     },
+     {
+      "text": "8 , 18",
+      "conf": 0.406,
+      "box": [
+       1805,
+       1447,
+       1886,
+       1478
+      ]
+     },
+     {
+      "text": "42,100 .00",
+      "conf": 0.673,
+      "box": [
+       1976,
+       1446,
+       2152,
+       1484
+      ]
+     },
+     {
+      "text": "Cer-803",
+      "conf": 0.773,
+      "box": [
+       390,
+       1476,
+       505,
+       1504
+      ]
+     },
+     {
+      "text": "19/03/2026 - Dispatch note LS 478309",
+      "conf": 0.514,
+      "box": [
+       390,
+       1521,
+       831,
+       1554
+      ]
+     },
+     {
+      "text": "Energy. peak tariff",
+      "conf": 0.634,
+      "box": [
+       390,
+       1580,
+       657,
+       1624
+      ]
+     },
+     {
+      "text": "64 , 100.00",
+      "conf": 0.829,
+      "box": [
+       1264,
+       1582,
+       1441,
+       1623
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.706,
+      "box": [
+       1463,
+       1590,
+       1531,
+       1621
+      ]
+     },
+     {
+      "text": "0 . 20",
+      "conf": 0.549,
+      "box": [
+       1672,
+       1590,
+       1756,
+       1621
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.56,
+      "box": [
+       1802,
+       1590,
+       1883,
+       1621
+      ]
+     },
+     {
+      "text": "12,820 .00",
+      "conf": 0.86,
+      "box": [
+       1973,
+       1589,
+       2149,
+       1627
+      ]
+     },
+     {
+      "text": "Cer-803",
+      "conf": 0.511,
+      "box": [
+       390,
+       1622,
+       502,
+       1652
+      ]
+     },
+     {
+      "text": "20/03/2026 - Dispatch note LS 351637",
+      "conf": 0.551,
+      "box": [
+       390,
+       1669,
+       828,
+       1702
+      ]
+     },
+     {
+      "text": "Energy peak tariff",
+      "conf": 1.0,
+      "box": [
+       386,
+       1725,
+       655,
+       1774
+      ]
+     },
+     {
+      "text": "36 , 800 . 00",
+      "conf": 0.655,
+      "box": [
+       1263,
+       1730,
+       1439,
+       1767
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.675,
+      "box": [
+       1458,
+       1736,
+       1528,
+       1766
+      ]
+     },
+     {
+      "text": "0 .20",
+      "conf": 0.831,
+      "box": [
+       1670,
+       1733,
+       1751,
+       1766
+      ]
+     },
+     {
+      "text": "8 . 18",
+      "conf": 0.392,
+      "box": [
+       1797,
+       1736,
+       1880,
+       1766
+      ]
+     },
+     {
+      "text": "7, 360 .00",
+      "conf": 0.666,
+      "box": [
+       1989,
+       1735,
+       2144,
+       1773
+      ]
+     },
+     {
+      "text": "Cer 803",
+      "conf": 0.548,
+      "box": [
+       387,
+       1768,
+       500,
+       1798
+      ]
+     },
+     {
+      "text": "20/03/2026 - Dispatch note LS-899615",
+      "conf": 0.801,
+      "box": [
+       387,
+       1815,
+       831,
+       1848
+      ]
+     },
+     {
+      "text": "District heating",
+      "conf": 0.957,
+      "box": [
+       385,
+       1868,
+       621,
+       1918
+      ]
+     },
+     {
+      "text": "1,840 .00",
+      "conf": 0.768,
+      "box": [
+       1279,
+       1875,
+       1436,
+       1913
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.886,
+      "box": [
+       1455,
+       1882,
+       1525,
+       1912
+      ]
+     },
+     {
+      "text": "0.175",
+      "conf": 0.997,
+      "box": [
+       1648,
+       1879,
+       1748,
+       1912
+      ]
+     },
+     {
+      "text": "8 . 1*",
+      "conf": 0.343,
+      "box": [
+       1794,
+       1879,
+       1878,
+       1912
+      ]
+     },
+     {
+      "text": "322.00",
+      "conf": 0.856,
+      "box": [
+       2022,
+       1882,
+       2140,
+       1912
+      ]
+     },
+     {
+      "text": "CER-313",
+      "conf": 0.629,
+      "box": [
+       384,
+       1913,
+       492,
+       1944
+      ]
+     },
+     {
+      "text": "21/03/2026 - Dispatch note 1S-272102",
+      "conf": 0.43,
+      "box": [
+       384,
+       1961,
+       818,
+       1994
+      ]
+     },
+     {
+      "text": "District heating",
+      "conf": 0.956,
+      "box": [
+       382,
+       2015,
+       620,
+       2064
+      ]
+     },
+     {
+      "text": "64 , 100 .00",
+      "conf": 0.91,
+      "box": [
+       1259,
+       2022,
+       1433,
+       2055
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.87,
+      "box": [
+       1452,
+       2025,
+       1523,
+       2055
+      ]
+     },
+     {
+      "text": "0.175",
+      "conf": 0.896,
+      "box": [
+       1648,
+       2025,
+       1745,
+       2055
+      ]
+     },
+     {
+      "text": "8 . 1*",
+      "conf": 0.365,
+      "box": [
+       1792,
+       2025,
+       1872,
+       2055
+      ]
+     },
+     {
+      "text": "11,217.50",
+      "conf": 0.986,
+      "box": [
+       1961,
+       2023,
+       2138,
+       2063
+      ]
+     },
+     {
+      "text": "Cer 313",
+      "conf": 0.841,
+      "box": [
+       384,
+       2059,
+       489,
+       2087
+      ]
+     },
+     {
+      "text": "26/03/2026 ` Dispatch note LS-101627",
+      "conf": 0.69,
+      "box": [
+       382,
+       2104,
+       815,
+       2137
+      ]
+     },
+     {
+      "text": "District",
+      "conf": 1.0,
+      "box": [
+       382,
+       2165,
+       497,
+       2196
+      ]
+     },
+     {
+      "text": "heating",
+      "conf": 1.0,
+      "box": [
+       492,
+       2158,
+       617,
+       2207
+      ]
+     },
+     {
+      "text": "156, 000 . 00",
+      "conf": 0.599,
+      "box": [
+       1237,
+       2164,
+       1431,
+       2202
+      ]
+     },
+     {
+      "text": "kwh",
+      "conf": 0.571,
+      "box": [
+       1450,
+       2168,
+       1520,
+       2198
+      ]
+     },
+     {
+      "text": "0.175",
+      "conf": 0.999,
+      "box": [
+       1643,
+       2168,
+       1743,
+       2198
+      ]
+     },
+     {
+      "text": "8 . 1*",
+      "conf": 0.35,
+      "box": [
+       1789,
+       2168,
+       1870,
+       2201
+      ]
+     },
+     {
+      "text": "27,300 .00",
+      "conf": 0.961,
+      "box": [
+       1958,
+       2166,
+       2133,
+       2206
+      ]
+     },
+     {
+      "text": "Cer 313",
+      "conf": 0.53,
+      "box": [
+       382,
+       2205,
+       486,
+       2233
+      ]
+     },
+     {
+      "text": "25/03/2026",
+      "conf": 0.898,
+      "box": [
+       382,
+       2250,
+       526,
+       2278
+      ]
+     },
+     {
+      "text": "Dispatch noto 1S-584937",
+      "conf": 0.472,
+      "box": [
+       535,
+       2250,
+       826,
+       2281
+      ]
+     },
+     {
+      "text": "Total before VAT",
+      "conf": 0.99,
+      "box": [
+       366,
+       2335,
+       592,
+       2368
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.598,
+      "box": [
+       1879,
+       2337,
+       1936,
+       2368
+      ]
+     },
+     {
+      "text": "195, 137 . 69",
+      "conf": 0.76,
+      "box": [
+       1950,
+       2336,
+       2144,
+       2372
+      ]
+     },
+     {
+      "text": "VAT 8.1% on 194,297.19",
+      "conf": 0.73,
+      "box": [
+       366,
+       2393,
+       672,
+       2424
+      ]
+     },
+     {
+      "text": "15, 738.07",
+      "conf": 0.652,
+      "box": [
+       1968,
+       2392,
+       2138,
+       2430
+      ]
+     },
+     {
+      "text": "VAT 2.6% on 840.50",
+      "conf": 0.589,
+      "box": [
+       363,
+       2449,
+       638,
+       2479
+      ]
+     },
+     {
+      "text": "21.85",
+      "conf": 0.99,
+      "box": [
+       2040,
+       2450,
+       2141,
+       2494
+      ]
+     },
+     {
+      "text": "Total due",
+      "conf": 0.999,
+      "box": [
+       363,
+       2518,
+       521,
+       2551
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.88,
+      "box": [
+       1845,
+       2518,
+       1907,
+       2551
+      ]
+     },
+     {
+      "text": "210, 897 . 61",
+      "conf": 0.814,
+      "box": [
+       1926,
+       2517,
+       2141,
+       2557
+      ]
+     },
+     {
+      "text": "Kindly remit Fr. 210,897.61 to GRGI 0161 6900 8624 5731 9013 052 by 15/04/2026.",
+      "conf": 0.645,
+      "box": [
+       357,
+       2619,
+       1469,
+       2668
+      ]
+     },
+     {
+      "text": "Remit to",
+      "conf": 0.785,
+      "box": [
+       361,
+       2687,
+       505,
+       2720
+      ]
+     },
+     {
+      "text": "BIC: KSXYGRQU",
+      "conf": 0.908,
+      "box": [
+       361,
+       2735,
+       587,
+       2768
+      ]
+     },
+     {
+      "text": "Lco Prccision Ltd",
+      "conf": 0.427,
+      "box": [
+       358,
+       2793,
+       563,
+       2821
+      ]
+     },
+     {
+      "text": "Telephone +353 (0)13 288 4515",
+      "conf": 0.603,
+      "box": [
+       774,
+       2793,
+       1136,
+       2824
+      ]
+     },
+     {
+      "text": "Uid (Ch)eChe-14701 230",
+      "conf": 0.253,
+      "box": [
+       1352,
+       2793,
+       1658,
+       2821
+      ]
+     },
+     {
+      "text": "VaT No ie44i747ow",
+      "conf": 0.122,
+      "box": [
+       1863,
+       2793,
+       2095,
+       2821
+      ]
+     },
+     {
+      "text": "86 Castle Street",
+      "conf": 0.695,
+      "box": [
+       358,
+       2824,
+       554,
+       2857
+      ]
+     },
+     {
+      "text": "Email finance@lee-precisionio",
+      "conf": 0.599,
+      "box": [
+       773,
+       2821,
+       1145,
+       2860
+      ]
+     },
+     {
+      "text": "Company No 555124",
+      "conf": 0.831,
+      "box": [
+       1861,
+       2824,
+       2109,
+       2860
+      ]
+     },
+     {
+      "text": "Cork Tl2 P928",
+      "conf": 0.564,
+      "box": [
+       358,
+       2857,
+       529,
+       2887
+      ]
+     },
+     {
+      "text": "Website wwwlce-precisionie",
+      "conf": 0.628,
+      "box": [
+       774,
+       2858,
+       1118,
+       2890
+      ]
+     },
+     {
+      "text": "Registerod olfice Cork",
+      "conf": 0.887,
+      "box": [
+       1862,
+       2856,
+       2130,
+       2894
+      ]
+     },
+     {
+      "text": "Directors N Hughes",
+      "conf": 0.605,
+      "box": [
+       1863,
+       2891,
+       2103,
+       2924
+      ]
+     },
+     {
+      "text": "fee",
+      "conf": 0.998,
+      "box": [
+       556,
+       1143,
+       613,
+       1180
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "We appreciate your business.",
+     "UiD (CH): CHE-147.011230 VaT No 1e4417470W",
+     "Telephone 4353 (0)13 298 4515 Company No 555124",
+     "Lce Precision Ltd Email (inance@lce 'precisionie Registered olfice: Cork",
+     "86 Castlo Strcct WebsitoWw lee ~procisionle Directors: N Hughes",
+     "Cork T12 P928"
+    ],
+    "words": [
+     {
+      "text": "We",
+      "conf": 0.874,
+      "box": [
+       267,
+       473,
+       317,
+       500
+      ]
+     },
+     {
+      "text": "appreciate your business.",
+      "conf": 0.74,
+      "box": [
+       313,
+       449,
+       687,
+       510
+      ]
+     },
+     {
+      "text": "VaT No 1e4417470W",
+      "conf": 0.348,
+      "box": [
+       1880,
+       2661,
+       2108,
+       2698
+      ]
+     },
+     {
+      "text": "4353 (0)13 298 4515",
+      "conf": 0.783,
+      "box": [
+       938,
+       2700,
+       1173,
+       2739
+      ]
+     },
+     {
+      "text": "UiD (CH): CHE-147.011230",
+      "conf": 0.496,
+      "box": [
+       1380,
+       2679,
+       1681,
+       2722
+      ]
+     },
+     {
+      "text": "Company No 555124",
+      "conf": 0.918,
+      "box": [
+       1883,
+       2695,
+       2125,
+       2731
+      ]
+     },
+     {
+      "text": "Lce Precision Ltd",
+      "conf": 0.671,
+      "box": [
+       419,
+       2723,
+       618,
+       2759
+      ]
+     },
+     {
+      "text": "Telephone",
+      "conf": 0.933,
+      "box": [
+       820,
+       2713,
+       941,
+       2743
+      ]
+     },
+     {
+      "text": "'precisionie",
+      "conf": 0.749,
+      "box": [
+       1041,
+       2729,
+       1182,
+       2770
+      ]
+     },
+     {
+      "text": "Registered olfice: Cork",
+      "conf": 0.816,
+      "box": [
+       1884,
+       2725,
+       2148,
+       2769
+      ]
+     },
+     {
+      "text": "Email (inance@lce",
+      "conf": 0.437,
+      "box": [
+       822,
+       2740,
+       1043,
+       2773
+      ]
+     },
+     {
+      "text": "86 Castlo Strcct",
+      "conf": 0.756,
+      "box": [
+       423,
+       2757,
+       610,
+       2790
+      ]
+     },
+     {
+      "text": "lee",
+      "conf": 0.234,
+      "box": [
+       977,
+       2774,
+       1020,
+       2799
+      ]
+     },
+     {
+      "text": "~procisionle",
+      "conf": 0.498,
+      "box": [
+       1018,
+       2761,
+       1162,
+       2803
+      ]
+     },
+     {
+      "text": "Directors: N Hughes",
+      "conf": 0.808,
+      "box": [
+       1885,
+       2758,
+       2125,
+       2795
+      ]
+     },
+     {
+      "text": "WebsitoWw",
+      "conf": 0.567,
+      "box": [
+       822,
+       2777,
+       981,
+       2804
+      ]
+     },
+     {
+      "text": "Cork T12 P928",
+      "conf": 0.518,
+      "box": [
+       422,
+       2786,
+       588,
+       2823
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2536 @@
+{
+ "document": {
+  "id": "doc-839b7aa60f57",
+  "file": "doc-839b7aa60f57.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2363,
+     "height": 3151,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2430,
+     "height": 3239,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0001/2025",
+  "issue_date": null,
+  "due_date": "2025-03-08",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": "48441",
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Marti AG",
+  "address": {
+   "street": "Badenerstrasse 76",
+   "postal_code": "8005",
+   "city": "Zürich",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-606.157.778",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Rescarch AC",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "70107s Uclorschein [S-355148 0 3 MAR-950 Vorfuhrung Motortahrzeugkontrolle PA 8950 8950 22012025 ` Lioterschein 1S-621655 MAR 950 Vorfuhrung 1 PA 8950 Motortahrzeugkontrolle 8950 18012025 Uoferschenn ( 5 262614 3 Stk 21000 63000 1401202s Uetarchcin [S 926726",
+   "quantity": "25",
+   "unit": "Std",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "145.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "LS292330",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "7",
+   "product_code": "MAR-214",
+   "description": "Winterreifen 215/65 RI6 € 19012025 Uoterschein LS-S185S5",
+   "quantity": "500",
+   "unit": "Stk",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "210.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-595756",
+     "date": null
+    }
+   ]
+  },
+  {
+   "line_number": "9",
+   "product_code": null,
+   "description": "MAR 214 Winterreifen 215/65 RI6 € 24012oes Ucfonchein[S-gona Mehnvertsteuer",
+   "quantity": "20",
+   "unit": "Stk",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "210.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "Zwischensumme",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "155245.25",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": "167820.12",
+  "amount_paid": null,
+  "amount_due": "167820.12"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2531916623386023055",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Marti AG",
+  "reference": "026915882401666230937432578",
+  "additional_information": "Rechnung 0001/2025",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH2531916623386023055",
+   "creditor": {
+    "name": "Marti AG",
+    "street": "Badenerstrasse",
+    "house_number": "76",
+    "postal_code": "8005",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "amount": "167820.12",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "026915882401666239937432578",
+   "message": "Rechnung 0001/2025",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel *1(0119 22339 79",
+   "page": 1,
+   "bbox": [
+    1634,
+    319,
+    1965,
+    364
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Moru ac Badonesss 7640os Zurich",
+   "page": 1,
+   "bbox": [
+    1160,
+    512,
+    1663,
+    558
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    393,
+    935,
+    969,
+    1001
+   ]
+  },
+  {
+   "category": "other",
+   "text": "73012075 Uetcrschoin LS 896329",
+   "page": 1,
+   "bbox": [
+    406,
+    1133,
+    884,
+    1175
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MAR 488 Mechaniker Arbeitszeit",
+   "page": 1,
+   "bbox": [
+    501,
+    1181,
+    1090,
+    1236
+   ]
+  },
+  {
+   "category": "other",
+   "text": "81* 155 24525 12574 87",
+   "page": 1,
+   "bbox": [
+    782,
+    2156,
+    1204,
+    2206
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank fur Ihren Auttrag",
+   "page": 1,
+   "bbox": [
+    378,
+    2376,
+    909,
+    2433
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Iel +41(0119 223 39 79",
+   "page": 1,
+   "bbox": [
+    703,
+    2678,
+    992,
+    2714
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "payment.reference",
+    "type": "check_digit_invalid",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "reference 026915882401666230937432578 fails its check digit"
+   },
+   {
+    "field": "payment.reference",
+    "type": "conflict",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "the printed reference differs from the QR code (the printed reading fails its check digits)",
+    "candidates": [
+     "026915882401666230937432578",
+     "026915882401666239937432578"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1159,
+    563,
+    1543,
+    617
+   ],
+   "raw_text": "Elsinore Rescarch AC",
+   "normalized_value": "Elsinore Rescarch AC",
+   "confidence": 0.812,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1159,
+    603,
+    1380,
+    653
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.989,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1158,
+    643,
+    1416,
+    693
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.676,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1158,
+    643,
+    1416,
+    693
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.676,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1158,
+    643,
+    1416,
+    693
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.676,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    454,
+    536,
+    890,
+    592
+   ],
+   "raw_text": "Faktura-Nr 0001/2025",
+   "normalized_value": "0001/2025",
+   "confidence": 0.888,
+   "extraction_method": "label_value ('faktura-nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    378,
+    2293,
+    1946,
+    2367
+   ],
+   "raw_text": "Bitte überweisen Sie 167*820.12 CHF bis 08.03.2025 auf unser Konto CH2531916623386023055 ",
+   "normalized_value": "2025-03-08",
+   "confidence": 0.562,
+   "extraction_method": "label_value:date_dmy ('bis')"
+  },
+  {
+   "field_path": "invoice.customer_account_number",
+   "page": 1,
+   "bbox": [
+    450,
+    583,
+    816,
+    635
+   ],
+   "raw_text": "Kunden-Nr. 48441",
+   "normalized_value": "48441",
+   "confidence": 0.439,
+   "extraction_method": "label_value ('kunden-nr')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    486,
+    279,
+    683,
+    333
+   ],
+   "raw_text": "Marti AG",
+   "normalized_value": "Marti AG",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    487,
+    327,
+    779,
+    377
+   ],
+   "raw_text": "Badenerstrasse 76",
+   "normalized_value": "Badenerstrasse 76",
+   "confidence": 0.879,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1113,
+    2686,
+    1566,
+    2722
+   ],
+   "raw_text": "Che 606 157,778",
+   "normalized_value": "CHE-606.157.778",
+   "confidence": 0.053,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "8005",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Zürich",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    404,
+    1601,
+    872,
+    1642
+   ],
+   "raw_text": "77012025 Lieferschein LS 292330",
+   "normalized_value": {
+    "number": "LS292330",
+    "date": null
+   },
+   "confidence": 0.424,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    397,
+    1788,
+    877,
+    1836
+   ],
+   "raw_text": "22012025 Uoterschcin LS-595756",
+   "normalized_value": {
+    "number": "-595756",
+    "date": null
+   },
+   "confidence": 0.496,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    406,
+    1206,
+    1953,
+    1271
+   ],
+   "raw_text": "70107s Uclorschein [S-355148 0 25 Std 145.00 36 25",
+   "normalized_value": "25",
+   "confidence": 0.103,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    406,
+    1206,
+    1953,
+    1271
+   ],
+   "raw_text": "70107s Uclorschein [S-355148 0 25 Std 145.00 36 25",
+   "normalized_value": "145.00",
+   "confidence": 0.103,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    406,
+    1206,
+    1953,
+    1271
+   ],
+   "raw_text": "70107s Uclorschein [S-355148 0 25 Std 145.00 36 25",
+   "normalized_value": "70107s Uclorschein [S-355148 0 3 MAR-950 Vorfuhrung Motortahrzeugkontrolle PA 8950 8950 22012025 ` Lioterschein 1S-621655 MAR 950 Vorfuhrung 1 PA 8950 Motortahrzeugkontrolle 8950 18012025 Uoferschenn ( 5 262614 3 Stk 21000 63000 1401202s Uetarchcin [S 926726",
+   "confidence": 0.103,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    401,
+    1743,
+    1951,
+    1815
+   ],
+   "raw_text": "7 MAR-214 Winterreifen 215/65 RI6 € 500 Stk 210.00 1o500000",
+   "normalized_value": "500",
+   "confidence": 0.401,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    401,
+    1743,
+    1951,
+    1815
+   ],
+   "raw_text": "7 MAR-214 Winterreifen 215/65 RI6 € 500 Stk 210.00 1o500000",
+   "normalized_value": "210.00",
+   "confidence": 0.401,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    401,
+    1743,
+    1951,
+    1815
+   ],
+   "raw_text": "7 MAR-214 Winterreifen 215/65 RI6 € 500 Stk 210.00 1o500000",
+   "normalized_value": "Winterreifen 215/65 RI6 € 19012025 Uoterschein LS-S185S5",
+   "confidence": 0.401,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    396,
+    1935,
+    1950,
+    2005
+   ],
+   "raw_text": "9 MAR 214 Winterreifen 215/65 RI6 € 20 Stk 210.00 420000",
+   "normalized_value": "20",
+   "confidence": 0.455,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    396,
+    1935,
+    1950,
+    2005
+   ],
+   "raw_text": "9 MAR 214 Winterreifen 215/65 RI6 € 20 Stk 210.00 420000",
+   "normalized_value": "210.00",
+   "confidence": 0.455,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    396,
+    1935,
+    1950,
+    2005
+   ],
+   "raw_text": "9 MAR 214 Winterreifen 215/65 RI6 € 20 Stk 210.00 420000",
+   "normalized_value": "MAR 214 Winterreifen 215/65 RI6 € 24012oes Ucfonchein[S-gona Mehnvertsteuer",
+   "confidence": 0.455,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    1306,
+    2079,
+    1945,
+    2130
+   ],
+   "raw_text": "Zwischensumme 155 245.25 CHF",
+   "normalized_value": "155245.25",
+   "confidence": 0.455,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    1306,
+    2079,
+    1945,
+    2130
+   ],
+   "raw_text": "Zwischensumme 155 245.25 CHF",
+   "normalized_value": "Zwischensumme",
+   "confidence": 0.455,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    378,
+    2293,
+    1946,
+    2367
+   ],
+   "raw_text": "CH2531916623386023055",
+   "normalized_value": "CH2531916623386023055",
+   "confidence": 0.562,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1330,
+    2340,
+    1797,
+    2377
+   ],
+   "raw_text": "02 69158 82401 66623 09374 32578",
+   "normalized_value": "026915882401666230937432578",
+   "confidence": 0.506,
+   "extraction_method": "regex:reference"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    842,
+    2198,
+    1288,
+    2650
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH2531916623386023055",
+    "amount": "167820.12",
+    "currency": "CHF",
+    "reference": "026915882401666239937432578"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Marti AG",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Rechnung 0001/2025",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1306,
+    2204,
+    1946,
+    2257
+   ],
+   "raw_text": "Zu bezahlen 167'820.12 CHF",
+   "normalized_value": "167820.12",
+   "confidence": 0.685,
+   "extraction_method": "label_value ('zu bezahlen')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "167820.12",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-839b7aa60f57.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 44
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 38
+ },
+ "raw_ocr": {
+  "id": "doc-839b7aa60f57",
+  "file": "doc-839b7aa60f57.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Scnte V?",
+     "Marti AG",
+     "Badenerstrasse 76 Tel *1(0119 22339 79",
+     "CH-80os Zurich E-Man verkautamartich",
+     "Webymartich",
+     "Fakturadatum 06.02 2025 Moru ac Badonesss 7640os Zurich",
+     "Faktura-Nr 0001/2025 Elsinore Rescarch AC",
+     "Kunden-Nr. 48441 Austrasse 39",
+     "Lleferdatum 2501.2025 CH-4052 Basel",
+     "Auttrags-Nr. 434104",
+     "Rechnung 0001/2025",
+     "Sehr geehrte Damen und Herren",
+     "Pos ArlNi Artikelbezeichnung Mng Einh   Einzelpreis",
+     " MAR-488 Mechaniker Arbeitszeit Betrag",
+     "73012075 Uetcrschoin LS 896329 80 Std 14500 1760000",
+     "2 MAR 488 Mechaniker Arbeitszeit",
+     "70107s Uclorschein [S-355148 0 25 Std 145.00 36 25",
+     "3 MAR-950 Vorfuhrung",
+     "Motortahrzeugkontrolle PA 8950 8950",
+     "22012025 ` Lioterschein 1S-621655",
+     "MAR 950 Vorfuhrung PA",
+     "Motortahrzeugkontrolle 1 8950 8950",
+     "18012025 Uoferschenn ( 5 262614",
+     "5 MAR-214 Winterreifen 215/65 RI6 € 10o Stk 21000 2100000",
+     "77012025 Lieferschein LS 292330",
+     "6 MAR-214 Winterreifen 215/65 R16 €",
+     "3 Stk 21000 63000",
+     "1401202s Uetarchcin [S 926726",
+     "7 MAR-214 Winterreifen 215/65 RI6 € 500 Stk 210.00 1o500000",
+     "22012025 Uoterschcin LS-595756",
+     "8 MAR-214 Winterreifen 215/65 RI6 € 60 Stk 21000 12*60000",
+     "19012025 Uoterschein LS-S185S5",
+     "9 MAR 214 Winterreifen 215/65 RI6 € 20 Stk 210.00 420000",
+     "24012oes Ucfonchein[S-gona",
+     "Mehnvertsteuer",
+     "Zwischensumme 155 245.25 CHF",
+     "MWST-Satz Notto Stcucr",
+     "81* 155 24525 12574 87 Steuer 12*57487",
+     "Zu bezahlen 167'820.12 CHF",
+     "Bitte überweisen Sie 167*820.12 CHF bis 08.03.2025 auf unser Konto CH2531916623386023055 ",
+     "Besten Dank fur Ihren Auttrag",
+     "MouAc Iel +41(0119 223 39 79 MvsiNe Che 606 157,778 MST Cuichtsstano is{ Zurich",
+     "8a84nersiia88e 78 EMh verhajamonlch",
+     "Rcos Zorkch Wedummmnjicn"
+    ],
+    "words": [
+     {
+      "text": "Scnte V?",
+      "conf": 0.152,
+      "box": [
+       1854,
+       244,
+       1965,
+       281
+      ]
+     },
+     {
+      "text": "Marti AG",
+      "conf": 0.999,
+      "box": [
+       486,
+       279,
+       683,
+       333
+      ]
+     },
+     {
+      "text": "Badenerstrasse 76",
+      "conf": 0.879,
+      "box": [
+       487,
+       327,
+       779,
+       377
+      ]
+     },
+     {
+      "text": "Tel *1(0119 22339 79",
+      "conf": 0.193,
+      "box": [
+       1634,
+       319,
+       1965,
+       364
+      ]
+     },
+     {
+      "text": "CH-80os Zurich",
+      "conf": 0.368,
+      "box": [
+       486,
+       363,
+       737,
+       408
+      ]
+     },
+     {
+      "text": "E-Man verkautamartich",
+      "conf": 0.304,
+      "box": [
+       1590,
+       352,
+       1967,
+       405
+      ]
+     },
+     {
+      "text": "Webymartich",
+      "conf": 0.272,
+      "box": [
+       1673,
+       393,
+       1965,
+       433
+      ]
+     },
+     {
+      "text": "Fakturadatum",
+      "conf": 0.995,
+      "box": [
+       398,
+       487,
+       677,
+       538
+      ]
+     },
+     {
+      "text": "06.02 2025",
+      "conf": 0.756,
+      "box": [
+       706,
+       497,
+       901,
+       547
+      ]
+     },
+     {
+      "text": "Moru ac",
+      "conf": 0.051,
+      "box": [
+       1160,
+       512,
+       1272,
+       543
+      ]
+     },
+     {
+      "text": "Badonesss 7640os Zurich",
+      "conf": 0.021,
+      "box": [
+       1278,
+       513,
+       1663,
+       558
+      ]
+     },
+     {
+      "text": "Faktura-Nr",
+      "conf": 0.888,
+      "box": [
+       454,
+       536,
+       676,
+       587
+      ]
+     },
+     {
+      "text": "0001/2025",
+      "conf": 0.981,
+      "box": [
+       707,
+       547,
+       890,
+       592
+      ]
+     },
+     {
+      "text": "Kunden-Nr.",
+      "conf": 0.439,
+      "box": [
+       450,
+       583,
+       677,
+       633
+      ]
+     },
+     {
+      "text": "Elsinore Rescarch AC",
+      "conf": 0.812,
+      "box": [
+       1159,
+       563,
+       1543,
+       617
+      ]
+     },
+     {
+      "text": "48441",
+      "conf": 0.498,
+      "box": [
+       707,
+       594,
+       816,
+       635
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.989,
+      "box": [
+       1159,
+       603,
+       1380,
+       653
+      ]
+     },
+     {
+      "text": "Lleferdatum",
+      "conf": 0.463,
+      "box": [
+       435,
+       631,
+       677,
+       683
+      ]
+     },
+     {
+      "text": "2501.2025",
+      "conf": 0.904,
+      "box": [
+       706,
+       644,
+       884,
+       685
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.676,
+      "box": [
+       1158,
+       643,
+       1416,
+       693
+      ]
+     },
+     {
+      "text": "Auttrags-Nr.",
+      "conf": 0.672,
+      "box": [
+       435,
+       679,
+       677,
+       732
+      ]
+     },
+     {
+      "text": "434104",
+      "conf": 0.948,
+      "box": [
+       707,
+       689,
+       836,
+       733
+      ]
+     },
+     {
+      "text": "Rechnung 0001/2025",
+      "conf": 0.853,
+      "box": [
+       385,
+       823,
+       985,
+       920
+      ]
+     },
+     {
+      "text": "Sehr geehrte Damen und Herren",
+      "conf": 0.958,
+      "box": [
+       393,
+       935,
+       969,
+       1001
+      ]
+     },
+     {
+      "text": "ArlNi",
+      "conf": 0.074,
+      "box": [
+       501,
+       1026,
+       640,
+       1064
+      ]
+     },
+     {
+      "text": "Artikelbezeichnung",
+      "conf": 0.999,
+      "box": [
+       690,
+       1020,
+       1055,
+       1089
+      ]
+     },
+     {
+      "text": "",
+      "conf": 0.0,
+      "box": [
+       410,
+       1089,
+       427,
+       1111
+      ]
+     },
+     {
+      "text": "Einh   Einzelpreis",
+      "conf": 0.759,
+      "box": [
+       1431,
+       1052,
+       1751,
+       1107
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 0.999,
+      "box": [
+       1821,
+       1063,
+       1954,
+       1116
+      ]
+     },
+     {
+      "text": "MAR-488",
+      "conf": 0.679,
+      "box": [
+       504,
+       1085,
+       675,
+       1125
+      ]
+     },
+     {
+      "text": "Mechaniker Arbeitszeit",
+      "conf": 0.999,
+      "box": [
+       691,
+       1088,
+       1093,
+       1144
+      ]
+     },
+     {
+      "text": "73012075",
+      "conf": 0.436,
+      "box": [
+       406,
+       1133,
+       551,
+       1164
+      ]
+     },
+     {
+      "text": "Uetcrschoin LS 896329",
+      "conf": 0.314,
+      "box": [
+       563,
+       1137,
+       884,
+       1175
+      ]
+     },
+     {
+      "text": "80",
+      "conf": 0.999,
+      "box": [
+       1358,
+       1110,
+       1414,
+       1148
+      ]
+     },
+     {
+      "text": "Std",
+      "conf": 0.57,
+      "box": [
+       1428,
+       1111,
+       1504,
+       1154
+      ]
+     },
+     {
+      "text": "14500",
+      "conf": 0.863,
+      "box": [
+       1631,
+       1117,
+       1749,
+       1161
+      ]
+     },
+     {
+      "text": "1760000",
+      "conf": 0.574,
+      "box": [
+       1793,
+       1122,
+       1954,
+       1166
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       406,
+       1180,
+       432,
+       1211
+      ]
+     },
+     {
+      "text": "MAR 488",
+      "conf": 0.57,
+      "box": [
+       501,
+       1181,
+       672,
+       1221
+      ]
+     },
+     {
+      "text": "Mechaniker Arbeitszeit",
+      "conf": 0.963,
+      "box": [
+       689,
+       1185,
+       1090,
+       1236
+      ]
+     },
+     {
+      "text": "70107s",
+      "conf": 0.125,
+      "box": [
+       406,
+       1229,
+       551,
+       1260
+      ]
+     },
+     {
+      "text": "0 25",
+      "conf": 0.759,
+      "box": [
+       1334,
+       1206,
+       1414,
+       1244
+      ]
+     },
+     {
+      "text": "Std",
+      "conf": 0.942,
+      "box": [
+       1430,
+       1208,
+       1500,
+       1246
+      ]
+     },
+     {
+      "text": "145.00",
+      "conf": 0.727,
+      "box": [
+       1632,
+       1213,
+       1748,
+       1253
+      ]
+     },
+     {
+      "text": "36 25",
+      "conf": 0.401,
+      "box": [
+       1856,
+       1220,
+       1953,
+       1258
+      ]
+     },
+     {
+      "text": "Uclorschein [S-355148",
+      "conf": 0.103,
+      "box": [
+       560,
+       1231,
+       877,
+       1271
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.778,
+      "box": [
+       406,
+       1276,
+       432,
+       1309
+      ]
+     },
+     {
+      "text": "MAR-950",
+      "conf": 0.567,
+      "box": [
+       501,
+       1277,
+       667,
+       1317
+      ]
+     },
+     {
+      "text": "Vorfuhrung",
+      "conf": 0.984,
+      "box": [
+       687,
+       1275,
+       898,
+       1336
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 0.99,
+      "box": [
+       1432,
+       1304,
+       1485,
+       1342
+      ]
+     },
+     {
+      "text": "8950",
+      "conf": 0.988,
+      "box": [
+       1646,
+       1309,
+       1748,
+       1349
+      ]
+     },
+     {
+      "text": "8950",
+      "conf": 0.998,
+      "box": [
+       1852,
+       1313,
+       1954,
+       1356
+      ]
+     },
+     {
+      "text": "Motortahrzeugkontrolle",
+      "conf": 0.977,
+      "box": [
+       688,
+       1318,
+       1106,
+       1379
+      ]
+     },
+     {
+      "text": "22012025 ` Lioterschein 1S-621655",
+      "conf": 0.271,
+      "box": [
+       401,
+       1362,
+       875,
+       1410
+      ]
+     },
+     {
+      "text": "MAR 950",
+      "conf": 0.673,
+      "box": [
+       499,
+       1415,
+       667,
+       1455
+      ]
+     },
+     {
+      "text": "Vorfuhrung",
+      "conf": 0.711,
+      "box": [
+       685,
+       1411,
+       898,
+       1471
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.1,
+      "box": [
+       1392,
+       1444,
+       1407,
+       1466
+      ]
+     },
+     {
+      "text": "PA",
+      "conf": 0.976,
+      "box": [
+       1432,
+       1437,
+       1485,
+       1475
+      ]
+     },
+     {
+      "text": "8950",
+      "conf": 0.979,
+      "box": [
+       1646,
+       1444,
+       1748,
+       1482
+      ]
+     },
+     {
+      "text": "8950",
+      "conf": 0.997,
+      "box": [
+       1852,
+       1448,
+       1954,
+       1491
+      ]
+     },
+     {
+      "text": "Motortahrzeugkontrolle",
+      "conf": 0.994,
+      "box": [
+       686,
+       1454,
+       1104,
+       1515
+      ]
+     },
+     {
+      "text": "18012025",
+      "conf": 0.82,
+      "box": [
+       400,
+       1499,
+       545,
+       1537
+      ]
+     },
+     {
+      "text": "Uoferschenn ( 5 262614",
+      "conf": 0.12,
+      "box": [
+       555,
+       1505,
+       872,
+       1544
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 0.999,
+      "box": [
+       401,
+       1549,
+       430,
+       1582
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 0.669,
+      "box": [
+       497,
+       1546,
+       657,
+       1594
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 €",
+      "conf": 0.791,
+      "box": [
+       687,
+       1552,
+       1121,
+       1604
+      ]
+     },
+     {
+      "text": "10o",
+      "conf": 0.573,
+      "box": [
+       1343,
+       1570,
+       1411,
+       1611
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.996,
+      "box": [
+       1430,
+       1573,
+       1497,
+       1611
+      ]
+     },
+     {
+      "text": "77012025",
+      "conf": 0.588,
+      "box": [
+       404,
+       1601,
+       538,
+       1632
+      ]
+     },
+     {
+      "text": "Lieferschein LS 292330",
+      "conf": 0.424,
+      "box": [
+       550,
+       1601,
+       872,
+       1642
+      ]
+     },
+     {
+      "text": "21000",
+      "conf": 0.985,
+      "box": [
+       1631,
+       1577,
+       1749,
+       1621
+      ]
+     },
+     {
+      "text": "2100000",
+      "conf": 0.794,
+      "box": [
+       1782,
+       1579,
+       1952,
+       1627
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.999,
+      "box": [
+       401,
+       1645,
+       430,
+       1678
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 0.87,
+      "box": [
+       496,
+       1646,
+       655,
+       1687
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 R16 €",
+      "conf": 0.767,
+      "box": [
+       687,
+       1650,
+       1121,
+       1700
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.926,
+      "box": [
+       1381,
+       1670,
+       1408,
+       1703
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.998,
+      "box": [
+       1427,
+       1669,
+       1500,
+       1707
+      ]
+     },
+     {
+      "text": "1401202s",
+      "conf": 0.106,
+      "box": [
+       401,
+       1697,
+       541,
+       1728
+      ]
+     },
+     {
+      "text": "Uetarchcin [S 926726",
+      "conf": 0.317,
+      "box": [
+       553,
+       1699,
+       875,
+       1739
+      ]
+     },
+     {
+      "text": "21000",
+      "conf": 0.989,
+      "box": [
+       1631,
+       1673,
+       1747,
+       1716
+      ]
+     },
+     {
+      "text": "63000",
+      "conf": 0.673,
+      "box": [
+       1828,
+       1678,
+       1951,
+       1721
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.963,
+      "box": [
+       401,
+       1743,
+       425,
+       1772
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 0.44,
+      "box": [
+       496,
+       1745,
+       653,
+       1783
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 €",
+      "conf": 0.809,
+      "box": [
+       687,
+       1745,
+       1121,
+       1796
+      ]
+     },
+     {
+      "text": "500",
+      "conf": 0.549,
+      "box": [
+       1336,
+       1762,
+       1411,
+       1803
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.997,
+      "box": [
+       1425,
+       1763,
+       1499,
+       1807
+      ]
+     },
+     {
+      "text": "22012025",
+      "conf": 0.813,
+      "box": [
+       397,
+       1788,
+       545,
+       1828
+      ]
+     },
+     {
+      "text": "Uoterschcin LS-595756",
+      "conf": 0.496,
+      "box": [
+       555,
+       1795,
+       877,
+       1836
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.787,
+      "box": [
+       1630,
+       1768,
+       1749,
+       1812
+      ]
+     },
+     {
+      "text": "1o500000",
+      "conf": 0.401,
+      "box": [
+       1762,
+       1772,
+       1951,
+       1815
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       399,
+       1839,
+       428,
+       1871
+      ]
+     },
+     {
+      "text": "MAR-214",
+      "conf": 0.761,
+      "box": [
+       496,
+       1841,
+       653,
+       1881
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 €",
+      "conf": 0.345,
+      "box": [
+       685,
+       1842,
+       1119,
+       1892
+      ]
+     },
+     {
+      "text": "60",
+      "conf": 0.738,
+      "box": [
+       1356,
+       1858,
+       1411,
+       1899
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.991,
+      "box": [
+       1427,
+       1861,
+       1500,
+       1899
+      ]
+     },
+     {
+      "text": "19012025",
+      "conf": 0.401,
+      "box": [
+       395,
+       1885,
+       540,
+       1922
+      ]
+     },
+     {
+      "text": "Uoterschein LS-S185S5",
+      "conf": 0.249,
+      "box": [
+       550,
+       1889,
+       864,
+       1928
+      ]
+     },
+     {
+      "text": "21000",
+      "conf": 0.945,
+      "box": [
+       1630,
+       1864,
+       1747,
+       1908
+      ]
+     },
+     {
+      "text": "12*60000",
+      "conf": 0.861,
+      "box": [
+       1786,
+       1869,
+       1951,
+       1911
+      ]
+     },
+     {
+      "text": "9",
+      "conf": 0.974,
+      "box": [
+       396,
+       1935,
+       425,
+       1967
+      ]
+     },
+     {
+      "text": "MAR 214",
+      "conf": 0.772,
+      "box": [
+       494,
+       1937,
+       650,
+       1977
+      ]
+     },
+     {
+      "text": "Winterreifen 215/65 RI6 €",
+      "conf": 0.455,
+      "box": [
+       682,
+       1940,
+       1119,
+       1988
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 0.999,
+      "box": [
+       1356,
+       1954,
+       1411,
+       1995
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 0.932,
+      "box": [
+       1427,
+       1957,
+       1497,
+       1995
+      ]
+     },
+     {
+      "text": "24012oes",
+      "conf": 0.112,
+      "box": [
+       396,
+       1985,
+       543,
+       2018
+      ]
+     },
+     {
+      "text": "Ucfonchein[S-gona",
+      "conf": 0.136,
+      "box": [
+       555,
+       1987,
+       874,
+       2027
+      ]
+     },
+     {
+      "text": "210.00",
+      "conf": 0.914,
+      "box": [
+       1628,
+       1960,
+       1747,
+       2003
+      ]
+     },
+     {
+      "text": "420000",
+      "conf": 0.941,
+      "box": [
+       1799,
+       1964,
+       1950,
+       2005
+      ]
+     },
+     {
+      "text": "Mehnvertsteuer",
+      "conf": 0.381,
+      "box": [
+       658,
+       2056,
+       927,
+       2100
+      ]
+     },
+     {
+      "text": "Zwischensumme",
+      "conf": 0.716,
+      "box": [
+       1306,
+       2079,
+       1609,
+       2124
+      ]
+     },
+     {
+      "text": "155 245.25 CHF",
+      "conf": 0.455,
+      "box": [
+       1691,
+       2090,
+       1945,
+       2130
+      ]
+     },
+     {
+      "text": "MWST-Satz",
+      "conf": 0.765,
+      "box": [
+       678,
+       2107,
+       860,
+       2146
+      ]
+     },
+     {
+      "text": "Notto",
+      "conf": 0.527,
+      "box": [
+       944,
+       2113,
+       1040,
+       2150
+      ]
+     },
+     {
+      "text": "Stcucr",
+      "conf": 0.976,
+      "box": [
+       1091,
+       2116,
+       1200,
+       2155
+      ]
+     },
+     {
+      "text": "81*",
+      "conf": 0.468,
+      "box": [
+       782,
+       2156,
+       862,
+       2192
+      ]
+     },
+     {
+      "text": "155 24525",
+      "conf": 0.559,
+      "box": [
+       888,
+       2159,
+       1042,
+       2197
+      ]
+     },
+     {
+      "text": "12574 87",
+      "conf": 0.817,
+      "box": [
+       1068,
+       2164,
+       1204,
+       2206
+      ]
+     },
+     {
+      "text": "Steuer",
+      "conf": 0.927,
+      "box": [
+       1307,
+       2136,
+       1426,
+       2174
+      ]
+     },
+     {
+      "text": "12*57487",
+      "conf": 0.629,
+      "box": [
+       1789,
+       2149,
+       1943,
+       2187
+      ]
+     },
+     {
+      "text": "Zu bezahlen",
+      "conf": 0.685,
+      "box": [
+       1306,
+       2204,
+       1560,
+       2252
+      ]
+     },
+     {
+      "text": "167'820.12 CHF",
+      "conf": 0.939,
+      "box": [
+       1650,
+       2208,
+       1946,
+       2257
+      ]
+     },
+     {
+      "text": "Bitte überweisen Sie 167*820.12 CHF bis 08.03.2025 auf unser Konto CH2531916623386023055 ",
+      "conf": 0.562,
+      "box": [
+       378,
+       2293,
+       1946,
+       2367
+      ]
+     },
+     {
+      "text": "Besten Dank fur Ihren Auttrag",
+      "conf": 0.732,
+      "box": [
+       378,
+       2376,
+       909,
+       2433
+      ]
+     },
+     {
+      "text": "MouAc",
+      "conf": 0.061,
+      "box": [
+       374,
+       2676,
+       494,
+       2705
+      ]
+     },
+     {
+      "text": "Iel +41(0119 223 39 79",
+      "conf": 0.101,
+      "box": [
+       703,
+       2678,
+       992,
+       2714
+      ]
+     },
+     {
+      "text": "MvsiNe",
+      "conf": 0.053,
+      "box": [
+       1113,
+       2687,
+       1252,
+       2715
+      ]
+     },
+     {
+      "text": "Che 606 157,778 MST",
+      "conf": 0.188,
+      "box": [
+       1262,
+       2686,
+       1566,
+       2722
+      ]
+     },
+     {
+      "text": "Cuichtsstano is{ Zurich",
+      "conf": 0.175,
+      "box": [
+       1648,
+       2690,
+       1960,
+       2727
+      ]
+     },
+     {
+      "text": "8a84nersiia88e 78",
+      "conf": 0.003,
+      "box": [
+       374,
+       2708,
+       620,
+       2740
+      ]
+     },
+     {
+      "text": "EMh verhajamonlch",
+      "conf": 0.087,
+      "box": [
+       703,
+       2710,
+       1029,
+       2748
+      ]
+     },
+     {
+      "text": "Rcos Zorkch",
+      "conf": 0.243,
+      "box": [
+       374,
+       2741,
+       536,
+       2772
+      ]
+     },
+     {
+      "text": "Wedummmnjicn",
+      "conf": 0.014,
+      "box": [
+       707,
+       2748,
+       959,
+       2779
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 0.653,
+      "box": [
+       405,
+       1020,
+       485,
+       1063
+      ]
+     },
+     {
+      "text": "Mng",
+      "conf": 0.981,
+      "box": [
+       1312,
+       1046,
+       1419,
+       1101
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Emplangsschein Zahlteil Konto / Zahtbaran",
+     "CH25 3191 6623 3860 2305 5",
+     "Konolenna Mau AG",
+     "Chz5 3191 6623 38602305 5 8a0cncisuasse 76",
+     "MuuAG CH 8005 Zunch",
+     "@adenerstasse 76",
+     "CH 8005 Zuch Rclcren",
+     "02 69158 82401 66623 09374 32578",
+     "Acicen",
+     "02 69158 82401 66623 98374 32578",
+     "Zusaulche Inlormanonen",
+     "Lnbe Ocp Rechnung 0001/2025",
+     "Elsnoe Reseach AG",
+     "Ausuasse 39 ahibar Oucn",
+     "CH4052 Bascl Elsinore Reseach AG",
+     "Ausuasse 39",
+     "CH4052 8asel",
+     "Wahung   8queo Wahung Bcuao",
+     "Che 167 82012 ChF 167 820 12",
+     "Annanmcslouo"
+    ],
+    "words": [
+     {
+      "text": "Zahlteil",
+      "conf": 0.753,
+      "box": [
+       839,
+       2113,
+       967,
+       2152
+      ]
+     },
+     {
+      "text": "Konto / Zahtbaran",
+      "conf": 0.206,
+      "box": [
+       1334,
+       2111,
+       1561,
+       2143
+      ]
+     },
+     {
+      "text": "Emplangsschein",
+      "conf": 0.996,
+      "box": [
+       246,
+       2116,
+       518,
+       2167
+      ]
+     },
+     {
+      "text": "CH25 3191 6623 3860 2305 5",
+      "conf": 0.549,
+      "box": [
+       1333,
+       2140,
+       1714,
+       2177
+      ]
+     },
+     {
+      "text": "Konolenna",
+      "conf": 0.126,
+      "box": [
+       248,
+       2174,
+       444,
+       2204
+      ]
+     },
+     {
+      "text": "Mau AG",
+      "conf": 0.196,
+      "box": [
+       1334,
+       2177,
+       1449,
+       2209
+      ]
+     },
+     {
+      "text": "Chz5 3191 6623 38602305 5",
+      "conf": 0.388,
+      "box": [
+       247,
+       2201,
+       618,
+       2238
+      ]
+     },
+     {
+      "text": "8a0cncisuasse 76",
+      "conf": 0.159,
+      "box": [
+       1334,
+       2212,
+       1573,
+       2244
+      ]
+     },
+     {
+      "text": "MuuAG",
+      "conf": 0.174,
+      "box": [
+       248,
+       2238,
+       361,
+       2270
+      ]
+     },
+     {
+      "text": "CH 8005 Zunch",
+      "conf": 0.505,
+      "box": [
+       1333,
+       2244,
+       1536,
+       2281
+      ]
+     },
+     {
+      "text": "@adenerstasse 76",
+      "conf": 0.271,
+      "box": [
+       246,
+       2273,
+       480,
+       2305
+      ]
+     },
+     {
+      "text": "CH 8005 Zuch",
+      "conf": 0.426,
+      "box": [
+       246,
+       2306,
+       444,
+       2338
+      ]
+     },
+     {
+      "text": "Rclcren",
+      "conf": 0.136,
+      "box": [
+       1334,
+       2314,
+       1447,
+       2343
+      ]
+     },
+     {
+      "text": "Acicen",
+      "conf": 0.079,
+      "box": [
+       248,
+       2359,
+       343,
+       2383
+      ]
+     },
+     {
+      "text": "02 69158 82401 66623 09374 32578",
+      "conf": 0.506,
+      "box": [
+       1330,
+       2340,
+       1797,
+       2377
+      ]
+     },
+     {
+      "text": "02 69158 82401 66623 98374 32578",
+      "conf": 0.401,
+      "box": [
+       242,
+       2381,
+       696,
+       2417
+      ]
+     },
+     {
+      "text": "Zusaulche Inlormanonen",
+      "conf": 0.277,
+      "box": [
+       1334,
+       2412,
+       1649,
+       2439
+      ]
+     },
+     {
+      "text": "Lnbe Ocp",
+      "conf": 0.068,
+      "box": [
+       243,
+       2433,
+       396,
+       2459
+      ]
+     },
+     {
+      "text": "Rechnung 0001/2025",
+      "conf": 0.629,
+      "box": [
+       1332,
+       2441,
+       1607,
+       2481
+      ]
+     },
+     {
+      "text": "Elsnoe Reseach AG",
+      "conf": 0.219,
+      "box": [
+       243,
+       2460,
+       518,
+       2492
+      ]
+     },
+     {
+      "text": "Ausuasse 39",
+      "conf": 0.313,
+      "box": [
+       243,
+       2496,
+       409,
+       2528
+      ]
+     },
+     {
+      "text": "ahibar Oucn",
+      "conf": 0.162,
+      "box": [
+       1331,
+       2509,
+       1508,
+       2538
+      ]
+     },
+     {
+      "text": "CH4052 Bascl",
+      "conf": 0.116,
+      "box": [
+       243,
+       2531,
+       434,
+       2563
+      ]
+     },
+     {
+      "text": "Elsinore Reseach AG",
+      "conf": 0.542,
+      "box": [
+       1333,
+       2538,
+       1615,
+       2574
+      ]
+     },
+     {
+      "text": "Ausuasse 39",
+      "conf": 0.367,
+      "box": [
+       1334,
+       2577,
+       1503,
+       2609
+      ]
+     },
+     {
+      "text": "CH4052 8asel",
+      "conf": 0.252,
+      "box": [
+       1331,
+       2610,
+       1530,
+       2642
+      ]
+     },
+     {
+      "text": "Wahung   8queo",
+      "conf": 0.033,
+      "box": [
+       238,
+       2725,
+       434,
+       2763
+      ]
+     },
+     {
+      "text": "Wahung Bcuao",
+      "conf": 0.343,
+      "box": [
+       833,
+       2721,
+       1041,
+       2760
+      ]
+     },
+     {
+      "text": "Che",
+      "conf": 0.293,
+      "box": [
+       241,
+       2772,
+       303,
+       2804
+      ]
+     },
+     {
+      "text": "167 82012",
+      "conf": 0.543,
+      "box": [
+       354,
+       2774,
+       498,
+       2804
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.243,
+      "box": [
+       835,
+       2769,
+       900,
+       2801
+      ]
+     },
+     {
+      "text": "167 820 12",
+      "conf": 0.821,
+      "box": [
+       952,
+       2769,
+       1098,
+       2801
+      ]
+     },
+     {
+      "text": "Annanmcslouo",
+      "conf": 0.092,
+      "box": [
+       585,
+       2865,
+       743,
+       2892
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,910 @@
+{
+ "document": {
+  "id": "doc-f529a950b94d",
+  "file": "doc-f529a950b94d.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 3,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": null,
+  "due_date": "2026-04-06",
+  "order_date": null,
+  "delivery_date": "2026-03-17",
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Kartonagen Tösstal AG",
+  "address": {
+   "street": "Uterdorfstrasse 91",
+   "postal_code": "8404",
+   "city": "Winterthur",
+   "country": "CH"
+  },
+  "phone": "+41 (0)20 781 79 82",
+  "email": "office@kartonagen-toesstal.ch",
+  "website": "www.kartonagen-toesstal.ch",
+  "vat_id": "CHE-890.808.836",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "3257.75",
+   "tax_amount": "263.88"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "3257.75",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "890808.836",
+  "total_including_tax": "3521.63",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Zahlbar innert 14 Tagen netto.",
+  "iban": "CH1611991313830916072",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Kartonagen Tösstal AG",
+  "reference": null,
+  "additional_information": "Faktura 00086",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1611991313830916072",
+   "creditor": {
+    "name": "Kartonagen Tösstal AG",
+    "street": "Uterdorfstrasse",
+    "house_number": "91",
+    "postal_code": "8404",
+    "city": "Winterthur",
+    "country": "CH"
+   },
+   "amount": "3521.63",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "NON",
+   "reference": null,
+   "message": "Faktura 00086",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefon +41 (0)20 781 79 82",
+   "page": 1,
+   "bbox": [
+    1419,
+    298,
+    1828,
+    327
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Kartonagen Tösstal AG · Uterdorfstrasse 91 · 8404 Winterthur",
+   "page": 1,
+   "bbox": [
+    1046,
+    727,
+    1773,
+    752
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    189,
+    1387,
+    739,
+    1422
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:",
+   "page": 1,
+   "bbox": [
+    190,
+    1475,
+    1097,
+    1511
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Faltkarton 600 x 400 x 400",
+   "page": 1,
+   "bbox": [
+    288,
+    1733,
+    747,
+    1759
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Klebeband PP braun, 36",
+   "page": 1,
+   "bbox": [
+    288,
+    1892,
+    692,
+    1922
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 14 Tagen netto.",
+   "page": 2,
+   "bbox": [
+    189,
+    775,
+    696,
+    811
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Winterthur.",
+   "page": 2,
+   "bbox": [
+    188,
+    870,
+    568,
+    890
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E m p f a n g s s c h e i n",
+   "page": 3,
+   "bbox": [
+    51,
+    1963,
+    313,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Z a h l t e i l",
+   "page": 3,
+   "bbox": [
+    660,
+    1963,
+    773,
+    1988
+   ]
+  },
+  {
+   "category": "other",
+   "text": "K o n t o / Z a h l b a r a n",
+   "page": 3,
+   "bbox": [
+    1163,
+    1969,
+    1379,
+    1988
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H 1 6 1 1 9 9 1 3 1 3 8 3 0 9 1 6 0 7 2",
+   "page": 3,
+   "bbox": [
+    1162,
+    2002,
+    1532,
+    2022
+   ]
+  },
+  {
+   "category": "other",
+   "text": "K a r t o n a g e n T ö s s t a l A G",
+   "page": 3,
+   "bbox": [
+    1163,
+    2036,
+    1448,
+    2062
+   ]
+  },
+  {
+   "category": "other",
+   "text": "U t e r d o r f s t r a s s e 9 1",
+   "page": 3,
+   "bbox": [
+    1163,
+    2071,
+    1388,
+    2091
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 8 4 0 4 W i n t e r t h u r",
+   "page": 3,
+   "bbox": [
+    1202,
+    2105,
+    1407,
+    2126
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Z u s ä t z l i c h e I n f o r m a t i o n e n",
+   "page": 3,
+   "bbox": [
+    1162,
+    2171,
+    1469,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Z a h l b a r d u r c h",
+   "page": 3,
+   "bbox": [
+    49,
+    2203,
+    196,
+    2219
+   ]
+  },
+  {
+   "category": "other",
+   "text": "F a k t u r a 0 0 0 8 6",
+   "page": 3,
+   "bbox": [
+    1163,
+    2203,
+    1339,
+    2224
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E l s i n o r e R e s e a r c h A G",
+   "page": 3,
+   "bbox": [
+    51,
+    2233,
+    321,
+    2254
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A u s t r a s s e 3 9",
+   "page": 3,
+   "bbox": [
+    49,
+    2268,
+    210,
+    2288
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 4 0 5 2 B a s e l",
+   "page": 3,
+   "bbox": [
+    90,
+    2302,
+    235,
+    2323
+   ]
+  },
+  {
+   "category": "other",
+   "text": "W ä h r u n g",
+   "page": 3,
+   "bbox": [
+    49,
+    2582,
+    144,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "W ä h r u n g B e t r a g",
+   "page": 3,
+   "bbox": [
+    659,
+    2580,
+    855,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A n n a h m e s t e l l e",
+   "page": 3,
+   "bbox": [
+    403,
+    2719,
+    560,
+    2736
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 3257.75 + tax 890808.836 = 894066.586, the invoice shows 3521.63 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "3521.63",
+     "894066.586"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 263.88, the tax total shows 890808.836",
+    "candidates": [
+     "890808.836",
+     "263.88"
+    ]
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1046,
+    798,
+    1423,
+    826
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1044,
+    860,
+    1269,
+    885
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1044,
+    917,
+    1231,
+    944
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1044,
+    917,
+    1231,
+    944
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1045,
+    976,
+    1183,
+    1004
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    874,
+    1263,
+    1380,
+    1300
+   ],
+   "raw_text": "Zahlbar bis: 6. April 2026",
+   "normalized_value": "2026-04-06",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('zahlbar bis')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    190,
+    734,
+    807,
+    772
+   ],
+   "raw_text": "Leistungsdatum: 17. März 2026",
+   "normalized_value": "2026-03-17",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('leistungsdatum')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    456,
+    304,
+    1005,
+    352
+   ],
+   "raw_text": "Kartonagen Tösstal AG",
+   "normalized_value": "Kartonagen Tösstal AG",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    455,
+    379,
+    732,
+    403
+   ],
+   "raw_text": "Uterdorfstrasse 91",
+   "normalized_value": "Uterdorfstrasse 91",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    454,
+    432,
+    712,
+    457
+   ],
+   "raw_text": "8404 Winterthur",
+   "normalized_value": "8404",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    454,
+    432,
+    712,
+    457
+   ],
+   "raw_text": "8404 Winterthur",
+   "normalized_value": "Winterthur",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    455,
+    485,
+    579,
+    510
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1419,
+    298,
+    1828,
+    327
+   ],
+   "raw_text": "Telefon +41 (0)20 781 79 82",
+   "normalized_value": "+41 (0)20 781 79 82",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1323,
+    352,
+    1827,
+    385
+   ],
+   "raw_text": "E office@kartonagen-toesstal.ch",
+   "normalized_value": "office@kartonagen-toesstal.ch",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1387,
+    406,
+    1827,
+    438
+   ],
+   "raw_text": "www.kartonagen-toesstal.ch",
+   "normalized_value": "www.kartonagen-toesstal.ch",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    455,
+    550,
+    1030,
+    573
+   ],
+   "raw_text": "CHE-890.808.836",
+   "normalized_value": "CHE-890.808.836",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    314,
+    387,
+    762,
+    409
+   ],
+   "raw_text": "8.1% 3257.75 263.88",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "3257.75",
+    "tax_amount": "263.88"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    189,
+    775,
+    696,
+    811
+   ],
+   "raw_text": "Zahlbar innert 14 Tagen netto.",
+   "normalized_value": "Zahlbar innert 14 Tagen netto.",
+   "confidence": null,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 3,
+   "bbox": [
+    659,
+    2050,
+    1110,
+    2500
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1611991313830916072",
+    "amount": "3521.63",
+    "currency": "CHF",
+    "reference": null
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH1611991313830916072",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Kartonagen Tösstal AG",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Faktura 00086",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    206,
+    482,
+    1858,
+    509
+   ],
+   "raw_text": "Total netto 3257.75",
+   "normalized_value": "3257.75",
+   "confidence": null,
+   "extraction_method": "label_value ('total netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    455,
+    550,
+    1030,
+    573
+   ],
+   "raw_text": "MWST-Nr. : CHE-890.808.836 MWST",
+   "normalized_value": "890808.836",
+   "confidence": null,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    210,
+    644,
+    1858,
+    685
+   ],
+   "raw_text": "Rechnungsbetrag CHF 3521.63",
+   "normalized_value": "3521.63",
+   "confidence": null,
+   "extraction_method": "label_value ('rechnungsbetrag')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-f529a950b94d.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 27
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 9
+   },
+   {
+    "page": 3,
+    "source": "text_layer",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 108
+ },
+ "raw_ocr": {
+  "id": "doc-f529a950b94d",
+  "file": "doc-f529a950b94d.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Kartonagen Tösstal AG",
+     "Uterdorfstrasse 91",
+     "8404 Winterthur",
+     "Schweiz",
+     "MWST-Nr.: CHE-890.808.836 MWST",
+     "Telefon +41 (0)20 781 79 82",
+     "E office@kartonagen-toesstal.ch",
+     "www.kartonagen-toesstal.ch",
+     "Leistungsdatum: 17. März 2026 Kartonagen Tösstal AG · Uterdorfstrasse 91 · 8404 Winterthur",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Faktura 00086",
+     "Belegdatum: 23. März 2026 Zahlbar bis: 6. April 2026",
+     "Sehr geehrte Damen und Herren",
+     "Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:",
+     "Nr. Leistung Artikelnummer Anzahl",
+     "Einzelpreis",
+     "CHF",
+     "Steuersatz",
+     "Summe",
+     "CHF",
+     "1 Faltkarton 600 x 400 x 400",
+     "mm, 2-wellig",
+     "KAR-596 25 2.05 /",
+     "Stück",
+     "8.1% 51.25",
+     "2 Klebeband PP braun, 36",
+     "Rollen",
+     "KAR-169 3 45.50 /",
+     "Stück",
+     "8.1% 136.50",
+     "3 Europalette EPAL, neu KAR-952 60 24.50 /",
+     "Stück",
+     "8.1% 1470.00",
+     "4 VCI-Korrosionsschutzbeutel,",
+     "250 Stück",
+     "KAR-889 25 64.00 /",
+     "Stück",
+     "8.1% 1600.00",
+     "KT",
+     "Seite 1/3"
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "MWST-Zusammenstellung",
+     "Steuersatz Basis Steuerbetrag",
+     "8.1% 3257.75 263.88",
+     "Total netto 3257.75",
+     "Steuerbetrag 263.88",
+     "Rechnungsbetrag CHF 3521.63",
+     "Zahlbar innert 14 Tagen netto.",
+     "Gerichtsstand ist Winterthur.",
+     "Seite 2/3"
+    ],
+    "words": []
+   },
+   {
+    "page": 3,
+    "source": "text_layer",
+    "lines": [
+     "Empfangsschein",
+     "Konto / Zahlbar an",
+     "CH16 1199 1313 8309 1607 2",
+     "Kartonagen Tösstal AG",
+     "Uterdorfstrasse 91",
+     "CH-8404 Winterthur",
+     "Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag",
+     "CHF 3 521.63",
+     "Annahmestelle",
+     "Zahlteil",
+     "Währung Betrag",
+     "CHF 3 521.63",
+     "Konto / Zahlbar an",
+     "CH16 1199 1313 8309 1607 2",
+     "Kartonagen Tösstal AG",
+     "Uterdorfstrasse 91",
+     "CH-8404 Winterthur",
+     "Zusätzliche Informationen",
+     "Faktura 00086",
+     "Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

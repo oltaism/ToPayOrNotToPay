@@ -1,0 +1,3149 @@
+{
+ "document": {
+  "id": "doc-7ff609185b97",
+  "file": "doc-7ff609185b97.pdf",
+  "type": "invoice",
+  "page_count": 3,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2568,
+     "height": 3425,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2395,
+     "height": 3192,
+     "source": "ocr"
+    },
+    {
+     "page": 3,
+     "width": 2478,
+     "height": 3305,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0011/2026",
+  "issue_date": "2026-03-04",
+  "due_date": "2026-04-05",
+  "order_date": null,
+  "delivery_date": "2026-03-04",
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Maggi SA",
+  "address": {
+   "street": "viaedella Posca 24",
+   "postal_code": "6834",
+   "city": "Morbio Inreriore",
+   "country": "CH"
+  },
+  "phone": "071 280 11 05",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research Ag",
+  "department": "Auscrasse 30",
+  "address": {
+   "street": null,
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "6301.20",
+  "total_including_tax": "6301.20",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH2730137784935326024",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Maggi SA",
+  "reference": "223004772228370795063969497",
+  "additional_information": "Fattura 0011/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH2730137784935326024",
+   "creditor": {
+    "name": "Maggi SA",
+    "street": "Via della Posta",
+    "house_number": "24",
+    "postal_code": "6834",
+    "city": "Morbio Inferiore",
+    "country": "CH"
+   },
+   "amount": "6301.20",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "223094772228370795063969497",
+   "message": "Fattura 0011/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "7e 071 280 11 05",
+   "page": 1,
+   "bbox": [
+    1871,
+    533,
+    2186,
+    566
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Con la presence vi addebitiamo quanto seque;",
+   "page": 1,
+   "bbox": [
+    458,
+    1501,
+    1316,
+    1561
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CUS-823 Pulizia 4 fondo capannone d1",
+   "page": 1,
+   "bbox": [
+    462,
+    1723,
+    1174,
+    1776
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2028*02220 Docusrnto 01 [fasdofto LS-880110",
+   "page": 1,
+   "bbox": [
+    457,
+    1857,
+    1161,
+    1908
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CUS-823 Pulizia 4 fondo Capannone 01",
+   "page": 1,
+   "bbox": [
+    454,
+    1937,
+    1164,
+    1994
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Documento 01 [fasdofto LS-6088J8",
+   "page": 1,
+   "bbox": [
+    643,
+    2077,
+    1154,
+    2126
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CUS- 823 Pulizia 1 fondo capannone 01",
+   "page": 1,
+   "bbox": [
+    443,
+    2151,
+    1153,
+    2214
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2026-02*20 Docuranto 01 [fasdofto L5-67702]",
+   "page": 1,
+   "bbox": [
+    437,
+    2284,
+    1144,
+    2343
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CUS- 402 Servizio d1 sicurezza ronda",
+   "page": 1,
+   "bbox": [
+    434,
+    2364,
+    1129,
+    2429
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2026-02-27 Docusento di Erasporro LS- 382241",
+   "page": 1,
+   "bbox": [
+    431,
+    2503,
+    1131,
+    2558
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CUS-402 Servizio d1 sicurezza ronda",
+   "page": 1,
+   "bbox": [
+    427,
+    2582,
+    1118,
+    2646
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel071 280 11 05",
+   "page": 1,
+   "bbox": [
+    716,
+    2775,
+    982,
+    2818
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Y1a delle Posta 24",
+   "page": 1,
+   "bbox": [
+    403,
+    2794,
+    680,
+    2834
+   ]
+  },
+  {
+   "category": "other",
+   "text": "88J4 Morbio Inferiorereb n4001 ch",
+   "page": 1,
+   "bbox": [
+    402,
+    2827,
+    962,
+    2881
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Pagina ? 01 1",
+   "page": 2,
+   "bbox": [
+    1848,
+    269,
+    2051,
+    301
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Docunrnto 01 (fasdof{o [S-124898",
+   "page": 2,
+   "bbox": [
+    565,
+    540,
+    1090,
+    576
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CUS-402 Servizio 01 sicurezza ronda",
+   "page": 2,
+   "bbox": [
+    356,
+    623,
+    1078,
+    662
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Docupen{o 0 asdofto [5723912",
+   "page": 2,
+   "bbox": [
+    566,
+    762,
+    1088,
+    798
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ringrazlando per la fiducia, porgiamo distinti salut1",
+   "page": 2,
+   "bbox": [
+    336,
+    1211,
+    1409,
+    1266
+   ]
+  },
+  {
+   "category": "other",
+   "text": "1e1on 280 41 05",
+   "page": 2,
+   "bbox": [
+    656,
+    2699,
+    924,
+    2733
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Vagadella Posra 24 Eacall contabilltanraggisch",
+   "page": 2,
+   "bbox": [
+    320,
+    2709,
+    1078,
+    2782
+   ]
+  },
+  {
+   "category": "other",
+   "text": "8834 Korbio Inferiorehed M Eaqqi eh",
+   "page": 2,
+   "bbox": [
+    325,
+    2764,
+    912,
+    2812
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.address.street",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "viaedella Posca 24",
+     "Via della Posta 24"
+    ]
+   },
+   {
+    "field": "supplier.address.city",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "Morbio Inreriore",
+     "Morbio Inferiore"
+    ]
+   },
+   {
+    "field": "payment.reference",
+    "type": "check_digit_invalid",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "reference 223004772228370795063969497 fails its check digit"
+   },
+   {
+    "field": "payment.reference",
+    "type": "conflict",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "the printed reference differs from the QR code (the printed reading fails its check digits)",
+    "candidates": [
+     "223004772228370795063969497",
+     "223094772228370795063969497"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1347,
+    817,
+    1752,
+    861
+   ],
+   "raw_text": "Elsinore Research Ag",
+   "normalized_value": "Elsinore Research Ag",
+   "confidence": 0.609,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1346,
+    873,
+    1591,
+    906
+   ],
+   "raw_text": "Auscrasse 30",
+   "normalized_value": "Auscrasse 30",
+   "confidence": 0.642,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1345,
+    920,
+    1547,
+    961
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.727,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1345,
+    920,
+    1547,
+    961
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.727,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    469,
+    1148,
+    1074,
+    1222
+   ],
+   "raw_text": "Fattura 0011/2026",
+   "normalized_value": "0011/2026",
+   "confidence": 1.0,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    486,
+    811,
+    1066,
+    857
+   ],
+   "raw_text": "Data PRESTAZIONE 2026-03-04",
+   "normalized_value": "2026-03-04",
+   "confidence": 0.3,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    461,
+    1388,
+    999,
+    1438
+   ],
+   "raw_text": "Scadenza 2026-04-05",
+   "normalized_value": "2026-04-05",
+   "confidence": 0.399,
+   "extraction_method": "label_value:date_dmy ('scadenza')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    486,
+    811,
+    1066,
+    857
+   ],
+   "raw_text": "Data PRESTAZIONE 2026-03-04",
+   "normalized_value": "2026-03-04",
+   "confidence": 0.3,
+   "extraction_method": "label_value:date_dmy ('data prestazione')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    980,
+    531,
+    1202,
+    587
+   ],
+   "raw_text": "Maggi SA",
+   "normalized_value": "Maggi SA",
+   "confidence": 0.997,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    979,
+    593,
+    1302,
+    629
+   ],
+   "raw_text": "viaedella Posca 24",
+   "normalized_value": "viaedella Posca 24",
+   "confidence": 0.255,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    980,
+    640,
+    1357,
+    677
+   ],
+   "raw_text": "6834 Morbio Inreriore",
+   "normalized_value": "6834",
+   "confidence": 0.609,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    980,
+    640,
+    1357,
+    677
+   ],
+   "raw_text": "6834 Morbio Inreriore",
+   "normalized_value": "Morbio Inreriore",
+   "confidence": 0.609,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    716,
+    2775,
+    982,
+    2818
+   ],
+   "raw_text": "Tel071 280 11 05",
+   "normalized_value": "071 280 11 05",
+   "confidence": 0.157,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 3,
+   "bbox": [
+    274,
+    2348,
+    714,
+    2400
+   ],
+   "raw_text": "22 30047 72228 37079 50639 69497",
+   "normalized_value": "223004772228370795063969497",
+   "confidence": 0.575,
+   "extraction_method": "regex:reference"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 3,
+   "bbox": [
+    848,
+    2205,
+    1297,
+    2667
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH2730137784935326024",
+    "amount": "6301.20",
+    "currency": "CHF",
+    "reference": "223094772228370795063969497"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH2730137784935326024",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Maggi SA",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Fattura 0011/2026",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 2,
+   "bbox": [
+    1391,
+    1092,
+    2028,
+    1135
+   ],
+   "raw_text": "Totale Iva InCL. Chf 6301 .20",
+   "normalized_value": "6301.20",
+   "confidence": 0.423,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1391,
+    1092,
+    2028,
+    1135
+   ],
+   "raw_text": "Totale Iva InCL. Chf 6301 .20",
+   "normalized_value": "6301.20",
+   "confidence": 0.423,
+   "extraction_method": "label_value ('totale')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-7ff609185b97.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 35
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 18
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 94
+ },
+ "raw_ocr": {
+  "id": "doc-7ff609185b97",
+  "file": "doc-7ff609185b97.pdf",
+  "n_pages": 3,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina 1 81",
+     "Maggi SA 7e 071 280 11 05",
+     "Maggi viaedella Posca 24 Erhafl contabilitadcaogiech",
+     "6834 Morbio Inreriore web  Ma901 .Ch",
+     "SviZefa",
+     "Data PRESTAZIONE 2026-03-04 Elsinore Research Ag",
+     "Contatto Re Docca Auscrasse 30",
+     "4052 Basel",
+     "Svizzera",
+     "IOI ClIENTE: Che*030.006 205 IVA",
+     "Fattura 0011/2026",
+     "Faitura  < 0011/2026",
+     "Data docuhento 2026-03-06",
+     "Scadenza 2026-04-05",
+     "Con la presence vi addebitiamo quanto seque;",
+     "CODICE DESCRIZIOHEARTICOLO QTa Ue Prezzo ALIqUOTA",
+     "IKPONIBILE",
+     "IvA",
+     "CUS-823 Pulizia 4 fondo capannone d1 45.00",
+     "ma 3,00 8.18 135  00",
+     "produzione",
+     "2028*02220 Docusrnto 01 [fasdofto LS-880110",
+     "CUS-823 Pulizia 4 fondo Capannone 01 24.60",
+     "produzione Iq 3,00 8.18 73 . 80",
+     "7076*83+8] Documento 01 [fasdofto LS-6088J8",
+     "CUS- 823 Pulizia 1 fondo capannone 01 45.00",
+     "produzione Iq 3,00 8.18 135 . 00",
+     "2026-02*20 Docuranto 01 [fasdofto L5-67702]",
+     "CUS- 402 Servizio d1 sicurezza ronda",
+     "nocturna 0.75 6 77 . 00 8.1* 57 .75",
+     "2026-02-27 Docusento di Erasporro LS-",
+     "382241",
+     "CUS-402 Servizio d1 sicurezza",
+     "notturna ronda 42*50 0 77 .00 8,14 3272,.50",
+     "7200? Tel071 280 11 05",
+     "88J4 Morbio Inferiorereb Y1a delle Posta 24 Lcaa contabilitadeaggi ch Idi/Iya CMe-470.454,842 Ivaforo coroptente Morbio Inferiore-",
+     "n4001 ch"
+    ],
+    "words": [
+     {
+      "text": "Pagina 1 81",
+      "conf": 0.307,
+      "box": [
+       1979,
+       400,
+       2192,
+       439
+      ]
+     },
+     {
+      "text": "Maggi",
+      "conf": 1.0,
+      "box": [
+       980,
+       531,
+       1122,
+       587
+      ]
+     },
+     {
+      "text": "SA",
+      "conf": 0.997,
+      "box": [
+       1139,
+       534,
+       1202,
+       578
+      ]
+     },
+     {
+      "text": "7e",
+      "conf": 0.414,
+      "box": [
+       1871,
+       533,
+       1931,
+       566
+      ]
+     },
+     {
+      "text": "071 280",
+      "conf": 0.503,
+      "box": [
+       1941,
+       535,
+       2076,
+       566
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.901,
+      "box": [
+       2085,
+       538,
+       2129,
+       566
+      ]
+     },
+     {
+      "text": "05",
+      "conf": 0.371,
+      "box": [
+       2141,
+       535,
+       2186,
+       566
+      ]
+     },
+     {
+      "text": "viaedella",
+      "conf": 0.255,
+      "box": [
+       979,
+       593,
+       1145,
+       629
+      ]
+     },
+     {
+      "text": "Posca",
+      "conf": 0.688,
+      "box": [
+       1156,
+       597,
+       1251,
+       628
+      ]
+     },
+     {
+      "text": "24",
+      "conf": 0.961,
+      "box": [
+       1261,
+       597,
+       1302,
+       628
+      ]
+     },
+     {
+      "text": "Erhafl contabilitadcaogiech",
+      "conf": 0.067,
+      "box": [
+       1688,
+       575,
+       2184,
+       619
+      ]
+     },
+     {
+      "text": "Maggi",
+      "conf": 1.0,
+      "box": [
+       666,
+       578,
+       888,
+       670
+      ]
+     },
+     {
+      "text": "6834",
+      "conf": 0.609,
+      "box": [
+       980,
+       640,
+       1056,
+       671
+      ]
+     },
+     {
+      "text": "Morbio Inreriore",
+      "conf": 0.672,
+      "box": [
+       1064,
+       640,
+       1357,
+       677
+      ]
+     },
+     {
+      "text": "web  Ma901 .Ch",
+      "conf": 0.049,
+      "box": [
+       1883,
+       625,
+       2181,
+       664
+      ]
+     },
+     {
+      "text": "SviZefa",
+      "conf": 0.127,
+      "box": [
+       976,
+       684,
+       1125,
+       720
+      ]
+     },
+     {
+      "text": "Data PRESTAZIONE",
+      "conf": 0.3,
+      "box": [
+       486,
+       811,
+       833,
+       854
+      ]
+     },
+     {
+      "text": "2026-03-04",
+      "conf": 0.662,
+      "box": [
+       860,
+       815,
+       1066,
+       857
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 0.971,
+      "box": [
+       1347,
+       817,
+       1692,
+       861
+      ]
+     },
+     {
+      "text": "Ag",
+      "conf": 0.609,
+      "box": [
+       1702,
+       825,
+       1752,
+       858
+      ]
+     },
+     {
+      "text": "Contatto",
+      "conf": 0.316,
+      "box": [
+       483,
+       869,
+       661,
+       909
+      ]
+     },
+     {
+      "text": "Re",
+      "conf": 0.433,
+      "box": [
+       858,
+       877,
+       902,
+       913
+      ]
+     },
+     {
+      "text": "Docca",
+      "conf": 0.356,
+      "box": [
+       916,
+       876,
+       1023,
+       914
+      ]
+     },
+     {
+      "text": "Auscrasse",
+      "conf": 0.642,
+      "box": [
+       1346,
+       873,
+       1530,
+       906
+      ]
+     },
+     {
+      "text": "30",
+      "conf": 0.961,
+      "box": [
+       1545,
+       875,
+       1591,
+       906
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.727,
+      "box": [
+       1345,
+       920,
+       1547,
+       961
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.624,
+      "box": [
+       1339,
+       970,
+       1507,
+       1010
+      ]
+     },
+     {
+      "text": "IOI",
+      "conf": 0.13,
+      "box": [
+       1341,
+       1031,
+       1404,
+       1061
+      ]
+     },
+     {
+      "text": "ClIENTE:",
+      "conf": 0.101,
+      "box": [
+       1416,
+       1031,
+       1575,
+       1064
+      ]
+     },
+     {
+      "text": "Che*030.006",
+      "conf": 0.384,
+      "box": [
+       1586,
+       1032,
+       1796,
+       1070
+      ]
+     },
+     {
+      "text": "205",
+      "conf": 0.852,
+      "box": [
+       1804,
+       1039,
+       1864,
+       1069
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.52,
+      "box": [
+       1876,
+       1039,
+       1937,
+       1069
+      ]
+     },
+     {
+      "text": "Fattura 0011/2026",
+      "conf": 1.0,
+      "box": [
+       469,
+       1148,
+       1074,
+       1222
+      ]
+     },
+     {
+      "text": "Faitura",
+      "conf": 0.353,
+      "box": [
+       468,
+       1276,
+       623,
+       1314
+      ]
+     },
+     {
+      "text": " <",
+      "conf": 0.457,
+      "box": [
+       635,
+       1282,
+       679,
+       1313
+      ]
+     },
+     {
+      "text": "0011/2026",
+      "conf": 0.999,
+      "box": [
+       799,
+       1281,
+       983,
+       1322
+      ]
+     },
+     {
+      "text": "Data docuhento",
+      "conf": 0.516,
+      "box": [
+       464,
+       1331,
+       769,
+       1375
+      ]
+     },
+     {
+      "text": "2026-03-06",
+      "conf": 0.844,
+      "box": [
+       796,
+       1339,
+       1001,
+       1380
+      ]
+     },
+     {
+      "text": "Scadenza",
+      "conf": 0.399,
+      "box": [
+       461,
+       1388,
+       640,
+       1432
+      ]
+     },
+     {
+      "text": "2026-04-05",
+      "conf": 0.84,
+      "box": [
+       794,
+       1397,
+       999,
+       1438
+      ]
+     },
+     {
+      "text": "Con",
+      "conf": 0.638,
+      "box": [
+       458,
+       1502,
+       523,
+       1535
+      ]
+     },
+     {
+      "text": "la",
+      "conf": 0.854,
+      "box": [
+       534,
+       1501,
+       581,
+       1539
+      ]
+     },
+     {
+      "text": "presence",
+      "conf": 0.945,
+      "box": [
+       591,
+       1506,
+       755,
+       1542
+      ]
+     },
+     {
+      "text": "vi addebitiamo quanto seque;",
+      "conf": 0.765,
+      "box": [
+       764,
+       1506,
+       1316,
+       1561
+      ]
+     },
+     {
+      "text": "CODICE",
+      "conf": 0.683,
+      "box": [
+       467,
+       1614,
+       592,
+       1656
+      ]
+     },
+     {
+      "text": "DESCRIZIOHEARTICOLO",
+      "conf": 0.75,
+      "box": [
+       626,
+       1618,
+       1026,
+       1668
+      ]
+     },
+     {
+      "text": "ALIqUOTA",
+      "conf": 0.29,
+      "box": [
+       1728,
+       1624,
+       1898,
+       1662
+      ]
+     },
+     {
+      "text": "QTa",
+      "conf": 0.361,
+      "box": [
+       1343,
+       1635,
+       1421,
+       1683
+      ]
+     },
+     {
+      "text": "Ue",
+      "conf": 0.055,
+      "box": [
+       1435,
+       1644,
+       1484,
+       1674
+      ]
+     },
+     {
+      "text": "Prezzo",
+      "conf": 0.584,
+      "box": [
+       1578,
+       1643,
+       1711,
+       1684
+      ]
+     },
+     {
+      "text": "IKPONIBILE",
+      "conf": 0.399,
+      "box": [
+       1914,
+       1651,
+       2130,
+       1699
+      ]
+     },
+     {
+      "text": "IvA",
+      "conf": 0.263,
+      "box": [
+       1825,
+       1677,
+       1895,
+       1713
+      ]
+     },
+     {
+      "text": "CUS-823",
+      "conf": 0.616,
+      "box": [
+       462,
+       1723,
+       605,
+       1761
+      ]
+     },
+     {
+      "text": "Pulizia",
+      "conf": 0.896,
+      "box": [
+       622,
+       1725,
+       769,
+       1767
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.843,
+      "box": [
+       783,
+       1741,
+       803,
+       1764
+      ]
+     },
+     {
+      "text": "fondo capannone",
+      "conf": 0.98,
+      "box": [
+       818,
+       1731,
+       1116,
+       1774
+      ]
+     },
+     {
+      "text": "d1",
+      "conf": 0.791,
+      "box": [
+       1127,
+       1743,
+       1174,
+       1776
+      ]
+     },
+     {
+      "text": "45.00",
+      "conf": 0.882,
+      "box": [
+       1303,
+       1744,
+       1413,
+       1785
+      ]
+     },
+     {
+      "text": "ma",
+      "conf": 0.104,
+      "box": [
+       1429,
+       1756,
+       1476,
+       1787
+      ]
+     },
+     {
+      "text": "3,00",
+      "conf": 0.728,
+      "box": [
+       1616,
+       1755,
+       1707,
+       1793
+      ]
+     },
+     {
+      "text": "8.18",
+      "conf": 0.332,
+      "box": [
+       1803,
+       1760,
+       1895,
+       1796
+      ]
+     },
+     {
+      "text": "135  00",
+      "conf": 0.728,
+      "box": [
+       1992,
+       1767,
+       2121,
+       1800
+      ]
+     },
+     {
+      "text": "produzione",
+      "conf": 0.634,
+      "box": [
+       623,
+       1779,
+       824,
+       1817
+      ]
+     },
+     {
+      "text": "2028*02220",
+      "conf": 0.227,
+      "box": [
+       457,
+       1857,
+       622,
+       1894
+      ]
+     },
+     {
+      "text": "Docusrnto 01 [fasdofto LS-880110",
+      "conf": 0.122,
+      "box": [
+       654,
+       1864,
+       1161,
+       1908
+      ]
+     },
+     {
+      "text": "CUS-823",
+      "conf": 0.331,
+      "box": [
+       454,
+       1937,
+       597,
+       1975
+      ]
+     },
+     {
+      "text": "Pulizia",
+      "conf": 0.889,
+      "box": [
+       614,
+       1940,
+       759,
+       1984
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.727,
+      "box": [
+       775,
+       1958,
+       793,
+       1981
+      ]
+     },
+     {
+      "text": "fondo",
+      "conf": 0.906,
+      "box": [
+       809,
+       1947,
+       914,
+       1988
+      ]
+     },
+     {
+      "text": "Capannone 01",
+      "conf": 0.289,
+      "box": [
+       923,
+       1956,
+       1164,
+       1994
+      ]
+     },
+     {
+      "text": "24.60",
+      "conf": 0.479,
+      "box": [
+       1292,
+       1964,
+       1402,
+       2002
+      ]
+     },
+     {
+      "text": "Iq",
+      "conf": 0.246,
+      "box": [
+       1421,
+       1973,
+       1468,
+       2006
+      ]
+     },
+     {
+      "text": "3,00",
+      "conf": 0.361,
+      "box": [
+       1605,
+       1974,
+       1699,
+       2013
+      ]
+     },
+     {
+      "text": "8.18",
+      "conf": 0.224,
+      "box": [
+       1792,
+       1980,
+       1887,
+       2018
+      ]
+     },
+     {
+      "text": "80",
+      "conf": 0.994,
+      "box": [
+       2064,
+       1989,
+       2111,
+       2022
+      ]
+     },
+     {
+      "text": "produzione",
+      "conf": 0.816,
+      "box": [
+       612,
+       1994,
+       814,
+       2034
+      ]
+     },
+     {
+      "text": "7076*83+8]",
+      "conf": 0.114,
+      "box": [
+       450,
+       2075,
+       609,
+       2105
+      ]
+     },
+     {
+      "text": "Documento 01 [fasdofto LS-6088J8",
+      "conf": 0.061,
+      "box": [
+       643,
+       2077,
+       1154,
+       2126
+      ]
+     },
+     {
+      "text": "CUS- 823",
+      "conf": 0.461,
+      "box": [
+       443,
+       2151,
+       589,
+       2189
+      ]
+     },
+     {
+      "text": "Pulizia",
+      "conf": 0.836,
+      "box": [
+       606,
+       2155,
+       750,
+       2198
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.124,
+      "box": [
+       760,
+       2171,
+       786,
+       2196
+      ]
+     },
+     {
+      "text": "fondo capannone",
+      "conf": 0.934,
+      "box": [
+       796,
+       2159,
+       1099,
+       2214
+      ]
+     },
+     {
+      "text": "01",
+      "conf": 0.796,
+      "box": [
+       1107,
+       2175,
+       1153,
+       2211
+      ]
+     },
+     {
+      "text": "45.00",
+      "conf": 0.661,
+      "box": [
+       1287,
+       2181,
+       1394,
+       2219
+      ]
+     },
+     {
+      "text": "Iq",
+      "conf": 0.235,
+      "box": [
+       1411,
+       2190,
+       1460,
+       2223
+      ]
+     },
+     {
+      "text": "3,00",
+      "conf": 0.957,
+      "box": [
+       1597,
+       2191,
+       1686,
+       2227
+      ]
+     },
+     {
+      "text": "8.18",
+      "conf": 0.132,
+      "box": [
+       1783,
+       2196,
+       1877,
+       2236
+      ]
+     },
+     {
+      "text": "produzione",
+      "conf": 0.915,
+      "box": [
+       604,
+       2207,
+       806,
+       2249
+      ]
+     },
+     {
+      "text": "135 . 00",
+      "conf": 0.604,
+      "box": [
+       1974,
+       2205,
+       2104,
+       2243
+      ]
+     },
+     {
+      "text": "2026-02*20",
+      "conf": 0.37,
+      "box": [
+       437,
+       2284,
+       602,
+       2323
+      ]
+     },
+     {
+      "text": "Docuranto 01 [fasdofto L5-67702]",
+      "conf": 0.167,
+      "box": [
+       634,
+       2291,
+       1144,
+       2343
+      ]
+     },
+     {
+      "text": "CUS- 402",
+      "conf": 0.614,
+      "box": [
+       434,
+       2364,
+       578,
+       2406
+      ]
+     },
+     {
+      "text": "Servizio",
+      "conf": 0.775,
+      "box": [
+       595,
+       2371,
+       761,
+       2415
+      ]
+     },
+     {
+      "text": "d1 sicurezza ronda",
+      "conf": 0.914,
+      "box": [
+       769,
+       2380,
+       1129,
+       2429
+      ]
+     },
+     {
+      "text": "0.75",
+      "conf": 0.368,
+      "box": [
+       1296,
+       2401,
+       1383,
+       2434
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.203,
+      "box": [
+       1403,
+       2404,
+       1431,
+       2437
+      ]
+     },
+     {
+      "text": "77 . 00",
+      "conf": 0.457,
+      "box": [
+       1569,
+       2407,
+       1678,
+       2447
+      ]
+     },
+     {
+      "text": "8.1*",
+      "conf": 0.242,
+      "box": [
+       1776,
+       2416,
+       1868,
+       2454
+      ]
+     },
+     {
+      "text": "nocturna",
+      "conf": 0.474,
+      "box": [
+       597,
+       2428,
+       756,
+       2461
+      ]
+     },
+     {
+      "text": "57 .75",
+      "conf": 0.571,
+      "box": [
+       1984,
+       2423,
+       2096,
+       2465
+      ]
+     },
+     {
+      "text": "2026-02-27",
+      "conf": 0.516,
+      "box": [
+       431,
+       2503,
+       590,
+       2536
+      ]
+     },
+     {
+      "text": "Docusento di Erasporro LS-",
+      "conf": 0.204,
+      "box": [
+       626,
+       2508,
+       1037,
+       2558
+      ]
+     },
+     {
+      "text": "382241",
+      "conf": 0.214,
+      "box": [
+       1031,
+       2527,
+       1131,
+       2558
+      ]
+     },
+     {
+      "text": "CUS-402",
+      "conf": 0.758,
+      "box": [
+       427,
+       2582,
+       570,
+       2620
+      ]
+     },
+     {
+      "text": "Servizio d1 sicurezza",
+      "conf": 0.884,
+      "box": [
+       585,
+       2585,
+       1004,
+       2646
+      ]
+     },
+     {
+      "text": "ronda",
+      "conf": 0.812,
+      "box": [
+       1015,
+       2610,
+       1118,
+       2643
+      ]
+     },
+     {
+      "text": "42*50",
+      "conf": 0.39,
+      "box": [
+       1268,
+       2617,
+       1376,
+       2655
+      ]
+     },
+     {
+      "text": "0",
+      "conf": 0.337,
+      "box": [
+       1395,
+       2623,
+       1420,
+       2654
+      ]
+     },
+     {
+      "text": "77 .00",
+      "conf": 0.692,
+      "box": [
+       1561,
+       2626,
+       1670,
+       2667
+      ]
+     },
+     {
+      "text": "8,14",
+      "conf": 0.174,
+      "box": [
+       1765,
+       2635,
+       1861,
+       2676
+      ]
+     },
+     {
+      "text": "notturna",
+      "conf": 0.925,
+      "box": [
+       587,
+       2638,
+       750,
+       2680
+      ]
+     },
+     {
+      "text": "3272,.50",
+      "conf": 0.353,
+      "box": [
+       1936,
+       2642,
+       2088,
+       2687
+      ]
+     },
+     {
+      "text": "7200?",
+      "conf": 0.069,
+      "box": [
+       405,
+       2763,
+       488,
+       2802
+      ]
+     },
+     {
+      "text": "Tel071 280 11 05",
+      "conf": 0.157,
+      "box": [
+       716,
+       2775,
+       982,
+       2818
+      ]
+     },
+     {
+      "text": "Y1a delle Posta 24",
+      "conf": 0.117,
+      "box": [
+       403,
+       2794,
+       680,
+       2834
+      ]
+     },
+     {
+      "text": "Lcaa",
+      "conf": 0.016,
+      "box": [
+       717,
+       2810,
+       816,
+       2843
+      ]
+     },
+     {
+      "text": "Idi/Iya",
+      "conf": 0.108,
+      "box": [
+       1123,
+       2793,
+       1250,
+       2829
+      ]
+     },
+     {
+      "text": "CMe-470.454,842 Ivaforo",
+      "conf": 0.275,
+      "box": [
+       1265,
+       2796,
+       1635,
+       2850
+      ]
+     },
+     {
+      "text": "88J4 Morbio Inferiorereb",
+      "conf": 0.121,
+      "box": [
+       402,
+       2827,
+       773,
+       2876
+      ]
+     },
+     {
+      "text": "contabilitadeaggi",
+      "conf": 0.032,
+      "box": [
+       816,
+       2811,
+       1085,
+       2859
+      ]
+     },
+     {
+      "text": "ch",
+      "conf": 0.311,
+      "box": [
+       1090,
+       2829,
+       1128,
+       2855
+      ]
+     },
+     {
+      "text": "coroptente",
+      "conf": 0.168,
+      "box": [
+       1637,
+       2819,
+       1802,
+       2856
+      ]
+     },
+     {
+      "text": "Morbio Inferiore-",
+      "conf": 0.331,
+      "box": [
+       1817,
+       2823,
+       2090,
+       2872
+      ]
+     },
+     {
+      "text": "n4001",
+      "conf": 0.06,
+      "box": [
+       776,
+       2851,
+       917,
+       2881
+      ]
+     },
+     {
+      "text": "ch",
+      "conf": 0.275,
+      "box": [
+       924,
+       2853,
+       962,
+       2879
+      ]
+     },
+     {
+      "text": "73 .",
+      "conf": 0.69,
+      "box": [
+       2000,
+       1982,
+       2072,
+       2025
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pagina ? 01 1",
+     "COOICE DESCRIZIOHETARTICOLO QTA Uk PRezzo ALIQUOTA IMPOWIBILE",
+     "IVA",
+     "2026*02-24 Docunrnto 01 (fasdof{o [S-124898",
+     "CUS-402 Servizio 01 sicurezza ronda 5.00 h 77,00 8.13 385.00",
+     "noccurna",
+     "2026203204 Docupen{o 0 asdofto [5723912",
+     "CUS-519 Forfalt custodia 2. 00 nese/i 885 .00 8.10 1770.00",
+     "Castelletto IvA SubtotaLE ChF 5829 05",
+     "ALIQUOIA IVa Netio Ixposta Ixposta 472.15",
+     "8,11 5829*05 472+15",
+     "Totale Iva InCL. Chf 6301 .20",
+     "Ringrazlando per la fiducia, porgiamo distinti salut1",
+     "IO1FIVA Ce 4762454,842 Ivaforo coagetentet Morbio Inrerloro",
+     "Vagadella Posra 24 84 1e1on 280 41 05",
+     "Eacall contabilltanraggisch",
+     "8834 Korbio Inferiorehed M Eaqqi eh"
+    ],
+    "words": [
+     {
+      "text": "Pagina ? 01",
+      "conf": 0.227,
+      "box": [
+       1848,
+       269,
+       2022,
+       301
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.838,
+      "box": [
+       2032,
+       275,
+       2051,
+       297
+      ]
+     },
+     {
+      "text": "ALIQUOTA",
+      "conf": 0.335,
+      "box": [
+       1648,
+       413,
+       1819,
+       454
+      ]
+     },
+     {
+      "text": "COOICE",
+      "conf": 0.592,
+      "box": [
+       358,
+       433,
+       491,
+       469
+      ]
+     },
+     {
+      "text": "DESCRIZIOHETARTICOLO",
+      "conf": 0.235,
+      "box": [
+       528,
+       433,
+       943,
+       471
+      ]
+     },
+     {
+      "text": "Uk",
+      "conf": 0.122,
+      "box": [
+       1356,
+       438,
+       1409,
+       474
+      ]
+     },
+     {
+      "text": "PRezzo",
+      "conf": 0.506,
+      "box": [
+       1501,
+       438,
+       1634,
+       474
+      ]
+     },
+     {
+      "text": "IMPOWIBILE",
+      "conf": 0.232,
+      "box": [
+       1832,
+       438,
+       2038,
+       479
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.156,
+      "box": [
+       1746,
+       466,
+       1815,
+       498
+      ]
+     },
+     {
+      "text": "2026*02-24",
+      "conf": 0.446,
+      "box": [
+       357,
+       541,
+       528,
+       570
+      ]
+     },
+     {
+      "text": "Docunrnto 01 (fasdof{o [S-124898",
+      "conf": 0.047,
+      "box": [
+       565,
+       540,
+       1090,
+       576
+      ]
+     },
+     {
+      "text": "CUS-402",
+      "conf": 0.846,
+      "box": [
+       356,
+       623,
+       509,
+       661
+      ]
+     },
+     {
+      "text": "Servizio 01",
+      "conf": 0.532,
+      "box": [
+       527,
+       623,
+       758,
+       661
+      ]
+     },
+     {
+      "text": "sicurezza",
+      "conf": 0.728,
+      "box": [
+       767,
+       625,
+       958,
+       661
+      ]
+     },
+     {
+      "text": "ronda",
+      "conf": 0.982,
+      "box": [
+       969,
+       624,
+       1078,
+       662
+      ]
+     },
+     {
+      "text": "5.00",
+      "conf": 0.884,
+      "box": [
+       1249,
+       625,
+       1340,
+       664
+      ]
+     },
+     {
+      "text": "h",
+      "conf": 0.611,
+      "box": [
+       1355,
+       626,
+       1381,
+       658
+      ]
+     },
+     {
+      "text": "77,00",
+      "conf": 0.971,
+      "box": [
+       1523,
+       625,
+       1631,
+       664
+      ]
+     },
+     {
+      "text": "8.13",
+      "conf": 0.398,
+      "box": [
+       1726,
+       629,
+       1815,
+       660
+      ]
+     },
+     {
+      "text": "385.00",
+      "conf": 0.971,
+      "box": [
+       1910,
+       625,
+       2038,
+       664
+      ]
+     },
+     {
+      "text": "noccurna",
+      "conf": 0.742,
+      "box": [
+       529,
+       679,
+       695,
+       710
+      ]
+     },
+     {
+      "text": "2026203204",
+      "conf": 0.216,
+      "box": [
+       357,
+       763,
+       525,
+       795
+      ]
+     },
+     {
+      "text": "Docupen{o 0",
+      "conf": 0.259,
+      "box": [
+       566,
+       766,
+       765,
+       795
+      ]
+     },
+     {
+      "text": "asdofto [5723912",
+      "conf": 0.147,
+      "box": [
+       775,
+       762,
+       1088,
+       798
+      ]
+     },
+     {
+      "text": "CUS-519",
+      "conf": 0.84,
+      "box": [
+       356,
+       847,
+       509,
+       886
+      ]
+     },
+     {
+      "text": "Forfalt",
+      "conf": 0.525,
+      "box": [
+       525,
+       845,
+       674,
+       883
+      ]
+     },
+     {
+      "text": "custodia",
+      "conf": 0.656,
+      "box": [
+       685,
+       847,
+       856,
+       883
+      ]
+     },
+     {
+      "text": "2. 00",
+      "conf": 0.245,
+      "box": [
+       1246,
+       847,
+       1337,
+       883
+      ]
+     },
+     {
+      "text": "nese/i",
+      "conf": 0.46,
+      "box": [
+       1354,
+       845,
+       1479,
+       881
+      ]
+     },
+     {
+      "text": "885 .00",
+      "conf": 0.739,
+      "box": [
+       1498,
+       845,
+       1629,
+       883
+      ]
+     },
+     {
+      "text": "8.10",
+      "conf": 0.26,
+      "box": [
+       1723,
+       845,
+       1814,
+       881
+      ]
+     },
+     {
+      "text": "1770.00",
+      "conf": 0.923,
+      "box": [
+       1887,
+       845,
+       2036,
+       883
+      ]
+     },
+     {
+      "text": "Castelletto",
+      "conf": 0.425,
+      "box": [
+       738,
+       945,
+       952,
+       977
+      ]
+     },
+     {
+      "text": "IvA",
+      "conf": 0.542,
+      "box": [
+       963,
+       945,
+       1027,
+       974
+      ]
+     },
+     {
+      "text": "SubtotaLE",
+      "conf": 0.225,
+      "box": [
+       1391,
+       952,
+       1577,
+       988
+      ]
+     },
+     {
+      "text": "ChF 5829",
+      "conf": 0.368,
+      "box": [
+       1805,
+       949,
+       1973,
+       988
+      ]
+     },
+     {
+      "text": "05",
+      "conf": 0.98,
+      "box": [
+       1977,
+       949,
+       2026,
+       985
+      ]
+     },
+     {
+      "text": "ALIQUOIA",
+      "conf": 0.632,
+      "box": [
+       757,
+       1002,
+       903,
+       1038
+      ]
+     },
+     {
+      "text": "IVa",
+      "conf": 0.289,
+      "box": [
+       913,
+       1003,
+       969,
+       1032
+      ]
+     },
+     {
+      "text": "Netio",
+      "conf": 0.138,
+      "box": [
+       1035,
+       1003,
+       1129,
+       1032
+      ]
+     },
+     {
+      "text": "Ixposta",
+      "conf": 0.334,
+      "box": [
+       1157,
+       1000,
+       1284,
+       1032
+      ]
+     },
+     {
+      "text": "Ixposta",
+      "conf": 0.221,
+      "box": [
+       1388,
+       1017,
+       1539,
+       1055
+      ]
+     },
+     {
+      "text": "472.15",
+      "conf": 0.918,
+      "box": [
+       1902,
+       1017,
+       2028,
+       1060
+      ]
+     },
+     {
+      "text": "8,11",
+      "conf": 0.215,
+      "box": [
+       896,
+       1058,
+       972,
+       1089
+      ]
+     },
+     {
+      "text": "5829*05",
+      "conf": 0.276,
+      "box": [
+       1002,
+       1057,
+       1130,
+       1093
+      ]
+     },
+     {
+      "text": "472+15",
+      "conf": 0.464,
+      "box": [
+       1173,
+       1056,
+       1291,
+       1104
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 0.707,
+      "box": [
+       1391,
+       1097,
+       1532,
+       1135
+      ]
+     },
+     {
+      "text": "Iva InCL.",
+      "conf": 0.423,
+      "box": [
+       1543,
+       1092,
+       1744,
+       1135
+      ]
+     },
+     {
+      "text": "Chf",
+      "conf": 0.518,
+      "box": [
+       1778,
+       1094,
+       1853,
+       1133
+      ]
+     },
+     {
+      "text": "6301 .20",
+      "conf": 0.743,
+      "box": [
+       1865,
+       1094,
+       2028,
+       1133
+      ]
+     },
+     {
+      "text": "Ringrazlando per",
+      "conf": 0.724,
+      "box": [
+       336,
+       1221,
+       668,
+       1265
+      ]
+     },
+     {
+      "text": "la fiducia, porgiamo distinti",
+      "conf": 0.605,
+      "box": [
+       679,
+       1211,
+       1268,
+       1266
+      ]
+     },
+     {
+      "text": "salut1",
+      "conf": 0.536,
+      "box": [
+       1279,
+       1216,
+       1409,
+       1255
+      ]
+     },
+     {
+      "text": "IO1FIVA",
+      "conf": 0.147,
+      "box": [
+       1074,
+       2691,
+       1197,
+       2724
+      ]
+     },
+     {
+      "text": "Ce",
+      "conf": 0.24,
+      "box": [
+       1220,
+       2689,
+       1274,
+       2718
+      ]
+     },
+     {
+      "text": "4762454,842 Ivaforo coagetentet Morbio",
+      "conf": 0.062,
+      "box": [
+       1281,
+       2673,
+       1863,
+       2717
+      ]
+     },
+     {
+      "text": "Inrerloro",
+      "conf": 0.047,
+      "box": [
+       1871,
+       2669,
+       2012,
+       2698
+      ]
+     },
+     {
+      "text": "84",
+      "conf": 0.523,
+      "box": [
+       419,
+       2714,
+       458,
+       2740
+      ]
+     },
+     {
+      "text": "1e1on 280",
+      "conf": 0.042,
+      "box": [
+       656,
+       2702,
+       832,
+       2733
+      ]
+     },
+     {
+      "text": "41",
+      "conf": 0.691,
+      "box": [
+       841,
+       2702,
+       877,
+       2731
+      ]
+     },
+     {
+      "text": "05",
+      "conf": 0.408,
+      "box": [
+       886,
+       2699,
+       924,
+       2728
+      ]
+     },
+     {
+      "text": "Vagadella Posra 24",
+      "conf": 0.093,
+      "box": [
+       320,
+       2709,
+       617,
+       2782
+      ]
+     },
+     {
+      "text": "Eacall contabilltanraggisch",
+      "conf": 0.029,
+      "box": [
+       655,
+       2728,
+       1078,
+       2769
+      ]
+     },
+     {
+      "text": "8834 Korbio Inferiorehed M Eaqqi eh",
+      "conf": 0.056,
+      "box": [
+       325,
+       2764,
+       912,
+       2812
+      ]
+     },
+     {
+      "text": "QTA",
+      "conf": 0.487,
+      "box": [
+       1265,
+       430,
+       1341,
+       481
+      ]
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Ricevuta",
+     "Sezione pagamento",
+     "Conto ! Proane Conto / Pagabile *",
+     "Ch27 3013 7784 925] 2602 4 Ch27 3013 7784 8353 2602 &",
+     "Maoo S4 Mnoo SA",
+     "V deta Posta 24 Va dona Posta 24",
+     "CH-6834 Mobo Intenore Ch-6834 Morbio Intenore",
+     "Q",
+     "22 30047 72228 37079 50639 69497 Rlenimcnto",
+     "Poahk 22 30947 72228 37079 50639 69497",
+     "4",
+     "Elnore Resaach AG Intormarioni supplemcntari",
+     "Anuasse 39 Fanua 0011/2026",
+     "Ch4052 Bases",
+     "Pegabie d",
+     "Elsnore Research AG",
+     "Austasse 19",
+     "Ch 4052 Basai",
+     "Yana mgono",
+     "Chs 6,301 20 Vaua Amnpono",
+     "Che 6 301 20",
+     "Anto @eceilalon"
+    ],
+    "words": [
+     {
+      "text": "Ricevuta",
+      "conf": 0.939,
+      "box": [
+       280,
+       2090,
+       426,
+       2139
+      ]
+     },
+     {
+      "text": "Conto !",
+      "conf": 0.189,
+      "box": [
+       280,
+       2145,
+       361,
+       2177
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.965,
+      "box": [
+       856,
+       2115,
+       1171,
+       2168
+      ]
+     },
+     {
+      "text": "Conto /",
+      "conf": 0.503,
+      "box": [
+       1343,
+       2146,
+       1438,
+       2176
+      ]
+     },
+     {
+      "text": "Pagabile *",
+      "conf": 0.217,
+      "box": [
+       1431,
+       2147,
+       1566,
+       2191
+      ]
+     },
+     {
+      "text": "Ch27 3013 7784 925] 2602 4",
+      "conf": 0.176,
+      "box": [
+       277,
+       2173,
+       641,
+       2222
+      ]
+     },
+     {
+      "text": "Ch27 3013 7784 8353 2602 &",
+      "conf": 0.465,
+      "box": [
+       1339,
+       2173,
+       1718,
+       2226
+      ]
+     },
+     {
+      "text": "S4",
+      "conf": 0.105,
+      "box": [
+       357,
+       2214,
+       402,
+       2243
+      ]
+     },
+     {
+      "text": "SA",
+      "conf": 0.641,
+      "box": [
+       1421,
+       2214,
+       1466,
+       2246
+      ]
+     },
+     {
+      "text": "V deta Posta 24",
+      "conf": 0.338,
+      "box": [
+       278,
+       2241,
+       498,
+       2283
+      ]
+     },
+     {
+      "text": "Va dona Posta 24",
+      "conf": 0.309,
+      "box": [
+       1340,
+       2244,
+       1570,
+       2286
+      ]
+     },
+     {
+      "text": "CH-6834 Mobo Intenore",
+      "conf": 0.495,
+      "box": [
+       277,
+       2271,
+       583,
+       2321
+      ]
+     },
+     {
+      "text": "Ch-6834 Morbio Intenore",
+      "conf": 0.444,
+      "box": [
+       1336,
+       2276,
+       1658,
+       2326
+      ]
+     },
+     {
+      "text": "Q",
+      "conf": 0.052,
+      "box": [
+       280,
+       2326,
+       323,
+       2346
+      ]
+     },
+     {
+      "text": "22 30047 72228 37079 50639 69497",
+      "conf": 0.575,
+      "box": [
+       274,
+       2348,
+       714,
+       2400
+      ]
+     },
+     {
+      "text": "Rlenimcnto",
+      "conf": 0.247,
+      "box": [
+       1336,
+       2341,
+       1483,
+       2379
+      ]
+     },
+     {
+      "text": "Poahk",
+      "conf": 0.036,
+      "box": [
+       273,
+       2396,
+       367,
+       2429
+      ]
+     },
+     {
+      "text": "22 30947 72228 37079 50639 69497",
+      "conf": 0.462,
+      "box": [
+       1333,
+       2372,
+       1793,
+       2427
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 0.196,
+      "box": [
+       368,
+       2406,
+       396,
+       2426
+      ]
+     },
+     {
+      "text": "Elnore Resaach AG",
+      "conf": 0.146,
+      "box": [
+       270,
+       2422,
+       541,
+       2470
+      ]
+     },
+     {
+      "text": "Intormarioni supplemcntari",
+      "conf": 0.682,
+      "box": [
+       1332,
+       2435,
+       1665,
+       2484
+      ]
+     },
+     {
+      "text": "Anuasse 39",
+      "conf": 0.075,
+      "box": [
+       269,
+       2457,
+       434,
+       2497
+      ]
+     },
+     {
+      "text": "Ch4052 Bases",
+      "conf": 0.188,
+      "box": [
+       269,
+       2488,
+       458,
+       2532
+      ]
+     },
+     {
+      "text": "0011/2026",
+      "conf": 0.982,
+      "box": [
+       1424,
+       2472,
+       1566,
+       2514
+      ]
+     },
+     {
+      "text": "Pegabie d",
+      "conf": 0.171,
+      "box": [
+       1328,
+       2532,
+       1477,
+       2575
+      ]
+     },
+     {
+      "text": "Elsnore Research AG",
+      "conf": 0.198,
+      "box": [
+       1326,
+       2561,
+       1610,
+       2612
+      ]
+     },
+     {
+      "text": "Austasse 19",
+      "conf": 0.324,
+      "box": [
+       1328,
+       2599,
+       1498,
+       2639
+      ]
+     },
+     {
+      "text": "Ch 4052 Basai",
+      "conf": 0.127,
+      "box": [
+       1326,
+       2630,
+       1524,
+       2671
+      ]
+     },
+     {
+      "text": "Yana",
+      "conf": 0.146,
+      "box": [
+       265,
+       2683,
+       336,
+       2712
+      ]
+     },
+     {
+      "text": "mgono",
+      "conf": 0.033,
+      "box": [
+       376,
+       2692,
+       462,
+       2723
+      ]
+     },
+     {
+      "text": "Chs",
+      "conf": 0.112,
+      "box": [
+       264,
+       2725,
+       324,
+       2755
+      ]
+     },
+     {
+      "text": "6,301 20",
+      "conf": 0.399,
+      "box": [
+       371,
+       2732,
+       485,
+       2769
+      ]
+     },
+     {
+      "text": "Vaua",
+      "conf": 0.288,
+      "box": [
+       838,
+       2710,
+       923,
+       2746
+      ]
+     },
+     {
+      "text": "Amnpono",
+      "conf": 0.339,
+      "box": [
+       950,
+       2719,
+       1055,
+       2758
+      ]
+     },
+     {
+      "text": "Che",
+      "conf": 0.124,
+      "box": [
+       839,
+       2759,
+       903,
+       2788
+      ]
+     },
+     {
+      "text": "6 301 20",
+      "conf": 0.384,
+      "box": [
+       950,
+       2765,
+       1067,
+       2802
+      ]
+     },
+     {
+      "text": "Anto @eceilalon",
+      "conf": 0.011,
+      "box": [
+       526,
+       2827,
+       750,
+       2869
+      ]
+     },
+     {
+      "text": "Proane",
+      "conf": 0.044,
+      "box": [
+       353,
+       2145,
+       472,
+       2190
+      ]
+     },
+     {
+      "text": "Maoo",
+      "conf": 0.15,
+      "box": [
+       275,
+       2205,
+       361,
+       2249
+      ]
+     },
+     {
+      "text": "Mnoo",
+      "conf": 0.119,
+      "box": [
+       1336,
+       2208,
+       1425,
+       2253
+      ]
+     },
+     {
+      "text": "Fanua",
+      "conf": 0.117,
+      "box": [
+       1330,
+       2467,
+       1429,
+       2509
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,900 @@
+{
+ "document": {
+  "id": "doc-61395bd52e71",
+  "file": "doc-61395bd52e71.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    },
+    {
+     "page": 2,
+     "width": 2066,
+     "height": 2923,
+     "source": "text_layer"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00019",
+  "issue_date": "2025-05-12",
+  "due_date": "2025-06-11",
+  "order_date": "2025-03-31",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Ingegneria Vedeggio Sagl",
+  "address": {
+   "street": "Via Motta 75",
+   "postal_code": "6934",
+   "city": "Bioggio",
+   "country": "CH"
+  },
+  "phone": "+41 56 759 27 38",
+  "email": "info@ingegneria-vedeggio.ch",
+  "website": "www.ingegneria-vedeggio.ch",
+  "vat_id": "CHE-644.156.136",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "2150.00",
+   "tax_amount": "174.15"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "2150.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "174.15",
+  "total_including_tax": "2324.15",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH7829710683864624765",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Ingegneria Vedeggio Sagl",
+  "reference": "RF21662761849718",
+  "additional_information": "Fattura 00019",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH7829710683864624765",
+   "creditor": {
+    "name": "Ingegneria Vedeggio Sagl",
+    "street": "Via Motta",
+    "house_number": "75",
+    "postal_code": "6934",
+    "city": "Bioggio",
+    "country": "CH"
+   },
+   "amount": "2324.15",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF21662761849718",
+   "message": "Fattura 00019",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-649608",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Pagina 1 di 2",
+   "page": 1,
+   "bbox": [
+    1682,
+    74,
+    1882,
+    97
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T +41 56 759 27 38",
+   "page": 1,
+   "bbox": [
+    1524,
+    182,
+    1881,
+    202
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Pagabile entro 30 giorni netto.",
+   "page": 1,
+   "bbox": [
+    183,
+    1612,
+    867,
+    1645
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R i c e v u t a",
+   "page": 2,
+   "bbox": [
+    51,
+    1963,
+    188,
+    1988
+   ]
+  },
+  {
+   "category": "other",
+   "text": "S e z i o n e p a g a m e n t o",
+   "page": 2,
+   "bbox": [
+    660,
+    1963,
+    971,
+    1995
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C o n t o / P a g a b i l e a",
+   "page": 2,
+   "bbox": [
+    1162,
+    1969,
+    1378,
+    1993
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H 7 8 2 9 7 1 0 6 8 3 8 6 4 6 2 4 7 6 5",
+   "page": 2,
+   "bbox": [
+    1162,
+    2002,
+    1532,
+    2022
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I n g e g n e r i a V e d e g g i o S a g l",
+   "page": 2,
+   "bbox": [
+    1163,
+    2036,
+    1479,
+    2062
+   ]
+  },
+  {
+   "category": "other",
+   "text": "V i a M o t t a 7 5",
+   "page": 2,
+   "bbox": [
+    1161,
+    2071,
+    1316,
+    2091
+   ]
+  },
+  {
+   "category": "other",
+   "text": "6 9 3 4 B i o g g i o",
+   "page": 2,
+   "bbox": [
+    1212,
+    2105,
+    1371,
+    2131
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 6 9 3 4 B i o g g i o",
+   "page": 2,
+   "bbox": [
+    90,
+    2154,
+    259,
+    2180
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R i f e r i m e n t o",
+   "page": 2,
+   "bbox": [
+    1163,
+    2171,
+    1299,
+    2190
+   ]
+  },
+  {
+   "category": "other",
+   "text": "R F 2 1 6 6 2 7 6 1 8 4 9 7 1 8",
+   "page": 2,
+   "bbox": [
+    1163,
+    2204,
+    1436,
+    2224
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I n f o r m a z i o n i s u p p l e m e n t a r i",
+   "page": 2,
+   "bbox": [
+    1163,
+    2269,
+    1486,
+    2293
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P a g a b i l e d a",
+   "page": 2,
+   "bbox": [
+    50,
+    2281,
+    172,
+    2302
+   ]
+  },
+  {
+   "category": "other",
+   "text": "E l s i n o r e R e s e a r c h A G",
+   "page": 2,
+   "bbox": [
+    51,
+    2312,
+    321,
+    2332
+   ]
+  },
+  {
+   "category": "other",
+   "text": "F a t t u r a 0 0 0 1 9",
+   "page": 2,
+   "bbox": [
+    1163,
+    2303,
+    1333,
+    2323
+   ]
+  },
+  {
+   "category": "other",
+   "text": "A u s t r a s s e 3 9",
+   "page": 2,
+   "bbox": [
+    49,
+    2347,
+    210,
+    2367
+   ]
+  },
+  {
+   "category": "other",
+   "text": "C H - 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    50,
+    2381,
+    235,
+    2401
+   ]
+  },
+  {
+   "category": "other",
+   "text": "- 4 0 5 2 B a s e l",
+   "page": 2,
+   "bbox": [
+    1202,
+    2469,
+    1347,
+    2490
+   ]
+  },
+  {
+   "category": "other",
+   "text": "I m p o r t o",
+   "page": 2,
+   "bbox": [
+    168,
+    2582,
+    249,
+    2603
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2 3 2 4 . 1 5",
+   "page": 2,
+   "bbox": [
+    168,
+    2627,
+    274,
+    2647
+   ]
+  },
+  {
+   "category": "other",
+   "text": "P u n t o d i a c c e t t a z i o n e",
+   "page": 2,
+   "bbox": [
+    334,
+    2719,
+    560,
+    2736
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1049,
+    463,
+    1495,
+    488
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1050,
+    513,
+    1515,
+    546
+   ],
+   "raw_text": "Contabilità fornitori",
+   "normalized_value": "Contabilità fornitori",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1048,
+    566,
+    1313,
+    589
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1050,
+    615,
+    1336,
+    639
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1050,
+    615,
+    1336,
+    639
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    1050,
+    615,
+    1336,
+    639
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    187,
+    829,
+    623,
+    888
+   ],
+   "raw_text": "Fattura 00019",
+   "normalized_value": "00019",
+   "confidence": null,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    183,
+    528,
+    680,
+    550
+   ],
+   "raw_text": "Data 12.05.2025",
+   "normalized_value": "2025-05-12",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    183,
+    1682,
+    828,
+    1708
+   ],
+   "raw_text": "Data di scadenza : 11.06.2025",
+   "normalized_value": "2025-06-11",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('data di scadenza')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    183,
+    467,
+    680,
+    492
+   ],
+   "raw_text": "Ordine del 31.03.2025",
+   "normalized_value": "2025-03-31",
+   "confidence": null,
+   "extraction_method": "label_value:date_dmy ('ordine del')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    199,
+    1256,
+    713,
+    1274
+   ],
+   "raw_text": "LS-649608",
+   "normalized_value": "LS-649608",
+   "confidence": null,
+   "extraction_method": "label_value ('ddt n')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    490,
+    204,
+    1109,
+    252
+   ],
+   "raw_text": "Ingegneria Vedeggio Sagl",
+   "normalized_value": "Ingegneria Vedeggio Sagl",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    487,
+    265,
+    725,
+    288
+   ],
+   "raw_text": "Via Motta 75",
+   "normalized_value": "Via Motta 75",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    489,
+    310,
+    787,
+    340
+   ],
+   "raw_text": "CH-6934 Bioggio",
+   "normalized_value": "6934",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    489,
+    310,
+    787,
+    340
+   ],
+   "raw_text": "CH-6934 Bioggio",
+   "normalized_value": "Bioggio",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    489,
+    310,
+    787,
+    340
+   ],
+   "raw_text": "CH-6934 Bioggio",
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1524,
+    182,
+    1881,
+    202
+   ],
+   "raw_text": "T +41 56 759 27 38",
+   "normalized_value": "+41 56 759 27 38",
+   "confidence": null,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    1221,
+    224,
+    1884,
+    254
+   ],
+   "raw_text": "Email info@ingegneria-vedeggio.ch",
+   "normalized_value": "info@ingegneria-vedeggio.ch",
+   "confidence": null,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    1361,
+    270,
+    1884,
+    299
+   ],
+   "raw_text": "www.ingegneria-vedeggio.ch",
+   "normalized_value": "www.ingegneria-vedeggio.ch",
+   "confidence": null,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1589,
+    2597,
+    1884,
+    2613
+   ],
+   "raw_text": "CHE-644.156.136",
+   "normalized_value": "CHE-644.156.136",
+   "confidence": null,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1426,
+    1452,
+    1862,
+    1475
+   ],
+   "raw_text": "8.1 % 2'150.00 174.15",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "2150.00",
+    "tax_amount": "174.15"
+   },
+   "confidence": null,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    659,
+    2050,
+    1110,
+    2500
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH7829710683864624765",
+    "amount": "2324.15",
+    "currency": "CHF",
+    "reference": "RF21662761849718"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH7829710683864624765",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "RF21662761849718",
+   "confidence": null,
+   "extraction_method": "qr_code"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Ingegneria Vedeggio Sagl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Fattura 00019",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    659,
+    1347,
+    1303,
+    1377
+   ],
+   "raw_text": "Totale netto 2'150.00",
+   "normalized_value": "2150.00",
+   "confidence": null,
+   "extraction_method": "label_value ('totale netto')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    660,
+    1415,
+    1303,
+    1443
+   ],
+   "raw_text": "IVA 174.15",
+   "normalized_value": "174.15",
+   "confidence": null,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    659,
+    1491,
+    1304,
+    1524
+   ],
+   "raw_text": "Totale 2'324.15 CHF",
+   "normalized_value": "2324.15",
+   "confidence": null,
+   "extraction_method": "label_value ('totale')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-61395bd52e71.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "rows": 28
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "rows": 25
+   }
+  ],
+  "unassigned_segments": 86
+ },
+ "raw_ocr": {
+  "id": "doc-61395bd52e71",
+  "file": "doc-61395bd52e71.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "text_layer",
+    "lines": [
+     "Ingegneria Vedeggio Sagl",
+     "Via Motta 75",
+     "CH-6934 Bioggio",
+     "T +41 56 759 27 38",
+     "Email info@ingegneria-vedeggio.ch",
+     "www.ingegneria-vedeggio.ch",
+     "Ordine del 31.03.2025",
+     "Data 12.05.2025",
+     "Elsinore Research AG",
+     "Contabilità fornitori",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Fattura 00019",
+     "Pos. Articolo Descrizione Qtà Unità",
+     "Prezzo",
+     "unitario",
+     "CHF",
+     "% IVA",
+     "Totale",
+     "CHF",
+     "1 ING-293 Giornata di consulenza",
+     "lean management",
+     "1 giorni 2'150.00 8.1 % 2'150.00",
+     "28.04.2025 · DDT n. LS-649608",
+     "Totale netto 2'150.00",
+     "IVA 174.15",
+     "Totale 2'324.15 CHF",
+     "Riepilogo IVA",
+     "% IVA Netto IVA",
+     "8.1 % 2'150.00 174.15",
+     "Pagabile entro 30 giorni netto.",
+     "Data di scadenza: 11.06.2025",
+     "Pagina 1 di 2",
+     "Ingegneria Vedeggio Sagl",
+     "Via Motta 75",
+     "6934 Bioggio",
+     "T +41 56 759 27 38",
+     "Email info@ingegneria-vedeggio.ch",
+     "www.ingegneria-vedeggio.ch",
+     "IVA: CHE-644.156.136 IVA"
+    ],
+    "words": []
+   },
+   {
+    "page": 2,
+    "source": "text_layer",
+    "lines": [
+     "Ricevuta",
+     "Conto / Pagabile a",
+     "CH78 2971 0683 8646 2476 5",
+     "Ingegneria Vedeggio Sagl",
+     "Via Motta 75",
+     "CH-6934 Bioggio",
+     "Riferimento",
+     "RF21 6627 6184 9718",
+     "Pagabile da",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Valuta Importo",
+     "CHF 2 324.15",
+     "Punto di accettazione",
+     "Sezione pagamento",
+     "Valuta Importo",
+     "CHF 2 324.15",
+     "Conto / Pagabile a",
+     "CH78 2971 0683 8646 2476 5",
+     "Ingegneria Vedeggio Sagl",
+     "Via Motta 75",
+     "CH-6934 Bioggio",
+     "Riferimento",
+     "RF21 6627 6184 9718",
+     "Informazioni supplementari",
+     "Fattura 00019",
+     "Pagabile da",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel"
+    ],
+    "words": []
+   }
+  ]
+ }
+}

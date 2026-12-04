@@ -1,0 +1,3120 @@
+{
+ "document": {
+  "id": "doc-ca2fb1afeae4",
+  "file": "doc-ca2fb1afeae4.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2577,
+     "height": 3437,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2545,
+     "height": 3393,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "000o2",
+  "issue_date": "2025-05-10",
+  "due_date": "2025-06-10",
+  "order_date": null,
+  "delivery_date": "2025-05-10",
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Morand & Rochat Sàrl",
+  "address": {
+   "street": "Avenue du College 135",
+   "postal_code": "3960",
+   "city": "Sicrre",
+   "country": "CH"
+  },
+  "phone": "+41 94 323 28 67",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-685.994.241",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "10.58",
+   "tax_amount": "0.28"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "8.19",
+  "total_including_tax": "34087.05",
+  "amount_paid": null,
+  "amount_due": "36847.52"
+ },
+ "payment": {
+  "terms": "Payment terms: 30 days net",
+  "iban": "CH9530059625762032742",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Morand & Rochat Sàrl",
+  "reference": "651805594283021477633272002",
+  "additional_information": "Invoice 00002",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH9530059625762032742",
+   "creditor": {
+    "name": "Morand & Rochat Sàrl",
+    "street": "Avenue du Collège",
+    "house_number": "135",
+    "postal_code": "3960",
+    "city": "Sierre",
+    "country": "CH"
+   },
+   "amount": "36847.52",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "651805594283021477633272002",
+   "message": "Invoice 00002",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "61837-1",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "23470-9",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "79765",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone +41 94 323 28 67",
+   "page": 1,
+   "bbox": [
+    1604,
+    480,
+    1939,
+    524
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MOR-197 Meter base fee",
+   "page": 1,
+   "bbox": [
+    612,
+    1681,
+    1015,
+    1727
+   ]
+  },
+  {
+   "category": "other",
+   "text": "0105 2025 Dispatch note 61837-1",
+   "page": 1,
+   "bbox": [
+    507,
+    1783,
+    948,
+    1824
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MOR-885 Green electricity guarantee of origin",
+   "page": 1,
+   "bbox": [
+    627,
+    1994,
+    1341,
+    2051
+   ]
+  },
+  {
+   "category": "other",
+   "text": "0105 2025 Dispatch note 79765*-3",
+   "page": 1,
+   "bbox": [
+    526,
+    2102,
+    967,
+    2147
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MOR-885 Green electricity guarantee",
+   "page": 1,
+   "bbox": [
+    636,
+    2156,
+    1222,
+    2210
+   ]
+  },
+  {
+   "category": "other",
+   "text": "0105 2025 . Dispatch note 47393-2",
+   "page": 1,
+   "bbox": [
+    534,
+    2263,
+    975,
+    2307
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2904 2025 * Dispatch note 59195-1",
+   "page": 1,
+   "bbox": [
+    541,
+    2422,
+    985,
+    2472
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MOR-341 Energy; off- peak tariff",
+   "page": 1,
+   "bbox": [
+    662,
+    2642,
+    1171,
+    2698
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of Jurisdiction: Sierre",
+   "page": 1,
+   "bbox": [
+    1838,
+    2809,
+    2149,
+    2851
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Morand € Rochat Sid",
+   "page": 1,
+   "bbox": [
+    553,
+    2854,
+    814,
+    2896
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Avenue du Colleee 135",
+   "page": 1,
+   "bbox": [
+    552,
+    2887,
+    827,
+    2927
+   ]
+  },
+  {
+   "category": "other",
+   "text": "0205 2028 Oispatch note 82028-5",
+   "page": 2,
+   "bbox": [
+    485,
+    917,
+    917,
+    954
+   ]
+  },
+  {
+   "category": "other",
+   "text": "28 042025 Oispatch note 98228-2",
+   "page": 2,
+   "bbox": [
+    488,
+    1076,
+    920,
+    1114
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 30 days net",
+   "page": 2,
+   "bbox": [
+    484,
+    1579,
+    893,
+    1623
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your business.",
+   "page": 2,
+   "bbox": [
+    487,
+    1725,
+    904,
+    1768
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Morand & Rochat San",
+   "page": 2,
+   "bbox": [
+    491,
+    1925,
+    741,
+    1956
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Phone *4194323 28 67",
+   "page": 2,
+   "bbox": [
+    844,
+    1922,
+    1132,
+    1959
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Company Uio ChE*685 894 241",
+   "page": 2,
+   "bbox": [
+    1273,
+    1918,
+    1668,
+    1959
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Place 0f jurisdkction; Sierre",
+   "page": 2,
+   "bbox": [
+    1761,
+    1917,
+    2075,
+    1950
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Avcnue du Coleee 135",
+   "page": 2,
+   "bbox": [
+    490,
+    1956,
+    756,
+    1994
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.address.city",
+    "type": "conflict",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the letterhead and the QR code's creditor address differ",
+    "candidates": [
+     "Sicrre",
+     "Sierre"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 0.28, the tax total shows 8.19",
+    "candidates": [
+     "8.19",
+     "0.28"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    442,
+    816,
+    765,
+    858
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.991,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    445,
+    859,
+    699,
+    904
+   ],
+   "raw_text": "Accounts Payable",
+   "normalized_value": "Accounts Payable",
+   "confidence": 0.986,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    447,
+    907,
+    644,
+    950
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.993,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    450,
+    953,
+    623,
+    994
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.959,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    450,
+    953,
+    623,
+    994
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.959,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1541,
+    1377,
+    1687,
+    1458
+   ],
+   "raw_text": "Invoice # 000o2",
+   "normalized_value": "000o2",
+   "confidence": 0.355,
+   "extraction_method": "label_value ('invoice #')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    504,
+    1401,
+    720,
+    1485
+   ],
+   "raw_text": "Delivery date 10.05.2025",
+   "normalized_value": "2025-05-10",
+   "confidence": 0.828,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    1794,
+    1368,
+    1977,
+    1453
+   ],
+   "raw_text": "Pay by 10.06.2025",
+   "normalized_value": "2025-06-10",
+   "confidence": 0.82,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    504,
+    1401,
+    720,
+    1485
+   ],
+   "raw_text": "Delivery date 10.05.2025",
+   "normalized_value": "2025-05-10",
+   "confidence": 0.828,
+   "extraction_method": "label_value:date_dmy ('delivery date')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 6 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    507,
+    1783,
+    948,
+    1824
+   ],
+   "raw_text": "61837-1",
+   "normalized_value": "61837-1",
+   "confidence": 0.393,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    517,
+    1938,
+    958,
+    1986
+   ],
+   "raw_text": "23470-9",
+   "normalized_value": "23470-9",
+   "confidence": 0.304,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    526,
+    2102,
+    967,
+    2147
+   ],
+   "raw_text": "79765*-3",
+   "normalized_value": "79765",
+   "confidence": 0.583,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    597,
+    503,
+    1043,
+    559
+   ],
+   "raw_text": "Morand & Rochat Sàrl",
+   "normalized_value": "Morand & Rochat Sàrl",
+   "confidence": 0.962,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    601,
+    558,
+    916,
+    600
+   ],
+   "raw_text": "Avenue du College 135",
+   "normalized_value": "Avenue du College 135",
+   "confidence": 0.942,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    602,
+    605,
+    764,
+    638
+   ],
+   "raw_text": "3960 Sicrre",
+   "normalized_value": "3960",
+   "confidence": 0.814,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    602,
+    605,
+    764,
+    638
+   ],
+   "raw_text": "3960 Sicrre",
+   "normalized_value": "Sicrre",
+   "confidence": 0.814,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1604,
+    480,
+    1939,
+    524
+   ],
+   "raw_text": "Phone +41 94 323 28 67",
+   "normalized_value": "+41 94 323 28 67",
+   "confidence": 0.838,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1353,
+    2822,
+    1748,
+    2866
+   ],
+   "raw_text": "CHE-685.994 241",
+   "normalized_value": "CHE-685.994.241",
+   "confidence": 0.666,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor (letterhead unreadable)"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 2,
+   "bbox": [
+    1362,
+    1377,
+    2074,
+    1433
+   ],
+   "raw_text": "VAT at 2.6% on 10.58 0.28",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "10.58",
+    "tax_amount": "0.28"
+   },
+   "confidence": 0.535,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    483,
+    1634,
+    1629,
+    1690
+   ],
+   "raw_text": "CH95 3005 9625 7620 3274 2",
+   "normalized_value": "CH9530059625762032742",
+   "confidence": 0.75,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1405,
+    2416,
+    1866,
+    2449
+   ],
+   "raw_text": "65 18055 94283 02147 76332 72002",
+   "normalized_value": "651805594283021477633272002",
+   "confidence": 0.686,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    484,
+    1579,
+    893,
+    1623
+   ],
+   "raw_text": "Payment terms: 30 days net",
+   "normalized_value": "Payment terms: 30 days net",
+   "confidence": 0.999,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    337,
+    2824,
+    1168,
+    2860
+   ],
+   "raw_text": "Che 36 84752 ChF 36 847 52",
+   "normalized_value": "36847.52",
+   "confidence": 0.18,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    918,
+    2270,
+    1382,
+    2714
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH9530059625762032742",
+    "amount": "36847.52",
+    "currency": "CHF",
+    "reference": "651805594283021477633272002"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Morand & Rochat Sàrl",
+   "confidence": null,
+   "extraction_method": "qr_code:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "Invoice 00002",
+   "confidence": null,
+   "extraction_method": "qr_code:message"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1667,
+    1565,
+    1885,
+    1697
+   ],
+   "raw_text": "CHF VAT 49 50 / 8.19",
+   "normalized_value": "8.19",
+   "confidence": 0.606,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 2,
+   "bbox": [
+    1362,
+    1256,
+    2068,
+    1302
+   ],
+   "raw_text": "Total before VAT 34087.05",
+   "normalized_value": "34087.05",
+   "confidence": 0.417,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 2,
+   "bbox": [
+    1367,
+    1452,
+    2073,
+    1498
+   ],
+   "raw_text": "Amount due CHF 36'847.52",
+   "normalized_value": "36847.52",
+   "confidence": 0.92,
+   "extraction_method": "label_value ('amount due')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ca2fb1afeae4.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 41
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 47
+   }
+  ],
+  "unassigned_segments": 114
+ },
+ "raw_ocr": {
+  "id": "doc-ca2fb1afeae4",
+  "file": "doc-ca2fb1afeae4.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Phone +41 94 323 28 67",
+     "Morand & Rochat Sàrl E invoices@morand-rochat ch",
+     "Avenue du College 135 W morand-rochatch",
+     "3960 Sicrre",
+     "Swtzerland",
+     "Elsinore Research AG",
+     "Accounts Payable",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Sierre; 1105.2025",
+     "Invoice",
+     "Dispatch note Account manager Invoice # Pay by",
+     "Delivery date 63588-4 I Pasche 000o2 10.06.2025",
+     "10.05.2025",
+     "Rate Amount",
+     "Part no: Service Qty CHF VAT CHF",
+     "1 49 50 / 8.19 49.50",
+     "MOR-197 Meter base fee",
+     "months",
+     "0105 2025 Dispatch note 61837-1",
+     "1 49.50 / 8.19 49.50",
+     "2 MOR-197 Meter base fee months",
+     "3004.2025 - Dispatch note 23470-9",
+     "electricity guarantee of origin 64'100 0.0175 / 8.19 1'121.75",
+     "3 MOR-885 Green kWh",
+     "0105 2025 Dispatch note 79765*-3",
+     "Green electricity guarantee of origin 8*420 00175 / 8.19 147,.35",
+     "MOR-885 kWh",
+     "0105 2025 . Dispatch note 47393-2",
+     "Green electricity guarantee of origin 18 760 00175 / 8.18 328.30",
+     "5 MOR-885 kWh",
+     "2904 2025 * Dispatch note 59195-1",
+     "Green electricity guarantee of origin 210'500 0.0175 / 8.19 3'683.75",
+     "MOR-885 kWh",
+     "0205.2025 Dispatch note 86763-1 0.165 / 8.19 607200",
+     "MOR-341 Energy; off- peak tariff 36800",
+     "7 kWh",
+     "Company UID CHE-685.994 241 Place of Jurisdiction: Sierre",
+     "Morand € Rochat Sid Phone +41 94 323 28 67",
+     "Avenue du Colleee 135 6 Invoicesemorand Frochatch",
+     "3960sienre K morand-rochateh"
+    ],
+    "words": [
+     {
+      "text": "Phone +41 94 323 28 67",
+      "conf": 0.838,
+      "box": [
+       1604,
+       480,
+       1939,
+       524
+      ]
+     },
+     {
+      "text": "Morand & Rochat Sàrl",
+      "conf": 0.962,
+      "box": [
+       597,
+       503,
+       1043,
+       559
+      ]
+     },
+     {
+      "text": "E invoices@morand-rochat ch",
+      "conf": 0.737,
+      "box": [
+       1552,
+       520,
+       1944,
+       563
+      ]
+     },
+     {
+      "text": "Avenue du College 135",
+      "conf": 0.942,
+      "box": [
+       601,
+       558,
+       916,
+       600
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.247,
+      "box": [
+       1633,
+       572,
+       1710,
+       598
+      ]
+     },
+     {
+      "text": "morand-rochatch",
+      "conf": 0.971,
+      "box": [
+       1704,
+       560,
+       1948,
+       601
+      ]
+     },
+     {
+      "text": "3960 Sicrre",
+      "conf": 0.814,
+      "box": [
+       602,
+       605,
+       764,
+       638
+      ]
+     },
+     {
+      "text": "Swtzerland",
+      "conf": 0.98,
+      "box": [
+       603,
+       641,
+       769,
+       680
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.991,
+      "box": [
+       442,
+       816,
+       765,
+       858
+      ]
+     },
+     {
+      "text": "Accounts Payable",
+      "conf": 0.986,
+      "box": [
+       445,
+       859,
+       699,
+       904
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.993,
+      "box": [
+       447,
+       907,
+       644,
+       950
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.959,
+      "box": [
+       450,
+       953,
+       623,
+       994
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.999,
+      "box": [
+       450,
+       995,
+       631,
+       1036
+      ]
+     },
+     {
+      "text": "Sierre; 1105.2025",
+      "conf": 0.59,
+      "box": [
+       1764,
+       1130,
+       2044,
+       1171
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 0.991,
+      "box": [
+       464,
+       1274,
+       674,
+       1335
+      ]
+     },
+     {
+      "text": "Dispatch note",
+      "conf": 0.716,
+      "box": [
+       826,
+       1393,
+       1053,
+       1431
+      ]
+     },
+     {
+      "text": "Account manager",
+      "conf": 0.984,
+      "box": [
+       1159,
+       1385,
+       1437,
+       1424
+      ]
+     },
+     {
+      "text": "Invoice #",
+      "conf": 0.699,
+      "box": [
+       1541,
+       1377,
+       1687,
+       1413
+      ]
+     },
+     {
+      "text": "Pay by",
+      "conf": 0.837,
+      "box": [
+       1794,
+       1368,
+       1904,
+       1411
+      ]
+     },
+     {
+      "text": "Delivery date",
+      "conf": 0.993,
+      "box": [
+       504,
+       1401,
+       720,
+       1439
+      ]
+     },
+     {
+      "text": "000o2",
+      "conf": 0.355,
+      "box": [
+       1544,
+       1417,
+       1652,
+       1458
+      ]
+     },
+     {
+      "text": "10.06.2025",
+      "conf": 0.82,
+      "box": [
+       1799,
+       1409,
+       1977,
+       1453
+      ]
+     },
+     {
+      "text": "10.05.2025",
+      "conf": 0.828,
+      "box": [
+       507,
+       1442,
+       687,
+       1485
+      ]
+     },
+     {
+      "text": "63588-4",
+      "conf": 0.727,
+      "box": [
+       827,
+       1431,
+       971,
+       1480
+      ]
+     },
+     {
+      "text": "I Pasche",
+      "conf": 0.609,
+      "box": [
+       1160,
+       1428,
+       1305,
+       1466
+      ]
+     },
+     {
+      "text": "Rate",
+      "conf": 1.0,
+      "box": [
+       1702,
+       1549,
+       1778,
+       1585
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.999,
+      "box": [
+       1930,
+       1541,
+       2055,
+       1579
+      ]
+     },
+     {
+      "text": "Service",
+      "conf": 0.645,
+      "box": [
+       782,
+       1596,
+       896,
+       1629
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.672,
+      "box": [
+       1558,
+       1574,
+       1624,
+       1615
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.905,
+      "box": [
+       1705,
+       1589,
+       1781,
+       1630
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.939,
+      "box": [
+       1810,
+       1565,
+       1877,
+       1603
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.455,
+      "box": [
+       1981,
+       1584,
+       2057,
+       1622
+      ]
+     },
+     {
+      "text": "Part no:",
+      "conf": 0.425,
+      "box": [
+       604,
+       1600,
+       728,
+       1636
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1605,
+       1672,
+       1625,
+       1698
+      ]
+     },
+     {
+      "text": "49 50 /",
+      "conf": 0.606,
+      "box": [
+       1667,
+       1659,
+       1783,
+       1697
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.859,
+      "box": [
+       1801,
+       1659,
+       1885,
+       1695
+      ]
+     },
+     {
+      "text": "49.50",
+      "conf": 0.818,
+      "box": [
+       1968,
+       1651,
+       2065,
+       1692
+      ]
+     },
+     {
+      "text": "MOR-197",
+      "conf": 0.934,
+      "box": [
+       612,
+       1689,
+       765,
+       1727
+      ]
+     },
+     {
+      "text": "Meter base fee",
+      "conf": 0.883,
+      "box": [
+       789,
+       1681,
+       1015,
+       1722
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1670,
+       1707,
+       1789,
+       1743
+      ]
+     },
+     {
+      "text": "0105 2025",
+      "conf": 0.393,
+      "box": [
+       507,
+       1787,
+       656,
+       1824
+      ]
+     },
+     {
+      "text": "Dispatch note 61837-1",
+      "conf": 0.631,
+      "box": [
+       665,
+       1783,
+       948,
+       1821
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1615,
+       1830,
+       1636,
+       1856
+      ]
+     },
+     {
+      "text": "49.50 /",
+      "conf": 0.727,
+      "box": [
+       1678,
+       1820,
+       1794,
+       1858
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.979,
+      "box": [
+       1813,
+       1819,
+       1895,
+       1852
+      ]
+     },
+     {
+      "text": "49.50",
+      "conf": 0.906,
+      "box": [
+       1979,
+       1812,
+       2073,
+       1850
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       513,
+       1856,
+       539,
+       1890
+      ]
+     },
+     {
+      "text": "MOR-197",
+      "conf": 1.0,
+      "box": [
+       619,
+       1846,
+       774,
+       1890
+      ]
+     },
+     {
+      "text": "Meter base fee",
+      "conf": 0.998,
+      "box": [
+       797,
+       1842,
+       1026,
+       1883
+      ]
+     },
+     {
+      "text": "months",
+      "conf": 1.0,
+      "box": [
+       1680,
+       1864,
+       1800,
+       1905
+      ]
+     },
+     {
+      "text": "3004.2025 - Dispatch note 23470-9",
+      "conf": 0.304,
+      "box": [
+       517,
+       1938,
+       958,
+       1986
+      ]
+     },
+     {
+      "text": "electricity guarantee of origin",
+      "conf": 0.897,
+      "box": [
+       901,
+       1994,
+       1341,
+       2043
+      ]
+     },
+     {
+      "text": "64'100",
+      "conf": 0.782,
+      "box": [
+       1536,
+       1984,
+       1652,
+       2025
+      ]
+     },
+     {
+      "text": "0.0175 /",
+      "conf": 0.814,
+      "box": [
+       1667,
+       1979,
+       1805,
+       2020
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.793,
+      "box": [
+       1823,
+       1976,
+       1907,
+       2014
+      ]
+     },
+     {
+      "text": "1'121.75",
+      "conf": 0.881,
+      "box": [
+       1943,
+       1970,
+       2082,
+       2012
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       521,
+       2017,
+       549,
+       2051
+      ]
+     },
+     {
+      "text": "MOR-885",
+      "conf": 0.902,
+      "box": [
+       627,
+       2006,
+       785,
+       2051
+      ]
+     },
+     {
+      "text": "Green",
+      "conf": 0.999,
+      "box": [
+       805,
+       2008,
+       905,
+       2044
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.986,
+      "box": [
+       1729,
+       2024,
+       1807,
+       2060
+      ]
+     },
+     {
+      "text": "0105 2025",
+      "conf": 0.583,
+      "box": [
+       526,
+       2109,
+       675,
+       2147
+      ]
+     },
+     {
+      "text": "Dispatch note 79765*-3",
+      "conf": 0.585,
+      "box": [
+       684,
+       2102,
+       967,
+       2143
+      ]
+     },
+     {
+      "text": "of origin",
+      "conf": 0.982,
+      "box": [
+       1216,
+       2153,
+       1351,
+       2194
+      ]
+     },
+     {
+      "text": "8*420",
+      "conf": 0.373,
+      "box": [
+       1565,
+       2143,
+       1660,
+       2181
+      ]
+     },
+     {
+      "text": "00175 /",
+      "conf": 0.882,
+      "box": [
+       1678,
+       2140,
+       1813,
+       2178
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.918,
+      "box": [
+       1834,
+       2137,
+       1918,
+       2175
+      ]
+     },
+     {
+      "text": "147,.35",
+      "conf": 0.348,
+      "box": [
+       1978,
+       2128,
+       2096,
+       2173
+      ]
+     },
+     {
+      "text": "MOR-885",
+      "conf": 0.891,
+      "box": [
+       636,
+       2169,
+       798,
+       2210
+      ]
+     },
+     {
+      "text": "Green electricity guarantee",
+      "conf": 0.76,
+      "box": [
+       812,
+       2156,
+       1222,
+       2206
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.969,
+      "box": [
+       1738,
+       2187,
+       1815,
+       2220
+      ]
+     },
+     {
+      "text": "0105 2025 . Dispatch note 47393-2",
+      "conf": 0.48,
+      "box": [
+       534,
+       2263,
+       975,
+       2307
+      ]
+     },
+     {
+      "text": "18 760",
+      "conf": 0.9,
+      "box": [
+       1557,
+       2304,
+       1673,
+       2345
+      ]
+     },
+     {
+      "text": "00175 /",
+      "conf": 0.808,
+      "box": [
+       1686,
+       2298,
+       1824,
+       2337
+      ]
+     },
+     {
+      "text": "8.18",
+      "conf": 0.382,
+      "box": [
+       1842,
+       2296,
+       1928,
+       2337
+      ]
+     },
+     {
+      "text": "328.30",
+      "conf": 0.987,
+      "box": [
+       1989,
+       2290,
+       2106,
+       2329
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       540,
+       2340,
+       566,
+       2373
+      ]
+     },
+     {
+      "text": "MOR-885",
+      "conf": 0.997,
+      "box": [
+       644,
+       2331,
+       803,
+       2369
+      ]
+     },
+     {
+      "text": "Green electricity guarantee of origin",
+      "conf": 0.982,
+      "box": [
+       823,
+       2313,
+       1360,
+       2367
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.997,
+      "box": [
+       1747,
+       2343,
+       1828,
+       2383
+      ]
+     },
+     {
+      "text": "2904 2025 * Dispatch note 59195-1",
+      "conf": 0.599,
+      "box": [
+       541,
+       2422,
+       985,
+       2472
+      ]
+     },
+     {
+      "text": "210'500",
+      "conf": 0.614,
+      "box": [
+       1546,
+       2465,
+       1681,
+       2506
+      ]
+     },
+     {
+      "text": "0.0175 /",
+      "conf": 0.801,
+      "box": [
+       1696,
+       2458,
+       1834,
+       2500
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.664,
+      "box": [
+       1852,
+       2454,
+       1939,
+       2495
+      ]
+     },
+     {
+      "text": "3'683.75",
+      "conf": 0.691,
+      "box": [
+       1973,
+       2449,
+       2116,
+       2492
+      ]
+     },
+     {
+      "text": "MOR-885",
+      "conf": 0.986,
+      "box": [
+       655,
+       2492,
+       814,
+       2533
+      ]
+     },
+     {
+      "text": "Green electricity guarantee of origin",
+      "conf": 0.797,
+      "box": [
+       831,
+       2475,
+       1373,
+       2528
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.997,
+      "box": [
+       1758,
+       2505,
+       1840,
+       2543
+      ]
+     },
+     {
+      "text": "0205.2025",
+      "conf": 0.872,
+      "box": [
+       550,
+       2596,
+       701,
+       2632
+      ]
+     },
+     {
+      "text": "Dispatch note 86763-1",
+      "conf": 0.766,
+      "box": [
+       711,
+       2584,
+       994,
+       2629
+      ]
+     },
+     {
+      "text": "36800",
+      "conf": 0.998,
+      "box": [
+       1576,
+       2626,
+       1692,
+       2667
+      ]
+     },
+     {
+      "text": "0.165 /",
+      "conf": 0.893,
+      "box": [
+       1726,
+       2621,
+       1845,
+       2659
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.98,
+      "box": [
+       1863,
+       2615,
+       1950,
+       2656
+      ]
+     },
+     {
+      "text": "607200",
+      "conf": 0.992,
+      "box": [
+       1982,
+       2608,
+       2129,
+       2656
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 0.964,
+      "box": [
+       563,
+       2668,
+       581,
+       2694
+      ]
+     },
+     {
+      "text": "MOR-341",
+      "conf": 0.996,
+      "box": [
+       662,
+       2654,
+       820,
+       2698
+      ]
+     },
+     {
+      "text": "Energy; off-",
+      "conf": 0.65,
+      "box": [
+       841,
+       2650,
+       1020,
+       2695
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.994,
+      "box": [
+       1769,
+       2666,
+       1850,
+       2705
+      ]
+     },
+     {
+      "text": "Company UID CHE-685.994 241",
+      "conf": 0.666,
+      "box": [
+       1353,
+       2822,
+       1748,
+       2866
+      ]
+     },
+     {
+      "text": "Place of Jurisdiction: Sierre",
+      "conf": 0.415,
+      "box": [
+       1838,
+       2809,
+       2149,
+       2851
+      ]
+     },
+     {
+      "text": "Rochat Sid",
+      "conf": 0.341,
+      "box": [
+       671,
+       2854,
+       814,
+       2890
+      ]
+     },
+     {
+      "text": "Phone +41 94 323 28 67",
+      "conf": 0.322,
+      "box": [
+       918,
+       2841,
+       1211,
+       2882
+      ]
+     },
+     {
+      "text": "Morand €",
+      "conf": 0.692,
+      "box": [
+       553,
+       2863,
+       673,
+       2896
+      ]
+     },
+     {
+      "text": "Frochatch",
+      "conf": 0.489,
+      "box": [
+       1145,
+       2872,
+       1266,
+       2910
+      ]
+     },
+     {
+      "text": "Avenue du Colleee 135",
+      "conf": 0.622,
+      "box": [
+       552,
+       2887,
+       827,
+       2927
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 0.612,
+      "box": [
+       922,
+       2889,
+       943,
+       2912
+      ]
+     },
+     {
+      "text": "Invoicesemorand",
+      "conf": 0.586,
+      "box": [
+       939,
+       2878,
+       1150,
+       2916
+      ]
+     },
+     {
+      "text": "3960sienre",
+      "conf": 0.361,
+      "box": [
+       556,
+       2928,
+       697,
+       2961
+      ]
+     },
+     {
+      "text": "K",
+      "conf": 0.05,
+      "box": [
+       925,
+       2926,
+       992,
+       2947
+      ]
+     },
+     {
+      "text": "morand-rochateh",
+      "conf": 0.58,
+      "box": [
+       984,
+       2911,
+       1200,
+       2951
+      ]
+     },
+     {
+      "text": "tariff",
+      "conf": 0.982,
+      "box": [
+       1086,
+       2642,
+       1171,
+       2684
+      ]
+     },
+     {
+      "text": "peak",
+      "conf": 0.999,
+      "box": [
+       1008,
+       2646,
+       1091,
+       2688
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Rate Amount",
+     "Part 0o. Service Qty CHF VAT CHF",
+     "45 2.35 / 2.68 10.58",
+     "MOR-453 Drinking water m'",
+     "MOR-235 District heating 210'500 0.095 / 8.19 19*997.50",
+     "kWh",
+     "08.05 2025 Oispatch note 934671",
+     "MOR-235 District heating 1'840 0095 / 8.19 174.80",
+     "10",
+     "kWh",
+     "0205 2028 Oispatch note 82028-5",
+     "MOR-235 District heating 24300 0.095 / 8.19 2' 308.50",
+     "11",
+     "kWh",
+     "28 042025 Oispatch note 98228-2",
+     "12 MOR-285 Grid usage 1'840 0.078 / 8.19 143.52",
+     "kWh",
+     "Total before VAT 34087.05",
+     "VAT at 8.19on 34076.47 2'760.19",
+     "VAT at 2.6% on 10.58 0.28",
+     "Amount due CHF 36'847.52",
+     "Payment terms: 30 days net",
+     "Kindly remit CHF 36'847.52 to CH95 3005 9625 7620 3274 2 by 10.06.2025.",
+     "Thank you for your business.",
+     "Morand & Rochat San Phone *4194323 28 67 Company Uio ChE*685 894 241 Place 0f jurisdkction; Sierre",
+     "Avcnue du Coleee 135 Einvoicesamorand-rochtch",
+     "J960 Scre morond rochatch",
+     "Receipt Payment part Account / Payable 10",
+     "CH95 3005 9625 7620 3274 2",
+     "Accoungi Payabloto Morand & Rochat Sarl",
+     "CH9S 3005 9625 7620 3274 2",
+     "Morand & Rochat Sarl Avenue du College 135",
+     "Avenue du College 135 CH-3960 Siere",
+     "CH-3960 Siere Relcrence",
+     "Rclcrenco 65 18055 94283 02147 76332 72002",
+     "65 18055 9428302147 76332 72002",
+     "Peyabic by Additionalinlormaton",
+     "Elsinore Research AG Invoice 000o2",
+     "Austrasse 39",
+     "CH 4052 Basel Payable by",
+     "Elsinore Research AG",
+     "Austasse 39",
+     "CH-4052 Basel",
+     "Currcocy Amouni Currency Amount",
+     "Che 36 84752 ChF 36 847 52",
+     "Accrptance point"
+    ],
+    "words": [
+     {
+      "text": "Rate",
+      "conf": 0.998,
+      "box": [
+       1679,
+       414,
+       1754,
+       447
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       1910,
+       404,
+       2042,
+       443
+      ]
+     },
+     {
+      "text": "Qty",
+      "conf": 0.635,
+      "box": [
+       1530,
+       438,
+       1598,
+       478
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1789,
+       429,
+       1861,
+       469
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.82,
+      "box": [
+       1964,
+       450,
+       2042,
+       488
+      ]
+     },
+     {
+      "text": "Part 0o.",
+      "conf": 0.383,
+      "box": [
+       581,
+       464,
+       702,
+       497
+      ]
+     },
+     {
+      "text": "Service",
+      "conf": 0.608,
+      "box": [
+       756,
+       459,
+       869,
+       492
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.963,
+      "box": [
+       1678,
+       455,
+       1758,
+       496
+      ]
+     },
+     {
+      "text": "45",
+      "conf": 0.656,
+      "box": [
+       1542,
+       529,
+       1599,
+       567
+      ]
+     },
+     {
+      "text": "2.35 /",
+      "conf": 0.776,
+      "box": [
+       1656,
+       527,
+       1755,
+       567
+      ]
+     },
+     {
+      "text": "2.68",
+      "conf": 0.952,
+      "box": [
+       1776,
+       524,
+       1859,
+       562
+      ]
+     },
+     {
+      "text": "10.58",
+      "conf": 0.998,
+      "box": [
+       1945,
+       519,
+       2044,
+       559
+      ]
+     },
+     {
+      "text": "MOR-453",
+      "conf": 0.997,
+      "box": [
+       582,
+       549,
+       738,
+       593
+      ]
+     },
+     {
+      "text": "Drinking water",
+      "conf": 1.0,
+      "box": [
+       756,
+       545,
+       982,
+       593
+      ]
+     },
+     {
+      "text": "m'",
+      "conf": 0.964,
+      "box": [
+       1709,
+       567,
+       1758,
+       607
+      ]
+     },
+     {
+      "text": "210'500",
+      "conf": 0.739,
+      "box": [
+       1468,
+       643,
+       1604,
+       684
+      ]
+     },
+     {
+      "text": "0.095 /",
+      "conf": 0.979,
+      "box": [
+       1638,
+       641,
+       1758,
+       679
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.851,
+      "box": [
+       1778,
+       638,
+       1861,
+       676
+      ]
+     },
+     {
+      "text": "19*997.50",
+      "conf": 0.734,
+      "box": [
+       1881,
+       631,
+       2047,
+       674
+      ]
+     },
+     {
+      "text": "MOR-235",
+      "conf": 0.998,
+      "box": [
+       585,
+       662,
+       742,
+       703
+      ]
+     },
+     {
+      "text": "District heating",
+      "conf": 0.999,
+      "box": [
+       757,
+       657,
+       992,
+       701
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.994,
+      "box": [
+       1680,
+       686,
+       1760,
+       724
+      ]
+     },
+     {
+      "text": "08.05 2025",
+      "conf": 0.804,
+      "box": [
+       481,
+       761,
+       626,
+       799
+      ]
+     },
+     {
+      "text": "Oispatch note 934671",
+      "conf": 0.618,
+      "box": [
+       635,
+       757,
+       912,
+       796
+      ]
+     },
+     {
+      "text": "1'840",
+      "conf": 0.516,
+      "box": [
+       1508,
+       803,
+       1604,
+       840
+      ]
+     },
+     {
+      "text": "0095 /",
+      "conf": 0.761,
+      "box": [
+       1640,
+       800,
+       1760,
+       838
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.889,
+      "box": [
+       1781,
+       797,
+       1867,
+       838
+      ]
+     },
+     {
+      "text": "174.80",
+      "conf": 0.646,
+      "box": [
+       1932,
+       795,
+       2047,
+       832
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.997,
+      "box": [
+       484,
+       826,
+       533,
+       862
+      ]
+     },
+     {
+      "text": "MOR-235",
+      "conf": 0.997,
+      "box": [
+       590,
+       821,
+       742,
+       859
+      ]
+     },
+     {
+      "text": "District heating",
+      "conf": 0.742,
+      "box": [
+       762,
+       813,
+       997,
+       861
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.995,
+      "box": [
+       1683,
+       845,
+       1763,
+       885
+      ]
+     },
+     {
+      "text": "0205 2028",
+      "conf": 0.487,
+      "box": [
+       485,
+       923,
+       630,
+       953
+      ]
+     },
+     {
+      "text": "Oispatch note 82028-5",
+      "conf": 0.331,
+      "box": [
+       638,
+       917,
+       917,
+       954
+      ]
+     },
+     {
+      "text": "24300",
+      "conf": 0.698,
+      "box": [
+       1492,
+       964,
+       1607,
+       1002
+      ]
+     },
+     {
+      "text": "0.095 /",
+      "conf": 0.93,
+      "box": [
+       1643,
+       962,
+       1763,
+       1002
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.965,
+      "box": [
+       1785,
+       963,
+       1866,
+       996
+      ]
+     },
+     {
+      "text": "2' 308.50",
+      "conf": 0.652,
+      "box": [
+       1906,
+       956,
+       2052,
+       997
+      ]
+     },
+     {
+      "text": "11",
+      "conf": 0.753,
+      "box": [
+       488,
+       987,
+       532,
+       1020
+      ]
+     },
+     {
+      "text": "MOR-235",
+      "conf": 0.987,
+      "box": [
+       593,
+       980,
+       748,
+       1021
+      ]
+     },
+     {
+      "text": "District heating",
+      "conf": 0.813,
+      "box": [
+       764,
+       972,
+       999,
+       1020
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.984,
+      "box": [
+       1686,
+       1009,
+       1766,
+       1047
+      ]
+     },
+     {
+      "text": "28 042025",
+      "conf": 0.409,
+      "box": [
+       488,
+       1082,
+       630,
+       1113
+      ]
+     },
+     {
+      "text": "Oispatch note 98228-2",
+      "conf": 0.613,
+      "box": [
+       641,
+       1076,
+       920,
+       1114
+      ]
+     },
+     {
+      "text": "12",
+      "conf": 1.0,
+      "box": [
+       490,
+       1145,
+       541,
+       1182
+      ]
+     },
+     {
+      "text": "MOR-285",
+      "conf": 0.989,
+      "box": [
+       596,
+       1139,
+       750,
+       1180
+      ]
+     },
+     {
+      "text": "Grid usage",
+      "conf": 0.906,
+      "box": [
+       765,
+       1139,
+       932,
+       1182
+      ]
+     },
+     {
+      "text": "1'840",
+      "conf": 0.84,
+      "box": [
+       1516,
+       1126,
+       1612,
+       1167
+      ]
+     },
+     {
+      "text": "0.078 /",
+      "conf": 0.689,
+      "box": [
+       1646,
+       1123,
+       1766,
+       1161
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.978,
+      "box": [
+       1786,
+       1121,
+       1872,
+       1161
+      ]
+     },
+     {
+      "text": "143.52",
+      "conf": 0.958,
+      "box": [
+       1935,
+       1118,
+       2052,
+       1159
+      ]
+     },
+     {
+      "text": "kWh",
+      "conf": 0.997,
+      "box": [
+       1688,
+       1168,
+       1768,
+       1206
+      ]
+     },
+     {
+      "text": "Total before VAT",
+      "conf": 0.913,
+      "box": [
+       1362,
+       1264,
+       1617,
+       1302
+      ]
+     },
+     {
+      "text": "34087.05",
+      "conf": 0.417,
+      "box": [
+       1906,
+       1256,
+       2068,
+       1294
+      ]
+     },
+     {
+      "text": "VAT at 8.19on 34076.47",
+      "conf": 0.391,
+      "box": [
+       1365,
+       1322,
+       1755,
+       1365
+      ]
+     },
+     {
+      "text": "2'760.19",
+      "conf": 0.584,
+      "box": [
+       1928,
+       1321,
+       2067,
+       1354
+      ]
+     },
+     {
+      "text": "VAT at 2.6% on 10.58",
+      "conf": 0.535,
+      "box": [
+       1362,
+       1382,
+       1695,
+       1431
+      ]
+     },
+     {
+      "text": "0.28",
+      "conf": 0.98,
+      "box": [
+       1989,
+       1377,
+       2074,
+       1433
+      ]
+     },
+     {
+      "text": "Amount due",
+      "conf": 1.0,
+      "box": [
+       1367,
+       1458,
+       1580,
+       1498
+      ]
+     },
+     {
+      "text": "CHF 36'847.52",
+      "conf": 0.92,
+      "box": [
+       1808,
+       1452,
+       2073,
+       1495
+      ]
+     },
+     {
+      "text": "Payment terms: 30 days net",
+      "conf": 0.999,
+      "box": [
+       484,
+       1579,
+       893,
+       1623
+      ]
+     },
+     {
+      "text": "Kindly remit CHF 36'847.52 to CH95 3005 9625 7620 3274 2 by 10.06.2025.",
+      "conf": 0.75,
+      "box": [
+       483,
+       1634,
+       1629,
+       1690
+      ]
+     },
+     {
+      "text": "Thank you for your business.",
+      "conf": 0.72,
+      "box": [
+       487,
+       1725,
+       904,
+       1768
+      ]
+     },
+     {
+      "text": "Morand & Rochat San",
+      "conf": 0.207,
+      "box": [
+       491,
+       1925,
+       741,
+       1956
+      ]
+     },
+     {
+      "text": "Phone *4194323 28 67",
+      "conf": 0.215,
+      "box": [
+       844,
+       1922,
+       1132,
+       1959
+      ]
+     },
+     {
+      "text": "Company Uio ChE*685 894 241",
+      "conf": 0.219,
+      "box": [
+       1273,
+       1918,
+       1668,
+       1959
+      ]
+     },
+     {
+      "text": "Place 0f jurisdkction; Sierre",
+      "conf": 0.26,
+      "box": [
+       1761,
+       1917,
+       2075,
+       1950
+      ]
+     },
+     {
+      "text": "Avcnue du Coleee 135",
+      "conf": 0.201,
+      "box": [
+       490,
+       1956,
+       756,
+       1994
+      ]
+     },
+     {
+      "text": "Einvoicesamorand-rochtch",
+      "conf": 0.118,
+      "box": [
+       849,
+       1957,
+       1184,
+       1990
+      ]
+     },
+     {
+      "text": "J960 Scre",
+      "conf": 0.459,
+      "box": [
+       491,
+       1991,
+       627,
+       2022
+      ]
+     },
+     {
+      "text": "morond rochatch",
+      "conf": 0.202,
+      "box": [
+       912,
+       1991,
+       1118,
+       2019
+      ]
+     },
+     {
+      "text": "Receipt",
+      "conf": 0.999,
+      "box": [
+       325,
+       2184,
+       451,
+       2225
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.692,
+      "box": [
+       911,
+       2184,
+       1127,
+       2227
+      ]
+     },
+     {
+      "text": "Account / Payable 10",
+      "conf": 0.457,
+      "box": [
+       1403,
+       2188,
+       1653,
+       2221
+      ]
+     },
+     {
+      "text": "CH95 3005 9625 7620 3274 2",
+      "conf": 0.543,
+      "box": [
+       1403,
+       2217,
+       1778,
+       2250
+      ]
+     },
+     {
+      "text": "Accoungi Payabloto",
+      "conf": 0.123,
+      "box": [
+       329,
+       2243,
+       545,
+       2269
+      ]
+     },
+     {
+      "text": "Morand & Rochat Sarl",
+      "conf": 0.415,
+      "box": [
+       1403,
+       2254,
+       1683,
+       2284
+      ]
+     },
+     {
+      "text": "CH9S 3005 9625 7620 3274 2",
+      "conf": 0.713,
+      "box": [
+       326,
+       2267,
+       694,
+       2300
+      ]
+     },
+     {
+      "text": "Avenue du College 135",
+      "conf": 0.952,
+      "box": [
+       1402,
+       2284,
+       1700,
+       2324
+      ]
+     },
+     {
+      "text": "Morand & Rochat Sarl",
+      "conf": 0.766,
+      "box": [
+       325,
+       2300,
+       602,
+       2338
+      ]
+     },
+     {
+      "text": "CH-3960 Siere",
+      "conf": 0.817,
+      "box": [
+       1403,
+       2320,
+       1603,
+       2351
+      ]
+     },
+     {
+      "text": "Avenue du College 135",
+      "conf": 0.652,
+      "box": [
+       328,
+       2335,
+       615,
+       2373
+      ]
+     },
+     {
+      "text": "CH-3960 Siere",
+      "conf": 0.399,
+      "box": [
+       329,
+       2368,
+       521,
+       2401
+      ]
+     },
+     {
+      "text": "Relcrence",
+      "conf": 0.772,
+      "box": [
+       1405,
+       2384,
+       1534,
+       2414
+      ]
+     },
+     {
+      "text": "Rclcrenco",
+      "conf": 0.23,
+      "box": [
+       329,
+       2416,
+       442,
+       2444
+      ]
+     },
+     {
+      "text": "65 18055 94283 02147 76332 72002",
+      "conf": 0.686,
+      "box": [
+       1405,
+       2416,
+       1866,
+       2449
+      ]
+     },
+     {
+      "text": "65 18055 9428302147 76332 72002",
+      "conf": 0.365,
+      "box": [
+       329,
+       2445,
+       776,
+       2475
+      ]
+     },
+     {
+      "text": "Peyabic by",
+      "conf": 0.19,
+      "box": [
+       329,
+       2493,
+       450,
+       2523
+      ]
+     },
+     {
+      "text": "Additionalinlormaton",
+      "conf": 0.356,
+      "box": [
+       1408,
+       2482,
+       1677,
+       2510
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.655,
+      "box": [
+       332,
+       2522,
+       603,
+       2552
+      ]
+     },
+     {
+      "text": "Invoice 000o2",
+      "conf": 0.386,
+      "box": [
+       1405,
+       2514,
+       1587,
+       2544
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.922,
+      "box": [
+       332,
+       2556,
+       497,
+       2587
+      ]
+     },
+     {
+      "text": "CH 4052 Basel",
+      "conf": 0.335,
+      "box": [
+       332,
+       2588,
+       524,
+       2621
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.905,
+      "box": [
+       1407,
+       2576,
+       1546,
+       2612
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.973,
+      "box": [
+       1411,
+       2609,
+       1688,
+       2642
+      ]
+     },
+     {
+      "text": "Austasse 39",
+      "conf": 0.93,
+      "box": [
+       1409,
+       2642,
+       1580,
+       2678
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.639,
+      "box": [
+       1411,
+       2676,
+       1606,
+       2709
+      ]
+     },
+     {
+      "text": "Currcocy",
+      "conf": 0.477,
+      "box": [
+       336,
+       2784,
+       440,
+       2813
+      ]
+     },
+     {
+      "text": "Amouni",
+      "conf": 0.589,
+      "box": [
+       451,
+       2784,
+       540,
+       2810
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.988,
+      "box": [
+       921,
+       2780,
+       1140,
+       2819
+      ]
+     },
+     {
+      "text": "Che",
+      "conf": 0.186,
+      "box": [
+       337,
+       2824,
+       399,
+       2855
+      ]
+     },
+     {
+      "text": "36 84752",
+      "conf": 0.891,
+      "box": [
+       448,
+       2827,
+       577,
+       2857
+      ]
+     },
+     {
+      "text": "ChF",
+      "conf": 0.18,
+      "box": [
+       923,
+       2827,
+       988,
+       2860
+      ]
+     },
+     {
+      "text": "36 847 52",
+      "conf": 0.46,
+      "box": [
+       1037,
+       2829,
+       1168,
+       2860
+      ]
+     },
+     {
+      "text": "Accrptance point",
+      "conf": 0.458,
+      "box": [
+       652,
+       2919,
+       839,
+       2949
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1258 @@
+{
+ "document": {
+  "id": "doc-66e838ed588c",
+  "file": "doc-66e838ed588c.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0066/2025",
+  "issue_date": "2025-10-18",
+  "due_date": "2025-10-28",
+  "order_date": null,
+  "delivery_date": "2025-10-15",
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "H.Bernasconi"
+ },
+ "supplier": {
+  "name": "Valsangiacomo & Moretti SA",
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "+41 (0)40 172 23 55",
+  "email": "finance@valsangiacomo-moretti.com",
+  "website": "www.valsangiacomo-moretti.com",
+  "vat_id": "CHE-508.916.307",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "30006.295",
+  "total_including_tax": "410.78",
+  "amount_paid": null,
+  "amount_due": "410.78"
+ },
+ "payment": {
+  "terms": "Payment terms: 10 days net",
+  "iban": "GR6101616900862457319013052",
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": "RF07328802317504",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "38349-1",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Please find below our invoice for the following:",
+   "page": 1,
+   "bbox": [
+    187,
+    1235,
+    1010,
+    1291
+   ]
+  },
+  {
+   "category": "other",
+   "text": "MOU-721 Cloud subscription per user",
+   "page": 1,
+   "bbox": [
+    209,
+    1444,
+    900,
+    1493
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Plus VAT 8.1 % on 380",
+   "page": 1,
+   "bbox": [
+    216,
+    1694,
+    606,
+    1739
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 10 days net",
+   "page": 1,
+   "bbox": [
+    194,
+    1880,
+    688,
+    1936
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IBAN: GR61 0161 6900 8624 5731 9013 052",
+   "page": 1,
+   "bbox": [
+    192,
+    1992,
+    963,
+    2043
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment reference: RFO7 3288 0231 7504",
+   "page": 1,
+   "bbox": [
+    197,
+    2083,
+    972,
+    2139
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your business.",
+   "page": 1,
+   "bbox": [
+    196,
+    2173,
+    703,
+    2228
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Valsangiacomo & Moretti SA Via Bellinzona 78 . 6780 Airolo Tel. +41 (0)40 172 23 55 Email finance@valsangiacomo-moretti.com",
+   "page": 1,
+   "bbox": [
+    238,
+    2690,
+    1823,
+    2741
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1011,
+    761,
+    1407,
+    805
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1010,
+    805,
+    1396,
+    855
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1009,
+    852,
+    1244,
+    901
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1013,
+    899,
+    1209,
+    939
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1013,
+    899,
+    1209,
+    939
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1011,
+    990,
+    1698,
+    1035
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.747,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    182,
+    1113,
+    841,
+    1203
+   ],
+   "raw_text": "Invoice 0066/2025",
+   "normalized_value": "0066/2025",
+   "confidence": 0.994,
+   "extraction_method": "label_value ('invoice')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    182,
+    771,
+    759,
+    818
+   ],
+   "raw_text": "Issue date 18.10.2025",
+   "normalized_value": "2025-10-18",
+   "confidence": 0.95,
+   "extraction_method": "label_value:date_dmy ('issue date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    186,
+    826,
+    761,
+    871
+   ],
+   "raw_text": "Due date 28.10.2025",
+   "normalized_value": "2025-10-28",
+   "confidence": 0.799,
+   "extraction_method": "label_value:date_dmy ('due date')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    185,
+    878,
+    761,
+    931
+   ],
+   "raw_text": "Date of supply 15.10.2025",
+   "normalized_value": "2025-10-15",
+   "confidence": 0.59,
+   "extraction_method": "label_value:date_dmy ('date of supply')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    184,
+    931,
+    764,
+    976
+   ],
+   "raw_text": "Contact H.Bernasconi",
+   "normalized_value": "H.Bernasconi",
+   "confidence": 0.996,
+   "extraction_method": "label_value ('contact')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    207,
+    1545,
+    704,
+    1587
+   ],
+   "raw_text": "38349-1",
+   "normalized_value": "38349-1",
+   "confidence": 0.995,
+   "extraction_method": "label_value ('dispatch note')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    635,
+    350,
+    1392,
+    424
+   ],
+   "raw_text": "Valsangiacomo & Moretti SA",
+   "normalized_value": "Valsangiacomo & Moretti SA",
+   "confidence": 0.948,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    472,
+    585,
+    1563,
+    635
+   ],
+   "raw_text": "Tel. +41 (0)40 172 23 55",
+   "normalized_value": "+41 (0)40 172 23 55",
+   "confidence": 0.865,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    472,
+    585,
+    1563,
+    635
+   ],
+   "raw_text": "Email finance@valsangiacomo-moretti.com",
+   "normalized_value": "finance@valsangiacomo-moretti.com",
+   "confidence": 0.865,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.website",
+   "page": 1,
+   "bbox": [
+    685,
+    633,
+    1349,
+    681
+   ],
+   "raw_text": "www.valsangiacomo-moretti.com",
+   "normalized_value": "www.valsangiacomo-moretti.com",
+   "confidence": 0.728,
+   "extraction_method": "regex:website"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    405,
+    2720,
+    1672,
+    2770
+   ],
+   "raw_text": "CHE-508.916.307",
+   "normalized_value": "CHE-508.916.307",
+   "confidence": 0.592,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    192,
+    1992,
+    963,
+    2043
+   ],
+   "raw_text": "GR61 0161 6900 8624 5731 9013 052",
+   "normalized_value": "GR6101616900862457319013052",
+   "confidence": 0.834,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 1,
+   "bbox": [
+    197,
+    2083,
+    972,
+    2139
+   ],
+   "raw_text": "RFO7 3288 0231 7504",
+   "normalized_value": "RF07328802317504",
+   "confidence": 0.653,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    194,
+    1880,
+    688,
+    1936
+   ],
+   "raw_text": "Payment terms: 10 days net",
+   "normalized_value": "Payment terms: 10 days net",
+   "confidence": 0.883,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1011,
+    990,
+    1698,
+    1035
+   ],
+   "raw_text": "Customer VAT No : CHE-030.006.295 VAT",
+   "normalized_value": "30006.295",
+   "confidence": 0.747,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    217,
+    1753,
+    1841,
+    1815
+   ],
+   "raw_text": "Balance due CHF 410.78",
+   "normalized_value": "410.78",
+   "confidence": 0.998,
+   "extraction_method": "label_value ('balance due')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "410.78",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-66e838ed588c.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 32
+   }
+  ],
+  "unassigned_segments": 35
+ },
+ "raw_ocr": {
+  "id": "doc-66e838ed588c",
+  "file": "doc-66e838ed588c.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Page 1 of 1",
+     "VM",
+     "Valsangiacomo & Moretti SA",
+     "Via Bellinzona 78",
+     "6780 Airolo",
+     "Switzerland",
+     "Tel. +41 (0)40 172 23 55 Email finance@valsangiacomo-moretti.com",
+     "Website www.valsangiacomo-moretti.com",
+     "Issue date 18.10.2025 Elsinore Research AG",
+     "Due date 28.10.2025 Attn: Accounts Payable",
+     "Austrasse 39",
+     "Date of supply 15.10.2025 4052 Basel",
+     "Contact H.Bernasconi Switzerland",
+     "Customer VAT No : CHE-030.006.295 VAT",
+     "Invoice 0066/2025",
+     "Please find below our invoice for the following:",
+     "Item Quantity Unit VAT Line",
+     "code Item cost total",
+     "MOU-721 Cloud subscription per user 20 19.00 8 1 % 380",
+     "seats",
+     "03.10.2025 Dispatch note 38349-1",
+     "Subtotal CHF 380",
+     "Plus VAT 8.1 % on 380 30.78",
+     "Balance due CHF 410.78",
+     "Payment terms: 10 days net",
+     "Payment details",
+     "IBAN: GR61 0161 6900 8624 5731 9013 052",
+     "SWIFT code: FXZDGRYY",
+     "Payment reference: RFO7 3288 0231 7504",
+     "Thank you for your business.",
+     "Valsangiacomo & Moretti SA Via Bellinzona 78 . 6780 Airolo Tel. +41 (0)40 172 23 55 Email finance@valsangiacomo-moretti.com",
+     "Website www .valsangiacomo-moretti com VAT No. : CHE-508.916.307 VAT Place of jurisdiction: Airolo."
+    ],
+    "words": [
+     {
+      "text": "Page 1 of 1",
+      "conf": 0.893,
+      "box": [
+       1703,
+       57,
+       1844,
+       97
+      ]
+     },
+     {
+      "text": "VM",
+      "conf": 1.0,
+      "box": [
+       959,
+       218,
+       1071,
+       283
+      ]
+     },
+     {
+      "text": "Valsangiacomo & Moretti SA",
+      "conf": 0.948,
+      "box": [
+       635,
+       350,
+       1392,
+       424
+      ]
+     },
+     {
+      "text": "Via Bellinzona 78",
+      "conf": 0.993,
+      "box": [
+       878,
+       415,
+       1152,
+       455
+      ]
+     },
+     {
+      "text": "6780 Airolo",
+      "conf": 1.0,
+      "box": [
+       922,
+       456,
+       1110,
+       494
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       919,
+       494,
+       1111,
+       537
+      ]
+     },
+     {
+      "text": "Tel. +41 (0)40 172 23 55",
+      "conf": 0.908,
+      "box": [
+       472,
+       593,
+       848,
+       635
+      ]
+     },
+     {
+      "text": "Email finance@valsangiacomo-moretti.com",
+      "conf": 0.865,
+      "box": [
+       880,
+       585,
+       1563,
+       635
+      ]
+     },
+     {
+      "text": "Website www.valsangiacomo-moretti.com",
+      "conf": 0.728,
+      "box": [
+       685,
+       633,
+       1349,
+       681
+      ]
+     },
+     {
+      "text": "Issue date",
+      "conf": 0.95,
+      "box": [
+       182,
+       775,
+       393,
+       818
+      ]
+     },
+     {
+      "text": "18.10.2025",
+      "conf": 0.962,
+      "box": [
+       563,
+       771,
+       759,
+       813
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1011,
+       761,
+       1407,
+       805
+      ]
+     },
+     {
+      "text": "Due date",
+      "conf": 0.998,
+      "box": [
+       186,
+       830,
+       370,
+       871
+      ]
+     },
+     {
+      "text": "28.10.2025",
+      "conf": 0.799,
+      "box": [
+       561,
+       826,
+       761,
+       866
+      ]
+     },
+     {
+      "text": "Attn: Accounts Payable",
+      "conf": 0.999,
+      "box": [
+       1010,
+       805,
+       1396,
+       855
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1009,
+       852,
+       1244,
+       901
+      ]
+     },
+     {
+      "text": "Date of supply",
+      "conf": 0.973,
+      "box": [
+       185,
+       882,
+       479,
+       931
+      ]
+     },
+     {
+      "text": "15.10.2025",
+      "conf": 0.59,
+      "box": [
+       563,
+       878,
+       761,
+       921
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.995,
+      "box": [
+       1013,
+       899,
+       1209,
+       939
+      ]
+     },
+     {
+      "text": "Contact",
+      "conf": 1.0,
+      "box": [
+       184,
+       935,
+       345,
+       976
+      ]
+     },
+     {
+      "text": "H.Bernasconi",
+      "conf": 0.996,
+      "box": [
+       513,
+       931,
+       764,
+       974
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1010,
+       942,
+       1221,
+       987
+      ]
+     },
+     {
+      "text": "Customer VAT No : CHE-030.006.295 VAT",
+      "conf": 0.747,
+      "box": [
+       1011,
+       990,
+       1698,
+       1035
+      ]
+     },
+     {
+      "text": "Invoice 0066/2025",
+      "conf": 0.994,
+      "box": [
+       182,
+       1113,
+       841,
+       1203
+      ]
+     },
+     {
+      "text": "Please find below our invoice for the following:",
+      "conf": 0.832,
+      "box": [
+       187,
+       1235,
+       1010,
+       1291
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 1.0,
+      "box": [
+       204,
+       1342,
+       299,
+       1380
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1447,
+       1326,
+       1544,
+       1366
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.999,
+      "box": [
+       1612,
+       1347,
+       1688,
+       1385
+      ]
+     },
+     {
+      "text": "Line",
+      "conf": 1.0,
+      "box": [
+       1746,
+       1324,
+       1844,
+       1364
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.999,
+      "box": [
+       405,
+       1360,
+       500,
+       1398
+      ]
+     },
+     {
+      "text": "Quantity",
+      "conf": 1.0,
+      "box": [
+       1151,
+       1344,
+       1343,
+       1398
+      ]
+     },
+     {
+      "text": "cost",
+      "conf": 1.0,
+      "box": [
+       1447,
+       1374,
+       1544,
+       1410
+      ]
+     },
+     {
+      "text": "total",
+      "conf": 0.654,
+      "box": [
+       1723,
+       1367,
+       1841,
+       1407
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 1.0,
+      "box": [
+       207,
+       1381,
+       304,
+       1423
+      ]
+     },
+     {
+      "text": "MOU-721",
+      "conf": 0.999,
+      "box": [
+       209,
+       1449,
+       377,
+       1490
+      ]
+     },
+     {
+      "text": "Cloud subscription per user",
+      "conf": 0.805,
+      "box": [
+       407,
+       1444,
+       900,
+       1493
+      ]
+     },
+     {
+      "text": "20",
+      "conf": 1.0,
+      "box": [
+       1287,
+       1438,
+       1341,
+       1478
+      ]
+     },
+     {
+      "text": "19.00",
+      "conf": 1.0,
+      "box": [
+       1381,
+       1436,
+       1501,
+       1478
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       1568,
+       1436,
+       1604,
+       1476
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1616,
+       1440,
+       1636,
+       1469
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.996,
+      "box": [
+       1656,
+       1437,
+       1687,
+       1470
+      ]
+     },
+     {
+      "text": "380",
+      "conf": 1.0,
+      "box": [
+       1723,
+       1433,
+       1803,
+       1474
+      ]
+     },
+     {
+      "text": "seats",
+      "conf": 1.0,
+      "box": [
+       1427,
+       1484,
+       1544,
+       1522
+      ]
+     },
+     {
+      "text": "03.10.2025",
+      "conf": 0.999,
+      "box": [
+       207,
+       1548,
+       370,
+       1586
+      ]
+     },
+     {
+      "text": "Dispatch note 38349-1",
+      "conf": 0.995,
+      "box": [
+       382,
+       1545,
+       704,
+       1587
+      ]
+     },
+     {
+      "text": "Subtotal",
+      "conf": 0.78,
+      "box": [
+       214,
+       1637,
+       368,
+       1677
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 1.0,
+      "box": [
+       1630,
+       1623,
+       1707,
+       1663
+      ]
+     },
+     {
+      "text": "380",
+      "conf": 1.0,
+      "box": [
+       1721,
+       1621,
+       1798,
+       1661
+      ]
+     },
+     {
+      "text": "Plus VAT 8.1 % on 380",
+      "conf": 0.646,
+      "box": [
+       216,
+       1694,
+       606,
+       1739
+      ]
+     },
+     {
+      "text": "30.78",
+      "conf": 0.992,
+      "box": [
+       1721,
+       1682,
+       1841,
+       1723
+      ]
+     },
+     {
+      "text": "Balance due",
+      "conf": 1.0,
+      "box": [
+       217,
+       1764,
+       479,
+       1815
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       1582,
+       1753,
+       1668,
+       1798
+      ]
+     },
+     {
+      "text": "410.78",
+      "conf": 1.0,
+      "box": [
+       1685,
+       1755,
+       1841,
+       1798
+      ]
+     },
+     {
+      "text": "Payment terms: 10",
+      "conf": 0.883,
+      "box": [
+       194,
+       1885,
+       531,
+       1936
+      ]
+     },
+     {
+      "text": "net",
+      "conf": 1.0,
+      "box": [
+       622,
+       1886,
+       688,
+       1924
+      ]
+     },
+     {
+      "text": "Payment details",
+      "conf": 0.999,
+      "box": [
+       194,
+       1947,
+       545,
+       2002
+      ]
+     },
+     {
+      "text": "IBAN: GR61 0161 6900 8624 5731 9013 052",
+      "conf": 0.834,
+      "box": [
+       192,
+       1992,
+       963,
+       2043
+      ]
+     },
+     {
+      "text": "SWIFT code: FXZDGRYY",
+      "conf": 0.985,
+      "box": [
+       194,
+       2042,
+       632,
+       2090
+      ]
+     },
+     {
+      "text": "Payment reference: RFO7 3288 0231 7504",
+      "conf": 0.653,
+      "box": [
+       197,
+       2083,
+       972,
+       2139
+      ]
+     },
+     {
+      "text": "Thank you for your business.",
+      "conf": 0.543,
+      "box": [
+       196,
+       2173,
+       703,
+       2228
+      ]
+     },
+     {
+      "text": "Valsangiacomo & Moretti SA",
+      "conf": 0.974,
+      "box": [
+       238,
+       2701,
+       592,
+       2741
+      ]
+     },
+     {
+      "text": "Via Bellinzona 78 . 6780 Airolo",
+      "conf": 0.724,
+      "box": [
+       602,
+       2695,
+       973,
+       2732
+      ]
+     },
+     {
+      "text": "Tel. +41 (0)40 172 23 55",
+      "conf": 0.907,
+      "box": [
+       986,
+       2694,
+       1282,
+       2730
+      ]
+     },
+     {
+      "text": "Email finance@valsangiacomo-moretti.com",
+      "conf": 0.807,
+      "box": [
+       1292,
+       2690,
+       1823,
+       2729
+      ]
+     },
+     {
+      "text": "Website www .valsangiacomo-moretti com",
+      "conf": 0.649,
+      "box": [
+       405,
+       2733,
+       921,
+       2770
+      ]
+     },
+     {
+      "text": "VAT No. : CHE-508.916.307 VAT",
+      "conf": 0.592,
+      "box": [
+       933,
+       2726,
+       1323,
+       2762
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Airolo.",
+      "conf": 0.829,
+      "box": [
+       1335,
+       2720,
+       1672,
+       2760
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 1.0,
+      "box": [
+       526,
+       1880,
+       625,
+       1936
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

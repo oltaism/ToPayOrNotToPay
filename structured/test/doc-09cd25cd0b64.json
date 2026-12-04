@@ -1,0 +1,1462 @@
+{
+ "document": {
+  "id": "doc-09cd25cd0b64",
+  "file": "doc-09cd25cd0b64.pdf",
+  "type": "invoice",
+  "page_count": 1,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2376,
+     "height": 3168,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0002/2025",
+  "issue_date": null,
+  "due_date": null,
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "R. Ries"
+ },
+ "supplier": {
+  "name": "Spedition Alzette S.A.",
+  "address": {
+   "street": "Rue des Jardins 51",
+   "postal_code": "7535",
+   "city": "Mersch",
+   "country": "LU"
+  },
+  "phone": "+35269 3204 65",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-506.453.549",
+  "company_id": "LU23312837.H"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Kreditorenbuchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": null
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "taxable_amount": "168.00",
+   "tax_amount": "4.37"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "31251.12",
+   "tax_amount": "28750.00"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "2328.75",
+  "total_including_tax": "31251.12",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Zahlungsbedingungen: 30 Tage netto",
+  "iban": "LU573738638512329886",
+  "bic": "GRASLUJI",
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel +35269 3204 65",
+   "page": 1,
+   "bbox": [
+    1747,
+    479,
+    2030,
+    517
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Mersch; 29. November 2025",
+   "page": 1,
+   "bbox": [
+    1655,
+    1321,
+    2077,
+    1359
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Vielen Dank für Ihren Auftrag: Wir berechnen Ihnen wie folgt:",
+   "page": 1,
+   "bbox": [
+    307,
+    1529,
+    1182,
+    1581
+   ]
+  },
+  {
+   "category": "other",
+   "text": "SCH-720 Messewand 3x 2.5m",
+   "page": 1,
+   "bbox": [
+    427,
+    1804,
+    921,
+    1842
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Zahlungsbedingungen: 30 Tage netto",
+   "page": 1,
+   "bbox": [
+    292,
+    2138,
+    845,
+    2191
+   ]
+  },
+  {
+   "category": "other",
+   "text": "KONTO: LU57 3738 6385 1232 9886",
+   "page": 1,
+   "bbox": [
+    294,
+    2254,
+    844,
+    2295
+   ]
+  },
+  {
+   "category": "other",
+   "text": "REFERENZ: RFG7 1245 4867 9806",
+   "page": 1,
+   "bbox": [
+    291,
+    2344,
+    832,
+    2384
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Spedition Alzette S A 51, Rue des Jardins 7535 Mersch Tel +35269 32 04 65 Everkauf@spedition-alzette com Wwww spedition-alzette com MWST:",
+   "page": 1,
+   "bbox": [
+    285,
+    2790,
+    2051,
+    2834
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "tax_summary[1].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "8.10% of 31251.12 is 2531.34, the invoice shows 28750.00 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "28750.00",
+     "2531.34"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the tax summary adds up to 28754.37, the tax total shows 2328.75",
+    "candidates": [
+     "2328.75",
+     "28754.37"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    326,
+    789,
+    673,
+    827
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.82,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    324,
+    826,
+    665,
+    875
+   ],
+   "raw_text": "Kreditorenbuchhaltung",
+   "normalized_value": "Kreditorenbuchhaltung",
+   "confidence": 0.856,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    323,
+    878,
+    525,
+    914
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.951,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    323,
+    920,
+    495,
+    958
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.825,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    323,
+    920,
+    495,
+    958
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.825,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1348,
+    1069,
+    1948,
+    1109
+   ],
+   "raw_text": "RECHNUNGSNUMMER: 0002/2025",
+   "normalized_value": "0002/2025",
+   "confidence": 0.99,
+   "extraction_method": "label_value ('rechnungsnummer')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    1348,
+    1016,
+    1893,
+    1059
+   ],
+   "raw_text": "SACHBEARBEITER: R. Ries",
+   "normalized_value": "R. Ries",
+   "confidence": 0.852,
+   "extraction_method": "label_value ('sachbearbeiter')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    593,
+    477,
+    1052,
+    540
+   ],
+   "raw_text": "Spedition Alzette S.A.",
+   "normalized_value": "Spedition Alzette S.A.",
+   "confidence": 0.891,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    596,
+    536,
+    859,
+    572
+   ],
+   "raw_text": "51, Rue des Jardins",
+   "normalized_value": "Rue des Jardins 51",
+   "confidence": 0.876,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    594,
+    577,
+    771,
+    608
+   ],
+   "raw_text": "7535 Mersch",
+   "normalized_value": "7535",
+   "confidence": 0.991,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    594,
+    577,
+    771,
+    608
+   ],
+   "raw_text": "7535 Mersch",
+   "normalized_value": "Mersch",
+   "confidence": 0.991,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    592,
+    612,
+    751,
+    654
+   ],
+   "raw_text": "Luxemburg",
+   "normalized_value": "LU",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1747,
+    479,
+    2030,
+    517
+   ],
+   "raw_text": "Tel +35269 3204 65",
+   "normalized_value": "+35269 3204 65",
+   "confidence": 0.812,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    701,
+    2826,
+    1632,
+    2870
+   ],
+   "raw_text": "CHE-506.453.549",
+   "normalized_value": "CHE-506.453.549",
+   "confidence": 0.682,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 1,
+   "bbox": [
+    701,
+    2826,
+    1632,
+    2870
+   ],
+   "raw_text": "USt-IdNr LU23312837 . H",
+   "normalized_value": "LU23312837.H",
+   "confidence": 0.682,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1651,
+    1999,
+    2044,
+    2035
+   ],
+   "raw_text": "2,6% 168,00 4,37",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "2.60",
+    "taxable_amount": "168.00",
+    "tax_amount": "4.37"
+   },
+   "confidence": 0.799,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 1,
+   "bbox": [
+    784,
+    2031,
+    2046,
+    2081
+   ],
+   "raw_text": "TOTAL INKL: MWST 31.251,12 CHF 8,1% 28.750,00 2.328,75",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "31251.12",
+    "tax_amount": "28750.00"
+   },
+   "confidence": 0.728,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 1,
+   "bbox": [
+    294,
+    2254,
+    844,
+    2295
+   ],
+   "raw_text": "LU57 3738 6385 1232 9886",
+   "normalized_value": "LU573738638512329886",
+   "confidence": 0.854,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    292,
+    2138,
+    845,
+    2191
+   ],
+   "raw_text": "Zahlungsbedingungen: 30 Tage netto",
+   "normalized_value": "Zahlungsbedingungen: 30 Tage netto",
+   "confidence": 0.836,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 1,
+   "bbox": [
+    291,
+    2299,
+    540,
+    2340
+   ],
+   "raw_text": "BIC: GRASLUJI",
+   "normalized_value": "GRASLUJI",
+   "confidence": 0.98,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    784,
+    2031,
+    1442,
+    2079
+   ],
+   "raw_text": "TOTAL INKL: MWST 31.251,12 CHF",
+   "normalized_value": "2328.75",
+   "confidence": 0.728,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    784,
+    2031,
+    1891,
+    2079
+   ],
+   "raw_text": "TOTAL INKL: MWST 31.251,12 CHF 8,1% 28.750,00",
+   "normalized_value": "31251.12",
+   "confidence": 0.728,
+   "extraction_method": "label_value ('total')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-09cd25cd0b64.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 33
+   }
+  ],
+  "unassigned_segments": 53
+ },
+ "raw_ocr": {
+  "id": "doc-09cd25cd0b64",
+  "file": "doc-09cd25cd0b64.pdf",
+  "n_pages": 1,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Spedition Alzette S.A. Tel +35269 3204 65",
+     "51, Rue des Jardins Everkauf@spedition-alzette com",
+     "Wwww spedition-alzette com",
+     "7535 Mersch",
+     "Luxemburg",
+     "Elsinore Research AG",
+     "Kreditorenbuchhaltung LEISTUNGSDATUM: 26. November",
+     "Austrasse 39 2025",
+     "4052 Basel 30. Oktober",
+     "AUFTRAGSDATUM:",
+     "Schweiz 2025",
+     "SACHBEARBEITER: R. Ries",
+     "RECHNUNGSNUMMER: 0002/2025",
+     "FÄLLIGKEITSDATUM: 29. Dezember",
+     "2025",
+     "Mersch; 29. November 2025",
+     "Rechnung",
+     "Vielen Dank für Ihren Auftrag: Wir berechnen Ihnen wie folgt:",
+     "POS. ARTIKEL ARTIKELBEZEICHNUNG ANZ. EINH. E- MWST- BETRAG",
+     "PREIS SATZ",
+     "1 SCH-787 Betriebsanleitung gebunden 12,00 St. 14,C 00 2,6% 168,00",
+     "2 SCH-720 Messewand 3x 2.5m 25,00 St. 1.150,00 8,1% 28.750,00",
+     "ZWISCHENSUMME 28.918,00 CHF MEHRWERTSTEUER",
+     "STEUER 2.333,12 MWST-SATZ BASIS STEUER",
+     "2,6% 168,00 4,37",
+     "TOTAL INKL: MWST 31.251,12 CHF 8,1% 28.750,00 2.328,75",
+     "Zahlungsbedingungen: 30 Tage netto",
+     "KONTOVERBINDUNG",
+     "KONTO: LU57 3738 6385 1232 9886",
+     "BIC: GRASLUJI",
+     "REFERENZ: RFG7 1245 4867 9806",
+     "Mit freundlichen Grüßen",
+     "Spedition Alzette S A 51, Rue des Jardins 7535 Mersch Tel +35269 32 04 65 Everkauf@spedition-alzette com Wwww spedition-alzette com MWST:",
+     "CHE-506.453.549 USt-IdNr LU23312837 . Handelsregister Luxemburg 8828783"
+    ],
+    "words": [
+     {
+      "text": "Spedition Alzette S.A.",
+      "conf": 0.891,
+      "box": [
+       593,
+       477,
+       1052,
+       540
+      ]
+     },
+     {
+      "text": "Tel +35269 3204 65",
+      "conf": 0.812,
+      "box": [
+       1747,
+       479,
+       2030,
+       517
+      ]
+     },
+     {
+      "text": "51, Rue des Jardins",
+      "conf": 0.876,
+      "box": [
+       596,
+       536,
+       859,
+       572
+      ]
+     },
+     {
+      "text": "Everkauf@spedition-alzette com",
+      "conf": 0.999,
+      "box": [
+       1586,
+       519,
+       2028,
+       557
+      ]
+     },
+     {
+      "text": "Wwww spedition-alzette com",
+      "conf": 0.854,
+      "box": [
+       1635,
+       556,
+       2028,
+       596
+      ]
+     },
+     {
+      "text": "7535 Mersch",
+      "conf": 0.991,
+      "box": [
+       594,
+       577,
+       771,
+       608
+      ]
+     },
+     {
+      "text": "Luxemburg",
+      "conf": 1.0,
+      "box": [
+       592,
+       612,
+       751,
+       654
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.82,
+      "box": [
+       326,
+       789,
+       673,
+       827
+      ]
+     },
+     {
+      "text": "Kreditorenbuchhaltung",
+      "conf": 0.856,
+      "box": [
+       324,
+       826,
+       665,
+       875
+      ]
+     },
+     {
+      "text": "26. November",
+      "conf": 0.976,
+      "box": [
+       1784,
+       828,
+       1998,
+       864
+      ]
+     },
+     {
+      "text": "LEISTUNGSDATUM:",
+      "conf": 0.813,
+      "box": [
+       1351,
+       848,
+       1689,
+       886
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.951,
+      "box": [
+       323,
+       878,
+       525,
+       914
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 1.0,
+      "box": [
+       1782,
+       873,
+       1867,
+       911
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.825,
+      "box": [
+       323,
+       920,
+       495,
+       958
+      ]
+     },
+     {
+      "text": "30. Oktober",
+      "conf": 0.739,
+      "box": [
+       1782,
+       925,
+       1963,
+       963
+      ]
+     },
+     {
+      "text": "AUFTRAGSDATUM:",
+      "conf": 1.0,
+      "box": [
+       1348,
+       945,
+       1681,
+       983
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 0.693,
+      "box": [
+       322,
+       966,
+       450,
+       999
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 1.0,
+      "box": [
+       1782,
+       969,
+       1867,
+       1005
+      ]
+     },
+     {
+      "text": "SACHBEARBEITER:",
+      "conf": 1.0,
+      "box": [
+       1348,
+       1016,
+       1689,
+       1059
+      ]
+     },
+     {
+      "text": "R. Ries",
+      "conf": 0.852,
+      "box": [
+       1783,
+       1022,
+       1893,
+       1054
+      ]
+     },
+     {
+      "text": "RECHNUNGSNUMMER:",
+      "conf": 0.99,
+      "box": [
+       1348,
+       1069,
+       1750,
+       1109
+      ]
+     },
+     {
+      "text": "0002/2025",
+      "conf": 0.996,
+      "box": [
+       1779,
+       1071,
+       1948,
+       1109
+      ]
+     },
+     {
+      "text": "29. Dezember",
+      "conf": 0.924,
+      "box": [
+       1779,
+       1123,
+       1993,
+       1161
+      ]
+     },
+     {
+      "text": "FÄLLIGKEITSDATUM:",
+      "conf": 1.0,
+      "box": [
+       1346,
+       1140,
+       1706,
+       1181
+      ]
+     },
+     {
+      "text": "2025",
+      "conf": 1.0,
+      "box": [
+       1779,
+       1168,
+       1864,
+       1206
+      ]
+     },
+     {
+      "text": "Mersch; 29. November 2025",
+      "conf": 0.853,
+      "box": [
+       1655,
+       1321,
+       2077,
+       1359
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       302,
+       1413,
+       610,
+       1501
+      ]
+     },
+     {
+      "text": "Vielen Dank für Ihren Auftrag: Wir berechnen Ihnen wie folgt:",
+      "conf": 0.731,
+      "box": [
+       307,
+       1529,
+       1182,
+       1581
+      ]
+     },
+     {
+      "text": "POS.",
+      "conf": 0.99,
+      "box": [
+       321,
+       1643,
+       404,
+       1679
+      ]
+     },
+     {
+      "text": "ARTIKEL",
+      "conf": 1.0,
+      "box": [
+       432,
+       1643,
+       584,
+       1681
+      ]
+     },
+     {
+      "text": "ARTIKELBEZEICHNUNG",
+      "conf": 0.951,
+      "box": [
+       605,
+       1642,
+       1005,
+       1685
+      ]
+     },
+     {
+      "text": "ANZ.",
+      "conf": 0.545,
+      "box": [
+       1363,
+       1650,
+       1446,
+       1686
+      ]
+     },
+     {
+      "text": "EINH.",
+      "conf": 0.899,
+      "box": [
+       1473,
+       1651,
+       1571,
+       1683
+      ]
+     },
+     {
+      "text": "E-",
+      "conf": 0.854,
+      "box": [
+       1691,
+       1632,
+       1727,
+       1663
+      ]
+     },
+     {
+      "text": "MWST-",
+      "conf": 0.999,
+      "box": [
+       1755,
+       1632,
+       1876,
+       1665
+      ]
+     },
+     {
+      "text": "BETRAG",
+      "conf": 1.0,
+      "box": [
+       1905,
+       1653,
+       2057,
+       1691
+      ]
+     },
+     {
+      "text": "PREIS",
+      "conf": 0.974,
+      "box": [
+       1621,
+       1673,
+       1733,
+       1711
+      ]
+     },
+     {
+      "text": "SATZ",
+      "conf": 0.999,
+      "box": [
+       1782,
+       1673,
+       1877,
+       1711
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       323,
+       1741,
+       340,
+       1766
+      ]
+     },
+     {
+      "text": "SCH-787",
+      "conf": 0.664,
+      "box": [
+       429,
+       1734,
+       575,
+       1777
+      ]
+     },
+     {
+      "text": "Betriebsanleitung gebunden",
+      "conf": 0.954,
+      "box": [
+       601,
+       1730,
+       1024,
+       1784
+      ]
+     },
+     {
+      "text": "12,00",
+      "conf": 0.869,
+      "box": [
+       1358,
+       1742,
+       1451,
+       1780
+      ]
+     },
+     {
+      "text": "St.",
+      "conf": 0.846,
+      "box": [
+       1470,
+       1742,
+       1520,
+       1778
+      ]
+     },
+     {
+      "text": "00",
+      "conf": 0.782,
+      "box": [
+       1683,
+       1744,
+       1731,
+       1783
+      ]
+     },
+     {
+      "text": "2,6%",
+      "conf": 0.979,
+      "box": [
+       1786,
+       1744,
+       1874,
+       1783
+      ]
+     },
+     {
+      "text": "168,00",
+      "conf": 0.733,
+      "box": [
+       1942,
+       1747,
+       2055,
+       1785
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       319,
+       1805,
+       343,
+       1836
+      ]
+     },
+     {
+      "text": "SCH-720",
+      "conf": 0.999,
+      "box": [
+       427,
+       1804,
+       574,
+       1842
+      ]
+     },
+     {
+      "text": "Messewand 3x 2.5m",
+      "conf": 0.857,
+      "box": [
+       603,
+       1806,
+       921,
+       1842
+      ]
+     },
+     {
+      "text": "25,00",
+      "conf": 0.994,
+      "box": [
+       1356,
+       1811,
+       1451,
+       1847
+      ]
+     },
+     {
+      "text": "St.",
+      "conf": 0.984,
+      "box": [
+       1470,
+       1811,
+       1518,
+       1847
+      ]
+     },
+     {
+      "text": "1.150,00",
+      "conf": 0.878,
+      "box": [
+       1590,
+       1809,
+       1731,
+       1850
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.997,
+      "box": [
+       1789,
+       1814,
+       1874,
+       1852
+      ]
+     },
+     {
+      "text": "28.750,00",
+      "conf": 0.854,
+      "box": [
+       1895,
+       1814,
+       2055,
+       1854
+      ]
+     },
+     {
+      "text": "ZWISCHENSUMME",
+      "conf": 1.0,
+      "box": [
+       786,
+       1900,
+       1097,
+       1939
+      ]
+     },
+     {
+      "text": "28.918,00 CHF",
+      "conf": 0.917,
+      "box": [
+       1210,
+       1903,
+       1443,
+       1941
+      ]
+     },
+     {
+      "text": "MEHRWERTSTEUER",
+      "conf": 0.736,
+      "box": [
+       1530,
+       1896,
+       1831,
+       1928
+      ]
+     },
+     {
+      "text": "STEUER",
+      "conf": 1.0,
+      "box": [
+       784,
+       1960,
+       928,
+       1998
+      ]
+     },
+     {
+      "text": "2.333,12",
+      "conf": 0.958,
+      "box": [
+       1303,
+       1960,
+       1443,
+       2001
+      ]
+     },
+     {
+      "text": "MWST-SATZ",
+      "conf": 0.957,
+      "box": [
+       1550,
+       1951,
+       1727,
+       1980
+      ]
+     },
+     {
+      "text": "BASIS",
+      "conf": 0.998,
+      "box": [
+       1797,
+       1951,
+       1891,
+       1982
+      ]
+     },
+     {
+      "text": "STEUER",
+      "conf": 1.0,
+      "box": [
+       1922,
+       1948,
+       2048,
+       1986
+      ]
+     },
+     {
+      "text": "2,6%",
+      "conf": 0.799,
+      "box": [
+       1651,
+       2000,
+       1725,
+       2032
+      ]
+     },
+     {
+      "text": "168,00",
+      "conf": 0.993,
+      "box": [
+       1796,
+       1999,
+       1892,
+       2035
+      ]
+     },
+     {
+      "text": "4,37",
+      "conf": 0.994,
+      "box": [
+       1983,
+       2003,
+       2044,
+       2034
+      ]
+     },
+     {
+      "text": "TOTAL INKL: MWST",
+      "conf": 0.855,
+      "box": [
+       784,
+       2032,
+       1141,
+       2072
+      ]
+     },
+     {
+      "text": "31.251,12 CHF",
+      "conf": 0.728,
+      "box": [
+       1169,
+       2031,
+       1442,
+       2079
+      ]
+     },
+     {
+      "text": "8,1%",
+      "conf": 0.959,
+      "box": [
+       1651,
+       2047,
+       1722,
+       2079
+      ]
+     },
+     {
+      "text": "28.750,00",
+      "conf": 0.963,
+      "box": [
+       1755,
+       2047,
+       1891,
+       2079
+      ]
+     },
+     {
+      "text": "2.328,75",
+      "conf": 0.743,
+      "box": [
+       1929,
+       2050,
+       2046,
+       2081
+      ]
+     },
+     {
+      "text": "Zahlungsbedingungen: 30 Tage netto",
+      "conf": 0.836,
+      "box": [
+       292,
+       2138,
+       845,
+       2191
+      ]
+     },
+     {
+      "text": "KONTOVERBINDUNG",
+      "conf": 1.0,
+      "box": [
+       293,
+       2204,
+       666,
+       2246
+      ]
+     },
+     {
+      "text": "KONTO: LU57 3738 6385 1232 9886",
+      "conf": 0.854,
+      "box": [
+       294,
+       2254,
+       844,
+       2295
+      ]
+     },
+     {
+      "text": "BIC: GRASLUJI",
+      "conf": 0.98,
+      "box": [
+       291,
+       2299,
+       540,
+       2340
+      ]
+     },
+     {
+      "text": "REFERENZ: RFG7 1245 4867 9806",
+      "conf": 0.78,
+      "box": [
+       291,
+       2344,
+       832,
+       2384
+      ]
+     },
+     {
+      "text": "Mit freundlichen Grüßen",
+      "conf": 0.934,
+      "box": [
+       289,
+       2425,
+       651,
+       2466
+      ]
+     },
+     {
+      "text": "Spedition Alzette S A",
+      "conf": 0.907,
+      "box": [
+       285,
+       2790,
+       531,
+       2822
+      ]
+     },
+     {
+      "text": "51, Rue des Jardins",
+      "conf": 0.956,
+      "box": [
+       547,
+       2793,
+       776,
+       2824
+      ]
+     },
+     {
+      "text": "7535 Mersch",
+      "conf": 0.775,
+      "box": [
+       787,
+       2795,
+       942,
+       2824
+      ]
+     },
+     {
+      "text": "Tel +35269 32 04 65",
+      "conf": 0.662,
+      "box": [
+       953,
+       2795,
+       1197,
+       2826
+      ]
+     },
+     {
+      "text": "Everkauf@spedition-alzette com",
+      "conf": 0.715,
+      "box": [
+       1208,
+       2800,
+       1591,
+       2831
+      ]
+     },
+     {
+      "text": "Wwww spedition-alzette com",
+      "conf": 0.922,
+      "box": [
+       1602,
+       2803,
+       1943,
+       2834
+      ]
+     },
+     {
+      "text": "MWST:",
+      "conf": 0.99,
+      "box": [
+       1953,
+       2805,
+       2051,
+       2834
+      ]
+     },
+     {
+      "text": "CHE-506.453.549",
+      "conf": 0.847,
+      "box": [
+       701,
+       2827,
+       915,
+       2859
+      ]
+     },
+     {
+      "text": "USt-IdNr LU23312837 . Handelsregister Luxemburg 8828783",
+      "conf": 0.682,
+      "box": [
+       927,
+       2826,
+       1632,
+       2870
+      ]
+     },
+     {
+      "text": "14,C",
+      "conf": 0.737,
+      "box": [
+       1634,
+       1742,
+       1694,
+       1784
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

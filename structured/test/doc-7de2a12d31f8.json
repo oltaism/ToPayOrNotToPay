@@ -1,0 +1,2463 @@
+{
+ "document": {
+  "id": "doc-7de2a12d31f8",
+  "file": "doc-7de2a12d31f8.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": null,
+  "due_date": "2025-06-01",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": null,
+  "address": {
+   "street": null,
+   "postal_code": null,
+   "city": null,
+   "country": null
+  },
+  "phone": "211 965 9423",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-162.405.323",
+  "company_id": "EL845163646"
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Finance Department",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "5",
+   "product_code": "VLA-976",
+   "description": "Caretaking flat fee 1, 00 mo 2 .000, 00",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "2.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "LS-270050",
+     "date": "2025-03-15"
+    }
+   ]
+  },
+  {
+   "line_number": "6",
+   "product_code": "VLA-976",
+   "description": "Caretaking flat fee 1, 00 mo",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "2.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "2.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "LS-851622",
+     "date": "2025-03-17"
+    }
+   ]
+  },
+  {
+   "line_number": "7",
+   "product_code": "VLA-733",
+   "description": "Paper towels; carton 1.000, A = VAT 81 %",
+   "quantity": "00",
+   "unit": "units",
+   "unit_price": "36.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "0.00",
+   "currency": null,
+   "dispatch_notes": [
+    {
+     "number": "LS-484903",
+     "date": "2025-03-18"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "45.905",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": null,
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "GR5809127758142402795784281",
+  "bic": "UGTMGRBQ",
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": "RF43082193811919",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-345981",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-149688",
+   "date": null
+  },
+  {
+   "type": "delivery_note",
+   "number": "LS-678162",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Phone 211 965 9423 Email accounts@vlachos-security gr Website wwwvlachos-security gr",
+   "page": 1,
+   "bbox": [
+    172,
+    521,
+    1503,
+    578
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sindos; 2 April 2025",
+   "page": 1,
+   "bbox": [
+    1557,
+    1155,
+    1879,
+    1203
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam;",
+   "page": 1,
+   "bbox": [
+    163,
+    1548,
+    465,
+    1593
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Thank you for your order: We invoice you as follows:",
+   "page": 1,
+   "bbox": [
+    161,
+    1626,
+    957,
+    1679
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Night patrol security service",
+   "page": 1,
+   "bbox": [
+    223,
+    1933,
+    664,
+    1987
+   ]
+  },
+  {
+   "category": "other",
+   "text": "4 .480, 00 €",
+   "page": 1,
+   "bbox": [
+    1648,
+    1952,
+    1852,
+    1992
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "21 March 2025 - Delivery note LS-149688",
+   "page": 1,
+   "bbox": [
+    170,
+    2027,
+    692,
+    2065
+   ]
+  },
+  {
+   "category": "other",
+   "text": "2 Winter snow clearing service",
+   "page": 1,
+   "bbox": [
+    171,
+    2108,
+    675,
+    2159
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "17 March 2025 - Delivery note LS-678162",
+   "page": 1,
+   "bbox": [
+    166,
+    2200,
+    686,
+    2240
+   ]
+  },
+  {
+   "category": "other",
+   "text": "3 Winter snow clearing service",
+   "page": 1,
+   "bbox": [
+    171,
+    2281,
+    673,
+    2335
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "24 March 2025 - Delivery note LS-723143",
+   "page": 1,
+   "bbox": [
+    166,
+    2374,
+    686,
+    2413
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Winter snow clearing service",
+   "page": 1,
+   "bbox": [
+    219,
+    2457,
+    671,
+    2506
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "20 March 2025 . Delivery note LS-336578",
+   "page": 1,
+   "bbox": [
+    166,
+    2548,
+    695,
+    2587
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Phone 211 965 9423",
+   "page": 1,
+   "bbox": [
+    523,
+    2669,
+    786,
+    2705
+   ]
+  },
+  {
+   "category": "other",
+   "text": "49 .623, 31 €",
+   "page": 2,
+   "bbox": [
+    1653,
+    1165,
+    1904,
+    1209
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IBAN: GR58 0912 77581424 0279 5784 281",
+   "page": 2,
+   "bbox": [
+    194,
+    1423,
+    908,
+    1472
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Remittance reference: RF43 0821 93811919",
+   "page": 2,
+   "bbox": [
+    197,
+    1526,
+    936,
+    1575
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Phone 211 965 9423 Email accounts@vlachos-security gr Website wwwvlachos-security gr"
+    ]
+   },
+   {
+    "field": "invoice.currency",
+    "type": "inferred",
+    "severity": "info",
+    "origin": "document",
+    "message": "no currency printed or read; EUR inferred from the IBAN country GR"
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 3 line amounts add up to 4.00, the subtotal shows 45.905",
+    "candidates": [
+     "45.905",
+     "4.00"
+    ]
+   },
+   {
+    "field": "supplier.name",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "supplier name not found"
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    170,
+    755,
+    519,
+    795
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.981,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    168,
+    805,
+    495,
+    853
+   ],
+   "raw_text": "Finance Department",
+   "normalized_value": "Finance Department",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    170,
+    858,
+    382,
+    896
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.923,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    168,
+    908,
+    354,
+    948
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    168,
+    908,
+    354,
+    948
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    166,
+    1020,
+    667,
+    1060
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.824,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    159,
+    1384,
+    357,
+    1479
+   ],
+   "raw_text": "Pay by 1 June 2025",
+   "normalized_value": "2025-06-01",
+   "confidence": 0.609,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    158,
+    1706,
+    1228,
+    1756
+   ],
+   "raw_text": "LS-345981",
+   "normalized_value": "LS-345981",
+   "confidence": 0.58,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    170,
+    2027,
+    692,
+    2065
+   ],
+   "raw_text": "LS-149688",
+   "normalized_value": "LS-149688",
+   "confidence": 0.889,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "related_documents[2].number",
+   "page": 1,
+   "bbox": [
+    166,
+    2200,
+    686,
+    2240
+   ],
+   "raw_text": "LS-678162",
+   "normalized_value": "LS-678162",
+   "confidence": 0.654,
+   "extraction_method": "label_value ('delivery note')"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    172,
+    521,
+    1503,
+    578
+   ],
+   "raw_text": "Phone 211 965 9423",
+   "normalized_value": "211 965 9423",
+   "confidence": 0.888,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1075,
+    2674,
+    1431,
+    2710
+   ],
+   "raw_text": "CHE-162.405.323",
+   "normalized_value": "CHE-162.405.323",
+   "confidence": 0.763,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "supplier.company_id",
+   "page": 1,
+   "bbox": [
+    1538,
+    2678,
+    1830,
+    2716
+   ],
+   "raw_text": "VAT No. EL845163646",
+   "normalized_value": "EL845163646",
+   "confidence": 0.758,
+   "extraction_method": "regex:label_company_id"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    198,
+    508,
+    725,
+    551
+   ],
+   "raw_text": "15 March 2025 . Delivery note LS-270050",
+   "normalized_value": {
+    "number": "LS-270050",
+    "date": "2025-03-15"
+   },
+   "confidence": 0.591,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    200,
+    684,
+    720,
+    723
+   ],
+   "raw_text": "17 March 2025 . Delivery note LS-851622",
+   "normalized_value": {
+    "number": "LS-851622",
+    "date": "2025-03-17"
+   },
+   "confidence": 0.799,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 2,
+   "bbox": [
+    202,
+    858,
+    731,
+    898
+   ],
+   "raw_text": "18 March 2025 - Delivery note LS-484903",
+   "normalized_value": {
+    "number": "LS-484903",
+    "date": "2025-03-18"
+   },
+   "confidence": 0.899,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 2,
+   "bbox": [
+    201,
+    410,
+    1879,
+    470
+   ],
+   "raw_text": "5 Caretaking flat fee VLA-976 1, 00 mo 2 .000, 00 A 2.000, 00 €",
+   "normalized_value": "2.00",
+   "confidence": 0.709,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 2,
+   "bbox": [
+    201,
+    410,
+    1879,
+    470
+   ],
+   "raw_text": "5 Caretaking flat fee VLA-976 1, 00 mo 2 .000, 00 A 2.000, 00 €",
+   "normalized_value": "Caretaking flat fee 1, 00 mo 2 .000, 00",
+   "confidence": 0.709,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 2,
+   "bbox": [
+    203,
+    584,
+    1882,
+    642
+   ],
+   "raw_text": "6 Caretaking flat fee VLA-976 1, 00 mo . 2.000, 00 A 2.000, 00 €",
+   "normalized_value": "2.00",
+   "confidence": 0.785,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 2,
+   "bbox": [
+    203,
+    584,
+    1882,
+    642
+   ],
+   "raw_text": "6 Caretaking flat fee VLA-976 1, 00 mo . 2.000, 00 A 2.000, 00 €",
+   "normalized_value": "2.00",
+   "confidence": 0.785,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 2,
+   "bbox": [
+    203,
+    584,
+    1882,
+    642
+   ],
+   "raw_text": "6 Caretaking flat fee VLA-976 1, 00 mo . 2.000, 00 A 2.000, 00 €",
+   "normalized_value": "Caretaking flat fee 1, 00 mo",
+   "confidence": 0.785,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 2,
+   "bbox": [
+    209,
+    757,
+    1884,
+    820
+   ],
+   "raw_text": "7 Paper towels; carton VLA-733 1.000, 00 units 36 , 00 A 36 . 000 , 00 €",
+   "normalized_value": "00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 2,
+   "bbox": [
+    209,
+    757,
+    1884,
+    820
+   ],
+   "raw_text": "7 Paper towels; carton VLA-733 1.000, 00 units 36 , 00 A 36 . 000 , 00 €",
+   "normalized_value": "36.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 2,
+   "bbox": [
+    209,
+    757,
+    1884,
+    820
+   ],
+   "raw_text": "7 Paper towels; carton VLA-733 1.000, 00 units 36 , 00 A 36 . 000 , 00 €",
+   "normalized_value": "0.00",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 2,
+   "bbox": [
+    209,
+    757,
+    1884,
+    820
+   ],
+   "raw_text": "7 Paper towels; carton VLA-733 1.000, 00 units 36 , 00 A 36 . 000 , 00 €",
+   "normalized_value": "Paper towels; carton 1.000, A = VAT 81 %",
+   "confidence": 0.686,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    194,
+    1423,
+    908,
+    1472
+   ],
+   "raw_text": "GR58 0912 77581424 0279 5784 281",
+   "normalized_value": "GR5809127758142402795784281",
+   "confidence": 0.748,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    197,
+    1526,
+    936,
+    1575
+   ],
+   "raw_text": "RF43 0821 93811919",
+   "normalized_value": "RF43082193811919",
+   "confidence": 0.974,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 2,
+   "bbox": [
+    193,
+    1371,
+    350,
+    1421
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    198,
+    1481,
+    475,
+    1522
+   ],
+   "raw_text": "BIC: UGTMGRBQ",
+   "normalized_value": "UGTMGRBQ",
+   "confidence": 0.952,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 2,
+   "bbox": [
+    1207,
+    1018,
+    1903,
+    1065
+   ],
+   "raw_text": "Net total 45.905, 00",
+   "normalized_value": "45.905",
+   "confidence": 0.854,
+   "extraction_method": "label_value ('net total')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "inferred_from_iban_country"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-7de2a12d31f8.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 33
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 24
+   }
+  ],
+  "unassigned_segments": 95
+ },
+ "raw_ocr": {
+  "id": "doc-7de2a12d31f8",
+  "file": "doc-7de2a12d31f8.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Vlachos Security S.A",
+     "Vlachos Security Papanikoli Street 52",
+     "570 22 Sindos",
+     "Greece",
+     "Phone 211 965 9423 Email accounts@vlachos-security gr Website wwwvlachos-security gr",
+     "Vlachos Security S.A Papanikoli Street 52.570 22 Sindos",
+     "Elsinore Research AG",
+     "Finance Department",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Customer UID: CHE-030.006.295",
+     "Sindos; 2 April 2025",
+     "VAT Invoice",
+     "Pay by",
+     "1 June 2025",
+     "Dear Sir or Madam;",
+     "Thank you for your order: We invoice you as follows:",
+     "Client ID 41.529 . Account manager A. Alexiou - Delivery note LS-345981",
+     "# Item Item Qty. Unit VAT",
+     "code price % Amount",
+     "1 Night patrol security service VLA-505 80, 00 hrs 56, 00 A 4 .480, 00 €",
+     "21 March 2025 - Delivery note LS-149688",
+     "2 Winter snow clearing service VLA-329 1, 00 fixed 475, 00 A 475, 00 €",
+     "17 March 2025 - Delivery note LS-678162",
+     "3 Winter snow clearing service VLA-329 1, 00 fixed 475, 00 A 475,00 €",
+     "24 March 2025 - Delivery note LS-723143",
+     "Winter snow clearing service VLA-329 1, 00 fixed 475, 00 A 475, 00 €",
+     "20 March 2025 . Delivery note LS-336578",
+     "Vlachos Security SA Phone 211 965 9423 UID (CH): CHE-162.405.323 VAT No. EL845163646",
+     "Papanikoli Street 52 Email accounts@vlachos-security gr GEMI No 929414395473",
+     "570 22 Sindos Website wwwvlachos-security gr"
+    ],
+    "words": [
+     {
+      "text": "Vlachos",
+      "conf": 0.627,
+      "box": [
+       906,
+       277,
+       1083,
+       322
+      ]
+     },
+     {
+      "text": "Security S.A",
+      "conf": 0.984,
+      "box": [
+       1079,
+       265,
+       1360,
+       339
+      ]
+     },
+     {
+      "text": "Vlachos Security",
+      "conf": 0.899,
+      "box": [
+       238,
+       321,
+       647,
+       395
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52",
+      "conf": 0.644,
+      "box": [
+       903,
+       339,
+       1190,
+       377
+      ]
+     },
+     {
+      "text": "570 22 Sindos",
+      "conf": 1.0,
+      "box": [
+       901,
+       384,
+       1111,
+       421
+      ]
+     },
+     {
+      "text": "Greece",
+      "conf": 1.0,
+      "box": [
+       902,
+       432,
+       1009,
+       463
+      ]
+     },
+     {
+      "text": "Phone 211 965 9423",
+      "conf": 0.951,
+      "box": [
+       172,
+       521,
+       469,
+       560
+      ]
+     },
+     {
+      "text": "Email accounts@vlachos-security gr",
+      "conf": 0.888,
+      "box": [
+       498,
+       524,
+       1003,
+       568
+      ]
+     },
+     {
+      "text": "Website wwwvlachos-security gr",
+      "conf": 0.942,
+      "box": [
+       1037,
+       530,
+       1503,
+       578
+      ]
+     },
+     {
+      "text": "Vlachos Security S.A",
+      "conf": 0.828,
+      "box": [
+       171,
+       689,
+       401,
+       722
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52.570 22 Sindos",
+      "conf": 0.88,
+      "box": [
+       410,
+       691,
+       807,
+       727
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.981,
+      "box": [
+       170,
+       755,
+       519,
+       795
+      ]
+     },
+     {
+      "text": "Finance Department",
+      "conf": 1.0,
+      "box": [
+       168,
+       805,
+       495,
+       853
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.923,
+      "box": [
+       170,
+       858,
+       382,
+       896
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       168,
+       908,
+       354,
+       948
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 0.783,
+      "box": [
+       168,
+       961,
+       357,
+       998
+      ]
+     },
+     {
+      "text": "Customer UID: CHE-030.006.295",
+      "conf": 0.824,
+      "box": [
+       166,
+       1020,
+       667,
+       1060
+      ]
+     },
+     {
+      "text": "Sindos; 2 April 2025",
+      "conf": 0.803,
+      "box": [
+       1557,
+       1155,
+       1879,
+       1203
+      ]
+     },
+     {
+      "text": "VAT Invoice",
+      "conf": 0.869,
+      "box": [
+       166,
+       1265,
+       515,
+       1330
+      ]
+     },
+     {
+      "text": "by",
+      "conf": 0.83,
+      "box": [
+       234,
+       1390,
+       283,
+       1430
+      ]
+     },
+     {
+      "text": "1 June 2025",
+      "conf": 0.609,
+      "box": [
+       160,
+       1439,
+       357,
+       1479
+      ]
+     },
+     {
+      "text": "Dear Sir or Madam;",
+      "conf": 0.873,
+      "box": [
+       163,
+       1548,
+       465,
+       1593
+      ]
+     },
+     {
+      "text": "Thank you for your order: We invoice you as follows:",
+      "conf": 0.895,
+      "box": [
+       161,
+       1626,
+       957,
+       1679
+      ]
+     },
+     {
+      "text": "Client ID 41.529 . Account manager A. Alexiou - Delivery note LS-345981",
+      "conf": 0.58,
+      "box": [
+       158,
+       1706,
+       1228,
+       1756
+      ]
+     },
+     {
+      "text": "#",
+      "conf": 1.0,
+      "box": [
+       173,
+       1827,
+       200,
+       1859
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.998,
+      "box": [
+       223,
+       1826,
+       309,
+       1864
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.998,
+      "box": [
+       867,
+       1804,
+       955,
+       1848
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1431,
+       1810,
+       1517,
+       1846
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.999,
+      "box": [
+       1542,
+       1814,
+       1607,
+       1847
+      ]
+     },
+     {
+      "text": "Qty.",
+      "conf": 1.0,
+      "box": [
+       1241,
+       1831,
+       1330,
+       1879
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       1728,
+       1840,
+       1855,
+       1876
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 1.0,
+      "box": [
+       870,
+       1859,
+       954,
+       1891
+      ]
+     },
+     {
+      "text": "price",
+      "conf": 0.795,
+      "box": [
+       1408,
+       1856,
+       1522,
+       1905
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.908,
+      "box": [
+       1578,
+       1866,
+       1610,
+       1898
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       174,
+       1945,
+       192,
+       1970
+      ]
+     },
+     {
+      "text": "Night patrol security service",
+      "conf": 0.993,
+      "box": [
+       223,
+       1933,
+       664,
+       1987
+      ]
+     },
+     {
+      "text": "VLA-505",
+      "conf": 0.999,
+      "box": [
+       871,
+       1943,
+       1024,
+       1986
+      ]
+     },
+     {
+      "text": "80, 00 hrs",
+      "conf": 0.532,
+      "box": [
+       1143,
+       1946,
+       1331,
+       1986
+      ]
+     },
+     {
+      "text": "56, 00",
+      "conf": 0.716,
+      "box": [
+       1411,
+       1950,
+       1519,
+       1990
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1578,
+       1953,
+       1605,
+       1982
+      ]
+     },
+     {
+      "text": "4 .480, 00",
+      "conf": 0.579,
+      "box": [
+       1648,
+       1952,
+       1816,
+       1992
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1825,
+       1955,
+       1852,
+       1984
+      ]
+     },
+     {
+      "text": "21 March 2025 - Delivery note LS-149688",
+      "conf": 0.889,
+      "box": [
+       170,
+       2027,
+       692,
+       2065
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       171,
+       2113,
+       196,
+       2144
+      ]
+     },
+     {
+      "text": "Winter snow clearing service",
+      "conf": 0.983,
+      "box": [
+       221,
+       2108,
+       675,
+       2159
+      ]
+     },
+     {
+      "text": "VLA-329",
+      "conf": 1.0,
+      "box": [
+       869,
+       2119,
+       1019,
+       2157
+      ]
+     },
+     {
+      "text": "1, 00",
+      "conf": 0.64,
+      "box": [
+       1123,
+       2121,
+       1211,
+       2159
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1221,
+       2121,
+       1330,
+       2157
+      ]
+     },
+     {
+      "text": "475, 00",
+      "conf": 0.87,
+      "box": [
+       1390,
+       2123,
+       1517,
+       2164
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.937,
+      "box": [
+       1576,
+       2127,
+       1603,
+       2156
+      ]
+     },
+     {
+      "text": "475, 00",
+      "conf": 0.99,
+      "box": [
+       1685,
+       2126,
+       1814,
+       2166
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 1.0,
+      "box": [
+       1825,
+       2129,
+       1850,
+       2160
+      ]
+     },
+     {
+      "text": "17 March 2025 - Delivery note LS-678162",
+      "conf": 0.654,
+      "box": [
+       166,
+       2200,
+       686,
+       2240
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       171,
+       2286,
+       196,
+       2318
+      ]
+     },
+     {
+      "text": "Winter snow",
+      "conf": 0.994,
+      "box": [
+       223,
+       2285,
+       421,
+       2323
+      ]
+     },
+     {
+      "text": "clearing service",
+      "conf": 1.0,
+      "box": [
+       417,
+       2281,
+       673,
+       2335
+      ]
+     },
+     {
+      "text": "VLA-329",
+      "conf": 0.929,
+      "box": [
+       867,
+       2292,
+       1017,
+       2330
+      ]
+     },
+     {
+      "text": "1, 00",
+      "conf": 0.724,
+      "box": [
+       1120,
+       2295,
+       1209,
+       2333
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1220,
+       2296,
+       1326,
+       2329
+      ]
+     },
+     {
+      "text": "475, 00",
+      "conf": 0.649,
+      "box": [
+       1388,
+       2297,
+       1515,
+       2337
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1576,
+       2300,
+       1601,
+       2329
+      ]
+     },
+     {
+      "text": "475,00 €",
+      "conf": 0.879,
+      "box": [
+       1685,
+       2299,
+       1851,
+       2339
+      ]
+     },
+     {
+      "text": "24 March 2025 - Delivery note LS-723143",
+      "conf": 0.716,
+      "box": [
+       166,
+       2374,
+       686,
+       2413
+      ]
+     },
+     {
+      "text": "Winter snow clearing service",
+      "conf": 0.793,
+      "box": [
+       219,
+       2457,
+       671,
+       2506
+      ]
+     },
+     {
+      "text": "VLA-329",
+      "conf": 1.0,
+      "box": [
+       867,
+       2466,
+       1014,
+       2504
+      ]
+     },
+     {
+      "text": "1, 00",
+      "conf": 0.839,
+      "box": [
+       1118,
+       2468,
+       1206,
+       2506
+      ]
+     },
+     {
+      "text": "fixed",
+      "conf": 1.0,
+      "box": [
+       1216,
+       2468,
+       1325,
+       2504
+      ]
+     },
+     {
+      "text": "475, 00",
+      "conf": 0.99,
+      "box": [
+       1385,
+       2470,
+       1515,
+       2511
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.999,
+      "box": [
+       1574,
+       2474,
+       1598,
+       2503
+      ]
+     },
+     {
+      "text": "475, 00",
+      "conf": 0.989,
+      "box": [
+       1682,
+       2473,
+       1809,
+       2513
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 1.0,
+      "box": [
+       1820,
+       2476,
+       1847,
+       2507
+      ]
+     },
+     {
+      "text": "20 March 2025 . Delivery note LS-336578",
+      "conf": 0.906,
+      "box": [
+       166,
+       2548,
+       695,
+       2587
+      ]
+     },
+     {
+      "text": "Vlachos Security SA",
+      "conf": 0.715,
+      "box": [
+       151,
+       2664,
+       407,
+       2701
+      ]
+     },
+     {
+      "text": "Phone 211 965 9423",
+      "conf": 0.776,
+      "box": [
+       523,
+       2669,
+       786,
+       2705
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-162.405.323",
+      "conf": 0.763,
+      "box": [
+       1075,
+       2674,
+       1431,
+       2710
+      ]
+     },
+     {
+      "text": "VAT No. EL845163646",
+      "conf": 0.758,
+      "box": [
+       1538,
+       2678,
+       1830,
+       2716
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52",
+      "conf": 0.995,
+      "box": [
+       149,
+       2699,
+       405,
+       2737
+      ]
+     },
+     {
+      "text": "Email accounts@vlachos-security gr",
+      "conf": 0.991,
+      "box": [
+       524,
+       2703,
+       967,
+       2741
+      ]
+     },
+     {
+      "text": "GEMI No 929414395473",
+      "conf": 0.855,
+      "box": [
+       1539,
+       2714,
+       1861,
+       2747
+      ]
+     },
+     {
+      "text": "570 22 Sindos",
+      "conf": 0.999,
+      "box": [
+       150,
+       2733,
+       334,
+       2769
+      ]
+     },
+     {
+      "text": "Website wwwvlachos-security gr",
+      "conf": 0.992,
+      "box": [
+       524,
+       2738,
+       932,
+       2776
+      ]
+     },
+     {
+      "text": "Pay",
+      "conf": 1.0,
+      "box": [
+       159,
+       1384,
+       238,
+       1432
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Item Unit VAT",
+     "Item Qty . price % Amount",
+     "code",
+     "5 Caretaking flat fee VLA-976 1, 00 mo 2 .000, 00 A 2.000, 00 €",
+     "15 March 2025 . Delivery note LS-270050",
+     "6 Caretaking flat fee VLA-976 1, 00 mo . 2.000, 00 A 2.000, 00 €",
+     "17 March 2025 . Delivery note LS-851622",
+     "7 Paper towels; carton VLA-733 1.000, 00 units 36 , 00 A 36 . 000 , 00 €",
+     "18 March 2025 - Delivery note LS-484903",
+     "A = VAT 81 %",
+     "VAT breakdown Net total 45.905, 00",
+     "VAT % Taxable amount VAT VAT 3 . 718, 31",
+     "8,1 % 45.905, 00 3.718,31",
+     "Total 49 .623, 31 €",
+     "Net 60 days",
+     "Banking",
+     "IBAN: GR58 0912 77581424 0279 5784 281",
+     "BIC: UGTMGRBQ",
+     "Remittance reference: RF43 0821 93811919",
+     "Kind regards",
+     "Vlachos Security SA Phone 211 965 9423 UID (CH): CHE-162.405.323 VAT No EL845163646",
+     "Papanikoli Street 52 Email accounts@vlachos-security gr GEMI No. 929414395473",
+     "570 22 Sindos Website wwwvlachos-security gr"
+    ],
+    "words": [
+     {
+      "text": "Item",
+      "conf": 0.998,
+      "box": [
+       894,
+       284,
+       978,
+       320
+      ]
+     },
+     {
+      "text": "Unit",
+      "conf": 1.0,
+      "box": [
+       1456,
+       273,
+       1544,
+       309
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1564,
+       273,
+       1634,
+       309
+      ]
+     },
+     {
+      "text": "Item",
+      "conf": 0.998,
+      "box": [
+       248,
+       316,
+       331,
+       352
+      ]
+     },
+     {
+      "text": "Qty .",
+      "conf": 0.977,
+      "box": [
+       1264,
+       300,
+       1353,
+       348
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 1.0,
+      "box": [
+       1753,
+       295,
+       1879,
+       335
+      ]
+     },
+     {
+      "text": "code",
+      "conf": 1.0,
+      "box": [
+       893,
+       333,
+       984,
+       374
+      ]
+     },
+     {
+      "text": "price",
+      "conf": 1.0,
+      "box": [
+       1433,
+       319,
+       1547,
+       368
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.992,
+      "box": [
+       1603,
+       326,
+       1635,
+       358
+      ]
+     },
+     {
+      "text": "5",
+      "conf": 1.0,
+      "box": [
+       201,
+       429,
+       228,
+       463
+      ]
+     },
+     {
+      "text": "Caretaking flat fee",
+      "conf": 0.976,
+      "box": [
+       249,
+       422,
+       547,
+       470
+      ]
+     },
+     {
+      "text": "VLA-976",
+      "conf": 1.0,
+      "box": [
+       899,
+       417,
+       1049,
+       457
+      ]
+     },
+     {
+      "text": "1, 00",
+      "conf": 0.709,
+      "box": [
+       1191,
+       417,
+       1279,
+       455
+      ]
+     },
+     {
+      "text": "mo",
+      "conf": 0.931,
+      "box": [
+       1288,
+       420,
+       1338,
+       447
+      ]
+     },
+     {
+      "text": "2 .000, 00",
+      "conf": 0.806,
+      "box": [
+       1379,
+       412,
+       1547,
+       453
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 1.0,
+      "box": [
+       1603,
+       413,
+       1630,
+       442
+      ]
+     },
+     {
+      "text": "2.000, 00",
+      "conf": 0.99,
+      "box": [
+       1676,
+       410,
+       1844,
+       450
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1852,
+       411,
+       1879,
+       440
+      ]
+     },
+     {
+      "text": "15 March 2025 . Delivery note LS-270050",
+      "conf": 0.591,
+      "box": [
+       198,
+       508,
+       725,
+       551
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       203,
+       603,
+       228,
+       634
+      ]
+     },
+     {
+      "text": "Caretaking flat fee",
+      "conf": 0.988,
+      "box": [
+       252,
+       598,
+       546,
+       642
+      ]
+     },
+     {
+      "text": "VLA-976",
+      "conf": 1.0,
+      "box": [
+       901,
+       590,
+       1051,
+       631
+      ]
+     },
+     {
+      "text": "1, 00",
+      "conf": 0.95,
+      "box": [
+       1191,
+       590,
+       1282,
+       628
+      ]
+     },
+     {
+      "text": "mo .",
+      "conf": 0.877,
+      "box": [
+       1290,
+       594,
+       1352,
+       621
+      ]
+     },
+     {
+      "text": "2.000, 00",
+      "conf": 0.785,
+      "box": [
+       1381,
+       584,
+       1547,
+       627
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1608,
+       587,
+       1633,
+       616
+      ]
+     },
+     {
+      "text": "2.000, 00",
+      "conf": 0.919,
+      "box": [
+       1678,
+       584,
+       1846,
+       622
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 0.999,
+      "box": [
+       1855,
+       585,
+       1882,
+       614
+      ]
+     },
+     {
+      "text": "17 March 2025 . Delivery note LS-851622",
+      "conf": 0.799,
+      "box": [
+       200,
+       684,
+       720,
+       723
+      ]
+     },
+     {
+      "text": "7",
+      "conf": 1.0,
+      "box": [
+       209,
+       780,
+       227,
+       807
+      ]
+     },
+     {
+      "text": "Paper towels; carton",
+      "conf": 0.91,
+      "box": [
+       252,
+       770,
+       580,
+       820
+      ]
+     },
+     {
+      "text": "VLA-733",
+      "conf": 0.998,
+      "box": [
+       903,
+       766,
+       1051,
+       804
+      ]
+     },
+     {
+      "text": "1.000, 00 units",
+      "conf": 0.719,
+      "box": [
+       1075,
+       760,
+       1362,
+       804
+      ]
+     },
+     {
+      "text": "36 , 00",
+      "conf": 0.824,
+      "box": [
+       1444,
+       763,
+       1548,
+       796
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1608,
+       760,
+       1635,
+       790
+      ]
+     },
+     {
+      "text": "36 . 000 , 00",
+      "conf": 0.686,
+      "box": [
+       1657,
+       757,
+       1848,
+       797
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 1.0,
+      "box": [
+       1857,
+       758,
+       1884,
+       787
+      ]
+     },
+     {
+      "text": "18 March 2025 - Delivery note LS-484903",
+      "conf": 0.899,
+      "box": [
+       202,
+       858,
+       731,
+       898
+      ]
+     },
+     {
+      "text": "A = VAT 81 %",
+      "conf": 0.492,
+      "box": [
+       192,
+       955,
+       362,
+       988
+      ]
+     },
+     {
+      "text": "VAT breakdown",
+      "conf": 0.998,
+      "box": [
+       554,
+       1022,
+       786,
+       1058
+      ]
+     },
+     {
+      "text": "Net total",
+      "conf": 0.894,
+      "box": [
+       1207,
+       1027,
+       1350,
+       1065
+      ]
+     },
+     {
+      "text": "45.905, 00",
+      "conf": 0.854,
+      "box": [
+       1717,
+       1018,
+       1903,
+       1058
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.999,
+      "box": [
+       575,
+       1080,
+       632,
+       1109
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.991,
+      "box": [
+       639,
+       1083,
+       666,
+       1109
+      ]
+     },
+     {
+      "text": "Taxable",
+      "conf": 0.999,
+      "box": [
+       698,
+       1077,
+       822,
+       1110
+      ]
+     },
+     {
+      "text": "amount",
+      "conf": 1.0,
+      "box": [
+       834,
+       1078,
+       938,
+       1107
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1057,
+       1076,
+       1114,
+       1105
+      ]
+     },
+     {
+      "text": "3 . 718, 31",
+      "conf": 0.416,
+      "box": [
+       1737,
+       1086,
+       1903,
+       1126
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 1.0,
+      "box": [
+       1207,
+       1093,
+       1279,
+       1131
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.82,
+      "box": [
+       575,
+       1137,
+       669,
+       1169
+      ]
+     },
+     {
+      "text": "45.905, 00",
+      "conf": 0.972,
+      "box": [
+       783,
+       1133,
+       940,
+       1164
+      ]
+     },
+     {
+      "text": "3.718,31",
+      "conf": 0.999,
+      "box": [
+       975,
+       1131,
+       1114,
+       1162
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1207,
+       1171,
+       1307,
+       1211
+      ]
+     },
+     {
+      "text": "49 .623, 31",
+      "conf": 0.589,
+      "box": [
+       1653,
+       1166,
+       1862,
+       1209
+      ]
+     },
+     {
+      "text": "€",
+      "conf": 1.0,
+      "box": [
+       1875,
+       1165,
+       1904,
+       1199
+      ]
+     },
+     {
+      "text": "Net 60 days",
+      "conf": 0.948,
+      "box": [
+       195,
+       1304,
+       393,
+       1348
+      ]
+     },
+     {
+      "text": "Banking",
+      "conf": 1.0,
+      "box": [
+       193,
+       1371,
+       350,
+       1421
+      ]
+     },
+     {
+      "text": "IBAN: GR58 0912 77581424 0279 5784 281",
+      "conf": 0.748,
+      "box": [
+       194,
+       1423,
+       908,
+       1472
+      ]
+     },
+     {
+      "text": "BIC: UGTMGRBQ",
+      "conf": 0.952,
+      "box": [
+       198,
+       1481,
+       475,
+       1522
+      ]
+     },
+     {
+      "text": "Remittance reference: RF43 0821 93811919",
+      "conf": 0.974,
+      "box": [
+       197,
+       1526,
+       936,
+       1575
+      ]
+     },
+     {
+      "text": "Kind regards",
+      "conf": 1.0,
+      "box": [
+       199,
+       1622,
+       405,
+       1672
+      ]
+     },
+     {
+      "text": "Vlachos Security SA",
+      "conf": 0.998,
+      "box": [
+       211,
+       2676,
+       469,
+       2712
+      ]
+     },
+     {
+      "text": "Phone 211 965 9423",
+      "conf": 0.799,
+      "box": [
+       583,
+       2672,
+       845,
+       2708
+      ]
+     },
+     {
+      "text": "UID (CH): CHE-162.405.323",
+      "conf": 0.988,
+      "box": [
+       1134,
+       2665,
+       1492,
+       2703
+      ]
+     },
+     {
+      "text": "VAT No EL845163646",
+      "conf": 0.716,
+      "box": [
+       1600,
+       2660,
+       1892,
+       2696
+      ]
+     },
+     {
+      "text": "Papanikoli Street 52",
+      "conf": 0.943,
+      "box": [
+       211,
+       2710,
+       464,
+       2746
+      ]
+     },
+     {
+      "text": "Email accounts@vlachos-security gr",
+      "conf": 0.729,
+      "box": [
+       584,
+       2705,
+       1028,
+       2742
+      ]
+     },
+     {
+      "text": "GEMI No. 929414395473",
+      "conf": 0.637,
+      "box": [
+       1600,
+       2691,
+       1924,
+       2730
+      ]
+     },
+     {
+      "text": "570 22 Sindos",
+      "conf": 1.0,
+      "box": [
+       212,
+       2746,
+       394,
+       2779
+      ]
+     },
+     {
+      "text": "Website wwwvlachos-security gr",
+      "conf": 0.916,
+      "box": [
+       587,
+       2741,
+       991,
+       2772
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

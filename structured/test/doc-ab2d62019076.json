@@ -1,0 +1,1739 @@
+{
+ "document": {
+  "id": "doc-ab2d62019076",
+  "file": "doc-ab2d62019076.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "en",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2463,
+     "height": 3285,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2582,
+     "height": 3442,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": null,
+  "issue_date": null,
+  "due_date": "2025-08-20",
+  "order_date": "2025-06-13",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Pedrazzini Service Sagl",
+  "address": {
+   "street": "Via Cantonale 26",
+   "postal_code": "6834",
+   "city": "Morbio Inferiore",
+   "country": "CH"
+  },
+  "phone": null,
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-005.891.743",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Attn: Accounts Payable",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "PED-507",
+   "description": "Emergency call-out surcharge lump sum",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "325.00",
+   "discount_amount": null,
+   "tax_code": "A",
+   "tax_rate_percent": null,
+   "net_amount": "325.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "A = VAT",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "8.109",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "325.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "325.00",
+  "total_including_tax": "351.33",
+  "amount_paid": null,
+  "amount_due": "351.33"
+ },
+ "payment": {
+  "terms": "Payment terms: 30 days net",
+  "iban": "CH4930126236361970341",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Pedrazzini Service Sagl",
+  "reference": "478826990610094496861274469",
+  "additional_information": null,
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH4930126236361970341",
+   "creditor": {
+    "name": "Pedrazzini Service Sagl",
+    "street": "Via Cantonale",
+    "house_number": "26",
+    "postal_code": "6834",
+    "city": "Morbio Inferiore",
+    "country": "CH"
+   },
+   "amount": "351.33",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "478826990610094496861274469",
+   "message": null,
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "order",
+   "number": "PO-474219",
+   "date": "2025-06-13"
+  },
+  {
+   "type": "order",
+   "number": "474219",
+   "date": "2025-06-13"
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telephone +41 63 033 75 86 E-mail accounts@pedrazzini-service ch WWW pedrazzini-service ch",
+   "page": 1,
+   "bbox": [
+    379,
+    715,
+    1787,
+    768
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Morbio Inferiore; 21 July 2025",
+   "page": 1,
+   "bbox": [
+    1605,
+    1230,
+    2073,
+    1282
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Dear Sir or Madam,",
+   "page": 1,
+   "bbox": [
+    387,
+    1599,
+    706,
+    1653
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Payment terms: 30 days net",
+   "page": 1,
+   "bbox": [
+    388,
+    2282,
+    838,
+    2339
+   ]
+  },
+  {
+   "category": "other",
+   "text": "We appreciate your business.",
+   "page": 1,
+   "bbox": [
+    388,
+    2368,
+    871,
+    2423
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Telephone +4163 033 75 86",
+   "page": 1,
+   "bbox": [
+    739,
+    2757,
+    1054,
+    2789
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Place of jurisdiction: Morbio Inferiore",
+   "page": 1,
+   "bbox": [
+    1646,
+    2762,
+    2083,
+    2795
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Telephone +41 63 033 75 86 E-mail accounts@pedrazzini-service ch WWW pedrazzini-service ch"
+    ]
+   },
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 325.00 + tax 325.00 = 650.00, the invoice shows 351.33 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "351.33",
+     "650.00"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 2 line amounts add up to 333.109, the subtotal shows 325.00",
+    "candidates": [
+     "325.00",
+     "333.109"
+    ]
+   },
+   {
+    "field": "invoice.number",
+    "type": "missing",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "no invoice number found next to an invoice-number label"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1248,
+    882,
+    1595,
+    931
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.798,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1248,
+    934,
+    1621,
+    984
+   ],
+   "raw_text": "Attn: Accounts Payable",
+   "normalized_value": "Attn: Accounts Payable",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1248,
+    982,
+    1458,
+    1026
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.97,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1249,
+    1031,
+    1427,
+    1070
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1249,
+    1031,
+    1427,
+    1070
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    383,
+    1450,
+    634,
+    1546
+   ],
+   "raw_text": "PAY BY 20 August 2025",
+   "normalized_value": "2025-08-20",
+   "confidence": 0.988,
+   "extraction_method": "label_value:date_dmy ('pay by')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    381,
+    936,
+    839,
+    981
+   ],
+   "raw_text": "ORDERED ON 13 June 2025",
+   "normalized_value": "2025-06-13",
+   "confidence": 0.98,
+   "extraction_method": "label_value:date_dmy ('ordered on')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 5 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    382,
+    882,
+    803,
+    924
+   ],
+   "raw_text": "PO-474219",
+   "normalized_value": "PO-474219",
+   "confidence": 0.651,
+   "extraction_method": "label_value ('po')"
+  },
+  {
+   "field_path": "related_documents[1].number",
+   "page": 1,
+   "bbox": [
+    636,
+    885,
+    803,
+    924
+   ],
+   "raw_text": "474219",
+   "normalized_value": "474219",
+   "confidence": 0.999,
+   "extraction_method": "label_value ('po')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    1083,
+    482,
+    1594,
+    549
+   ],
+   "raw_text": "Pedrazzini Service Sagl",
+   "normalized_value": "Pedrazzini Service Sagl",
+   "confidence": 0.852,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    1082,
+    543,
+    1332,
+    583
+   ],
+   "raw_text": "Via Cantonale 26",
+   "normalized_value": "Via Cantonale 26",
+   "confidence": 0.934,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1085,
+    587,
+    1402,
+    626
+   ],
+   "raw_text": "6834 Morbio Inferiore",
+   "normalized_value": "6834",
+   "confidence": 0.963,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    1085,
+    587,
+    1402,
+    626
+   ],
+   "raw_text": "6834 Morbio Inferiore",
+   "normalized_value": "Morbio Inferiore",
+   "confidence": 0.963,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1276,
+    2760,
+    1567,
+    2792
+   ],
+   "raw_text": "CHE-005.891.743",
+   "normalized_value": "CHE-005.891.743",
+   "confidence": 0.62,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    402,
+    1863,
+    2064,
+    1923
+   ],
+   "raw_text": "PED-507 Emergency call-out surcharge lump sum 325.00 A 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.936,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    402,
+    1863,
+    2064,
+    1923
+   ],
+   "raw_text": "PED-507 Emergency call-out surcharge lump sum 325.00 A 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.936,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    402,
+    1863,
+    2064,
+    1923
+   ],
+   "raw_text": "PED-507 Emergency call-out surcharge lump sum 325.00 A 325.00",
+   "normalized_value": "Emergency call-out surcharge lump sum",
+   "confidence": 0.936,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    388,
+    1954,
+    564,
+    1983
+   ],
+   "raw_text": "A = VAT 8.109",
+   "normalized_value": "8.109",
+   "confidence": 0.544,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    388,
+    1954,
+    564,
+    1983
+   ],
+   "raw_text": "A = VAT 8.109",
+   "normalized_value": "A = VAT",
+   "confidence": 0.544,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1409,
+    2238,
+    1780,
+    2278
+   ],
+   "raw_text": "CH49 3012 6236 3619 7034 1",
+   "normalized_value": "CH4930126236361970341",
+   "confidence": 0.658,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    346,
+    2439,
+    788,
+    2481
+   ],
+   "raw_text": "47 88269 90610 09449 68612 74469",
+   "normalized_value": "478826990610094496861274469",
+   "confidence": 0.831,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    388,
+    2282,
+    838,
+    2339
+   ],
+   "raw_text": "Payment terms: 30 days net",
+   "normalized_value": "Payment terms: 30 days net",
+   "confidence": 0.762,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1407,
+    2270,
+    1708,
+    2318
+   ],
+   "raw_text": "Pedrazzini Service Sagl",
+   "normalized_value": "Pedrazzini Service Sagl",
+   "confidence": 0.986,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    347,
+    2814,
+    1131,
+    2866
+   ],
+   "raw_text": "CHF 351.33 CHF 351.33",
+   "normalized_value": "351.33",
+   "confidence": 0.883,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    931,
+    2281,
+    1366,
+    2732
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH4930126236361970341",
+    "amount": "351.33",
+    "currency": "CHF",
+    "reference": "478826990610094496861274469"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1421,
+    2037,
+    2064,
+    2082
+   ],
+   "raw_text": "SUBTOTAL 325.00",
+   "normalized_value": "325.00",
+   "confidence": 0.784,
+   "extraction_method": "label_value ('subtotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1424,
+    2102,
+    2064,
+    2146
+   ],
+   "raw_text": "VAT AT 8.109 ON 325.00 26.33",
+   "normalized_value": "325.00",
+   "confidence": 0.709,
+   "extraction_method": "label_value ('vat')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": 1,
+   "bbox": [
+    1424,
+    2176,
+    2067,
+    2223
+   ],
+   "raw_text": "AMOUNT DUE CHF 351.33",
+   "normalized_value": "351.33",
+   "confidence": 0.83,
+   "extraction_method": "label_value ('amount due')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "351.33",
+   "confidence": null,
+   "extraction_method": "from amount_due (nothing paid)"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-ab2d62019076.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 30
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 15
+   }
+  ],
+  "unassigned_segments": 34
+ },
+ "raw_ocr": {
+  "id": "doc-ab2d62019076",
+  "file": "doc-ab2d62019076.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Pedrazzini Service Sagl",
+     "Pedrazzini Service Via Cantonale 26",
+     "6834 Morbio Inferiore",
+     "Switzerland",
+     "Telephone +41 63 033 75 86 E-mail accounts@pedrazzini-service ch WWW pedrazzini-service ch",
+     "PO NUMBER PO-474219 Elsinore Research AG",
+     "ORDERED ON 13 June 2025 Attn: Accounts Payable",
+     "Austrasse 39",
+     "4052 Basel",
+     "Switzerland",
+     "Morbio Inferiore; 21 July 2025",
+     "Invoice",
+     "PAY BY",
+     "20 August 2025",
+     "Dear Sir or Madam,",
+     "UNIT NET",
+     "CODE SERVICE QTY. UOM PRICE VAT AMOUNT",
+     "%",
+     "CHF CHF",
+     "PED-507 Emergency call-out surcharge lump sum 325.00 A 325.00",
+     "A = VAT 8.109",
+     "SUBTOTAL 325.00",
+     "VAT AT 8.109 ON 325.00 26.33",
+     "AMOUNT DUE CHF 351.33",
+     "Payment terms: 30 days net",
+     "We appreciate your business.",
+     "Pedrazzini Service Sagl Telephone +4163 033 75 86 UiD: CHE-005.891.743 VAT Place of jurisdiction: Morbio Inferiore",
+     "Via Cantonale 26 E-mail accounts@pedrazzini-service ch",
+     "6834 Morbio Inferiore wWW-pedrazzini-service ch"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 0.728,
+      "box": [
+       2013,
+       352,
+       2058,
+       379
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sagl",
+      "conf": 0.852,
+      "box": [
+       1083,
+       482,
+       1594,
+       549
+      ]
+     },
+     {
+      "text": "Pedrazzini Service",
+      "conf": 0.936,
+      "box": [
+       377,
+       531,
+       775,
+       592
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.934,
+      "box": [
+       1082,
+       543,
+       1332,
+       583
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.963,
+      "box": [
+       1085,
+       587,
+       1402,
+       626
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1085,
+       628,
+       1260,
+       665
+      ]
+     },
+     {
+      "text": "Telephone +41 63 033 75 86",
+      "conf": 0.75,
+      "box": [
+       379,
+       715,
+       775,
+       757
+      ]
+     },
+     {
+      "text": "E-mail accounts@pedrazzini-service ch",
+      "conf": 0.879,
+      "box": [
+       800,
+       720,
+       1373,
+       762
+      ]
+     },
+     {
+      "text": "WWW pedrazzini-service ch",
+      "conf": 0.551,
+      "box": [
+       1401,
+       724,
+       1787,
+       768
+      ]
+     },
+     {
+      "text": "PO NUMBER",
+      "conf": 0.651,
+      "box": [
+       382,
+       882,
+       588,
+       922
+      ]
+     },
+     {
+      "text": "PO-474219",
+      "conf": 0.999,
+      "box": [
+       636,
+       885,
+       803,
+       924
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.798,
+      "box": [
+       1248,
+       882,
+       1595,
+       931
+      ]
+     },
+     {
+      "text": "ORDERED ON",
+      "conf": 0.98,
+      "box": [
+       381,
+       936,
+       606,
+       979
+      ]
+     },
+     {
+      "text": "13 June 2025",
+      "conf": 0.995,
+      "box": [
+       636,
+       941,
+       839,
+       981
+      ]
+     },
+     {
+      "text": "Attn: Accounts Payable",
+      "conf": 0.998,
+      "box": [
+       1248,
+       934,
+       1621,
+       984
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.97,
+      "box": [
+       1248,
+       982,
+       1458,
+       1026
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1249,
+       1031,
+       1427,
+       1070
+      ]
+     },
+     {
+      "text": "Switzerland",
+      "conf": 1.0,
+      "box": [
+       1249,
+       1077,
+       1445,
+       1119
+      ]
+     },
+     {
+      "text": "Morbio Inferiore; 21 July 2025",
+      "conf": 0.576,
+      "box": [
+       1605,
+       1230,
+       2073,
+       1282
+      ]
+     },
+     {
+      "text": "Invoice",
+      "conf": 1.0,
+      "box": [
+       378,
+       1325,
+       605,
+       1401
+      ]
+     },
+     {
+      "text": "PAY BY",
+      "conf": 0.988,
+      "box": [
+       384,
+       1450,
+       508,
+       1489
+      ]
+     },
+     {
+      "text": "20 August 2025",
+      "conf": 1.0,
+      "box": [
+       383,
+       1496,
+       634,
+       1546
+      ]
+     },
+     {
+      "text": "Dear Sir or",
+      "conf": 0.712,
+      "box": [
+       387,
+       1601,
+       565,
+       1643
+      ]
+     },
+     {
+      "text": "Madam,",
+      "conf": 0.912,
+      "box": [
+       564,
+       1599,
+       706,
+       1653
+      ]
+     },
+     {
+      "text": "UNIT",
+      "conf": 0.931,
+      "box": [
+       1670,
+       1706,
+       1756,
+       1746
+      ]
+     },
+     {
+      "text": "NET",
+      "conf": 0.999,
+      "box": [
+       1991,
+       1709,
+       2061,
+       1748
+      ]
+     },
+     {
+      "text": "CODE",
+      "conf": 1.0,
+      "box": [
+       400,
+       1740,
+       498,
+       1782
+      ]
+     },
+     {
+      "text": "SERVICE",
+      "conf": 1.0,
+      "box": [
+       559,
+       1742,
+       701,
+       1784
+      ]
+     },
+     {
+      "text": "QTY.",
+      "conf": 0.791,
+      "box": [
+       1316,
+       1750,
+       1399,
+       1789
+      ]
+     },
+     {
+      "text": "UOM",
+      "conf": 0.935,
+      "box": [
+       1416,
+       1750,
+       1502,
+       1789
+      ]
+     },
+     {
+      "text": "PRICE",
+      "conf": 1.0,
+      "box": [
+       1655,
+       1752,
+       1758,
+       1792
+      ]
+     },
+     {
+      "text": "VAT",
+      "conf": 0.998,
+      "box": [
+       1786,
+       1732,
+       1856,
+       1771
+      ]
+     },
+     {
+      "text": "AMOUNT",
+      "conf": 1.0,
+      "box": [
+       1914,
+       1755,
+       2061,
+       1794
+      ]
+     },
+     {
+      "text": "%",
+      "conf": 0.999,
+      "box": [
+       1814,
+       1781,
+       1856,
+       1818
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.993,
+      "box": [
+       1686,
+       1804,
+       1758,
+       1841
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       1991,
+       1804,
+       2064,
+       1843
+      ]
+     },
+     {
+      "text": "PED-507",
+      "conf": 1.0,
+      "box": [
+       402,
+       1865,
+       542,
+       1905
+      ]
+     },
+     {
+      "text": "Emergency call-out surcharge",
+      "conf": 0.972,
+      "box": [
+       559,
+       1863,
+       1050,
+       1918
+      ]
+     },
+     {
+      "text": "sum",
+      "conf": 0.992,
+      "box": [
+       1507,
+       1879,
+       1583,
+       1911
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.989,
+      "box": [
+       1647,
+       1876,
+       1758,
+       1915
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.99,
+      "box": [
+       1828,
+       1882,
+       1852,
+       1911
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.973,
+      "box": [
+       1953,
+       1878,
+       2064,
+       1920
+      ]
+     },
+     {
+      "text": "A = VAT 8.109",
+      "conf": 0.544,
+      "box": [
+       388,
+       1954,
+       564,
+       1983
+      ]
+     },
+     {
+      "text": "SUBTOTAL",
+      "conf": 1.0,
+      "box": [
+       1421,
+       2037,
+       1592,
+       2079
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.784,
+      "box": [
+       1950,
+       2043,
+       2064,
+       2082
+      ]
+     },
+     {
+      "text": "VAT AT 8.109 ON 325.00",
+      "conf": 0.709,
+      "box": [
+       1424,
+       2102,
+       1802,
+       2144
+      ]
+     },
+     {
+      "text": "26.33",
+      "conf": 0.951,
+      "box": [
+       1971,
+       2107,
+       2064,
+       2146
+      ]
+     },
+     {
+      "text": "AMOUNT DUE",
+      "conf": 0.999,
+      "box": [
+       1424,
+       2176,
+       1671,
+       2221
+      ]
+     },
+     {
+      "text": "CHF 351.33",
+      "conf": 0.83,
+      "box": [
+       1868,
+       2181,
+       2067,
+       2223
+      ]
+     },
+     {
+      "text": "Payment terms: 30",
+      "conf": 0.762,
+      "box": [
+       388,
+       2285,
+       697,
+       2334
+      ]
+     },
+     {
+      "text": "net",
+      "conf": 0.9,
+      "box": [
+       778,
+       2293,
+       838,
+       2325
+      ]
+     },
+     {
+      "text": "We appreciate your business.",
+      "conf": 0.779,
+      "box": [
+       388,
+       2368,
+       871,
+       2423
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sagl",
+      "conf": 0.995,
+      "box": [
+       389,
+       2753,
+       664,
+       2792
+      ]
+     },
+     {
+      "text": "Telephone +4163 033 75 86",
+      "conf": 0.853,
+      "box": [
+       739,
+       2757,
+       1054,
+       2789
+      ]
+     },
+     {
+      "text": "UiD: CHE-005.891.743 VAT",
+      "conf": 0.62,
+      "box": [
+       1276,
+       2760,
+       1567,
+       2792
+      ]
+     },
+     {
+      "text": "Place of jurisdiction: Morbio Inferiore",
+      "conf": 0.815,
+      "box": [
+       1646,
+       2762,
+       2083,
+       2795
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.886,
+      "box": [
+       390,
+       2788,
+       589,
+       2818
+      ]
+     },
+     {
+      "text": "E-mail accounts@pedrazzini-service ch",
+      "conf": 0.717,
+      "box": [
+       739,
+       2791,
+       1198,
+       2823
+      ]
+     },
+     {
+      "text": "6834 Morbio Inferiore",
+      "conf": 0.975,
+      "box": [
+       390,
+       2819,
+       648,
+       2851
+      ]
+     },
+     {
+      "text": "wWW-pedrazzini-service ch",
+      "conf": 0.537,
+      "box": [
+       738,
+       2820,
+       1050,
+       2859
+      ]
+     },
+     {
+      "text": "lump",
+      "conf": 0.936,
+      "box": [
+       1411,
+       1868,
+       1513,
+       1923
+      ]
+     },
+     {
+      "text": "days",
+      "conf": 1.0,
+      "box": [
+       689,
+       2282,
+       785,
+       2339
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Receipt Payment part",
+     "Account / Payable to",
+     "Account / Payable to CH49 3012 6236 3619 7034 1",
+     "CH49 3012 6236 3619 7034 1 Pedrazzini Service Sagl",
+     "Pedrazzini Service Sagl Via Cantonale 26",
+     "Via Cantonale 26 CH-6834 Morbio Inferiore",
+     "CH-6834 Morbio Inferiore",
+     "Relerence Reference",
+     "47 88269 90610 09449 68612 74469 47 88269 90610 09449 68612 74469",
+     "Payable by Payable by",
+     "Elsinore Research AG Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel Austrasse 39",
+     "CH-4052 Basel",
+     "Currency Amount Currency Amount",
+     "CHF 351.33 CHF 351.33",
+     "Acceplance point"
+    ],
+    "words": [
+     {
+      "text": "Receipt",
+      "conf": 1.0,
+      "box": [
+       349,
+       2183,
+       473,
+       2224
+      ]
+     },
+     {
+      "text": "Payment part",
+      "conf": 0.994,
+      "box": [
+       922,
+       2192,
+       1140,
+       2241
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.88,
+      "box": [
+       1409,
+       2210,
+       1659,
+       2246
+      ]
+     },
+     {
+      "text": "Account / Payable to",
+      "conf": 0.673,
+      "box": [
+       349,
+       2240,
+       564,
+       2271
+      ]
+     },
+     {
+      "text": "CH49 3012 6236 3619 7034 1",
+      "conf": 0.658,
+      "box": [
+       1409,
+       2238,
+       1780,
+       2278
+      ]
+     },
+     {
+      "text": "CH49 3012 6236 3619 7034 1",
+      "conf": 0.796,
+      "box": [
+       346,
+       2264,
+       707,
+       2305
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sagl",
+      "conf": 0.986,
+      "box": [
+       1407,
+       2270,
+       1708,
+       2318
+      ]
+     },
+     {
+      "text": "Pedrazzini Service Sagl",
+      "conf": 0.756,
+      "box": [
+       346,
+       2299,
+       636,
+       2342
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.962,
+      "box": [
+       1409,
+       2307,
+       1627,
+       2345
+      ]
+     },
+     {
+      "text": "Via Cantonale 26",
+      "conf": 0.976,
+      "box": [
+       346,
+       2331,
+       559,
+       2367
+      ]
+     },
+     {
+      "text": "CH-6834 Morbio Inferiore",
+      "conf": 0.936,
+      "box": [
+       1409,
+       2339,
+       1724,
+       2378
+      ]
+     },
+     {
+      "text": "CH-6834 Morbio Inferiore",
+      "conf": 0.779,
+      "box": [
+       346,
+       2364,
+       653,
+       2402
+      ]
+     },
+     {
+      "text": "Relerence",
+      "conf": 0.986,
+      "box": [
+       349,
+       2412,
+       459,
+       2443
+      ]
+     },
+     {
+      "text": "Reference",
+      "conf": 0.997,
+      "box": [
+       1408,
+       2402,
+       1536,
+       2438
+      ]
+     },
+     {
+      "text": "47 88269 90610 09449 68612 74469",
+      "conf": 0.831,
+      "box": [
+       346,
+       2439,
+       788,
+       2481
+      ]
+     },
+     {
+      "text": "47 88269 90610 09449 68612 74469",
+      "conf": 0.872,
+      "box": [
+       1409,
+       2436,
+       1865,
+       2479
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 1.0,
+      "box": [
+       347,
+       2486,
+       467,
+       2519
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.995,
+      "box": [
+       349,
+       2514,
+       616,
+       2552
+      ]
+     },
+     {
+      "text": "Payable by",
+      "conf": 0.721,
+      "box": [
+       1409,
+       2498,
+       1546,
+       2536
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       345,
+       2547,
+       511,
+       2585
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.999,
+      "box": [
+       1408,
+       2528,
+       1686,
+       2569
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.996,
+      "box": [
+       1410,
+       2566,
+       1575,
+       2597
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       346,
+       2579,
+       535,
+       2617
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.955,
+      "box": [
+       1410,
+       2599,
+       1602,
+       2632
+      ]
+     },
+     {
+      "text": "Currency",
+      "conf": 1.0,
+      "box": [
+       349,
+       2772,
+       449,
+       2805
+      ]
+     },
+     {
+      "text": "Amount",
+      "conf": 0.999,
+      "box": [
+       462,
+       2778,
+       551,
+       2805
+      ]
+     },
+     {
+      "text": "Currency Amount",
+      "conf": 0.994,
+      "box": [
+       923,
+       2782,
+       1142,
+       2825
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.988,
+      "box": [
+       347,
+       2814,
+       410,
+       2845
+      ]
+     },
+     {
+      "text": "351.33",
+      "conf": 0.998,
+      "box": [
+       455,
+       2814,
+       549,
+       2852
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.937,
+      "box": [
+       925,
+       2830,
+       989,
+       2861
+      ]
+     },
+     {
+      "text": "351.33",
+      "conf": 0.883,
+      "box": [
+       1038,
+       2835,
+       1131,
+       2866
+      ]
+     },
+     {
+      "text": "Acceplance point",
+      "conf": 0.947,
+      "box": [
+       659,
+       2915,
+       843,
+       2944
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

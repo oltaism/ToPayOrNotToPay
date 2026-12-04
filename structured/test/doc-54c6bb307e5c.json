@@ -1,0 +1,2233 @@
+{
+ "document": {
+  "id": "doc-54c6bb307e5c",
+  "file": "doc-54c6bb307e5c.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00034",
+  "issue_date": "2025-06-28",
+  "due_date": "2025-08-19",
+  "order_date": "2025-06-28",
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Fiori Ofelia Sagl",
+  "address": {
+   "street": "Via Stazione 71",
+   "postal_code": "6532",
+   "city": "Castione",
+   "country": "CH"
+  },
+  "phone": "024 808 24 86",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-339.478.259",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Contabilità fornitori",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "FIO-938",
+   "description": "Pratoline; ciotola",
+   "quantity": "3",
+   "unit": "pz",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "16.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-220441",
+     "date": "2025-07-05"
+    }
+   ]
+  },
+  {
+   "line_number": "2",
+   "product_code": "FIO-266",
+   "description": "Ruta in vaso",
+   "quantity": "1",
+   "unit": "pz",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "11.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-340655",
+     "date": "2025-07-10"
+    }
+   ]
+  },
+  {
+   "line_number": "3",
+   "product_code": "FIO-597",
+   "description": "Viole del pensiero; ciotola",
+   "quantity": "120",
+   "unit": "pZ",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "2.60",
+   "net_amount": "13.50",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-616774",
+     "date": "2025-06-28"
+    }
+   ]
+  },
+  {
+   "line_number": "4",
+   "product_code": null,
+   "description": "Cura delle piante in sede FlO-990 16 orale",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "87.00",
+   "currency": "CHF",
+   "dispatch_notes": [
+    {
+     "number": "-271244",
+     "date": "2025-07-07"
+    }
+   ]
+  }
+ ],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1679.00",
+  "total_including_tax": "3227.40",
+  "amount_paid": null,
+  "amount_due": "3227.40"
+ },
+ "payment": {
+  "terms": "Condizioni di pagamento: 30 giorni netto",
+  "iban": "CH0330209031006734769",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Fiori Ofelia Sagl",
+  "reference": "283252140233963433655095000",
+  "additional_information": "Fattura 00034",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH0330209031006734769",
+   "creditor": {
+    "name": "Fiori Ofelia Sagl",
+    "street": "Via Stazione",
+    "house_number": "71",
+    "postal_code": "6532",
+    "city": "Castione",
+    "country": "CH"
+   },
+   "amount": "3227.40",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "283252140233963433655095000",
+   "message": "Fattura 00034",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel 024 808 24 86 Eamministrazione@fiori-ofelia ch Sito www fiori-ofelia ch",
+   "page": 1,
+   "bbox": [
+    510,
+    602,
+    1558,
+    642
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Fiori Ofelia Sagl - Via Stazione 71 6532 Castione",
+   "page": 1,
+   "bbox": [
+    1069,
+    732,
+    1562,
+    764
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Qtà UM: Prezzo unitario",
+   "page": 1,
+   "bbox": [
+    1228,
+    1358,
+    1647,
+    1398
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IVA 2.6% su 1'679.",
+   "page": 1,
+   "bbox": [
+    1205,
+    1956,
+    1483,
+    1994
+   ]
+  },
+  {
+   "category": "other",
+   "text": "IVA 8.1% su 1'392-",
+   "page": 1,
+   "bbox": [
+    1205,
+    2014,
+    1499,
+    2052
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Condizioni di pagamento: 30 giorni netto",
+   "page": 1,
+   "bbox": [
+    143,
+    2194,
+    715,
+    2239
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Ringraziando per la fiducia, porgiamo distinti saluti.",
+   "page": 1,
+   "bbox": [
+    142,
+    2276,
+    864,
+    2319
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel 024 808 24 86",
+   "page": 1,
+   "bbox": [
+    523,
+    2586,
+    755,
+    2617
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Foro competente: Castione",
+   "page": 1,
+   "bbox": [
+    1572,
+    2593,
+    1894,
+    2629
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sito www fiori-ofelia ch",
+   "page": 1,
+   "bbox": [
+    521,
+    2652,
+    803,
+    2683
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1068,
+    791,
+    1389,
+    827
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1071,
+    834,
+    1347,
+    867
+   ],
+   "raw_text": "Contabilità fornitori",
+   "normalized_value": "Contabilità fornitori",
+   "confidence": 0.954,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1070,
+    876,
+    1263,
+    912
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1068,
+    917,
+    1238,
+    953
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1068,
+    917,
+    1238,
+    953
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1069,
+    1012,
+    1527,
+    1045
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.842,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    149,
+    1124,
+    555,
+    1190
+   ],
+   "raw_text": "Fattura 00034",
+   "normalized_value": "00034",
+   "confidence": 0.852,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    152,
+    1237,
+    1757,
+    1285
+   ],
+   "raw_text": "Data ordine 28 giugno 2025 Vostro ordine 4560053828 Data 20 luglio 2025 Scadenza 19 agosto 2025",
+   "normalized_value": "2025-06-28",
+   "confidence": 0.711,
+   "extraction_method": "label_value:date_dmy ('data')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    152,
+    1237,
+    1757,
+    1285
+   ],
+   "raw_text": "Data ordine 28 giugno 2025 Vostro ordine 4560053828 Data 20 luglio 2025 Scadenza 19 agosto 2025",
+   "normalized_value": "2025-08-19",
+   "confidence": 0.711,
+   "extraction_method": "label_value:date_dmy ('scadenza')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    152,
+    1237,
+    1757,
+    1285
+   ],
+   "raw_text": "Data ordine 28 giugno 2025 Vostro ordine 4560053828 Data 20 luglio 2025 Scadenza 19 agosto 2025",
+   "normalized_value": "2025-06-28",
+   "confidence": 0.711,
+   "extraction_method": "label_value:date_dmy ('data ordine')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    869,
+    380,
+    1207,
+    440
+   ],
+   "raw_text": "Fiori Ofelia Sagl",
+   "normalized_value": "Fiori Ofelia Sagl",
+   "confidence": 0.999,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    931,
+    436,
+    1138,
+    473
+   ],
+   "raw_text": "Via Stazione 71",
+   "normalized_value": "Via Stazione 71",
+   "confidence": 0.991,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    940,
+    476,
+    1131,
+    512
+   ],
+   "raw_text": "6532 Castione",
+   "normalized_value": "6532",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    940,
+    476,
+    1131,
+    512
+   ],
+   "raw_text": "6532 Castione",
+   "normalized_value": "Castione",
+   "confidence": 0.998,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    510,
+    602,
+    1558,
+    642
+   ],
+   "raw_text": "Tel 024 808 24 86",
+   "normalized_value": "024 808 24 86",
+   "confidence": 0.642,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1108,
+    2590,
+    1384,
+    2622
+   ],
+   "raw_text": "CHE-339.478.259",
+   "normalized_value": "CHE-339.478.259",
+   "confidence": 0.899,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    167,
+    1471,
+    739,
+    1506
+   ],
+   "raw_text": "5 luglio 2025 Documento di trasporto LS-220441",
+   "normalized_value": {
+    "number": "-220441",
+    "date": "2025-07-05"
+   },
+   "confidence": 0.612,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[1].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    164,
+    1583,
+    755,
+    1618
+   ],
+   "raw_text": "10 luglio 2025 Documento di trasporto LS-340655",
+   "normalized_value": {
+    "number": "-340655",
+    "date": "2025-07-10"
+   },
+   "confidence": 0.726,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[2].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    162,
+    1695,
+    769,
+    1730
+   ],
+   "raw_text": "28 giugno 2025 Documento di trasporto LS-616774",
+   "normalized_value": {
+    "number": "-616774",
+    "date": "2025-06-28"
+   },
+   "confidence": 0.896,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[3].dispatch_notes[0]",
+   "page": 1,
+   "bbox": [
+    159,
+    1805,
+    740,
+    1841
+   ],
+   "raw_text": "7 luglio 2025 . Documento di trasporto LS-271244",
+   "normalized_value": {
+    "number": "-271244",
+    "date": "2025-07-07"
+   },
+   "confidence": 0.787,
+   "extraction_method": "table:dispatch_line"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    168,
+    1418,
+    1875,
+    1467
+   ],
+   "raw_text": "1 Pratoline; ciotola FIO-938 3 pz 16.00 2.6% 48.",
+   "normalized_value": "3",
+   "confidence": 0.62,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    168,
+    1418,
+    1875,
+    1467
+   ],
+   "raw_text": "1 Pratoline; ciotola FIO-938 3 pz 16.00 2.6% 48.",
+   "normalized_value": "16.00",
+   "confidence": 0.62,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    168,
+    1418,
+    1875,
+    1467
+   ],
+   "raw_text": "1 Pratoline; ciotola FIO-938 3 pz 16.00 2.6% 48.",
+   "normalized_value": "Pratoline; ciotola",
+   "confidence": 0.62,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    168,
+    1533,
+    1891,
+    1579
+   ],
+   "raw_text": "2 Ruta in vaso FIO-266 1 pz. 11.00 2.6% 11-",
+   "normalized_value": "1",
+   "confidence": 0.217,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    168,
+    1533,
+    1891,
+    1579
+   ],
+   "raw_text": "2 Ruta in vaso FIO-266 1 pz. 11.00 2.6% 11-",
+   "normalized_value": "11.00",
+   "confidence": 0.217,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    168,
+    1533,
+    1891,
+    1579
+   ],
+   "raw_text": "2 Ruta in vaso FIO-266 1 pz. 11.00 2.6% 11-",
+   "normalized_value": "Ruta in vaso",
+   "confidence": 0.217,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    165,
+    1641,
+    1891,
+    1687
+   ],
+   "raw_text": "3 Viole del pensiero; ciotola FIO-597 120 pZ. 13.50 2.6% 1'620-",
+   "normalized_value": "120",
+   "confidence": 0.635,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    165,
+    1641,
+    1891,
+    1687
+   ],
+   "raw_text": "3 Viole del pensiero; ciotola FIO-597 120 pZ. 13.50 2.6% 1'620-",
+   "normalized_value": "13.50",
+   "confidence": 0.635,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    165,
+    1641,
+    1891,
+    1687
+   ],
+   "raw_text": "3 Viole del pensiero; ciotola FIO-597 120 pZ. 13.50 2.6% 1'620-",
+   "normalized_value": "Viole del pensiero; ciotola",
+   "confidence": 0.635,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    168,
+    1753,
+    1892,
+    1803
+   ],
+   "raw_text": "4 Cura delle piante in sede FlO-990 16 orale 87.00 8.1% 1'392 -",
+   "normalized_value": "87.00",
+   "confidence": 0.535,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    168,
+    1753,
+    1892,
+    1803
+   ],
+   "raw_text": "4 Cura delle piante in sede FlO-990 16 orale 87.00 8.1% 1'392 -",
+   "normalized_value": "Cura delle piante in sede FlO-990 16 orale",
+   "confidence": 0.535,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1178,
+    1993,
+    1558,
+    2031
+   ],
+   "raw_text": "CH03 3020 9031 0067 3476 9",
+   "normalized_value": "CH0330209031006734769",
+   "confidence": 0.751,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1180,
+    2194,
+    1645,
+    2234
+   ],
+   "raw_text": "28 32521 40233 96343 36550 95000",
+   "normalized_value": "283252140233963433655095000",
+   "confidence": 0.888,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    143,
+    2194,
+    715,
+    2239
+   ],
+   "raw_text": "Condizioni di pagamento: 30 giorni netto",
+   "normalized_value": "Condizioni di pagamento: 30 giorni netto",
+   "confidence": 0.855,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1178,
+    2032,
+    1387,
+    2070
+   ],
+   "raw_text": "Fiori Ofelia Sagl",
+   "normalized_value": "Fiori Ofelia Sagl",
+   "confidence": 0.935,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1183,
+    2298,
+    1363,
+    2329
+   ],
+   "raw_text": "Fattura 00034",
+   "normalized_value": "Fattura 00034",
+   "confidence": 0.999,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    75,
+    2627,
+    918,
+    2667
+   ],
+   "raw_text": "CHF 3 227.40 CHF 3 227.40",
+   "normalized_value": "3227.40",
+   "confidence": 0.645,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    680,
+    2051,
+    1138,
+    2509
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH0330209031006734769",
+    "amount": "3227.40",
+    "currency": "CHF",
+    "reference": "283252140233963433655095000"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1205,
+    1956,
+    1905,
+    1997
+   ],
+   "raw_text": "IVA 2.6% su 1'679. 43.65",
+   "normalized_value": "1679.00",
+   "confidence": 0.605,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1225,
+    2084,
+    1885,
+    2127
+   ],
+   "raw_text": "Totale fattura CHF 3'227.40",
+   "normalized_value": "3227.40",
+   "confidence": 0.693,
+   "extraction_method": "label_value ('totale fattura')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "3227.40",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-54c6bb307e5c.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 33
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 19
+   }
+  ],
+  "unassigned_segments": 27
+ },
+ "raw_ocr": {
+  "id": "doc-54c6bb307e5c",
+  "file": "doc-54c6bb307e5c.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Fiori Ofelia",
+     "Fiori Ofelia Sagl",
+     "Via Stazione 71",
+     "6532 Castione",
+     "Svizzera",
+     "Tel 024 808 24 86 Eamministrazione@fiori-ofelia ch Sito www fiori-ofelia ch",
+     "Fiori Ofelia Sagl - Via Stazione 71 6532 Castione",
+     "Elsinore Research AG",
+     "Contabilità fornitori",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "N. IVA cliente: CHE-030.006.295",
+     "Fattura 00034",
+     "Data ordine 28 giugno 2025 Vostro ordine 4560053828 Data 20 luglio 2025 Scadenza 19 agosto 2025",
+     "Riga Descrizione Cod. art. Qtà UM: Prezzo unitario IVA Totale",
+     "1 Pratoline; ciotola FIO-938 3 pz 16.00 2.6% 48.",
+     "5 luglio 2025 Documento di trasporto LS-220441",
+     "2 Ruta in vaso FIO-266 1 pz. 11.00 2.6% 11-",
+     "10 luglio 2025 Documento di trasporto LS-340655",
+     "3 Viole del pensiero; ciotola FIO-597 120 pZ. 13.50 2.6% 1'620-",
+     "28 giugno 2025 Documento di trasporto LS-616774",
+     "4 Cura delle piante in sede FlO-990 16 orale 87.00 8.1% 1'392 -",
+     "7 luglio 2025 . Documento di trasporto LS-271244",
+     "Totale escl. IVA CHF 3'071-",
+     "IVA 2.6% su 1'679. 43.65",
+     "IVA 8.1% su 1'392- 112.75",
+     "Totale fattura CHF 3'227.40",
+     "Condizioni di pagamento: 30 giorni netto",
+     "Ringraziando per la fiducia, porgiamo distinti saluti.",
+     "Fiori Ofelia Sagl Tel 024 808 24 86 IDI: CHE-339.478.259 Foro competente: Castione",
+     "Via Stazione 71 Eamministrazione@fiori-ofelia ch",
+     "6532 Castione Sito www fiori-ofelia ch"
+    ],
+    "words": [
+     {
+      "text": "Fiori Ofelia",
+      "conf": 0.848,
+      "box": [
+       775,
+       272,
+       1116,
+       344
+      ]
+     },
+     {
+      "text": "Fiori Ofelia Sagl",
+      "conf": 0.999,
+      "box": [
+       869,
+       380,
+       1207,
+       440
+      ]
+     },
+     {
+      "text": "Via Stazione 71",
+      "conf": 0.991,
+      "box": [
+       931,
+       436,
+       1138,
+       473
+      ]
+     },
+     {
+      "text": "6532 Castione",
+      "conf": 0.998,
+      "box": [
+       940,
+       476,
+       1131,
+       512
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       980,
+       516,
+       1089,
+       545
+      ]
+     },
+     {
+      "text": "Tel 024 808 24 86",
+      "conf": 0.642,
+      "box": [
+       510,
+       602,
+       763,
+       638
+      ]
+     },
+     {
+      "text": "Eamministrazione@fiori-ofelia ch",
+      "conf": 0.85,
+      "box": [
+       794,
+       603,
+       1222,
+       641
+      ]
+     },
+     {
+      "text": "Sito www fiori-ofelia ch",
+      "conf": 0.771,
+      "box": [
+       1253,
+       606,
+       1558,
+       642
+      ]
+     },
+     {
+      "text": "Fiori Ofelia Sagl - Via Stazione 71",
+      "conf": 0.92,
+      "box": [
+       1069,
+       732,
+       1402,
+       764
+      ]
+     },
+     {
+      "text": "6532 Castione",
+      "conf": 0.806,
+      "box": [
+       1412,
+       735,
+       1562,
+       762
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       1068,
+       791,
+       1389,
+       827
+      ]
+     },
+     {
+      "text": "Contabilità fornitori",
+      "conf": 0.954,
+      "box": [
+       1071,
+       834,
+       1347,
+       867
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.995,
+      "box": [
+       1070,
+       876,
+       1263,
+       912
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1068,
+       917,
+       1238,
+       953
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.929,
+      "box": [
+       1069,
+       962,
+       1189,
+       993
+      ]
+     },
+     {
+      "text": "N. IVA cliente: CHE-030.006.295",
+      "conf": 0.842,
+      "box": [
+       1069,
+       1012,
+       1527,
+       1045
+      ]
+     },
+     {
+      "text": "Fattura 00034",
+      "conf": 0.852,
+      "box": [
+       149,
+       1124,
+       555,
+       1190
+      ]
+     },
+     {
+      "text": "Data ordine 28 giugno 2025",
+      "conf": 0.887,
+      "box": [
+       152,
+       1237,
+       587,
+       1277
+      ]
+     },
+     {
+      "text": "Vostro ordine 4560053828",
+      "conf": 0.946,
+      "box": [
+       602,
+       1239,
+       1030,
+       1277
+      ]
+     },
+     {
+      "text": "Data 20 luglio 2025",
+      "conf": 0.711,
+      "box": [
+       1042,
+       1242,
+       1350,
+       1284
+      ]
+     },
+     {
+      "text": "Scadenza 19 agosto 2025",
+      "conf": 0.74,
+      "box": [
+       1360,
+       1244,
+       1757,
+       1285
+      ]
+     },
+     {
+      "text": "Riga",
+      "conf": 1.0,
+      "box": [
+       163,
+       1351,
+       240,
+       1391
+      ]
+     },
+     {
+      "text": "Descrizione",
+      "conf": 1.0,
+      "box": [
+       273,
+       1351,
+       446,
+       1387
+      ]
+     },
+     {
+      "text": "Cod. art.",
+      "conf": 0.445,
+      "box": [
+       1062,
+       1359,
+       1192,
+       1390
+      ]
+     },
+     {
+      "text": "Qtà",
+      "conf": 1.0,
+      "box": [
+       1228,
+       1358,
+       1291,
+       1396
+      ]
+     },
+     {
+      "text": "UM:",
+      "conf": 0.955,
+      "box": [
+       1310,
+       1360,
+       1385,
+       1396
+      ]
+     },
+     {
+      "text": "Prezzo unitario",
+      "conf": 0.972,
+      "box": [
+       1421,
+       1362,
+       1647,
+       1398
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.996,
+      "box": [
+       1695,
+       1364,
+       1756,
+       1397
+      ]
+     },
+     {
+      "text": "Totale",
+      "conf": 1.0,
+      "box": [
+       1797,
+       1365,
+       1896,
+       1401
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       168,
+       1424,
+       183,
+       1449
+      ]
+     },
+     {
+      "text": "Pratoline; ciotola",
+      "conf": 0.941,
+      "box": [
+       270,
+       1418,
+       512,
+       1456
+      ]
+     },
+     {
+      "text": "FIO-938",
+      "conf": 0.62,
+      "box": [
+       1060,
+       1428,
+       1187,
+       1461
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       1263,
+       1428,
+       1288,
+       1459
+      ]
+     },
+     {
+      "text": "pz",
+      "conf": 0.993,
+      "box": [
+       1311,
+       1434,
+       1352,
+       1464
+      ]
+     },
+     {
+      "text": "16.00",
+      "conf": 0.975,
+      "box": [
+       1559,
+       1429,
+       1650,
+       1465
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.74,
+      "box": [
+       1673,
+       1429,
+       1757,
+       1467
+      ]
+     },
+     {
+      "text": "48.",
+      "conf": 0.763,
+      "box": [
+       1830,
+       1432,
+       1875,
+       1464
+      ]
+     },
+     {
+      "text": "5 luglio 2025",
+      "conf": 0.612,
+      "box": [
+       167,
+       1471,
+       321,
+       1502
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS-220441",
+      "conf": 0.84,
+      "box": [
+       333,
+       1473,
+       739,
+       1506
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       168,
+       1534,
+       186,
+       1561
+      ]
+     },
+     {
+      "text": "Ruta in vaso",
+      "conf": 0.895,
+      "box": [
+       272,
+       1533,
+       449,
+       1564
+      ]
+     },
+     {
+      "text": "FIO-266",
+      "conf": 0.775,
+      "box": [
+       1059,
+       1536,
+       1188,
+       1574
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1261,
+       1542,
+       1285,
+       1571
+      ]
+     },
+     {
+      "text": "pz.",
+      "conf": 0.338,
+      "box": [
+       1309,
+       1546,
+       1354,
+       1575
+      ]
+     },
+     {
+      "text": "11.00",
+      "conf": 0.941,
+      "box": [
+       1558,
+       1542,
+       1646,
+       1575
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.629,
+      "box": [
+       1673,
+       1541,
+       1757,
+       1579
+      ]
+     },
+     {
+      "text": "11-",
+      "conf": 0.217,
+      "box": [
+       1827,
+       1544,
+       1891,
+       1575
+      ]
+     },
+     {
+      "text": "10 luglio 2025",
+      "conf": 0.726,
+      "box": [
+       164,
+       1583,
+       335,
+       1614
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS-340655",
+      "conf": 0.986,
+      "box": [
+       347,
+       1585,
+       755,
+       1618
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 0.806,
+      "box": [
+       165,
+       1643,
+       186,
+       1670
+      ]
+     },
+     {
+      "text": "Viole del pensiero; ciotola",
+      "conf": 0.799,
+      "box": [
+       270,
+       1641,
+       635,
+       1679
+      ]
+     },
+     {
+      "text": "FIO-597",
+      "conf": 0.733,
+      "box": [
+       1059,
+       1648,
+       1186,
+       1684
+      ]
+     },
+     {
+      "text": "120",
+      "conf": 0.773,
+      "box": [
+       1223,
+       1648,
+       1289,
+       1686
+      ]
+     },
+     {
+      "text": "pZ.",
+      "conf": 0.65,
+      "box": [
+       1309,
+       1656,
+       1354,
+       1685
+      ]
+     },
+     {
+      "text": "13.50",
+      "conf": 0.635,
+      "box": [
+       1558,
+       1654,
+       1646,
+       1687
+      ]
+     },
+     {
+      "text": "2.6%",
+      "conf": 0.821,
+      "box": [
+       1672,
+       1654,
+       1754,
+       1687
+      ]
+     },
+     {
+      "text": "1'620-",
+      "conf": 0.946,
+      "box": [
+       1782,
+       1654,
+       1891,
+       1685
+      ]
+     },
+     {
+      "text": "28 giugno 2025",
+      "conf": 0.996,
+      "box": [
+       162,
+       1695,
+       349,
+       1726
+      ]
+     },
+     {
+      "text": "Documento di trasporto LS-616774",
+      "conf": 0.896,
+      "box": [
+       361,
+       1697,
+       769,
+       1730
+      ]
+     },
+     {
+      "text": "4",
+      "conf": 1.0,
+      "box": [
+       168,
+       1760,
+       183,
+       1782
+      ]
+     },
+     {
+      "text": "Cura delle piante in sede",
+      "conf": 0.929,
+      "box": [
+       267,
+       1753,
+       624,
+       1794
+      ]
+     },
+     {
+      "text": "FlO-990",
+      "conf": 0.63,
+      "box": [
+       1056,
+       1760,
+       1186,
+       1796
+      ]
+     },
+     {
+      "text": "16",
+      "conf": 1.0,
+      "box": [
+       1241,
+       1762,
+       1289,
+       1798
+      ]
+     },
+     {
+      "text": "orale",
+      "conf": 0.853,
+      "box": [
+       1306,
+       1766,
+       1381,
+       1795
+      ]
+     },
+     {
+      "text": "87.00",
+      "conf": 0.989,
+      "box": [
+       1555,
+       1766,
+       1646,
+       1799
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.855,
+      "box": [
+       1672,
+       1766,
+       1751,
+       1797
+      ]
+     },
+     {
+      "text": "1'392 -",
+      "conf": 0.535,
+      "box": [
+       1781,
+       1765,
+       1892,
+       1803
+      ]
+     },
+     {
+      "text": "7 luglio 2025 . Documento di trasporto LS-271244",
+      "conf": 0.787,
+      "box": [
+       159,
+       1805,
+       740,
+       1841
+      ]
+     },
+     {
+      "text": "Totale escl. IVA",
+      "conf": 0.758,
+      "box": [
+       1206,
+       1897,
+       1433,
+       1936
+      ]
+     },
+     {
+      "text": "CHF 3'071-",
+      "conf": 0.752,
+      "box": [
+       1724,
+       1903,
+       1902,
+       1936
+      ]
+     },
+     {
+      "text": "IVA 2.6% su 1'679.",
+      "conf": 0.885,
+      "box": [
+       1205,
+       1956,
+       1483,
+       1994
+      ]
+     },
+     {
+      "text": "43.65",
+      "conf": 0.605,
+      "box": [
+       1815,
+       1961,
+       1905,
+       1997
+      ]
+     },
+     {
+      "text": "IVA 8.1% su 1'392-",
+      "conf": 0.752,
+      "box": [
+       1205,
+       2014,
+       1499,
+       2052
+      ]
+     },
+     {
+      "text": "112.75",
+      "conf": 0.983,
+      "box": [
+       1794,
+       2018,
+       1905,
+       2056
+      ]
+     },
+     {
+      "text": "Totale fattura",
+      "conf": 1.0,
+      "box": [
+       1225,
+       2084,
+       1458,
+       2125
+      ]
+     },
+     {
+      "text": "CHF 3'227.40",
+      "conf": 0.693,
+      "box": [
+       1653,
+       2087,
+       1885,
+       2127
+      ]
+     },
+     {
+      "text": "Condizioni di pagamento: 30 giorni netto",
+      "conf": 0.855,
+      "box": [
+       143,
+       2194,
+       715,
+       2239
+      ]
+     },
+     {
+      "text": "Ringraziando per la fiducia, porgiamo distinti saluti.",
+      "conf": 0.754,
+      "box": [
+       142,
+       2276,
+       864,
+       2319
+      ]
+     },
+     {
+      "text": "Fiori Ofelia Sagl",
+      "conf": 0.982,
+      "box": [
+       138,
+       2581,
+       335,
+       2617
+      ]
+     },
+     {
+      "text": "Tel 024 808 24 86",
+      "conf": 0.834,
+      "box": [
+       523,
+       2586,
+       755,
+       2617
+      ]
+     },
+     {
+      "text": "IDI: CHE-339.478.259",
+      "conf": 0.899,
+      "box": [
+       1108,
+       2590,
+       1384,
+       2622
+      ]
+     },
+     {
+      "text": "Foro competente: Castione",
+      "conf": 0.909,
+      "box": [
+       1572,
+       2593,
+       1894,
+       2629
+      ]
+     },
+     {
+      "text": "Via Stazione 71",
+      "conf": 0.874,
+      "box": [
+       138,
+       2614,
+       327,
+       2652
+      ]
+     },
+     {
+      "text": "Eamministrazione@fiori-ofelia ch",
+      "conf": 0.968,
+      "box": [
+       524,
+       2618,
+       919,
+       2654
+      ]
+     },
+     {
+      "text": "6532 Castione",
+      "conf": 0.998,
+      "box": [
+       139,
+       2649,
+       317,
+       2681
+      ]
+     },
+     {
+      "text": "Sito www fiori-ofelia ch",
+      "conf": 0.805,
+      "box": [
+       521,
+       2652,
+       803,
+       2683
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Ricevuta Sezione pagamento Conto / Pagabile a",
+     "CH03 3020 9031 0067 3476 9",
+     "Conto / Pagabile a Fiori Ofelia Sagl",
+     "CH03 3020 9031 0067 3476 9 Via Stazione 71",
+     "Fiori Ofelia Sagl CH-6532 Castione",
+     "Via Stazione 71",
+     "CH-6532 Castione Riferimento",
+     "Riferimento 28 32521 40233 96343 36550 95000",
+     "28 32521 40233 96343 36550 95000 Informazioni supplementari",
+     "Pagabile da Fattura 00034",
+     "Elsinore Research AG",
+     "Austrasse 39 Pagabile da",
+     "CH-4052 Basel Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Valuta Importo Valuta Importo",
+     "CHF 3 227.40 CHF 3 227.40",
+     "Punto di accettazione"
+    ],
+    "words": [
+     {
+      "text": "Ricevuta",
+      "conf": 0.935,
+      "box": [
+       65,
+       1975,
+       215,
+       2013
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.932,
+      "box": [
+       674,
+       1963,
+       1000,
+       2011
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.842,
+      "box": [
+       1177,
+       1962,
+       1403,
+       2001
+      ]
+     },
+     {
+      "text": "CH03 3020 9031 0067 3476 9",
+      "conf": 0.751,
+      "box": [
+       1178,
+       1993,
+       1558,
+       2031
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.897,
+      "box": [
+       66,
+       2031,
+       266,
+       2060
+      ]
+     },
+     {
+      "text": "Fiori Ofelia Sagl",
+      "conf": 0.935,
+      "box": [
+       1178,
+       2032,
+       1387,
+       2070
+      ]
+     },
+     {
+      "text": "CH03 3020 9031 0067 3476 9",
+      "conf": 0.635,
+      "box": [
+       65,
+       2057,
+       446,
+       2095
+      ]
+     },
+     {
+      "text": "Via Stazione 71",
+      "conf": 0.988,
+      "box": [
+       1181,
+       2067,
+       1379,
+       2099
+      ]
+     },
+     {
+      "text": "Fiori Ofelia Sagl",
+      "conf": 0.958,
+      "box": [
+       67,
+       2093,
+       278,
+       2133
+      ]
+     },
+     {
+      "text": "CH-6532 Castione",
+      "conf": 0.898,
+      "box": [
+       1181,
+       2101,
+       1416,
+       2133
+      ]
+     },
+     {
+      "text": "Via Stazione 71",
+      "conf": 0.993,
+      "box": [
+       67,
+       2130,
+       267,
+       2166
+      ]
+     },
+     {
+      "text": "CH-6532 Castione",
+      "conf": 0.813,
+      "box": [
+       68,
+       2165,
+       303,
+       2195
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.975,
+      "box": [
+       1181,
+       2168,
+       1326,
+       2197
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 1.0,
+      "box": [
+       68,
+       2213,
+       200,
+       2240
+      ]
+     },
+     {
+      "text": "28 32521 40233 96343 36550 95000",
+      "conf": 0.888,
+      "box": [
+       1180,
+       2194,
+       1645,
+       2234
+      ]
+     },
+     {
+      "text": "28 32521 40233 96343 36550 95000",
+      "conf": 0.778,
+      "box": [
+       67,
+       2237,
+       535,
+       2278
+      ]
+     },
+     {
+      "text": "Informazioni",
+      "conf": 1.0,
+      "box": [
+       1181,
+       2266,
+       1338,
+       2295
+      ]
+     },
+     {
+      "text": "supplementari",
+      "conf": 1.0,
+      "box": [
+       1334,
+       2257,
+       1518,
+       2301
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.998,
+      "box": [
+       68,
+       2293,
+       200,
+       2322
+      ]
+     },
+     {
+      "text": "Fattura 00034",
+      "conf": 0.999,
+      "box": [
+       1183,
+       2298,
+       1363,
+       2329
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.982,
+      "box": [
+       71,
+       2320,
+       351,
+       2353
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       71,
+       2357,
+       241,
+       2389
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.997,
+      "box": [
+       1181,
+       2362,
+       1330,
+       2400
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.788,
+      "box": [
+       71,
+       2392,
+       266,
+       2423
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       1182,
+       2393,
+       1465,
+       2429
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.921,
+      "box": [
+       1185,
+       2433,
+       1354,
+       2462
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.828,
+      "box": [
+       1185,
+       2465,
+       1381,
+       2498
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       73,
+       2593,
+       148,
+       2619
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       189,
+       2593,
+       280,
+       2619
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       683,
+       2583,
+       767,
+       2610
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       799,
+       2583,
+       902,
+       2613
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.997,
+      "box": [
+       75,
+       2638,
+       136,
+       2667
+      ]
+     },
+     {
+      "text": "3 227.40",
+      "conf": 0.751,
+      "box": [
+       192,
+       2636,
+       308,
+       2665
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       684,
+       2628,
+       750,
+       2661
+      ]
+     },
+     {
+      "text": "3 227.40",
+      "conf": 0.645,
+      "box": [
+       802,
+       2627,
+       918,
+       2658
+      ]
+     },
+     {
+      "text": "Punto di accettazione",
+      "conf": 0.981,
+      "box": [
+       358,
+       2725,
+       593,
+       2754
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

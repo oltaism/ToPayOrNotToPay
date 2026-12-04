@@ -1,0 +1,1885 @@
+{
+ "document": {
+  "id": "doc-74d4eff30d01",
+  "file": "doc-74d4eff30d01.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "it",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2537,
+     "height": 3383,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2397,
+     "height": 3196,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00015",
+  "issue_date": "2025-09-19",
+  "due_date": "2025-10-09",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Bianchi & Zanetti SA",
+  "address": {
+   "street": "Via San Gottardo 138",
+   "postal_code": "6807",
+   "city": "Taverne",
+   "country": "CH"
+  },
+  "phone": "+41 (0)11 876 24 95",
+  "email": null,
+  "website": null,
+  "vat_id": null,
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": null,
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "715.00",
+   "tax_amount": "715.00"
+  },
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "8455.10",
+   "tax_amount": "684.86"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "30006.295",
+  "total_including_tax": "8455.10",
+  "amount_paid": null,
+  "amount_due": "9139.96"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH5130151131265088734",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Bianchi & Zanetti SA",
+  "reference": "001377721021831556180311172",
+  "additional_information": "Fattura 00015",
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T +41 (0)11 876 24 95 E ufficio@bianchi-zanetti com Web www bianchi-zanetti com",
+   "page": 1,
+   "bbox": [
+    441,
+    685,
+    1599,
+    740
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Periodo fatturato 1 agosto 2025 31 agosto 2025 Rif. ordine 563833 Contatto R Respini",
+   "page": 1,
+   "bbox": [
+    446,
+    1405,
+    1726,
+    1451
+   ]
+  },
+  {
+   "category": "other",
+   "text": "BIA-400 Servomotore 1,5 kW",
+   "page": 1,
+   "bbox": [
+    462,
+    1604,
+    909,
+    1644
+   ]
+  },
+  {
+   "category": "other",
+   "text": "BIA-494 Pannello touch 10 pollici",
+   "page": 1,
+   "bbox": [
+    463,
+    1664,
+    979,
+    1716
+   ]
+  },
+  {
+   "category": "other",
+   "text": "BIA-789 Cavo di comando 5 x 1,5 mm?",
+   "page": 1,
+   "bbox": [
+    463,
+    1735,
+    1045,
+    1777
+   ]
+  },
+  {
+   "category": "other",
+   "text": "BIA-137 Lettore di codici a barre",
+   "page": 1,
+   "bbox": [
+    463,
+    1802,
+    973,
+    1840
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sensore di prossimità induttivo",
+   "page": 1,
+   "bbox": [
+    608,
+    1864,
+    1080,
+    1913
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Bianchi & Zanetti SA",
+   "page": 1,
+   "bbox": [
+    452,
+    2776,
+    694,
+    2809
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T +41 (0)11 876 24 95",
+   "page": 1,
+   "bbox": [
+    844,
+    2781,
+    1080,
+    2812
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Foro competente: Taverne",
+   "page": 1,
+   "bbox": [
+    1779,
+    2789,
+    2103,
+    2825
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Via San Gottardo 138",
+   "page": 1,
+   "bbox": [
+    455,
+    2808,
+    699,
+    2841
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "tax_summary[0].tax_amount",
+    "type": "tax_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "8.10% of 715.00 is 57.92, the invoice shows 715.00 (the same amount is printed elsewhere on the invoice)",
+    "candidates": [
+     "715.00",
+     "57.92"
+    ]
+   },
+   {
+    "field": "totals.tax_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the tax summary adds up to 1399.86, the tax total shows 30006.295",
+    "candidates": [
+     "30006.295",
+     "1399.86"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1273,
+    845,
+    1615,
+    887
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1276,
+    890,
+    1475,
+    928
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1276,
+    932,
+    1443,
+    973
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.985,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1276,
+    932,
+    1443,
+    973
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.985,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    1276,
+    1025,
+    1755,
+    1063
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.889,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    446,
+    1302,
+    1970,
+    1351
+   ],
+   "raw_text": "Num. fattura 00015 Data documento 19 settembre 2025 Scadenza pagamento 9 ottobre 2025",
+   "normalized_value": "00015",
+   "confidence": 0.592,
+   "extraction_method": "label_value ('fattura')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    446,
+    1302,
+    1970,
+    1351
+   ],
+   "raw_text": "Num. fattura 00015 Data documento 19 settembre 2025 Scadenza pagamento 9 ottobre 2025",
+   "normalized_value": "2025-09-19",
+   "confidence": 0.592,
+   "extraction_method": "label_value:date_dmy ('data documento')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    446,
+    1302,
+    1970,
+    1351
+   ],
+   "raw_text": "Num. fattura 00015 Data documento 19 settembre 2025 Scadenza pagamento 9 ottobre 2025",
+   "normalized_value": "2025-10-09",
+   "confidence": 0.592,
+   "extraction_method": "label_value:date_dmy ('scadenza')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 3 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    601,
+    471,
+    1003,
+    524
+   ],
+   "raw_text": "Bianchi & Zanetti SA",
+   "normalized_value": "Bianchi & Zanetti SA",
+   "confidence": 0.725,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    597,
+    528,
+    886,
+    567
+   ],
+   "raw_text": "Via San Gottardo 138",
+   "normalized_value": "Via San Gottardo 138",
+   "confidence": 0.988,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    600,
+    569,
+    787,
+    602
+   ],
+   "raw_text": "6807 Taverne",
+   "normalized_value": "6807",
+   "confidence": 0.944,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    600,
+    569,
+    787,
+    602
+   ],
+   "raw_text": "6807 Taverne",
+   "normalized_value": "Taverne",
+   "confidence": 0.944,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    441,
+    685,
+    1599,
+    740
+   ],
+   "raw_text": "T +41 (0)11 876 24 95",
+   "normalized_value": "+41 (0)11 876 24 95",
+   "confidence": 0.55,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    462,
+    1602,
+    2090,
+    1646
+   ],
+   "raw_text": "BIA-400 Servomotore 1,5 kW 1 pezzi 715.00 8.1% 715.00",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "715.00",
+    "tax_amount": "715.00"
+   },
+   "confidence": 0.753,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "tax_summary[1]",
+   "page": 1,
+   "bbox": [
+    1421,
+    2016,
+    2110,
+    2057
+   ],
+   "raw_text": "IVA 8.1% su 8455.10 684.86",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "8455.10",
+    "tax_amount": "684.86"
+   },
+   "confidence": 0.444,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1309,
+    2116,
+    1677,
+    2147
+   ],
+   "raw_text": "CH51 3015 1131 2650 8873 4",
+   "normalized_value": "CH5130151131265088734",
+   "confidence": 0.608,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1306,
+    2313,
+    1757,
+    2344
+   ],
+   "raw_text": "00 13777 21021 83155 61803 11172",
+   "normalized_value": "001377721021831556180311172",
+   "confidence": 0.607,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1309,
+    2150,
+    1563,
+    2183
+   ],
+   "raw_text": "Bianchi & Zanetti SA",
+   "normalized_value": "Bianchi & Zanetti SA",
+   "confidence": 0.764,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1306,
+    2410,
+    1480,
+    2442
+   ],
+   "raw_text": "Fattura 00015",
+   "normalized_value": "Fattura 00015",
+   "confidence": 0.918,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    217,
+    2727,
+    1038,
+    2759
+   ],
+   "raw_text": "CHF 9 139.96 CHF 9 139.96",
+   "normalized_value": "9139.96",
+   "confidence": 0.738,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1276,
+    1025,
+    1755,
+    1063
+   ],
+   "raw_text": "N. IVA cliente: CHE-030.006.295",
+   "normalized_value": "30006.295",
+   "confidence": 0.889,
+   "extraction_method": "label_value ('iva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1424,
+    1958,
+    2106,
+    1996
+   ],
+   "raw_text": "Totale escl. IVA 8455.10",
+   "normalized_value": "8455.10",
+   "confidence": 0.763,
+   "extraction_method": "label_value ('totale')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "9139.96",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-74d4eff30d01.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 28
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 20
+   }
+  ],
+  "unassigned_segments": 53
+ },
+ "raw_ocr": {
+  "id": "doc-74d4eff30d01",
+  "file": "doc-74d4eff30d01.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Pag. 1/2",
+     "Bianchi & Zanetti SA",
+     "Via San Gottardo 138",
+     "6807 Taverne",
+     "Svizzera",
+     "T +41 (0)11 876 24 95 E ufficio@bianchi-zanetti com Web www bianchi-zanetti com",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "4052 Basel",
+     "Svizzera",
+     "N. IVA cliente: CHE-030.006.295",
+     "Fattura",
+     "Num. fattura 00015 Data documento 19 settembre 2025 Scadenza pagamento 9 ottobre 2025",
+     "Periodo fatturato 1 agosto 2025 31 agosto 2025 Rif. ordine 563833 Contatto R Respini",
+     "Prezzo Aliquota Importo",
+     "Codice Prestazione Q.tà UM unitario Fr: IVA Fr",
+     "BIA-400 Servomotore 1,5 kW 1 pezzi 715.00 8.1% 715.00",
+     "BIA-494 Pannello touch 10 pollici 2 pezzi 970.00 8.1% 1940.00",
+     "BIA-789 Cavo di comando 5 x 1,5 mm? 6 ml 3.35 8.1% 20.10",
+     "BIA-137 Lettore di codici a barre 2 pezzi 325.00 8.1% 650.00",
+     "BIA-117 Sensore di prossimità induttivo 60 pezzi 85.50 8.1% 5130.00",
+     "Totale escl. IVA 8455.10",
+     "IVA 8.1% su 8455.10 684.86",
+     "Totale IVA incl. Fr. 9139.96",
+     "Bianchi & Zanetti SA T +41 (0)11 876 24 95 Foro competente: Taverne",
+     "Via San Gottardo 138 E ufficio@bianchi-zanetti_com",
+     "6807 Taverne Web www bianchi-zanetticom"
+    ],
+    "words": [
+     {
+      "text": "Pag. 1/2",
+      "conf": 0.539,
+      "box": [
+       1991,
+       338,
+       2102,
+       377
+      ]
+     },
+     {
+      "text": "Bianchi & Zanetti SA",
+      "conf": 0.725,
+      "box": [
+       601,
+       471,
+       1003,
+       524
+      ]
+     },
+     {
+      "text": "Via San Gottardo 138",
+      "conf": 0.988,
+      "box": [
+       597,
+       528,
+       886,
+       567
+      ]
+     },
+     {
+      "text": "6807 Taverne",
+      "conf": 0.944,
+      "box": [
+       600,
+       569,
+       787,
+       602
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 1.0,
+      "box": [
+       600,
+       611,
+       718,
+       641
+      ]
+     },
+     {
+      "text": "T +41 (0)11 876 24 95",
+      "conf": 0.55,
+      "box": [
+       441,
+       697,
+       711,
+       740
+      ]
+     },
+     {
+      "text": "E ufficio@bianchi-zanetti com",
+      "conf": 0.705,
+      "box": [
+       737,
+       694,
+       1147,
+       730
+      ]
+     },
+     {
+      "text": "Web www bianchi-zanetti com",
+      "conf": 0.92,
+      "box": [
+       1176,
+       685,
+       1599,
+       727
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       1273,
+       845,
+       1615,
+       887
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1276,
+       890,
+       1475,
+       928
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.985,
+      "box": [
+       1276,
+       932,
+       1443,
+       973
+      ]
+     },
+     {
+      "text": "Svizzera",
+      "conf": 0.828,
+      "box": [
+       1273,
+       977,
+       1406,
+       1015
+      ]
+     },
+     {
+      "text": "N. IVA cliente: CHE-030.006.295",
+      "conf": 0.889,
+      "box": [
+       1276,
+       1025,
+       1755,
+       1063
+      ]
+     },
+     {
+      "text": "Fattura",
+      "conf": 1.0,
+      "box": [
+       441,
+       1203,
+       636,
+       1263
+      ]
+     },
+     {
+      "text": "Num. fattura 00015",
+      "conf": 0.97,
+      "box": [
+       446,
+       1310,
+       773,
+       1351
+      ]
+     },
+     {
+      "text": "Data documento 19 settembre 2025",
+      "conf": 0.938,
+      "box": [
+       783,
+       1305,
+       1356,
+       1349
+      ]
+     },
+     {
+      "text": "Scadenza pagamento 9 ottobre 2025",
+      "conf": 0.592,
+      "box": [
+       1365,
+       1302,
+       1970,
+       1351
+      ]
+     },
+     {
+      "text": "Periodo fatturato 1 agosto 2025",
+      "conf": 0.833,
+      "box": [
+       446,
+       1408,
+       909,
+       1451
+      ]
+     },
+     {
+      "text": "31 agosto 2025",
+      "conf": 0.856,
+      "box": [
+       927,
+       1405,
+       1135,
+       1450
+      ]
+     },
+     {
+      "text": "Rif. ordine 563833",
+      "conf": 0.76,
+      "box": [
+       1145,
+       1407,
+       1426,
+       1440
+      ]
+     },
+     {
+      "text": "Contatto R Respini",
+      "conf": 0.81,
+      "box": [
+       1437,
+       1405,
+       1726,
+       1443
+      ]
+     },
+     {
+      "text": "Prezzo",
+      "conf": 1.0,
+      "box": [
+       1623,
+       1489,
+       1736,
+       1522
+      ]
+     },
+     {
+      "text": "Aliquota",
+      "conf": 0.994,
+      "box": [
+       1783,
+       1483,
+       1920,
+       1528
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.623,
+      "box": [
+       1959,
+       1489,
+       2087,
+       1522
+      ]
+     },
+     {
+      "text": "Codice",
+      "conf": 1.0,
+      "box": [
+       459,
+       1514,
+       571,
+       1552
+      ]
+     },
+     {
+      "text": "Prestazione",
+      "conf": 0.99,
+      "box": [
+       608,
+       1515,
+       795,
+       1548
+      ]
+     },
+     {
+      "text": "Q.tà",
+      "conf": 0.677,
+      "box": [
+       1346,
+       1512,
+       1419,
+       1545
+      ]
+     },
+     {
+      "text": "UM",
+      "conf": 1.0,
+      "box": [
+       1440,
+       1511,
+       1504,
+       1549
+      ]
+     },
+     {
+      "text": "unitario Fr:",
+      "conf": 0.792,
+      "box": [
+       1564,
+       1530,
+       1734,
+       1568
+      ]
+     },
+     {
+      "text": "IVA",
+      "conf": 0.999,
+      "box": [
+       1856,
+       1531,
+       1916,
+       1564
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 1.0,
+      "box": [
+       2044,
+       1531,
+       2087,
+       1564
+      ]
+     },
+     {
+      "text": "BIA-400",
+      "conf": 0.993,
+      "box": [
+       462,
+       1607,
+       592,
+       1644
+      ]
+     },
+     {
+      "text": "Servomotore 1,5 kW",
+      "conf": 0.875,
+      "box": [
+       610,
+       1604,
+       909,
+       1642
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1397,
+       1609,
+       1415,
+       1637
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 0.768,
+      "box": [
+       1435,
+       1603,
+       1528,
+       1646
+      ]
+     },
+     {
+      "text": "715.00",
+      "conf": 0.99,
+      "box": [
+       1631,
+       1602,
+       1736,
+       1635
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.995,
+      "box": [
+       1838,
+       1602,
+       1918,
+       1635
+      ]
+     },
+     {
+      "text": "715.00",
+      "conf": 0.753,
+      "box": [
+       1983,
+       1602,
+       2090,
+       1635
+      ]
+     },
+     {
+      "text": "BIA-494",
+      "conf": 0.921,
+      "box": [
+       463,
+       1674,
+       586,
+       1707
+      ]
+     },
+     {
+      "text": "Pannello touch 10 pollici",
+      "conf": 0.798,
+      "box": [
+       609,
+       1664,
+       979,
+       1716
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       1393,
+       1671,
+       1419,
+       1704
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 1.0,
+      "box": [
+       1439,
+       1672,
+       1527,
+       1714
+      ]
+     },
+     {
+      "text": "970.00",
+      "conf": 0.747,
+      "box": [
+       1628,
+       1667,
+       1739,
+       1705
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.963,
+      "box": [
+       1838,
+       1668,
+       1918,
+       1701
+      ]
+     },
+     {
+      "text": "1940.00",
+      "conf": 0.843,
+      "box": [
+       1964,
+       1668,
+       2090,
+       1701
+      ]
+     },
+     {
+      "text": "BIA-789",
+      "conf": 0.993,
+      "box": [
+       463,
+       1740,
+       580,
+       1773
+      ]
+     },
+     {
+      "text": "Cavo di comando 5 x 1,5",
+      "conf": 0.658,
+      "box": [
+       610,
+       1736,
+       970,
+       1776
+      ]
+     },
+     {
+      "text": "6",
+      "conf": 1.0,
+      "box": [
+       1393,
+       1737,
+       1419,
+       1768
+      ]
+     },
+     {
+      "text": "ml",
+      "conf": 0.991,
+      "box": [
+       1441,
+       1740,
+       1485,
+       1770
+      ]
+     },
+     {
+      "text": "3.35",
+      "conf": 0.798,
+      "box": [
+       1666,
+       1737,
+       1738,
+       1770
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.968,
+      "box": [
+       1838,
+       1737,
+       1918,
+       1768
+      ]
+     },
+     {
+      "text": "20.10",
+      "conf": 0.993,
+      "box": [
+       2000,
+       1733,
+       2091,
+       1771
+      ]
+     },
+     {
+      "text": "BIA-137",
+      "conf": 0.992,
+      "box": [
+       463,
+       1803,
+       575,
+       1836
+      ]
+     },
+     {
+      "text": "Lettore di codici a barre",
+      "conf": 0.923,
+      "box": [
+       610,
+       1802,
+       973,
+       1840
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       1397,
+       1807,
+       1418,
+       1835
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 1.0,
+      "box": [
+       1439,
+       1804,
+       1529,
+       1843
+      ]
+     },
+     {
+      "text": "325.00",
+      "conf": 0.981,
+      "box": [
+       1629,
+       1803,
+       1736,
+       1834
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.958,
+      "box": [
+       1838,
+       1803,
+       1918,
+       1834
+      ]
+     },
+     {
+      "text": "650.00",
+      "conf": 0.996,
+      "box": [
+       1980,
+       1801,
+       2090,
+       1834
+      ]
+     },
+     {
+      "text": "BIA-117",
+      "conf": 0.945,
+      "box": [
+       463,
+       1869,
+       570,
+       1902
+      ]
+     },
+     {
+      "text": "Sensore di prossimità induttivo",
+      "conf": 0.954,
+      "box": [
+       608,
+       1864,
+       1080,
+       1913
+      ]
+     },
+     {
+      "text": "60",
+      "conf": 1.0,
+      "box": [
+       1377,
+       1868,
+       1422,
+       1906
+      ]
+     },
+     {
+      "text": "pezzi",
+      "conf": 1.0,
+      "box": [
+       1438,
+       1870,
+       1529,
+       1910
+      ]
+     },
+     {
+      "text": "85.50",
+      "conf": 0.943,
+      "box": [
+       1646,
+       1868,
+       1739,
+       1906
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.988,
+      "box": [
+       1838,
+       1869,
+       1918,
+       1902
+      ]
+     },
+     {
+      "text": "5130.00",
+      "conf": 0.656,
+      "box": [
+       1963,
+       1866,
+       2094,
+       1906
+      ]
+     },
+     {
+      "text": "Totale escl. IVA",
+      "conf": 0.774,
+      "box": [
+       1424,
+       1958,
+       1655,
+       1996
+      ]
+     },
+     {
+      "text": "8455.10",
+      "conf": 0.763,
+      "box": [
+       1978,
+       1959,
+       2106,
+       1992
+      ]
+     },
+     {
+      "text": "IVA 8.1% su 8455.10",
+      "conf": 0.444,
+      "box": [
+       1421,
+       2016,
+       1718,
+       2057
+      ]
+     },
+     {
+      "text": "684.86",
+      "conf": 0.983,
+      "box": [
+       1995,
+       2016,
+       2110,
+       2057
+      ]
+     },
+     {
+      "text": "Totale IVA incl.",
+      "conf": 0.724,
+      "box": [
+       1424,
+       2088,
+       1687,
+       2128
+      ]
+     },
+     {
+      "text": "Fr. 9139.96",
+      "conf": 0.761,
+      "box": [
+       1905,
+       2088,
+       2110,
+       2128
+      ]
+     },
+     {
+      "text": "Bianchi & Zanetti SA",
+      "conf": 0.845,
+      "box": [
+       452,
+       2776,
+       694,
+       2809
+      ]
+     },
+     {
+      "text": "T +41 (0)11 876 24 95",
+      "conf": 0.578,
+      "box": [
+       844,
+       2781,
+       1080,
+       2812
+      ]
+     },
+     {
+      "text": "Foro",
+      "conf": 1.0,
+      "box": [
+       1779,
+       2789,
+       1844,
+       2820
+      ]
+     },
+     {
+      "text": "Taverne",
+      "conf": 1.0,
+      "box": [
+       1996,
+       2792,
+       2103,
+       2822
+      ]
+     },
+     {
+      "text": "competente:",
+      "conf": 0.995,
+      "box": [
+       1840,
+       2795,
+       1998,
+       2825
+      ]
+     },
+     {
+      "text": "Via San Gottardo 138",
+      "conf": 0.701,
+      "box": [
+       455,
+       2808,
+       699,
+       2841
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.684,
+      "box": [
+       850,
+       2817,
+       868,
+       2840
+      ]
+     },
+     {
+      "text": "ufficio@bianchi-zanetti_com",
+      "conf": 0.647,
+      "box": [
+       866,
+       2811,
+       1205,
+       2851
+      ]
+     },
+     {
+      "text": "6807 Taverne",
+      "conf": 0.978,
+      "box": [
+       452,
+       2842,
+       615,
+       2873
+      ]
+     },
+     {
+      "text": "Web www bianchi-zanetticom",
+      "conf": 0.946,
+      "box": [
+       846,
+       2845,
+       1212,
+       2878
+      ]
+     },
+     {
+      "text": "mm?",
+      "conf": 0.994,
+      "box": [
+       966,
+       1735,
+       1045,
+       1777
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Ricevuta Sezione pagamento Conto Pagabile a",
+     "CH51 3015 1131 2650 8873 4",
+     "Conto / Pagabile a",
+     "CH51 3015 1131 2650 8873 4 Bianchi & Zanetti SA",
+     "Bianchi & Zanetti SA Via San Gottardo 138",
+     "Via San Gottardo 138 CH-6807 Taverne",
+     "CH-6807 Taverne",
+     "Riferimento",
+     "Riferimento 00 13777 21021 83155 61803 11172",
+     "00 13777 21021 83155 61803 11172",
+     "Pagabile da Informazioni supplementari",
+     "Elsinore Research AG Fattura 00015",
+     "Austrasse 39",
+     "CH-4052 Basel Pagabile da",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Valuta Importo Valuta Importo",
+     "CHF 9 139.96 CHF 9 139.96",
+     "Punto di accettazione"
+    ],
+    "words": [
+     {
+      "text": "Ricevuta",
+      "conf": 1.0,
+      "box": [
+       231,
+       2079,
+       375,
+       2118
+      ]
+     },
+     {
+      "text": "Sezione pagamento",
+      "conf": 0.758,
+      "box": [
+       823,
+       2080,
+       1134,
+       2121
+      ]
+     },
+     {
+      "text": "Conto",
+      "conf": 1.0,
+      "box": [
+       1311,
+       2086,
+       1388,
+       2115
+      ]
+     },
+     {
+      "text": "Pagabile a",
+      "conf": 0.993,
+      "box": [
+       1399,
+       2086,
+       1528,
+       2117
+      ]
+     },
+     {
+      "text": "CH51 3015 1131 2650 8873 4",
+      "conf": 0.608,
+      "box": [
+       1309,
+       2116,
+       1677,
+       2147
+      ]
+     },
+     {
+      "text": "Conto / Pagabile a",
+      "conf": 0.897,
+      "box": [
+       230,
+       2133,
+       424,
+       2164
+      ]
+     },
+     {
+      "text": "CH51 3015 1131 2650 8873 4",
+      "conf": 0.756,
+      "box": [
+       230,
+       2163,
+       598,
+       2194
+      ]
+     },
+     {
+      "text": "Bianchi & Zanetti SA",
+      "conf": 0.764,
+      "box": [
+       1309,
+       2150,
+       1563,
+       2183
+      ]
+     },
+     {
+      "text": "Via San Gottardo 138",
+      "conf": 0.951,
+      "box": [
+       1309,
+       2185,
+       1575,
+       2214
+      ]
+     },
+     {
+      "text": "Bianchi & Zanetti SA",
+      "conf": 0.984,
+      "box": [
+       229,
+       2196,
+       482,
+       2232
+      ]
+     },
+     {
+      "text": "CH-6807 Taverne",
+      "conf": 0.959,
+      "box": [
+       1309,
+       2218,
+       1530,
+       2249
+      ]
+     },
+     {
+      "text": "Via San Gottardo 138",
+      "conf": 0.769,
+      "box": [
+       230,
+       2233,
+       496,
+       2262
+      ]
+     },
+     {
+      "text": "CH-6807 Taverne",
+      "conf": 0.997,
+      "box": [
+       227,
+       2265,
+       449,
+       2294
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.988,
+      "box": [
+       1306,
+       2283,
+       1450,
+       2309
+      ]
+     },
+     {
+      "text": "Riferimento",
+      "conf": 0.901,
+      "box": [
+       225,
+       2313,
+       354,
+       2339
+      ]
+     },
+     {
+      "text": "00 13777 21021 83155 61803 11172",
+      "conf": 0.607,
+      "box": [
+       1306,
+       2313,
+       1757,
+       2344
+      ]
+     },
+     {
+      "text": "00 13777 21021 83155 61803 11172",
+      "conf": 0.849,
+      "box": [
+       225,
+       2340,
+       676,
+       2372
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.947,
+      "box": [
+       222,
+       2390,
+       351,
+       2419
+      ]
+     },
+     {
+      "text": "Informazioni supplementari",
+      "conf": 0.848,
+      "box": [
+       1303,
+       2372,
+       1632,
+       2414
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.74,
+      "box": [
+       225,
+       2418,
+       496,
+       2449
+      ]
+     },
+     {
+      "text": "Fattura 00015",
+      "conf": 0.918,
+      "box": [
+       1306,
+       2410,
+       1480,
+       2442
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.981,
+      "box": [
+       222,
+       2453,
+       389,
+       2484
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.792,
+      "box": [
+       222,
+       2488,
+       414,
+       2517
+      ]
+     },
+     {
+      "text": "Pagabile da",
+      "conf": 0.989,
+      "box": [
+       1304,
+       2475,
+       1448,
+       2507
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.901,
+      "box": [
+       1304,
+       2505,
+       1578,
+       2537
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1304,
+       2540,
+       1468,
+       2572
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.993,
+      "box": [
+       1301,
+       2573,
+       1495,
+       2604
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       217,
+       2682,
+       291,
+       2709
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 1.0,
+      "box": [
+       330,
+       2685,
+       421,
+       2714
+      ]
+     },
+     {
+      "text": "Valuta",
+      "conf": 1.0,
+      "box": [
+       812,
+       2680,
+       893,
+       2709
+      ]
+     },
+     {
+      "text": "Importo",
+      "conf": 0.999,
+      "box": [
+       922,
+       2681,
+       1027,
+       2717
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.975,
+      "box": [
+       217,
+       2727,
+       279,
+       2756
+      ]
+     },
+     {
+      "text": "9 139.96",
+      "conf": 0.845,
+      "box": [
+       330,
+       2727,
+       444,
+       2759
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.993,
+      "box": [
+       812,
+       2727,
+       873,
+       2756
+      ]
+     },
+     {
+      "text": "9 139.96",
+      "conf": 0.738,
+      "box": [
+       924,
+       2727,
+       1038,
+       2759
+      ]
+     },
+     {
+      "text": "Punto di accettazione",
+      "conf": 0.982,
+      "box": [
+       490,
+       2820,
+       721,
+       2846
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

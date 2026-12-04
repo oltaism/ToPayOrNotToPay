@@ -1,0 +1,1699 @@
+{
+ "document": {
+  "id": "doc-7f6e750db787",
+  "file": "doc-7f6e750db787.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "2025-0001",
+  "issue_date": "2025-01-13",
+  "due_date": "2025-01-23",
+  "order_date": "2024-12-23",
+  "delivery_date": "2025-01-08",
+  "currency": "EUR",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Beck Job AG",
+  "address": {
+   "street": null,
+   "postal_code": "01067",
+   "city": "Dresden",
+   "country": "DE"
+  },
+  "phone": "0222-185510",
+  "email": "verkauf@beck-job.de",
+  "website": null,
+  "vat_id": "CHE-493.792.796",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Buchhaltung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "10690.00",
+   "tax_amount": "865.89"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": null,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "865.89",
+  "total_including_tax": null,
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": null,
+  "iban": "IE18XLDH97635595269669",
+  "bic": "XLDHIEEU",
+  "bank_name": "Bank",
+  "payee": null,
+  "reference": "RF25190523754362",
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Telefon 0222-185510 Mail verkauf@beck-job.de Web wwwbeck-job.de",
+   "page": 1,
+   "bbox": [
+    97,
+    460,
+    1149,
+    505
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Vielen Dank für Ihren Auftrag: Wir berechnen Ihnen wie folgt:",
+   "page": 1,
+   "bbox": [
+    105,
+    1311,
+    1079,
+    1365
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "03.012025 ' Lieferung Nr. DN 222002",
+   "page": 1,
+   "bbox": [
+    124,
+    1535,
+    590,
+    1577
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "06.012025 . Lieferung Nr. DN 229525",
+   "page": 1,
+   "bbox": [
+    126,
+    1778,
+    592,
+    1817
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "06.012025 . Lieferung Nr. DN 364095",
+   "page": 1,
+   "bbox": [
+    127,
+    1897,
+    599,
+    1938
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Handelsregister HRB 30456",
+   "page": 1,
+   "bbox": [
+    1609,
+    2621,
+    1958,
+    2659
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Bitte zahlen Sie innerhalb von 10 Tagen:",
+   "page": 2,
+   "bbox": [
+    135,
+    218,
+    761,
+    271
+   ]
+  },
+  {
+   "category": "other",
+   "text": "KONTO: IE18 XLDH 9763 5595 2696 69",
+   "page": 2,
+   "bbox": [
+    136,
+    337,
+    747,
+    377
+   ]
+  },
+  {
+   "category": "other",
+   "text": "REFERENZNUMMER: RF25 1905 2375 4362",
+   "page": 2,
+   "bbox": [
+    136,
+    427,
+    841,
+    470
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Vielen Dank für Ihren Auftrag:",
+   "page": 2,
+   "bbox": [
+    133,
+    796,
+    613,
+    848
+   ]
+  }
+ ],
+ "validation": {
+  "status": "passed",
+  "issues": []
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    99,
+    631,
+    450,
+    676
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    100,
+    675,
+    308,
+    724
+   ],
+   "raw_text": "Buchhaltung",
+   "normalized_value": "Buchhaltung",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    101,
+    725,
+    311,
+    768
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.982,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    102,
+    771,
+    279,
+    809
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.703,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    102,
+    771,
+    279,
+    809
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.703,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    102,
+    817,
+    238,
+    855
+   ],
+   "raw_text": "Schweiz",
+   "normalized_value": "CH",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    100,
+    1092,
+    752,
+    1180
+   ],
+   "raw_text": "Rechnung 2025-0001",
+   "normalized_value": "2025-0001",
+   "confidence": 0.937,
+   "extraction_method": "label_value ('rechnung')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    103,
+    1201,
+    1758,
+    1253
+   ],
+   "raw_text": "RE.-NR. 2025-0001- FÄLLIGKEIT 23.01.2025 . LIEFERDATUM 08.01.2025 . BESTELLDATUM 23.12.2024",
+   "normalized_value": "2025-01-23",
+   "confidence": 0.426,
+   "extraction_method": "label_value:date_dmy ('falligkeit')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    103,
+    1201,
+    1758,
+    1253
+   ],
+   "raw_text": "RE.-NR. 2025-0001- FÄLLIGKEIT 23.01.2025 . LIEFERDATUM 08.01.2025 . BESTELLDATUM 23.12.2024",
+   "normalized_value": "2024-12-23",
+   "confidence": 0.426,
+   "extraction_method": "label_value:date_dmy ('bestelldatum')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    103,
+    1201,
+    1758,
+    1253
+   ],
+   "raw_text": "RE.-NR. 2025-0001- FÄLLIGKEIT 23.01.2025 . LIEFERDATUM 08.01.2025 . BESTELLDATUM 23.12.2024",
+   "normalized_value": "2025-01-08",
+   "confidence": 0.426,
+   "extraction_method": "label_value:date_dmy ('lieferdatum')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    1630,
+    973,
+    1945,
+    1015
+   ],
+   "raw_text": "Dresden, 13.01.2025",
+   "normalized_value": "2025-01-13",
+   "confidence": 0.835,
+   "extraction_method": "place_date_heading:date_dmy"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "EUR",
+   "normalized_value": "EUR",
+   "confidence": null,
+   "extraction_method": "majority of 7 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    272,
+    231,
+    552,
+    282
+   ],
+   "raw_text": "Beck Job AG",
+   "normalized_value": "Beck Job AG",
+   "confidence": 0.698,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    273,
+    328,
+    494,
+    370
+   ],
+   "raw_text": "01067 Dresden",
+   "normalized_value": "01067",
+   "confidence": 0.879,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    273,
+    328,
+    494,
+    370
+   ],
+   "raw_text": "01067 Dresden",
+   "normalized_value": "Dresden",
+   "confidence": 0.879,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    273,
+    328,
+    494,
+    370
+   ],
+   "raw_text": "01067 Dresden",
+   "normalized_value": "DE",
+   "confidence": 0.879,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    97,
+    460,
+    1149,
+    505
+   ],
+   "raw_text": "Telefon 0222-185510",
+   "normalized_value": "0222-185510",
+   "confidence": 0.68,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.email",
+   "page": 1,
+   "bbox": [
+    97,
+    460,
+    1149,
+    505
+   ],
+   "raw_text": "verkauf@beck-job.de",
+   "normalized_value": "verkauf@beck-job.de",
+   "confidence": 0.68,
+   "extraction_method": "regex:email"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    991,
+    2593,
+    1425,
+    2626
+   ],
+   "raw_text": "CHE-493.792.796",
+   "normalized_value": "CHE-493.792.796",
+   "confidence": 0.691,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    802,
+    2320,
+    1163,
+    2358
+   ],
+   "raw_text": "8,1 % 10690,00 865,89",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "10690.00",
+    "tax_amount": "865.89"
+   },
+   "confidence": 0.859,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    136,
+    337,
+    747,
+    377
+   ],
+   "raw_text": "IE18 XLDH 9763 5595 2696 69",
+   "normalized_value": "IE18XLDH97635595269669",
+   "confidence": 0.719,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    136,
+    427,
+    841,
+    470
+   ],
+   "raw_text": "RF25 1905 2375 4362",
+   "normalized_value": "RF25190523754362",
+   "confidence": 0.473,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.bic",
+   "page": 2,
+   "bbox": [
+    136,
+    383,
+    391,
+    421
+   ],
+   "raw_text": "BIC: XLDHIEEU",
+   "normalized_value": "XLDHIEEU",
+   "confidence": 0.752,
+   "extraction_method": "regex:label_bic"
+  },
+  {
+   "field_path": "payment.bank_name",
+   "page": 2,
+   "bbox": [
+    417,
+    618,
+    597,
+    666
+   ],
+   "raw_text": "Bank",
+   "normalized_value": "Bank",
+   "confidence": 1.0,
+   "extraction_method": "regex:bank_name"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1276,
+    2283,
+    1931,
+    2326
+   ],
+   "raw_text": "MWST 865,89",
+   "normalized_value": "865.89",
+   "confidence": 1.0,
+   "extraction_method": "label_value ('mwst')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-7f6e750db787.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 34
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 11
+   }
+  ],
+  "unassigned_segments": 83
+ },
+ "raw_ocr": {
+  "id": "doc-7f6e750db787",
+  "file": "doc-7f6e750db787.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Beck Job AG",
+     "BJ Schulstraße 75",
+     "01067 Dresden",
+     "Deutschland",
+     "Telefon 0222-185510 Mail verkauf@beck-job.de Web wwwbeck-job.de",
+     "Elsinore Research AG",
+     "Buchhaltung",
+     "Austrasse 39",
+     "4052 Basel",
+     "Schweiz",
+     "Dresden, 13.01.2025",
+     "Rechnung 2025-0001",
+     "RE.-NR. 2025-0001- FÄLLIGKEIT 23.01.2025 . LIEFERDATUM 08.01.2025 . BESTELLDATUM 23.12.2024",
+     "Vielen Dank für Ihren Auftrag: Wir berechnen Ihnen wie folgt:",
+     "ARINR ARTIKELBEZEICHNUNG MENGE EINHEIT E-PREIS SUMME",
+     "IND-133 Keilriemen SPZ 48 Stk 30,00 1440,00 EUR",
+     "03.012025 ' Lieferung Nr. DN 222002",
+     "IND-133 Keilriemen SPZ 10 Stk 30,00 300,00 EUR",
+     "04.01.2025 - Lieferung Nr. DN 553133",
+     "IND-387 Sicherheitsprüfung Krananlage 1 pausch: 570,00 570,00 EUR",
+     "06.012025 . Lieferung Nr. DN 229525",
+     "IND-387 Sicherheitsprüfung Krananlage 1 pausch: 570,00 570,00 EUR",
+     "06.012025 . Lieferung Nr. DN 364095",
+     "IND-387 Sicherheitsprüfung Krananlage pausch. 570,00 570,00 EUR",
+     "3112.2024 - Lieferung Nr. DN 695006",
+     "IND-833 Elektriker Arbeitszeit 80 Stunden 90,50 7240,00 EUR",
+     "3112.2024 . Lieferung Nr. DN 304432",
+     "MEHRWERTSTEUER ZWISCHENSUMME 10690,00",
+     "STEUERSATZ BASIS MWST MWST 865,89",
+     "8,1 % 10690,00 865,89",
+     "GESAMT BRUTTO 11555,89 EUR",
+     "Beck Job AG Telefon 0222-185510 MWST-NR (CH): CHE-493.792.796 USt-ID DE796644364",
+     "Schulstraße 75 Mail verkauf@beck-jobde Handelsregister HRB 30456",
+     "01067 Dresden Web wwwbeck-jobde Geschäftsführer: M. Peters"
+    ],
+    "words": [
+     {
+      "text": "Beck Job AG",
+      "conf": 0.698,
+      "box": [
+       272,
+       231,
+       552,
+       282
+      ]
+     },
+     {
+      "text": "BJ",
+      "conf": 0.999,
+      "box": [
+       132,
+       282,
+       212,
+       343
+      ]
+     },
+     {
+      "text": "Schulstraße 75",
+      "conf": 0.99,
+      "box": [
+       273,
+       289,
+       491,
+       327
+      ]
+     },
+     {
+      "text": "01067 Dresden",
+      "conf": 0.879,
+      "box": [
+       273,
+       328,
+       494,
+       370
+      ]
+     },
+     {
+      "text": "Deutschland",
+      "conf": 0.675,
+      "box": [
+       273,
+       371,
+       464,
+       409
+      ]
+     },
+     {
+      "text": "Telefon 0222-185510",
+      "conf": 0.796,
+      "box": [
+       97,
+       467,
+       395,
+       505
+      ]
+     },
+     {
+      "text": "Mail verkauf@beck-job.de",
+      "conf": 0.68,
+      "box": [
+       426,
+       463,
+       800,
+       505
+      ]
+     },
+     {
+      "text": "Web wwwbeck-job.de",
+      "conf": 0.824,
+      "box": [
+       830,
+       460,
+       1149,
+       500
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       99,
+       631,
+       450,
+       676
+      ]
+     },
+     {
+      "text": "Buchhaltung",
+      "conf": 1.0,
+      "box": [
+       100,
+       675,
+       308,
+       724
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.982,
+      "box": [
+       101,
+       725,
+       311,
+       768
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.703,
+      "box": [
+       102,
+       771,
+       279,
+       809
+      ]
+     },
+     {
+      "text": "Schweiz",
+      "conf": 1.0,
+      "box": [
+       102,
+       817,
+       238,
+       855
+      ]
+     },
+     {
+      "text": "Dresden, 13.01.2025",
+      "conf": 0.835,
+      "box": [
+       1630,
+       973,
+       1945,
+       1015
+      ]
+     },
+     {
+      "text": "Rechnung 2025-0001",
+      "conf": 0.937,
+      "box": [
+       100,
+       1092,
+       752,
+       1180
+      ]
+     },
+     {
+      "text": "RE.-NR. 2025-0001- FÄLLIGKEIT 23.01.2025 . LIEFERDATUM 08.01.2025 . BESTELLDATUM 23.12.2024",
+      "conf": 0.426,
+      "box": [
+       103,
+       1201,
+       1758,
+       1253
+      ]
+     },
+     {
+      "text": "Vielen Dank für Ihren Auftrag: Wir berechnen Ihnen wie folgt:",
+      "conf": 0.851,
+      "box": [
+       105,
+       1311,
+       1079,
+       1365
+      ]
+     },
+     {
+      "text": "ARINR",
+      "conf": 0.924,
+      "box": [
+       124,
+       1411,
+       256,
+       1449
+      ]
+     },
+     {
+      "text": "ARTIKELBEZEICHNUNG",
+      "conf": 0.992,
+      "box": [
+       316,
+       1406,
+       709,
+       1450
+      ]
+     },
+     {
+      "text": "MENGE",
+      "conf": 1.0,
+      "box": [
+       1159,
+       1401,
+       1289,
+       1439
+      ]
+     },
+     {
+      "text": "EINHEIT",
+      "conf": 0.999,
+      "box": [
+       1308,
+       1401,
+       1460,
+       1439
+      ]
+     },
+     {
+      "text": "E-PREIS",
+      "conf": 0.985,
+      "box": [
+       1525,
+       1399,
+       1668,
+       1437
+      ]
+     },
+     {
+      "text": "SUMME",
+      "conf": 1.0,
+      "box": [
+       1794,
+       1397,
+       1928,
+       1435
+      ]
+     },
+     {
+      "text": "IND-133",
+      "conf": 1.0,
+      "box": [
+       124,
+       1486,
+       263,
+       1524
+      ]
+     },
+     {
+      "text": "Keilriemen SPZ",
+      "conf": 1.0,
+      "box": [
+       314,
+       1481,
+       567,
+       1522
+      ]
+     },
+     {
+      "text": "48",
+      "conf": 1.0,
+      "box": [
+       1242,
+       1478,
+       1288,
+       1511
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1311,
+       1478,
+       1374,
+       1511
+      ]
+     },
+     {
+      "text": "30,00",
+      "conf": 1.0,
+      "box": [
+       1570,
+       1474,
+       1668,
+       1512
+      ]
+     },
+     {
+      "text": "1440,00 EUR",
+      "conf": 0.824,
+      "box": [
+       1721,
+       1472,
+       1931,
+       1512
+      ]
+     },
+     {
+      "text": "03.012025 ' Lieferung Nr. DN 222002",
+      "conf": 0.356,
+      "box": [
+       124,
+       1535,
+       590,
+       1577
+      ]
+     },
+     {
+      "text": "IND-133",
+      "conf": 0.904,
+      "box": [
+       124,
+       1605,
+       263,
+       1643
+      ]
+     },
+     {
+      "text": "Keilriemen SPZ",
+      "conf": 0.613,
+      "box": [
+       316,
+       1602,
+       569,
+       1640
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 0.999,
+      "box": [
+       1244,
+       1596,
+       1291,
+       1634
+      ]
+     },
+     {
+      "text": "Stk",
+      "conf": 1.0,
+      "box": [
+       1312,
+       1596,
+       1375,
+       1634
+      ]
+     },
+     {
+      "text": "30,00",
+      "conf": 0.999,
+      "box": [
+       1570,
+       1593,
+       1668,
+       1634
+      ]
+     },
+     {
+      "text": "300,00 EUR",
+      "conf": 0.654,
+      "box": [
+       1737,
+       1591,
+       1931,
+       1631
+      ]
+     },
+     {
+      "text": "04.01.2025 - Lieferung Nr. DN 553133",
+      "conf": 0.486,
+      "box": [
+       124,
+       1657,
+       587,
+       1698
+      ]
+     },
+     {
+      "text": "IND-387",
+      "conf": 0.983,
+      "box": [
+       124,
+       1726,
+       270,
+       1764
+      ]
+     },
+     {
+      "text": "Sicherheitsprüfung Krananlage",
+      "conf": 0.709,
+      "box": [
+       315,
+       1714,
+       824,
+       1767
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1271,
+       1723,
+       1287,
+       1748
+      ]
+     },
+     {
+      "text": "pausch:",
+      "conf": 0.604,
+      "box": [
+       1309,
+       1712,
+       1440,
+       1762
+      ]
+     },
+     {
+      "text": "570,00",
+      "conf": 0.984,
+      "box": [
+       1557,
+       1714,
+       1668,
+       1752
+      ]
+     },
+     {
+      "text": "570,00 EUR",
+      "conf": 0.564,
+      "box": [
+       1744,
+       1712,
+       1931,
+       1750
+      ]
+     },
+     {
+      "text": "06.012025 . Lieferung Nr. DN 229525",
+      "conf": 0.728,
+      "box": [
+       126,
+       1778,
+       592,
+       1817
+      ]
+     },
+     {
+      "text": "IND-387",
+      "conf": 0.896,
+      "box": [
+       127,
+       1847,
+       270,
+       1885
+      ]
+     },
+     {
+      "text": "Sicherheitsprüfung Krananlage",
+      "conf": 0.835,
+      "box": [
+       318,
+       1835,
+       825,
+       1888
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1271,
+       1844,
+       1289,
+       1869
+      ]
+     },
+     {
+      "text": "pausch:",
+      "conf": 0.601,
+      "box": [
+       1309,
+       1832,
+       1448,
+       1885
+      ]
+     },
+     {
+      "text": "570,00",
+      "conf": 0.998,
+      "box": [
+       1559,
+       1835,
+       1670,
+       1873
+      ]
+     },
+     {
+      "text": "570,00 EUR",
+      "conf": 0.999,
+      "box": [
+       1744,
+       1833,
+       1933,
+       1871
+      ]
+     },
+     {
+      "text": "06.012025 . Lieferung Nr. DN 364095",
+      "conf": 0.809,
+      "box": [
+       127,
+       1897,
+       599,
+       1938
+      ]
+     },
+     {
+      "text": "IND-387",
+      "conf": 1.0,
+      "box": [
+       127,
+       1966,
+       272,
+       2004
+      ]
+     },
+     {
+      "text": "Sicherheitsprüfung Krananlage",
+      "conf": 0.999,
+      "box": [
+       318,
+       1954,
+       827,
+       2009
+      ]
+     },
+     {
+      "text": "pausch.",
+      "conf": 0.858,
+      "box": [
+       1311,
+       1954,
+       1442,
+       2006
+      ]
+     },
+     {
+      "text": "570,00",
+      "conf": 0.999,
+      "box": [
+       1559,
+       1954,
+       1670,
+       1994
+      ]
+     },
+     {
+      "text": "570,00 EUR",
+      "conf": 0.993,
+      "box": [
+       1746,
+       1951,
+       1935,
+       1994
+      ]
+     },
+     {
+      "text": "3112.2024 - Lieferung Nr. DN 695006",
+      "conf": 0.64,
+      "box": [
+       127,
+       2018,
+       594,
+       2059
+      ]
+     },
+     {
+      "text": "IND-833",
+      "conf": 0.999,
+      "box": [
+       129,
+       2087,
+       274,
+       2125
+      ]
+     },
+     {
+      "text": "Elektriker Arbeitszeit",
+      "conf": 0.911,
+      "box": [
+       320,
+       2083,
+       665,
+       2126
+      ]
+     },
+     {
+      "text": "80",
+      "conf": 1.0,
+      "box": [
+       1244,
+       2080,
+       1293,
+       2116
+      ]
+     },
+     {
+      "text": "Stunden",
+      "conf": 0.752,
+      "box": [
+       1317,
+       2075,
+       1460,
+       2116
+      ]
+     },
+     {
+      "text": "90,50",
+      "conf": 0.999,
+      "box": [
+       1575,
+       2075,
+       1672,
+       2116
+      ]
+     },
+     {
+      "text": "7240,00 EUR",
+      "conf": 0.689,
+      "box": [
+       1726,
+       2073,
+       1935,
+       2113
+      ]
+     },
+     {
+      "text": "3112.2024 . Lieferung Nr. DN 304432",
+      "conf": 0.557,
+      "box": [
+       127,
+       2137,
+       592,
+       2180
+      ]
+     },
+     {
+      "text": "MEHRWERTSTEUER",
+      "conf": 0.934,
+      "box": [
+       666,
+       2219,
+       973,
+       2255
+      ]
+     },
+     {
+      "text": "ZWISCHENSUMME",
+      "conf": 1.0,
+      "box": [
+       1273,
+       2226,
+       1592,
+       2266
+      ]
+     },
+     {
+      "text": "10690,00",
+      "conf": 0.885,
+      "box": [
+       1776,
+       2224,
+       1931,
+       2262
+      ]
+     },
+     {
+      "text": "STEUERSATZ",
+      "conf": 0.762,
+      "box": [
+       684,
+       2274,
+       873,
+       2310
+      ]
+     },
+     {
+      "text": "BASIS",
+      "conf": 1.0,
+      "box": [
+       941,
+       2270,
+       1036,
+       2308
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.991,
+      "box": [
+       1069,
+       2273,
+       1162,
+       2304
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 1.0,
+      "box": [
+       1276,
+       2288,
+       1387,
+       2326
+      ]
+     },
+     {
+      "text": "865,89",
+      "conf": 1.0,
+      "box": [
+       1816,
+       2283,
+       1931,
+       2326
+      ]
+     },
+     {
+      "text": "8,1 %",
+      "conf": 0.912,
+      "box": [
+       802,
+       2325,
+       872,
+       2357
+      ]
+     },
+     {
+      "text": "10690,00",
+      "conf": 0.859,
+      "box": [
+       901,
+       2322,
+       1035,
+       2358
+      ]
+     },
+     {
+      "text": "865,89",
+      "conf": 1.0,
+      "box": [
+       1066,
+       2320,
+       1163,
+       2358
+      ]
+     },
+     {
+      "text": "GESAMT BRUTTO",
+      "conf": 0.993,
+      "box": [
+       1274,
+       2358,
+       1596,
+       2406
+      ]
+     },
+     {
+      "text": "11555,89 EUR",
+      "conf": 0.999,
+      "box": [
+       1689,
+       2359,
+       1931,
+       2403
+      ]
+     },
+     {
+      "text": "Beck Job AG",
+      "conf": 0.699,
+      "box": [
+       116,
+       2602,
+       266,
+       2635
+      ]
+     },
+     {
+      "text": "Telefon 0222-185510",
+      "conf": 0.783,
+      "box": [
+       486,
+       2599,
+       739,
+       2629
+      ]
+     },
+     {
+      "text": "MWST-NR (CH): CHE-493.792.796",
+      "conf": 0.691,
+      "box": [
+       991,
+       2593,
+       1425,
+       2626
+      ]
+     },
+     {
+      "text": "USt-ID DE796644364",
+      "conf": 0.966,
+      "box": [
+       1613,
+       2590,
+       1877,
+       2619
+      ]
+     },
+     {
+      "text": "Schulstraße 75",
+      "conf": 0.85,
+      "box": [
+       116,
+       2636,
+       301,
+       2667
+      ]
+     },
+     {
+      "text": "Mail verkauf@beck-jobde",
+      "conf": 0.963,
+      "box": [
+       488,
+       2630,
+       807,
+       2670
+      ]
+     },
+     {
+      "text": "Handelsregister HRB 30456",
+      "conf": 0.994,
+      "box": [
+       1609,
+       2621,
+       1958,
+       2659
+      ]
+     },
+     {
+      "text": "01067 Dresden",
+      "conf": 0.958,
+      "box": [
+       116,
+       2670,
+       301,
+       2699
+      ]
+     },
+     {
+      "text": "Web wwwbeck-jobde",
+      "conf": 1.0,
+      "box": [
+       490,
+       2665,
+       761,
+       2703
+      ]
+     },
+     {
+      "text": "Geschäftsführer: M. Peters",
+      "conf": 0.655,
+      "box": [
+       1613,
+       2657,
+       1939,
+       2688
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Bitte zahlen Sie innerhalb von 10 Tagen:",
+     "BANKVERBINDUNG",
+     "KONTO: IE18 XLDH 9763 5595 2696 69",
+     "BIC: XLDHIEEU",
+     "REFERENZNUMMER: RF25 1905 2375 4362",
+     "Bequem bezahlen per",
+     "Banking-App",
+     "Vielen Dank für Ihren Auftrag:",
+     "Beck Job AG Telefon 0222-185510 MWST-NR. (CH): CHE-493.792.796 USt-ID DE796644364",
+     "Schulstraße 75 Mail verkauf@beck-job.de Handelsregister HRB 30456",
+     "01067 Dresden Web wwwbeck-job.de Geschäftsführer: M. Peters"
+    ],
+    "words": [
+     {
+      "text": "Bitte zahlen Sie innerhalb von 10 Tagen:",
+      "conf": 0.538,
+      "box": [
+       135,
+       218,
+       761,
+       271
+      ]
+     },
+     {
+      "text": "BANKVERBINDUNG",
+      "conf": 0.952,
+      "box": [
+       136,
+       287,
+       496,
+       325
+      ]
+     },
+     {
+      "text": "KONTO: IE18 XLDH 9763 5595 2696 69",
+      "conf": 0.719,
+      "box": [
+       136,
+       337,
+       747,
+       377
+      ]
+     },
+     {
+      "text": "BIC: XLDHIEEU",
+      "conf": 0.752,
+      "box": [
+       136,
+       383,
+       391,
+       421
+      ]
+     },
+     {
+      "text": "REFERENZNUMMER: RF25 1905 2375 4362",
+      "conf": 0.473,
+      "box": [
+       136,
+       427,
+       841,
+       470
+      ]
+     },
+     {
+      "text": "Bequem bezahlen per",
+      "conf": 0.81,
+      "box": [
+       418,
+       588,
+       704,
+       626
+      ]
+     },
+     {
+      "text": "Banking-App",
+      "conf": 1.0,
+      "box": [
+       417,
+       618,
+       597,
+       666
+      ]
+     },
+     {
+      "text": "Vielen Dank für Ihren Auftrag:",
+      "conf": 0.689,
+      "box": [
+       133,
+       796,
+       613,
+       848
+      ]
+     },
+     {
+      "text": "Beck Job AG",
+      "conf": 0.696,
+      "box": [
+       123,
+       2593,
+       276,
+       2626
+      ]
+     },
+     {
+      "text": "Telefon 0222-185510",
+      "conf": 0.968,
+      "box": [
+       495,
+       2593,
+       748,
+       2624
+      ]
+     },
+     {
+      "text": "MWST-NR. (CH): CHE-493.792.796",
+      "conf": 0.805,
+      "box": [
+       997,
+       2594,
+       1435,
+       2630
+      ]
+     },
+     {
+      "text": "USt-ID DE796644364",
+      "conf": 0.829,
+      "box": [
+       1619,
+       2599,
+       1884,
+       2631
+      ]
+     },
+     {
+      "text": "Schulstraße 75",
+      "conf": 0.997,
+      "box": [
+       123,
+       2625,
+       308,
+       2656
+      ]
+     },
+     {
+      "text": "Mail verkauf@beck-job.de",
+      "conf": 0.949,
+      "box": [
+       494,
+       2623,
+       813,
+       2662
+      ]
+     },
+     {
+      "text": "Handelsregister HRB 30456",
+      "conf": 0.963,
+      "box": [
+       1618,
+       2630,
+       1965,
+       2673
+      ]
+     },
+     {
+      "text": "01067 Dresden",
+      "conf": 1.0,
+      "box": [
+       123,
+       2659,
+       308,
+       2691
+      ]
+     },
+     {
+      "text": "Web wwwbeck-job.de",
+      "conf": 0.896,
+      "box": [
+       497,
+       2658,
+       768,
+       2697
+      ]
+     },
+     {
+      "text": "Geschäftsführer: M. Peters",
+      "conf": 0.963,
+      "box": [
+       1618,
+       2665,
+       1947,
+       2701
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

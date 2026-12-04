@@ -1,0 +1,3098 @@
+{
+ "document": {
+  "id": "doc-12d37c1e7edd",
+  "file": "doc-12d37c1e7edd.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "0029/2026",
+  "issue_date": "2026-05-10",
+  "due_date": "2026-05-20",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Arnold Reviion AG",
+  "address": {
+   "street": "Oberdorfstrasse 136",
+   "postal_code": "8840",
+   "city": "Einsiedeln",
+   "country": "CH"
+  },
+  "phone": "058014 37 18",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-041.081.622",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Z",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": "1",
+   "product_code": "ARN-657",
+   "description": "Revisionshonorar 1 Pauschal eingeschränkte Revision",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "13000.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "13000.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "2",
+   "product_code": "ARN-341",
+   "description": "MWST-Abrechnung 1 Pauschal Quartal",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "665.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "665.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "3",
+   "product_code": "ARN-640",
+   "description": "Rechtsberatung Vertragsrecht A MwSt . 8 .10% MwSt . -Zusammenstellung",
+   "quantity": "32",
+   "unit": "Std",
+   "unit_price": "315.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "10080.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "23745.00",
+   "tax_amount": "1923.35"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "1923.35",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "1923.35",
+  "total_including_tax": "25668.35",
+  "amount_paid": null,
+  "amount_due": "25668.35"
+ },
+ "payment": {
+  "terms": null,
+  "iban": "CH5331441108150204528",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Arnold Reviion AG",
+  "reference": "912302904770003432684914900",
+  "additional_information": "Rechnung 0029/2026",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH5331441108150204528",
+   "creditor": {
+    "name": "Arnold Reviion AG",
+    "street": "Oberdorfstrasse",
+    "house_number": "136",
+    "postal_code": "8840",
+    "city": "Einsiedeln",
+    "country": "CH"
+   },
+   "amount": "25668.35",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "QRR",
+   "reference": "912302904770003432684914900",
+   "message": "Rechnung 0029/2026",
+   "billing_information": null
+  }
+ },
+ "related_documents": [],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T 058014 37 18",
+   "page": 1,
+   "bbox": [
+    1473,
+    394,
+    1777,
+    432
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "Lieferung Nr",
+   "page": 1,
+   "bbox": [
+    187,
+    781,
+    482,
+    831
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    190,
+    1397,
+    832,
+    1453
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir erlauben uns , Ihnen folgende Leistungen in Rechnung zu stellen:",
+   "page": 1,
+   "bbox": [
+    191,
+    1471,
+    1661,
+    1529
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Art Nr . Menge Einheit",
+   "page": 1,
+   "bbox": [
+    705,
+    1566,
+    1186,
+    1616
+   ]
+  },
+  {
+   "category": "other",
+   "text": "T 058 014 37 18",
+   "page": 1,
+   "bbox": [
+    1147,
+    2666,
+    1388,
+    2697
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Mels",
+   "page": 1,
+   "bbox": [
+    1323,
+    2696,
+    1678,
+    2732
+   ]
+  },
+  {
+   "category": "other",
+   "text": "CH53 3144 1108 1502 0452 8 zu überweisen",
+   "page": 2,
+   "bbox": [
+    211,
+    202,
+    1099,
+    245
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir danken Ihnen für Ihr Vertrauen",
+   "page": 2,
+   "bbox": [
+    209,
+    289,
+    969,
+    335
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Mels.",
+   "page": 2,
+   "bbox": [
+    1332,
+    1798,
+    1692,
+    1827
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "possible_ocr_error",
+    "message": "subtotal 1923.35 + tax 1923.35 = 3846.70, the invoice shows 25668.35 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "25668.35",
+     "3846.70"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "document",
+    "message": "the 3 line amounts add up to 23745.00, the subtotal shows 1923.35",
+    "candidates": [
+     "1923.35",
+     "23745.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    995,
+    761,
+    1439,
+    804
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.934,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    996,
+    822,
+    1027,
+    849
+   ],
+   "raw_text": "Z",
+   "normalized_value": "Z",
+   "confidence": 0.71,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    995,
+    862,
+    1263,
+    903
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    995,
+    910,
+    1284,
+    951
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    995,
+    910,
+    1284,
+    951
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    995,
+    910,
+    1284,
+    951
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.995,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    189,
+    1173,
+    722,
+    1224
+   ],
+   "raw_text": "Rechnung Nr 0029/2026",
+   "normalized_value": "0029/2026",
+   "confidence": 0.697,
+   "extraction_method": "label_value ('rechnung nr')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    191,
+    1232,
+    745,
+    1275
+   ],
+   "raw_text": "Datum 10.05.2026",
+   "normalized_value": "2026-05-10",
+   "confidence": 0.89,
+   "extraction_method": "label_value:date_dmy ('datum')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    188,
+    1284,
+    745,
+    1341
+   ],
+   "raw_text": "Fällig am 20.05.2026",
+   "normalized_value": "2026-05-20",
+   "confidence": 1.0,
+   "extraction_method": "label_value:date_dmy ('fallig am')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 6 currency marks"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    968,
+    212,
+    1396,
+    272
+   ],
+   "raw_text": "Arnold Reviion AG",
+   "normalized_value": "Arnold Reviion AG",
+   "confidence": 0.99,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    970,
+    277,
+    1353,
+    315
+   ],
+   "raw_text": "Oberdorfstrasse 136",
+   "normalized_value": "Oberdorfstrasse 136",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    970,
+    321,
+    1334,
+    361
+   ],
+   "raw_text": "CH-8840 Einsiedeln",
+   "normalized_value": "8840",
+   "confidence": 0.937,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    970,
+    321,
+    1334,
+    361
+   ],
+   "raw_text": "CH-8840 Einsiedeln",
+   "normalized_value": "Einsiedeln",
+   "confidence": 0.937,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    970,
+    321,
+    1334,
+    361
+   ],
+   "raw_text": "CH-8840 Einsiedeln",
+   "normalized_value": "CH",
+   "confidence": 0.937,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1473,
+    394,
+    1777,
+    432
+   ],
+   "raw_text": "T 058014 37 18",
+   "normalized_value": "058014 37 18",
+   "confidence": 0.95,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    797,
+    2700,
+    1285,
+    2734
+   ],
+   "raw_text": "CHE-041.081.622",
+   "normalized_value": "CHE-041.081.622",
+   "confidence": 0.923,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    213,
+    1637,
+    1999,
+    1693
+   ],
+   "raw_text": "1 Revisionshonorar ARN-657 1 Pauschal 13 000.00 A Fr. 13 000 .00",
+   "normalized_value": "13000.00",
+   "confidence": 0.689,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    213,
+    1637,
+    1999,
+    1693
+   ],
+   "raw_text": "1 Revisionshonorar ARN-657 1 Pauschal 13 000.00 A Fr. 13 000 .00",
+   "normalized_value": "13000.00",
+   "confidence": 0.689,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    213,
+    1637,
+    1999,
+    1693
+   ],
+   "raw_text": "1 Revisionshonorar ARN-657 1 Pauschal 13 000.00 A Fr. 13 000 .00",
+   "normalized_value": "Revisionshonorar 1 Pauschal eingeschränkte Revision",
+   "confidence": 0.689,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].unit_price",
+   "page": 1,
+   "bbox": [
+    210,
+    1808,
+    1999,
+    1866
+   ],
+   "raw_text": "2 MWST-Abrechnung ARN-341 1 Pauschal 665.00 A Fr. 665.00",
+   "normalized_value": "665.00",
+   "confidence": 0.997,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    210,
+    1808,
+    1999,
+    1866
+   ],
+   "raw_text": "2 MWST-Abrechnung ARN-341 1 Pauschal 665.00 A Fr. 665.00",
+   "normalized_value": "665.00",
+   "confidence": 0.997,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    210,
+    1808,
+    1999,
+    1866
+   ],
+   "raw_text": "2 MWST-Abrechnung ARN-341 1 Pauschal 665.00 A Fr. 665.00",
+   "normalized_value": "MWST-Abrechnung 1 Pauschal Quartal",
+   "confidence": 0.997,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].quantity",
+   "page": 1,
+   "bbox": [
+    212,
+    1931,
+    2001,
+    1989
+   ],
+   "raw_text": "3 Rechtsberatung ARN-640 32 Std 315.00 A Fr. 10 080 .00",
+   "normalized_value": "32",
+   "confidence": 0.655,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].unit_price",
+   "page": 1,
+   "bbox": [
+    212,
+    1931,
+    2001,
+    1989
+   ],
+   "raw_text": "3 Rechtsberatung ARN-640 32 Std 315.00 A Fr. 10 080 .00",
+   "normalized_value": "315.00",
+   "confidence": 0.655,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    212,
+    1931,
+    2001,
+    1989
+   ],
+   "raw_text": "3 Rechtsberatung ARN-640 32 Std 315.00 A Fr. 10 080 .00",
+   "normalized_value": "10080.00",
+   "confidence": 0.655,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    212,
+    1931,
+    2001,
+    1989
+   ],
+   "raw_text": "3 Rechtsberatung ARN-640 32 Std 315.00 A Fr. 10 080 .00",
+   "normalized_value": "Rechtsberatung Vertragsrecht A MwSt . 8 .10% MwSt . -Zusammenstellung",
+   "confidence": 0.655,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    309,
+    2256,
+    843,
+    2296
+   ],
+   "raw_text": "8.10% 23 745.00 1 923.35",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "23745.00",
+    "tax_amount": "1923.35"
+   },
+   "confidence": 0.94,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    211,
+    202,
+    1099,
+    245
+   ],
+   "raw_text": "CH53 3144 1108 1502 0452 8",
+   "normalized_value": "CH5331441108150204528",
+   "confidence": 0.651,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    1155,
+    2196,
+    1618,
+    2232
+   ],
+   "raw_text": "91 23029 04770 00343 26849 14900",
+   "normalized_value": "912302904770003432684914900",
+   "confidence": 0.83,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1156,
+    2031,
+    1388,
+    2060
+   ],
+   "raw_text": "Arnold Reviion AG",
+   "normalized_value": "Arnold Reviion AG",
+   "confidence": 0.945,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1154,
+    2292,
+    1430,
+    2333
+   ],
+   "raw_text": "Rechnung 0029/2026",
+   "normalized_value": "Rechnung 0029/2026",
+   "confidence": 1.0,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    41,
+    2618,
+    902,
+    2651
+   ],
+   "raw_text": "CHF 25 668.35 CHF 25 668.35",
+   "normalized_value": "25668.35",
+   "confidence": 0.756,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    655,
+    2046,
+    1108,
+    2499
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH5331441108150204528",
+    "amount": "25668.35",
+    "currency": "CHF",
+    "reference": "912302904770003432684914900"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    217,
+    2204,
+    843,
+    2294
+   ],
+   "raw_text": "Steuersatz Nettobetrag 1 923.35",
+   "normalized_value": "1923.35",
+   "confidence": 0.745,
+   "extraction_method": "label_value ('nettobetrag')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    688,
+    2204,
+    843,
+    2294
+   ],
+   "raw_text": "MwSt . 1 923.35",
+   "normalized_value": "1923.35",
+   "confidence": 0.493,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    221,
+    2482,
+    1828,
+    2539
+   ],
+   "raw_text": "Total Fr. 25 668.35",
+   "normalized_value": "25668.35",
+   "confidence": 0.617,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "25668.35",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-12d37c1e7edd.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 38
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 24
+   }
+  ],
+  "unassigned_segments": 51
+ },
+ "raw_ocr": {
+  "id": "doc-12d37c1e7edd",
+  "file": "doc-12d37c1e7edd.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Arnold Reviion AG",
+     "Oberdorfstrasse 136",
+     "CH-8840 Einsiedeln",
+     "T 058014 37 18",
+     "E officedarnold-reviion.ch",
+     "W WwW .arnold-reviion.ch",
+     "01.04.2026 Arnold Reviion AG Oberdorfstrasse 136 8840",
+     "Abrechnungsperiode Einsiedeln",
+     "30.04.2026",
+     "Lieferung Nr LS-244294 Elsinore Research AG",
+     "Z Hd Kreditorenbuchhaltung",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Rechnung",
+     "Rechnung Nr 0029/2026",
+     "Datum 10.05.2026",
+     "Fällig am 20.05.2026",
+     "Sehr geehrte Damen und Herren",
+     "Wir erlauben uns , Ihnen folgende Leistungen in Rechnung zu stellen:",
+     "Pos Beschreibung Art Nr . Menge Einheit Ansatz Steuersatz Summe",
+     "1 Revisionshonorar ARN-657 1 Pauschal 13 000.00 A Fr. 13 000 .00",
+     "eingeschränkte",
+     "Revision",
+     "2 MWST-Abrechnung ARN-341 1 Pauschal 665.00 A Fr. 665.00",
+     "Quartal",
+     "3 Rechtsberatung ARN-640 32 Std 315.00 A Fr. 10 080 .00",
+     "Vertragsrecht",
+     "A MwSt . 8 .10%",
+     "MwSt . -Zusammenstellung",
+     "Steuersatz Nettobetrag MwSt .",
+     "8.10% 23 745.00 1 923.35",
+     "Total netto 23 745.00",
+     "MwSt 1 923.35",
+     "Total Fr. 25 668.35",
+     "Arnold Reviion AG Oberdorfstrasse 136 8840 Einsiedeln T 058 014 37 18 E officedarnold-reviion.ch",
+     "W WWW arnold-reviion.ch MWST-Nr . CHE-041.081.622 MWST Gerichtsstand ist Mels"
+    ],
+    "words": [
+     {
+      "text": "Arnold Reviion AG",
+      "conf": 0.99,
+      "box": [
+       968,
+       212,
+       1396,
+       272
+      ]
+     },
+     {
+      "text": "Oberdorfstrasse",
+      "conf": 1.0,
+      "box": [
+       970,
+       277,
+       1273,
+       315
+      ]
+     },
+     {
+      "text": "136",
+      "conf": 1.0,
+      "box": [
+       1285,
+       277,
+       1353,
+       313
+      ]
+     },
+     {
+      "text": "CH-8840 Einsiedeln",
+      "conf": 0.937,
+      "box": [
+       970,
+       321,
+       1334,
+       361
+      ]
+     },
+     {
+      "text": "T",
+      "conf": 0.95,
+      "box": [
+       1473,
+       397,
+       1500,
+       426
+      ]
+     },
+     {
+      "text": "058014",
+      "conf": 1.0,
+      "box": [
+       1511,
+       394,
+       1659,
+       432
+      ]
+     },
+     {
+      "text": "37",
+      "conf": 1.0,
+      "box": [
+       1669,
+       394,
+       1716,
+       430
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       1728,
+       394,
+       1777,
+       430
+      ]
+     },
+     {
+      "text": "E officedarnold-reviion.ch",
+      "conf": 0.931,
+      "box": [
+       1257,
+       435,
+       1777,
+       479
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.992,
+      "box": [
+       1316,
+       486,
+       1342,
+       518
+      ]
+     },
+     {
+      "text": "WwW .arnold-reviion.ch",
+      "conf": 0.73,
+      "box": [
+       1353,
+       481,
+       1777,
+       521
+      ]
+     },
+     {
+      "text": "Arnold Reviion",
+      "conf": 0.825,
+      "box": [
+       993,
+       665,
+       1212,
+       694
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.987,
+      "box": [
+       1222,
+       665,
+       1260,
+       694
+      ]
+     },
+     {
+      "text": "Oberdorfstrasse",
+      "conf": 0.998,
+      "box": [
+       1297,
+       662,
+       1534,
+       691
+      ]
+     },
+     {
+      "text": "136",
+      "conf": 0.997,
+      "box": [
+       1544,
+       662,
+       1596,
+       691
+      ]
+     },
+     {
+      "text": "8840",
+      "conf": 0.802,
+      "box": [
+       1635,
+       662,
+       1703,
+       689
+      ]
+     },
+     {
+      "text": "01.04.2026",
+      "conf": 0.603,
+      "box": [
+       657,
+       675,
+       884,
+       715
+      ]
+     },
+     {
+      "text": "Abrechnungsperiode",
+      "conf": 1.0,
+      "box": [
+       185,
+       698,
+       625,
+       753
+      ]
+     },
+     {
+      "text": "Einsiedeln",
+      "conf": 0.993,
+      "box": [
+       993,
+       699,
+       1153,
+       730
+      ]
+     },
+     {
+      "text": "30.04.2026",
+      "conf": 0.999,
+      "box": [
+       659,
+       725,
+       884,
+       765
+      ]
+     },
+     {
+      "text": "Elsinore Research",
+      "conf": 1.0,
+      "box": [
+       995,
+       761,
+       1374,
+       804
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.934,
+      "box": [
+       1385,
+       762,
+       1439,
+       800
+      ]
+     },
+     {
+      "text": "Lieferung",
+      "conf": 1.0,
+      "box": [
+       187,
+       781,
+       411,
+       831
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 0.999,
+      "box": [
+       426,
+       787,
+       482,
+       823
+      ]
+     },
+     {
+      "text": "LS-244294",
+      "conf": 0.998,
+      "box": [
+       659,
+       782,
+       861,
+       823
+      ]
+     },
+     {
+      "text": "Z",
+      "conf": 0.71,
+      "box": [
+       996,
+       822,
+       1027,
+       849
+      ]
+     },
+     {
+      "text": "Hd",
+      "conf": 1.0,
+      "box": [
+       1059,
+       812,
+       1115,
+       852
+      ]
+     },
+     {
+      "text": "Kreditorenbuchhaltung",
+      "conf": 1.0,
+      "box": [
+       1147,
+       805,
+       1616,
+       856
+      ]
+     },
+     {
+      "text": "Austrasse",
+      "conf": 0.999,
+      "box": [
+       995,
+       865,
+       1200,
+       903
+      ]
+     },
+     {
+      "text": "39",
+      "conf": 1.0,
+      "box": [
+       1214,
+       862,
+       1263,
+       900
+      ]
+     },
+     {
+      "text": "CH-4052",
+      "conf": 0.995,
+      "box": [
+       995,
+       913,
+       1154,
+       951
+      ]
+     },
+     {
+      "text": "Basel",
+      "conf": 1.0,
+      "box": [
+       1171,
+       910,
+       1284,
+       951
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       187,
+       1051,
+       509,
+       1132
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       189,
+       1174,
+       390,
+       1224
+      ]
+     },
+     {
+      "text": "Nr",
+      "conf": 0.999,
+      "box": [
+       405,
+       1178,
+       462,
+       1216
+      ]
+     },
+     {
+      "text": "0029/2026",
+      "conf": 0.697,
+      "box": [
+       517,
+       1173,
+       722,
+       1216
+      ]
+     },
+     {
+      "text": "Datum",
+      "conf": 0.89,
+      "box": [
+       191,
+       1237,
+       318,
+       1275
+      ]
+     },
+     {
+      "text": "10.05.2026",
+      "conf": 0.909,
+      "box": [
+       517,
+       1232,
+       745,
+       1273
+      ]
+     },
+     {
+      "text": "Fällig",
+      "conf": 1.0,
+      "box": [
+       188,
+       1284,
+       344,
+       1341
+      ]
+     },
+     {
+      "text": "am",
+      "conf": 1.0,
+      "box": [
+       360,
+       1296,
+       414,
+       1332
+      ]
+     },
+     {
+      "text": "20.05.2026",
+      "conf": 1.0,
+      "box": [
+       517,
+       1289,
+       745,
+       1330
+      ]
+     },
+     {
+      "text": "Sehr geehrte",
+      "conf": 0.794,
+      "box": [
+       190,
+       1397,
+       464,
+       1453
+      ]
+     },
+     {
+      "text": "Damen und",
+      "conf": 0.841,
+      "box": [
+       476,
+       1398,
+       680,
+       1443
+      ]
+     },
+     {
+      "text": "Herren",
+      "conf": 1.0,
+      "box": [
+       693,
+       1401,
+       832,
+       1439
+      ]
+     },
+     {
+      "text": "Wir",
+      "conf": 1.0,
+      "box": [
+       191,
+       1481,
+       265,
+       1522
+      ]
+     },
+     {
+      "text": "erlauben",
+      "conf": 1.0,
+      "box": [
+       280,
+       1481,
+       462,
+       1522
+      ]
+     },
+     {
+      "text": "uns ,",
+      "conf": 0.845,
+      "box": [
+       476,
+       1486,
+       564,
+       1524
+      ]
+     },
+     {
+      "text": "Ihnen folgende Leistungen",
+      "conf": 0.999,
+      "box": [
+       585,
+       1474,
+       1142,
+       1529
+      ]
+     },
+     {
+      "text": "in Rechnung",
+      "conf": 1.0,
+      "box": [
+       1156,
+       1471,
+       1405,
+       1521
+      ]
+     },
+     {
+      "text": "zu",
+      "conf": 0.543,
+      "box": [
+       1417,
+       1479,
+       1469,
+       1515
+      ]
+     },
+     {
+      "text": "stellen:",
+      "conf": 1.0,
+      "box": [
+       1484,
+       1472,
+       1661,
+       1512
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 1.0,
+      "box": [
+       209,
+       1577,
+       283,
+       1615
+      ]
+     },
+     {
+      "text": "Beschreibung",
+      "conf": 1.0,
+      "box": [
+       322,
+       1570,
+       596,
+       1619
+      ]
+     },
+     {
+      "text": "Art",
+      "conf": 0.687,
+      "box": [
+       705,
+       1575,
+       779,
+       1611
+      ]
+     },
+     {
+      "text": "Nr .",
+      "conf": 0.563,
+      "box": [
+       792,
+       1574,
+       856,
+       1607
+      ]
+     },
+     {
+      "text": "Menge",
+      "conf": 1.0,
+      "box": [
+       884,
+       1572,
+       1004,
+       1616
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1024,
+       1566,
+       1186,
+       1608
+      ]
+     },
+     {
+      "text": "Ansatz",
+      "conf": 1.0,
+      "box": [
+       1296,
+       1568,
+       1435,
+       1606
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 1.0,
+      "box": [
+       1456,
+       1566,
+       1682,
+       1606
+      ]
+     },
+     {
+      "text": "Summe",
+      "conf": 1.0,
+      "box": [
+       1879,
+       1564,
+       1997,
+       1602
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       213,
+       1659,
+       231,
+       1684
+      ]
+     },
+     {
+      "text": "Revisionshonorar",
+      "conf": 1.0,
+      "box": [
+       324,
+       1642,
+       685,
+       1693
+      ]
+     },
+     {
+      "text": "ARN-657",
+      "conf": 0.999,
+      "box": [
+       705,
+       1646,
+       864,
+       1686
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.997,
+      "box": [
+       975,
+       1649,
+       1000,
+       1681
+      ]
+     },
+     {
+      "text": "Pauschal",
+      "conf": 1.0,
+      "box": [
+       1027,
+       1644,
+       1206,
+       1684
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 1.0,
+      "box": [
+       1230,
+       1644,
+       1282,
+       1682
+      ]
+     },
+     {
+      "text": "000.00",
+      "conf": 0.999,
+      "box": [
+       1296,
+       1641,
+       1435,
+       1682
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.998,
+      "box": [
+       1654,
+       1642,
+       1681,
+       1674
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.999,
+      "box": [
+       1703,
+       1639,
+       1775,
+       1680
+      ]
+     },
+     {
+      "text": "13",
+      "conf": 0.689,
+      "box": [
+       1794,
+       1639,
+       1844,
+       1677
+      ]
+     },
+     {
+      "text": "000 .00",
+      "conf": 0.85,
+      "box": [
+       1858,
+       1637,
+       1999,
+       1677
+      ]
+     },
+     {
+      "text": "eingeschränkte",
+      "conf": 1.0,
+      "box": [
+       324,
+       1694,
+       641,
+       1748
+      ]
+     },
+     {
+      "text": "Revision",
+      "conf": 1.0,
+      "box": [
+       325,
+       1746,
+       510,
+       1789
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       210,
+       1825,
+       235,
+       1856
+      ]
+     },
+     {
+      "text": "MWST-Abrechnung",
+      "conf": 1.0,
+      "box": [
+       324,
+       1815,
+       664,
+       1866
+      ]
+     },
+     {
+      "text": "ARN-341",
+      "conf": 1.0,
+      "box": [
+       707,
+       1817,
+       866,
+       1857
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       977,
+       1820,
+       1002,
+       1852
+      ]
+     },
+     {
+      "text": "Pauschal",
+      "conf": 1.0,
+      "box": [
+       1029,
+       1815,
+       1209,
+       1855
+      ]
+     },
+     {
+      "text": "665.00",
+      "conf": 1.0,
+      "box": [
+       1299,
+       1813,
+       1437,
+       1853
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.997,
+      "box": [
+       1656,
+       1814,
+       1681,
+       1845
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.997,
+      "box": [
+       1774,
+       1810,
+       1839,
+       1846
+      ]
+     },
+     {
+      "text": "665.00",
+      "conf": 0.998,
+      "box": [
+       1861,
+       1808,
+       1999,
+       1848
+      ]
+     },
+     {
+      "text": "Quartal",
+      "conf": 1.0,
+      "box": [
+       325,
+       1869,
+       485,
+       1913
+      ]
+     },
+     {
+      "text": "3",
+      "conf": 1.0,
+      "box": [
+       212,
+       1946,
+       237,
+       1980
+      ]
+     },
+     {
+      "text": "Rechtsberatung",
+      "conf": 1.0,
+      "box": [
+       326,
+       1938,
+       644,
+       1989
+      ]
+     },
+     {
+      "text": "ARN-640",
+      "conf": 0.958,
+      "box": [
+       707,
+       1941,
+       868,
+       1978
+      ]
+     },
+     {
+      "text": "32",
+      "conf": 1.0,
+      "box": [
+       956,
+       1941,
+       1005,
+       1978
+      ]
+     },
+     {
+      "text": "Std",
+      "conf": 1.0,
+      "box": [
+       1029,
+       1938,
+       1108,
+       1978
+      ]
+     },
+     {
+      "text": "315.00",
+      "conf": 0.999,
+      "box": [
+       1299,
+       1936,
+       1437,
+       1976
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.997,
+      "box": [
+       1656,
+       1937,
+       1683,
+       1968
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.956,
+      "box": [
+       1708,
+       1935,
+       1774,
+       1968
+      ]
+     },
+     {
+      "text": "10",
+      "conf": 1.0,
+      "box": [
+       1797,
+       1934,
+       1846,
+       1972
+      ]
+     },
+     {
+      "text": "080 .00",
+      "conf": 0.655,
+      "box": [
+       1861,
+       1931,
+       2001,
+       1972
+      ]
+     },
+     {
+      "text": "Vertragsrecht",
+      "conf": 1.0,
+      "box": [
+       326,
+       1989,
+       621,
+       2040
+      ]
+     },
+     {
+      "text": "A",
+      "conf": 0.996,
+      "box": [
+       196,
+       2085,
+       221,
+       2112
+      ]
+     },
+     {
+      "text": "MwSt .",
+      "conf": 0.645,
+      "box": [
+       265,
+       2083,
+       356,
+       2112
+      ]
+     },
+     {
+      "text": "8 .10%",
+      "conf": 0.832,
+      "box": [
+       372,
+       2083,
+       468,
+       2115
+      ]
+     },
+     {
+      "text": "MwSt . -Zusammenstellung",
+      "conf": 0.795,
+      "box": [
+       195,
+       2146,
+       651,
+       2186
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 1.0,
+      "box": [
+       217,
+       2209,
+       408,
+       2240
+      ]
+     },
+     {
+      "text": "Nettobetrag",
+      "conf": 0.745,
+      "box": [
+       442,
+       2204,
+       656,
+       2246
+      ]
+     },
+     {
+      "text": "MwSt .",
+      "conf": 0.493,
+      "box": [
+       742,
+       2204,
+       835,
+       2236
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.94,
+      "box": [
+       309,
+       2260,
+       414,
+       2296
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 1.0,
+      "box": [
+       480,
+       2261,
+       525,
+       2293
+      ]
+     },
+     {
+      "text": "745.00",
+      "conf": 1.0,
+      "box": [
+       536,
+       2258,
+       656,
+       2294
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       688,
+       2260,
+       709,
+       2287
+      ]
+     },
+     {
+      "text": "923.35",
+      "conf": 1.0,
+      "box": [
+       723,
+       2256,
+       843,
+       2294
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 0.999,
+      "box": [
+       220,
+       2349,
+       336,
+       2390
+      ]
+     },
+     {
+      "text": "netto",
+      "conf": 1.0,
+      "box": [
+       353,
+       2352,
+       471,
+       2390
+      ]
+     },
+     {
+      "text": "23",
+      "conf": 1.0,
+      "box": [
+       1623,
+       2340,
+       1675,
+       2378
+      ]
+     },
+     {
+      "text": "745.00",
+      "conf": 0.999,
+      "box": [
+       1689,
+       2340,
+       1828,
+       2378
+      ]
+     },
+     {
+      "text": "MwSt",
+      "conf": 1.0,
+      "box": [
+       223,
+       2416,
+       320,
+       2456
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1647,
+       2410,
+       1671,
+       2439
+      ]
+     },
+     {
+      "text": "923.35",
+      "conf": 1.0,
+      "box": [
+       1689,
+       2404,
+       1828,
+       2444
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       221,
+       2489,
+       354,
+       2539
+      ]
+     },
+     {
+      "text": "Fr.",
+      "conf": 0.988,
+      "box": [
+       1504,
+       2484,
+       1579,
+       2524
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       1600,
+       2482,
+       1659,
+       2524
+      ]
+     },
+     {
+      "text": "668.35",
+      "conf": 0.617,
+      "box": [
+       1673,
+       2482,
+       1828,
+       2524
+      ]
+     },
+     {
+      "text": "Arnold",
+      "conf": 1.0,
+      "box": [
+       210,
+       2673,
+       310,
+       2704
+      ]
+     },
+     {
+      "text": "Reviion",
+      "conf": 1.0,
+      "box": [
+       320,
+       2673,
+       436,
+       2702
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.955,
+      "box": [
+       445,
+       2673,
+       481,
+       2702
+      ]
+     },
+     {
+      "text": "Oberdorfstrasse",
+      "conf": 1.0,
+      "box": [
+       523,
+       2670,
+       762,
+       2702
+      ]
+     },
+     {
+      "text": "136",
+      "conf": 0.939,
+      "box": [
+       772,
+       2670,
+       826,
+       2699
+      ]
+     },
+     {
+      "text": "8840 Einsiedeln",
+      "conf": 0.902,
+      "box": [
+       865,
+       2665,
+       1108,
+       2701
+      ]
+     },
+     {
+      "text": "T 058",
+      "conf": 0.565,
+      "box": [
+       1147,
+       2668,
+       1233,
+       2697
+      ]
+     },
+     {
+      "text": "014",
+      "conf": 1.0,
+      "box": [
+       1242,
+       2668,
+       1292,
+       2695
+      ]
+     },
+     {
+      "text": "37",
+      "conf": 1.0,
+      "box": [
+       1304,
+       2668,
+       1340,
+       2695
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       1350,
+       2666,
+       1388,
+       2695
+      ]
+     },
+     {
+      "text": "E officedarnold-reviion.ch",
+      "conf": 0.935,
+      "box": [
+       1427,
+       2660,
+       1841,
+       2696
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.962,
+      "box": [
+       390,
+       2709,
+       415,
+       2736
+      ]
+     },
+     {
+      "text": "WWW",
+      "conf": 0.985,
+      "box": [
+       422,
+       2711,
+       477,
+       2736
+      ]
+     },
+     {
+      "text": "arnold-reviion.ch",
+      "conf": 0.999,
+      "box": [
+       483,
+       2702,
+       756,
+       2740
+      ]
+     },
+     {
+      "text": "MWST-Nr .",
+      "conf": 0.991,
+      "box": [
+       797,
+       2704,
+       938,
+       2734
+      ]
+     },
+     {
+      "text": "CHE-041.081.622",
+      "conf": 0.999,
+      "box": [
+       966,
+       2702,
+       1205,
+       2731
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.923,
+      "box": [
+       1215,
+       2700,
+       1285,
+       2729
+      ]
+     },
+     {
+      "text": "Gerichtsstand",
+      "conf": 1.0,
+      "box": [
+       1323,
+       2696,
+       1536,
+       2732
+      ]
+     },
+     {
+      "text": "ist",
+      "conf": 1.0,
+      "box": [
+       1546,
+       2698,
+       1596,
+       2727
+      ]
+     },
+     {
+      "text": "Mels",
+      "conf": 1.0,
+      "box": [
+       1606,
+       2698,
+       1678,
+       2727
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Wir bitten Sie, den Betrag von Fr 25 668.35 bis 20.05.2026 auf",
+     "CH53 3144 1108 1502 0452 8 zu überweisen",
+     "Wir danken Ihnen für Ihr Vertrauen",
+     "Arnold Reviion AG Oberdorfstrasse 136 8840 Einsiedeln T 058 014 37 18 E officearnold-reviion.ch",
+     "W WWW .arnold-reviion.ch MWST-Nr CHE-041.081.622 MWST Gerichtsstand ist Mels.",
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "CH53 3144 1108 1502 0452 8",
+     "Konto / Zahlbar an",
+     "CH53 3144 1108 1502 0452 8 Arnold Reviion AG",
+     "Arnold Reviion AG Oberdorfstrasse 136",
+     "Oberdorfstrasse 136 CH-8840 Einsiedeln",
+     "CH-8840 Einsiedeln",
+     "Referenz",
+     "Referenz 91 23029 04770 00343 26849 14900",
+     "91 23029 04770 00343 26849 14900",
+     "Zahlbar durch Zusätzliche Informationen",
+     "Elsinore Research AG Rechnung 0029/2026",
+     "Austrasse 39",
+     "CH-4052 Basel Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Währung Betrag Währung Betrag",
+     "CHF 25 668.35 CHF 25 668.35",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Wir bitten Sie,",
+      "conf": 0.9,
+      "box": [
+       208,
+       148,
+       545,
+       201
+      ]
+     },
+     {
+      "text": "den Betrag",
+      "conf": 0.987,
+      "box": [
+       560,
+       151,
+       791,
+       204
+      ]
+     },
+     {
+      "text": "von",
+      "conf": 1.0,
+      "box": [
+       804,
+       162,
+       874,
+       193
+      ]
+     },
+     {
+      "text": "Fr",
+      "conf": 1.0,
+      "box": [
+       890,
+       156,
+       946,
+       194
+      ]
+     },
+     {
+      "text": "25",
+      "conf": 1.0,
+      "box": [
+       976,
+       156,
+       1028,
+       194
+      ]
+     },
+     {
+      "text": "668.35",
+      "conf": 0.87,
+      "box": [
+       1043,
+       156,
+       1181,
+       197
+      ]
+     },
+     {
+      "text": "bis",
+      "conf": 1.0,
+      "box": [
+       1196,
+       154,
+       1268,
+       197
+      ]
+     },
+     {
+      "text": "20.05.2026",
+      "conf": 0.776,
+      "box": [
+       1283,
+       156,
+       1510,
+       197
+      ]
+     },
+     {
+      "text": "auf",
+      "conf": 1.0,
+      "box": [
+       1522,
+       156,
+       1597,
+       197
+      ]
+     },
+     {
+      "text": "CH53",
+      "conf": 0.764,
+      "box": [
+       211,
+       202,
+       306,
+       242
+      ]
+     },
+     {
+      "text": "3144",
+      "conf": 1.0,
+      "box": [
+       321,
+       202,
+       416,
+       242
+      ]
+     },
+     {
+      "text": "1108",
+      "conf": 1.0,
+      "box": [
+       431,
+       202,
+       526,
+       242
+      ]
+     },
+     {
+      "text": "1502",
+      "conf": 1.0,
+      "box": [
+       540,
+       204,
+       633,
+       242
+      ]
+     },
+     {
+      "text": "0452",
+      "conf": 1.0,
+      "box": [
+       648,
+       204,
+       743,
+       242
+      ]
+     },
+     {
+      "text": "8",
+      "conf": 1.0,
+      "box": [
+       758,
+       205,
+       785,
+       239
+      ]
+     },
+     {
+      "text": "zu",
+      "conf": 0.651,
+      "box": [
+       803,
+       209,
+       852,
+       245
+      ]
+     },
+     {
+      "text": "überweisen",
+      "conf": 1.0,
+      "box": [
+       867,
+       202,
+       1099,
+       245
+      ]
+     },
+     {
+      "text": "Wir",
+      "conf": 1.0,
+      "box": [
+       209,
+       289,
+       283,
+       331
+      ]
+     },
+     {
+      "text": "danken",
+      "conf": 1.0,
+      "box": [
+       298,
+       291,
+       437,
+       331
+      ]
+     },
+     {
+      "text": "Ihnen",
+      "conf": 1.0,
+      "box": [
+       451,
+       291,
+       569,
+       331
+      ]
+     },
+     {
+      "text": "für",
+      "conf": 1.0,
+      "box": [
+       584,
+       291,
+       656,
+       331
+      ]
+     },
+     {
+      "text": "Ihr",
+      "conf": 1.0,
+      "box": [
+       670,
+       293,
+       743,
+       331
+      ]
+     },
+     {
+      "text": "Vertrauen",
+      "conf": 1.0,
+      "box": [
+       757,
+       292,
+       969,
+       335
+      ]
+     },
+     {
+      "text": "Arnold",
+      "conf": 1.0,
+      "box": [
+       217,
+       1761,
+       317,
+       1790
+      ]
+     },
+     {
+      "text": "Reviion",
+      "conf": 0.695,
+      "box": [
+       326,
+       1761,
+       440,
+       1790
+      ]
+     },
+     {
+      "text": "AG",
+      "conf": 0.982,
+      "box": [
+       450,
+       1763,
+       488,
+       1790
+      ]
+     },
+     {
+      "text": "Oberdorfstrasse",
+      "conf": 0.991,
+      "box": [
+       527,
+       1761,
+       769,
+       1792
+      ]
+     },
+     {
+      "text": "136",
+      "conf": 1.0,
+      "box": [
+       779,
+       1763,
+       831,
+       1792
+      ]
+     },
+     {
+      "text": "8840",
+      "conf": 1.0,
+      "box": [
+       870,
+       1763,
+       940,
+       1792
+      ]
+     },
+     {
+      "text": "Einsiedeln",
+      "conf": 0.978,
+      "box": [
+       950,
+       1763,
+       1112,
+       1792
+      ]
+     },
+     {
+      "text": "T",
+      "conf": 0.933,
+      "box": [
+       1157,
+       1769,
+       1175,
+       1791
+      ]
+     },
+     {
+      "text": "058",
+      "conf": 1.0,
+      "box": [
+       1185,
+       1763,
+       1237,
+       1792
+      ]
+     },
+     {
+      "text": "014",
+      "conf": 1.0,
+      "box": [
+       1247,
+       1766,
+       1299,
+       1792
+      ]
+     },
+     {
+      "text": "37",
+      "conf": 0.893,
+      "box": [
+       1309,
+       1766,
+       1345,
+       1792
+      ]
+     },
+     {
+      "text": "18",
+      "conf": 1.0,
+      "box": [
+       1357,
+       1766,
+       1395,
+       1792
+      ]
+     },
+     {
+      "text": "E",
+      "conf": 0.996,
+      "box": [
+       1438,
+       1769,
+       1456,
+       1791
+      ]
+     },
+     {
+      "text": "officearnold-reviion.ch",
+      "conf": 0.959,
+      "box": [
+       1463,
+       1762,
+       1848,
+       1798
+      ]
+     },
+     {
+      "text": "W",
+      "conf": 0.975,
+      "box": [
+       395,
+       1798,
+       420,
+       1824
+      ]
+     },
+     {
+      "text": "WWW .arnold-reviion.ch",
+      "conf": 0.616,
+      "box": [
+       427,
+       1795,
+       762,
+       1824
+      ]
+     },
+     {
+      "text": "MWST-Nr",
+      "conf": 0.986,
+      "box": [
+       801,
+       1794,
+       932,
+       1827
+      ]
+     },
+     {
+      "text": "CHE-041.081.622",
+      "conf": 0.998,
+      "box": [
+       971,
+       1798,
+       1212,
+       1827
+      ]
+     },
+     {
+      "text": "MWST",
+      "conf": 0.944,
+      "box": [
+       1222,
+       1798,
+       1290,
+       1827
+      ]
+     },
+     {
+      "text": "Gerichtsstand",
+      "conf": 0.992,
+      "box": [
+       1332,
+       1798,
+       1539,
+       1827
+      ]
+     },
+     {
+      "text": "ist",
+      "conf": 1.0,
+      "box": [
+       1551,
+       1798,
+       1603,
+       1827
+      ]
+     },
+     {
+      "text": "Mels.",
+      "conf": 0.998,
+      "box": [
+       1613,
+       1798,
+       1692,
+       1827
+      ]
+     },
+     {
+      "text": "Empfangsschein",
+      "conf": 0.987,
+      "box": [
+       44,
+       1954,
+       320,
+       1997
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       652,
+       1956,
+       779,
+       1992
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.973,
+      "box": [
+       1156,
+       1964,
+       1381,
+       1991
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.989,
+      "box": [
+       43,
+       2012,
+       244,
+       2037
+      ]
+     },
+     {
+      "text": "CH53 3144 1108 1502 0452 8",
+      "conf": 0.465,
+      "box": [
+       1156,
+       1996,
+       1534,
+       2028
+      ]
+     },
+     {
+      "text": "CH53 3144 1108 1502 0452 8",
+      "conf": 0.577,
+      "box": [
+       42,
+       2041,
+       423,
+       2077
+      ]
+     },
+     {
+      "text": "Arnold Reviion AG",
+      "conf": 0.945,
+      "box": [
+       1156,
+       2031,
+       1388,
+       2060
+      ]
+     },
+     {
+      "text": "Arnold Reviion AG",
+      "conf": 0.891,
+      "box": [
+       45,
+       2076,
+       276,
+       2105
+      ]
+     },
+     {
+      "text": "Oberdorfstrasse 136",
+      "conf": 0.902,
+      "box": [
+       1156,
+       2065,
+       1416,
+       2096
+      ]
+     },
+     {
+      "text": "Oberdorfstrasse 136",
+      "conf": 1.0,
+      "box": [
+       43,
+       2111,
+       303,
+       2142
+      ]
+     },
+     {
+      "text": "CH-8840 Einsiedeln",
+      "conf": 0.836,
+      "box": [
+       1155,
+       2098,
+       1412,
+       2134
+      ]
+     },
+     {
+      "text": "CH-8840 Einsiedeln",
+      "conf": 0.887,
+      "box": [
+       43,
+       2145,
+       296,
+       2176
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       1156,
+       2165,
+       1267,
+       2192
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 0.999,
+      "box": [
+       43,
+       2195,
+       143,
+       2220
+      ]
+     },
+     {
+      "text": "91 23029 04770 00343 26849 14900",
+      "conf": 0.83,
+      "box": [
+       1155,
+       2196,
+       1618,
+       2232
+      ]
+     },
+     {
+      "text": "91 23029 04770 00343 26849 14900",
+      "conf": 0.68,
+      "box": [
+       42,
+       2221,
+       507,
+       2257
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.795,
+      "box": [
+       41,
+       2273,
+       198,
+       2300
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.864,
+      "box": [
+       1156,
+       2264,
+       1470,
+       2293
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.86,
+      "box": [
+       43,
+       2302,
+       324,
+       2334
+      ]
+     },
+     {
+      "text": "Rechnung 0029/2026",
+      "conf": 1.0,
+      "box": [
+       1154,
+       2292,
+       1430,
+       2333
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.748,
+      "box": [
+       43,
+       2339,
+       212,
+       2368
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.794,
+      "box": [
+       42,
+       2370,
+       238,
+       2406
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.988,
+      "box": [
+       1153,
+       2362,
+       1329,
+       2391
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.953,
+      "box": [
+       1155,
+       2393,
+       1437,
+       2429
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1156,
+       2430,
+       1324,
+       2459
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 1.0,
+      "box": [
+       1155,
+       2461,
+       1350,
+       2497
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 1.0,
+      "box": [
+       39,
+       2568,
+       148,
+       2605
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       158,
+       2571,
+       238,
+       2604
+      ]
+     },
+     {
+      "text": "Währung Betrag",
+      "conf": 0.996,
+      "box": [
+       651,
+       2568,
+       858,
+       2608
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       41,
+       2618,
+       104,
+       2647
+      ]
+     },
+     {
+      "text": "25 668.35",
+      "conf": 0.756,
+      "box": [
+       160,
+       2618,
+       292,
+       2649
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       653,
+       2620,
+       714,
+       2649
+      ]
+     },
+     {
+      "text": "25 668.35",
+      "conf": 0.911,
+      "box": [
+       770,
+       2620,
+       902,
+       2651
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 0.884,
+      "box": [
+       395,
+       2711,
+       561,
+       2738
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

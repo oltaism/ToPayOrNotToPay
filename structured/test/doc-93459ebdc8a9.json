@@ -1,0 +1,1691 @@
+{
+ "document": {
+  "id": "doc-93459ebdc8a9",
+  "file": "doc-93459ebdc8a9.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "de",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2067,
+     "height": 2923,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00013",
+  "issue_date": null,
+  "due_date": "2025-11-22",
+  "order_date": null,
+  "delivery_date": null,
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": "Pos"
+ },
+ "supplier": {
+  "name": "Horatio Revision AG",
+  "address": {
+   "street": "Industriering 120",
+   "postal_code": "5600",
+   "city": "Lenzburg",
+   "country": "CH"
+  },
+  "phone": "+41 (0)90 438 42 66",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-178.399.763",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "ZH Finanzabteilung",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": "CHE-030.006.295",
+  "customer_id": null
+ },
+ "line_items": [],
+ "tax_summary": [],
+ "totals": {
+  "subtotal_excluding_tax": "15600.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "30006.295",
+  "total_including_tax": "16863.60",
+  "amount_paid": null,
+  "amount_due": "16863.60"
+ },
+ "payment": {
+  "terms": "Zahlbar innert 60 Tagen netto.",
+  "iban": "CH1317798470125709604",
+  "bic": null,
+  "bank_name": null,
+  "payee": "Horatio Revision AG",
+  "reference": "RF10227487176323",
+  "additional_information": "Rechnung 00013",
+  "qr_payload": {
+   "version": "0200",
+   "iban": "CH1317798470125709604",
+   "creditor": {
+    "name": "Horatio Revision AG",
+    "street": "Industriering",
+    "house_number": "120",
+    "postal_code": "5600",
+    "city": "Lenzburg",
+    "country": "CH"
+   },
+   "amount": "16863.60",
+   "currency": "CHF",
+   "debtor": {
+    "name": "Elsinore Research AG",
+    "street": "Austrasse",
+    "house_number": "39",
+    "postal_code": "4052",
+    "city": "Basel",
+    "country": "CH"
+   },
+   "reference_type": "SCOR",
+   "reference": "RF10227487176323",
+   "message": "Rechnung 00013",
+   "billing_information": null
+  }
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "LS-479718",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "Tel +41 (0)90 438 42 66 Mail rechnungen@horatio-revision ch www horatio-revision ch",
+   "page": 1,
+   "bbox": [
+    262,
+    368,
+    1424,
+    411
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Horatio Revision AG - Industriering 120 5600 Lenzburg",
+   "page": 1,
+   "bbox": [
+    260,
+    525,
+    811,
+    559
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Sehr geehrte Damen und Herren",
+   "page": 1,
+   "bbox": [
+    255,
+    1196,
+    718,
+    1234
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Wir erlauben uns; Ihnen folgende Leistungen in Rechnung zu stellen:",
+   "page": 1,
+   "bbox": [
+    254,
+    1263,
+    1226,
+    1315
+   ]
+  },
+  {
+   "category": "payment_instruction",
+   "text": "Zahlbar innert 60 Tagen netto.",
+   "page": 1,
+   "bbox": [
+    245,
+    1986,
+    679,
+    2030
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Tel +41 (0)90 438 42 66",
+   "page": 1,
+   "bbox": [
+    562,
+    2657,
+    856,
+    2690
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "Gerichtsstand ist Lenzburg.",
+   "page": 1,
+   "bbox": [
+    1499,
+    2663,
+    1842,
+    2704
+   ]
+  }
+ ],
+ "validation": {
+  "status": "failed",
+  "issues": [
+   {
+    "field": "totals.total_including_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "error",
+    "origin": "document",
+    "message": "subtotal 15600.00 + tax 30006.295 = 45606.295, the invoice shows 16863.60 (the total agrees with the payment slip / QR code)",
+    "candidates": [
+     "16863.60",
+     "45606.295"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    259,
+    580,
+    580,
+    622
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 1.0,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    260,
+    617,
+    546,
+    667
+   ],
+   "raw_text": "ZH Finanzabteilung",
+   "normalized_value": "ZH Finanzabteilung",
+   "confidence": 0.876,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    261,
+    665,
+    455,
+    703
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.806,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    259,
+    707,
+    485,
+    743
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    259,
+    707,
+    485,
+    743
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": 1,
+   "bbox": [
+    259,
+    707,
+    485,
+    743
+   ],
+   "raw_text": "CH-4052 Basel",
+   "normalized_value": "CH",
+   "confidence": 0.998,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.vat_id",
+   "page": 1,
+   "bbox": [
+    257,
+    755,
+    729,
+    793
+   ],
+   "raw_text": "CHE-030.006.295",
+   "normalized_value": "CHE-030.006.295",
+   "confidence": 0.879,
+   "extraction_method": "regex:uid"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    255,
+    1095,
+    916,
+    1139
+   ],
+   "raw_text": "Fälligkeit 22.11.2025 . Rechnung Nr. 00013",
+   "normalized_value": "00013",
+   "confidence": 0.897,
+   "extraction_method": "label_value ('rechnung nr')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    255,
+    1095,
+    916,
+    1139
+   ],
+   "raw_text": "Fälligkeit 22.11.2025 . Rechnung Nr. 00013",
+   "normalized_value": "2025-11-22",
+   "confidence": 0.897,
+   "extraction_method": "label_value:date_dmy ('falligkeit')"
+  },
+  {
+   "field_path": "invoice.handled_by",
+   "page": 1,
+   "bbox": [
+    250,
+    1335,
+    1519,
+    1470
+   ],
+   "raw_text": "Lieferschein LS-479718 Auskunft L Widmer . Abrechnungsperiode 01.08.2025-31.08.2025 Pos",
+   "normalized_value": "Pos",
+   "confidence": 0.672,
+   "extraction_method": "label_value ('auskunft')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF, Fr.",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 4 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    250,
+    1335,
+    1519,
+    1382
+   ],
+   "raw_text": "LS-479718 Auskunft L Widmer . Abrechnungsperiode 01.08.2025-31.08.2025",
+   "normalized_value": "LS-479718",
+   "confidence": 0.672,
+   "extraction_method": "label_value ('lieferschein')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    992,
+    197,
+    1385,
+    242
+   ],
+   "raw_text": "Horatio Revision AG",
+   "normalized_value": "Horatio Revision AG",
+   "confidence": 0.879,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    989,
+    243,
+    1216,
+    286
+   ],
+   "raw_text": "Industriering 120",
+   "normalized_value": "Industriering 120",
+   "confidence": 1.0,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.postal_code",
+   "page": 1,
+   "bbox": [
+    990,
+    282,
+    1244,
+    323
+   ],
+   "raw_text": "CH-5600 Lenzburg",
+   "normalized_value": "5600",
+   "confidence": 0.908,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.city",
+   "page": 1,
+   "bbox": [
+    990,
+    282,
+    1244,
+    323
+   ],
+   "raw_text": "CH-5600 Lenzburg",
+   "normalized_value": "Lenzburg",
+   "confidence": 0.908,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    990,
+    282,
+    1244,
+    323
+   ],
+   "raw_text": "CH-5600 Lenzburg",
+   "normalized_value": "CH",
+   "confidence": 0.908,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    262,
+    368,
+    1424,
+    411
+   ],
+   "raw_text": "Tel +41 (0)90 438 42 66",
+   "normalized_value": "+41 (0)90 438 42 66",
+   "confidence": 0.475,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    1089,
+    2661,
+    1425,
+    2692
+   ],
+   "raw_text": "CHE-178.399.763",
+   "normalized_value": "CHE-178.399.763",
+   "confidence": 0.334,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    1134,
+    1982,
+    1515,
+    2020
+   ],
+   "raw_text": "CH13 1779 8470 1257 0960 4",
+   "normalized_value": "CH1317798470125709604",
+   "confidence": 0.757,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.reference",
+   "page": 2,
+   "bbox": [
+    19,
+    2194,
+    306,
+    2232
+   ],
+   "raw_text": "RF1O 2274 8717 6323",
+   "normalized_value": "RF10227487176323",
+   "confidence": 0.899,
+   "extraction_method": "regex:reference+check_digit"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 1,
+   "bbox": [
+    245,
+    1986,
+    679,
+    2030
+   ],
+   "raw_text": "Zahlbar innert 60 Tagen netto.",
+   "normalized_value": "Zahlbar innert 60 Tagen netto.",
+   "confidence": 0.778,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "payment.payee",
+   "page": 2,
+   "bbox": [
+    1135,
+    2017,
+    1393,
+    2048
+   ],
+   "raw_text": "Horatio Revision AG",
+   "normalized_value": "Horatio Revision AG",
+   "confidence": 0.947,
+   "extraction_method": "payment_slip:creditor"
+  },
+  {
+   "field_path": "payment.additional_information",
+   "page": 2,
+   "bbox": [
+    1129,
+    2280,
+    1353,
+    2320
+   ],
+   "raw_text": "Rechnung 00013",
+   "normalized_value": "Rechnung 00013",
+   "confidence": 0.995,
+   "extraction_method": "payment_slip:message"
+  },
+  {
+   "field_path": "payment_slip.amount",
+   "page": 2,
+   "bbox": [
+    13,
+    2588,
+    875,
+    2634
+   ],
+   "raw_text": "CHF 16 863.60 CHF 16 863.60",
+   "normalized_value": "16863.60",
+   "confidence": 0.814,
+   "extraction_method": "payment_slip:amount"
+  },
+  {
+   "field_path": "payment.qr_payload",
+   "page": 2,
+   "bbox": [
+    628,
+    2025,
+    1088,
+    2492
+   ],
+   "raw_text": null,
+   "normalized_value": {
+    "iban": "CH1317798470125709604",
+    "amount": "16863.60",
+    "currency": "CHF",
+    "reference": "RF10227487176323"
+   },
+   "confidence": null,
+   "extraction_method": "qr_code:opencv"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1152,
+    1758,
+    1851,
+    1800
+   ],
+   "raw_text": "Zwischentotal 15'600.00",
+   "normalized_value": "15600.00",
+   "confidence": 0.906,
+   "extraction_method": "label_value ('zwischentotal')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    257,
+    755,
+    729,
+    793
+   ],
+   "raw_text": "Ihre MWST-Nr : CHE-030.006.295",
+   "normalized_value": "30006.295",
+   "confidence": 0.879,
+   "extraction_method": "label_value ('mwst')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1152,
+    1886,
+    1851,
+    1930
+   ],
+   "raw_text": "Total 16'863.60 Fr.",
+   "normalized_value": "16863.60",
+   "confidence": 0.908,
+   "extraction_method": "label_value ('total')"
+  },
+  {
+   "field_path": "totals.amount_due",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "16863.60",
+   "confidence": null,
+   "extraction_method": "payment_slip:amount"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-93459ebdc8a9.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 31
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 18
+   }
+  ],
+  "unassigned_segments": 42
+ },
+ "raw_ocr": {
+  "id": "doc-93459ebdc8a9",
+  "file": "doc-93459ebdc8a9.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "1/2",
+     "Horatio Revision Horatio Revision AG",
+     "Industriering 120",
+     "CH-5600 Lenzburg",
+     "Tel +41 (0)90 438 42 66 Mail rechnungen@horatio-revision ch www horatio-revision ch",
+     "Horatio Revision AG - Industriering 120 5600 Lenzburg",
+     "Elsinore Research AG",
+     "ZH Finanzabteilung",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Ihre MWST-Nr : CHE-030.006.295",
+     "Lenzburg; 23.09.2025",
+     "Rechnung",
+     "Fälligkeit 22.11.2025 . Rechnung Nr. 00013",
+     "Sehr geehrte Damen und Herren",
+     "Wir erlauben uns; Ihnen folgende Leistungen in Rechnung zu stellen:",
+     "Lieferschein LS-479718 Auskunft L Widmer . Abrechnungsperiode 01.08.2025-31.08.2025",
+     "Pos Text Anz. Einheit Preis/ Steuersatz Gesamt",
+     "Einheit Fr. Fr:",
+     "Revisionshonorar eingeschränkte Revision 1 pausch. 15'000.00 8.10% 15'000.00",
+     "HOR-445",
+     "2 MWST-Abrechnung Quartal pausch. 600.00 8.109 600.00",
+     "HOR-475",
+     "Zwischentotal 15'600.00",
+     "MwSt. 8.109 von 15'600.00 1'263.60",
+     "Total 16'863.60 Fr.",
+     "Zahlbar innert 60 Tagen netto.",
+     "Freundliche Grüsse",
+     "Horatio Revision AG Tel +41 (0)90 438 42 66 UID-Nr : CHE-178.399.763 Gerichtsstand ist Lenzburg.",
+     "Industriering 120 Mail rechnungen@horatio-revision ch",
+     "5600 Lenzburg www horatio-revision ch"
+    ],
+    "words": [
+     {
+      "text": "1/2",
+      "conf": 0.536,
+      "box": [
+       1825,
+       93,
+       1868,
+       123
+      ]
+     },
+     {
+      "text": "Horatio Revision AG",
+      "conf": 0.879,
+      "box": [
+       992,
+       197,
+       1385,
+       242
+      ]
+     },
+     {
+      "text": "Horatio Revision",
+      "conf": 0.997,
+      "box": [
+       261,
+       216,
+       695,
+       279
+      ]
+     },
+     {
+      "text": "Industriering 120",
+      "conf": 1.0,
+      "box": [
+       989,
+       243,
+       1216,
+       286
+      ]
+     },
+     {
+      "text": "CH-5600 Lenzburg",
+      "conf": 0.908,
+      "box": [
+       990,
+       282,
+       1244,
+       323
+      ]
+     },
+     {
+      "text": "Tel +41 (0)90 438 42 66",
+      "conf": 0.475,
+      "box": [
+       262,
+       368,
+       573,
+       401
+      ]
+     },
+     {
+      "text": "Mail rechnungen@horatio-revision ch",
+      "conf": 0.874,
+      "box": [
+       604,
+       370,
+       1081,
+       410
+      ]
+     },
+     {
+      "text": "www horatio-revision ch",
+      "conf": 0.477,
+      "box": [
+       1111,
+       375,
+       1424,
+       411
+      ]
+     },
+     {
+      "text": "Horatio Revision AG - Industriering 120",
+      "conf": 0.834,
+      "box": [
+       260,
+       525,
+       646,
+       557
+      ]
+     },
+     {
+      "text": "5600 Lenzburg",
+      "conf": 0.82,
+      "box": [
+       653,
+       529,
+       811,
+       559
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 1.0,
+      "box": [
+       259,
+       580,
+       580,
+       622
+      ]
+     },
+     {
+      "text": "ZH",
+      "conf": 0.876,
+      "box": [
+       260,
+       626,
+       314,
+       655
+      ]
+     },
+     {
+      "text": "Finanzabteilung",
+      "conf": 1.0,
+      "box": [
+       314,
+       617,
+       546,
+       667
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.806,
+      "box": [
+       261,
+       665,
+       455,
+       703
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.998,
+      "box": [
+       259,
+       707,
+       485,
+       743
+      ]
+     },
+     {
+      "text": "Ihre MWST-Nr : CHE-030.006.295",
+      "conf": 0.879,
+      "box": [
+       257,
+       755,
+       729,
+       793
+      ]
+     },
+     {
+      "text": "Lenzburg; 23.09.2025",
+      "conf": 0.79,
+      "box": [
+       1540,
+       895,
+       1862,
+       936
+      ]
+     },
+     {
+      "text": "Rechnung",
+      "conf": 1.0,
+      "box": [
+       250,
+       980,
+       533,
+       1058
+      ]
+     },
+     {
+      "text": "Fälligkeit 22.11.2025 . Rechnung Nr. 00013",
+      "conf": 0.897,
+      "box": [
+       255,
+       1095,
+       916,
+       1139
+      ]
+     },
+     {
+      "text": "Sehr geehrte Damen und Herren",
+      "conf": 0.981,
+      "box": [
+       255,
+       1196,
+       718,
+       1234
+      ]
+     },
+     {
+      "text": "Wir erlauben uns; Ihnen folgende Leistungen in Rechnung zu stellen:",
+      "conf": 0.77,
+      "box": [
+       254,
+       1263,
+       1226,
+       1315
+      ]
+     },
+     {
+      "text": "Lieferschein LS-479718",
+      "conf": 0.743,
+      "box": [
+       250,
+       1335,
+       592,
+       1371
+      ]
+     },
+     {
+      "text": "Auskunft L Widmer . Abrechnungsperiode 01.08.2025-31.08.2025",
+      "conf": 0.672,
+      "box": [
+       602,
+       1340,
+       1519,
+       1382
+      ]
+     },
+     {
+      "text": "Pos",
+      "conf": 1.0,
+      "box": [
+       267,
+       1439,
+       326,
+       1470
+      ]
+     },
+     {
+      "text": "Text",
+      "conf": 1.0,
+      "box": [
+       374,
+       1439,
+       445,
+       1470
+      ]
+     },
+     {
+      "text": "Anz.",
+      "conf": 0.553,
+      "box": [
+       1092,
+       1444,
+       1165,
+       1482
+      ]
+     },
+     {
+      "text": "Einheit",
+      "conf": 1.0,
+      "box": [
+       1184,
+       1447,
+       1298,
+       1483
+      ]
+     },
+     {
+      "text": "Preis/",
+      "conf": 0.568,
+      "box": [
+       1389,
+       1432,
+       1479,
+       1464
+      ]
+     },
+     {
+      "text": "Steuersatz",
+      "conf": 1.0,
+      "box": [
+       1499,
+       1449,
+       1669,
+       1489
+      ]
+     },
+     {
+      "text": "Gesamt",
+      "conf": 1.0,
+      "box": [
+       1718,
+       1434,
+       1838,
+       1466
+      ]
+     },
+     {
+      "text": "Einheit Fr.",
+      "conf": 0.755,
+      "box": [
+       1326,
+       1468,
+       1480,
+       1506
+      ]
+     },
+     {
+      "text": "Fr:",
+      "conf": 0.337,
+      "box": [
+       1793,
+       1475,
+       1836,
+       1507
+      ]
+     },
+     {
+      "text": "Revisionshonorar eingeschränkte Revision",
+      "conf": 0.912,
+      "box": [
+       373,
+       1527,
+       973,
+       1570
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1145,
+       1540,
+       1159,
+       1563
+      ]
+     },
+     {
+      "text": "pausch.",
+      "conf": 0.922,
+      "box": [
+       1182,
+       1536,
+       1296,
+       1572
+      ]
+     },
+     {
+      "text": "15'000.00",
+      "conf": 0.896,
+      "box": [
+       1331,
+       1536,
+       1480,
+       1572
+      ]
+     },
+     {
+      "text": "8.10%",
+      "conf": 0.532,
+      "box": [
+       1575,
+       1538,
+       1670,
+       1574
+      ]
+     },
+     {
+      "text": "15'000.00",
+      "conf": 0.993,
+      "box": [
+       1690,
+       1542,
+       1838,
+       1575
+      ]
+     },
+     {
+      "text": "HOR-445",
+      "conf": 0.999,
+      "box": [
+       372,
+       1567,
+       493,
+       1596
+      ]
+     },
+     {
+      "text": "2",
+      "conf": 1.0,
+      "box": [
+       266,
+       1625,
+       286,
+       1654
+      ]
+     },
+     {
+      "text": "MWST-Abrechnung Quartal",
+      "conf": 0.995,
+      "box": [
+       372,
+       1617,
+       771,
+       1669
+      ]
+     },
+     {
+      "text": "pausch.",
+      "conf": 0.875,
+      "box": [
+       1181,
+       1634,
+       1294,
+       1671
+      ]
+     },
+     {
+      "text": "600.00",
+      "conf": 0.991,
+      "box": [
+       1369,
+       1634,
+       1480,
+       1672
+      ]
+     },
+     {
+      "text": "8.109",
+      "conf": 0.529,
+      "box": [
+       1574,
+       1638,
+       1667,
+       1671
+      ]
+     },
+     {
+      "text": "600.00",
+      "conf": 0.993,
+      "box": [
+       1728,
+       1639,
+       1839,
+       1675
+      ]
+     },
+     {
+      "text": "HOR-475",
+      "conf": 0.638,
+      "box": [
+       372,
+       1665,
+       490,
+       1694
+      ]
+     },
+     {
+      "text": "Zwischentotal",
+      "conf": 0.906,
+      "box": [
+       1152,
+       1758,
+       1362,
+       1796
+      ]
+     },
+     {
+      "text": "15'600.00",
+      "conf": 0.989,
+      "box": [
+       1703,
+       1762,
+       1851,
+       1800
+      ]
+     },
+     {
+      "text": "MwSt. 8.109 von 15'600.00",
+      "conf": 0.615,
+      "box": [
+       1155,
+       1815,
+       1547,
+       1855
+      ]
+     },
+     {
+      "text": "1'263.60",
+      "conf": 0.656,
+      "box": [
+       1721,
+       1822,
+       1851,
+       1862
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1152,
+       1886,
+       1243,
+       1924
+      ]
+     },
+     {
+      "text": "16'863.60 Fr.",
+      "conf": 0.908,
+      "box": [
+       1622,
+       1887,
+       1851,
+       1930
+      ]
+     },
+     {
+      "text": "Zahlbar innert 60 Tagen netto.",
+      "conf": 0.778,
+      "box": [
+       245,
+       1986,
+       679,
+       2030
+      ]
+     },
+     {
+      "text": "Freundliche Grüsse",
+      "conf": 0.916,
+      "box": [
+       243,
+       2065,
+       529,
+       2106
+      ]
+     },
+     {
+      "text": "Horatio Revision AG",
+      "conf": 0.75,
+      "box": [
+       240,
+       2652,
+       484,
+       2683
+      ]
+     },
+     {
+      "text": "Tel +41 (0)90 438 42 66",
+      "conf": 0.903,
+      "box": [
+       562,
+       2657,
+       856,
+       2690
+      ]
+     },
+     {
+      "text": "UID-Nr : CHE-178.399.763",
+      "conf": 0.334,
+      "box": [
+       1089,
+       2661,
+       1425,
+       2692
+      ]
+     },
+     {
+      "text": "Gerichtsstand ist Lenzburg.",
+      "conf": 0.776,
+      "box": [
+       1499,
+       2663,
+       1842,
+       2704
+      ]
+     },
+     {
+      "text": "Industriering 120",
+      "conf": 0.983,
+      "box": [
+       235,
+       2681,
+       448,
+       2722
+      ]
+     },
+     {
+      "text": "Mail rechnungen@horatio-revision ch",
+      "conf": 0.808,
+      "box": [
+       562,
+       2691,
+       1013,
+       2724
+      ]
+     },
+     {
+      "text": "5600 Lenzburg",
+      "conf": 0.999,
+      "box": [
+       236,
+       2715,
+       431,
+       2756
+      ]
+     },
+     {
+      "text": "www horatio-revision ch",
+      "conf": 0.673,
+      "box": [
+       560,
+       2721,
+       855,
+       2758
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Empfangsschein Zahlteil Konto / Zahlbar an",
+     "Konto / Zahlbar an CH13 1779 8470 1257 0960 4",
+     "CH13 1779 8470 1257 0960 4 Horatio Revision AG",
+     "Horatio Revision AG Industriering 120",
+     "Industriering 120 CH-5600 Lenzburg",
+     "CH-5600 Lenzburg",
+     "Referenz Referenz",
+     "RF1O 2274 8717 6323 RF1O 2274 8717 6323",
+     "Zahlbar durch Zusätzliche Informationen",
+     "Elsinore Research AG Rechnung 00013",
+     "Austrasse 39",
+     "CH-4052 Basel Zahlbar durch",
+     "Elsinore Research AG",
+     "Austrasse 39",
+     "CH-4052 Basel",
+     "Wahrung Betrag Währung Betrag",
+     "CHF 16 863.60 CHF 16 863.60",
+     "Annahmestelle"
+    ],
+    "words": [
+     {
+      "text": "Empfangsschein",
+      "conf": 0.72,
+      "box": [
+       24,
+       1927,
+       299,
+       1969
+      ]
+     },
+     {
+      "text": "Zahlteil",
+      "conf": 1.0,
+      "box": [
+       634,
+       1936,
+       761,
+       1974
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.968,
+      "box": [
+       1135,
+       1951,
+       1363,
+       1980
+      ]
+     },
+     {
+      "text": "Konto / Zahlbar an",
+      "conf": 0.999,
+      "box": [
+       22,
+       1982,
+       225,
+       2013
+      ]
+     },
+     {
+      "text": "CH13 1779 8470 1257 0960 4",
+      "conf": 0.757,
+      "box": [
+       1134,
+       1982,
+       1515,
+       2020
+      ]
+     },
+     {
+      "text": "CH13 1779 8470 1257 0960 4",
+      "conf": 0.78,
+      "box": [
+       22,
+       2011,
+       402,
+       2052
+      ]
+     },
+     {
+      "text": "Horatio Revision AG",
+      "conf": 0.947,
+      "box": [
+       1135,
+       2017,
+       1393,
+       2048
+      ]
+     },
+     {
+      "text": "Horatio Revision AG",
+      "conf": 0.82,
+      "box": [
+       22,
+       2048,
+       281,
+       2084
+      ]
+     },
+     {
+      "text": "Industriering 120",
+      "conf": 0.996,
+      "box": [
+       1131,
+       2046,
+       1353,
+       2089
+      ]
+     },
+     {
+      "text": "Industriering 120",
+      "conf": 0.905,
+      "box": [
+       18,
+       2077,
+       238,
+       2121
+      ]
+     },
+     {
+      "text": "CH-5600 Lenzburg",
+      "conf": 0.992,
+      "box": [
+       1132,
+       2082,
+       1377,
+       2126
+      ]
+     },
+     {
+      "text": "CH-5600 Lenzburg",
+      "conf": 0.99,
+      "box": [
+       19,
+       2113,
+       265,
+       2155
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       20,
+       2165,
+       120,
+       2192
+      ]
+     },
+     {
+      "text": "Referenz",
+      "conf": 1.0,
+      "box": [
+       1132,
+       2150,
+       1245,
+       2182
+      ]
+     },
+     {
+      "text": "RF1O 2274 8717 6323",
+      "conf": 0.899,
+      "box": [
+       19,
+       2194,
+       306,
+       2232
+      ]
+     },
+     {
+      "text": "RF1O 2274 8717 6323",
+      "conf": 0.757,
+      "box": [
+       1132,
+       2183,
+       1419,
+       2221
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 1.0,
+      "box": [
+       18,
+       2243,
+       173,
+       2272
+      ]
+     },
+     {
+      "text": "Zusätzliche Informationen",
+      "conf": 0.968,
+      "box": [
+       1130,
+       2249,
+       1449,
+       2285
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.991,
+      "box": [
+       16,
+       2271,
+       302,
+       2310
+      ]
+     },
+     {
+      "text": "Rechnung 00013",
+      "conf": 0.995,
+      "box": [
+       1129,
+       2280,
+       1353,
+       2320
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       16,
+       2308,
+       190,
+       2344
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.963,
+      "box": [
+       18,
+       2344,
+       214,
+       2375
+      ]
+     },
+     {
+      "text": "Zahlbar durch",
+      "conf": 0.846,
+      "box": [
+       1128,
+       2348,
+       1301,
+       2377
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.998,
+      "box": [
+       1129,
+       2377,
+       1412,
+       2417
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 1.0,
+      "box": [
+       1131,
+       2417,
+       1299,
+       2448
+      ]
+     },
+     {
+      "text": "CH-4052 Basel",
+      "conf": 0.912,
+      "box": [
+       1127,
+       2448,
+       1326,
+       2484
+      ]
+     },
+     {
+      "text": "Wahrung",
+      "conf": 0.841,
+      "box": [
+       13,
+       2542,
+       119,
+       2574
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       131,
+       2544,
+       211,
+       2577
+      ]
+     },
+     {
+      "text": "Währung",
+      "conf": 1.0,
+      "box": [
+       621,
+       2546,
+       742,
+       2587
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.999,
+      "box": [
+       13,
+       2588,
+       77,
+       2617
+      ]
+     },
+     {
+      "text": "16 863.60",
+      "conf": 0.814,
+      "box": [
+       131,
+       2589,
+       265,
+       2625
+      ]
+     },
+     {
+      "text": "CHF",
+      "conf": 0.998,
+      "box": [
+       623,
+       2599,
+       687,
+       2629
+      ]
+     },
+     {
+      "text": "16 863.60",
+      "conf": 0.993,
+      "box": [
+       739,
+       2598,
+       875,
+       2634
+      ]
+     },
+     {
+      "text": "Annahmestelle",
+      "conf": 1.0,
+      "box": [
+       365,
+       2686,
+       532,
+       2717
+      ]
+     },
+     {
+      "text": "Betrag",
+      "conf": 1.0,
+      "box": [
+       739,
+       2548,
+       831,
+       2589
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

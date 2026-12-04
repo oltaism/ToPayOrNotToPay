@@ -1,0 +1,1895 @@
+{
+ "document": {
+  "id": "doc-97ee414de0f2",
+  "file": "doc-97ee414de0f2.pdf",
+  "type": "invoice",
+  "page_count": 2,
+  "language": "fr",
+  "coordinate_system": {
+   "unit": "px",
+   "dpi": 250,
+   "origin": "top-left",
+   "bbox": "[x0, y0, x1, y1]",
+   "pages": [
+    {
+     "page": 1,
+     "width": 2418,
+     "height": 3224,
+     "source": "ocr"
+    },
+    {
+     "page": 2,
+     "width": 2489,
+     "height": 3319,
+     "source": "ocr"
+    }
+   ]
+  }
+ },
+ "invoice": {
+  "number": "00010",
+  "issue_date": "2025-01-19",
+  "due_date": "2025-02-17",
+  "order_date": "2025-01-21",
+  "delivery_date": "2025-01-19",
+  "currency": "CHF",
+  "customer_account_number": null,
+  "handled_by": null
+ },
+ "supplier": {
+  "name": "Golay & Junod SA",
+  "address": {
+   "street": "Avenue des Alppes 143",
+   "postal_code": null,
+   "city": null,
+   "country": "CH"
+  },
+  "phone": "+41 (0)10 537 90 97",
+  "email": null,
+  "website": null,
+  "vat_id": "CHE-609.170.930",
+  "company_id": null
+ },
+ "customer": {
+  "name": "Elsinore Research AG",
+  "department": "Comptabilité fournisseurs",
+  "address": {
+   "street": "Austrasse 39",
+   "postal_code": "4052",
+   "city": "Basel",
+   "country": "CH"
+  },
+  "vat_id": null,
+  "customer_id": null
+ },
+ "line_items": [
+  {
+   "line_number": null,
+   "product_code": "GOL-413",
+   "description": "Prestation 1' 1 pc PC industriel",
+   "quantity": "000.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "1000.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": null,
+   "product_code": null,
+   "description": "2025-01-15 No de livraison 868570",
+   "quantity": "8",
+   "unit": "L",
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "540.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "1",
+   "product_code": "GOL-899",
+   "description": "pC Écran tactile 10 pouces",
+   "quantity": null,
+   "unit": null,
+   "unit_price": null,
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "540.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "15",
+   "product_code": "GOL-449",
+   "description": "pc Alimentation 24 V CC, 10 A",
+   "quantity": null,
+   "unit": null,
+   "unit_price": "165.00",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "net_amount": "2475.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  },
+  {
+   "line_number": "1",
+   "product_code": "GOL-488",
+   "description": "pc Lecteur de codes-barres",
+   "quantity": "305.00",
+   "unit": null,
+   "unit_price": "8.19",
+   "discount_amount": null,
+   "tax_code": null,
+   "tax_rate_percent": null,
+   "net_amount": "305.00",
+   "currency": "CHF",
+   "dispatch_notes": []
+  }
+ ],
+ "tax_summary": [
+  {
+   "tax_code": null,
+   "tax_rate_percent": "8.10",
+   "taxable_amount": "4320.00",
+   "tax_amount": "349.92"
+  }
+ ],
+ "totals": {
+  "subtotal_excluding_tax": "4320.00",
+  "discount_amount": null,
+  "shipping_amount": null,
+  "other_charges": null,
+  "tax_amount": "349.92",
+  "total_including_tax": "4669.92",
+  "amount_paid": null,
+  "amount_due": null
+ },
+ "payment": {
+  "terms": "Paiement à 20 jours date de facture:",
+  "iban": "CH7323087508573795891",
+  "bic": null,
+  "bank_name": null,
+  "payee": null,
+  "reference": null,
+  "additional_information": null,
+  "qr_payload": null
+ },
+ "related_documents": [
+  {
+   "type": "delivery_note",
+   "number": "BL239141",
+   "date": null
+  }
+ ],
+ "notes": [
+  {
+   "category": "other",
+   "text": "T+41 (0)10 537 90 97",
+   "page": 1,
+   "bbox": [
+    1716,
+    434,
+    2024,
+    486
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Courriel admin@golay-junod_com Web www. 'golay-junod.com",
+   "page": 1,
+   "bbox": [
+    1505,
+    478,
+    2029,
+    584
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Golay & Junod SA Avenue des Alppes 143 3960 Sierre",
+   "page": 1,
+   "bbox": [
+    1246,
+    824,
+    1884,
+    884
+   ]
+  },
+  {
+   "category": "delivery",
+   "text": "N' de livraison BL239141",
+   "page": 1,
+   "bbox": [
+    411,
+    992,
+    862,
+    1052
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Date de facturation 2025-01-28",
+   "page": 1,
+   "bbox": [
+    353,
+    1381,
+    908,
+    1442
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous remercions de votre commande et vous facturons :",
+   "page": 1,
+   "bbox": [
+    362,
+    1606,
+    1364,
+    1683
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Paiement à 20 jours date de facture:",
+   "page": 2,
+   "bbox": [
+    371,
+    510,
+    970,
+    587
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Coordonnées de paiement (IBAN): CH73 2308 7508 5737 9589 1",
+   "page": 2,
+   "bbox": [
+    370,
+    574,
+    1194,
+    693
+   ]
+  },
+  {
+   "category": "other",
+   "text": "Nous vous remercions de votre confiance.",
+   "page": 2,
+   "bbox": [
+    375,
+    705,
+    1067,
+    788
+   ]
+  },
+  {
+   "category": "legal",
+   "text": "For juridique : Sierre.",
+   "page": 2,
+   "bbox": [
+    374,
+    820,
+    639,
+    868
+   ]
+  }
+ ],
+ "validation": {
+  "status": "warnings",
+  "issues": [
+   {
+    "field": "supplier.email",
+    "type": "unreadable",
+    "severity": "info",
+    "origin": "possible_ocr_error",
+    "message": "an e-mail label is printed but no valid address could be read",
+    "candidates": [
+     "Courriel admin@golay-junod_com Web www. 'golay-junod.com"
+    ]
+   },
+   {
+    "field": "line_items[0].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "000.00 x 8.19 = 0.00, the line shows 1000.00",
+    "candidates": [
+     "1000.00",
+     "0.00"
+    ]
+   },
+   {
+    "field": "line_items[4].net_amount",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "305.00 x 8.19 = 2497.95, the line shows 305.00",
+    "candidates": [
+     "305.00",
+     "2497.95"
+    ]
+   },
+   {
+    "field": "totals.subtotal_excluding_tax",
+    "type": "arithmetic_mismatch",
+    "severity": "warning",
+    "origin": "possible_ocr_error",
+    "message": "the 5 line amounts add up to 4860.00, the subtotal shows 4320.00",
+    "candidates": [
+     "4320.00",
+     "4860.00"
+    ]
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "field_path": "customer.name",
+   "page": 1,
+   "bbox": [
+    1245,
+    896,
+    1604,
+    958
+   ],
+   "raw_text": "Elsinore Research AG",
+   "normalized_value": "Elsinore Research AG",
+   "confidence": 0.923,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.department",
+   "page": 1,
+   "bbox": [
+    1244,
+    939,
+    1683,
+    1016
+   ],
+   "raw_text": "Comptabilité fournisseurs",
+   "normalized_value": "Comptabilité fournisseurs",
+   "confidence": 0.922,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.street",
+   "page": 1,
+   "bbox": [
+    1247,
+    1003,
+    1465,
+    1052
+   ],
+   "raw_text": "Austrasse 39",
+   "normalized_value": "Austrasse 39",
+   "confidence": 0.999,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.postal_code",
+   "page": 1,
+   "bbox": [
+    1247,
+    1053,
+    1434,
+    1104
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "4052",
+   "confidence": 0.95,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.city",
+   "page": 1,
+   "bbox": [
+    1247,
+    1053,
+    1434,
+    1104
+   ],
+   "raw_text": "4052 Basel",
+   "normalized_value": "Basel",
+   "confidence": 0.95,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "customer.address.country",
+   "page": null,
+   "bbox": null,
+   "raw_text": null,
+   "normalized_value": "CH",
+   "confidence": null,
+   "extraction_method": "block:recipient"
+  },
+  {
+   "field_path": "invoice.number",
+   "page": 1,
+   "bbox": [
+    1030,
+    1362,
+    1355,
+    1412
+   ],
+   "raw_text": "Facture no 00010",
+   "normalized_value": "00010",
+   "confidence": 0.27,
+   "extraction_method": "label_value ('facture no')"
+  },
+  {
+   "field_path": "invoice.issue_date",
+   "page": 1,
+   "bbox": [
+    343,
+    877,
+    889,
+    946
+   ],
+   "raw_text": "Date de prestation 2025-01-19",
+   "normalized_value": "2025-01-19",
+   "confidence": 1.0,
+   "extraction_method": "label_value:date_dmy ('date')"
+  },
+  {
+   "field_path": "invoice.due_date",
+   "page": 1,
+   "bbox": [
+    407,
+    1438,
+    906,
+    1497
+   ],
+   "raw_text": "Date d'échéance 2025-02-17",
+   "normalized_value": "2025-02-17",
+   "confidence": 0.971,
+   "extraction_method": "label_value:date_dmy ('date d'echeance')"
+  },
+  {
+   "field_path": "invoice.order_date",
+   "page": 1,
+   "bbox": [
+    423,
+    935,
+    887,
+    996
+   ],
+   "raw_text": "Commande du 2025-01-21",
+   "normalized_value": "2025-01-21",
+   "confidence": 1.0,
+   "extraction_method": "label_value:date_dmy ('commande du')"
+  },
+  {
+   "field_path": "invoice.delivery_date",
+   "page": 1,
+   "bbox": [
+    343,
+    877,
+    889,
+    946
+   ],
+   "raw_text": "Date de prestation 2025-01-19",
+   "normalized_value": "2025-01-19",
+   "confidence": 1.0,
+   "extraction_method": "label_value:date_dmy ('date de prestation')"
+  },
+  {
+   "field_path": "invoice.currency",
+   "page": null,
+   "bbox": null,
+   "raw_text": "CHF",
+   "normalized_value": "CHF",
+   "confidence": null,
+   "extraction_method": "majority of 2 currency marks"
+  },
+  {
+   "field_path": "related_documents[0].number",
+   "page": 1,
+   "bbox": [
+    411,
+    992,
+    862,
+    1052
+   ],
+   "raw_text": "BL239141",
+   "normalized_value": "BL239141",
+   "confidence": 0.57,
+   "extraction_method": "label_value ('n' de livraison')"
+  },
+  {
+   "field_path": "supplier.name",
+   "page": 1,
+   "bbox": [
+    493,
+    502,
+    913,
+    581
+   ],
+   "raw_text": "Golay & Junod SA",
+   "normalized_value": "Golay & Junod SA",
+   "confidence": 0.675,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.street",
+   "page": 1,
+   "bbox": [
+    499,
+    567,
+    840,
+    622
+   ],
+   "raw_text": "Avenue des Alppes 143",
+   "normalized_value": "Avenue des Alppes 143",
+   "confidence": 0.833,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.address.country",
+   "page": 1,
+   "bbox": [
+    501,
+    711,
+    817,
+    763
+   ],
+   "raw_text": "TVA: CHE-609.170.930",
+   "normalized_value": "CH",
+   "confidence": 0.866,
+   "extraction_method": "block:letterhead"
+  },
+  {
+   "field_path": "supplier.phone",
+   "page": 1,
+   "bbox": [
+    1716,
+    434,
+    2024,
+    486
+   ],
+   "raw_text": "T+41 (0)10 537 90 97",
+   "normalized_value": "+41 (0)10 537 90 97",
+   "confidence": 0.691,
+   "extraction_method": "regex:label_phone"
+  },
+  {
+   "field_path": "supplier.vat_id",
+   "page": 1,
+   "bbox": [
+    501,
+    711,
+    817,
+    763
+   ],
+   "raw_text": "CHE-609.170.930",
+   "normalized_value": "CHE-609.170.930",
+   "confidence": 0.866,
+   "extraction_method": "regex:uid+check_digit"
+  },
+  {
+   "field_path": "line_items[0].quantity",
+   "page": 1,
+   "bbox": [
+    374,
+    1723,
+    2069,
+    1804
+   ],
+   "raw_text": "Prestation 1'000.00 8.19 1'000.00",
+   "normalized_value": "000.00",
+   "confidence": 0.474,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].unit_price",
+   "page": 1,
+   "bbox": [
+    374,
+    1723,
+    2069,
+    1804
+   ],
+   "raw_text": "Prestation 1'000.00 8.19 1'000.00",
+   "normalized_value": "8.19",
+   "confidence": 0.474,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].net_amount",
+   "page": 1,
+   "bbox": [
+    374,
+    1723,
+    2069,
+    1804
+   ],
+   "raw_text": "Prestation 1'000.00 8.19 1'000.00",
+   "normalized_value": "1000.00",
+   "confidence": 0.474,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[0].description",
+   "page": 1,
+   "bbox": [
+    374,
+    1723,
+    2069,
+    1804
+   ],
+   "raw_text": "Prestation 1'000.00 8.19 1'000.00",
+   "normalized_value": "Prestation 1' 1 pc PC industriel",
+   "confidence": 0.474,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].quantity",
+   "page": 1,
+   "bbox": [
+    377,
+    1891,
+    2071,
+    1955
+   ],
+   "raw_text": "2025-01-15 No de livraison 8L868570 540.00",
+   "normalized_value": "8",
+   "confidence": 0.474,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].net_amount",
+   "page": 1,
+   "bbox": [
+    377,
+    1891,
+    2071,
+    1955
+   ],
+   "raw_text": "2025-01-15 No de livraison 8L868570 540.00",
+   "normalized_value": "540.00",
+   "confidence": 0.474,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[1].description",
+   "page": 1,
+   "bbox": [
+    377,
+    1891,
+    2071,
+    1955
+   ],
+   "raw_text": "2025-01-15 No de livraison 8L868570 540.00",
+   "normalized_value": "2025-01-15 No de livraison 868570",
+   "confidence": 0.474,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].net_amount",
+   "page": 1,
+   "bbox": [
+    1238,
+    1924,
+    1791,
+    1985
+   ],
+   "raw_text": "1 pC 540.00 8.1%",
+   "normalized_value": "540.00",
+   "confidence": 0.574,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[2].description",
+   "page": 1,
+   "bbox": [
+    1238,
+    1924,
+    1791,
+    1985
+   ],
+   "raw_text": "1 pC 540.00 8.1%",
+   "normalized_value": "pC Écran tactile 10 pouces",
+   "confidence": 0.574,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].unit_price",
+   "page": 1,
+   "bbox": [
+    1218,
+    2079,
+    2072,
+    2147
+   ],
+   "raw_text": "15 pc 165.00 8.1% 2'475.00",
+   "normalized_value": "165.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].net_amount",
+   "page": 1,
+   "bbox": [
+    1218,
+    2079,
+    2072,
+    2147
+   ],
+   "raw_text": "15 pc 165.00 8.1% 2'475.00",
+   "normalized_value": "2475.00",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[3].description",
+   "page": 1,
+   "bbox": [
+    1218,
+    2079,
+    2072,
+    2147
+   ],
+   "raw_text": "15 pc 165.00 8.1% 2'475.00",
+   "normalized_value": "pc Alimentation 24 V CC, 10 A",
+   "confidence": 0.524,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].quantity",
+   "page": 1,
+   "bbox": [
+    1237,
+    2246,
+    2074,
+    2312
+   ],
+   "raw_text": "1 pc 305.00 8.19 305.00",
+   "normalized_value": "305.00",
+   "confidence": 0.746,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].unit_price",
+   "page": 1,
+   "bbox": [
+    1237,
+    2246,
+    2074,
+    2312
+   ],
+   "raw_text": "1 pc 305.00 8.19 305.00",
+   "normalized_value": "8.19",
+   "confidence": 0.746,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].net_amount",
+   "page": 1,
+   "bbox": [
+    1237,
+    2246,
+    2074,
+    2312
+   ],
+   "raw_text": "1 pc 305.00 8.19 305.00",
+   "normalized_value": "305.00",
+   "confidence": 0.746,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "line_items[4].description",
+   "page": 1,
+   "bbox": [
+    1237,
+    2246,
+    2074,
+    2312
+   ],
+   "raw_text": "1 pc 305.00 8.19 305.00",
+   "normalized_value": "pc Lecteur de codes-barres",
+   "confidence": 0.746,
+   "extraction_method": "table:row_parse"
+  },
+  {
+   "field_path": "tax_summary[0]",
+   "page": 1,
+   "bbox": [
+    1409,
+    2501,
+    2091,
+    2556
+   ],
+   "raw_text": "TVA 8.1% sur 4320.00 349.92",
+   "normalized_value": {
+    "tax_code": null,
+    "tax_rate_percent": "8.10",
+    "taxable_amount": "4320.00",
+    "tax_amount": "349.92"
+   },
+   "confidence": 0.787,
+   "extraction_method": "row:rate+base+tax"
+  },
+  {
+   "field_path": "payment.iban",
+   "page": 2,
+   "bbox": [
+    370,
+    574,
+    1194,
+    693
+   ],
+   "raw_text": "CH73 2308 7508 5737 9589 1",
+   "normalized_value": "CH7323087508573795891",
+   "confidence": 0.625,
+   "extraction_method": "regex:iban+check_digits"
+  },
+  {
+   "field_path": "payment.terms",
+   "page": 2,
+   "bbox": [
+    371,
+    510,
+    970,
+    587
+   ],
+   "raw_text": "Paiement à 20 jours date de facture:",
+   "normalized_value": "Paiement à 20 jours date de facture:",
+   "confidence": 0.745,
+   "extraction_method": "label_line"
+  },
+  {
+   "field_path": "totals.subtotal_excluding_tax",
+   "page": 1,
+   "bbox": [
+    1412,
+    2435,
+    2091,
+    2490
+   ],
+   "raw_text": "Montant net 4320.00 CHF",
+   "normalized_value": "4320.00",
+   "confidence": 0.91,
+   "extraction_method": "label_value ('montant net')"
+  },
+  {
+   "field_path": "totals.tax_amount",
+   "page": 1,
+   "bbox": [
+    1409,
+    2507,
+    1762,
+    2556
+   ],
+   "raw_text": "TVA 8.1% sur 4320.00",
+   "normalized_value": "349.92",
+   "confidence": 0.871,
+   "extraction_method": "label_value ('tva')"
+  },
+  {
+   "field_path": "totals.total_including_tax",
+   "page": 1,
+   "bbox": [
+    1430,
+    2573,
+    2075,
+    2633
+   ],
+   "raw_text": "Total TTC 4669.92 CHF",
+   "normalized_value": "4669.92",
+   "confidence": 0.675,
+   "extraction_method": "label_value ('total ttc')"
+  }
+ ],
+ "diagnostics": {
+  "ocr_file": "ocr_output\\test\\doc-97ee414de0f2.json",
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "rows": 38
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "rows": 5
+   }
+  ],
+  "unassigned_segments": 23
+ },
+ "raw_ocr": {
+  "id": "doc-97ee414de0f2",
+  "file": "doc-97ee414de0f2.pdf",
+  "n_pages": 2,
+  "pages": [
+   {
+    "page": 1,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "T+41 (0)10 537 90 97",
+     "Golay & Junod SA Courriel admin@golay-junod_com 'golay-junod.com",
+     "Web www.",
+     "Avenue des Alppes 143",
+     "GJ 3960 Sierre",
+     "Suisse",
+     "TVA: CHE-609.170.930",
+     "Golay & Junod SA Avenue des Alppes 143 3960 Sierre",
+     "Date de prestation 2025-01-19 Elsinore Research AG",
+     "Commande du 2025-01-21 Comptabilité fournisseurs",
+     "N' de livraison BL239141 Austrasse 39",
+     "4052 Basel",
+     "Suisse",
+     "Facture",
+     "Date de facturation 2025-01-28 Facture no 00010",
+     "Date d'échéance 2025-02-17",
+     "Madame, Monsieur;",
+     "Nous vous remercions de votre commande et vous facturons :",
+     "Qté Prix unit. Taux Total",
+     "Prestation 1'000.00 8.19 1'000.00",
+     "PC industriel 1 pc",
+     "GOL-413",
+     "2025-01-15 No de livraison 8L868570 540.00",
+     "1 pC 540.00 8.1%",
+     "Écran tactile 10 pouces",
+     "GOL-899",
+     "2025-01-18 No de livraison BL445500",
+     "15 pc 165.00 8.1% 2'475.00",
+     "Alimentation 24 V CC, 10 A",
+     "GOL-449",
+     "2025-01-13 No de livraison 8L442150",
+     "1 pc 305.00 8.19 305.00",
+     "Lecteur de codes-barres",
+     "GOL-488",
+     "2025-01-16 No de livraison BL540956",
+     "Montant net 4320.00 CHF",
+     "TVA 8.1% sur 4320.00 349.92",
+     "Total TTC 4669.92 CHF"
+    ],
+    "words": [
+     {
+      "text": "T+41 (0)10 537 90 97",
+      "conf": 0.691,
+      "box": [
+       1716,
+       434,
+       2024,
+       486
+      ]
+     },
+     {
+      "text": "SA",
+      "conf": 1.0,
+      "box": [
+       837,
+       502,
+       913,
+       555
+      ]
+     },
+     {
+      "text": "Courriel admin@golay-junod_com",
+      "conf": 0.886,
+      "box": [
+       1505,
+       478,
+       2027,
+       546
+      ]
+     },
+     {
+      "text": "Golay & Junod",
+      "conf": 0.675,
+      "box": [
+       493,
+       503,
+       845,
+       581
+      ]
+     },
+     {
+      "text": "Web www.",
+      "conf": 0.577,
+      "box": [
+       1613,
+       539,
+       1770,
+       584
+      ]
+     },
+     {
+      "text": "'golay-junod.com",
+      "conf": 0.65,
+      "box": [
+       1759,
+       518,
+       2029,
+       584
+      ]
+     },
+     {
+      "text": "Avenue des Alppes 143",
+      "conf": 0.833,
+      "box": [
+       499,
+       567,
+       840,
+       622
+      ]
+     },
+     {
+      "text": "GJ",
+      "conf": 1.0,
+      "box": [
+       402,
+       616,
+       459,
+       658
+      ]
+     },
+     {
+      "text": "3960 Sierre",
+      "conf": 0.978,
+      "box": [
+       503,
+       621,
+       670,
+       665
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       503,
+       669,
+       605,
+       708
+      ]
+     },
+     {
+      "text": "TVA: CHE-609.170.930",
+      "conf": 0.866,
+      "box": [
+       501,
+       711,
+       817,
+       763
+      ]
+     },
+     {
+      "text": "SA",
+      "conf": 0.992,
+      "box": [
+       1416,
+       844,
+       1453,
+       873
+      ]
+     },
+     {
+      "text": "Avenue des Alppes 143",
+      "conf": 0.853,
+      "box": [
+       1463,
+       828,
+       1736,
+       872
+      ]
+     },
+     {
+      "text": "3960 Sierre",
+      "conf": 0.994,
+      "box": [
+       1746,
+       824,
+       1884,
+       856
+      ]
+     },
+     {
+      "text": "Golay & Junod",
+      "conf": 0.87,
+      "box": [
+       1246,
+       842,
+       1420,
+       884
+      ]
+     },
+     {
+      "text": "Date de",
+      "conf": 1.0,
+      "box": [
+       343,
+       901,
+       486,
+       946
+      ]
+     },
+     {
+      "text": "prestation",
+      "conf": 1.0,
+      "box": [
+       481,
+       882,
+       684,
+       946
+      ]
+     },
+     {
+      "text": "2025-01-19",
+      "conf": 1.0,
+      "box": [
+       705,
+       877,
+       889,
+       929
+      ]
+     },
+     {
+      "text": "Elsinore Research AG",
+      "conf": 0.923,
+      "box": [
+       1245,
+       896,
+       1604,
+       958
+      ]
+     },
+     {
+      "text": "Commande du",
+      "conf": 1.0,
+      "box": [
+       423,
+       945,
+       681,
+       996
+      ]
+     },
+     {
+      "text": "2025-01-21",
+      "conf": 1.0,
+      "box": [
+       705,
+       935,
+       887,
+       985
+      ]
+     },
+     {
+      "text": "Comptabilité fournisseurs",
+      "conf": 0.922,
+      "box": [
+       1244,
+       939,
+       1683,
+       1016
+      ]
+     },
+     {
+      "text": "N' de livraison",
+      "conf": 0.57,
+      "box": [
+       411,
+       998,
+       682,
+       1052
+      ]
+     },
+     {
+      "text": "BL239141",
+      "conf": 0.7,
+      "box": [
+       707,
+       992,
+       862,
+       1043
+      ]
+     },
+     {
+      "text": "Austrasse 39",
+      "conf": 0.999,
+      "box": [
+       1247,
+       1003,
+       1465,
+       1052
+      ]
+     },
+     {
+      "text": "4052 Basel",
+      "conf": 0.95,
+      "box": [
+       1247,
+       1053,
+       1434,
+       1104
+      ]
+     },
+     {
+      "text": "Suisse",
+      "conf": 1.0,
+      "box": [
+       1249,
+       1108,
+       1366,
+       1151
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.956,
+      "box": [
+       350,
+       1285,
+       594,
+       1347
+      ]
+     },
+     {
+      "text": "2025-01-28",
+      "conf": 0.849,
+      "box": [
+       726,
+       1381,
+       908,
+       1426
+      ]
+     },
+     {
+      "text": "Facture",
+      "conf": 0.997,
+      "box": [
+       1030,
+       1375,
+       1167,
+       1411
+      ]
+     },
+     {
+      "text": "00010",
+      "conf": 0.899,
+      "box": [
+       1249,
+       1365,
+       1355,
+       1406
+      ]
+     },
+     {
+      "text": "Date de facturation",
+      "conf": 0.946,
+      "box": [
+       353,
+       1386,
+       703,
+       1442
+      ]
+     },
+     {
+      "text": "Date d'échéance",
+      "conf": 0.971,
+      "box": [
+       407,
+       1442,
+       705,
+       1497
+      ]
+     },
+     {
+      "text": "2025-02-17",
+      "conf": 1.0,
+      "box": [
+       728,
+       1438,
+       906,
+       1483
+      ]
+     },
+     {
+      "text": "Madame, Monsieur;",
+      "conf": 0.82,
+      "box": [
+       358,
+       1555,
+       679,
+       1608
+      ]
+     },
+     {
+      "text": "remercions de votre commande et vous facturons :",
+      "conf": 0.809,
+      "box": [
+       529,
+       1606,
+       1364,
+       1681
+      ]
+     },
+     {
+      "text": "Nous vous",
+      "conf": 0.999,
+      "box": [
+       362,
+       1642,
+       534,
+       1683
+      ]
+     },
+     {
+      "text": "Qté",
+      "conf": 1.0,
+      "box": [
+       1236,
+       1697,
+       1305,
+       1741
+      ]
+     },
+     {
+      "text": "Prix unit.",
+      "conf": 0.894,
+      "box": [
+       1447,
+       1684,
+       1609,
+       1733
+      ]
+     },
+     {
+      "text": "Taux",
+      "conf": 1.0,
+      "box": [
+       1700,
+       1685,
+       1789,
+       1723
+      ]
+     },
+     {
+      "text": "Total",
+      "conf": 1.0,
+      "box": [
+       1972,
+       1668,
+       2071,
+       1716
+      ]
+     },
+     {
+      "text": "Prestation",
+      "conf": 1.0,
+      "box": [
+       374,
+       1723,
+       557,
+       1778
+      ]
+     },
+     {
+      "text": "1'000.00",
+      "conf": 0.474,
+      "box": [
+       1463,
+       1763,
+       1605,
+       1804
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.877,
+      "box": [
+       1707,
+       1758,
+       1789,
+       1796
+      ]
+     },
+     {
+      "text": "1'000.00",
+      "conf": 0.669,
+      "box": [
+       1923,
+       1745,
+       2069,
+       1790
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 1.0,
+      "box": [
+       1236,
+       1782,
+       1255,
+       1807
+      ]
+     },
+     {
+      "text": "pc",
+      "conf": 0.987,
+      "box": [
+       1256,
+       1778,
+       1308,
+       1819
+      ]
+     },
+     {
+      "text": "PC industriel",
+      "conf": 0.995,
+      "box": [
+       378,
+       1796,
+       594,
+       1845
+      ]
+     },
+     {
+      "text": "GOL-413",
+      "conf": 0.887,
+      "box": [
+       379,
+       1848,
+       494,
+       1888
+      ]
+     },
+     {
+      "text": "2025-01-15",
+      "conf": 0.993,
+      "box": [
+       377,
+       1900,
+       523,
+       1938
+      ]
+     },
+     {
+      "text": "No de livraison 8L868570",
+      "conf": 0.474,
+      "box": [
+       533,
+       1891,
+       857,
+       1932
+      ]
+     },
+     {
+      "text": "1",
+      "conf": 0.927,
+      "box": [
+       1238,
+       1946,
+       1258,
+       1973
+      ]
+     },
+     {
+      "text": "540.00",
+      "conf": 0.991,
+      "box": [
+       1490,
+       1928,
+       1611,
+       1972
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.747,
+      "box": [
+       1710,
+       1924,
+       1791,
+       1963
+      ]
+     },
+     {
+      "text": "540.00",
+      "conf": 0.701,
+      "box": [
+       1952,
+       1914,
+       2071,
+       1955
+      ]
+     },
+     {
+      "text": "Écran tactile 10 pouces",
+      "conf": 0.693,
+      "box": [
+       381,
+       1958,
+       758,
+       2009
+      ]
+     },
+     {
+      "text": "pC",
+      "conf": 0.574,
+      "box": [
+       1259,
+       1944,
+       1310,
+       1985
+      ]
+     },
+     {
+      "text": "GOL-899",
+      "conf": 0.991,
+      "box": [
+       382,
+       2012,
+       501,
+       2048
+      ]
+     },
+     {
+      "text": "2025-01-18",
+      "conf": 0.982,
+      "box": [
+       383,
+       2066,
+       526,
+       2098
+      ]
+     },
+     {
+      "text": "No de livraison BL445500",
+      "conf": 0.679,
+      "box": [
+       536,
+       2051,
+       865,
+       2094
+      ]
+     },
+     {
+      "text": "15 pc",
+      "conf": 0.536,
+      "box": [
+       1218,
+       2105,
+       1313,
+       2147
+      ]
+     },
+     {
+      "text": "165.00",
+      "conf": 0.969,
+      "box": [
+       1498,
+       2095,
+       1610,
+       2134
+      ]
+     },
+     {
+      "text": "8.1%",
+      "conf": 0.524,
+      "box": [
+       1709,
+       2086,
+       1795,
+       2130
+      ]
+     },
+     {
+      "text": "2'475.00",
+      "conf": 0.977,
+      "box": [
+       1933,
+       2079,
+       2072,
+       2122
+      ]
+     },
+     {
+      "text": "Alimentation 24 V CC, 10 A",
+      "conf": 0.768,
+      "box": [
+       382,
+       2117,
+       802,
+       2174
+      ]
+     },
+     {
+      "text": "GOL-449",
+      "conf": 0.986,
+      "box": [
+       385,
+       2173,
+       504,
+       2210
+      ]
+     },
+     {
+      "text": "2025-01-13",
+      "conf": 0.999,
+      "box": [
+       386,
+       2227,
+       526,
+       2259
+      ]
+     },
+     {
+      "text": "No de livraison 8L442150",
+      "conf": 0.555,
+      "box": [
+       538,
+       2214,
+       860,
+       2255
+      ]
+     },
+     {
+      "text": "1 pc",
+      "conf": 0.942,
+      "box": [
+       1237,
+       2271,
+       1314,
+       2312
+      ]
+     },
+     {
+      "text": "305.00",
+      "conf": 0.99,
+      "box": [
+       1495,
+       2258,
+       1613,
+       2302
+      ]
+     },
+     {
+      "text": "8.19",
+      "conf": 0.89,
+      "box": [
+       1711,
+       2252,
+       1795,
+       2296
+      ]
+     },
+     {
+      "text": "305.00",
+      "conf": 0.746,
+      "box": [
+       1957,
+       2246,
+       2074,
+       2288
+      ]
+     },
+     {
+      "text": "Lecteur de codes-barres",
+      "conf": 0.999,
+      "box": [
+       386,
+       2280,
+       783,
+       2334
+      ]
+     },
+     {
+      "text": "GOL-488",
+      "conf": 0.997,
+      "box": [
+       390,
+       2337,
+       509,
+       2373
+      ]
+     },
+     {
+      "text": "2025-01-16",
+      "conf": 1.0,
+      "box": [
+       387,
+       2387,
+       533,
+       2424
+      ]
+     },
+     {
+      "text": "No de livraison BL540956",
+      "conf": 0.45,
+      "box": [
+       543,
+       2376,
+       870,
+       2419
+      ]
+     },
+     {
+      "text": "Montant net",
+      "conf": 0.91,
+      "box": [
+       1412,
+       2450,
+       1620,
+       2490
+      ]
+     },
+     {
+      "text": "4320.00 CHF",
+      "conf": 0.942,
+      "box": [
+       1876,
+       2435,
+       2091,
+       2479
+      ]
+     },
+     {
+      "text": "TVA 8.1% sur 4320.00",
+      "conf": 0.871,
+      "box": [
+       1409,
+       2507,
+       1762,
+       2556
+      ]
+     },
+     {
+      "text": "349.92",
+      "conf": 0.787,
+      "box": [
+       1979,
+       2501,
+       2091,
+       2542
+      ]
+     },
+     {
+      "text": "Total TTC",
+      "conf": 0.999,
+      "box": [
+       1430,
+       2582,
+       1612,
+       2633
+      ]
+     },
+     {
+      "text": "4669.92 CHF",
+      "conf": 0.675,
+      "box": [
+       1830,
+       2573,
+       2075,
+       2621
+      ]
+     },
+     {
+      "text": "no",
+      "conf": 0.27,
+      "box": [
+       1163,
+       1362,
+       1222,
+       1412
+      ]
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "source": "ocr",
+    "dpi": 250,
+    "lines": [
+     "Paiement à 20 jours date de facture:",
+     "Coordonnées de paiement",
+     "(IBAN): CH73 2308 7508 5737 9589 1",
+     "No de compte",
+     "remercions de votre confiance.",
+     "Nous vous",
+     "For juridique : Sierre."
+    ],
+    "words": [
+     {
+      "text": "Paiement à 20 jours date de facture:",
+      "conf": 0.745,
+      "box": [
+       371,
+       510,
+       970,
+       587
+      ]
+     },
+     {
+      "text": "Coordonnées de paiement",
+      "conf": 0.993,
+      "box": [
+       370,
+       574,
+       854,
+       654
+      ]
+     },
+     {
+      "text": "5737 9589 1",
+      "conf": 0.933,
+      "box": [
+       1005,
+       614,
+       1194,
+       667
+      ]
+     },
+     {
+      "text": "(IBAN): CH73 2308 7508",
+      "conf": 0.625,
+      "box": [
+       618,
+       625,
+       1011,
+       693
+      ]
+     },
+     {
+      "text": "No de",
+      "conf": 0.252,
+      "box": [
+       375,
+       661,
+       482,
+       700
+      ]
+     },
+     {
+      "text": "remercions de votre confiance.",
+      "conf": 0.592,
+      "box": [
+       547,
+       705,
+       1067,
+       782
+      ]
+     },
+     {
+      "text": "Nous vous",
+      "conf": 1.0,
+      "box": [
+       375,
+       745,
+       553,
+       788
+      ]
+     },
+     {
+      "text": "For juridique : Sierre.",
+      "conf": 0.933,
+      "box": [
+       374,
+       820,
+       639,
+       868
+      ]
+     },
+     {
+      "text": "compte",
+      "conf": 1.0,
+      "box": [
+       481,
+       650,
+       623,
+       705
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
