@@ -26,6 +26,12 @@ make app              # optional web app: http://127.0.0.1:8765
 
 Our code is in `src/invoice` (pipeline) and `src/webapp` (app); notes in `docs/`.
 
+Example of the structured JSON built for one invoice (a training invoice, scanned):
+[docs/example_structured.json](docs/example_structured.json) — invoice, supplier, customer,
+line items, tax summary, totals, payment, validation, the evidence of every value and the raw OCR.
+The outputs for all invoices are not committed; `uv run python -m invoice.structure --ocr
+ocr_output/test --pdfs data/test --out structured/test` rebuilds them.
+
 ## 🎯 The Challenge
 
 **To Pay, or Not to Pay, that is the question.**
