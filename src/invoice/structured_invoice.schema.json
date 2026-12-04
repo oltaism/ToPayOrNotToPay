@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StructuredInvoice",
+  "description": "An invoice read into roles (supplier, customer, items, taxes, totals, payment) with the evidence for every value and the result of its checks. Money and quantities are decimal strings; identifiers are strings; dates are YYYY-MM-DD; bbox is [x0, y0, x1, y1] in pixels of the page rendered at 250 DPI, origin top-left.",
+  "type": "object",
+  "required": ["document", "invoice", "supplier", "customer", "line_items", "tax_summary", "totals", "payment",
+               "related_documents", "notes", "validation", "evidence", "raw_ocr"],
+  "$defs": {
+    "str": {"type": ["string", "null"]},
+    "money": {"type": ["string", "null"], "pattern": "^-?\\d+\\.\\d{2,5}$"},
+    "qty": {"type": ["string", "null"], "pattern": "^\\d+(\\.\\d+)?$"},
+    "date": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "country": {"type": ["string", "null"], "pattern": "^[A-Z]{2}$"},
+    "currency": {"enum": ["CHF", "EUR", null]},
+    "bbox": {"type": ["array", "null"], "items": {"type": "integer"}, "minItems": 4, "maxItems": 4},
+    "address": {
+      "type": "object",
+      "required": ["street", "postal_code", "city", "country"],
+      "properties": {"street": {"$ref": "#/$defs/str"}, "postal_code": {"$ref": "#/$defs/str"},
+                     "city": {"$ref": "#/$defs/str"}, "country": {"$ref": "#/$defs/country"}}
+    }
+  },
+  "properties": {
+    "document": {
+      "type": "object",
+      "required": ["id", "file", "type", "page_count", "language", "coordinate_system"],
+      "properties": {
+        "id": {"$ref": "#/$defs/str"}, "file": {"$ref": "#/$defs/str"},
+        "type": {"enum": ["invoice", "credit_note", null]},
+        "page_count": {"type": ["integer", "null"]},
+        "language": {"enum": ["de", "fr", "it", "en", null]},
+        "coordinate_system": {
+          "type": "object",
+          "required": ["unit", "dpi", "origin", "pages"],
+          "properties": {
+            "unit": {"const": "px"}, "dpi": {"type": "integer"}, "origin": {"const": "top-left"},
+            "pages": {"type": "array", "items": {"type": "object", "required": ["page", "width", "height", "source"],
+                      "properties": {"page": {"type": "integer"}, "width": {"type": ["integer", "null"]},
+                                     "height": {"type": ["integer", "null"]},
+                                     "source": {"enum": ["ocr", "text_layer"]}}}}
+          }
+        }
+      }
+    },
+    "invoice": {
+      "type": "object",
+      "required": ["number", "issue_date", "due_date", "order_date", "delivery_date", "currency",
+                   "customer_account_number", "handled_by"],
+      "properties": {
+        "number": {"$ref": "#/$defs/str"}, "issue_date": {"$ref": "#/$defs/date"}, "due_date": {"$ref": "#/$defs/date"},
+        "order_date": {"$ref": "#/$defs/date"}, "delivery_date": {"$ref": "#/$defs/date"},
+        "currency": {"$ref": "#/$defs/currency"}, "customer_account_number": {"$ref": "#/$defs/str"},
+        "handled_by": {"$ref": "#/$defs/str"}
+      }
+    },
+    "supplier": {
+      "type": "object",
+      "required": ["name", "address", "phone", "email", "website", "vat_id", "company_id"],
+      "properties": {
+        "name": {"$ref": "#/$defs/str"}, "address": {"$ref": "#/$defs/address"},
+        "phone": {"$ref": "#/$defs/str"}, "email": {"$ref": "#/$defs/str"}, "website": {"$ref": "#/$defs/str"},
+        "vat_id": {"$ref": "#/$defs/str"}, "company_id": {"$ref": "#/$defs/str"}
+      }
+    },
+    "customer": {
+      "type": "object",
+      "required": ["name", "department", "address", "vat_id", "customer_id"],
+      "properties": {
+        "name": {"$ref": "#/$defs/str"}, "department": {"$ref": "#/$defs/str"},
+        "address": {"$ref": "#/$defs/address"}, "vat_id": {"$ref": "#/$defs/str"},
+        "customer_id": {"$ref": "#/$defs/str"}
+      }
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["line_number", "product_code", "description", "quantity", "unit", "unit_price",
+                     "discount_amount", "tax_code", "tax_rate_percent", "net_amount", "currency", "dispatch_notes"],
+        "properties": {
+          "line_number": {"$ref": "#/$defs/str"}, "product_code": {"$ref": "#/$defs/str"},
+          "description": {"$ref": "#/$defs/str"}, "quantity": {"$ref": "#/$defs/qty"}, "unit": {"$ref": "#/$defs/str"},
+          "unit_price": {"$ref": "#/$defs/money"}, "discount_amount": {"$ref": "#/$defs/money"},
+          "tax_code": {"$ref": "#/$defs/str"}, "tax_rate_percent": {"$ref": "#/$defs/money"},
+          "net_amount": {"$ref": "#/$defs/money"}, "currency": {"$ref": "#/$defs/currency"},
+          "dispatch_notes": {"type": "array", "items": {"type": "object", "required": ["number", "date"],
+                             "properties": {"number": {"type": "string"}, "date": {"$ref": "#/$defs/date"}}}}
+        }
+      }
+    },
+    "tax_summary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tax_code", "tax_rate_percent", "taxable_amount", "tax_amount"],
+        "properties": {"tax_code": {"$ref": "#/$defs/str"}, "tax_rate_percent": {"$ref": "#/$defs/money"},
+                       "taxable_amount": {"$ref": "#/$defs/money"}, "tax_amount": {"$ref": "#/$defs/money"}}
+      }
+    },
+    "totals": {
+      "type": "object",
+      "required": ["subtotal_excluding_tax", "discount_amount", "shipping_amount", "other_charges", "tax_amount",
+                   "total_including_tax", "amount_paid", "amount_due"],
+      "additionalProperties": {"$ref": "#/$defs/money"}
+    },
+    "payment": {
+      "type": "object",
+      "required": ["terms", "iban", "bic", "bank_name", "payee", "reference", "additional_information", "qr_payload"],
+      "properties": {
+        "terms": {"$ref": "#/$defs/str"}, "iban": {"$ref": "#/$defs/str"}, "bic": {"$ref": "#/$defs/str"},
+        "bank_name": {"$ref": "#/$defs/str"}, "payee": {"$ref": "#/$defs/str"}, "reference": {"$ref": "#/$defs/str"},
+        "additional_information": {"$ref": "#/$defs/str"},
+        "qr_payload": {"type": ["object", "null"]}
+      }
+    },
+    "related_documents": {
+      "type": "array",
+      "items": {"type": "object", "required": ["type", "number"],
+                "properties": {"type": {"enum": ["order", "delivery_note", "customer_reference"]},
+                               "number": {"type": "string"}, "date": {"$ref": "#/$defs/date"}}}
+    },
+    "notes": {
+      "type": "array",
+      "items": {"type": "object", "required": ["category", "text"],
+                "properties": {"category": {"enum": ["legal", "delivery", "payment_instruction", "other"]},
+                               "text": {"type": "string"}, "page": {"type": ["integer", "null"]},
+                               "bbox": {"$ref": "#/$defs/bbox"}}}
+    },
+    "validation": {
+      "type": "object",
+      "required": ["status", "issues"],
+      "properties": {
+        "status": {"enum": ["passed", "warnings", "failed"]},
+        "issues": {"type": "array", "items": {
+          "type": "object", "required": ["field", "type", "severity", "origin", "message"],
+          "properties": {"field": {"type": "string"}, "type": {"type": "string"},
+                         "severity": {"enum": ["info", "warning", "error"]},
+                         "origin": {"enum": ["document", "possible_ocr_error", "ocr_error"]},
+                         "message": {"type": "string"}}}}
+      }
+    },
+    "raw_ocr": {
+      "description": "The OCR output this result was built from, unchanged (pages, lines, words, text).",
+      "type": "object",
+      "required": ["id", "pages"]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field_path", "page", "bbox", "raw_text", "normalized_value", "confidence", "extraction_method"],
+        "properties": {"field_path": {"type": "string"}, "page": {"type": ["integer", "null"]},
+                       "bbox": {"$ref": "#/$defs/bbox"}, "raw_text": {"type": ["string", "null"]},
+                       "confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+                       "extraction_method": {"type": "string"}}
+      }
+    }
+  }
+}

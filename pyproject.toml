@@ -1,0 +1,57 @@
+[project]
+name = "to-pay-or-not-to-pay"
+version = "0.1.0"
+description = "Hack Apertus Basel, the challenge of Artificialy: read the invoices and decide which ones to pay."
+readme = "README.md"
+license = "Apache-2.0"
+# 3.12 only: EasyOCR and the CPU wheels of PyTorch are not published for newer versions yet
+requires-python = ">=3.12,<3.13"
+
+# What `utils/` needs, in the versions Kaggle scores with, then what the pipeline needs.
+dependencies = [
+    "pandas>=2.3,<3",
+    "pydantic>=2.10,<3",
+    # reading the PDFs and OCR (open weights, offline, CPU)
+    "pypdfium2>=4.30",
+    "numpy>=1.26",
+    "pillow>=10",
+    "easyocr>=1.7.2",
+    "torch>=2.4",
+    "torchvision>=0.19",
+    # Apertus through an OpenAI-compatible endpoint (vLLM on-prem or the event gateway)
+    "openai>=1.60",
+    # the structured output's schema
+    "jsonschema>=4.26.0",
+]
+
+[dependency-groups]
+dev = [
+    "kaggle>=2.2.5",
+    "pytest>=9.2.0",
+    "ruff>=0.15",
+    "six>=1.17.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+dev-mode-dirs = [".", "src"]
+
+[tool.hatch.build.targets.wheel]
+only-include = ["utils", "src"]
+sources = ["src"]
+exclude = ["src/.gitkeep"]
+
+[tool.ruff]
+line-length = 100
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invoice processing</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1c2430; --mute:#6b7685; --line:#e3e7ec; --bg:#f7f8fa; --ok:#1e7a46; --run:#1d5fbf; --bad:#b42318; --wait:#8a6d00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 1120px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: var(--mute); margin: 0 0 20px; }
+  .drop { border: 2px dashed #c5ccd6; border-radius: 10px; background: #fff; padding: 22px; text-align: center; }
+  .drop.over { border-color: var(--run); background: #f0f5fe; }
+  .drop button { margin-left: 8px; }
+  .counts { display: flex; gap: 10px; margin: 18px 0 10px; flex-wrap: wrap; }
+  .count { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; }
+  .count b { font-variant-numeric: tabular-nums; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--mute); background: #fbfcfd; }
+  tr:last-child td { border-bottom: 0; }
+  .file { font-weight: 600; word-break: break-all; }
+  .meta { color: var(--mute); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+  .s-completed { background: #e3f4ea; color: var(--ok); }
+  .s-failed { background: #fde8e6; color: var(--bad); }
+  .s-queued { background: #fbf3d9; color: var(--wait); }
+  .s-run { background: #e5eefb; color: var(--run); }
+  .steps { display: flex; gap: 4px; margin-top: 7px; }
+  .step { flex: 1; min-width: 62px; font-size: 11px; color: var(--mute); border-top: 3px solid var(--line); padding-top: 3px; }
+  .step.done { border-color: var(--ok); color: var(--ok); }
+  .step.now { border-color: var(--run); color: var(--run); font-weight: 600; }
+  .step.err { border-color: var(--bad); color: var(--bad); font-weight: 600; }
+  .error { color: var(--bad); font-size: 12px; margin-top: 6px; max-width: 360px; }
+  .actions { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+  button { font: inherit; border-radius: 7px; border: 1px solid #c5ccd6; background: #fff; padding: 6px 11px; cursor: pointer; }
+  button.primary { background: var(--run); color: #fff; border-color: var(--run); }
+  button:disabled { cursor: not-allowed; opacity: .45; }
+  .hint { font-size: 12px; color: var(--mute); }
+  .raw { font-size: 12px; }
+  #toast { position: fixed; right: 20px; bottom: 20px; max-width: 420px; background: var(--ink); color: #fff; padding: 10px 14px; border-radius: 8px; display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Invoice processing</h1>
+  <p class="sub">Each invoice goes through OCR, categorization and validation. Its structured JSON can be downloaded only when it is <b>completed</b>.</p>
+
+  <div class="drop" id="drop">
+    Drop invoice PDFs here, or
+    <input type="file" id="pick" accept="application/pdf" multiple hidden>
+    <button class="primary" id="choose">Choose PDFs</button>
+  </div>
+
+  <div class="counts" id="counts"></div>
+  <table>
+    <thead><tr><th style="width:30%">Invoice</th><th>Stage</th><th style="width:250px">Download</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="3" class="hint">No invoices yet.</td></tr></tbody>
+  </table>
+</main>
+<div id="toast" role="status"></div>
+
+<script>
+const STAGES = ["queued", "ocr_running", "structuring", "validating", "completed"];
+const LABEL = {queued: "Queued", ocr_running: "OCR running", structuring: "Categorizing", validating: "Validating",
+               completed: "Completed", failed: "Failed"};
+const params = new URLSearchParams(location.search);   // ?fail=structuring is honoured only with --test-hooks
+let docs = [];
+
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.style.display = "block";
+  clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 5000);
+}
+
+async function upload(files) {
+  const batch = Date.now().toString(36);
+  await Promise.all([...files].map(async f => {
+    const q = new URLSearchParams({name: f.name, batch});
+    if (params.get("fail")) q.set("fail", params.get("fail"));
+    const r = await fetch("/api/upload?" + q, {method: "POST", body: f, headers: {"Content-Type": "application/pdf"}});
+    if (!r.ok) toast(`${f.name}: ${(await r.json()).error}`);
+  }));
+  refresh();
+}
+
+async function refresh() {
+  try {
+    const r = await fetch("/api/documents", {cache: "no-store"});
+    const next = (await r.json()).documents;
+    const sig = JSON.stringify(next.map(d => [d.id, d.attempt, d.state, d.stage_detail, d.error, d.raw_ocr_ready]));
+    docs = next;
+    if (sig !== refresh.sig) { refresh.sig = sig; render(); }   // redraw only on a change
+  } catch (e) { /* server restarting: keep the last view and try again */ }
+}
+
+function stageCells(d) {
+  // which stage failed: the last one reached before 'failed'
+  const failedAt = d.state === "failed" ? (d.error || "").split(":")[0] : null;
+  const cur = d.state === "failed" ? failedAt : d.state;
+  const idx = STAGES.indexOf(cur);
+  return STAGES.map((s, i) => {
+    let c = "step";
+    if (d.state === "completed" || i < idx) c += " done";
+    else if (i === idx) c += d.state === "failed" ? " err" : (s === "completed" ? " done" : " now");
+    return `<div class="${c}">${LABEL[s]}</div>`;
+  }).join("");
+}
+
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function render() {
+  const n = {completed: 0, processing: 0, failed: 0};
+  docs.forEach(d => d.state === "completed" ? n.completed++ : d.state === "failed" ? n.failed++ : n.processing++);
+  document.getElementById("counts").innerHTML =
+    `<span class="count">Total <b>${docs.length}</b></span>
+     <span class="count" style="color:var(--ok)">Completed <b>${n.completed}</b></span>
+     <span class="count" style="color:var(--run)">Processing <b>${n.processing}</b></span>
+     <span class="count" style="color:var(--bad)">Failed <b>${n.failed}</b></span>`;
+  const rows = document.getElementById("rows");
+  if (!docs.length) { rows.innerHTML = `<tr><td colspan="3" class="hint">No invoices yet.</td></tr>`; return; }
+  rows.innerHTML = docs.map(d => {
+    const running = !["completed", "failed"].includes(d.state);
+    const cls = d.state === "completed" ? "s-completed" : d.state === "failed" ? "s-failed" : d.state === "queued" ? "s-queued" : "s-run";
+    return `<tr data-id="${d.id}" data-state="${d.state}">
+      <td><div class="file">${esc(d.filename)}</div>
+          <div class="meta">id ${d.id} · attempt ${d.attempt}</div></td>
+      <td><span class="badge ${cls}">${LABEL[d.state]}</span>
+          ${running && d.stage_detail ? `<span class="hint"> ${esc(d.stage_detail)}…</span>` : ""}
+          <div class="steps">${stageCells(d)}</div>
+          ${d.error ? `<div class="error">Error: ${esc(d.error)}</div>` : ""}</td>
+      <td><div class="actions">
+          <button class="primary dl-final" data-id="${d.id}" data-attempt="${d.attempt}" ${d.result_ready ? "" : "disabled"}
+            title="${d.result_ready ? "Validated, categorized JSON" : "Available when the invoice is completed"}">Download structured JSON</button>
+          ${!d.result_ready ? `<span class="hint">${d.state === "failed" ? "No structured result: processing failed." : "Not ready – " + LABEL[d.state].toLowerCase() + "."}</span>` : ""}
+          ${d.state === "failed" ? `<button class="retry" data-id="${d.id}">Retry</button>` : ""}
+          <button class="raw dl-raw" data-id="${d.id}" data-attempt="${d.attempt}" ${d.raw_ocr_ready ? "" : "disabled"}
+            title="Unprocessed OCR text, not categorized">Raw OCR only (not categorized)</button>
+      </div></td></tr>`;
+  }).join("");
+}
+
+async function download(kind, id, attempt) {
+  // ask for exactly this document and attempt; check the answer is for them before saving it
+  const r = await fetch(`/api/documents/${id}/${kind}?attempt=${attempt}`, {cache: "no-store"});
+  if (!r.ok) { toast((await r.json()).error); refresh(); return; }
+  if (r.headers.get("X-Document-Id") !== id || r.headers.get("X-Attempt") !== String(attempt)) {
+    toast("The server answered for another document or attempt; nothing was saved."); return;
+  }
+  const name = /filename="([^"]+)"/.exec(r.headers.get("Content-Disposition") || "")?.[1] || `${id}.json`;
+  const url = URL.createObjectURL(await r.blob());
+  const a = Object.assign(document.createElement("a"), {href: url, download: name});
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+document.getElementById("rows").addEventListener("click", async e => {
+  const b = e.target.closest("button");
+  if (!b || b.disabled) return;
+  if (b.classList.contains("dl-final")) download("result", b.dataset.id, b.dataset.attempt);
+  if (b.classList.contains("dl-raw")) download("raw_ocr", b.dataset.id, b.dataset.attempt);
+  if (b.classList.contains("retry")) {
+    const r = await fetch(`/api/documents/${b.dataset.id}/retry`, {method: "POST"});
+    if (!r.ok) toast((await r.json()).error);
+    refresh();
+  }
+});
+const drop = document.getElementById("drop"), pick = document.getElementById("pick");
+document.getElementById("choose").onclick = () => pick.click();
+pick.onchange = () => { upload(pick.files); pick.value = ""; };
+drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
+drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+drop.addEventListener("drop", e => { e.preventDefault(); drop.classList.remove("over"); upload(e.dataTransfer.files); });
+
+refresh();
+setInterval(refresh, 1000);
+</script>
+</body>
+</html>
